@@ -474,3 +474,11 @@ msgstr ""
 #: ../../docs/tutorials/animation/animation_tree.rst:505
 msgid "Advance Expressions from a StateMachine will not be found under the parameters. This is because they are held in another script rather than the AnimationTree itself. Advance :ui:`Conditions` will be found under parameters."
 msgstr ""
+
+#: ../../docs/tutorials/animation/animation_tree.rst:510
+msgid "Signals and Animation Node Observers"
+msgstr ""
+
+#: ../../docs/tutorials/animation/animation_tree.rst:512
+msgid "Certain animation node types support an :ref:`class_AnimationNodeObserver` parameter which relays animation events through signals. For example, :ref:`class_AnimationNodeTransition` can be configured with an :ref:`class_AnimationNodeObserverTransition` which emits signals when a transition state starts and finishes:"
+msgstr ""

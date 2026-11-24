@@ -531,549 +531,545 @@ msgstr ""
 msgid "Light, decal and reflection probe rendering"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:482
-msgid "Decal rendering is currently not available in the Compatibility renderer."
-msgstr ""
-
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:484
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:480
 msgid "The Forward+ renderer uses clustered lighting. This allows using as many lights as you want; performance largely depends on screen coverage. Shadow-less lights can be almost free if they don't occupy much space on screen."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:489
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:485
 msgid "All rendering methods also support rendering up to 8 directional lights at the same time (albeit with lower shadow quality when more than one light has shadows enabled)."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:493
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:489
 msgid "The Mobile renderer uses a single-pass lighting approach, with a limitation of 8 OmniLights + 8 SpotLights affecting each Mesh *resource* (plus a limitation of 256 OmniLights + 256 SpotLights in the camera view). These limits are hardcoded and can't be adjusted in the project settings."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:498
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:494
 msgid "The Compatibility renderer uses a hybrid single-pass + multi-pass lighting approach. Lights without shadows are rendered in a single pass. Lights with shadows are rendered in multiple passes. This is required for performance reasons on mobile devices. As a result, performance does not scale well with many shadow-casting lights. It is recommended to only have a handful of lights with shadows in the camera frustum at a time and for those lights to be spread apart so that each object is only touched by 1 or 2 shadowed lights at a time. The maximum number of lights visible at once can be adjusted in the project settings."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:511
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:507
 msgid "In all 3 methods, lights without shadows are much cheaper than lights with shadows. To improve performance, lights are only updated when the light is modified or when objects in its radius are modified. Godot currently doesn't separate static shadow rendering from dynamic shadow rendering, but this is planned in a future release."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:517
-msgid "Clustering is also used for reflection probes and decal rendering in the Forward+ renderer."
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:513
+msgid "Clustering is also used for reflection probes and decal rendering in the Forward+ renderer. In the Mobile and Compatibility renderers, a single-pass approach is used to render reflection probes and decals, which limits the maximum number of visible reflection probes and decals."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:520
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:518
 msgid "Area lights make use of the `Linearly Transformed Cosines <https://eheitzresearch.wordpress.com/757-2/>`__ technique."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:525
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:523
 msgid "Shadow mapping"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:527
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:525
 msgid "Both Forward+ and Mobile methods use :abbr:`PCF (Percentage Closer Filtering)` to filter shadow maps and create a soft penumbra. Instead of using a fixed PCF pattern, these methods use a vogel disk pattern which allows for changing the number of samples and smoothly changing the quality."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:533
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:531
 msgid "Godot also supports percentage-closer soft shadows (PCSS) for more realistic shadow penumbra rendering. PCSS shadows are limited to the Forward+ renderer as they're too demanding to be usable in the Mobile renderer. PCSS also uses a vogel-disk shaped kernel."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:538
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:536
 msgid "Additionally, both shadow-mapping techniques rotate the kernel on a per-pixel basis to help soften under-sampling artifacts."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:541
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:539
 msgid "The Compatibility renderer supports shadow mapping for DirectionalLight3D, OmniLight3D, and SpotLight3D lights."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:545
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:543
 msgid "Temporal antialiasing"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:549
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:661
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:743
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:547
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:659
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:741
 msgid "Only available in the Forward+ renderer, not the Mobile or Compatibility renderers."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:551
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:549
 msgid "Godot uses a custom TAA implementation based on the old TAA implementation from `Spartan Engine <https://github.com/PanosK92/SpartanEngine>`__."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:554
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:552
 msgid "Temporal antialiasing requires motion vectors to work. If motion vectors are not correctly generated, ghosting will occur when the camera or objects move."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:557
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:555
 msgid "Motion vectors are generated on the GPU in the main material shader. This is done by running the vertex shader corresponding to the previous rendered frame (with the previous camera transform) in addition to the vertex shader for the current rendered frame, then storing the difference between them in a color buffer."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:562
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:560
 msgid "Alternatively, FSR 2.2 can be used as an upscaling solution that also provides its own temporal antialiasing algorithm. FSR 2.2 is implemented on top of the RenderingDevice abstraction as opposed to using AMD's reference code directly."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:566
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:564
 msgid "**TAA resolve:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:568
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:566
 msgid "`servers/rendering/renderer_rd/shaders/effects/taa_resolve.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/taa_resolve.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:570
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:568
 msgid "**FSR 2.2:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:572
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:570
 msgid "`servers/rendering/renderer_rd/effects/fsr2.cpp <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/effects/fsr2.cpp>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:573
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:571
 msgid "`servers/rendering/renderer_rd/shaders/effects/fsr2/ <https://github.com/godotengine/godot/tree/master/servers/rendering/renderer_rd/shaders/effects/fsr2>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:574
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:572
 msgid "`thirdparty/amd-fsr2/ <https://github.com/godotengine/godot/tree/master/thirdparty/amd-fsr2>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:577
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:575
 msgid "Global illumination"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:581
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:579
 msgid "VoxelGI and SDFGI are only available in the Forward+ renderer, not the Mobile or Compatibility renderers."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:584
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:582
 msgid "LightmapGI *baking* is only available in the Forward+ and Mobile renderers, and can only be performed within the editor (not in an exported project). LightmapGI *rendering* is supported by the Compatibility renderer."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:588
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:586
 msgid "Godot supports voxel-based GI (VoxelGI), signed distance field GI (SDFGI) and lightmap baking and rendering (LightmapGI). These techniques can be used simultaneously if desired."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:592
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:590
 msgid "Lightmap baking happens on the GPU using Vulkan compute shaders. The GPU-based lightmapper is implemented in the LightmapperRD class, which inherits from the Lightmapper class. This allows for implementing additional lightmappers, paving the way for a future port of the CPU-based lightmapper present in Godot 3.x. This would allow baking lightmaps while using the Compatibility renderer."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:598
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:596
 msgid "**Core GI C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:600
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:598
 msgid "`servers/rendering/renderer_rd/environment/gi.cpp <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/environment/gi.cpp>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:601
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:599
 msgid "`scene/3d/voxel_gi.cpp <https://github.com/godotengine/godot/blob/4.6/scene/3d/voxel_gi.cpp>`__ - VoxelGI node"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:602
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:600
 msgid "`editor/scene/3d/voxel_gi_editor_plugin.cpp <https://github.com/godotengine/godot/blob/4.6/editor/scene/3d/voxel_gi_editor_plugin.cpp>`__ - Editor UI for the VoxelGI node"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:604
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:602
 msgid "**Core GI GLSL shaders:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:606
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:604
 msgid "`servers/rendering/renderer_rd/shaders/environment/voxel_gi.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/voxel_gi.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:607
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:605
 msgid "`servers/rendering/renderer_rd/shaders/environment/voxel_gi_debug.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/voxel_gi_debug.glsl>`__ - VoxelGI debug draw mode"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:608
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:606
 msgid "`servers/rendering/renderer_rd/shaders/environment/sdfgi_debug.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/sdfgi_debug.glsl>`__ - SDFGI Cascades debug draw mode"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:609
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:607
 msgid "`servers/rendering/renderer_rd/shaders/environment/sdfgi_debug_probes.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/sdfgi_debug_probes.glsl>`__ - SDFGI Probes debug draw mode"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:610
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:608
 msgid "`servers/rendering/renderer_rd/shaders/environment/sdfgi_integrate.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/sdfgi_integrate.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:611
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:609
 msgid "`servers/rendering/renderer_rd/shaders/environment/sdfgi_preprocess.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/sdfgi_preprocess.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:612
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:610
 msgid "`servers/rendering/renderer_rd/shaders/environment/sdfgi_direct_light.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/sdfgi_direct_light.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:614
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:612
 msgid "**Lightmapper C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:616
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:614
 msgid "`scene/3d/lightmap_gi.cpp <https://github.com/godotengine/godot/blob/4.6/scene/3d/lightmap_gi.cpp>`__ - LightmapGI node"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:617
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:615
 msgid "`editor/scene/3d/lightmap_gi_editor_plugin.cpp <https://github.com/godotengine/godot/blob/4.6/editor/scene/3d/lightmap_gi_editor_plugin.cpp>`__ - Editor UI for the LightmapGI node"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:618
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:616
 msgid "`scene/3d/lightmapper.cpp <https://github.com/godotengine/godot/blob/4.6/scene/3d/lightmapper.cpp>`__ - Abstract class"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:619
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:617
 msgid "`modules/lightmapper_rd/lightmapper_rd.cpp <https://github.com/godotengine/godot/blob/4.6/modules/lightmapper_rd/lightmapper_rd.cpp>`__ - GPU-based lightmapper implementation"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:621
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:619
 msgid "**Lightmapper GLSL shaders:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:623
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:621
 msgid "`modules/lightmapper_rd/lm_raster.glsl <https://github.com/godotengine/godot/blob/4.6/modules/lightmapper_rd/lm_raster.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:624
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:622
 msgid "`modules/lightmapper_rd/lm_compute.glsl <https://github.com/godotengine/godot/blob/4.6/modules/lightmapper_rd/lm_compute.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:625
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:623
 msgid "`modules/lightmapper_rd/lm_blendseams.glsl <https://github.com/godotengine/godot/blob/4.6/modules/lightmapper_rd/lm_blendseams.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:628
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:626
 msgid "Depth of field"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:632
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:630
 msgid "Only available in the Forward+ and Mobile renderers, not the Compatibility renderer."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:635
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:633
 msgid "The Forward+ and Mobile renderers use different approaches to DOF rendering, with different visual results. This is done to best match the performance characteristics of the target hardware. In Forward+, DOF is performed using a compute shader. In Mobile, DOF is performed using a fragment shader (raster)."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:640
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:638
 msgid "Box, hexagon and circle bokeh shapes are available (from fastest to slowest). Depth of field can optionally be jittered every frame to improve its appearance when temporal antialiasing is enabled."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:644
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:642
 msgid "**Depth of field C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:646
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:644
 msgid "`servers/rendering/renderer_rd/effects/bokeh_dof.cpp <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/effects/bokeh_dof.cpp>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:648
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:646
 msgid "**Depth of field GLSL shader (compute - used for Forward+):**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:650
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:648
 msgid "`servers/rendering/renderer_rd/shaders/effects/bokeh_dof.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/bokeh_dof.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:652
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:650
 msgid "**Depth of field GLSL shader (raster - used for Mobile):**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:654
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:652
 msgid "`servers/rendering/renderer_rd/shaders/effects/bokeh_dof_raster.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/bokeh_dof_raster.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:657
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:655
 msgid "Screen-space effects (SSAO, SSIL, SSR, SSS)"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:663
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:661
 msgid "The Forward+ renderer supports screen-space ambient occlusion, screen-space indirect lighting, screen-space reflections and subsurface scattering."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:666
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:664
 msgid "SSAO uses an implementation derived from Intel's `ASSAO <https://www.intel.com/content/www/us/en/developer/articles/technical/adaptive-screen-space-ambient-occlusion.html>`__ (converted to Vulkan). SSIL is derived from SSAO to provide high-performance indirect lighting."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:671
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:669
 msgid "When both SSAO and SSIL are enabled, parts of SSAO and SSIL are shared to reduce the performance impact."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:674
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:672
 msgid "SSAO, SSIL, and SSR are performed at half resolution by default to improve performance."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:676
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:674
 msgid "SSR makes use of a Hi-Z buffer to improve performance. This Hi-Z buffer is generated from the depth buffer in a compute shader. See the `pull request that overhauled SSR <https://github.com/godotengine/godot/pull/111210>`__ for more information."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:681
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:679
 msgid "**Screen-space effects C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:683
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:681
 msgid "`servers/rendering/renderer_rd/effects/ss_effects.cpp <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/effects/ss_effects.cpp>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:685
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:683
 msgid "**Screen-space ambient occlusion GLSL shader:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:687
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:685
 msgid "`servers/rendering/renderer_rd/shaders/effects/ssao.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/ssao.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:688
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:686
 msgid "`servers/rendering/renderer_rd/shaders/effects/ssao_blur.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/ssao_blur.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:689
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:687
 msgid "`servers/rendering/renderer_rd/shaders/effects/ssao_interleave.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/ssao_interleave.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:690
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:688
 msgid "`servers/rendering/renderer_rd/shaders/effects/ssao_importance_map.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/ssao_importance_map.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:692
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:690
 msgid "**Screen-space indirect lighting GLSL shader:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:694
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:692
 msgid "`servers/rendering/renderer_rd/shaders/effects/ssil.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/ssil.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:695
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:693
 msgid "`servers/rendering/renderer_rd/shaders/effects/ssil_blur.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/ssil_blur.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:696
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:694
 msgid "`servers/rendering/renderer_rd/shaders/effects/ssil_interleave.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/ssil_interleave.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:697
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:695
 msgid "`servers/rendering/renderer_rd/shaders/effects/ssil_importance_map.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/ssil_importance_map.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:699
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:697
 msgid "**Screen-space reflections GLSL shader:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:701
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:699
 msgid "`servers/rendering/renderer_rd/shaders/effects/screen_space_reflection.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/screen_space_reflection.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:702
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:700
 msgid "`servers/rendering/renderer_rd/shaders/effects/screen_space_reflection_filter.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/screen_space_reflection_filter.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:703
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:701
 msgid "`servers/rendering/renderer_rd/shaders/effects/screen_space_reflection_resolve.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/screen_space_reflection_resolve.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:704
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:702
 msgid "`servers/rendering/renderer_rd/shaders/effects/screen_space_reflection_hiz.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/screen_space_reflection_hiz.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:705
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:703
 msgid "`servers/rendering/renderer_rd/shaders/effects/screen_space_reflection_downsample.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/screen_space_reflection_downsample.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:707
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:705
 msgid "**Subsurface scattering GLSL:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:709
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:707
 msgid "`servers/rendering/renderer_rd/shaders/effects/subsurface_scattering.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/subsurface_scattering.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:712
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:710
 msgid "Sky rendering"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:716
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:714
 msgid ":ref:`doc_sky_shader`"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:718
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:716
 msgid "Godot supports using shaders to render the sky background. The radiance map (which is used to provide ambient light and reflections for PBR materials) is automatically updated based on the sky shader."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:722
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:720
 msgid "The SkyMaterial resources such as ProceduralSkyMaterial, PhysicalSkyMaterial and PanoramaSkyMaterial generate a built-in shader for sky rendering. This is similar to what BaseMaterial3D provides for 3D scene materials."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:726
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:724
 msgid "A detailed technical implementation can be found in the `Custom sky shaders in Godot 4.0 <https://godotengine.org/article/custom-sky-shaders-godot-4-0>`__ article."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:730
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:728
 msgid "**Sky rendering C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:732
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:730
 msgid "`servers/rendering/renderer_rd/environment/sky.cpp <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/environment/sky.cpp>`__ - Sky rendering"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:733
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:731
 msgid "`scene/resources/sky.cpp <https://github.com/godotengine/godot/blob/4.6/scene/resources/sky.cpp>`__ - Sky resource (not to be confused with sky rendering)"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:734
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:732
 msgid "`scene/resources/3d/sky_material.cpp <https://github.com/godotengine/godot/blob/4.6/scene/resources/3d/sky_material.cpp>`__ SkyMaterial resources (used in the Sky resource)"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:736
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:734
 msgid "**Sky rendering GLSL shader:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:739
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:737
 msgid "Volumetric fog"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:747
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:745
 msgid ":ref:`doc_fog_shader`"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:749
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:747
 msgid "Godot supports a frustum-aligned voxel (froxel) approach to volumetric fog rendering. As opposed to a post-processing filter, this approach is more general-purpose as it can work with any light type. Fog can also use shaders for custom behavior, which allows animating the fog or using a 3D texture to represent density."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:755
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:753
 msgid "The FogMaterial resource generates a built-in shader for FogVolume nodes. This is similar to what BaseMaterial3D provides for 3D scene materials."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:758
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:756
 msgid "A detailed technical explanation can be found in the `Fog Volumes arrive in Godot 4.0 <https://godotengine.org/article/fog-volumes-arrive-in-godot-4>`__ article."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:762
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:760
 msgid "**Volumetric fog C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:764
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:762
 msgid "`servers/rendering/renderer_rd/environment/fog.cpp <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/environment/fog.cpp>`__ - General volumetric fog"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:765
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:763
 msgid "`scene/3d/fog_volume.cpp <https://github.com/godotengine/godot/blob/4.6/scene/3d/fog_volume.cpp>`__ - FogVolume node"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:766
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:764
 msgid "`scene/resources/3d/fog_material.cpp <https://github.com/godotengine/godot/blob/4.6/scene/resources/3d/fog_material.cpp>`__ - FogMaterial resource (used by FogVolume)"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:768
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:766
 msgid "**Volumetric fog GLSL shaders:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:770
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:768
 msgid "`servers/rendering/renderer_rd/shaders/environment/volumetric_fog.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/volumetric_fog.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:771
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:769
 msgid "`servers/rendering/renderer_rd/shaders/environment/volumetric_fog_process.glsl <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_rd/shaders/environment/volumetric_fog_process.glsl>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:774
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:772
 msgid "Occlusion culling"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:776
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:774
 msgid "While modern GPUs can handle drawing a lot of triangles, the number of draw calls in complex scenes can still be a bottleneck (even with Vulkan, Direct3D 12, and Metal)."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:780
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:778
 msgid "Godot 4 supports occlusion culling to reduce overdraw (when the depth prepass is disabled) and reduce vertex throughput. This is done by rasterizing a low-resolution buffer on the CPU using `Embree <https://github.com/embree/embree>`__. The buffer's resolution depends on the number of CPU threads on the system, as this is done in parallel. This buffer includes occluder shapes that were baked in the editor or created at runtime. The occlusion culling buffer is jittered by a small amount every frame to help reduce under-sampling artifacts, which would lead to false positives (objects getting occluded when they shouldn't be)."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:790
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:788
 msgid "As complex occluders can introduce a lot of strain on the CPU, baked occluders can be simplified automatically when generated in the editor."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:793
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:791
 msgid "Godot's occlusion culling doesn't support dynamic occluders yet, but OccluderInstance3D nodes can still have their visibility toggled or be moved. However, this will be slow when updating complex occluders this way. Therefore, updating occluders at runtime is best done only on simple occluder shapes such as quads or cuboids."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:799
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:797
 msgid "This CPU-based approach has a few advantages over other solutions, such as portals and rooms or a GPU-based culling solution:"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:802
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:800
 msgid "No manual setup required (but can be tweaked manually for best performance)."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:803
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:801
 msgid "No frame delay, which is problematic in cutscenes during camera cuts or when the camera moves fast behind a wall."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:805
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:803
 msgid "Works the same on all rendering drivers and methods, with no unpredictable behavior depending on the driver or GPU hardware."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:808
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:806
 msgid "Occlusion culling is performed by registering occluder meshes, which is done using OccluderInstance3D *nodes* (which themselves use Occluder3D *resources*). RenderingServer then performs occlusion culling by calling Embree in RendererSceneOcclusionCull."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:813
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:811
 msgid "**Occlusion culling C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:815
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:813
 msgid "`scene/3d/occluder_instance_3d.cpp <https://github.com/godotengine/godot/blob/4.6/scene/3d/occluder_instance_3d.cpp>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:816
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:814
 msgid "`servers/rendering/renderer_scene_occlusion_cull.cpp <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_scene_occlusion_cull.cpp>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:819
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:817
 msgid "Visibility range (LOD)"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:821
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:819
 msgid "Godot supports manually authored hierarchical level of detail (HLOD), with distances specified by the user in the inspector."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:824
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:822
 msgid "In RenderingSceneCull, the ``_scene_cull()`` and ``_render_scene()`` functions are where most of the LOD determination happens. Each viewport can render the same mesh with different LODs (to allow for split screen rendering to look correct)."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:828
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:826
 msgid "**Visibility range C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:830
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:861
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:828
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:859
 msgid "`servers/rendering/renderer_scene_cull.cpp <https://github.com/godotengine/godot/blob/4.6/servers/rendering/renderer_scene_cull.cpp>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:833
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:831
 msgid "Automatic mesh LOD"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:835
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:833
 msgid "The ImporterMesh class is used for the 3D mesh import workflow in the editor. Its ``generate_lods()`` function handles generating using the `meshoptimizer <https://meshoptimizer.org/>`__ library."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:839
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:837
 msgid "LOD mesh generation also generates shadow meshes at the same time. These are meshes that have their vertices welded regardless of smoothing and materials. This is used to improve shadow rendering performance by lowering the vertex throughput required to render shadows."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:844
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:842
 msgid "The RenderingSceneCull class's ``_render_scene()`` function determines which mesh LOD should be used when rendering. Each viewport can render the same mesh with different LODs (to allow for split screen rendering to look correct)."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:848
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:846
 msgid "The mesh LOD is automatically chosen based on a screen coverage metric. This takes resolution and camera FOV changes into account without requiring user intervention. The threshold multiplier can be adjusted in the project settings."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:852
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:850
 msgid "To improve performance, shadow rendering and reflection probe rendering also choose their own mesh LOD thresholds (which can be different from the main scene rendering)."
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:855
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:853
 msgid "**Mesh LOD generation on import C++ code:**"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:857
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:855
 msgid "`scene/resources/3d/importer_mesh.cpp <https://github.com/godotengine/godot/blob/4.6/scene/resources/3d/importer_mesh.cpp>`__"
 msgstr ""
 
-#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:859
+#: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:857
 msgid "**Mesh LOD determination C++ code:**"
 msgstr ""

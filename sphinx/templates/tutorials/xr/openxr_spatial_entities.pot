@@ -60,10 +60,10 @@ msgid "Setting"
 msgstr ""
 
 #: ../../docs/tutorials/xr/openxr_spatial_entities.rst:37
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:968
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1119
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1284
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1617
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:970
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1121
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1289
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1624
 msgid "Description"
 msgstr ""
 
@@ -375,429 +375,429 @@ msgstr ""
 msgid "Note in the example code shown above, we're already connecting to this signal and calling the ``_on_perform_discovery`` method on our node. Let's implement this:"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:764
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:766
 msgid "Note that when calling ``discover_spatial_entities`` we specify a list of components. The discovery query will find any entity that is managed by the spatial context and has at least one of the specified components."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:769
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:771
 msgid "Update snapshots"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:771
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:773
 msgid "Performing an update snapshot allows us to get updated information about entities we already found previously with our discovery snapshot. This function is synchronous, and is mainly meant to obtain status and positioning data and can be run every frame."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:776
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:778
 msgid "Generally speaking you would only perform update snapshots when it's likely entities change or have a lifetime process. A good example of this are persistent anchors and markers. Consult the documentation about a capability to determine if this is needed."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:780
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:782
 msgid "It is not needed for plane tracking however to complete our example, here is an example of what an update snapshot would look like for plane tracking if we needed one:"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:809
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:811
 msgid "Note that in our example here we're using the same ``_process_snapshot`` function to process the snapshot. This makes sense in most situations. However if the components you've specified when creating the snapshot are different between your discovery snapshot and your update snapshot, you have to take the different components into account."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:815
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:817
 msgid "Querying snapshots"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:817
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:819
 msgid "Once we have a snapshot we can run queries over that snapshot to obtain the data held within. The snapshot is guaranteed to remain unchanged until you free it."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:820
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:822
 msgid "For each component we've added to our snapshot we have an accompanying data object. This data object has a double function, adding it to your query ensures we query that component type, and it is the object into which the queried data is loaded."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:824
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:826
 msgid "There is one special data object that must always be added to our request list as the very first entry and that is :ref:`OpenXRSpatialQueryResultData<class_OpenXRSpatialQueryResultData>`. This object will hold an entry for every returned entity with its unique ID and the current state of the entity."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:829
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:831
 msgid "Completing our discovery logic we add the following:"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:896
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:898
 msgid "In the above example we're relying on ``ENTITY_TRACKING_STATE_STOPPED`` to clean up spatial entities that are no longer being tracked. This is only available with update snapshots."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:899
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:901
 msgid "For capabilities that only rely on discovery snapshots you may wish to do a cleanup based on entities that are no longer part of the snapshot instead of relying on the state change."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:903
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:905
 msgid "Spatial entities"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:905
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:907
 msgid "With the above information we now know how to query our spatial entities and get information about them, but there is a little more we need to look at when it comes to the entities themselves."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:908
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:910
 msgid "In theory we're getting all our data from our snapshots, however OpenXR has an extra API where we create a spatial entity object from our entity ID. While this object exists the XR runtime knows that we are using this entity and that the entity is not cleaned up early. This is a prerequisite for performing an update query on this entity."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:914
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:916
 msgid "In our example code we do so by calling ``OpenXRSpatialEntityExtension.make_spatial_entity``."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:916
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:918
 msgid "Some spatial entity APIs will automatically create the object for us. In this case we need to call ``OpenXRSpatialEntityExtension.add_spatial_entity`` to register the created object with our implementation."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:920
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:922
 msgid "Both functions return an RID that we can use in further functions that require our entity object."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:922
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:924
 msgid "When we're done we can call ``OpenXRSpatialEntityExtension.free_spatial_entity``."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:924
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:926
 msgid "Note that we didn't do so in our example code. This is automatically handled when our :ref:`OpenXRSpatialEntityTracker<class_OpenXRSpatialEntityTracker>` instance is destroyed."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:928
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:930
 msgid "Spatial anchor capability"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:930
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:932
 msgid "Spatial anchors are managed by our :ref:`OpenXRSpatialAnchorCapability<class_OpenXRSpatialAnchorCapability>` singleton object. After the OpenXR session has been created you can call ``OpenXRSpatialAnchorCapability.is_spatial_anchor_supported`` to check if the spatial anchor feature is supported on your hardware."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:935
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:937
 msgid "The spatial anchor capability breaks the mold a little from what we've shown above."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:937
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:939
 msgid "The spatial anchor system allows us to identify, track, persist, and share a physical location. What makes this different is that we're creating and destroying the anchor and are thus managing its lifecycle."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:941
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:943
 msgid "We thus only use the discovery system to discover anchors created and persisted in previous sessions, or anchors shared with us."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:946
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:948
 msgid "Sharing of anchors is currently not supported in the spatial entities specification."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:948
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:950
 msgid "As we showed in our example before we always start with creating a spatial context but now using the :ref:`OpenXRSpatialCapabilityConfigurationAnchor<class_OpenXRSpatialCapabilityConfigurationAnchor>` configuration object. We'll show an example of this code after we discuss persistence scopes. First we'll look at managing local anchors."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:954
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:956
 msgid "There is no difference in creating spatial anchors from what we've discussed around the built-in logic. The only important thing is to pass your own spatial context as a parameter to ``OpenXRSpatialAnchorCapability.create_new_anchor``."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:958
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:960
 msgid "Making an anchor persistent requires you to wait until the anchor is tracking, this means that you must perform update queries for any anchor you create so you can process state changes."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:961
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:963
 msgid "In order to enable making anchors persistent you also have to set up a persistence scope. In the core of OpenXR two types of persistence scopes are supported:"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:964
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:966
 msgid "Persistence scopes"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:967
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:969
 msgid "Enum"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:969
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:971
 msgid "PERSISTENCE_SCOPE_SYSTEM_MANAGED"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:970
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:972
 msgid "Provides the application with read-only access (i.e. applications cannot modify this store) to spatial entities persisted and managed by the system. The application can use the UUID in the persistence component for this store to correlate entities across spatial contexts and device reboots."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:974
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:976
 msgid "PERSISTENCE_SCOPE_LOCAL_ANCHORS"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:975
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:977
 msgid "Persistence operations and data access is limited to spatial anchors, on the same device, for the same user and app (using :ref:`persist_anchor() <class_openxrspatialanchorcapability_method_persist_anchor>` and :ref:`unpersist_anchor() <class_openxrspatialanchorcapability_method_persist_anchor>` functions)"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:979
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:981
 msgid "We'll start with a new script that handles our spatial anchors. It will be similar to the script presented earlier but with a few differences."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:982
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:984
 msgid "The first being the creation of our persistence scope."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1064
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1066
 msgid "With our persistence scope created, we can now create our spatial context."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1105
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1107
 msgid "Creating our discovery snapshot for our anchors is nearly the same as we did before, however it only makes sense to create our snapshot for persistent anchors. We already know the anchors we created during our session, we just want access to those coming from the XR runtime."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1109
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1111
 msgid "We also want to perform regular update queries, here we are only interested in the state so we do want to process our snapshot slightly differently."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1112
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1114
 msgid "The anchor system gives us access to two components:"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1114
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1116
 msgid "Anchor components"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1117
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1282
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1615
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1119
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1287
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1622
 msgid "Component"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1118
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1283
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1616
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1120
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1288
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1623
 msgid "Data class"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1120
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1122
 msgid "COMPONENT_TYPE_ANCHOR"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1121
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1123
 msgid ":ref:`OpenXRSpatialComponentAnchorList<class_OpenXRSpatialComponentAnchorList>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1122
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1124
 msgid "Provides us with the pose (location + orientation) of each anchor"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1123
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1125
 msgid "COMPONENT_TYPE_PERSISTENCE"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1124
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1126
 msgid ":ref:`OpenXRSpatialComponentPersistenceList<class_OpenXRSpatialComponentPersistenceList>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1125
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1127
 msgid "Provides us with the persistence state and UUID of each anchor"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1192
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1197
 msgid "Finally we can process our snapshot. Note that we are using :ref:`OpenXRAnchorTracker<class_OpenXRAnchorTracker>` as our tracker class as this already has all the support for anchors built in."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1264
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1269
 msgid "Plane tracking capability"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1266
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1271
 msgid "Plane tracking is handled by the :ref:`OpenXRSpatialPlaneTrackingCapability<class_OpenXRSpatialPlaneTrackingCapability>` singleton class."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1270
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1275
 msgid "After the OpenXR session has been created you can call ``OpenXRSpatialPlaneTrackingCapability.is_supported`` to check if the plane tracking feature is supported on your hardware."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1273
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1278
 msgid "While we've provided most of the code for plane tracking up above, we'll present the full implementation below as it has a few small tweaks. There is no need to update snapshots here, we just do our discovery snapshot and implement our process function."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1277
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1282
 msgid "Plane tracking gives access to two components that are guaranteed to be supported, and three optional components."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1279
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1284
 msgid "Plane tracking components"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1285
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1621
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1290
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1628
 msgid "COMPONENT_TYPE_BOUNDED_2D"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1286
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1622
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1291
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1629
 msgid ":ref:`OpenXRSpatialComponentBounded2DList<class_OpenXRSpatialComponentBounded2DList>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1287
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1623
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1292
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1630
 msgid "Provides us with the center pose and bounding rectangle for each plane."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1288
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1293
 msgid "COMPONENT_TYPE_PLANE_ALIGNMENT"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1289
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1294
 msgid ":ref:`OpenXRSpatialComponentPlaneAlignmentList<class_OpenXRSpatialComponentPlaneAlignmentList>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1290
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1295
 msgid "Provides us with the alignment of each plane"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1291
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1296
 msgid "COMPONENT_TYPE_MESH_2D"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1292
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1297
 msgid ":ref:`OpenXRSpatialComponentMesh2DList<class_OpenXRSpatialComponentMesh2DList>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1293
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1298
 msgid "Provides us with a 2D mesh that shapes each plane"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1294
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1299
 msgid "COMPONENT_TYPE_POLYGON_2D"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1295
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1300
 msgid ":ref:`OpenXRSpatialComponentPolygon2DList<class_OpenXRSpatialComponentPolygon2DList>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1296
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1301
 msgid "Provides us with a 2D polygon that shapes each plane"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1297
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1302
 msgid "COMPONENT_TYPE_PLANE_SEMANTIC_LABEL"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1298
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1303
 msgid ":ref:`OpenXRSpatialComponentPlaneSemanticLabelList<class_OpenXRSpatialComponentPlaneSemanticLabelList>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1299
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1304
 msgid "Provides us with a type identification of each plane"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1301
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1306
 msgid "Our plane tracking configuration object already enables all supported components, but we'll need to interrogate it so we'll store our instance in a member variable. We can use our :ref:`OpenXRPlaneTracker<class_OpenXRPlaneTracker>` tracker object to store our component data."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1499
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1506
 msgid "Marker tracking capability"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1501
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1508
 msgid "Marker tracking is handled by the :ref:`OpenXRSpatialMarkerTrackingCapability<class_OpenXRSpatialMarkerTrackingCapability>` singleton class."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1505
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1512
 msgid "Marker tracking works similarly to plane tracking, however we're now tracking specific entities in the real world based on some code printed on an object like a piece of paper."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1508
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1515
 msgid "There are various different marker tracking options. OpenXR supports 4 out of the box, the following table provides more information and the function name with which to check if your headset supports a given option:"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1512
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1519
 msgid "Marker tracking options"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1515
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1522
 msgid "Option"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1516
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1523
 msgid "Check for support"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1517
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1524
 msgid "Configuration object"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1518
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1525
 msgid "April tag"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1519
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1526
 msgid "``is_april_tag_supported``"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1520
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1527
 msgid ":ref:`OpenXRSpatialCapabilityConfigurationAprilTag<class_OpenXRSpatialCapabilityConfigurationAprilTag>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1521
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1528
 msgid "Aruco"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1522
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1529
 msgid "``is_aruco_supported``"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1523
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1530
 msgid ":ref:`OpenXRSpatialCapabilityConfigurationAruco<class_OpenXRSpatialCapabilityConfigurationAruco>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1524
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1531
 msgid "QR code"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1525
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1532
 msgid "``is_qrcode_supported``"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1526
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1533
 msgid ":ref:`OpenXRSpatialCapabilityConfigurationQrCode<class_OpenXRSpatialCapabilityConfigurationQrCode>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1527
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1534
 msgid "Micro QR code"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1528
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1535
 msgid "``is_micro_qrcode_supported``"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1529
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1536
 msgid ":ref:`OpenXRSpatialCapabilityConfigurationMicroQrCode<class_OpenXRSpatialCapabilityConfigurationMicroQrCode>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1531
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1538
 msgid "Each option has its own configuration object that you can use when creating a spatial entity."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1533
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1540
 msgid "QR codes allow you to encode a string which is decoded by the XR runtime and accessible when a marker is found. With April tags and Aruco markers, binary data is encoded which you again can access when a marker is found, however you need to configure the detection with the correct decoding format."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1537
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1544
 msgid "As an example we'll create a spatial context that will find QR codes and Aruco markers."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1610
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1617
 msgid "Every marker regardless of typer will consist of two components:"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1612
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1619
 msgid "Marker tracking components"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1618
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1625
 msgid "COMPONENT_TYPE_MARKER"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1619
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1626
 msgid ":ref:`OpenXRSpatialComponentMarkerList<class_OpenXRSpatialComponentMarkerList>`"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1620
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1627
 msgid "Provides us with the type, ID (Aruco and April Tag), and/or data (QR Code) for each marker."
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1625
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1632
 msgid "We add our discovery implementation:"
 msgstr ""
 
-#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1743
+#: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1752
 msgid "And we add our update functionality:"
 msgstr ""

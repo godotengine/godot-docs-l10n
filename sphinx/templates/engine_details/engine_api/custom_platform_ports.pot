@@ -164,7 +164,7 @@ msgid "*Some links on this list point to the Linux/\\*BSD platform implementatio
 msgstr ""
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:121
-msgid "One or more `DisplayServers <https://github.com/godotengine/godot/blob/master/platform/linuxbsd/x11/display_server_x11.cpp>`__, with the windowing methods implemented. DisplayServer also covers features such as mouse support, touchscreen support and tablet driver (for pen input). See the `DisplayServer singleton header <https://github.com/godotengine/godot/blob/master/servers/display_server.h>`__ for reference."
+msgid "One or more `DisplayServers <https://github.com/godotengine/godot/blob/master/platform/linuxbsd/x11/display_server_x11.cpp>`__, with the windowing methods implemented. DisplayServer also covers features such as mouse support, touchscreen support and tablet driver (for pen input). See the `DisplayServer singleton header <https://github.com/godotengine/godot/blob/master/servers/display/display_server.h>`__ for reference."
 msgstr ""
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:128
@@ -176,11 +176,11 @@ msgid "*If the target platform supports the graphics APIs in question:* Renderin
 msgstr ""
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:138
-msgid "Input handlers for `keyboard <https://github.com/godotengine/godot/blob/master/platform/linuxbsd/x11/key_mapping_x11.cpp>`__ and `controller <https://github.com/godotengine/godot/blob/master/platform/linuxbsd/joypad_linux.cpp>`__."
+msgid "Input handlers for `keyboard <https://github.com/godotengine/godot/blob/master/platform/linuxbsd/x11/key_mapping_x11.cpp>`__ and `controller <https://github.com/godotengine/godot/blob/master/drivers/sdl/joypad_sdl.cpp>`__."
 msgstr ""
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:140
-msgid "One or more `audio drivers <https://github.com/godotengine/godot/blob/master/drivers/pulseaudio/audio_driver_pulseaudio.cpp>`__. The audio driver can be located in the ``platform/`` folder (this is done for the Android and Web platforms), or in the ``drivers/`` folder if multiple platforms may be using this audio driver. See the `AudioServer singleton header <https://github.com/godotengine/godot/blob/master/servers/audio_server.h>`__ for reference."
+msgid "One or more `audio drivers <https://github.com/godotengine/godot/blob/master/drivers/pulseaudio/audio_driver_pulseaudio.cpp>`__. The audio driver can be located in the ``platform/`` folder (this is done for the Android and Web platforms), or in the ``drivers/`` folder if multiple platforms may be using this audio driver. See the `AudioServer singleton header <https://github.com/godotengine/godot/blob/master/servers/audio/audio_server.h>`__ for reference."
 msgstr ""
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:146

@@ -408,7 +408,7 @@ msgid "The texture LOD bias currently affects both 2D and 3D rendering in the sa
 msgstr ""
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:234
-msgid "The formula used to determine the texture mipmap bias is: ``log2f(min(scaling_3d_scale, 1.0)) + custom_texture_mipmap_bias``"
+msgid "The formula used to determine the texture mipmap bias is: ``log(min(scaling_3d_scale, 1.0)) / log(2) + custom_texture_mipmap_bias``"
 msgstr ""
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:237
