@@ -146,13 +146,14 @@
 # Davide Taffarello <taffarello.da@gmail.com>, 2026.
 # Gianmarco Cavallo <cavallogianmarco@gmail.com>, 2026.
 # waris ali amjed <warisamjed@gmail.com>, 2026.
+# oivil occas <oiviloccas@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-12 18:18+0100\n"
-"PO-Revision-Date: 2026-07-30 16:56+0000\n"
-"Last-Translator: Micky <micheledevita2@gmail.com>\n"
+"PO-Revision-Date: 2026-11-21 10:51+0000\n"
+"Last-Translator: oivil occas <oiviloccas@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/it/>\n"
 "Language: it\n"
@@ -160,7 +161,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -629,7 +630,6 @@ msgstr ""
 "contribuire all'editor, o sviluppare moduli C++."
 
 #: ../../docs/about/introduction.rst:83
-#, fuzzy
 msgid ""
 "**Community** is dedicated to the life of Godot's community and contains a "
 "list of recommended third-party tutorials and materials outside of this "
@@ -637,11 +637,11 @@ msgid ""
 "list Godot communities, which are now listed on the `Godot website <https://"
 "godotengine.org/community/>`_."
 msgstr ""
-"**Comunità** è dedicato alla vita della comunità di Godot e contiene una "
-"lista di tutorial e materiali raccomandati di terze parti esterni. Fornisce "
-"inoltre dettagli sulla Libreria dei contenuti. In passato elencava anche le "
-"comunità di Godot, ora elencate sul `sito web di Godot <https://"
-"godotengine.org/community/>`_."
+"**Comunità** è dedicata alla vita della comunità di Godot e contiene una "
+"lista di tutorial e materiali raccomandati di terze parti. Fornisce inoltre "
+"dettagli sul negozio degli Asset. In passato elencava anche le comunità di "
+"Godot, ora elencate sul `sito web di Godot <https://godotengine.org/"
+"community/>`_."
 
 #: ../../docs/about/introduction.rst:87
 msgid ""
@@ -669,7 +669,6 @@ msgid "About this documentation"
 msgstr "Riguardo questa documentazione"
 
 #: ../../docs/about/introduction.rst:97
-#, fuzzy
 msgid ""
 "Members of the Godot Engine community continuously write, correct, edit, and "
 "improve this documentation. We are always looking for more help. You can "
@@ -685,13 +684,12 @@ msgstr ""
 "correggono, modificano e migliorano la documentazione. Siamo sempre alla "
 "ricerca di aiuto. Anche tu puoi contribuire segnalando un problema tramite "
 "Github o traducendo la documentazione nella tua lingua. Se fossi interessato "
-"ad aiutare, consulta `How to contribute <https://"
-"contributing.godotengine.org/en/latest/organization/"
-"how_to_contribute.html>`__ e `Writing documentation <https://"
-"contributing.godotengine.org/en/latest/documentation/manual/index.html>`__, "
-"oppure contatta `il team della documentazione <https://godotengine.org/teams/"
-"#documentation>`_ sulla `chat dei contributori di Godot <https://"
-"chat.godotengine.org/>`_."
+"ad aiutare, consulta `Come contribuire <https://contributing.godotengine.org/"
+"en/latest/organization/how_to_contribute.html>`__ e `Scrivere documentazione "
+"<https://contributing.godotengine.org/en/latest/documentation/manual/"
+"index.html>`__, oppure contatta `il team della documentazione <https://"
+"godotengine.org/teams/#documentation>`_ sulla `chat dei contributori di "
+"Godot <https://chat.godotengine.org/>`_."
 
 #: ../../docs/about/introduction.rst:105
 msgid ""
@@ -1034,13 +1032,12 @@ msgid "**Plugins:**"
 msgstr "**Plugins:**"
 
 #: ../../docs/about/list_of_features.rst:117
-#, fuzzy
 msgid ""
 "Editor plugins can be downloaded from the :ref:`Asset Store "
 "<doc_what_is_asset_store>` to extend editor functionality."
 msgstr ""
-"Le estensioni dell'editor si possono scaricare dalla :ref:`Libreria dei "
-"contenuti <doc_what_is_assetlib>` per estendere la funzionalità dell'editor."
+"Le estensioni dell'editor si possono scaricare dal :ref:`negozio degli Asset "
+"<doc_what_is_asset_store>` per estendere la funzionalità dell'editor."
 
 #: ../../docs/about/list_of_features.rst:119
 msgid ""
@@ -1051,14 +1048,12 @@ msgstr ""
 "aggiungere nuove funzionalità o velocizzare il tuo flusso di lavoro."
 
 #: ../../docs/about/list_of_features.rst:121
-#, fuzzy
 msgid ""
 ":ref:`Download projects from the Asset Store <doc_using_asset_store_editor>` "
 "in the Project Manager and import them directly."
 msgstr ""
-":ref:`Scarica progetti dalla libreria dei contenuti "
-"<doc_using_assetlib_editor>` nel Gestore dei progetti e importali "
-"direttamente."
+":ref:`Scarica progetti dal negozio degli Asset <doc_using_asset_store_editor>"
+"` nel Gestore dei progetti e importali direttamente."
 
 #: ../../docs/about/list_of_features.rst:125
 #: ../../docs/about/docs_changelog.rst:123
@@ -1152,10 +1147,11 @@ msgstr ""
 "texture."
 
 #: ../../docs/about/list_of_features.rst:152
-#, fuzzy
 msgid ""
 ":ref:`class_AnimatedSprite2D` as a helper for creating animated sprites."
-msgstr "AnimatedSprite2D come supporto per la creazione di sprite animati."
+msgstr ""
+":ref:`class_AnimatedSprite2D` come supporto per la creazione di sprite "
+"animati."
 
 #: ../../docs/about/list_of_features.rst:153
 msgid "Parallax layers."
@@ -1514,9 +1510,8 @@ msgid "Detail mapping for the albedo and normal maps."
 msgstr "Mappatura dettagliata per le mappe di albedo e di normali."
 
 #: ../../docs/about/list_of_features.rst:249
-#, fuzzy
 msgid "Subsurface scattering and transmittance."
-msgstr "Diffusione e trasmittenza sotto-superficiale."
+msgstr "Diffusione e trasmissione sotto-superficiale."
 
 #: ../../docs/about/list_of_features.rst:250
 msgid ""
@@ -2518,14 +2513,12 @@ msgstr ""
 "dipendenze dei file."
 
 #: ../../docs/about/list_of_features.rst:528
-#, fuzzy
 msgid "Supports .NET 10 and higher."
-msgstr "Supporta .NET 8 e versioni superiori."
+msgstr "Supporta .NET 10 e versioni superiori."
 
 #: ../../docs/about/list_of_features.rst:530
-#, fuzzy
 msgid "Full support for the C# 14.0 syntax and features."
-msgstr "Pieno supporto per la sintassi e le funzionalità di C# 12.0."
+msgstr "Pieno supporto per la sintassi e le funzionalità di C# 14.0."
 
 #: ../../docs/about/list_of_features.rst:532
 msgid ""
@@ -3114,7 +3107,7 @@ msgstr ""
 
 #: ../../docs/about/list_of_features.rst:709
 msgid "Fullscreen mode (borderless and exclusive)."
-msgstr ""
+msgstr "Modalità a schermo intero (senza bordi ed esclusiva)."
 
 #: ../../docs/about/list_of_features.rst:710
 msgid "Borderless windows (fullscreen or non-fullscreen)."
@@ -3250,56 +3243,56 @@ msgid ""
 "Support for desktop headsets using :ref:`OpenXR <doc_setting_up_xr>`. If a "
 "headset works with SteamVR, it should work with Godot."
 msgstr ""
+"Supporto per i visori usando:ref:`OpenXR <doc_setting_up_xr>`. Se dei visori "
+"funzionano con SteamVR dovrebbero funzionare anche con Godot."
 
 #: ../../docs/about/list_of_features.rst:751
 msgid ""
 "Godot also supports Quest over Link, AndroidXR Direct Preview, and Pico "
 "Connect."
 msgstr ""
+"Godot supporta anche Quest tramite Link, AndroidXR Direct Preview e Pico "
+"Connect."
 
 #: ../../docs/about/list_of_features.rst:754
-#, fuzzy
 msgid ""
 "Support for :ref:`Android-based headsets <doc_deploying_to_android>` using "
 "OpenXR. Including support for the following standalone headsets:"
 msgstr ""
 "Supporto per :ref:`visori basati su Android <doc_deploying_to_android>` che "
-"utilizzano OpenXR attraverso un'estensione."
+"utilizzano OpenXR. I seguenti visori sono inclusi:"
 
 #: ../../docs/about/list_of_features.rst:757
-#, fuzzy
 msgid "Meta Quest 1/2/3 and Pro"
-msgstr "Meta Quest Pro"
+msgstr "Meta Quest 1/2/3 e Pro"
 
 #: ../../docs/about/list_of_features.rst:758
 msgid "Pico 4/4 Ultra"
-msgstr ""
+msgstr "Pico 4/4 Ultra"
 
 #: ../../docs/about/list_of_features.rst:759
 msgid "Magic Leap 2"
-msgstr ""
+msgstr "Magic Leap 2"
 
 #: ../../docs/about/list_of_features.rst:760
 msgid "Lynx R1"
-msgstr ""
+msgstr "Lynx R1"
 
 #: ../../docs/about/list_of_features.rst:761
 msgid "HTC Vive Focus Vision"
-msgstr ""
+msgstr "HTC Vive Focus Vision"
 
 #: ../../docs/about/list_of_features.rst:762
-#, fuzzy
 msgid "Android XR headsets"
-msgstr "Editor Android"
+msgstr "Visori Android XR"
 
 #: ../../docs/about/list_of_features.rst:764
 msgid "Support for the Linux-based standalone Steam Frame using OpenXR."
 msgstr ""
 
 #: ../../docs/about/list_of_features.rst:766
-#, fuzzy
 msgid "Limited support for visionOS Apple headsets."
-msgstr "Supporto pronto all'uso i visori Apple visionOS."
+msgstr "Supporto limitato per i visori Apple visionOS."
 
 #: ../../docs/about/list_of_features.rst:768
 msgid ""
@@ -3749,14 +3742,12 @@ msgid "Licensed under the permissive MIT license."
 msgstr "Concesso sotto la licenza permissiva MIT."
 
 #: ../../docs/about/list_of_features.rst:900
-#, fuzzy
 msgid ""
 "Open development process with `contributions welcome <https://"
 "contributing.godotengine.org/en/latest/index.html>`__."
 msgstr ""
 "Processo di sviluppo aperto con `contribuzioni benvenute <https://"
-"contributing.godotengine.org/en/latest/organization/"
-"how_to_contribute.html>`__."
+"contributing.godotengine.org/en/latest/index.html>`__."
 
 #: ../../docs/about/list_of_features.rst:904
 msgid ""
@@ -3835,9 +3826,8 @@ msgstr "**macOS:** CPU x86_64 o ARM (Apple Silicon)"
 
 #: ../../docs/about/system_requirements.rst:32
 #: ../../docs/about/system_requirements.rst:218
-#, fuzzy
 msgid "*Example: Intel 7th Gen (Kaby Lake) CPU, Apple M1*"
-msgstr "*Esempio: Intel Core 2 Duo SU9400, Apple M1*"
+msgstr "*Esempio: CPU Intel di settima generazione (Kaby Lake), Apple M1*"
 
 #: ../../docs/about/system_requirements.rst:34
 #: ../../docs/about/system_requirements.rst:220
@@ -3932,7 +3922,6 @@ msgstr "**Archiviazione**"
 
 #: ../../docs/about/system_requirements.rst:54
 #: ../../docs/about/system_requirements.rst:101
-#, fuzzy
 msgid ""
 "200 MB (used for the executable, project files, and cache). Exporting "
 "projects requires downloading export templates separately (up to 1.5 GB "
@@ -3940,7 +3929,8 @@ msgid ""
 msgstr ""
 "200 MB (utilizzati per l'eseguibile, i file di progetto e la cache). "
 "L'esportazione dei progetti richiede di scaricare separatamente i modelli di "
-"esportazione (1,3 GB dopo l'installazione)."
+"esportazione (fino a 1,5 GB dopo l'installazione, in base alla piattaforma "
+"scelta)."
 
 #: ../../docs/about/system_requirements.rst:58
 #: ../../docs/about/system_requirements.rst:105
@@ -3954,14 +3944,14 @@ msgid "**Operating system**"
 msgstr "**Sistema operativo**"
 
 #: ../../docs/about/system_requirements.rst:58
-#, fuzzy
 msgid ""
 "**Native editor:** Windows 10, macOS 11 (Intel Macs, Compatibility), macOS "
 "12 (Intel Macs, Forward+/Mobile), macOS 13 (Apple Silicon Macs), Linux "
 "distribution released after 2018"
 msgstr ""
-"**Editor nativo:** Windows 10, macOS 10.13 (Compatibilità) or macOS 10.15 "
-"(Forward+/Mobile), distribuzione Linux rilasciata dopo il 2018"
+"**Editor nativo:** Windows 10, macOS 11 (Intel Macs, Compatibilità), macOS "
+"12 (Intel Macs, Forward+/Mobile), macOS 13 (Apple Silicon Macs), "
+"distribuzioni Linux rilasciate dopo il 2018"
 
 #: ../../docs/about/system_requirements.rst:61
 #: ../../docs/about/system_requirements.rst:106

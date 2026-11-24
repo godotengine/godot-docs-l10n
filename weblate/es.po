@@ -327,7 +327,7 @@ msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-12 18:18+0100\n"
-"PO-Revision-Date: 2026-11-12 17:09+0000\n"
+"PO-Revision-Date: 2026-11-24 22:34+0000\n"
 "Last-Translator: Samuel Ordás Antoñanzas "
 "<samuelordant@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/godot-engine/"
@@ -337,7 +337,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -1463,7 +1463,7 @@ msgid ""
 "for sharper results when scaling up the texture by re-rasterizing the SVG "
 "source image to a new resolution at run-time."
 msgstr ""
-":ref:`Oversampling <doc_multiple_resolutions_font_and_image_oversampling>` "
+":ref:`Sobremuestreo <doc_multiple_resolutions_font_and_image_oversampling>` "
 "para imágenes SVG usando el tipo de importación :ref:`class_DPITexture`. "
 "Esto permite obtener resultados más nítidos al escalar la textura re-"
 "rasterizando la imagen SVG de origen a una nueva resolución en tiempo de "
@@ -1474,9 +1474,9 @@ msgid ""
 "Oversampling can optionally take individual :ref:`class_CanvasItem` scales "
 "into account for crisper rendering when scaling nodes."
 msgstr ""
-"El sobremuestreo (oversampling) puede tener en cuenta opcionalmente las "
-"escalas individuales de los :ref:`class_CanvasItem` para lograr una "
-"representación más nítida al escalar nodos."
+"El sobremuestreo puede tener en cuenta opcionalmente las escalas "
+"individuales de los :ref:`class_CanvasItem` para lograr una representación "
+"más nítida al escalar nodos."
 
 #: ../../docs/about/list_of_features.rst:190
 msgid ""
@@ -1903,7 +1903,7 @@ msgid ""
 "Optional supersampling at bake-time to improve quality and reduce light "
 "leaking at the cost of increased bake times and memory usage during baking."
 msgstr ""
-"Permite utilizar supersampling de forma opcional durante el proceso de "
+"Permite utilizar supermuestreo de forma opcional durante el proceso de "
 "horneado (baking) para mejorar la calidad y reducir las fugas de luz (light "
 "leaking), a costa de aumentar el tiempo de horneado y el uso de memoria "
 "durante dicho proceso."
@@ -2227,7 +2227,7 @@ msgid ""
 "GPU-based particles with support for subemitters (2D + 3D), trails (2D + "
 "3D), attractors (3D only) and collision (2D + 3D)."
 msgstr ""
-"Partículas con soporte para sub-emisores (2D + 3D), rastros (2D + 3D), "
+"Partículas con soporte para subemisores (2D + 3D), rastros (2D + 3D), "
 "atractores (sólo 3D) y colisiones (2D + 3D)."
 
 #: ../../docs/about/list_of_features.rst:390
@@ -2347,7 +2347,7 @@ msgstr "Las opciones de filtrado están definidas por uso, no por textura."
 
 #: ../../docs/about/list_of_features.rst:420
 msgid "**Texture VRAM compression:**"
-msgstr "**Compresión de textura en VRAM:**"
+msgstr "**Compresión de textura para VRAM:**"
 
 #: ../../docs/about/list_of_features.rst:422
 msgid "BPTC (for high-quality compression targeting desktop platforms)."
@@ -2395,8 +2395,8 @@ msgid ""
 "Multi-sample antialiasing (MSAA), for both :ref:`doc_2d_antialiasing` "
 "and :ref:`doc_3d_antialiasing`."
 msgstr ""
-"Suavizado de muestras múltiples (MSAA), para ambos "
-"véase :ref:`doc_2d_antialiasing` y :ref:`doc_3d_antialiasing`."
+"Suavizado multimuestra (MSAA), para ambos véase :ref:`doc_2d_antialiasing` y "
+":ref:`doc_3d_antialiasing`."
 
 #: ../../docs/about/list_of_features.rst:434
 msgid "Fast approximate antialiasing (FXAA)."
@@ -13228,12 +13228,12 @@ msgid ""
 "sprite:"
 msgstr ""
 "Finalmente, añade un :ref:`CollisionShape2D <class_CollisionShape2D>` como "
-"hijo de ``Player``. Esto determinará el \"hitbox\" del jugador, o los "
+"hijo de ``Player``. Esto determinará la «zona de impacto» del jugador, o los "
 "límites de su área de colisión. Para este personaje, un nodo "
 "``CapsuleShape2D`` sería el más indicado ya que se ajusta mejor a la imagen, "
-"así que junto a \"Shape\" en el Inspector, haz clic en \"<vacío>\" -> "
-"\"Nuevo CapsuleShape2D\". Usando los dos manejadores de tamaño redimensiona "
-"la forma de colisión para cubrir el sprite:"
+"así que junto a «Forma» en el Inspector, haz clic en «<vacío>» -> «Nuevo "
+"CapsuleShape2D». Usando los dos manejadores de tamaño redimensiona la forma "
+"de colisión para cubrir el sprite:"
 
 #: ../../docs/getting_started/first_2d_game/02.player_scene.rst:114
 msgid "When you're finished, your ``Player`` scene should look like this:"
@@ -13815,7 +13815,7 @@ msgstr ""
 
 #: ../../docs/getting_started/first_2d_game/04.creating_the_enemy.rst:14
 msgid "Node setup"
-msgstr "Configuración del Nodo"
+msgstr "Configuración del nodos"
 
 #: ../../docs/getting_started/first_2d_game/04.creating_the_enemy.rst:16
 msgid "Click Scene -> New Scene from the top menu and add the following nodes:"
@@ -14181,7 +14181,7 @@ msgstr "Tu escena debería verse así:"
 
 #: ../../docs/getting_started/first_2d_game/05.the_main_game_scene.rst:73
 msgid "Main script"
-msgstr "Script Principal"
+msgstr "Script principal"
 
 #: ../../docs/getting_started/first_2d_game/05.the_main_game_scene.rst:75
 msgid ""
@@ -17477,8 +17477,8 @@ msgid ""
 "Set its *Collision -> Layer* to \"enemies\" and unset its *Collision -> "
 "Mask*, leaving the mask empty."
 msgstr ""
-"Establece su propiedad *Colisión -> Capa* en \"enemies\" y desactiva su "
-"propiedad *Colisión -> Máscara*, dejando la máscara vacía."
+"Establece su propiedad *Colisión -> Capa* en \"enemies\" y quita el valor "
+"establecido de su propiedad *Colisión -> Máscara*, dejando la máscara vacía."
 
 #: ../../docs/getting_started/first_3d_game/06.jump_and_squash.rst:92
 msgid ""
@@ -17823,12 +17823,12 @@ msgstr ""
 "a cuando los aplastamos. Queremos que el jugador muera cuando se mueve sobre "
 "el suelo, pero no si está en el aire. Podríamos usar matemáticas de vectores "
 "para distinguir los dos tipos de colisiones. Sin embargo, en su lugar, "
-"utilizaremos un nodo :ref:`Area3D <class_Area3D>` que funciona bien para las "
-"cajas de detección de colisión."
+"utilizaremos un nodo :ref:`Area3D <class_Area3D>` que funciona bien para "
+"crear zonas de impacto."
 
 #: ../../docs/getting_started/first_3d_game/07.killing_player.rst:16
 msgid "Hitbox with the Area node"
-msgstr "Colisión con el nodo Área"
+msgstr "Zonas de impacto con el nodo Area"
 
 #: ../../docs/getting_started/first_3d_game/07.killing_player.rst:18
 msgid ""
@@ -20827,7 +20827,7 @@ msgstr ""
 "**Ventajas:** Simplificando la API propia para objetos de poco alcance, "
 "ayuda a mejorar la accesibilidad y el tiempo de iteración. En lugar de "
 "trabajar con la biblioteca de Node completa, se crea un conjunto reducido de "
-"Objects desde donde un nodo puede generar y administrar los sub-nodos "
+"Objects desde donde un nodo puede generar y administrar los subnodos "
 "apropiados."
 
 #: ../../docs/tutorials/best_practices/node_alternatives.rst:32
@@ -20904,7 +20904,7 @@ msgstr ""
 "Resources sobre Nodes, mantienen la ventaja de su compatibilidad con el "
 "Inspector. Mientras son casi tan livianos como Object/RefCounted, pueden "
 "mostrar y exportar propiedades en el Inspector. Esto les permite cumplir el "
-"propósito de usabilidad de sub-nodos así como mejorar el desempeño si se "
+"propósito de usabilidad de subnodos así como mejorar el desempeño si se "
 "planea tener muchos Resource/Node en las escenas."
 
 #: ../../docs/tutorials/best_practices/godot_interfaces.rst:4
@@ -24060,18 +24060,17 @@ msgid "Managing projects with tags"
 msgstr "Administrar el proyecto con etiquetas"
 
 #: ../../docs/tutorials/editor/project_manager.rst:123
-#, fuzzy
 msgid ""
 "For users with a lot of projects on one PC it can be a lot to keep track of. "
 "To aid in this Godot allows you to create project tags. To add a tag to a "
 "project click on the project in the project manager, then click on the "
 "**Manage Tags** button."
 msgstr ""
-"Para los usuarios con muchos proyectos en un PC, puede ser difícil mantener "
-"un seguimiento. Para ayudar en esto, Godot te permite crear etiquetas de "
-"proyecto. Para agregar una etiqueta a un proyecto, haz clic en el proyecto "
-"en el administrador de proyectos, luego haz clic en el botón **Administrar "
-"etiquetas**"
+"Para quienes tienen muchos proyectos en un PC, puede resultar difícil "
+"mantener un seguimiento. Para ayudar en esto, Godot permite crear etiquetas "
+"para los proyectos. Para añadir una etiqueta a un proyecto, haz clic en él "
+"en el administrador de proyectos y luego haz clic en el botón **Administrar "
+"etiquetas**."
 
 #: ../../docs/tutorials/editor/project_manager.rst:129
 msgid ""
@@ -24134,9 +24133,8 @@ msgstr ""
 "desaparecer."
 
 #: ../../docs/tutorials/editor/project_manager.rst:150
-#, fuzzy
 msgid "Recovery Mode"
-msgstr "Modo de Movimiento"
+msgstr "Modo de recuperación"
 
 #: ../../docs/tutorials/editor/project_manager.rst:152
 msgid ""
@@ -24418,7 +24416,6 @@ msgstr ""
 "arrastrar para cambiar los valores."
 
 #: ../../docs/tutorials/editor/inspector_dock.rst:76
-#, fuzzy
 msgid ""
 "If a node's property is a sub-resource, you can click on the down arrow to "
 "pick a resource type, or load one using the **Quick Load** or **Load** "
@@ -24426,7 +24423,7 @@ msgid ""
 "FileSystem. Once you start dragging, the compatible property will be "
 "highlighted. Simply drop it on the appropriate property's value."
 msgstr ""
-"Si la propiedad de un nodo es un sub-recurso, puedes hacer clic en la flecha "
+"Si la propiedad de un nodo es un subrecurso, puedes hacer clic en la flecha "
 "hacia abajo para seleccionar un tipo de recurso o cargar uno usando las "
 "opciones **Carga rápida** o **Cargar**. También puedes arrastrar un recurso "
 "compatible desde el sistema de archivos. Al empezar a arrastrar, la "
@@ -25685,7 +25682,7 @@ msgid ""
 "and jumps to the respective line."
 msgstr ""
 "**Buscar en archivos...**: Abre una ventana para buscar texto dentro de los "
-"archivos de la carpeta del proyecto. Al seleccionar \"Buscar...\", se inicia "
+"archivos de la carpeta del proyecto. Al seleccionar «Buscar...», se inicia "
 "la búsqueda en la carpeta seleccionada e incluye las extensiones de archivo "
 "seleccionadas en los filtros. Los resultados se muestran en el panel "
 "inferior, con el número de coincidencias y el número total de archivos "
@@ -26409,8 +26406,8 @@ msgid ""
 "To configure this functionality, click the Game main screen at the top of "
 "the editor:"
 msgstr ""
-"Para configurar esta funcionalidad, haz clic en la pantalla principal del "
-"juego en la parte superior del editor:"
+"Para configurar esta funcionalidad, haz clic en la pestaña Juego, en la "
+"parte superior del editor:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:31
 #: ../../docs/tutorials/editor/game_embedding.rst:35
@@ -26573,9 +26570,8 @@ msgstr ""
 "se ejecuta a máxima velocidad."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:104
-#, fuzzy
 msgid "Game speed"
-msgstr "Centro de Juegos"
+msgstr "Velocidad del juego"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:106
 msgid ""
@@ -27192,7 +27188,7 @@ msgstr ""
 "enable_long_press_as_right_click <https://docs.godotengine.org/en/stable/"
 "classes/class_editorsettings.html#class-editorsettings-property-interface-"
 "touchscreen-enable-long-press-as-right-click>`__ para habilitar el clic "
-"derecho mediante una pulsación prolongada."
+"derecho mediante una pulsación larga."
 
 #: ../../docs/tutorials/editor/using_the_xr_editor.rst:52
 msgid ""
@@ -28492,7 +28488,7 @@ msgstr "``--single-window``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:150
 msgid "|release| Use a single window (no separate subwindows)."
-msgstr "|release| Utiliza una ventana única (no sub-ventanas separadas)."
+msgstr "|release| Utiliza una ventana única (no subventanas separadas)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:152
 msgid "``--xr-mode <mode>``"
@@ -28675,7 +28671,7 @@ msgid ""
 "disabled and run on the main thread."
 msgstr ""
 "|release| El árbol de escena se ejecuta en modo de un solo hilo. Los grupos "
-"de sub-hilos son desactivados y corren en el hilo principal."
+"de subhilos son desactivados y corren en el hilo principal."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:194
 msgid "``--debug-collisions``"
@@ -30022,16 +30018,15 @@ msgid ""
 "Features that are used in GDScripts that are procedurally created then run "
 "at runtime."
 msgstr ""
-"Características que se utilizan en GDScripts que se crean mediante "
-"procedimiento y luego se ejecutan en tiempo de ejecución."
+"Características utilizadas en GDScripts que se crean mediante procedimiento "
+"y luego se ejecutan en tiempo de ejecución."
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:95
-#, fuzzy
 msgid ""
 "Features that are used in :ref:`expressions <doc_evaluating_expressions>`."
 msgstr ""
-"Características que se utilizan en :ref:`expressions "
-"<doc_evaluating_expressions>`."
+"Características utilizadas en :ref:`expressions <doc_evaluating_expressions>"
+"`."
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:96
 msgid ""
@@ -30041,26 +30036,25 @@ msgid ""
 "godot/pull/104129>`__ for details."
 msgstr ""
 "Características utilizadas en :ref:`GDExtensions <doc_gdextension>`, a menos "
-"que la vinculación del lenguaje permita definir clases utilizadas y la "
-"extensión utilice la funcionalidad. Consulte `GH-104129 <https://github.com/"
+"que el enlace del lenguaje permita definir las clases utilizadas y la "
+"extensión utilice la funcionalidad. Consulta `GH-104129 <https://github.com/"
 "godotengine/godot/pull/104129>`__ para obtener más información."
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:99
-#, fuzzy
 msgid ""
 "Features that are used in :ref:`external PCKs loaded at runtime "
 "<doc_exporting_pcks>`."
 msgstr ""
-"Características que se utilizan en los PCK externos cargados en tiempo de "
-"ejecución <doc_exporting_pcks>."
+"Características utilizadas en :ref:`archivos PCK externos cargados en tiempo "
+"de ejecución <doc_exporting_pcks>`."
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:100
 msgid "Features that are used in built-in scripts."
-msgstr ""
+msgstr "Características utilizadas en scripts integrados."
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:101
 msgid "Features that are used in C# scripts."
-msgstr ""
+msgstr "Características utilizadas en scripts de C#."
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:102
 #, fuzzy
@@ -37145,9 +37139,9 @@ msgstr "**CanvasItem**"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:101
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:108
-#, fuzzy
 msgid "Method ``draw_char`` adds a new ``oversampling`` optional parameter"
-msgstr "Método ``clear`` añade nuevo parámetro opcional ``free_submenus``"
+msgstr ""
+"El método ``draw_char`` añade un nuevo parámetro opcional ``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:101
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:102
@@ -37182,44 +37176,43 @@ msgstr "`GH-104872`_"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:102
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:109
-#, fuzzy
 msgid ""
 "Method ``draw_char_outline`` adds a new ``oversampling`` optional parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``limit``"
+"El método ``draw_char_outline`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:103
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:110
-#, fuzzy
 msgid ""
 "Method ``draw_multiline_string`` adds a new ``oversampling`` optional "
 "parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``backward``"
+"El método ``draw_multiline_string`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:104
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:111
-#, fuzzy
 msgid ""
 "Method ``draw_multiline_string_outline`` adds a new ``oversampling`` "
 "optional parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``backward``"
+"El método ``draw_multiline_string_outline`` añade un nuevo parámetro "
+"opcional ``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:105
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:112
-#, fuzzy
 msgid "Method ``draw_string`` adds a new ``oversampling`` optional parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``backward``"
+"El método ``draw_string`` añade un nuevo parámetro opcional ``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:106
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:113
-#, fuzzy
 msgid ""
 "Method ``draw_string_outline`` adds a new ``oversampling`` optional parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``backward``"
+"El método ``draw_string_outline`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:115
 #, fuzzy
@@ -37280,74 +37273,73 @@ msgstr "**TextLine**"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:122
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:125
-#, fuzzy
 msgid "Method ``draw`` adds a new ``oversampling`` optional parameter"
-msgstr "El método ``push_list`` añade un nuevo parámetro opcional ``bullet``"
+msgstr "El método ``draw`` añade un nuevo parámetro opcional ``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:123
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:130
-#, fuzzy
 msgid "Method ``draw_outline`` adds a new ``oversampling`` optional parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``backward``"
+"El método ``draw_outline`` añade un nuevo parámetro opcional ``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:124
 msgid "**TextParagraph**"
 msgstr "**TextParagraph**"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:126
-#, fuzzy
 msgid "Method ``draw_dropcap`` adds a new ``oversampling`` optional parameter"
-msgstr "El método ``push_list`` añade un nuevo parámetro opcional ``bullet``"
+msgstr ""
+"El método ``draw_dropcap`` añade un nuevo parámetro opcional ``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:127
-#, fuzzy
 msgid ""
 "Method ``draw_dropcap_outline`` adds a new ``oversampling`` optional "
 "parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``limit``"
+"El método ``draw_dropcap_outline`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:128
-#, fuzzy
 msgid "Method ``draw_line`` adds a new ``oversampling`` optional parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``backward``"
+"El método ``draw_line`` añade un nuevo parámetro opcional ``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:129
-#, fuzzy
 msgid ""
 "Method ``draw_line_outline`` adds a new ``oversampling`` optional parameter"
 msgstr ""
-"El método ``track_find_key`` añade un nuevo parámetro opcional ``backward``"
+"El método ``draw_line_outline`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:132
-#, fuzzy
 msgid ""
 "Method ``font_draw_glyph`` adds a new ``oversampling`` optional parameter"
 msgstr ""
-"El método ``edit_selected`` añade un nuevo parámetro opcional ``force_edit``"
+"El método ``font_draw_glyph`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:133
-#, fuzzy
 msgid ""
 "Method ``font_draw_glyph_outline`` adds a new ``oversampling`` optional "
 "parameter"
 msgstr ""
-"El método ``edit_selected`` añade un nuevo parámetro opcional ``force_edit``"
+"El método ``font_draw_glyph_outline`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:134
-#, fuzzy
 msgid ""
 "Method ``shaped_text_draw`` adds a new ``oversampling`` optional parameter"
-msgstr "El método ``push_list`` añade un nuevo parámetro opcional ``bullet``"
+msgstr ""
+"El método ``shaped_text_draw`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:135
-#, fuzzy
 msgid ""
 "Method ``shaped_text_draw_outline`` adds a new ``oversampling`` optional "
 "parameter"
-msgstr "El método ``push_list`` añade un nuevo parámetro opcional ``bullet``"
+msgstr ""
+"El método ``shaped_text_draw_outline`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:136
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:90
@@ -37361,32 +37353,34 @@ msgstr ""
 "Método ``add_shortcut`` agrega un nuevo parámetro opcional ``allow_echo``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:139
-#, fuzzy
 msgid ""
 "Method ``_font_draw_glyph`` adds a new ``oversampling`` optional parameter"
 msgstr ""
-"El método ``edit_selected`` añade un nuevo parámetro opcional ``force_edit``"
+"El método ``_font_draw_glyph`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:140
-#, fuzzy
 msgid ""
 "Method ``_font_draw_glyph_outline`` adds a new ``oversampling`` optional "
 "parameter"
 msgstr ""
-"El método ``edit_selected`` añade un nuevo parámetro opcional ``force_edit``"
+"El método ``_font_draw_glyph_outline`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:141
-#, fuzzy
 msgid ""
 "Method ``_shaped_text_draw`` adds a new ``oversampling`` optional parameter"
-msgstr "El método ``push_list`` añade un nuevo parámetro opcional ``bullet``"
+msgstr ""
+"El método ``_shaped_text_draw`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:142
-#, fuzzy
 msgid ""
 "Method ``_shaped_text_draw_outline`` adds a new ``oversampling`` optional "
 "parameter"
-msgstr "El método ``push_list`` añade un nuevo parámetro opcional ``bullet``"
+msgstr ""
+"El método ``_shaped_text_draw_outline`` añade un nuevo parámetro opcional "
+"``oversampling``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:151
 msgid "**OpenXRAPIExtension**"
@@ -42701,6 +42695,11 @@ msgid ""
 "particle simulation is as smooth as possible. For particles with collision "
 "enabled, this can also improve collision reliability."
 msgstr ""
+"Establece esto en ``0`` para que las partículas se simulen en cada fotograma "
+"renderizado. Esto puede aumentar los requisitos de GPU en configuraciones "
+"complejas de partículas, pero garantiza que la simulación sea lo más fluida "
+"posible. Para partículas con colisión habilitada, también puede mejorar la "
+"fiabilidad de las colisiones."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:216
 #, fuzzy
@@ -43538,7 +43537,7 @@ msgstr ""
 #: ../../docs/tutorials/2d/2d_antialiasing.rst:56
 #: ../../docs/tutorials/3d/3d_antialiasing.rst:50
 msgid "Multisample antialiasing (MSAA)"
-msgstr "Antialiasing de muestras múltiples (MSAA)"
+msgstr "Antialiasing multimuestra (MSAA)"
 
 #: ../../docs/tutorials/2d/2d_antialiasing.rst:58
 #: ../../docs/tutorials/3d/standard_material_3d.rst:135
@@ -48151,9 +48150,8 @@ msgstr ""
 "selección."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:131
-#, fuzzy
 msgid "View menu of viewport"
-msgstr "Menú Ver"
+msgstr "Menú Ver del viewport"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:133
 #, fuzzy
@@ -51451,7 +51449,6 @@ msgstr ""
 "proyecte sombras y también puede mejorar el rendimiento."
 
 #: ../../docs/tutorials/3d/3d_rendering_limitations.rst:134
-#, fuzzy
 msgid ""
 "If your texture mostly has fully opaque and fully transparent areas, you can "
 "use alpha testing instead of alpha blending. This transparency mode is "
@@ -51463,13 +51460,17 @@ msgid ""
 "supersampling will be able to antialias the texture's edges regardless of "
 "whether alpha antialiasing is enabled on the material."
 msgstr ""
-"Si tu textura tiene principalmente áreas completamente opacas y "
-"completamente transparentes, puedes usar la prueba de alfa en lugar de la "
-"mezcla de alfa. Este modo de transparencia es más rápido de renderizar y no "
-"sufre problemas de transparencia. Habilita **Parameters > Use Alpha "
-"Scissor** en SpatialMaterial y ajusta el valor de **Alpha Scissor "
-"Threshold** según sea necesario. Ten en cuenta que el MSAA no suavizará los "
-"bordes de la textura, pero el FXAA sí lo hará."
+"Si tu textura contiene principalmente áreas totalmente opacas y totalmente "
+"transparentes, puedes utilizar la prueba alpha en lugar de la mezcla alpha. "
+"Este modo de transparencia es más rápido de renderizar y no presenta "
+"problemas relacionados con la transparencia. En StandardMaterial3D, "
+"establece **Transparencia > Transparencia** en **Alpha Scissor** y ajusta "
+"**Transparencia > Umbral de recorte alpha** según sea necesario. Ten en "
+"cuenta que MSAA no suavizará los bordes de la textura mediante antialiasing "
+"a menos que se habilite el antialiasing alpha en las propiedades del "
+"material. Sin embargo, FXAA, TAA y el supermuestreo podrán suavizar los "
+"bordes de la textura independientemente de si el antialiasing alpha está "
+"habilitado en el material."
 
 #: ../../docs/tutorials/3d/3d_rendering_limitations.rst:144
 #, fuzzy
@@ -53113,8 +53114,8 @@ msgid ""
 "The **Particles Anim** section is only visible when the billboard mode is "
 "**Particle Billboard**."
 msgstr ""
-"La sección **Animación de Partículas** solamente es visible cuando el modo "
-"del billboard es **Billboard de Particulas**."
+"La sección **Animación de partículas** solamente es visible cuando el modo "
+"del billboard es **Particle Billboard**."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:720
 msgid "Billboard Keep Scale"
@@ -53122,7 +53123,7 @@ msgstr "Mantiene la Escala del Billboard"
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:722
 msgid "Enables scaling a mesh in billboard mode."
-msgstr "Permite escalar una malla en modo cartelera."
+msgstr "Permite escalar una malla en modo Billboard."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:727
 msgid "Grow"
@@ -54166,16 +54167,13 @@ msgstr ""
 "de sombras (shadow biasing)."
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:266
-#, fuzzy
 msgid "Directional contact shadows"
-msgstr "Mapeo de sombras direccional"
+msgstr "Sombras de contacto direccionales"
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:270
-#, fuzzy
 msgid "Contact shadows are only available in the Forward+ renderer."
 msgstr ""
-"*Esta función solo está disponible cuando se usa el renderizador Forward+, "
-"no Mobile ni Compatibility.*"
+"Las sombras de contacto solo están disponibles en el renderizador Forward+."
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:272
 msgid ""
@@ -54222,10 +54220,11 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:302
-#, fuzzy
 msgid ""
 "DirectionalLight3D offers several properties to control contact shadows:"
-msgstr "DirectionalLight2D tiene las siguientes propiedades:"
+msgstr ""
+"DirectionalLight3D ofrece varias propiedades para controlar las sombras de "
+"contacto:"
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:304
 msgid ""
@@ -54276,6 +54275,12 @@ msgid ""
 "in gaps in thin geometry but may also cause shadows to bleed through "
 "surfaces if set too high."
 msgstr ""
+"Por último, también puedes ajustar la configuración del proyecto "
+"**Renderizado > Luces y sombras > Sombra de contacto > Grosor de "
+"superficie**. Los valores más altos amplían el intervalo de profundidad en "
+"el que se considera que un oclusor bloquea la luz, lo que puede rellenar "
+"huecos en geometrías delgadas, pero también puede hacer que las sombras se "
+"filtren a través de las superficies si el valor es demasiado alto."
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:338
 msgid ""
@@ -56890,7 +56895,7 @@ msgstr "turbulencia"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:82
 msgid "sub-emitters"
-msgstr "sub-emisores"
+msgstr "subemisores"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:83
 msgid "trails"
@@ -58138,8 +58143,8 @@ msgid ""
 "Set the material's ``Billboard`` property to ``Particle Billboard``. Doing "
 "so makes the ``Particles Anim`` group available in the material."
 msgstr ""
-"Establece la propiedad de los materiales ``Billboard`` para ``Particle "
-"Billboard``. Hacerlo habilita el grupo ``Particles Anim`` en el material."
+"Establece la propiedad ``Billboard`` del material en ``Particle Billboard``. "
+"Hacerlo habilita el grupo ``Animación de partículas`` en el material."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:343
 msgid ""
@@ -58356,9 +58361,9 @@ msgid ""
 "emitter starts off with the parent particle's velocity at the time the sub-"
 "emitter is created."
 msgstr ""
-"Cuando la propiedad ``Keep Velocity`` está habilitada, el sub-emisor recién "
+"Cuando la propiedad ``Keep Velocity`` está habilitada, el subemisor recién "
 "generado comienza con la velocidad de la partícula padre en el momento en "
-"que se crea el sub-emisor."
+"que se crea el subemisor."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:448
 msgid ""
@@ -58366,8 +58371,8 @@ msgid ""
 "manual for a detailed explanation of how to add a sub-emitter to a particle "
 "system."
 msgstr ""
-"Consulta la sección :ref:`Sub-emisores <doc_3d_particles_subemitters>` de "
-"este manual para una explicación detallada sobre cómo añadir un sub-emisor a "
+"Consulta la sección :ref:`Subemisores <doc_3d_particles_subemitters>` de "
+"este manual para una explicación detallada sobre cómo añadir un subemisor a "
 "un sistema de partículas."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:4
@@ -58375,9 +58380,8 @@ msgid "Particle sub-emitters"
 msgstr "Subemisores de partículas"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:6
-#, fuzzy
 msgid "Chained sub-emitters"
-msgstr "Sub-emisores encadenados"
+msgstr "Subemisores encadenados"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:9
 msgid ""
@@ -58392,17 +58396,16 @@ msgstr ""
 "partículas. En ocasiones, un sistema de partículas necesita generarse como "
 "respuesta a algo que ocurre en otro sistema de partículas. Los fuegos "
 "artificiales son un buen ejemplo de esto: suelen consistir en varias etapas "
-"de explosiones que suceden en secuencia. Los sub-emisores son una buena "
+"de explosiones que suceden en secuencia. Los subemisores son una buena "
 "manera de lograr este tipo de efecto."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:15
 msgid "Assign sub-emitter"
-msgstr "Asignar un sub-emisor"
+msgstr "Asignar un subemisor"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:19
-#, fuzzy
 msgid "Click to assign a sub-emitter..."
-msgstr "Clicka para asignar un sub-emisor..."
+msgstr "Haz clic para asignar un subemisor..."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:21
 #, fuzzy
@@ -58419,8 +58422,8 @@ msgid ""
 "particle system. You can add sub-emitters to sub-emitters, chaining particle "
 "effects as deep as you like."
 msgstr ""
-"Un sub-emisor es un sistema de partículas que se genera como hijo de otro "
-"sistema de partículas. Puedes añadir sub-emisores a otros sub-emisores, "
+"Un subemisor es un sistema de partículas que se genera como hijo de otro "
+"sistema de partículas. Puedes añadir subemisores a otros subemisores, "
 "encadenando efectos de partículas tan profundamente como desees."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:30
@@ -58431,12 +58434,12 @@ msgid ""
 "assign the sub-emitter. You will see a list of available particle systems in "
 "the scene. Select one and click the confirmation button."
 msgstr ""
-"Para crear un sub-emisor, necesitas al menos dos sistemas de partículas en "
-"la misma escena. Uno de ellos será el padre y el otro se configurará como "
-"hijo. Busca la propiedad ``Sub Emitter`` en el sistema padre y haz clic en "
-"la casilla junto a ella para asignar el sub-emisor. Verás una lista de "
-"sistemas de partículas disponibles en la escena. Selecciona uno y haz clic "
-"en el botón de confirmación."
+"Para crear un subemisor, necesitas al menos dos sistemas de partículas en la "
+"misma escena. Uno de ellos será el padre y el otro se configurará como hijo. "
+"Busca la propiedad ``Sub Emitter`` en el sistema padre y haz clic en la "
+"casilla junto a ella para asignar el subemisor. Verás una lista de sistemas "
+"de partículas disponibles en la escena. Selecciona uno y haz clic en el "
+"botón de confirmación."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:35
 msgid ""
@@ -58447,11 +58450,11 @@ msgid ""
 "instantiated scene."
 msgstr ""
 "Los sistemas de partículas provenientes de escenas instanciadas también "
-"pueden configurarse como sub-emisores, siempre que la opción ``Editable "
+"pueden configurarse como subemisores, siempre que la opción ``Editable "
 "Children`` esté habilitada en la escena instanciada. Esto también funciona "
-"en sentido contrario: puedes asignar un sub-emisor a un sistema de "
-"partículas dentro de una escena instanciada, incluso si proviene de una "
-"escena instanciada diferente."
+"en sentido contrario: puedes asignar un subemisor a un sistema de partículas "
+"dentro de una escena instanciada, incluso si proviene de una escena "
+"instanciada diferente."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:42
 msgid ""
@@ -58461,12 +58464,12 @@ msgid ""
 "a sub-emitter. You also won't be able to re-enable the property as long as "
 "the particle system is used as a sub-emitter."
 msgstr ""
-"Cuando configuras un sistema de partículas como sub-emitter de otro, el "
+"Cuando configuras un sistema de partículas como subemisor de otro, el "
 "sistema deja de emitir, incluso si la propiedad ``Emitting`` estaba marcada. "
 "No te preocupes, no se ha roto. Esto le sucede a cualquier sistema de "
-"partículas tan pronto como se convierte en un sub-emitter. Tampoco podrás "
+"partículas tan pronto como se convierte en un subemisor. Tampoco podrás "
 "volver a habilitar la propiedad mientras el sistema de partículas se use "
-"como sub-emitter."
+"como subemisor."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:49
 msgid ""
@@ -58477,8 +58480,8 @@ msgid ""
 msgstr ""
 "Aunque el sistema de partículas padre puede seleccionarse de la lista de "
 "sistemas de partículas disponibles, un sistema de partículas que es su "
-"propio sub-emitter no funciona en Godot. Simplemente no aparecerá. Lo mismo "
-"ocurre con cualquier otro tipo de configuración de sub-emitter recursiva o "
+"propio subemisor no funciona en Godot. Simplemente no aparecerá. Lo mismo "
+"ocurre con cualquier otro tipo de configuración de subemisor recursiva o "
 "autorreferencial."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:55
@@ -58493,12 +58496,11 @@ msgid ""
 "<doc_process_material_properties_subemitter>` to something other than "
 "``Disabled``."
 msgstr ""
-"Cuando asignas un sub-emitter, no lo ves aparecer de inmediato. La emisión "
+"Cuando asignas un subemisor, no lo ves aparecer de inmediato. La emisión "
 "está desactivada por defecto y debe habilitarse primero. Establece la "
-"propiedad ``Mode`` en el grupo ``Sub Emitter`` "
-"del :ref:`ParticleProcessMaterial "
-"<doc_process_material_properties_subemitter>` a cualquier valor que no sea "
-"``Disabled``."
+"propiedad ``Mode`` en el grupo ``Sub Emitter`` del "
+":ref:`ParticleProcessMaterial <doc_process_material_properties_subemitter>` "
+"a cualquier valor que no sea ``Disabled``."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:61
 msgid ""
@@ -58508,7 +58510,7 @@ msgid ""
 "amount directly with the ``Amount At End`` and the ``Amount At Collision`` "
 "properties."
 msgstr ""
-"El modo del emisor también determina cuántas partículas de sub-emitter se "
+"El modo del emisor también determina cuántas partículas de subemisor se "
 "generan. ``Constant`` genera una sola partícula a una frecuencia establecida "
 "por la propiedad ``Frequency``. Para ``At End`` y ``At Collision`` puedes "
 "establecer la cantidad directamente con las propiedades ``Amount At End`` y "
@@ -58522,10 +58524,10 @@ msgid ""
 "spawned from the sub-emitter, you might have to increase the amount in the "
 "particle system."
 msgstr ""
-"Algo a tener en cuenta es que el número total de partículas activas del sub-"
-"emitter siempre está limitado por la propiedad ``Amount`` del sistema de "
-"partículas sub-emitter. Si notas que no se generan suficientes partículas "
-"desde el sub-emitter, quizás necesites aumentar la cantidad en el sistema de "
+"Algo a tener en cuenta es que el número total de partículas activas del "
+"subemisor siempre está limitado por la propiedad ``Amount`` del sistema de "
+"partículas subemisor. Si notas que no se generan suficientes partículas "
+"desde el subemisor, quizás necesites aumentar la cantidad en el sistema de "
 "partículas."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:74
@@ -58536,8 +58538,8 @@ msgid ""
 "at fixed intervals or explosively all at once."
 msgstr ""
 "Algunas propiedades del emisor se ignoran cuando un sistema de partículas se "
-"genera como sub-emitter. La propiedad ``Explosiveness``, por ejemplo, no "
-"tiene efecto. Dependiendo del modo del emisor, las partículas se generan "
+"genera como subemisor. La propiedad ``Explosiveness``, por ejemplo, no tiene "
+"efecto. Dependiendo del modo del emisor, las partículas se generan "
 "secuencialmente a intervalos fijos o de manera explosiva todas a la vez."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:4
@@ -59871,12 +59873,11 @@ msgid "Height field resolutions"
 msgstr "Múltiples resoluciones"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:106
-#, fuzzy
 msgid ""
 "At low resolutions, height field collision misses some finer details (left)"
 msgstr ""
-"A bajas resoluciones, la colisión con campo de alturas pierde algunos "
-"detalles más finos (izquierda)."
+"A bajas resoluciones, la colisión del campo de alturas pierde algunos "
+"detalles (izquierda)"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:108
 #, fuzzy
@@ -59999,13 +60000,12 @@ msgid "SDF particle collision"
 msgstr "Colisiones de partículas SDF"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:152
-#, fuzzy
 msgid ""
 "SDF particle collision allows for very detailed 3-dimensional collision "
 "shapes"
 msgstr ""
-"La colisión de partículas SDF permite formas de colisión tridimensionales "
-"muy detalladas."
+"La colisión de partículas SDF permite utilizar formas de colisión "
+"tridimensionales muy detalladas"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:154
 #, fuzzy
@@ -60043,13 +60043,12 @@ msgid "Resolution comparison"
 msgstr "iResolution"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:165
-#, fuzzy
 msgid ""
 "The same area covered by a signed distance field at different resolutions: "
 "16 (left) and 256 (right)"
 msgstr ""
-"La misma área cubierta por un campo de distancia firmado(signed distance "
-"field) en diferentes resoluciones: 16 (izquierda) y 256 (derecha)."
+"La misma área cubierta por un campo de distancias con signo en diferentes "
+"resoluciones: 16 (izquierda) y 256 (derecha)"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:167
 #, fuzzy
@@ -60183,9 +60182,8 @@ msgid "Create particle emission points..."
 msgstr "Crear puntos de emisión de partículas..."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:30
-#, fuzzy
 msgid "Select mesh for emission"
-msgstr "Crear puntos de emisión de partículas..."
+msgstr "Seleccionar mesh para la emisión"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:34
 #, fuzzy
@@ -60198,9 +60196,8 @@ msgid "Set emission density"
 msgstr "Directrices de presentación"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:40
-#, fuzzy
 msgid "More points = higher particle density"
-msgstr "Más puntos = mayor densidad de partículas."
+msgstr "Más puntos = mayor densidad de partículas"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:42
 #, fuzzy
@@ -60481,9 +60478,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:97
-#, fuzzy
 msgid "Color Gradient"
-msgstr "Bandas de color"
+msgstr "Gradiente de color"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:99
 msgid ""
@@ -63155,6 +63151,13 @@ msgid ""
 "and memory usage during lightmap baking. The **Supersampling Factor** "
 "changes the size the lightmap is rendered at before downsampling."
 msgstr ""
+"**Supermuestreo**: Esta opción genera el mapa de iluminación a una "
+"resolución más alta y después reduce su resolución. Esto reduce el ruido y "
+"las fugas de luz, y produce sombras de mayor calidad con detalles a pequeña "
+"escala. Sin embargo, su uso aumenta los tiempos de horneado y el consumo de "
+"memoria durante el horneado del mapa de iluminación. **Factor de "
+"supermuestreo** modifica el tamaño al que se renderiza el mapa de "
+"iluminación antes de reducir su resolución."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:363
 #, fuzzy
@@ -67002,6 +67005,12 @@ msgid ""
 "specular aliasing at the same time, without introducing potential ghosting "
 "artifacts."
 msgstr ""
+"El supermuestreo ofrece la mayor calidad de antialiasing posible, pero "
+"también es la técnica que más recursos consume. Funciona sombreando cada "
+"píxel de la escena varias veces. Esto permite que el SSAA aplique "
+"antialiasing a los bordes, la transparencia *y* el aliasing especular al "
+"mismo tiempo, sin introducir posibles artefactos de imagen fantasma "
+"(ghosting)."
 
 #: ../../docs/tutorials/3d/3d_antialiasing.rst:227
 msgid ""
@@ -67027,6 +67036,17 @@ msgid ""
 "filtering to perform the downsampling, the result will look crisper at "
 "integer scale factors (namely, ``2.0``)."
 msgstr ""
+"El antialiasing por supermuestreo (SSAA) se consigue aumentando el ajuste "
+"avanzado del proyecto :ref:`Renderizado > Escalado 3D > "
+"Escala<class_ProjectSettings_property_rendering/scaling_3d/scale>` por "
+"encima de ``1.0`` y asegurándose de que :ref:`Renderizado > Escalado 3D > "
+"Modo<class_ProjectSettings_property_rendering/scaling_3d/mode>` esté "
+"establecido en ``Bilinear`` (el valor predeterminado). Como el factor de "
+"escala se define por eje, un factor de escala de ``1.5`` dará como resultado "
+"un SSAA de 2,25×, mientras que un factor de escala de ``2.0`` dará como "
+"resultado un SSAA de 4×. Dado que Godot utiliza el filtrado bilineal del "
+"propio hardware para realizar la reducción de muestreo, el resultado tendrá "
+"una mayor nitidez con factores de escala enteros (concretamente, ``2.0``)."
 
 #: ../../docs/tutorials/3d/3d_antialiasing.rst:241
 msgid ""
@@ -67041,6 +67061,11 @@ msgid ""
 "rendering the scene in 7680×4320 (8K resolution), which is 4 times more "
 "pixels."
 msgstr ""
+"El supermuestreo también requiere una gran cantidad de memoria de vídeo, ya "
+"que necesita renderizar a la resolución de destino y después *reducir* la "
+"resolución al tamaño de la ventana. Por ejemplo, mostrar un proyecto a 3840 ×"
+" 2160 (resolución 4K) con un SSAA de 4 × requiere renderizar la escena a 7680"
+" × 4320 (resolución 8K), lo que supone cuatro veces más píxeles."
 
 #: ../../docs/tutorials/3d/3d_antialiasing.rst:255
 msgid ""
@@ -68925,6 +68950,10 @@ msgid ""
 "preferably be used in this case, as FXAA does not add temporal information "
 "and introduces more blurring to the image."
 msgstr ""
+"El reescalado FSR 1 funciona mejor cuando se combina con otra forma de "
+"antialiasing. En este caso, es preferible utilizar antialiasing temporal "
+"(TAA) o antialiasing multimuestra (MSAA), ya que FXAA no aporta información "
+"temporal y añade más desenfoque a la imagen."
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:73
 msgid ""
@@ -68972,6 +69001,11 @@ msgid ""
 "and is **not recommended** for most use cases. "
 "See :ref:`doc_3d_antialiasing` for more information."
 msgstr ""
+"Los factores de escala de resolución *superiores* a ``1.0`` se pueden "
+"utilizar para aplicar antialiasing por supermuestreo (SSAA). Esto "
+"proporciona antialiasing a un coste de rendimiento *muy* elevado, por lo que "
+"**no se recomienda** en la mayoría de los casos. Consulta "
+":ref:`doc_3d_antialiasing` para obtener más información."
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:106
 msgid ""
@@ -69087,7 +69121,7 @@ msgstr "**2,07 Mpx**"
 #: ../../docs/tutorials/3d/resolution_scaling.rst:156
 #: ../../docs/tutorials/3d/resolution_scaling.rst:178
 msgid "``1.33`` (supersampling)"
-msgstr ""
+msgstr "``1.33`` (supermuestreo)"
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:134
 msgid "2553×1436"
@@ -69101,7 +69135,7 @@ msgstr "3,67 Mpx"
 #: ../../docs/tutorials/3d/resolution_scaling.rst:158
 #: ../../docs/tutorials/3d/resolution_scaling.rst:180
 msgid "``1.50`` (supersampling)"
-msgstr ""
+msgstr "``1.50`` (supermuestreo)"
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:136
 #: ../../docs/tutorials/3d/resolution_scaling.rst:172
@@ -69117,7 +69151,7 @@ msgstr "4,67 Mpx"
 #: ../../docs/tutorials/3d/resolution_scaling.rst:160
 #: ../../docs/tutorials/3d/resolution_scaling.rst:182
 msgid "``2.00`` (supersampling)"
-msgstr ""
+msgstr "``2.00`` (supermuestreo)"
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:138
 #: ../../docs/tutorials/3d/resolution_scaling.rst:158
@@ -75775,6 +75809,13 @@ msgid ""
 "drawn on the viewport. This provides an expensive but high-quality form of "
 "antialiasing, without increasing the final output resolution."
 msgstr ""
+"Para el renderizado 3D, Godot ofrece un ajuste avanzado del proyecto "
+"denominado **Renderizado > Escalado 3D > Escala**, que se puede establecer "
+"por encima de ``1.0`` para obtener *antialiasing por supermuestreo*. A "
+"continuación, el renderizado 3D se somete a una *reducción de muestreo* de "
+"resolución al dibujarse en el viewport. Esto proporciona una forma de "
+"antialiasing costosa, pero de alta calidad, sin aumentar la resolución de "
+"salida final."
 
 #: ../../docs/tutorials/animation/creating_movies.rst:377
 msgid ""
@@ -76394,6 +76435,11 @@ msgid ""
 "allows for run-time rasterization to match the current oversampling factor. "
 "See :ref:`doc_importing_images_changing_import_type` for details."
 msgstr ""
+"SVG es el único formato de imagen que se puede importar como DPITexture, lo "
+"que permite rasterizarlo durante la ejecución para adaptarlo al factor de "
+"sobremuestreo actual. Consulta "
+":ref:`doc_importing_images_changing_import_type` para obtener más "
+"información."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:46
 #, fuzzy
@@ -76507,6 +76553,11 @@ msgid ""
 "needing to be reimported. "
 "See :ref:`doc_multiple_resolutions_font_and_image_oversampling` for details."
 msgstr ""
+"**DPITexture:** Solo está disponible para imágenes SVG. Es similar a "
+"Texture2D, pero se puede volver a rasterizar a diferentes escalas tanto en "
+"el editor como durante la ejecución, sin necesidad de volver a importarla. "
+"Consulta :ref:`doc_multiple_resolutions_font_and_image_oversampling` para "
+"obtener más información."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:103
 msgid ""
@@ -76644,7 +76695,6 @@ msgstr ""
 "varios métodos de compresión, dependiendo de como se usen."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:177
-#, fuzzy
 msgid ""
 "**Lossless:** This is the default and most common compression mode for 2D "
 "assets. It shows assets without any kind of artifacting, and disk "
@@ -76652,25 +76702,24 @@ msgid ""
 "than VRAM Compression, though. This is also the recommended setting for "
 "pixel art."
 msgstr ""
-"**Compresión sin pérdida:** Esta es la compresión más común para los "
-"recursos en 2D. Muestra las imágenes sin ningún tipo de defecto, y la "
-"compresión en el disco es decente. Sin embargo, usará una cantidad "
-"considerablemente mayor de memoria de video que VRAM. Esta es recomendada "
-"para pixel art."
+"**Sin pérdida**: Este es el modo de compresión predeterminado y más "
+"utilizado para assets 2D. Muestra los assets sin ningún tipo de artefacto "
+"visual y ofrece una compresión en disco bastante buena. Sin embargo, utiliza "
+"considerablemente más memoria de vídeo que la compresión de VRAM. También es "
+"el ajuste recomendado para pixel art."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:181
-#, fuzzy
 msgid ""
 "**Lossy:** This is a good choice for large 2D assets. It has some artifacts, "
 "but less than VRAM compression and the file size is several times lower "
 "compared to Lossless or VRAM Uncompressed. Video memory usage isn't "
 "decreased by this mode; it's the same as with Lossless or VRAM Uncompressed."
 msgstr ""
-"**Lossy Compression:** Esta es una buena elección para assets 2D grandes. "
-"Tiene algunos defectos pero ocupa menos VRAM y el tamaño de archivo es "
-"muchas veces menor comparado a Lossless o Uncompressed. El uso de memoria de "
-"video no es decrementado por este modo, es lo mismo que Lossless o "
-"Uncompressed."
+"**Con pérdida:** Es una buena opción para assets 2D grandes. Presenta "
+"algunos artefactos visuales, pero menos que la compresión de VRAM, y el "
+"tamaño del archivo es varias veces menor que con los modos Sin pérdida o Sin "
+"comprimir en VRAM. Este modo no reduce el uso de memoria de vídeo, que es el "
+"mismo que con los modos Sin pérdida o Sin comprimir en VRAM."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:185
 #, fuzzy
@@ -76706,6 +76755,14 @@ msgid ""
 "Universal does not support floating-point image formats (the engine will "
 "internally fall back to VRAM Compressed instead)."
 msgstr ""
+"**Basis Universal**: Este modo alternativo de compresión de VRAM codifica la "
+"textura en un formato que puede transcodificarse a la mayoría de los "
+"formatos comprimidos por GPU durante la carga. Esto permite obtener archivos "
+"muy pequeños que aprovechan la compresión de VRAM, a costa de una calidad "
+"inferior a la de los modos Comprimida en VRAM y de tiempos de compresión más "
+"largos. El uso de VRAM suele ser el mismo que con el modo Comprimida en "
+"VRAM. Basis Universal no admite formatos de imagen de punto flotante (el "
+"motor recurrirá internamente al modo Comprimida en VRAM)."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:202
 #: ../../docs/tutorials/performance/gpu_optimization.rst:224
@@ -76936,6 +76993,11 @@ msgid ""
 "VRAM compression effectively allows a texture to be twice as large on each "
 "axis, while using the same amount of memory on the GPU."
 msgstr ""
+"Observa cómo, a resoluciones más altas, el impacto de la compresión de VRAM "
+"es mucho mayor. Con una relación de compresión de 4:1 (6:1 para texturas "
+"opacas con S3TC), la compresión de VRAM permite, en la práctica, utilizar "
+"texturas con el doble de tamaño en cada eje sin aumentar la cantidad de "
+"memoria utilizada en la GPU."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:260
 msgid ""
@@ -76945,6 +77007,12 @@ msgid ""
 "factors combined make VRAM compression a must-have for 3D games with high-"
 "resolution textures."
 msgstr ""
+"La compresión de VRAM también reduce el ancho de banda de memoria necesario "
+"para muestrear la textura, lo que puede acelerar el renderizado en "
+"situaciones en las que el ancho de banda de memoria es un factor limitante "
+"(algo habitual en los gráficos integrados y los dispositivos móviles). La "
+"combinación de estos factores hace que la compresión de VRAM sea "
+"imprescindible en los juegos 3D con texturas de alta resolución."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:265
 msgid ""
@@ -77001,6 +77069,8 @@ msgid ""
 "BPTC and ASTC support VRAM compression for HDR textures, but S3TC and ETC2 "
 "do not (see **HDR Compression** below)."
 msgstr ""
+"BPTC y ASTC admiten la compresión de VRAM para texturas HDR, pero S3TC y "
+"ETC2 no (consulta **Compresión HDR** más abajo)."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:298
 #, fuzzy
@@ -77021,6 +77091,12 @@ msgid ""
 "pixel) to reduce memory usage compared to a half-float or single-precision "
 "float image format."
 msgstr ""
+"Si se establece en **Desactivado**, nunca se utiliza la compresión de VRAM "
+"para las texturas HDR, independientemente de si son opacas o transparentes. "
+"En su lugar, la textura se convierte al formato RGBE9995 (9 bits por canal + "
+"5 bits de exponente = 32 bits por píxel) para reducir el uso de memoria en "
+"comparación con un formato de imagen de coma flotante de media precisión o "
+"precisión simple."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:310
 msgid ""
@@ -77028,12 +77104,19 @@ msgid ""
 "HDR textures. This is due to a limitation of HDR formats, as there is no "
 "VRAM-compressed HDR format that supports transparency at the same time."
 msgstr ""
+"Si se establece en **Solo opacas** (valor predeterminado), solo se utiliza "
+"la compresión de VRAM para las texturas HDR opacas. Esto se debe a una "
+"limitación de los formatos HDR, ya que no existe ningún formato HDR "
+"comprimido en VRAM que admita transparencia al mismo tiempo."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:314
 msgid ""
 "If set to **Always**, will force VRAM compression even for HDR textures with "
 "an alpha channel. To perform this, the alpha channel is discarded on import."
 msgstr ""
+"Si se establece en **Siempre**, se forzará el uso de la compresión de VRAM "
+"incluso para las texturas HDR con canal alfa. Para ello, el canal alfa se "
+"descarta durante la importación."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:318
 #, fuzzy
@@ -77087,6 +77170,8 @@ msgid ""
 "Normal map with standard VRAM compression (left) and with RGTC VRAM "
 "compression (right)"
 msgstr ""
+"Mapa de normales con compresión de VRAM estándar (izquierda) y con "
+"compresión de VRAM RGTC (derecha)"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:346
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:494
@@ -77430,10 +77515,15 @@ msgid ""
 "oversampling, this affects the physical size the SVG is rendered at in 2D. "
 "See also **Editor > Scale With Editor Scale** below."
 msgstr ""
+"La escala a la que se debe renderizar el SVG, donde ``1.0`` representa el "
+"tamaño original del diseño. Los valores más altos generan una imagen de "
+"mayor tamaño. Ten en cuenta que, a diferencia del sobremuestreo de fuentes, "
+"esto afecta al tamaño físico al que se renderiza el SVG en 2D. Consulta "
+"también **Editor > Escalar con la escala del editor** más abajo."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:567
 msgid "Editor > Scale With Editor Scale"
-msgstr ""
+msgstr "Editor > Escalar con escala del editor"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:571
 msgid ""
@@ -77443,9 +77533,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:576
-#, fuzzy
 msgid "Editor > Convert Colors With Editor Theme"
-msgstr "Conversión de color para temas de editor claros"
+msgstr "Editor > Convertir colores con el tema del editor"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:580
 msgid ""
@@ -79517,6 +79606,15 @@ msgid ""
 "textures embedded in the imported scene, with and without VRAM compression "
 "respectively."
 msgstr ""
+"**Gestión de texturas integradas:** Controla cómo se gestionan las texturas "
+"integradas en las escenas glTF. **Descartar todas las texturas** evita que "
+"se importe ninguna textura, lo que resulta útil si prefieres configurar los "
+"materiales manualmente en Godot. **Extraer texturas** extrae las texturas "
+"como imágenes externas, lo que permite reducir el tamaño de los archivos y "
+"tener un mayor control sobre las opciones de importación. **Integrar como "
+"Basis Universal** e **Integrar sin comprimir** mantienen las texturas "
+"integradas en la escena importada, con y sin compresión de VRAM, "
+"respectivamente."
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:162
 msgid "**FBX**"
@@ -79551,6 +79649,15 @@ msgid ""
 "textures embedded in the imported scene, with and without VRAM compression "
 "respectively."
 msgstr ""
+"**Gestión de texturas integradas:** Controla cómo se gestionan las texturas "
+"integradas en las escenas FBX. **Descartar todas las texturas** evita que se "
+"importe ninguna textura, lo que resulta útil si prefieres configurar los "
+"materiales manualmente en Godot. **Extraer texturas** extrae las texturas "
+"como imágenes externas, lo que permite reducir el tamaño de los archivos y "
+"tener un mayor control sobre las opciones de importación. **Integrar como "
+"Basis Universal** e **Integrar sin comprimir** mantienen las texturas "
+"integradas en la escena importada, con y sin compresión de VRAM, "
+"respectivamente."
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:177
 #, fuzzy
@@ -79666,6 +79773,15 @@ msgid ""
 "the ``.blend`` file's images aren't in the correct format, this must be "
 "disabled for correct behavior."
 msgstr ""
+"**Desempaquetar activado:** Si se activa, desempaqueta las imágenes "
+"originales en el sistema de archivos de Godot y las utiliza. Esto permite "
+"modificar los ajustes de importación de imágenes, como la compresión de "
+"VRAM. Si se desactiva, permite que Blender convierta las imágenes "
+"originales, por ejemplo, combinando los mapas de rugosidad y metálico en una "
+"única textura de rugosidad y metálico. En la mayoría de los casos, esta "
+"opción debería dejarse activada, pero si las imágenes del archivo ``.blend`` "
+"no están en el formato correcto, debe desactivarse para que el "
+"comportamiento sea el esperado."
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:228
 msgid ""
@@ -82610,9 +82726,8 @@ msgstr ""
 "Administrar plantillas de exportación...`."
 
 #: ../../docs/tutorials/export/exporting_projects.rst:109
-#, fuzzy
 msgid "This will open the export template manager."
-msgstr "Usar las plantillas de exportación"
+msgstr "Esto abrirá el administrador de plantillas de exportación."
 
 #: ../../docs/tutorials/export/exporting_projects.rst:113
 msgid ""
@@ -85507,9 +85622,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:34
-#, fuzzy
 msgid "Automatic build setup on Windows, macOS, and Linux"
-msgstr "Compatibilidad con lectores de pantalla en Windows, macOS y Linux."
+msgstr "Configuración automática de compilación en Windows, macOS y Linux"
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:36
 msgid ""
@@ -85543,9 +85657,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:54
-#, fuzzy
 msgid "Manual build setup on Windows, macOS, and Linux"
-msgstr "Compatibilidad con lectores de pantalla en Windows, macOS y Linux."
+msgstr "Configuración manual de compilación en Windows, macOS y Linux"
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:57
 msgid "Install OpenJDK 17"
@@ -86627,18 +86740,17 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/export/exporting_for_web.rst:141
-#, fuzzy
 msgid ""
 "If you plan to use :ref:`VRAM compression <doc_importing_images>` make sure "
 "that **VRAM Texture Compression** is enabled for the targeted platforms "
 "(enabling both **For Desktop** and **For Mobile** will result in a bigger, "
 "but more compatible export)."
 msgstr ""
-"\"Si tienes previsto utilizar :ref:`Compresión de la memoria RAM "
-"<doc_import_images>` asegúrate de que **Compresión de la textura de la "
-"memoria RAM** está activada para las plataformas a las que te diriges (si "
-"activas tanto **Para escritorio** como **Para móvil**, la exportación será "
-"mayor, pero más compatible)."
+"Si tienes previsto utilizar la :ref:`compresión de VRAM "
+"<doc_importing_images>`, asegúrate de que **Compresión de texturas para "
+"VRAM** está activada para las plataformas de destino (si activas tanto "
+"**Para escritorio** como **Para móviles**, la exportación ocupará más "
+"espacio, pero será más compatible)."
 
 #: ../../docs/tutorials/export/exporting_for_web.rst:146
 msgid ""
@@ -88062,6 +88174,9 @@ msgid ""
 "Click :button:`Pair device with pairing code` (can be accessed via long "
 "press on wireless debugging) to display IP, port, and pairing code."
 msgstr ""
+"Haz clic en :button:`Emparejar dispositivo con código de emparejamiento` (se "
+"puede acceder mediante una pulsación larga en la depuración inalámbrica) "
+"para mostrar la IP, el puerto y el código de emparejamiento."
 
 #: ../../docs/tutorials/export/one-click_deploy.rst:73
 msgid ""
@@ -89775,6 +89890,12 @@ msgid ""
 "useful in 2D when following instructions on :ref:`reducing aliasing when "
 "downsampling <doc_multiple_resolutions_reducing_aliasing_on_downsampling>`."
 msgstr ""
+"Si vas a mostrar la imagen cargada sobre una superficie 3D, asegúrate de "
+"llamar a :ref:`Image.generate_mipmaps <class_Image_method_generate_mipmaps>` "
+"para que la textura no se vea granulada al observarla desde lejos. Esto "
+"también resulta útil en 2D cuando se siguen las instrucciones de "
+":ref:`reducción del aliasing al reducir el muestreo "
+"<doc_multiple_resolutions_reducing_aliasing_on_downsampling>`."
 
 #: ../../docs/tutorials/io/runtime_file_loading_and_saving.rst:132
 msgid ""
@@ -90792,7 +90913,7 @@ msgstr "Para el nuevo formato:"
 
 #: ../../docs/tutorials/io/binary_serialization_api.rst:384
 msgid "Sub-name count"
-msgstr "conteo de sub-nombre"
+msgstr "Cantidad de subnombres"
 
 #: ../../docs/tutorials/io/binary_serialization_api.rst:386
 msgid "Flags (absolute: val&1 != 0 )"
@@ -90800,7 +90921,7 @@ msgstr "Banderas (absolute: val&1 != 0 )"
 
 #: ../../docs/tutorials/io/binary_serialization_api.rst:389
 msgid "For each Name and Sub-Name"
-msgstr "Por cada Nombre y Sub-nombre"
+msgstr "Por cada nombre y subnombre"
 
 #: ../../docs/tutorials/io/binary_serialization_api.rst:394
 #: ../../docs/tutorials/io/binary_serialization_api.rst:559
@@ -92681,9 +92802,8 @@ msgid "``accessibility_name``;"
 msgstr "``accessibility_name``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:270
-#, fuzzy
 msgid "``accessibility_description``."
-msgstr "`<brief_description>`"
+msgstr "``accessibility_description``."
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:272
 msgid ""
@@ -95462,7 +95582,7 @@ msgstr "lv"
 
 #: ../../docs/tutorials/i18n/locales.rst:673
 msgid "Latvian"
-msgstr "Latvian"
+msgstr "Letón"
 
 #: ../../docs/tutorials/i18n/locales.rst:675
 msgid "lzh"
@@ -98855,9 +98975,8 @@ msgid "Shaw"
 msgstr ""
 
 #: ../../docs/tutorials/i18n/locales.rst:1552
-#, fuzzy
 msgid "Shavian"
-msgstr "Latvian"
+msgstr "Shaviano"
 
 #: ../../docs/tutorials/i18n/locales.rst:1554
 msgid "Shrd"
@@ -100348,9 +100467,8 @@ msgid "LV"
 msgstr "LV"
 
 #: ../../docs/tutorials/i18n/locales.rst:1931
-#, fuzzy
 msgid "Latvia"
-msgstr "Latvian"
+msgstr "Letón"
 
 #: ../../docs/tutorials/i18n/locales.rst:1933
 msgid "LY"
@@ -112214,10 +112332,11 @@ msgstr ""
 "El peligro de animar a las personas a ignorar la optimización hasta que sea "
 "necesaria es que convenientemente se pasa por alto que el momento más "
 "importante para considerar el rendimiento es en la etapa de diseño, incluso "
-"antes de que se presiona una tecla en el teclado. Si el diseño o los "
-"algoritmos de un programa son ineficientes, entonces no importa cuánto se "
-"pulan los detalles más tarde, nunca funcionará tan rápido como un programa "
-"diseñado para el rendimiento desde el principio."
+"antes de pulsar una sola tecla. Si el diseño o los algoritmos de un programa "
+"son ineficientes, entonces no importa cuánto se pulan los detalles más "
+"tarde, nunca funcionará con la misma rapidez. Puede funcionar *más rápido*, "
+"pero nunca alcanzará el mismo rendimiento que un programa diseñado teniendo "
+"en cuenta el rendimiento desde el principio."
 
 #: ../../docs/tutorials/performance/general_optimization.rst:181
 msgid ""
@@ -112264,10 +112383,10 @@ msgid ""
 msgstr ""
 "Es difícil establecer pautas generales para un diseño eficiente, ya que esto "
 "depende mucho del problema en cuestión. Sin embargo, vale la pena mencionar "
-"un punto en el lado de la CPU: los CPU modernos casi siempre se ven "
+"un punto en el lado de la CPU: las CPU modernas casi siempre se ven "
 "limitados por el ancho de banda de memoria. Esto ha llevado a un "
 "resurgimiento en el diseño orientado a datos, que implica diseñar "
-"estructuras de datos y algoritmos para tener localidad de caché de datos y "
+"estructuras de datos y algoritmos para tener *localidad de caché* de datos y "
 "acceso lineal, en lugar de saltar por la memoria."
 
 #: ../../docs/tutorials/performance/general_optimization.rst:204
@@ -112388,9 +112507,9 @@ msgid ""
 "time in function ``A``, then optimizing ``A`` can have a massive effect on "
 "performance."
 msgstr ""
-"El proverbio \"una cadena es tan fuerte como su eslabón más débil\" se "
+"El proverbio *«una cadena es tan fuerte como su eslabón más débil»* se "
 "aplica directamente a la optimización de rendimiento. Si tu proyecto está "
-"gastando el 90% del tiempo en la función \"A\", optimizar \"A\" puede tener "
+"gastando el 90 % del tiempo en la función ``A``, optimizar ``A`` puede tener "
 "un efecto masivo en el rendimiento."
 
 #: ../../docs/tutorials/performance/general_optimization.rst:267
@@ -112398,9 +112517,9 @@ msgid ""
 "In this example, improving this bottleneck ``A`` by a factor of 9× decreases "
 "overall frame time by 5× while increasing frames per second by 5×."
 msgstr ""
-"En este ejemplo, mejorar este cuello de botella \"A\" en un factor de 9× "
-"disminuye el tiempo total del fotograma en un factor de 5× al tiempo que "
-"aumenta los fotogramas por segundo en 5×."
+"En este ejemplo, mejorar este cuello de botella ``A`` en un factor de 9 × "
+"disminuye el tiempo total del fotograma en un factor de 5 × al tiempo que "
+"aumenta los fotogramas por segundo en 5 ×."
 
 #: ../../docs/tutorials/performance/general_optimization.rst:270
 msgid ""
@@ -112795,9 +112914,9 @@ msgid ""
 "the :ref:`class_PhysicsServer2D` API, and moves a :ref:`class_CanvasItem` "
 "when the body moves."
 msgstr ""
-"Esto crea un :ref:`RigidBody2D <class_RigidBody2D>` usando la API "
-"de :ref:`Physics2DServer <class_Physics2DServer>`, y mueve "
-"un :ref:`CanvasItem <class_CanvasItem>` cuando se mueve el cuerpo."
+"Esto crea un :ref:`RigidBody2D <class_RigidBody2D>` usando la API de "
+":ref:`PhysicsServer2D <class_PhysicsServer2D>` y mueve un :ref:`CanvasItem "
+"<class_CanvasItem>` cuando se mueve el cuerpo."
 
 #: ../../docs/tutorials/performance/using_servers.rst:328
 #, fuzzy
@@ -114157,12 +114276,11 @@ msgid ""
 "MultiMesh. It is possible to provide a custom visibility rect for them, but "
 "it will always be *all-or-none* visibility."
 msgstr ""
-"La única desventaja es que no es posible realizar un culling de pantalla o "
-"de frustum para instancias individuales. Esto significa que millones de "
-"objetos siempre se dibujarán o nunca se dibujarán, dependiendo de la "
-"visibilidad de todo el MultiMesh. Es posible proporcionar un rectángulo de "
-"visibilidad personalizado para ellos, pero siempre será una visibilidad "
-"*todo o nada*."
+"La única desventaja es que no es posible realizar un culling *de pantalla* o "
+"*de frustum* para instancias individuales. Esto significa que millones de "
+"objetos se dibujarán *siempre* o *nunca*, dependiendo de la visibilidad de "
+"todo el MultiMesh. Es posible proporcionar un rectángulo de visibilidad "
+"personalizado para ellos, pero siempre será una visibilidad *todo o nada*."
 
 #: ../../docs/tutorials/performance/using_multimesh.rst:27
 msgid ""
@@ -114186,12 +114304,12 @@ msgid ""
 "floating-point :ref:`Image<class_Image>` formats which are ideal for this)."
 msgstr ""
 "También es posible ejecutar cierta lógica dentro del vertex shader "
-"utilizando las constantes integradas \"INSTANCE_ID\" o \"INSTANCE_CUSTOM\". "
-"Por ejemplo, para animar miles de objetos en un MultiMesh, puedes consultar "
-"el tutorial \":ref:`Animar miles de peces "
-"<doc_animating_thousands_of_fish>`\". La información para el shader puede "
-"ser proporcionada a través de texturas (hay formatos de imágenes de punto "
-"flotante, :ref:`Image<class_Image>`, que son ideales para esto)."
+"(utilizando las constantes integradas ``INSTANCE_ID`` o ``INSTANCE_CUSTOM``)"
+". Por ejemplo, para animar miles de objetos en un MultiMesh, puedes "
+"consultar el tutorial :ref:`Animar miles de peces "
+"<doc_animating_thousands_of_fish>`. La información para el shader puede ser "
+"proporcionada a través de texturas (hay formatos de :ref:`Image<class_Image>"
+"` de punto flotante que son ideales para esto)."
 
 #: ../../docs/tutorials/performance/using_multimesh.rst:37
 #, fuzzy
@@ -114326,8 +114444,8 @@ msgstr ""
 "Antes de Godot 4.4, no había solución al pipeline de compilación excepto "
 "generarlos cuando un objeto aparece en la vista de la cámara, lo que llevó "
 "al infame *trastabilleo de shader* o trabas que sólo ocurren la primera vez "
-"que se juega.**Con Godot 4.4, se introdujeron nuevos mecanismos para mitigar "
-"trastabilleos por compilación de pipeline**"
+"que se juega. **Con Godot 4.4, se introdujeron nuevos mecanismos para "
+"mitigar trastabilleos por compilación de pipeline.**"
 
 #: ../../docs/tutorials/performance/pipeline_compilations.rst:55
 msgid ""
@@ -115185,9 +115303,8 @@ msgid "Animating thousands of objects"
 msgstr "Animación de miles de objetos"
 
 #: ../../docs/tutorials/performance/vertex_animation/animating_thousands_of_fish.rst:6
-#, fuzzy
 msgid "Animating thousands of fish with MultiMeshInstance3D"
-msgstr "Animación de miles de objetos con MultiMeshInstance"
+msgstr "Animar de miles de peces con MultiMeshInstance3D"
 
 #: ../../docs/tutorials/performance/vertex_animation/animating_thousands_of_fish.rst:8
 msgid ""
@@ -115377,10 +115494,9 @@ msgid ""
 "need a new variable, ``body``. ``body`` is a float that is ``0`` at the tail "
 "of the fish and ``1`` at its head."
 msgstr ""
-"Los próximos dos movimientos necesitan bajar por la espina dorsal del pez. "
-"Para eso, necesitamos una nueva variable, ``body``. ``body`` es un real que "
-"está ``0`` en la cola del pez y ``1`` en su cabeza.\"cuerpo\" es un flotador "
-"que está ``0`` en la cola del pez y ``1`` en su cabeza."
+"Los dos siguientes movimientos deben recorrer la espina dorsal del pez. Para "
+"eso, necesitamos una nueva variable, ``body``. ``body`` es un número de "
+"punto flotante que vale ``0`` en la cola del pez y ``1`` en su cabeza."
 
 #: ../../docs/tutorials/performance/vertex_animation/animating_thousands_of_fish.rst:104
 msgid ""
@@ -115840,7 +115956,7 @@ msgid ""
 "Finally, assign ``position`` to ``TRANSFORM[3].xyz``, which is the part of "
 "the transform that holds the position information."
 msgstr ""
-"Finalmente, asigna la ``position`` a `TRANSFORM[3].xyz``, que es la parte de "
+"Finalmente, asigna ``position`` a ``TRANSFORM[3].xyz``, que es la parte de "
 "la transformación que contiene la información de la posición."
 
 #: ../../docs/tutorials/performance/vertex_animation/controlling_thousands_of_fish.rst:91
@@ -116072,11 +116188,11 @@ msgid ""
 "function :ref:`Semaphore.wait()<class_Semaphore_method_wait>` is used in the "
 "thread to suspend it until some data arrives."
 msgstr ""
-"A veces quieres que tu hilo trabaje \"bajo demanda\". En otras palabras, le "
+"A veces quieres que tu hilo trabaje *«bajo demanda»*. En otras palabras, le "
 "indicas cuándo debe trabajar y lo suspendes cuando no está haciendo nada. "
-"Para esto, se utilizan los :ref:`Semáforos<class_Semaphore>`. La "
-"función :ref:`Semaphore.wait()<class_Semaphore_method_wait>` se utiliza en "
-"el hilo para suspenderlo hasta que llegue algún dato."
+"Para esto, se utilizan los :ref:`Semáforos<class_Semaphore>`. La función "
+":ref:`Semaphore.wait()<class_Semaphore_method_wait>` se utiliza en el hilo "
+"para suspenderlo hasta que llegue algún dato."
 
 #: ../../docs/tutorials/performance/using_multiple_threads.rst:312
 msgid ""
@@ -117559,22 +117675,20 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/physics/using_jolt_physics.rst:231
-#, fuzzy
 msgid ""
 "``collisions/body_pair_cache_distance_threshold`` is now ``simulation/"
 "body_pair_contact_cache_distance_threshold``."
 msgstr ""
-"``sleep/velocity_threshold`` es ahora ``simulation/"
-"sleep_velocity_threshold.``"
+"``collisions/body_pair_cache_distance_threshold`` es ahora ``simulation/"
+"body_pair_contact_cache_distance_threshold``."
 
 #: ../../docs/tutorials/physics/using_jolt_physics.rst:232
-#, fuzzy
 msgid ""
 "``collisions/body_pair_cache_angle_threshold`` is now ``simulation/"
 "body_pair_contact_cache_angle_threshold``."
 msgstr ""
-"``sleep/velocity_threshold`` es ahora ``simulation/"
-"sleep_velocity_threshold.``"
+"``collisions/body_pair_cache_angle_threshold`` es ahora ``simulation/"
+"body_pair_contact_cache_angle_threshold``."
 
 #: ../../docs/tutorials/physics/using_jolt_physics.rst:233
 msgid ""
@@ -118382,13 +118496,12 @@ msgstr ""
 "equivalente a ``45`` grados)"
 
 #: ../../docs/tutorials/physics/using_character_body_2d.rst:110
-#, fuzzy
 msgid ""
 "This property is the minimum angle where the body is allowed to slide when "
 "it hits a slope."
 msgstr ""
-"Es el ángulo máximo antes de que una superficie deje de ser considerada un "
-"\"suelo.\""
+"Esta propiedad establece el ángulo mínimo a partir del cual se permite que "
+"el cuerpo resbale al entrar en contacto con una pendiente."
 
 #: ../../docs/tutorials/physics/using_character_body_2d.rst:113
 msgid ""
@@ -119627,7 +119740,6 @@ msgstr ""
 "si la frecuencia de imagen es demasiado alta o demasiado baja."
 
 #: ../../docs/tutorials/physics/kinematic_character_2d.rst:80
-#, fuzzy
 msgid ""
 "To have something to test, here's the scene (from the tilemap tutorial): "
 "`kinematic_character_2d_starter.zip <https://github.com/godotengine/godot-"
@@ -119635,10 +119747,11 @@ msgid ""
 "kinematic_character_2d_starter.zip>`_. We'll be creating a new scene for the "
 "character. Use the robot sprite and create a scene like this:"
 msgstr ""
-"Para tener algo que probar, aquí está la escena (del tutorial de "
-"tilemap): :download:`kbscene.zip <files/kbscene.zip>`. Vamos a crear una "
-"nueva escena para el personaje. Usa el sprite robot y crea una escena como "
-"esta:"
+"Para tener algo que probar, aquí tienes la escena (del tutorial de mapas de "
+"tilemap): `kinematic_character_2d_starter.zip <https://github.com/"
+"godotengine/godot-docs-project-starters/releases/download/latest-4.x/"
+"kinematic_character_2d_starter.zip>`_. Vamos a crear una nueva escena para "
+"el personaje. Usa el sprite del robot y crea una escena como esta:"
 
 #: ../../docs/tutorials/physics/kinematic_character_2d.rst:87
 msgid ""
@@ -120122,9 +120235,8 @@ msgid "The types of collision shapes available in 2D in Godot."
 msgstr "Los tipos de formas de colisión disponibles en 3D en Godot."
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:9
-#, fuzzy
 msgid "Visualizing collision shapes in-game."
-msgstr "Ajuste de formas de colisión"
+msgstr "Visualización de formas de colisión durante el juego."
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:10
 #, fuzzy
@@ -120324,6 +120436,10 @@ msgid ""
 "the polygon and its contained area. If it is set to **Segments**, collisions "
 "will only include the polygon edges."
 msgstr ""
+"Puedes configurar el *modo de construcción* del nodo [CollisionPolygon2D] en "
+"el inspector. Si está establecido en **Solids** (el valor predeterminado), "
+"las colisiones incluirán el polígono y su área interior. Si está establecido "
+"en **Segments**, las colisiones solo incluirán los bordes del polígono."
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:93
 #, fuzzy
@@ -120349,12 +120465,19 @@ msgid ""
 "an interaction shape. For example, use ``Color(1, 0, 0, 0)`` for a red "
 "outline."
 msgstr ""
+"Si el ajuste del proyecto :ref:`Depurar > Formas > Colisión > Dibujar "
+"contornos 2D <class_ProjectSettings_property_debug/shapes/collision/"
+"draw_2d_outlines>` está habilitado (como ocurre de forma predeterminada), se "
+"generará un contorno sólido a partir del color de depuración, incluso si "
+"este tiene transparencia total. Puedes aprovechar esto para mostrar formas "
+"de depuración únicamente con sus contornos. Esto resulta útil cuando varias "
+"formas de colisión se superponen en una misma escena, como un colisionador "
+"físico, una zona de impacto y una forma de interacción. Por ejemplo, utiliza "
+"``Color(1, 0, 0, 0)`` para obtener un contorno rojo."
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:111
-#, fuzzy
 msgid "Generating collision shapes from images"
-msgstr ""
-"Genere formas de colisión triangular para cualquier malla desde el editor."
+msgstr "Generación de formas de colisión a partir de imágenes"
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:113
 #, fuzzy
@@ -120584,7 +120707,6 @@ msgstr ""
 "o RigidBodies a menos que el modo de RigidBody sea estático."
 
 #: ../../docs/tutorials/physics/collision_shapes_3d.rst:90
-#, fuzzy
 msgid ""
 "When not using GridMaps for level design, concave shapes are the best "
 "approach for a level's collision. That said, if your level has small "
@@ -120593,13 +120715,13 @@ msgid ""
 "modeler and have Godot generate a collision shape for it automatically. More "
 "on that below."
 msgstr ""
-"Cuando no se usan GridMaps para el diseño de los niveles, las formas "
-"cóncavas son el mejor enfoque para la colisión de un nivel. Dicho esto, si "
-"tu nivel tiene pequeños detalles, puede que quieras excluirlos de la "
-"colisión para mejorar el rendimiento y la sensación de juego. Para ello, "
-"puedes construir una malla de colisión simplificada en un modelador 3D y "
-"hacer que Godot genere una forma de colisión para ella automáticamente. Más "
-"sobre esto a continuación"
+"Cuando no se usan GridMaps para diseñar los niveles, las formas cóncavas son "
+"el mejor enfoque para las colisiones de un nivel. Dicho esto, si tu nivel "
+"contiene pequeños detalles, quizá quieras excluirlos de las colisiones para "
+"mejorar el rendimiento y la jugabilidad. Para ello, puedes crear una malla "
+"de colisión simplificada con un programa de modelado 3D y hacer que Godot "
+"genere automáticamente una forma de colisión a partir de ella. A "
+"continuación encontrarás más información al respecto."
 
 #: ../../docs/tutorials/physics/collision_shapes_3d.rst:96
 msgid ""
@@ -123037,13 +123159,12 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/platform/android/android_plugin.rst:73
-#, fuzzy
 msgid ""
 "Create an Android library module by following `these instructions <https://"
 "developer.android.com/studio/projects/android-library>`_."
 msgstr ""
-"Crea un módulo biblioteca de Android siguiendo `estas instrucciones <https://"
-"developer.android.com/studio/projects/android-library>`_"
+"Crea un módulo de biblioteca de Android siguiendo `estas instrucciones "
+"<https://developer.android.com/studio/projects/android-library>`_."
 
 #: ../../docs/tutorials/platform/android/android_plugin.rst:75
 msgid ""
@@ -123496,6 +123617,9 @@ msgid ""
 "In the ``Android export preset``, scroll to ``Gradle Build`` and set ``Use "
 "Gradle Build`` to ``true``"
 msgstr ""
+"En el ``preajuste de exportación para Android``, desplázate hasta "
+"``Compilación con Gradle`` y establece ``Usar compilación con Gradle`` en "
+"``true``"
 
 #: ../../docs/tutorials/platform/android/android_plugin.rst:323
 msgid ""
@@ -123902,6 +124026,8 @@ msgstr ""
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:158
 msgid "Enable ``Gradle Build > Use Gradle Build`` in the Android export preset"
 msgstr ""
+"Habilita ``Compilación con Gradle > Usar compilación con Gradle`` en el "
+"preajuste de exportación para Android"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:159
 msgid "Set the ``Gradle Build > Export Format`` to ``Export AAR``"
@@ -124004,9 +124130,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:257
-#, fuzzy
 msgid "``<path_to_godot_project>`` is the path to the Godot project"
-msgstr "**godot_project_to_export** es el nombre del proyecto Godot."
+msgstr "``<path_to_godot_project>`` es la ruta al proyecto de Godot"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:259
 msgid ""
@@ -124979,7 +125104,6 @@ msgid "Any other JavaScript value is returned as ``null``."
 msgstr "Cualquier otro valor de JavaScript se devuelve como ``null``."
 
 #: ../../docs/tutorials/platform/web/javascript_bridge.rst:230
-#, fuzzy
 msgid ""
 "HTML5 export templates may be :ref:`built <doc_compiling_for_web>` without "
 "support for the singleton to improve security. With such templates, and on "
@@ -124987,12 +125111,12 @@ msgid ""
 "return ``null``. The availability of the singleton can be checked with the "
 "``web`` :ref:`feature tag <doc_feature_tags>`:"
 msgstr ""
-"Las plantillas de exportación HTML5 pueden ser: ref:`built "
-"<doc_compiling_for_web>` sin soporte para el singleton para mejorar la "
-"seguridad. Con tales plantillas, y en plataformas distintas de HTML5, llamar "
-"a ``JavaScript.eval`` también devolverá ``null``. La disponibilidad del "
-"singleton se puede verificar con el ``JavaScript`` :ref:`feature tag "
-"<doc_feature_tags>`::"
+"Las plantillas de exportación HTML5 pueden ser :ref:`compilarse "
+"<doc_compiling_for_web>` sin compatibilidad para el singleton para mejorar "
+"la seguridad. Con estas plantillas, así como en plataformas distintas de "
+"HTML5,las llamadas a ``JavaScriptBridge.eval`` también devolverán ``null``. "
+"La disponibilidad del singleton se puede comprobar mediante la "
+":ref:`etiqueta de característica <doc_feature_tags>` ``web``:"
 
 #: ../../docs/tutorials/platform/web/javascript_bridge.rst:261
 msgid ""
@@ -125594,9 +125718,8 @@ msgstr ""
 "atrapado en un bucle."
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:275
-#, fuzzy
 msgid "Editor-Only."
-msgstr "Editor"
+msgstr "Solo para el editor."
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:277
 msgid "Adds a new EditorDebuggerSession connected via the given port."
@@ -125970,9 +126093,8 @@ msgstr ""
 "entre el administrador de proyectos y el editor, y para ejecutar el juego."
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:478
-#, fuzzy
 msgid "The Process ID to terminate."
-msgstr "Material de físicas"
+msgstr "El ID del proceso que se debe finalizar."
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:483
 msgid "A callback function for being notified when the Godot instance quits."
@@ -126920,9 +127042,9 @@ msgstr ""
 "Las imágenes SVG que son usadas como iconos de nodos personalizados deben "
 "tener las siguientes :ref:`opciones de importación "
 "<doc_importing_images_editor_import_options>` habilitadas: **Editor > "
-"Escalar con Editor de Escala** y **Editor > Convertir Colores Con el Tema "
-"del Editor**. Esto permite que los iconos usen la configuración de tema y "
-"escala del editor si los iconos fueron diseñados con la misma paleta de "
+"Escalar con la escala del editor** y **Editor > Convertir colores con el "
+"tema del editor**. Esto permite que los iconos usen la configuración de tema "
+"y escala del editor si los iconos fueron diseñados con la misma paleta de "
 "colores que los iconos propios de Godot."
 
 #: ../../docs/tutorials/plugins/editor/making_plugins.rst:228
@@ -126976,14 +127098,12 @@ msgstr ""
 "añade el siguiente contenido:"
 
 #: ../../docs/tutorials/plugins/editor/making_plugins.rst:275
-#, fuzzy
 msgid ""
 "Then create the script ``custom_dock.gd`` in the same folder. The following "
 "code will get you started."
 msgstr ""
-"Luego cree el script ``custom_dock.gd`` en la misma carpeta. Rellénelo con "
-"la plantilla :ref:`que hemos visto antes de "
-"<doc_making_plugins_template_code>` para comenzar bien."
+"Luego crea el script ``custom_dock.gd`` en la misma carpeta. El siguiente "
+"código te servirá como punto de partida."
 
 #: ../../docs/tutorials/plugins/editor/making_plugins.rst:314
 msgid ""
@@ -128020,7 +128140,6 @@ msgstr ""
 "información."
 
 #: ../../docs/tutorials/plugins/editor/import_plugins.rst:362
-#, fuzzy
 msgid ""
 "The ``r_platform_variants`` argument is used if you need to import the "
 "resource differently depending on the target platform. While it's called "
@@ -128030,7 +128149,7 @@ msgid ""
 msgstr ""
 "El argumento ``r_platform_variants`` se usa si necesita importar el recurso "
 "de manera diferente según la plataforma de destino. Si bien se llama "
-"variantes de * plataforma *, se basa en la presencia de :ref:`etiquetas de "
+"variantes de *plataforma*, se basa en la presencia de :ref:`etiquetas de "
 "características <doc_feature_tags>`, por lo que incluso la misma plataforma "
 "puede tener múltiples variantes según la configuración."
 
@@ -129834,9 +129953,8 @@ msgid "Light projector textures"
 msgstr "Usar texturas prototipo"
 
 #: ../../docs/tutorials/rendering/renderers.rst:223
-#, fuzzy
 msgid "Contact shadows"
-msgstr "Sombras duras"
+msgstr "Sombras de contacto"
 
 #: ../../docs/tutorials/rendering/renderers.rst:227
 msgid "Global Illumination"
@@ -129998,9 +130116,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/rendering/renderers.rst:356
-#, fuzzy
 msgid "RGBA16F. High dynamic range, good precision."
-msgstr "Iluminación de alto rango dinámico"
+msgstr "RGBA16F. Alto rango dinámico y buena precisión."
 
 #: ../../docs/tutorials/rendering/renderers.rst:361
 #, fuzzy
@@ -130076,16 +130193,14 @@ msgid "Using Viewports"
 msgstr "Usar Viewports"
 
 #: ../../docs/tutorials/rendering/viewports.rst:9
-#, fuzzy
 msgid ""
 "Think of a :ref:`Viewport <class_Viewport>` as a screen onto which the game "
 "is projected. In order to see the game, we need to have a surface on which "
 "to draw it. That surface is the Root Viewport."
 msgstr ""
 "Piensa en las :ref:`Viewports <class_Viewport>` como una pantalla en la que "
-"se proyecta el juego. Para ver el juego necesitamos tener una superficie "
-"sobre la que dibujarlo, esta superficie es el Root :ref:`Viewport "
-"<class_Viewport>`(nodo raíz)."
+"se proyecta el juego. Para ver el juego, necesitamos una superficie sobre la "
+"que dibujarlo. Esa superficie es el viewport raíz."
 
 #: ../../docs/tutorials/rendering/viewports.rst:15
 #, fuzzy
@@ -131406,21 +131521,15 @@ msgstr ""
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:395
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:448
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:478
-#, fuzzy
 msgid ""
 "Note that this will make non-mipmapped textures grainy on low resolution "
 "devices, so make sure to follow the instructions described "
 "in :ref:`doc_multiple_resolutions_reducing_aliasing_on_downsampling`."
 msgstr ""
-"Alternativamente, si estás apuntando principalmente a dispositivos de alta "
-"gama, establece el ancho de ventana base en ``3840`` y la altura de ventana "
-"en ``2160``. Esto te permitirá proporcionar assets 2D de mayor resolución, "
-"lo que resultará en una visualización más nítida a costa de un mayor uso de "
-"memoria y tamaños de archivos. Ten en cuenta que esto hará que las texturas "
-"sin mipmaps se vean granuladas en dispositivos de baja resolución, así que "
-"asegúrate de seguir las instrucciones descritas "
-"en :ref:`doc_multiple_resolutions_reducing_aliasing_on_downsampling` para "
-"reducir el efecto de aliasing."
+"Ten en cuenta que esto hará que las texturas sin mipmaps se vean granuladas "
+"en dispositivos de baja resolución, así que asegúrate de seguir las "
+"instrucciones descritas en "
+":ref:`doc_multiple_resolutions_reducing_aliasing_on_downsampling`."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:399
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:452
@@ -131749,7 +131858,7 @@ msgstr ""
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:555
 msgid "Font and image oversampling"
-msgstr ""
+msgstr "Sobremuestreo de fuentes e imágenes"
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:557
 msgid ""
@@ -131758,6 +131867,11 @@ msgid ""
 "the viewport scale factor changes. This ensures font and image textures "
 "remain crisp at any resolution."
 msgstr ""
+"Godot admite un proceso denominado *sobremuestreo*, que consiste en volver a "
+"renderizar automáticamente las texturas a partir de su fuente vectorial "
+"original cuando cambia el factor de escala del viewport. Esto garantiza que "
+"las texturas de fuentes e imágenes se mantengan nítidas a cualquier "
+"resolución."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:562
 msgid ""
@@ -131765,6 +131879,9 @@ msgid ""
 "unchecking **GUI > Fonts > Dynamic Fonts > Use Oversampling** in the Project "
 "Settings."
 msgstr ""
+"El sobremuestreo de fuentes está habilitado de forma predeterminada, pero se "
+"puede deshabilitar desmarcando **GUI > Fuentes > Fuentes dinámicas > Usar "
+"sobremuestreo** en los ajustes del proyecto."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:565
 msgid ""
@@ -131773,6 +131890,11 @@ msgid ""
 "to :ref:`class_DPITexture` in the Import dock. Other image formats do not "
 "support oversampling, as they store bitmap data instead of vectors."
 msgstr ""
+"El sobremuestreo de imágenes está deshabilitado de forma predeterminada y se "
+"puede habilitar para imágenes específicas en formato SVG cambiando su tipo "
+"de importación a :ref:`class_DPITexture` en el panel Importar. Otros "
+"formatos de imagen no admiten el sobremuestreo, ya que almacenan datos de "
+"mapa de bits en lugar de vectores."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:570
 msgid ""
@@ -131781,6 +131903,11 @@ msgid ""
 "scale factors. This can be disabled by unchecking **View > Auto Resample "
 "CanvasItems** at the top of the 2D editor viewport."
 msgstr ""
+"El editor realiza automáticamente el sobremuestreo al acercar la imagen en "
+"el editor 2D, lo que permite previsualizar cómo se verá el sobremuestreo con "
+"factores de escala específicos. Esto se puede deshabilitar desmarcando "
+"**Ver > Remuestrear automáticamente los CanvasItems** en la parte superior "
+"del viewport del editor 2D."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:575
 msgid ""
@@ -131793,6 +131920,16 @@ msgid ""
 "demanding on the CPU if the scale changes frequently, as the texture has to "
 "be re-rendered each time."
 msgstr ""
+"El sobremuestreo también se puede aplicar según la propiedad Scale de Node2D "
+"o Control. Este comportamiento, denominado *sobremuestreo basado en la "
+"escala*, está deshabilitado de forma predeterminada, pero se puede habilitar "
+"estableciendo **Sobremuestreo con escala** en **Enabled** en el inspector "
+"del nodo deseado. Esto resulta útil para los nodos cuya escala puede cambiar "
+"durante la ejecución, como aquellos que utilizan factores de escala "
+"personalizados para determinados elementos de la interfaz, por ejemplo, las "
+"miras. Sin embargo, ten en cuenta que esto puede exigir mucho a la CPU si la "
+"escala cambia con frecuencia, ya que la textura debe volver a renderizarse "
+"cada vez."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:583
 msgid ""
@@ -131800,6 +131937,10 @@ msgid ""
 "will work, but may result in aliasing on the shorter axis as oversampling is "
 "always applied uniformly."
 msgstr ""
+"Para obtener los mejores resultados, el nodo debe utilizar una escala "
+"uniforme. La escala no uniforme también funcionará, pero puede provocar "
+"aliasing en el eje más corto, ya que el sobremuestreo siempre se aplica de "
+"manera uniforme."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:589
 msgid ""
@@ -131813,19 +131954,29 @@ msgid ""
 "not affect the node's actual scale (as used for input coordinates), but only "
 "its visual representation. Therefore, it is ignored by oversampling."
 msgstr ""
+"La propiedad :ref:`offset_transform_enabled "
+"<class_Control_property_offset_transform_enabled>` de Control se tiene en "
+"cuenta en el sobremuestreo basado en la escala, pero solo si "
+":ref:`offset_transform_visual_only "
+"<class_Control_property_offset_transform_visual_only>` está *deshabilitada*. "
+"Cuando :ref:`offset_transform_visual_only "
+"<class_Control_property_offset_transform_visual_only>` está habilitada, no "
+"afecta a la escala real del nodo (la que se utiliza para las coordenadas de "
+"entrada), sino únicamente a su representación visual. Por lo tanto, el "
+"sobremuestreo la ignora."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:599
 msgid "Reducing aliasing on downsampling"
-msgstr "Reducir el alias en la reducción de la muestra"
+msgstr "Reducir aliasing en la reducción de muestreo"
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:601
 msgid ""
 "If the game has a very high base resolution (e.g. 3840×2160), aliasing might "
 "appear when downsampling to something considerably lower like 1280×720."
 msgstr ""
-"Si el juego tiene una resolución de base muy alta (por ejemplo, 3840×2160), "
-"podría aparecer el \"aliasing\" al reducir la muestra a algo "
-"considerablemente más bajo como 1280×720."
+"Si el juego tiene una resolución de base muy alta (por ejemplo, 3840 × 2160)"
+", podría aparecer aliasing al reducir el muestreo a algo considerablemente "
+"más bajo como 1280 × 720."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:604
 #, fuzzy
@@ -131846,6 +131997,10 @@ msgid ""
 "oversampling as described above. This avoids aliasing by re-rasterizing the "
 "texture when the scale factor changes."
 msgstr ""
+"En el caso de las imágenes SVG, también puedes cambiar su tipo de "
+"importación a :ref:`class_DPITexture` en el panel Import para aprovechar el "
+"sobremuestreo automático descrito anteriormente. Esto evita el aliasing al "
+"volver a rasterizar la textura cuando cambia el factor de escala."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:613
 msgid "Handling aspect ratios"
@@ -131907,6 +132062,13 @@ msgid ""
 "used to improve performance by rendering 3D at a lower resolution, or "
 "improve quality via supersampling."
 msgstr ""
+"Para renderizar elementos 3D a una resolución diferente de la de los "
+"elementos 2D (como la interfaz de usuario), utiliza la funcionalidad de "
+":ref:`escalado de resolución <doc_resolution_scaling>` de Godot. Esto te "
+"permite controlar el factor de escala de resolución utilizado para el 3D sin "
+"necesidad de utilizar un nodo Viewport independiente. Puedes utilizar esta "
+"funcionalidad para mejorar el rendimiento renderizando el 3D a una "
+"resolución más baja o para mejorar la calidad mediante supermuestreo."
 
 #: ../../docs/tutorials/rendering/jitter_stutter.rst:4
 msgid "Fixing jitter, stutter and input lag"
@@ -134102,10 +134264,11 @@ msgid "NAN"
 msgstr "NAN"
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:218
-#, fuzzy
 msgid ""
 "NaN (Not a Number) constant. Used as an impossible result from calculations."
-msgstr "Constante NAN (no es un número). Usada para comparaciones."
+msgstr ""
+"Constante NAN (no es un número). Se utiliza como resultado imposible de "
+"obtener en los cálculos."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:222
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:496
@@ -134650,14 +134813,13 @@ msgid "Shorthand for ``get_node(\"%UniqueNode\")``"
 msgstr "Abreviatura para ``get_node(\"NodePath\")``"
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:374
-#, fuzzy
 msgid ""
 "Integers and floats can have their numbers separated with ``_`` to make them "
 "more readable. The following ways to write numbers are all valid:"
 msgstr ""
-"Los enteros y los reales pueden tener sus números separados con ``_`` para "
-"hacerlos más legibles. Las siguientes formas de escribir los números son "
-"todas válidas::"
+"Los números enteros y de coma flotante pueden escribirse con sus cifras "
+"separados por ``_`` para facilitar su lectura. Las siguientes formas de "
+"escribir números son todas válidas:"
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:384
 msgid "**Regular string literals** can contain the following escape sequences:"
@@ -136648,7 +136810,7 @@ msgstr ""
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:2032
 msgid "Every subpattern has to be comma separated."
-msgstr "Cada sub-patrón tiene que estar separado por comas."
+msgstr "Cada subpatrón debe separarse con comas."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:2034
 msgid ""
@@ -141181,8 +141343,8 @@ msgid ""
 msgstr ""
 "Esto sucede cuando obtienes un nodo hijo. Tomemos un temporizador (timer) "
 "como ejemplo: con código dinámico obtendrás el nodo con ``$Timer``. GDScript "
-"soporta lo comunmente llamado `duck-typing https://es.wikipedia.org/wiki/"
-"Duck_typing`, así que mientras que tu temporizador es de tipo ``Timer``, "
+"soporta lo comunmente llamado `duck-typing <https://es.wikipedia.org/wiki/"
+"Duck_typing>`__, así que mientras que tu temporizador es de tipo ``Timer``, "
 "también es un ``Node`` y un ``Object``, las dos clases de las cual extiende. "
 "Con GDScript dinámico no deberá importarte de qué tipo es el nodo mientras "
 "tenga los métodos que necesites llamar."
@@ -148127,9 +148289,8 @@ msgid "`System.Linq.Enumerable.Select`_"
 msgstr ""
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_collections.rst:148
-#, fuzzy
 msgid "Max"
-msgstr "maximo"
+msgstr "Max"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_collections.rst:149
 #, fuzzy
@@ -159145,15 +159306,14 @@ msgstr ""
 "un uniforme. Las constantes deben ser inicializadas en su declaración."
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:377
-#, fuzzy
 msgid ""
 "Constants cannot be modified and additionally cannot have hints, but "
 "multiple of them (if they have the same type) can be declared in a single "
 "expression."
 msgstr ""
-"Las constantes no pueden ser modificadas y además no pueden tener indicios, "
-"pero varias de ellas (si tienen el mismo tipo) pueden ser declaradas en una "
-"sola expresión, por ejemplo"
+"Las constantes no se pueden modificar ni pueden tener anotaciones de tipos. "
+"Sin embargo, se pueden declarar varias en una misma expresión, siempre que "
+"sean del mismo tipo."
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:384
 msgid "Similar to variables, arrays can also be declared with ``const``."
@@ -159556,10 +159716,9 @@ msgid ""
 "*varying* keyword. To do so you can assign it in the *fragment* and later "
 "use it in the *light* function."
 msgstr ""
-"También es posible enviar datos desde el procesador de fragmentos al "
-"procesador de luz utilizando la palabra clave *varying*. Para hacerlo, "
-"puedes asignar un valor a una variable *varying* en el procesador de "
-"fragmentos y luego utilizarla en la función de luz."
+"También es posible enviar datos desde el procesador *fragment* al procesador "
+"*light* utilizando la palabra clave *varying*. Para hacerlo, puedes "
+"asignarle un valor en *fragment* y luego utilizarla en la función *light*."
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:777
 msgid ""
@@ -162894,11 +163053,12 @@ msgstr ""
 "b) :ref:`🔗<shader_func_distance>`"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:1621
-#, fuzzy
 msgid ""
 "Returns the distance between the two points ``a`` and ``b``, i.e., "
 "``length(b - a);``"
-msgstr "Distancia entre vectores, lo mismo que ``length(a - b)``."
+msgstr ""
+"Devuelve la distancia entre los dos puntos ``a`` y ``b``, es decir, ``length"
+"(b - a);``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:1625
 msgid "The first point."
@@ -164014,10 +164174,10 @@ msgstr ""
 "vec4 p, vec3 dPdx, vec3 dPdy)"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2296
-#, fuzzy
 msgid ""
 "Performs a texture read with projection/LOD and with explicit gradients."
-msgstr "Realiza una lectura de textura con proyección/LOD y con explícitos"
+msgstr ""
+"Realiza una lectura de textura con proyección/LOD y gradientes explícitos."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:0
 msgid ""
@@ -168936,15 +169096,14 @@ msgstr "in vec2 **TEXTURE_PIXEL_SIZE**"
 
 #: ../../docs/tutorials/shaders/shader_reference/canvas_item_shader.rst:128
 #: ../../docs/tutorials/shaders/shader_reference/canvas_item_shader.rst:240
-#, fuzzy
 msgid ""
 "Normalized pixel size of the default 2D texture. For a Sprite2D with a "
 "texture of size 64×32 pixels, ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / 64.0, "
 "1.0 / 32.0)``."
 msgstr ""
-"Tamaño de píxel normalizado de la textura 2D por defecto. Para un Sprite con "
-"una textura de tamaño 64x32px, **TEXTURE_PIXEL_SIZE** = :code:`vec2(1/64, "
-"1/32)`"
+"Tamaño de píxel normalizado de la textura 2D predeterminado. Para un nodo "
+"Sprite2D con una textura de tamaño 64 × 32 píxeles, ``TEXTURE_PIXEL_SIZE`` = "
+"``vec2(1.0 / 64.0, 1.0 / 32.0)``."
 
 #: ../../docs/tutorials/shaders/shader_reference/canvas_item_shader.rst:132
 #: ../../docs/tutorials/shaders/shader_reference/canvas_item_shader.rst:269
@@ -169250,14 +169409,13 @@ msgid "Current texture in use for the CanvasItem."
 msgstr "Textura actual en uso para CanvasItem."
 
 #: ../../docs/tutorials/shaders/shader_reference/canvas_item_shader.rst:320
-#, fuzzy
 msgid ""
 "Normalized pixel size of ``TEXTURE``. For a Sprite2D with a ``TEXTURE`` of "
 "size 64×32 pixels, ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / 64.0, 1.0 / 32.0)``."
 msgstr ""
-"Tamaño de píxel normalizado de la textura 2D por defecto. Para un Sprite con "
-"una textura de tamaño 64x32px, **TEXTURE_PIXEL_SIZE** = :code:`vec2(1/64, "
-"1/32)`"
+"Tamaño de píxel normalizado de ``TEXTURE``. Para un nodo Sprite2D con una "
+"``TEXTURE`` de tamaño 64 × 32 píxeles, ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / "
+"64.0, 1.0 / 32.0)``."
 
 #: ../../docs/tutorials/shaders/shader_reference/canvas_item_shader.rst:326
 msgid "UV for Point Sprite."
@@ -171603,7 +171761,7 @@ msgstr ""
 "Desde un alto nivel, lo que Godot hace es dar al usuario un montón de "
 "parámetros que pueden ser opcionalmente establecidos (``AO``, "
 "``SSS_Strength``, ``RIM``, etc.). Estos parámetros corresponden a diferentes "
-"efectos complejos (oclusión ambiental, dispersión de la sub-superficie, "
+"efectos complejos (oclusión ambiental, dispersión de la subsuperficie, "
 "iluminación del borde, etc.). Cuando no se escribe, el código se desecha "
 "antes de ser compilado y así el shader no incurre en el costo de la "
 "característica extra. Esto hace que sea fácil para los usuarios tener un "
@@ -178293,6 +178451,8 @@ msgid ""
 "Comparison of font rasterization methods. From top to bottom: rasterized "
 "without oversampling, rasterized with oversampling, MSDF"
 msgstr ""
+"Comparación de los métodos de rasterización de fuentes. De arriba abajo: "
+"rasterización sin sobremuestreo, rasterización con sobremuestreo y MSDF"
 
 #: ../../docs/tutorials/ui/gui_using_fonts.rst:387
 msgid ""
@@ -182734,6 +182894,11 @@ msgid ""
 "enable_long_press_as_right_click>` to allow users to perform right-click "
 "actions using a long press gesture."
 msgstr ""
+"Habilita :ref:`input_devices/pointing/android/"
+"enable_long_press_as_right_click "
+"<class_ProjectSettings_property_input_devices/pointing/android/"
+"enable_long_press_as_right_click>` para permitir que los usuarios realicen "
+"acciones de clic derecho mediante un gesto de pulsación larga."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:735
 msgid ""
@@ -184293,6 +184458,13 @@ msgid ""
 "Next change the **XR Mode** to **OpenXR**. If you want to use one-click "
 "deploy (described below), ensure that **Runnable** is enabled."
 msgstr ""
+"Abre **Proyecto** y selecciona **Exportar...**. Haz clic en **Añadir...** y "
+"selecciona **Android**. A continuación, cambia el nombre del preajuste de "
+"exportación por el del dispositivo para el que lo estás configurando, por "
+"ejemplo, **Meta Quest**. Después, habilita **Usar compilación con Gradle**. "
+"A continuación, cambia **Modo XR** a **OpenXR**. Si quieres utilizar la "
+"implementación con un solo clic (descrita más abajo), asegúrate de que "
+"**Ejecutable** esté habilitado."
 
 #: ../../docs/tutorials/xr/deploying_to_android.rst:74
 msgid ""
@@ -188755,9 +188927,8 @@ msgid "trigger"
 msgstr ""
 
 #: ../../docs/tutorials/xr/webxr_intro.rst:145
-#, fuzzy
 msgid "Trigger value between 0.0 and 1.0"
-msgstr "Esto le dará a cada pez una velocidad única entre ``2`` y ``10``."
+msgstr "Valor de activación entre 0.0 y 1.0"
 
 #: ../../docs/tutorials/xr/webxr_intro.rst:147
 msgid "grip_click"
@@ -188772,9 +188943,8 @@ msgid "grip"
 msgstr ""
 
 #: ../../docs/tutorials/xr/webxr_intro.rst:149
-#, fuzzy
 msgid "Grip value between 0.0 and 1.0"
-msgstr "Esto le dará a cada pez una velocidad única entre ``2`` y ``10``."
+msgstr "Valor de agarre entre 0.0 y 1.0"
 
 #: ../../docs/tutorials/xr/webxr_intro.rst:151
 msgid "touchpad_click"
@@ -188845,18 +189015,16 @@ msgid "thumbstick_x"
 msgstr ""
 
 #: ../../docs/tutorials/xr/webxr_intro.rst:165
-#, fuzzy
 msgid "Thumbstick movement in the X direction"
-msgstr "Moverse en la dirección dada."
+msgstr "Movimiento del joystick en el eje X"
 
 #: ../../docs/tutorials/xr/webxr_intro.rst:167
 msgid "thumbstick_y"
 msgstr ""
 
 #: ../../docs/tutorials/xr/webxr_intro.rst:167
-#, fuzzy
 msgid "Thumbstick movement in the Y direction"
-msgstr "Moverse en la dirección dada."
+msgstr "Movimiento del joystick en el eje Y"
 
 #: ../../docs/tutorials/xr/webxr_intro.rst:169
 msgid "thumbstick"
@@ -188890,14 +189058,12 @@ msgid "enable **XR shaders**."
 msgstr "Luego selecciona **Others**."
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:9
-#, fuzzy
 msgid "add an :ref:`class_XROrigin3D`."
-msgstr ":ref:`class_string`"
+msgstr "añade un :ref:`class_XROrigin3D`."
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:10
-#, fuzzy
 msgid "add an :ref:`class_XRCamera3D`."
-msgstr ":ref:`class_CapsuleShape3D`"
+msgstr "añade un :ref:`class_XRCamera3D`."
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:12
 msgid ""
@@ -193827,7 +193993,6 @@ msgstr ""
 "shaders/effects/screen_space_reflection.glsl>`__"
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:705
-#, fuzzy
 msgid ""
 "`servers/rendering/renderer_rd/shaders/effects/"
 "screen_space_reflection_downsample.glsl <https://github.com/godotengine/"
@@ -193835,9 +194000,9 @@ msgid ""
 "screen_space_reflection_downsample.glsl>`__"
 msgstr ""
 "`servers/rendering/renderer_rd/shaders/effects/"
-"screen_space_reflection_scale.glsl <https://github.com/godotengine/godot/"
-"blob/4.2/servers/rendering/renderer_rd/shaders/effects/"
-"screen_space_reflection_scale.glsl>`__"
+"screen_space_reflection_downsample.glsl <https://github.com/godotengine/"
+"godot/blob/4.6/servers/rendering/renderer_rd/shaders/effects/"
+"screen_space_reflection_downsample.glsl>`__"
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:707
 #, fuzzy
@@ -196454,11 +196619,11 @@ msgstr ""
 
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:159
 msgid "**Editor > Scale with Editor Scale**."
-msgstr ""
+msgstr "**Editor > Escalar con escala del editor**."
 
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:160
 msgid "**Editor > Convert Colors with Editor Theme**."
-msgstr "**Editor > Convertir Colores con el Tema del Editor**."
+msgstr "**Editor > Convertir colores con el tema del editor**."
 
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:162
 msgid ""
@@ -198498,11 +198663,11 @@ msgid ""
 "installed from the modules/tts/ directory via git using the following "
 "commands:"
 msgstr ""
-"La biblioteca externa también deberá ser instalada dentro de tu módulo para "
-"que los archivos fuente sean accesibles al compilador, al mismo tiempo que "
+"La biblioteca externa también deberá instalarse dentro de tu módulo para que "
+"los archivos fuente sean accesibles para el compilador, al mismo tiempo que "
 "mantienes el código del módulo autocontenido. Las bibliotecas festival y "
-"*speech_tools* se pueden instalar desde el directorio ``modules/tts/`` a "
-"través de git utilizando los siguientes comandos:"
+"speech_tools se pueden instalar desde el directorio ``modules/tts/`` a "
+"través de Git utilizando los siguientes comandos:"
 
 #: ../../docs/engine_details/engine_api/binding_to_external_libraries.rst:142
 msgid ""
@@ -199478,14 +199643,15 @@ msgid "**editor** module:"
 msgstr "módulo ``editor``:"
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:38
-#, fuzzy
 msgid ""
 "Located under ``<Godot root directory>/platform/android/java/editor``, this "
 "is an **application module** that holds the source code for the `Android and "
 "XR ports <https://godotengine.org/download/android/>`_ of the Godot Editor."
 msgstr ""
-"Ubicado en el ``<Directorio raíz de Godot>/platform/android/java/editor``, "
-"este es un **módulo de aplicación** que posee"
+"Ubicado en ``<Directorio raíz de Godot>/platform/android/java/editor``, este "
+"es un **módulo de aplicación** que contiene el código fuente de las "
+"`versiones para Android y XR <https://godotengine.org/download/android/>`_ "
+"del editor de Godot."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:39
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:44
@@ -199501,14 +199667,14 @@ msgid "**app** module:"
 msgstr "Módulo ``app``:"
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:43
-#, fuzzy
 msgid ""
 "Located under ``<Godot root directory>/platform/android/java/app``, this is "
 "an **application module** that holds the source code for the Android build "
 "templates."
 msgstr ""
-"Ubicado en el ``<Directorio raíz de Godot>/platform/android/java/app``, este "
-"es un **módulo de aplicación** que contiene"
+"Ubicado en ``<Directorio raíz de Godot>/platform/android/java/app``, este es "
+"un **módulo de aplicación** que contiene el código fuente de las plantillas "
+"de compilación para Android."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:47
 #, fuzzy
@@ -199614,6 +199780,8 @@ msgstr ""
 msgid ""
 "Enable :ui:`Gradle Build > Use Gradle Build` in the Android export preset."
 msgstr ""
+"Habilita la opción :ui:`Compilación con Gradle > Usar compilación con "
+"Gradle` en el preajuste de exportación para Android."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:97
 msgid "Set the :ui:`Gradle Build > Export Format` to :ui:`Export AAR`."
@@ -202855,7 +203023,7 @@ msgid ""
 "Install the Python package `mako <https://www.makotemplates.org>`_ which is "
 "needed to generate some files."
 msgstr ""
-"Instale el paquete Python `mako <https://www.makotemplates.org>`_ que es "
+"Instala el paquete Python `mako <https://www.makotemplates.org>`_ que es "
 "necesario para generar algunos archivos."
 
 #: ../../docs/engine_details/development/compiling/compiling_for_windows.rst:242
@@ -205101,9 +205269,9 @@ msgid ""
 "Xcode and need to install iOS support, go to *Xcode -> Settings... -> "
 "Platforms*."
 msgstr ""
-"Ejecuta Xcode una vez e instale la compatibilidad con iOS. Si ya ha "
-"ejecutado Xcode y necesita instalar la compatibilidad con iOS, ve a *Xcode "
-"-> Configuración... -> Plataformas*."
+"Ejecuta Xcode una vez e instala la compatibilidad con iOS. Si ya has "
+"ejecutado Xcode y necesitas instalar la compatibilidad con iOS, ve a "
+"*Xcode -> Configuración... -> Plataformas*."
 
 #: ../../docs/engine_details/development/compiling/compiling_for_ios.rst:25
 msgid ""
@@ -207917,6 +208085,8 @@ msgid ""
 "In the **Project > Export** dialog, **Advanced Options** and **Use Gradle "
 "Build** must be enabled."
 msgstr ""
+"En el diálogo **Proyecto > Exportar**, las opciones **Opciones avanzadas** y "
+"**Usar compilación con Gradle** deben estar habilitadas."
 
 #: ../../docs/engine_details/development/profiling/perfetto.rst:23
 msgid "Point **Android Source Template** to the downloaded export template."
@@ -207962,7 +208132,7 @@ msgstr ""
 
 #: ../../docs/engine_details/development/profiling/perfetto.rst:42
 msgid "**Use Gradle Build** must be disabled"
-msgstr ""
+msgstr "**Usar compilación con Gradle** debe estar deshabilitado"
 
 #: ../../docs/engine_details/development/profiling/perfetto.rst:44
 msgid "Point **Custom Template** to the downloaded export templates."
@@ -208976,6 +209146,12 @@ msgid ""
 "this option is only available for icons in SVG format, as it requires the "
 "use of a vector format to work."
 msgstr ""
+"Para garantizar que el icono se renderice a la escala correcta en pantallas "
+"hiDPI, selecciona el archivo SVG en el panel Sistema de archivos, activa la "
+"opción **Editor > Escalar con la escala del editor** en el panel Importar y "
+"haz clic en :button:`Reimportar`. Ten en cuenta que esta opción solo está "
+"disponible para iconos en formato SVG, ya que requiere el uso de un formato "
+"vectorial para funcionar."
 
 #: ../../docs/engine_details/editor/creating_icons.rst:67
 msgid "Color conversion for light editor themes"
@@ -208989,6 +209165,12 @@ msgid ""
 "click :button:`Reimport`. Note that this option is only available for icons "
 "in SVG format, as it requires the use of a vector format to work."
 msgstr ""
+"Para garantizar que los colores del icono se conviertan cuando se utiliza un "
+"tema claro, selecciona el archivo SVG en el panel Sistema de archivos, "
+"activa la opción **Editor > Convertir colores con el tema del editor** en el "
+"panel Importar y haz clic en :button:`Reimportar`. Ten en cuenta que esta "
+"opción solo está disponible para iconos en formato SVG, ya que requiere el "
+"uso de un formato vectorial para funcionar."
 
 #: ../../docs/engine_details/editor/creating_icons.rst:76
 msgid "Icon optimization"
@@ -211811,9 +211993,8 @@ msgid "Asset Summary"
 msgstr "Resumen"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:175
-#, fuzzy
 msgid "Detailed description"
-msgstr "Descripción detallada."
+msgstr "Descripción detallada"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:177
 msgid "Asset type (Full Project or Addon)"

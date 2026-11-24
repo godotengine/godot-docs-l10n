@@ -312,7 +312,7 @@ msgstr ""
 "Project-Id-Version: French (Godot Engine)\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-12 18:18+0100\n"
-"PO-Revision-Date: 2026-11-12 17:09+0000\n"
+"PO-Revision-Date: 2026-11-24 22:35+0000\n"
 "Last-Translator: Lewis Bertin <lewis@tactiqual.tech>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/fr/>\n"
@@ -321,7 +321,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -89293,29 +89293,24 @@ msgid "``popup/*/text``;"
 msgstr ""
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:265
-#, fuzzy
 msgid "``title``;"
-msgstr "``Scale``"
+msgstr "``title``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:266
-#, fuzzy
 msgid "``filters``;"
-msgstr "filter"
+msgstr "``filters``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:267
-#, fuzzy
 msgid "``script``;"
-msgstr "`<description>`"
+msgstr "``script``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:268
-#, fuzzy
 msgid "``item_*/text``;"
-msgstr "``{texte}``"
+msgstr "``item_*/text``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:269
-#, fuzzy
 msgid "``accessibility_name``;"
-msgstr "``--accessibility <mode>``"
+msgstr "``accessibility_name``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:270
 #, fuzzy
@@ -191820,9 +191815,8 @@ msgid "**Mesh LOD determination C++ code:**"
 msgstr "**Code C++ de détermination de niveau de détail d'un mesh :**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:4
-#, fuzzy
 msgid "2D coordinate systems and 2D transforms"
-msgstr "Systèmes de coordonnées (2D)"
+msgstr "Systèmes de coordonnées 2D et transformations 2D"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:9
 msgid ""
@@ -191830,6 +191824,9 @@ msgid ""
 "transforms that are built in. The basic concepts are covered "
 "in :ref:`doc_viewport_and_canvas_transforms`."
 msgstr ""
+"Voici une présentation détaillée des systèmes de coordonnées 2D et des "
+"transformations 2D intégrés au moteur. Les notions de base sont traitées "
+"dans :ref:`doc_viewport_and_canvas_transforms`."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:12
 msgid ""
@@ -191839,11 +191836,15 @@ msgid ""
 "deeper understanding, the :ref:`doc_matrices_and_transforms` tutorial offers "
 "insights to the underlying functionality."
 msgstr ""
+"Les :ref:`Transform2D <class_Transform2D>` sont des matrices qui "
+"convertissent des coordonnées d'un système de coordonnées vers un autre. "
+"Pour les utiliser, il est utile de connaître les systèmes de coordonnées "
+"disponibles dans Godot. Pour aller plus loin, le tutoriel "
+":ref:`doc_matrices_and_transforms` présente le fonctionnement sous-jacent."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:18
-#, fuzzy
 msgid "Godot 2D coordinate systems"
-msgstr "Système de coordonnées"
+msgstr "Systèmes de coordonnées 2D de Godot"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:20
 msgid ""
@@ -191857,6 +191858,16 @@ msgid ""
 "and :ref:`ParallaxBackground<class_ParallaxBackground>` all of which also "
 "influence transforms."
 msgstr ""
+"La figure suivante présente un aperçu des systèmes de coordonnées 2D de "
+"Godot, ainsi que des transformations des nœuds, des fonctions de "
+"transformation et des fonctions liées aux systèmes de coordonnées. À gauche "
+"se trouve l'écran du gestionnaire de fenêtres du système d'exploitation, et "
+"à droite les :ref:`CanvasItems <class_CanvasItem>`. Pour simplifier, cette "
+"figure n'inclut pas :ref:`SubViewport <class_SubViewport>`, "
+":ref:`SubViewportContainer <class_SubViewportContainer>`, "
+":ref:`ParallaxLayer<class_ParallaxLayer>` et "
+":ref:`ParallaxBackground<class_ParallaxBackground>`, qui influencent eux "
+"aussi les transformations."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:27
 msgid ""
@@ -191866,15 +191877,20 @@ msgid ""
 "combinations possible, like deeply nested Window and SubViewports, however "
 "this example intends to provide an overview of the methodology in general."
 msgstr ""
+"La figure repose sur un arbre de nœuds de la forme suivante : ``Root Window "
+"(embed Windows)`` ⇒ ``Window (don't embed Windows)`` ⇒ ``CanvasLayer`` ⇒ "
+"``CanvasItem`` ⇒ ``CanvasItem`` ⇒ ``CanvasItem``. D'autres combinaisons, "
+"plus complexes, sont possibles, comme des Window et des SubViewport "
+"profondément imbriqués, mais cet exemple vise à présenter la méthodologie "
+"dans ses grandes lignes."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:35
 msgid "Click graphic to enlarge."
 msgstr "Cliquez sur le graphique pour l'élargir."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:37
-#, fuzzy
 msgid "**Item Coordinates**"
-msgstr "Coordonnées"
+msgstr "**Coordonnées de l'élément**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:38
 msgid ""
@@ -191885,9 +191901,8 @@ msgstr ""
 "<class_CanvasItem>`."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:40
-#, fuzzy
 msgid "**Parent Item Coordinates**"
-msgstr "Coordonnée Suivante"
+msgstr "**Coordonnées de l'élément parent**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:41
 msgid ""
@@ -191896,11 +191911,15 @@ msgid ""
 "transformations of their parent *CanvasItems*. An exceptions "
 "is :ref:`CanvasItems.top_level <class_CanvasItem_property_top_level>`."
 msgstr ""
+"Il s'agit du système de coordonnées local du *CanvasItem* parent. Lors du "
+"positionnement de *CanvasItems* dans le *Canvas*, ceux-ci héritent "
+"généralement des transformations de leurs *CanvasItems* parents. Une "
+"exception existe avec :ref:`CanvasItems.top_level "
+"<class_CanvasItem_property_top_level>`."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:46
-#, fuzzy
 msgid "**Canvas Coordinates**"
-msgstr "Coordonnées"
+msgstr "**Coordonnées du canevas**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:47
 msgid ""
@@ -191909,22 +191928,24 @@ msgid ""
 "have a canvas coordinate system. These are also called world coordinates. A "
 "*Viewport* can contain multiple *Canvases* with different coordinate systems."
 msgstr ""
+"Comme indiqué dans le tutoriel précédent :ref:`doc_canvas_layers`, il existe "
+"deux types de canevas (le canevas du *Viewport* et le canevas du "
+"*CanvasLayer*), et chacun possède un système de coordonnées de canevas. On "
+"les appelle aussi coordonnées monde. Un *Viewport* peut contenir plusieurs "
+"*Canvases* ayant des systèmes de coordonnées différents."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:52
 msgid "**Viewport Coordinates**"
 msgstr "**Coordonnées du viewport**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:53
-#, fuzzy
 msgid "This is the coordinate system of the :ref:`Viewport <class_Viewport>`."
 msgstr ""
-"et ensuite en sélectionnant le :ref:`Viewport <class_Viewport>` que vous "
-"voulez utiliser."
+"Il s'agit du système de coordonnées du :ref:`Viewport <class_Viewport>`."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:55
-#, fuzzy
 msgid "**Camera Coordinates**"
-msgstr "Coordonnées"
+msgstr "**Coordonnées de la caméra**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:56
 msgid ""
@@ -208442,12 +208463,10 @@ msgid "Asset Store"
 msgstr "Asset Store"
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:4
-#, fuzzy
 msgid "About the Asset Store"
-msgstr "À propos de la bibliothèque d'Asset"
+msgstr "À propos de l'Asset Store"
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:9
-#, fuzzy
 msgid ""
 "The Godot Asset Store is a repository of user-submitted Godot addons, "
 "scripts, tools, and other resources, collectively referred to as assets. "
@@ -208455,23 +208474,21 @@ msgid ""
 "engine, but can also be accessed at Godot's `official website <https://"
 "store.godotengine.org>`_."
 msgstr ""
-"La Godot Asset Library, également connue sous le nom d'AssetLib, est un "
-"dépôt de modules d'extension, de scripts, d'outils et d'autres ressources "
-"Godot soumis par les utilisateurs, collectivement appelés assets. Tous les "
-"utilisateurs de Godot peuvent les télécharger directement à partir du "
-"moteur, mais ils peuvent également y accéder sur le `site officiel de Godot "
-"<https://godotengine.org/asset-library/asset>`_."
+"Le Godot Asset Store est un dépôt d'addons, de scripts, d'outils et d'autres "
+"ressources Godot soumis par les utilisateurs, appelés collectivement assets. "
+"Ils sont disponibles en téléchargement pour tous les utilisateurs de Godot "
+"directement depuis le moteur, mais on peut aussi y accéder sur le `site "
+"officiel de Godot <https://store.godotengine.org>`_."
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:14
-#, fuzzy
 msgid ""
 "This set of pages will cover how to use the Asset Store (both from inside "
 "Godot, and on the website), how you can submit your own assets, and what the "
 "guidelines for submission are."
 msgstr ""
-"Ces pages expliquent comment utiliser l'AssetLib (à la fois depuis Godot et "
-"sur le site web), comment vous pouvez soumettre vos propres assets et "
-"quelles sont les directives à suivre pour les soumettre."
+"Ces pages expliquent comment utiliser l'Asset Store (à la fois depuis Godot "
+"et sur le site web), comment soumettre vos propres assets et quelles sont "
+"les directives à suivre pour les soumettre."
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:18
 msgid ""
@@ -208480,42 +208497,40 @@ msgid ""
 "currently private, you can however submit bug reports and discuss new "
 "features `here <https://github.com/godotengine/godot-asset-store-tracker>`_."
 msgstr ""
+"Notez que l'Asset Store est actuellement en bêta. Il peut présenter divers "
+"points de friction, des bugs et des problèmes d'utilisation. Le code de la "
+"boutique elle-même n'est pas public, mais vous pouvez signaler des bugs et "
+"discuter de nouvelles fonctionnalités `ici <https://github.com/godotengine/"
+"godot-asset-store-tracker>`_."
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:25
-#, fuzzy
 msgid "There are, broadly, two different types of assets you can post."
-msgstr ""
-"Soyez averti qu’il y a, en gros, deux types d’assets différents que vous "
-"pouvez publier."
+msgstr "Il existe, en gros, deux types d'assets que vous pouvez publier."
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:27
-#, fuzzy
 msgid ""
 "Assets labeled as \"Templates\" appear under the \"Asset Store\" tab in the "
 "Godot Project Manager. These assets are standalone Godot projects that can "
 "run by themselves."
 msgstr ""
-"Les assets intitulés « Templates », « Projects » ou « Demos » apparaissent "
-"sous l’onglet « Projets de la bibliothèque de ressources » du gestionnaire "
-"de projets de Godot. Ces ressources sont des projets Godot indépendants qui "
-"peuvent fonctionner tout seuls."
+"Les assets intitulés \"Templates\" apparaissent sous l'onglet \"Bibliothèque "
+"d'Assets\" du gestionnaire de projets de Godot. Ces assets sont des projets "
+"Godot autonomes qui peuvent fonctionner par eux-mêmes."
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:31
-#, fuzzy
 msgid ""
 "Other assets show up inside the Godot editor under the \"Asset Store\" main "
 "screen tab, next to \"2D\", \"3D\", and \"Script\". These assets are meant "
 "to be downloaded and placed into an existing Godot project."
 msgstr ""
-"D’autres assets sont présents dans l’éditeur de Godot sous l’onglet "
-"« AssetLib » de l’écran principal, à côté de « 2D », « 3D » et « Script ». "
-"Ces assets sont destinés à être téléchargés et placés dans un projet Godot "
-"existant."
+"Les autres assets apparaissent dans l'éditeur de Godot, sous l'onglet "
+"\"Bibliothèque d'Assets\" de l'écran principal, à côté de \"2D\", \"3D\" et "
+"\"Script\". Ces assets sont destinés à être téléchargés et placés dans un "
+"projet Godot existant."
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:36
-#, fuzzy
 msgid "The old Asset library"
-msgstr "Bibliothèque d'assets"
+msgstr "L'ancienne Asset Library"
 
 #: ../../docs/community/asset_store/what_is_asset_store.rst:38
 msgid ""
@@ -208524,23 +208539,24 @@ msgid ""
 "new Asset Store automatically. All authors must re-upload their assets to "
 "the new store."
 msgstr ""
+"L'Asset Store succède à l'Asset Library. Pour l'instant, la bibliothèque "
+"reste en ligne et accessible. Les assets n'ont **pas** été transférés "
+"automatiquement vers la nouvelle boutique. Tous les auteurs doivent les "
+"téléverser à nouveau sur le nouvel Asset Store."
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:4
-#, fuzzy
 msgid "Using the Asset Store Website"
-msgstr "Utilisation de l'Asset Library"
+msgstr "Utiliser le site web de l'Asset Store"
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:9
-#, fuzzy
 msgid ""
 "As mentioned before, you can access the web frontend of the Asset Store on "
 "`Godot's official website <https://store.godotengine.org>`_. This is what it "
 "looks like when you first visit it:"
 msgstr ""
 "Comme mentionné précédemment, vous pouvez accéder à l'interface web de "
-"l'Asset Library sur `le site officiel de Godot <https://godotengine.org/"
-"asset-library/asset>`_. Voici à quoi elle ressemble lorsque vous la visitez "
-"pour la première fois :"
+"l'Asset Store sur le `site officiel de Godot <https://store.godotengine.org>"
+"`_. Voici à quoi elle ressemble lors de votre première visite :"
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:18
 msgid ""
@@ -208548,18 +208564,24 @@ msgid ""
 "either type in the name of something specific you're looking for, or a tag "
 "such as ``2D``."
 msgstr ""
+"La barre de recherche en haut de la page permet de trouver des assets. Vous "
+"pouvez saisir le nom de ce que vous recherchez, ou un tag tel que ``2D``."
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:26
 msgid ""
 "You can also click on any tag a project has to pull up a search of other "
 "assets with that tag."
 msgstr ""
+"Vous pouvez aussi cliquer sur n'importe quel tag d'un projet pour afficher "
+"une recherche des autres assets portant ce tag."
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:36
 msgid ""
 "You'll immediately notice media showing off the asset in the center of the "
 "screen. Below that are 3 tabs, the description, changelog, and reviews."
 msgstr ""
+"Les médias présentant l'asset s'affichent immédiatement au centre de "
+"l'écran. En dessous, 3 onglets : la description, le changelog et les avis."
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:39
 msgid ""
@@ -208567,6 +208589,9 @@ msgid ""
 "source code link if applicable, download button, and the option to add it to "
 "your library if you're logged in."
 msgstr ""
+"Le panneau de gauche contient l'auteur de l'asset, les tags, la licence, le "
+"lien vers le code source le cas échéant, le bouton de téléchargement et "
+"l'option d'ajouter l'asset à votre bibliothèque si vous êtes connecté."
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:43
 msgid ""
@@ -208575,25 +208600,30 @@ msgid ""
 "removal, such as copyright infringement, theft, or impersonation. This is "
 "**not** for bug reports for the asset itself."
 msgstr ""
+"Si vous êtes connecté, un bouton \"Flag this Asset\" se trouve sous ce "
+"panneau. Utilisez-le pour signaler un asset présentant un problème pouvant "
+"justifier son retrait, comme une violation du droit d'auteur, un vol ou une "
+"usurpation d'identité. Il n'est **pas** destiné aux rapports de bugs de "
+"l'asset lui-même."
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:51
-#, fuzzy
 msgid ""
 "In order to upload assets to the Asset Store, leave reviews on assets, and "
 "report assets, you need to login. You do **not** need to be logged in to "
 "browse and download the assets."
 msgstr ""
-"Pour télécharger des assets dans l'AssetLib, vous devez être connecté et "
-"pour ce faire, vous avez besoin d'un compte d'utilisateur enregistré. À "
-"l'avenir, cela pourra également vous donner accès à d'autres "
-"fonctionnalités, telles que commenter ou évaluer les assets existants. Vous "
-"n'avez *pas* besoin d'être connecté pour parcourir et télécharger les assets."
+"Pour téléverser des assets sur l'Asset Store, laisser des avis ou signaler "
+"des assets, vous devez vous connecter. Vous n'avez **pas** besoin d'être "
+"connecté pour parcourir et télécharger les assets."
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:55
 msgid ""
 "The login/registration page can be accessed from any page, just click the "
 "button on the top right of the website, next to the \"upload asset\" button."
 msgstr ""
+"La page de connexion et d'inscription est accessible depuis n'importe quelle "
+"page : il suffit de cliquer sur le bouton en haut à droite du site, à côté "
+"du bouton \"upload asset\"."
 
 #: ../../docs/community/asset_store/using_asset_store_website.rst:60
 msgid ""
@@ -208601,11 +208631,13 @@ msgid ""
 "already have, such as GitHub and GitLab, or you can create a new account "
 "specifically for the Asset Store."
 msgstr ""
+"Plusieurs options de connexion permettent d'utiliser des comptes existants, "
+"comme GitHub ou GitLab, ou vous pouvez créer un nouveau compte "
+"spécifiquement pour l'Asset Store."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:4
-#, fuzzy
 msgid "Using the Asset Store in the Engine"
-msgstr "Comment les scripts fonctionnent dans le moteur"
+msgstr "Utiliser l'Asset Store dans le moteur"
 
 #: ../../docs/community/asset_store/using_in_editor.rst:7
 msgid "Accessing it"
@@ -208623,51 +208655,48 @@ msgid "As well as within the editor."
 msgstr "Ainsi que depuis l'éditeur."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:17
-#, fuzzy
 msgid ""
 "The Project Manager's :button:`Asset Store` tab will only display assets "
 "that are standalone projects. This is denoted on the Asset Store with the "
 "*Template* tag."
 msgstr ""
-"L'onglet **Projets de la bibliothèque de ressources** du gestionnaire de "
-"projet n'affiche que les ressources qui sont des projets autonomes. Ceci est "
-"indiqué dans la bibliothèque de ressources par les catégories *Modèles*, "
-"*Démos* et *Projets*."
+"L'onglet :button:`Bibliothèque d'Assets` du gestionnaire de projets "
+"n'affiche que les assets qui sont des projets autonomes. Ceci est indiqué "
+"sur l'Asset Store par le tag *Template*."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:20
-#, fuzzy
 msgid ""
 "The editor's :button:`Asset Store` tab will only display assets that are "
 "*not* standalone projects. In other words, it will display assets from all "
 "categories except *Templates*."
 msgstr ""
-"L'onglet **AssetLib** de l'éditeur n'affiche que les ressources qui ne sont "
-"*pas* des projets autonomes. En d'autres termes, il affichera les ressources "
-"de toutes les catégories sauf *Modèles*, *Démos* et *Projets*."
+"L'onglet :button:`Bibliothèque d'Assets` de l'éditeur n'affiche que les "
+"assets qui ne sont *pas* des projets autonomes. En d'autres termes, il "
+"affiche les assets de toutes les catégories sauf *Templates*."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:23
 msgid ""
 "If this is the first time you've ever needed the engine to access the "
 "internet, you'll need to click the :button:`Go Online` button."
 msgstr ""
+"Si c'est la première fois que le moteur doit accéder à Internet, vous devrez "
+"cliquer sur le bouton :button:`Passer en mode en ligne`."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:29
 msgid "Downloading and installing assets"
 msgstr "Télécharger et installer des ressources"
 
 #: ../../docs/community/asset_store/using_in_editor.rst:31
-#, fuzzy
 msgid ""
 "Click on an asset, and Godot will fetch info about it from the Asset Store. "
 "Once it's finished, you will see a window similar to what the Asset Store "
 "website looks like, with some differences:"
 msgstr ""
-"Cliquez dessus, et Godot ira chercher des informations sur les assets dans "
-"l'AssetLib. Une fois terminé, vous verrez une fenêtre similaire à celle du "
-"site AssetLib, avec quelques différences :"
+"Cliquez sur un asset, et Godot récupérera les informations le concernant "
+"depuis l'Asset Store. Une fois l'opération terminée, vous verrez une fenêtre "
+"semblable au site de l'Asset Store, avec quelques différences :"
 
 #: ../../docs/community/asset_store/using_in_editor.rst:37
-#, fuzzy
 msgid ""
 "Similarly to the web version of the Asset Store, here you can search for "
 "assets by category or name, and sort them by things such as name or edit "
@@ -208675,37 +208704,34 @@ msgid ""
 "real-time (you do not have to press :button:`Search` after every change to "
 "your search query for the changes to take effect)."
 msgstr ""
-"Notamment, vous ne pouvez récupérer des assets que pour la version actuelle "
-"de Godot que vous utilisez. Les projets, démos et modèles peuvent être "
-"téléchargés à partir de la vue Gestionnaire de projet de l'AssetLib. Des "
-"addons (outils, scripts, matériel, etc.) peuvent être téléchargés à partir "
-"de l'AssetLib dans le projet et ajoutés au projet en cours. En outre, "
-"contrairement à l'utilisation de l'interface web, les résultats de la "
-"recherche sont mis à jour en temps réel (il n'est pas nécessaire d'appuyer "
-"sur la touche Recherche après chaque modification de votre requête de "
-"recherche pour que les changements aient lieu)."
+"Comme pour la version web de l'Asset Store, vous pouvez ici rechercher des "
+"assets par catégorie ou par nom, et les trier selon des critères tels que le "
+"nom ou la date de modification. Contrairement à l'interface web, les "
+"résultats de recherche sont mis à jour en temps réel (il n'est pas "
+"nécessaire d'appuyer sur :button:`Rechercher` après chaque modification de "
+"votre requête pour que les changements prennent effet)."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:47
-#, fuzzy
 msgid ""
 "If you click on the :button:`Download` button, Godot will fetch an archive "
 "of the asset, and will track download progress of it at the bottom of the "
 "editor window. If the download fails, you can retry it using "
 "the :button:`Retry` button."
 msgstr ""
-"Si vous cliquez sur le bouton Installer, Godot ira chercher une archive de "
-"l'asset, et suivra la progression du téléchargement de celui-ci au bas de la "
-"fenêtre de l'éditeur. Si le téléchargement échoue, vous pouvez le réessayer "
-"en utilisant le bouton Réessayer."
+"Si vous cliquez sur le bouton :button:`Télécharger`, Godot récupère une "
+"archive de l'asset et suit la progression du téléchargement en bas de la "
+"fenêtre de l'éditeur. Si le téléchargement échoue, vous pouvez le relancer "
+"avec le bouton :button:`Réessayer`."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:51
 msgid ""
 "When it finishes downloading, the Configure Asset window will open "
 "automatically."
 msgstr ""
+"Une fois le téléchargement terminé, la fenêtre Configurer l'asset s'ouvre "
+"automatiquement."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:55
-#, fuzzy
 msgid ""
 "Here you can see a list of all the files that will be installed. If you "
 "click on the arrow on the top left, it will open a window where you can tick "
@@ -208713,29 +208739,27 @@ msgid ""
 "be installed will be shown in red, and hovering over them will show you a "
 "message stating why it cannot be installed."
 msgstr ""
-"Vous trouverez ici une liste de tous les fichiers qui seront installés. Vous "
-"pouvez cocher tous les fichiers que vous ne souhaitez pas installer, et "
-"Godot vous informera également de tout problème concernant les fichiers "
-"qu'il ne peut pas installer. Ces fichiers s'affichent en rouge, et si vous "
-"les survolez, un message vous indique pourquoi ils ne peuvent pas être "
-"installés."
+"Vous voyez ici la liste de tous les fichiers qui seront installés. Si vous "
+"cliquez sur la flèche en haut à gauche, une fenêtre s'ouvre, dans laquelle "
+"vous pouvez cocher les fichiers que vous ne souhaitez pas installer. Les "
+"fichiers qui ne peuvent pas être installés s'affichent en rouge, et un "
+"survol de ces fichiers affiche un message indiquant la raison de cette "
+"impossibilité."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:63
-#, fuzzy
 msgid ""
 "Once you are done, you can press the :button:`Install` button, which will "
 "unzip all the files in the archive, and import any assets contained in it, "
 "such as images or 3D models. Once this is done, you should see a message "
 "stating that the package installation is complete."
 msgstr ""
-"Une fois que vous avez terminé, vous pouvez appuyer sur le bouton Installer, "
-"ce qui dézippera tous les fichiers de l'archive et importera tous les "
-"éléments contenus dans celle-ci, tels que les images ou les modèles 3D. Une "
-"fois que cela est fait, vous devriez voir un message indiquant que "
-"l'installation du paquet est terminée."
+"Une fois cela fait, vous pouvez cliquer sur le bouton :button:`Installer`, "
+"qui décompresse tous les fichiers de l'archive et importe les ressources "
+"qu'elle contient, comme des images ou des modèles 3D. Une fois l'opération "
+"terminée, vous devriez voir un message indiquant que l'installation du "
+"paquet est terminée."
 
 #: ../../docs/community/asset_store/using_in_editor.rst:70
-#, fuzzy
 msgid ""
 "You may also use the :button:`Import` button to import asset archives "
 "obtained elsewhere (such as downloading them directly from the Asset Store "
@@ -208743,11 +208767,11 @@ msgid ""
 "procedure as with the assets downloaded directly via Godot that we just "
 "covered."
 msgstr ""
-"Vous pouvez également utiliser le bouton Importer pour importer des archives "
-"d'assets obtenues ailleurs (par exemple en les téléchargeant directement "
-"depuis l'interface web d'AssetLib), ce qui vous fera suivre la même "
-"procédure d'installation de paquets que pour les assets téléchargés "
-"directement via Godot que nous venons de couvrir."
+"Vous pouvez aussi utiliser le bouton :button:`Importer` pour importer des "
+"archives d'assets obtenues ailleurs (par exemple en les téléchargeant "
+"directement depuis l'interface web de l'Asset Store). Vous suivrez alors la "
+"même procédure d'installation du paquet que pour les assets téléchargés "
+"directement via Godot, que nous venons de voir."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:4
 msgid "Submitting to the Asset Store"
@@ -208874,13 +208898,12 @@ msgid "The publisher URL Slug in that is \"godot-xr\"."
 msgstr "Le slug d'URL de l'éditeur dans ce lien est \"godot-xr\"."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:142
-#, fuzzy
 msgid ""
 "**Asset Name**: The name of your asset. Should be a unique, descriptive "
 "title of what your asset is."
 msgstr ""
-"Le nom de votre asset. Il doit s'agir d'un titre unique et descriptif de "
-"votre asset."
+"**Asset Name** : le nom de votre asset. Il doit s'agir d'un titre unique et "
+"descriptif de ce qu'est votre asset."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:145
 msgid ""
@@ -208888,10 +208911,13 @@ msgid ""
 "Tools asset has the following URL: ``https://store.godotengine.org/asset/"
 "godot-xr/godot-xr-tools/``"
 msgstr ""
+"**Asset URL** : la manière dont l'asset apparaît dans son lien. Par exemple, "
+"l'asset XR Tools a l'URL suivante : ``https://store.godotengine.org/asset/"
+"godot-xr/godot-xr-tools/``"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:148
 msgid "The asset URL for that link is \"godot-xr-tools\"."
-msgstr ""
+msgstr "L'URL de l'asset pour ce lien est \"godot-xr-tools\"."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:150
 msgid ""
@@ -208900,11 +208926,14 @@ msgid ""
 "page, where you can edit almost everything about how it will appear on the "
 "store, as well as upload different versions."
 msgstr ""
+"Une fois ces champs renseignés, lisez les conditions d'utilisation, acceptez-"
+"les, puis cliquez sur \"Continue\". Vous arriverez sur la page de gestion de "
+"l'asset, où vous pourrez modifier presque tout ce qui concerne son affichage "
+"sur la boutique, et téléverser différentes versions."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:158
-#, fuzzy
 msgid "Management pages"
-msgstr "Gestion de la mémoire"
+msgstr "Pages de gestion"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:163
 msgid ""
@@ -208912,21 +208941,27 @@ msgid ""
 "analytics including how many times it's been downloaded, page visits, and "
 "the number of people who have added it to their library."
 msgstr ""
+"L'onglet overview vous permet de soumettre votre asset pour examen. Vous "
+"pouvez aussi consulter des statistiques, notamment le nombre de "
+"téléchargements, de visites de la page et de personnes qui l'ont ajouté à "
+"leur bibliothèque."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:167
 msgid "You can also delete the asset at the bottom of the page from this tab."
 msgstr ""
+"Vous pouvez aussi supprimer l'asset depuis cet onglet, en bas de la page."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:172
 msgid ""
 "This tab is where you set up the following general information about your "
 "asset:"
 msgstr ""
+"Cet onglet vous permet de renseigner les informations générales suivantes "
+"sur votre asset :"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:174
-#, fuzzy
 msgid "Asset Summary"
-msgstr "Résumé"
+msgstr "Résumé de l'asset"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:175
 msgid "Detailed description"
@@ -208934,32 +208969,33 @@ msgstr "Une description détaillée"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:177
 msgid "Asset type (Full Project or Addon)"
-msgstr ""
+msgstr "Type d'asset (Full Project ou Addon)"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:178
-#, fuzzy
 msgid "License"
-msgstr "**License** :"
+msgstr "Licence"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:179
-#, fuzzy
 msgid "Link to source code"
-msgstr "Lien vers une méthode"
+msgstr "Lien vers le code source"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:180
 msgid "AI usage disclosure (This is **mandatory** if you use AI)"
 msgstr ""
+"Déclaration d'utilisation de l'IA (**obligatoire** si vous utilisez l'IA)"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:183
-#, fuzzy
 msgid "Media"
-msgstr "Medium"
+msgstr "Médias"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:185
 msgid ""
 "The media tab is where you upload your thumbnail, screenshots, an image for "
 "the featured page if you want, and link to a YouTube video if you have one."
 msgstr ""
+"L'onglet médias vous permet de téléverser votre vignette, vos captures "
+"d'écran, une image pour la page mise en avant si vous le souhaitez, et de "
+"renseigner un lien vers une vidéo YouTube si vous en avez une."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:191
 msgid ""
@@ -208968,15 +209004,19 @@ msgid ""
 "version (and maximum if applicable). There is also an additional information "
 "field for anything miscellaneous."
 msgstr ""
+"C'est ici que vous téléversez les fichiers de l'asset. Pour chaque version "
+"téléversée, vous pouvez lui donner un nom, rédiger un changelog et indiquer "
+"la version minimale de Godot (et la version maximale, le cas échéant). Un "
+"champ d'informations complémentaires permet également d'ajouter tout élément "
+"divers."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:196
 msgid "Each individual version has a maximum file size of 1GB."
-msgstr ""
+msgstr "Chaque version a une taille maximale de 1 Go."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:199
-#, fuzzy
 msgid "Pricing"
-msgstr "Orienté vers"
+msgstr "Tarification"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:201
 msgid ""
@@ -208985,23 +209025,28 @@ msgid ""
 "such as Patreon or Ko-Fi. You can also disable reviews if you want (in the "
 "future paid assets will **not** have this option)."
 msgstr ""
+"Les assets payants ne peuvent pas encore être téléversés, mais certains "
+"paramètres concernent les assets gratuits. Vous pouvez renvoyer vers un "
+"autre site où vous acceptez des dons, comme Patreon ou Ko-Fi. Vous pouvez "
+"aussi désactiver les avis si vous le souhaitez (à l'avenir, les assets "
+"payants n'auront **pas** cette option)."
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:207
-#, fuzzy
 msgid "Submitting for review"
-msgstr "Soumettre"
+msgstr "Soumission pour examen"
 
 #: ../../docs/community/asset_store/submitting_to_asset_store.rst:209
-#, fuzzy
 msgid ""
 "Once you are done, press \"Submit\". Your asset will be entered into the "
 "review queue. You will be informed when your asset is reviewed. If it was "
 "rejected, you will be told why that may have been, and you will be able to "
 "submit it again with the appropriate changes."
 msgstr ""
-"Vous serez informé lorsque votre asset sera examiné. S'il a été rejeté, vous "
-"serez informé de la raison de ce rejet et vous pourrez la soumettre à "
-"nouveau avec les modifications appropriées."
+"Une fois terminé, cliquez sur \"Submit\". Votre asset est alors placé dans "
+"la file d'attente de relecture. Vous serez informé lorsque votre asset aura "
+"été examiné. S'il a été rejeté, vous serez informé de la raison probable de "
+"ce rejet, et vous pourrez le soumettre à nouveau après avoir effectué les "
+"modifications appropriées."
 
 #: ../../docs/community/asset_store/faq.rst:7
 msgid "General store questions"
@@ -209254,17 +209299,16 @@ msgid "Tutorials and resources"
 msgstr "Tutoriels et ressources"
 
 #: ../../docs/community/tutorials.rst:6
-#, fuzzy
 msgid ""
 "This is a list of third-party tutorials and resources created by the Godot "
 "community. For resources, remember that there is the official `Godot Asset "
 "Store <https://store.godotengine.org/>`_ full of official and community "
 "resources too!"
 msgstr ""
-"Voici une liste de tutoriels et de ressources tiers créés par la communauté "
-"Godot. Pour les ressources, rappelez-vous qu’il existe une bibliothèque "
-"officielle `Godot Asset Library <https://godotengine.org/asset-library/"
-"asset>`_, également remplie de ressources officielles et communautaires !"
+"Voici une liste de tutoriels et de ressources tierces créés par la "
+"communauté Godot. Pour les ressources, n'oubliez pas qu'il existe aussi le "
+"`Godot Asset Store <https://store.godotengine.org/>`_ officiel, qui regroupe "
+"de nombreuses ressources officielles et communautaires !"
 
 #: ../../docs/community/tutorials.rst:11
 msgid ""
@@ -209291,7 +209335,6 @@ msgstr ""
 "communauté et souvent recommandés comme une introduction douce aux débutants."
 
 #: ../../docs/community/tutorials.rst:18
-#, fuzzy
 msgid ""
 "GDQuest's *Learn GDScript From Zero* is a free and open source interactive "
 "tutorial for absolute beginners to learn to program with Godot's GDScript "
@@ -209299,11 +209342,11 @@ msgid ""
 "learn-godot-gdscript>`__  or `in the browser <https://gdquest.github.io/"
 "learn-gdscript>`__."
 msgstr ""
-"*Learn GDScript From Zero* par GDQuest est un tutoriel interactif gratuit et "
-"open-source destiné à apprendre aux novices à programmer avec le langage "
-"GDScript de Godot. Il est disponible en tant qu'`application bureau <https://"
-"gdquest.itch.io/learn-godot-gdscript>`_ ou `dans le navigateur <https://"
-"gdquest.github.io/learn-gdscript>`_."
+"*Learn GDScript From Zero* de GDQuest est un tutoriel interactif gratuit et "
+"open source destiné aux débutants complets, pour apprendre à programmer avec "
+"le langage GDScript de Godot. Il est disponible sous forme d'`application de "
+"bureau <https://gdquest.itch.io/learn-godot-gdscript>`__  ou `dans le "
+"navigateur <https://gdquest.github.io/learn-gdscript>`__."
 
 #: ../../docs/community/tutorials.rst:20
 msgid ""
@@ -209367,11 +209410,8 @@ msgstr ""
 "<https://github.com/godotengine/awesome-godot>`_"
 
 #: ../../docs/community/tutorials.rst:41
-#, fuzzy
 msgid "`Godot Asset Store <https://store.godotengine.org/>`_"
-msgstr ""
-"`Bibliothèque de ressources Godot <https://godotengine.org/asset-library/"
-"asset>`_"
+msgstr "`Godot Asset Store <https://store.godotengine.org/>`_"
 
 #: ../../docs/community/tutorials.rst:42
 msgid ""

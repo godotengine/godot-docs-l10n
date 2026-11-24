@@ -63,8 +63,8 @@ msgstr ""
 "Project-Id-Version: Ukrainian (Godot Engine)\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-12 18:18+0100\n"
-"PO-Revision-Date: 2026-11-09 12:51+0000\n"
-"Last-Translator: ghKoty <ghkoty@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-17 16:51+0000\n"
+"Last-Translator: User2068 <user2068@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/uk/>\n"
 "Language: uk\n"
@@ -73,7 +73,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -94446,7 +94446,6 @@ msgid "Placeholders"
 msgstr "Заповнювачі"
 
 #: ../../docs/tutorials/i18n/internationalizing_games.rst:179
-#, fuzzy
 msgid ""
 "To feature placeholders in your translated strings, "
 "use :ref:`doc_gdscript_printf` or ``string.Format()`` in C#. This lets "
@@ -94455,13 +94454,12 @@ msgid ""
 "``String.format()`` function should be used whenever possible, as they also "
 "allow translators to choose the *order* in which placeholders appear:"
 msgstr ""
-"Щоб додати заповнювачі у ваші перекладені рядки, "
-"використовуйте :ref:`doc_gdscript_printf` або еквівалентну функцію в C#. Це "
-"дозволяє перекладачам вільно переміщувати місце заповнювача в рядку, що "
-"дозволяє перекладам звучати більш природно. По можливості слід "
-"використовувати іменовані заповнювачі з функцією ``String.format()``, "
-"оскільки вони також дозволяють перекладачам вибирати *порядок*, у якому "
-"з’являються заповнювачі:"
+"Щоб використовувати заповнювачі у перекладених рядках, скористайтеся "
+":ref:`doc_gdscript_printf` або ``string.Format()`` у C#. Це дає перекладачам "
+"можливість вільно змінювати розташування заповнювача в рядку, завдяки чому "
+"переклади звучать природніше. За можливості слід використовувати іменовані "
+"заповнювачі з функцією ``String.format()``, оскільки вони також дозволяють "
+"перекладачам обирати *порядок*, у якому з’являються заповнювачі:"
 
 #: ../../docs/tutorials/i18n/internationalizing_games.rst:209
 msgid "Translation contexts"
@@ -116252,7 +116250,6 @@ msgstr ""
 "сортуються за матеріалами, щоб зменшити час. Але сортування теж вимагає часу."
 
 #: ../../docs/tutorials/performance/index.rst:25
-#, fuzzy
 msgid ""
 "In 3D physics, a similar situation happens. The best algorithms to handle "
 "large amounts of physics objects, such as `Sweep And Prune <https://"
@@ -116261,11 +116258,12 @@ msgid ""
 "and removal, as well as raycasting, will not be able to handle as many "
 "active objects."
 msgstr ""
-"У тривимірній фізиці відбувається подібна ситуація. Найкращі алгоритми для "
-"обробки великої кількості фізичних об’єктів (наприклад, SAP) повільні при "
-"вставці/видаленні об’єктів і киданні променів (рейкастинг). Алгоритми, які "
-"дозволяють швидше вставляти та видаляти, а також кидати промені, не зможуть "
-"обробляти велику кількість активних об’єктів."
+"У 3D-фізиці спостерігається подібна ситуація. Найкращі алгоритми для обробки "
+"великої кількості фізичних об’єктів, такі як `Sweep And Prune <https://"
+"en.wikipedia.org/wiki/Sweep_and_prune>`_ (SAP), працюють повільно під час "
+"додавання/видалення об’єктів та проміння. Алгоритми, що забезпечують швидше "
+"додавання та видалення, а також проміння, не зможуть обробляти таку ж "
+"кількість активних об’єктів."
 
 #: ../../docs/tutorials/performance/index.rst:31
 msgid ""
@@ -201367,7 +201365,6 @@ msgid "April tag"
 msgstr "Квітневий тег"
 
 #: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1519
-#, fuzzy
 msgid "``is_april_tag_supported``"
 msgstr "``april_tag_is_supported``"
 
@@ -201380,7 +201377,6 @@ msgid "Aruco"
 msgstr "Аруко"
 
 #: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1522
-#, fuzzy
 msgid "``is_aruco_supported``"
 msgstr "``aruco_is_supported``"
 
@@ -201393,7 +201389,6 @@ msgid "QR code"
 msgstr "QR-код"
 
 #: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1525
-#, fuzzy
 msgid "``is_qrcode_supported``"
 msgstr "``qrcode_is_supported``"
 
@@ -201406,7 +201401,6 @@ msgid "Micro QR code"
 msgstr "Мікро QR-код"
 
 #: ../../docs/tutorials/xr/openxr_spatial_entities.rst:1528
-#, fuzzy
 msgid "``is_micro_qrcode_supported``"
 msgstr "``micro_qrcode_is_supported``"
 
@@ -208987,7 +208981,6 @@ msgid "If no errors are printed and everything goes well, you're done!"
 msgstr "Якщо помилки не друкуються і все йде добре, готово!"
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:435
-#, fuzzy
 msgid ""
 "Make sure the output does have the expected values before submitting a pull "
 "request. If ``gdscript-generate-tests`` produces ``*.out`` files which are "
@@ -214225,7 +214218,6 @@ msgstr ""
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:61
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:117
-#, fuzzy
 msgid "Build with the terminal using the following command:"
 msgstr "Виконайте таку команду:"
 
@@ -214297,63 +214289,72 @@ msgid ""
 "during the export process. As such for development, the ``app`` module "
 "requires the presence of a manually exported Godot project to run."
 msgstr ""
+"Модуль ``app`` є порожньою оболонкою, яку редактор Godot наповнює під час "
+"експорту. Тому для запуску модуля ``app`` під час розробки потрібен проєкт "
+"Godot, експортований вручну."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:93
 msgid ""
 "Follow these steps to configure and manually export a Godot project to use "
 "with the ``app`` module:"
 msgstr ""
+"Виконайте ці кроки, щоб налаштувати та вручну експортувати проєкт Godot для "
+"використання з модулем ``app``:"
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:95
-#, fuzzy
 msgid ""
 "Within the Godot Editor export window, create a new Android export preset."
 msgstr ""
-"У вікні експорту редактора Godot створіть нову пресет для експорту на Android"
+"У вікні експорту редактора Godot створіть нову пресет для експорту на "
+"Android."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:96
-#, fuzzy
 msgid ""
 "Enable :ui:`Gradle Build > Use Gradle Build` in the Android export preset."
 msgstr ""
-"Улаштування експорту для Android увімкніть опцію ``Gradle Build > Use Gradle "
-"Build``"
+"Улаштуванні експорту для Android увімкніть :ui:`Gradle Build > Use Gradle "
+"Build`."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:97
-#, fuzzy
 msgid "Set the :ui:`Gradle Build > Export Format` to :ui:`Export AAR`."
 msgstr ""
-"Встановіть для параметра ``Gradle Build > Export Format`` значення ``Export "
-"AAR``"
+"Встановіть для параметра :ui:`Gradle Build > Export Format` значення "
+":ui:`Export AAR`."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:98
 msgid ""
 "Set the :ui:`Export Path` for the generated ``AAR`` to ``<Godot root "
 "directory>/platform/android/java/app/libs/exportedProjectAAR/``."
 msgstr ""
+"Встановіть для :ui:`Export Path` згенерованого файлу ``AAR`` значення "
+"``<кореневий каталог Godot>/platform/android/java/app/libs/"
+"exportedProjectAAR/``."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:99
 msgid "Make sure :ui:`Package > Show in App Library` is enabled."
-msgstr ""
+msgstr "Переконайтеся, що опція :ui:`Package > Show in App Library` увімкнена."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:100
-#, fuzzy
 msgid "Configure any other export options that makes sense for the project."
 msgstr ""
-"Налаштуйте будь-які інші параметри експорту, які є доцільними для вашого "
-"проєкту, а потім закрийте вікно експорту"
+"Налаштуйте будь-які інші параметри експорту, які є доцільними для цього "
+"проєкту."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:101
 msgid ""
 "Click on :button:`Export Project...`, and export the project to the "
 "specified ``Export Path``."
 msgstr ""
+"Натисніть на кнопку :button:`Export Project...` та експортуйте проєкт у "
+"вказаний ``Шлях експорту``."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:103
 msgid ""
 "Now that's done, you can follow the instructions below to run/debug the "
 "``app`` module:"
 msgstr ""
+"Після цього можете скористатися наведеними нижче вказівками, щоб запустити "
+"або налагодити модуль ``app``:"
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:105
 msgid "To build the ``app`` module:"

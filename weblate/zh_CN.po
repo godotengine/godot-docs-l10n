@@ -502,13 +502,16 @@
 # Mcchen1008 <mcchen1008@users.noreply.hosted.weblate.org>, 2026.
 # 张华 <user-87646@users.noreply.hosted.weblate.org>, 2026.
 # shuangxu <shuangxu@users.noreply.hosted.weblate.org>, 2026.
+# 烟汐忆梦_YM <yanxiyimengya@users.noreply.hosted.weblate.org>, 2026.
+# qiuruochihua <qiuruochihua@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-12 18:18+0100\n"
-"PO-Revision-Date: 2026-10-27 05:59+0000\n"
-"Last-Translator: shuangxu <shuangxu@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-24 08:48+0000\n"
+"Last-Translator: qiuruochihua <qiuruochihua@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/godot-engine/godot-docs/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -516,7 +519,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -27089,11 +27092,11 @@ msgstr ""
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:100
 msgid "Features that are used in built-in scripts."
-msgstr ""
+msgstr "在内置脚本中使用的功能。"
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:101
 msgid "Features that are used in C# scripts."
-msgstr ""
+msgstr "在 C# 脚本中使用的功能。"
 
 #: ../../docs/tutorials/editor/using_engine_compilation_configuration_editor.rst:102
 msgid ""
@@ -38486,6 +38489,9 @@ msgid ""
 "particle simulation is as smooth as possible. For particles with collision "
 "enabled, this can also improve collision reliability."
 msgstr ""
+"将此设置为 ``0`` 可使粒子在每一渲染帧进行模拟。这可能会增加复杂粒子设置的 "
+"GPU 需求，但能确保粒子模拟尽可能平滑。对于启用了碰撞的粒子，这还可以提高碰撞"
+"的可靠性。"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:216
 #, fuzzy
@@ -38499,12 +38505,16 @@ msgid ""
 "Only particle motion is interpolated; scale and color curves are currently "
 "not interpolated."
 msgstr ""
+"启用后，粒子系统会在每个固定 FPS 帧之间对粒子的位置进行插值（见上文）。这样可"
+"使画面更加平滑。只有粒子的运动会被插值；缩放和颜色曲线目前不会被插值。"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:223
 msgid ""
 "This property has no effect if :inspector:`Fixed FPS` is ``0``, as particles "
 "will be simulated every rendered frame."
 msgstr ""
+"如果 :inspector:`Fixed FPS` 为 ``0`` ，此属性不起作用，因为粒子会在每一渲染帧"
+"进行模拟。"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:228
 msgid ""
@@ -38513,6 +38523,9 @@ msgid ""
 "physics interpolation should not be confused with "
 "the :inspector:`Interpolate` property on GPUParticles2D."
 msgstr ""
+"Godot 目前不支持 GPUParticles2D 的 :ref:`物理插值 "
+"<doc_physics_interpolation_introduction>` 。请注意，不要将物理插值与 "
+"GPUParticles2D 上的 :inspector:`Interpolate` 属性混淆。"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:233
 #, fuzzy
@@ -48492,6 +48505,8 @@ msgid ""
 "they are not rendered unless **Rendering > Lights and Shadows > Contact "
 "Shadow > Enabled** is checked in the Project Settings."
 msgstr ""
+"默认情况下，每个 DirectionalLight3D 都 *允许* 接触阴影，但只有在项目设置中勾"
+"选 **渲染 > 光源与阴影 > 接触阴影 > 启用** 后，才会渲染接触阴影。"
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:276
 msgid ""
@@ -48499,6 +48514,8 @@ msgid ""
 "shadows that are rendered in a separate pass. This allows for detailed small-"
 "scale shadows to be rendered, which has several benefits."
 msgstr ""
+"DirectionalLight3D 还支持 *接触阴影*，这是一种屏幕空间阴影，在单独的渲染通道"
+"中渲染。这样可以渲染精细的小尺度阴影，并带来多项好处。"
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:280
 msgid ""
@@ -48506,6 +48523,8 @@ msgid ""
 "in the scene by having shadows become progressively sharper the closer the "
 "surface is to the caster:"
 msgstr ""
+"物体会获得更好的接触硬化效果，也就是说，表面离投射体越近，阴影就变得越锐利，"
+"物体在场景中看起来就越稳固："
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:286
 msgid ""
@@ -48513,6 +48532,8 @@ msgid ""
 "contact shadows. This is useful for small objects like foliage, debris, and "
 "other small details that would otherwise not cast shadows:"
 msgstr ""
+"太小而无法在阴影贴图中渲染的物体，仍会投射接触阴影。这对树叶、碎片以及其他细"
+"小物体很有用，否则它们不会投射阴影："
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:292
 msgid ""
@@ -209248,6 +209269,8 @@ msgid ""
 "and upload a paid version to another website, such as itch. However, the "
 "free version **must not** include pop-up ads for the paid version."
 msgstr ""
+"是的，你可以将插件的免费版本上传到 Asset Store，并将付费版本上传到另一个网站"
+"，例如 itch。但是，免费版本**不得**包含为付费版本做的弹窗广告。"
 
 #: ../../docs/community/channels.rst:4
 msgid "Community channels"

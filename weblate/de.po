@@ -233,7 +233,7 @@ msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-12 18:18+0100\n"
-"PO-Revision-Date: 2026-11-03 22:51+0000\n"
+"PO-Revision-Date: 2026-11-19 23:31+0000\n"
 "Last-Translator: VfBFan <vfbfan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/de/>\n"
@@ -242,7 +242,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -9234,8 +9234,7 @@ msgid ""
 "Clicking the \"Search Help\" button in the top-right of the Script main "
 "screen."
 msgstr ""
-"Klick auf den „Hilfe durchsuchen“-Button oben rechts im Skript-"
-"Hauptbildschirm."
+"Klick auf den „Hilfe durchsuchen“-Button oben rechts im Skript-Hauptfenster."
 
 #: ../../docs/getting_started/introduction/first_look_at_the_editor.rst:174
 msgid "Clicking on the Help menu and Search Help."
@@ -23138,7 +23137,7 @@ msgstr ""
 #: ../../docs/tutorials/best_practices/version_control_systems.rst:51
 msgid "``.godot/``: This folder stores various project cache data."
 msgstr ""
-"``.godot/``: Dieser Ordner speichert unterschiedliche Projekt-Cache-Daten."
+"``.godot/``: Dieser Ordner speichert unterschiedliche Projektcache-Daten."
 
 #: ../../docs/tutorials/best_practices/version_control_systems.rst:52
 msgid ""
@@ -41506,10 +41505,10 @@ msgid ""
 msgstr ""
 "Sie können Godot veranlassen, automatisch ein Sichtbarkeitsrechteck zu "
 "erzeugen, indem Sie die Iconleiste oberhalb der 2D-Ansicht verwenden. Wählen "
-"Sie dazu den Node GPUParticles2D und klicken Sie auf ``Partikel > Generiere "
-"Sichtbarkeitsrechteck``. Godot simuliert den Particles2D-Node, der einige "
-"Sekunden lang Partikel aussendet, und legt das Rechteck so fest, dass es auf "
-"die Oberfläche passt, die von den Partikeln eingenommen wird."
+"Sie dazu den Node GPUParticles2D und klicken Sie auf ``Partikel > "
+"Sichtbarkeitsrechteck generieren``. Godot simuliert den Particles2D-Node, "
+"der einige Sekunden lang Partikel aussendet, und legt das Rechteck so fest, "
+"dass es auf die Oberfläche passt, die von den Partikeln eingenommen wird."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:267
 msgid ""
@@ -79558,13 +79557,12 @@ msgid "BPM"
 msgstr "BPM"
 
 #: ../../docs/tutorials/assets_pipeline/importing_audio_samples.rst:215
-#, fuzzy
 msgid ""
 "The Beats Per Minute of the audio track. This should match the BPM measure "
 "that was used to compose the track. This is only relevant for music that "
 "wishes to make use of interactive music functionality, not sound effects."
 msgstr ""
-"Die Beats pro Minute des Audio-Tracks. Dieser Wert sollte mit dem BPM-Maß "
+"Die Beats pro Minute des Audiotracks. Dieser Wert sollte mit dem BPM-Maß "
 "übereinstimmen, das für die Komposition des Tracks verwendet wurde. Dies ist "
 "nur für Musik relevant, die interaktive Musikfunktionen nutzen soll (noch "
 "nicht implementiert), nicht für Soundeffekte."
@@ -79618,9 +79616,9 @@ msgid ""
 "relevant for music that wishes to make use of interactive music "
 "functionality , not sound effects."
 msgstr ""
-"Die Anzahl der Beats innerhalb eines einzelnen Takts im Audio-Track. Dies "
-"ist nur für Musik relevant, die interaktive Musikfunktionen nutzen soll "
-"(noch nicht implementiert), nicht für Soundeffekte."
+"Die Anzahl der Beats innerhalb eines einzelnen Takts im Audiotrack. Dies ist "
+"nur für Musik relevant, die interaktive Musikfunktionen nutzen soll (noch "
+"nicht implementiert), nicht für Soundeffekte."
 
 #: ../../docs/tutorials/assets_pipeline/importing_audio_samples.rst:242
 msgid ""
@@ -90615,12 +90613,11 @@ msgid "**Desktop platforms:**"
 msgstr "**Desktop-Plattformen:**"
 
 #: ../../docs/tutorials/export/one-click_deploy.rst:92
-#, fuzzy
 msgid ""
 "Enable :ui:`SSH Remote Deploy` and configure connection settings in the "
 "project export setting."
 msgstr ""
-"Aktivieren Sie `SSH Remote Auslieferung` und konfigurieren Sie die "
+"Aktivieren Sie :ui:`SSH Remote Deploy` und konfigurieren Sie die "
 "Verbindungseinstellungen in den Projektexporteinstellungen."
 
 #: ../../docs/tutorials/export/one-click_deploy.rst:95
@@ -110113,8 +110110,8 @@ msgstr ""
 "Fügen Sie dem CharacterBody3D-Node ein Skript mit dem folgenden Inhalt "
 "hinzu. Wir stellen sicher, dass wir ein Bewegungsziel setzen, nachdem die "
 "Szene vollständig geladen wurde und der NavigationServer Zeit hatte, sich zu "
-"synchronisieren. Füge auch eine Camera3D und etwas Licht und Umgebung hinzu, "
-"um etwas zu sehen."
+"synchronisieren. Fügen Sie auch eine Camera3D und etwas Licht und Umgebung "
+"hinzu, um etwas zu sehen."
 
 #: ../../docs/tutorials/navigation/navigation_using_navigationservers.rst:4
 msgid "Using NavigationServer"
@@ -135213,17 +135210,16 @@ msgid "Cameras (2D & 3D)"
 msgstr "Kameras (2D und 3D)"
 
 #: ../../docs/tutorials/rendering/viewports.rst:63
-#, fuzzy
 msgid ""
 "When using a :ref:`Camera3D <class_Camera3D>` or :ref:`Camera2D "
 "<class_Camera2D>`, it will always display on the closest "
 "parent :ref:`class_Viewport` (going towards the root). For example, in the "
 "following hierarchy:"
 msgstr ""
-"Wenn eine :ref:`Camera3D <class_Camera3D>` oder :ref:`Camera2D "
-"<class_Camera2D>` verwendet wird, wird sie immer auf dem nächstgelegenen "
-"Parent-:ref:`Viewport <class_Viewport>` (in Richtung Root) angezeigt. Zum "
-"Beispiel, in der folgenden Hierarchie:"
+"Beim Verwenden einer :ref:`Camera3D <class_Camera3D>` oder :ref:`Camera2D "
+"<class_Camera2D>` wird diese immer auf dem nächstgelegenen übergeordneten "
+":ref:`class_Viewport` (in Richtung Root) angezeigt. Beispielsweise in der "
+"folgenden Hierarchie:"
 
 #: ../../docs/tutorials/rendering/viewports.rst:70
 msgid ""
@@ -142073,11 +142069,11 @@ msgstr "Ersetze ``switch`` mit ``match``."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:1933
 msgid "Remove ``case``."
-msgstr "Entferne ``case``."
+msgstr "``case`` entfernen."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:1934
 msgid "Remove any ``break``\\ s."
-msgstr "Entferne alle ``break``\\s."
+msgstr "Alle ``break``\\ s entfernen."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:1935
 msgid "Change ``default`` to a single underscore."
@@ -180439,8 +180435,8 @@ msgid ""
 "on the left side of the node, and output ports are located on the right side "
 "of the node."
 msgstr ""
-"Visuelle Shader-Nodes haben Eingangs- und Ausgangs-Ports. Die Eingabe-Ports "
-"befinden sich auf der linken Seite des Nodes, die Ausgabe-Ports auf der "
+"Visuelle Shader-Nodes haben Eingangs- und Ausgangsports. Die Eingangsports "
+"befinden sich auf der linken Seite des Nodes, die Ausgangsports auf der "
 "rechten Seite des Nodes."
 
 #: ../../docs/tutorials/shaders/visual_shaders.rst:118
@@ -185596,7 +185592,8 @@ msgid ""
 msgstr ""
 "Themes können auch von jedem Control-Node aus erstellt werden. Wählen Sie "
 "einen Control-Node in der Szenenhierarchie aus, dann gehen Sie im Inspektor "
-"auf die Eigenschaft``Theme``. Von dort aus können Sie **Neues Theme** wählen."
+"auf die ``theme``-Eigenschaft. Von dort aus können Sie **Neues Theme** "
+"auswählen."
 
 #: ../../docs/tutorials/ui/gui_using_theme_editor.rst:31
 msgid ""
