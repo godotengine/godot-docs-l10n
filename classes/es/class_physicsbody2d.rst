@@ -67,7 +67,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicsBody2D_method_add_collision_exception_with:

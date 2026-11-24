@@ -133,7 +133,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RDPipelineColorBlendStateAttachment_property_alpha_blend_op:
@@ -325,7 +325,7 @@ Si es ``true``, escribe el nuevo canal de color rojo en el resultado final.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RDPipelineColorBlendStateAttachment_method_set_as_mix:

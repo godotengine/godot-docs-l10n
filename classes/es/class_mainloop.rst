@@ -240,7 +240,7 @@ Notificación recibida cuando la aplicación sale del modo pantalla en pantalla.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MainLoop_private_method__finalize:

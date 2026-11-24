@@ -255,7 +255,7 @@ enum **AnimationMethodCallMode**: :ref:`🔗<enum_AnimationPlayer_AnimationMetho
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationPlayer_property_assigned_animation:
@@ -489,7 +489,7 @@ Si se establece en un valor negativo, la animación se reproduce en reversa. Si 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationPlayer_method_animation_get_next:

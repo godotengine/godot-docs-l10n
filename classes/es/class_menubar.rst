@@ -76,7 +76,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -132,7 +132,7 @@ Propiedades del Tema
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MenuBar_property_flat:
@@ -243,7 +243,7 @@ Dirección base de escritura del texto.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MenuBar_method_get_menu_count:

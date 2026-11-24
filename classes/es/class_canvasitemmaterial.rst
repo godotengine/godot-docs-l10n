@@ -133,7 +133,7 @@ Renderizar el material como si sólo hubiera luz.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CanvasItemMaterial_property_blend_mode:

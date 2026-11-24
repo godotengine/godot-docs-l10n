@@ -75,7 +75,7 @@ Emitida cuando :ref:`texture<class_Sprite3D_property_texture>` cambia.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Sprite3D_property_frame:

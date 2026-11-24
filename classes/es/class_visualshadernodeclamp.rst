@@ -105,7 +105,7 @@ Representa el tamaño del enum :ref:`OpType<enum_VisualShaderNodeClamp_OpType>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeClamp_property_op_type:

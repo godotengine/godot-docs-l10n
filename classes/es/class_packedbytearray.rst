@@ -212,7 +212,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_PackedByteArray_constructor_PackedByteArray:
@@ -267,7 +267,7 @@ Other values from the generic Array that cannot be converted into an integer are
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PackedByteArray_method_append:
@@ -1163,7 +1163,7 @@ Devuelve una copia de los datos convertidos a un :ref:`PackedVector4Array<class_
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_PackedByteArray_operator_neq_PackedByteArray:

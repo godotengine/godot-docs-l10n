@@ -34,7 +34,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VisualShaderNodeReroute_method_get_port_type:

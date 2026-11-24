@@ -61,7 +61,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BoneAttachment3D_property_bone_idx:
@@ -153,7 +153,7 @@ Indica si el nodo **BoneAttachment3D** usará un nodo :ref:`Skeleton3D<class_Ske
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BoneAttachment3D_method_get_skeleton:

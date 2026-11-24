@@ -96,7 +96,7 @@ Señal a emitir para notificar cuando se modifica la lista de parámetros.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStream_private_method__get_bar_beats:

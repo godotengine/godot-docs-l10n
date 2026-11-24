@@ -57,7 +57,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -156,7 +156,7 @@ La última fila o columna parcialmente llena se ajustará alineada al final de l
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FlowContainer_property_alignment:
@@ -233,7 +233,7 @@ No se puede cambiar cuando se usa :ref:`HFlowContainer<class_HFlowContainer>` y 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FlowContainer_method_get_line_count:

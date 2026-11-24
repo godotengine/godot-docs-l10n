@@ -199,7 +199,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_DirAccess_property_include_hidden:
@@ -242,7 +242,7 @@ Afecta a :ref:`list_dir_begin()<class_DirAccess_method_list_dir_begin>` y :ref:`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_DirAccess_method_change_dir:

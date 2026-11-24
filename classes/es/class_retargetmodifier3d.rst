@@ -113,7 +113,7 @@ Si se establece, permite reasignar la posición/rotación/escala.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RetargetModifier3D_property_copy_bone_skin_scale:
@@ -198,7 +198,7 @@ Esto es útil para usar hueso falso con longitud ``0`` para que coincida con pos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RetargetModifier3D_method_is_position_enabled:

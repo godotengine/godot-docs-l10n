@@ -315,7 +315,7 @@ En este modo, el valor de amortiguación del cuerpo reemplaza cualquier valor es
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RigidBody3D_property_angular_damp:
@@ -767,7 +767,7 @@ If ``true``, the body will not move and will not calculate forces until woken up
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RigidBody3D_private_method__integrate_forces:

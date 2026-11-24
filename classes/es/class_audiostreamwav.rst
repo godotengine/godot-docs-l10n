@@ -164,7 +164,7 @@ El audio hace un bucle con los datos entre :ref:`loop_begin<class_AudioStreamWAV
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamWAV_property_data:
@@ -325,7 +325,7 @@ Las etiquetas más comunes incluyen ``title``, ``artist``, ``album``, ``tracknum
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamWAV_method_load_from_buffer:

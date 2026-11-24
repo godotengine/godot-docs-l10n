@@ -69,7 +69,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CollisionShape3D_property_debug_color:
@@ -144,7 +144,7 @@ La forma actual que posee esta forma de colisión.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CollisionShape3D_method_make_convex_from_siblings:

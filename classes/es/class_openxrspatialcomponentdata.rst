@@ -46,7 +46,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialComponentData_private_method__get_component_type:

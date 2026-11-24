@@ -117,7 +117,7 @@ Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorExportPlatformWindows_property_application/company_name:

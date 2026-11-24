@@ -50,7 +50,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRVRS_property_vrs_min_radius:
@@ -106,7 +106,7 @@ La intensidad utilizada para calcular el mapa de densidad VRS. Cuanto mayor sea 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRVRS_method_make_vrs_texture:

@@ -44,7 +44,7 @@ Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PinJoint2D_property_angular_limit_enabled:

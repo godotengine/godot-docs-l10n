@@ -119,7 +119,7 @@ Utiliza la información del vector ascendente en una :ref:`Curve3D<class_Curve3D
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PathFollow3D_property_cubic_interp:
@@ -283,7 +283,7 @@ El nodo está desplazado perpendicularmente a la curva.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PathFollow3D_method_correct_posture:

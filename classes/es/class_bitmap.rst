@@ -58,7 +58,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BitMap_method_convert_to_image:

@@ -54,7 +54,7 @@ Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ResourceImporterStreamedTexture_property_compress/channel_pack:

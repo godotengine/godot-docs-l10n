@@ -70,7 +70,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModification2DLookAt_property_bone2d_node:
@@ -126,7 +126,7 @@ El NodePath al nodo que es el objetivo de la modificación LookAt. Este nodo es 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModification2DLookAt_method_get_additional_rotation:

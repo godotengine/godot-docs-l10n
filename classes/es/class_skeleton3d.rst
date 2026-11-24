@@ -298,7 +298,7 @@ Notificación recibida cuando la pose de este esqueleto necesita ser actualizada
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Skeleton3D_property_animate_physical_bones:
@@ -377,7 +377,7 @@ Si es ``true``, fuerza a los huesos a estar en su pose de reposo por defecto, in
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Skeleton3D_method_add_bone:

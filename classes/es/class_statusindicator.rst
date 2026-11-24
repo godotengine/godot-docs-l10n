@@ -10,9 +10,16 @@ StatusIndicator
 
 **Hereda:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Indicador de estado de la aplicación (también conocido como icono del área de notificación).
+Application status indicator (also known as notification area icon, or tray icon).
 
-\ **Nota:** El indicador de estado está implementado en macOS y Windows.
+.. rst-class:: classref-introduction-group
+
+Descripción
+----------------------
+
+Displays an icon in the system tray when visible. The icon and tooltip can be customized, and the indicator also supports custom menu.
+
+\ **Note:** Status indicator is implemented on macOS and Windows.
 
 .. rst-class:: classref-reftable-group
 
@@ -67,7 +74,7 @@ Emitida cuando se presiona el indicador de estado.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_StatusIndicator_property_icon:
@@ -142,7 +149,7 @@ Si es ``true``, el indicador de estado es visible.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StatusIndicator_method_get_rect:

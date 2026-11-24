@@ -124,7 +124,7 @@ Representa el tamaño del enum :ref:`BoneUpdate<enum_XRBodyModifier3D_BoneUpdate
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRBodyModifier3D_property_body_tracker:

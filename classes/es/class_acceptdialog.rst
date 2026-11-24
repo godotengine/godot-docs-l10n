@@ -80,7 +80,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -143,7 +143,7 @@ Emitida cuando se pulsa un botón personalizado con una acción. Véase :ref:`ad
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AcceptDialog_property_dialog_autowrap:
@@ -235,7 +235,7 @@ El texto que muestra el botón Aceptar (véase :ref:`get_ok_button()<class_Accep
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AcceptDialog_method_add_button:

@@ -275,7 +275,7 @@ Esta constante describe que cualquier clip es válido para una transición espec
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamInteractive_property_clip_count:
@@ -314,7 +314,7 @@ Cantidad de clips contenidos en este reproductor interactivo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamInteractive_method_add_transition:

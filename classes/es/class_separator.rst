@@ -20,7 +20,7 @@ Clase base abstracta para separadores, utilizada para separar otros controles. L
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::

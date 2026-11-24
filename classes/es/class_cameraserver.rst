@@ -146,7 +146,7 @@ La imagen de la cámara del componente CbCr.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CameraServer_property_monitoring_feeds:
@@ -199,7 +199,7 @@ Esto tiene un costo de rendimiento, por lo que solo establécelo en ``true`` cua
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CameraServer_method_add_feed:

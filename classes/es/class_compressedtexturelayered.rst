@@ -48,7 +48,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CompressedTextureLayered_property_load_path:
@@ -70,7 +70,7 @@ La ruta desde donde se debe cargar la textura.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CompressedTextureLayered_method_load:

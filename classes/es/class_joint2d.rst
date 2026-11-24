@@ -54,7 +54,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Joint2D_property_bias:
@@ -129,7 +129,7 @@ Ruta al segundo cuerpo (B) unido a la articulación. El nodo debe heredar :ref:`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Joint2D_method_get_rid:

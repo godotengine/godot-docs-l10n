@@ -119,7 +119,7 @@ La notificación, para cuando se ordenan los hijos, debe ser obedecida inmediata
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Container_property_accessibility_region:
@@ -141,7 +141,7 @@ Si ``true``, este contenedor se marca como una región para accesibilidad. Usa :
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Container_private_method__get_allowed_size_flags_horizontal:

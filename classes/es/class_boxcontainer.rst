@@ -55,7 +55,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -110,7 +110,7 @@ Los controles secundarios se organizarán al final del contenedor, es decir, en 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BoxContainer_property_alignment:
@@ -168,7 +168,7 @@ No se puede cambiar cuando se usan :ref:`HBoxContainer<class_HBoxContainer>` y :
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BoxContainer_method_add_spacer:

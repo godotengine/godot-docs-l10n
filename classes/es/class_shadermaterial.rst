@@ -59,7 +59,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ShaderMaterial_property_shader:
@@ -81,7 +81,7 @@ El programa :ref:`Shader<class_Shader>` utilizado para renderizar este material.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ShaderMaterial_method_get_shader_parameter:

@@ -515,7 +515,7 @@ Representa el tamaño del enum :ref:`EmissionShape<enum_CPUParticles3D_EmissionS
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CPUParticles3D_property_amount:
@@ -1859,7 +1859,7 @@ Aumenta el tamaño del cuadro si las partículas aparecen/desaparecen repentinam
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CPUParticles3D_method_capture_aabb:

@@ -120,7 +120,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_PackedFloat32Array_constructor_PackedFloat32Array:
@@ -157,7 +157,7 @@ Construye un nuevo **PackedFloat32Array**. Opcionalmente, puedes pasar un :ref:`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PackedFloat32Array_method_append:
@@ -464,7 +464,7 @@ El tamaño del nuevo array será ``float32_array.size() * 4``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_PackedFloat32Array_operator_neq_PackedFloat32Array:

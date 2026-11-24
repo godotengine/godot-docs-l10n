@@ -5007,7 +5007,7 @@ Valor máximo de un entero con signo de 64 bits.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_@GlobalScope_property_AccessibilityServer:
@@ -5526,7 +5526,7 @@ El singleton :ref:`XRServer<class_XRServer>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_@GlobalScope_method_abs:

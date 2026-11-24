@@ -44,7 +44,7 @@ Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RDHitGroup_property_any_hit_shader:

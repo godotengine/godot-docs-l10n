@@ -74,7 +74,7 @@ Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SystemFont_property_allow_system_fallback:

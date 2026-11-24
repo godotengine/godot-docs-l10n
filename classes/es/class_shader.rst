@@ -130,7 +130,7 @@ Mode used for drawing to DrawableTexture resources via blit calls.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Shader_property_code:
@@ -152,7 +152,7 @@ Devuelve el código del shader tal y como lo ha escrito el usuario, no el códig
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Shader_method_get_default_texture_parameter:

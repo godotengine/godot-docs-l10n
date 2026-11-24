@@ -74,7 +74,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -234,7 +234,7 @@ Requiere de una pulsación y una posterior liberación antes de considerar el bo
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BaseButton_property_action_mode:
@@ -421,7 +421,7 @@ Si es ``true``, el botón está en modo de conmutación. Hace que el botón camb
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BaseButton_private_method__pressed:

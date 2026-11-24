@@ -103,7 +103,7 @@ Valor máximo para esta enumeración.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialComponentMarkerList_method_get_marker_data:

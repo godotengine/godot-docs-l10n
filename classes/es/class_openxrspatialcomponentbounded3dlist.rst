@@ -38,7 +38,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialComponentBounded3DList_method_get_center_pose:

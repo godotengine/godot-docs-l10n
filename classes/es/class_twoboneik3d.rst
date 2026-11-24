@@ -104,7 +104,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TwoBoneIK3D_property_setting_count:
@@ -126,7 +126,7 @@ El número de configuraciones.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TwoBoneIK3D_method_get_end_bone:

@@ -99,7 +99,7 @@ Un estado de error que muestra una falta de coincidencia en el dominio del certi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PacketPeerDTLS_method_connect_to_peer:

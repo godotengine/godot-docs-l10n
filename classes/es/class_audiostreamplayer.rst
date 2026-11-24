@@ -156,7 +156,7 @@ El audio se reproducirá en el segundo canal, que suele ser el del centro.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamPlayer_property_autoplay:
@@ -358,7 +358,7 @@ Volumen del sonido, como un valor lineal.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamPlayer_method_get_playback_position:

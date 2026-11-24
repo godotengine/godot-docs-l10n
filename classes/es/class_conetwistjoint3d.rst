@@ -129,7 +129,7 @@ Representa el tamaño del enum :ref:`Param<enum_ConeTwistJoint3D_Param>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ConeTwistJoint3D_property_bias:
@@ -229,7 +229,7 @@ La torsión se bloquea si está por debajo de 0,05.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ConeTwistJoint3D_method_get_param:

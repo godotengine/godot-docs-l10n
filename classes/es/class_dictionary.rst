@@ -356,7 +356,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Dictionary_constructor_Dictionary:
@@ -393,7 +393,7 @@ Devuelve el mismo diccionario que ``from``. Si necesitas una copia del diccionar
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Dictionary_method_assign:
@@ -957,7 +957,7 @@ Devuelve la lista de valores en este diccionario.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Dictionary_operator_neq_Dictionary:

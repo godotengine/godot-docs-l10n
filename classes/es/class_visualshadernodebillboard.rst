@@ -91,7 +91,7 @@ Representa el tamaño del enum :ref:`BillboardType<enum_VisualShaderNodeBillboar
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeBillboard_property_billboard_type:

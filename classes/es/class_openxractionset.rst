@@ -56,7 +56,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRActionSet_property_actions:
@@ -112,7 +112,7 @@ The priority for this action set.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRActionSet_method_add_action:

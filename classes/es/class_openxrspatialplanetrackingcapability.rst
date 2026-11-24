@@ -44,7 +44,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialPlaneTrackingCapability_method_get_built_in_tracking_state:

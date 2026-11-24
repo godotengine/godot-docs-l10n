@@ -160,7 +160,7 @@ Siempre actualiza el objetivo de renderizado.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SubViewport_property_render_target_clear_mode:

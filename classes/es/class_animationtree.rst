@@ -129,7 +129,7 @@ enum **AnimationProcessCallback**: :ref:`🔗<enum_AnimationTree_AnimationProces
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationTree_property_advance_expression_base_node:
@@ -185,7 +185,7 @@ El nodo de animación raíz de este **AnimationTree**. Véase :ref:`AnimationRoo
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationTree_method_get_process_callback:

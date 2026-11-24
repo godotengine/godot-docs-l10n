@@ -704,7 +704,7 @@ Representa el tamaño del enum :ref:`CollisionMode<enum_ParticleProcessMaterial_
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ParticleProcessMaterial_property_alpha_curve:
@@ -2625,7 +2625,7 @@ Un punto de pivote utilizado para calcular la velocidad radial y orbital de las 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ParticleProcessMaterial_method_get_param:

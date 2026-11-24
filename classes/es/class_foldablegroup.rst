@@ -70,7 +70,7 @@ Emitida cuando se expande uno de los contenedores del grupo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FoldableGroup_property_allow_folding_all:
@@ -92,7 +92,7 @@ Si es ``true``, es posible plegar todos los contenedores en este FoldingGroup.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FoldableGroup_method_get_containers:

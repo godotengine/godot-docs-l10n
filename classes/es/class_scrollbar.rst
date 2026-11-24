@@ -36,7 +36,7 @@ Propiedades
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -99,7 +99,7 @@ Emitida cuando la barra de desplazamiento se está desplazando.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ScrollBar_property_custom_step:

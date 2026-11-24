@@ -182,7 +182,7 @@ Object model type "int". Represented in the glTF JSON as a number, and encoded i
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFObjectModelProperty_property_gltf_to_godot_expression:
@@ -291,7 +291,7 @@ El tipo de datos almacenados en la propiedad de Godot. Este es el tipo de la pro
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFObjectModelProperty_method_append_node_path:

@@ -110,7 +110,7 @@ GLTFPhysicsShape
 - |void| **set_importer_mesh**\ (\ value\: :ref:`ImporterMesh<class_ImporterMesh>`\ )
 - :ref:`ImporterMesh<class_ImporterMesh>` **get_importer_mesh**\ (\ )
 
-形状的 :ref:`ImporterMesh<class_ImporterMesh>` 资源。仅在形状类型为 ``"hull"``\ （凸包）和 ``"trimesh"``\ （凹三角网格）时使用。
+The :ref:`ImporterMesh<class_ImporterMesh>` resource of the shape. This is only used when the shape type is ``"convex"`` (convex hull) or ``"trimesh"`` (concave trimesh).
 
 .. rst-class:: classref-item-separator
 
@@ -146,7 +146,7 @@ GLTFPhysicsShape
 - |void| **set_mesh_index**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_mesh_index**\ (\ )
 
-形状网格在 glTF 文件中的索引。仅在形状类型为 ``"hull"``\ （凸包）和 ``"trimesh"``\ （凹三角网格）时使用。
+The index of the shape's mesh in the glTF file. This is only used when the shape type is ``"convex"`` (convex hull) or ``"trimesh"`` (concave trimesh).
 
 .. rst-class:: classref-item-separator
 
@@ -180,7 +180,7 @@ GLTFPhysicsShape
 - |void| **set_shape_type**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_shape_type**\ (\ )
 
-这个形状所代表的形状类型。有效取值有 ``"box"``\ 、\ ``"capsule"``\ 、\ ``"cylinder"``\ 、\ ``"sphere"``\ 、\ ``"hull"``\ 、\ ``"trimesh"``\ 。
+The type of shape this shape represents. Valid values are ``"box"``, ``"capsule"``, ``"cylinder"``, ``"sphere"``, ``"convex"``, and ``"trimesh"``.
 
 .. rst-class:: classref-item-separator
 

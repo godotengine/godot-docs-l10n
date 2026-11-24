@@ -129,7 +129,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_float_constructor_float:
@@ -186,7 +186,7 @@ Convierte un valor :ref:`int<class_int>` a un valor de punto flotante, ``float(1
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_float_operator_neq_float:

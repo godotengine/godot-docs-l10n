@@ -64,7 +64,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualInstance3D_property_layers:
@@ -130,7 +130,7 @@ La ordenación basada en el centro :ref:`AABB<class_AABB>` suele ser más precis
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VisualInstance3D_private_method__get_aabb:

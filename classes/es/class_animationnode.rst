@@ -213,7 +213,7 @@ Los caminos que coincidan con el filtro se mezclarán (por el valor de mezcla).
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationNode_property_filter_enabled:
@@ -235,7 +235,7 @@ Si es ``true``, el filtrado está activado.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationNode_private_method__get_caption:

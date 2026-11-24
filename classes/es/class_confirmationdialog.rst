@@ -71,7 +71,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ConfirmationDialog_property_cancel_button_text:
@@ -93,7 +93,7 @@ El texto que muestra el botón de cancelar (véase :ref:`get_cancel_button()<cla
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ConfirmationDialog_method_get_cancel_button:

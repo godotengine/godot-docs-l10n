@@ -303,7 +303,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -1070,7 +1070,7 @@ Se envía cuando el nodo necesita actualizar sus elementos de tema. Esto ocurre 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Window_property_accessibility_description:
@@ -1884,7 +1884,7 @@ Si es ``false``, debes llamar a :ref:`child_controls_changed()<class_Window_meth
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Window_private_method__get_contents_minimum_size:

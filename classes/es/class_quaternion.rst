@@ -194,7 +194,7 @@ Si un :ref:`Vector3<class_Vector3>` se rota (multiplica) por este cuaternión, n
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Quaternion_property_w:
@@ -255,7 +255,7 @@ Componente Z del cuaternión. Este es el valor a lo largo del eje "imaginario" `
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Quaternion_constructor_Quaternion:
@@ -328,7 +328,7 @@ Construye un **Quaternion** definido por los valores dados.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Quaternion_method_angle_to:
@@ -573,7 +573,7 @@ It can perform smoother interpolation than :ref:`spherical_cubic_interpolate()<c
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Quaternion_operator_neq_Quaternion:

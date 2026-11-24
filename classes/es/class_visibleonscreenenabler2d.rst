@@ -79,7 +79,7 @@ Corresponde a :ref:`Node.PROCESS_MODE_WHEN_PAUSED<class_Node_constant_PROCESS_MO
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisibleOnScreenEnabler2D_property_enable_mode:

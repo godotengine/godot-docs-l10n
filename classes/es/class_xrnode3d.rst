@@ -84,7 +84,7 @@ Emitida cuando el :ref:`tracker<class_XRNode3D_property_tracker>` comienza o dej
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRNode3D_property_pose:
@@ -144,7 +144,7 @@ Godot define varios rastreadores estándar, como ``left_hand`` y ``right_hand``,
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRNode3D_method_get_has_tracking_data:

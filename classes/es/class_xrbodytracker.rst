@@ -862,7 +862,7 @@ La posición de la articulación se rastrea activamente. Es posible que no se es
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRBodyTracker_property_body_flags:
@@ -901,7 +901,7 @@ Si es ``true``, los datos de seguimiento corporal son válidos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRBodyTracker_method_get_joint_flags:

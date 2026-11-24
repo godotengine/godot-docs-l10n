@@ -63,7 +63,7 @@ Emitida cuando la selección cambia.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorSelection_method_add_node:

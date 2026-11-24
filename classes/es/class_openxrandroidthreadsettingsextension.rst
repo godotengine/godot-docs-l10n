@@ -81,7 +81,7 @@ Hints to the XR runtime that the thread is doing background graphics device task
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRAndroidThreadSettingsExtension_method_set_application_thread_type:

@@ -52,7 +52,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ConvexPolygonShape2D_property_points:
@@ -82,7 +82,7 @@ La lista de vértices del polígono que forman una envolvente convexa. Puede est
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ConvexPolygonShape2D_method_set_point_cloud:

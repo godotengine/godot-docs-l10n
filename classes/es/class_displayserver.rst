@@ -3237,7 +3237,7 @@ The ID that refers to a nonexistent toast notification.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_DisplayServer_method_accessibility_create_element:

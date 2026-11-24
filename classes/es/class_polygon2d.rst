@@ -88,7 +88,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Polygon2D_property_antialiased:
@@ -366,7 +366,7 @@ Color para cada vértice. Los colores se interpolan entre los vértices, lo que 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Polygon2D_method_add_bone:

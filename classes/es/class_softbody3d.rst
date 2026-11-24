@@ -142,7 +142,7 @@ Cuando :ref:`Node.process_mode<class_Node_property_process_mode>` se establece e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SoftBody3D_property_collision_layer:
@@ -375,7 +375,7 @@ La masa del SoftBody3D.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SoftBody3D_method_add_collision_exception_with:

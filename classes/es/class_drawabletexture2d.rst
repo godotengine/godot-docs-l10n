@@ -107,7 +107,7 @@ OpenGL texture format GL_RGBA32F where there are four components, each a 32-bit 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_DrawableTexture2D_method_blit_rect:

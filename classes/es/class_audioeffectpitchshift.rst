@@ -112,7 +112,7 @@ Representa el tamaño del enum :ref:`FFTSize<enum_AudioEffectPitchShift_FFTSize>
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioEffectPitchShift_property_fft_size:

@@ -122,7 +122,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_PackedFloat64Array_constructor_PackedFloat64Array:
@@ -159,7 +159,7 @@ Construye un nuevo **PackedFloat64Array**. Opcionalmente, puedes pasar un :ref:`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PackedFloat64Array_method_append:
@@ -466,7 +466,7 @@ El tamaño del nuevo array será ``float64_array.size() * 8``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_PackedFloat64Array_operator_neq_PackedFloat64Array:

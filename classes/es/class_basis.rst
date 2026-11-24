@@ -251,7 +251,7 @@ Cuando :ref:`FLIP_Z<class_Basis_constant_FLIP_Z>` se multiplica por cualquier ba
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Basis_property_x:
@@ -298,7 +298,7 @@ En la base identidad, este vector apunta hacia atrás (:ref:`Vector3.BACK<class_
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Basis_constructor_Basis:
@@ -361,7 +361,7 @@ Construye una **Basis** a partir de tres vectores de eje. Estas son las columnas
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Basis_method_determinant:
@@ -895,7 +895,7 @@ Devuelve la versión transpuesta de esta base. Esto convierte las columnas de la
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Basis_operator_neq_Basis:

@@ -1614,7 +1614,7 @@ Supera la prueba de esténcil cuando el valor de referencia es mayor o igual que
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BaseMaterial3D_property_albedo_color:
@@ -3963,7 +3963,7 @@ Escala el objeto que se está renderizando hacia la cámara para evitar que se a
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BaseMaterial3D_method_get_feature:

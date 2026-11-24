@@ -61,7 +61,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFMesh_property_blend_weights:
@@ -140,7 +140,7 @@ El nombre original de la malla.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFMesh_method_get_additional_data:

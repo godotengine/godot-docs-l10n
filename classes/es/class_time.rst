@@ -259,7 +259,7 @@ El día sábado de la semana, representado numéricamente como ``6``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Time_method_get_date_dict_from_system:

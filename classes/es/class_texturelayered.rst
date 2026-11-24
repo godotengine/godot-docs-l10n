@@ -109,7 +109,7 @@ La textura es un :ref:`CubemapArray<class_CubemapArray>`, con cada cubemap compu
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TextureLayered_private_method__get_format:

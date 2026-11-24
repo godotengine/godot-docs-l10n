@@ -1217,7 +1217,7 @@ Notificación recibida cuando los elementos de accesibilidad son invalidados. To
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Node_property_auto_translate_mode:
@@ -1483,7 +1483,7 @@ If ``true``, the node can be accessed from any node sharing the same :ref:`owner
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Node_private_method__enter_tree:

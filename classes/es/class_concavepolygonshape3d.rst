@@ -63,7 +63,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ConcavePolygonShape3D_property_backface_collision:
@@ -85,7 +85,7 @@ Si se establece en ``true``, las colisiones ocurren en ambos lados de las caras 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ConcavePolygonShape3D_method_get_faces:

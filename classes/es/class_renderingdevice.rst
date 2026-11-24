@@ -5584,7 +5584,7 @@ Devuelto por funciones que devuelven una ID de formato si un valor es inválido.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RenderingDevice_method_barrier:

@@ -108,7 +108,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Shortcut_property_events:
@@ -132,7 +132,7 @@ Generalmente, el :ref:`InputEvent<class_InputEvent>` utilizado es un :ref:`Input
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Shortcut_method_get_as_text:

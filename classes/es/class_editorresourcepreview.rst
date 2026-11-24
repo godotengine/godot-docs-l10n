@@ -61,7 +61,7 @@ Se emite si una vista previa se ha invalidado (cambiado). ``path`` corresponde a
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorResourcePreview_method_add_preview_generator:

@@ -392,7 +392,7 @@ El tipo de dispositivo de E/S estándar es desconocido.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OS_property_delta_smoothing:
@@ -454,7 +454,7 @@ La cantidad de tiempo que se duerme entre fotogramas cuando el modo de bajo uso 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OS_method_add_logger:

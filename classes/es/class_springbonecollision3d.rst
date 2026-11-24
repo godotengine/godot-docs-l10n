@@ -62,7 +62,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SpringBoneCollision3D_property_bone:
@@ -135,7 +135,7 @@ El desplazamiento de la rotación desde la rotación de la pose del :ref:`bone<c
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SpringBoneCollision3D_method_get_skeleton:

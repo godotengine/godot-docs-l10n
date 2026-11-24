@@ -135,7 +135,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Rect2_property_end:
@@ -178,7 +178,7 @@ La anchura y la altura del rectángulo, empezando desde :ref:`position<class_Rec
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Rect2_constructor_Rect2:
@@ -235,7 +235,7 @@ Construye un **Rect2** estableciendo su :ref:`position<class_Rect2_property_posi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Rect2_method_abs:
@@ -506,7 +506,7 @@ Devuelve un **Rect2** que encierra tanto este rectángulo como ``b`` alrededor d
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Rect2_operator_neq_Rect2:

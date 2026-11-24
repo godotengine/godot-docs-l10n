@@ -114,7 +114,7 @@ Solo se muestran los modelos de renderizado activos que están relacionados con 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRRenderModelManager_property_make_local_to_pose:

@@ -50,7 +50,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRFoveatedInsetViewport_method_get_xr_camera3d:

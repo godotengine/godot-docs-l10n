@@ -40,7 +40,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModification2DStackHolder_method_get_held_modification_stack:

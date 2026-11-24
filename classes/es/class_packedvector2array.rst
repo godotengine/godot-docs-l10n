@@ -129,7 +129,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_PackedVector2Array_constructor_PackedVector2Array:
@@ -172,7 +172,7 @@ Construye un nuevo **PackedVector2Array**. Opcionalmente, puedes pasar un :ref:`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PackedVector2Array_method_append:
@@ -477,7 +477,7 @@ Devuelve un :ref:`PackedByteArray<class_PackedByteArray>` con cada vector codifi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_PackedVector2Array_operator_neq_PackedVector2Array:

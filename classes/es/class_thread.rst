@@ -104,7 +104,7 @@ Un hilo que corre con mayor prioridad de lo normal.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Thread_method_get_id:

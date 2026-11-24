@@ -919,7 +919,7 @@ Si está establecido, nuestros datos de velocidad angular son válidos, de lo co
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRInterface_property_display_refresh_rate:
@@ -1047,7 +1047,7 @@ The strength used to calculate the VRS density map. The greater this value, the 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRInterface_method_get_action_sets:

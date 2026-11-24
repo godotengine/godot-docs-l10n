@@ -158,7 +158,7 @@ Mezcla el valor de los píxeles correspondientes a Light2D con los valores de lo
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Light2D_property_blend_mode:
@@ -420,7 +420,7 @@ La máscara de sombra. Se usa con :ref:`LightOccluder2D<class_LightOccluder2D>` 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Light2D_method_get_height:

@@ -1267,7 +1267,7 @@ Representa el tamaño del enum :ref:`VRSUpdateMode<enum_Viewport_VRSUpdateMode>`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Viewport_property_anisotropic_filtering_level:
@@ -2207,7 +2207,7 @@ El :ref:`World3D<class_World3D>` personalizado que se puede usar como fuente de 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Viewport_method_find_world_2d:

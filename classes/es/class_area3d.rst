@@ -320,7 +320,7 @@ Esta área reemplaza cualquier gravedad/amortiguación calculada hasta ahora (en
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Area3D_property_angular_damp:
@@ -711,7 +711,7 @@ El :ref:`Node3D<class_Node3D>` que se utiliza para especificar la dirección y e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Area3D_method_get_overlapping_areas:

@@ -54,7 +54,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ExternalTexture_property_size:
@@ -76,7 +76,7 @@ Tamaño de la textura externa.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ExternalTexture_method_get_external_texture_id:

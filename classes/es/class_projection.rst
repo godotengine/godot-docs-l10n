@@ -236,7 +236,7 @@ Una **Projection** con todos los valores inicializados a 0. Cuando se aplique a 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Projection_property_w:
@@ -289,7 +289,7 @@ El vector Z de la matriz de proyección (columna 2). Equivalente al índice ``2`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Projection_constructor_Projection:
@@ -338,7 +338,7 @@ Construye una **Projection** a partir de cuatro valores :ref:`Vector4<class_Vect
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Projection_method_create_depth_correction:
@@ -675,7 +675,7 @@ Devuelve una **Projection** con la distancia de recorte cercana ajustada a ``new
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Projection_operator_neq_Projection:

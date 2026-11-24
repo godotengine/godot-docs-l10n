@@ -1228,7 +1228,7 @@ Representa el tamaño del enum :ref:`BlendShapeEntry<enum_XRFaceTracker_BlendSha
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRFaceTracker_property_blend_shapes:
@@ -1256,7 +1256,7 @@ El array de pesos de las blendshapes faciales con índices correspondientes a la
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRFaceTracker_method_get_blend_shape:

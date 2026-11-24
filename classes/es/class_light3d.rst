@@ -360,7 +360,7 @@ Light is taken into account in dynamic baking (:ref:`VoxelGI<class_VoxelGI>` and
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Light3D_property_distance_fade_begin:
@@ -896,7 +896,7 @@ Si es ``true``, invierte el descarte de caras traseras de la malla. Esto puede s
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Light3D_method_get_correlated_color:

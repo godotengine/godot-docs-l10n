@@ -83,7 +83,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationLink2D_property_bidirectional:
@@ -215,7 +215,7 @@ Cuando la búsqueda de trayecto se mueve a lo largo del enlace, la distancia rec
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationLink2D_method_get_global_end_position:

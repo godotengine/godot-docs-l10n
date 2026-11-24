@@ -137,7 +137,7 @@ Representa el tamaño del enum :ref:`Operator<enum_VisualShaderNodeFloatOp_Opera
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeFloatOp_property_operator:

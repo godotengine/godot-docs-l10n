@@ -93,7 +93,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VehicleWheel3D_property_brake:
@@ -342,7 +342,7 @@ Este valor afecta al balanceo de tu vehículo. Si se establece en 1.0 para todas
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VehicleWheel3D_method_get_contact_body:

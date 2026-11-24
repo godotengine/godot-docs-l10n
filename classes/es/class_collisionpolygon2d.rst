@@ -77,7 +77,7 @@ Las colisiones solo incluirán los bordes del polígono. En este modo, el nodo t
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CollisionPolygon2D_property_build_mode:

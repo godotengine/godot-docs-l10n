@@ -466,7 +466,7 @@ Una combinación de :ref:`EASE_IN<class_Tween_constant_EASE_IN>` y :ref:`EASE_OU
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Tween_method_bind_node:

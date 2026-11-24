@@ -133,7 +133,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_NodePath_constructor_NodePath:
@@ -195,7 +195,7 @@ Las siguientes cadenas pueden ser rutas válidas de nodos:
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NodePath_method_get_as_property_path:
@@ -416,7 +416,7 @@ Si ``begin`` o ``end`` son negativos, serán relativos al final de la **NodePath
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_NodePath_operator_neq_NodePath:

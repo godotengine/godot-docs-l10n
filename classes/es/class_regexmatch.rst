@@ -56,7 +56,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RegExMatch_property_names:
@@ -115,7 +115,7 @@ La string de fuente utilizada con el patrón de búsqueda para encontrar este re
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RegExMatch_method_get_end:

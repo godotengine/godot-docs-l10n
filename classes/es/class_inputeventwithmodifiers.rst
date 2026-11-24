@@ -69,7 +69,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_InputEventWithModifiers_property_alt_pressed:
@@ -159,7 +159,7 @@ Estado del modificador :kbd:`Shift`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_InputEventWithModifiers_method_get_modifiers_mask:

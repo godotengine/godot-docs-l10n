@@ -72,7 +72,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModificationStack2D_property_enabled:
@@ -128,7 +128,7 @@ La fuerza de interpolación de las modificaciones en la pila. Un valor de ``0`` 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModificationStack2D_method_add_modification:

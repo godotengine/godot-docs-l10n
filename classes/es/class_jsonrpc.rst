@@ -103,7 +103,7 @@ Ocurrió un error interno al procesar la solicitud. No utilizado por el JSONRPC 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_JSONRPC_method_make_notification:

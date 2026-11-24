@@ -77,7 +77,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -183,7 +183,7 @@ Hace que el título aparezca en la parte inferior del contenedor. También hace 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FoldableContainer_property_foldable_group:
@@ -324,7 +324,7 @@ Define el comportamiento del título cuando el texto es más largo que el espaci
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FoldableContainer_method_add_title_bar_control:

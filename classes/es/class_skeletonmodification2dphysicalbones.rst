@@ -56,7 +56,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModification2DPhysicalBones_property_physical_bone_chain_length:
@@ -78,7 +78,7 @@ El número de nodos :ref:`PhysicalBone2D<class_PhysicalBone2D>` enlazados en est
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModification2DPhysicalBones_method_fetch_physical_bones:

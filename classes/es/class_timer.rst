@@ -130,7 +130,7 @@ Actualiza el temporizador en cada frame del proceso (renderizado) (ver :ref:`Nod
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Timer_property_autostart:
@@ -261,7 +261,7 @@ El tiempo requerido para que el temporizador termine, en segundos. Esta propieda
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Timer_method_is_stopped:

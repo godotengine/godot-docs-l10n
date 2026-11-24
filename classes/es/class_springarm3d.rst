@@ -65,7 +65,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SpringArm3D_property_collision_mask:
@@ -146,7 +146,7 @@ To know more about how to perform a shape cast or a ray cast, please consult the
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SpringArm3D_method_add_excluded_object:

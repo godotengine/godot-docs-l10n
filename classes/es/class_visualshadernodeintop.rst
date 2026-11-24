@@ -153,7 +153,7 @@ Representa el tamaño del enum :ref:`Operator<enum_VisualShaderNodeIntOp_Operato
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeIntOp_property_operator:

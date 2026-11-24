@@ -272,7 +272,7 @@ Aparecerán gradualmente sus dependencias de visibilidad (véase :ref:`Node3D.vi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GeometryInstance3D_property_cast_shadow:
@@ -573,7 +573,7 @@ Controls which instances will be faded when approaching the limits of the visibi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GeometryInstance3D_method_get_instance_shader_parameter:

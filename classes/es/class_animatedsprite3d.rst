@@ -142,7 +142,7 @@ Emitida cuando :ref:`sprite_frames<class_AnimatedSprite3D_property_sprite_frames
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimatedSprite3D_property_animation:
@@ -251,7 +251,7 @@ El recurso :ref:`SpriteFrames<class_SpriteFrames>` que contiene la(s) animación
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimatedSprite3D_method_get_playing_speed:

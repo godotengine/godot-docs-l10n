@@ -197,7 +197,7 @@ Este modo corta todos los valores por debajo de un umbral espacialmente determin
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SpriteBase3D_property_alpha_antialiasing_edge:
@@ -556,7 +556,7 @@ Si es ``true``, la transparencia de la textura y la opacidad se usan para hacer 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SpriteBase3D_method_generate_triangle_mesh:

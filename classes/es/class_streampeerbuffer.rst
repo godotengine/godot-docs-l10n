@@ -58,7 +58,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_StreamPeerBuffer_property_data_array:
@@ -86,7 +86,7 @@ El búfer de datos subyacente. Establecer este valor reinicia el cursor.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StreamPeerBuffer_method_clear:

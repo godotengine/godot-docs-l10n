@@ -178,7 +178,7 @@ Incluye todos los metadatos disponibles sobre la ruta devuelta.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationPathQueryParameters3D_property_excluded_regions:

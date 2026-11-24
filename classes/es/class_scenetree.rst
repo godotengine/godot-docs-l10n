@@ -298,7 +298,7 @@ Llama a los nodos dentro de un grupo una sola vez, incluso si la llamada se ejec
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SceneTree_property_auto_accept_quit:
@@ -513,7 +513,7 @@ La :ref:`Window<class_Window>` raíz del árbol. Este es el :ref:`Node<class_Nod
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SceneTree_method_call_group:

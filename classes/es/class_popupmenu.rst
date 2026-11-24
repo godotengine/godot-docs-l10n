@@ -252,7 +252,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -405,7 +405,7 @@ Emitida cuando se agrega, modifica o elimina cualquier elemento.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PopupMenu_property_allow_search:
@@ -768,7 +768,7 @@ Si se establece en uno de los valores de :ref:`SystemMenus<enum_NativeMenu_Syste
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PopupMenu_method_activate_item_by_event:

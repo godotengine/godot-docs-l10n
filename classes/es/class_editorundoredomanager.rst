@@ -140,7 +140,7 @@ Historial "nulo" inválido. Es un valor especial, no asociado a ningún objeto.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorUndoRedoManager_method_add_do_method:

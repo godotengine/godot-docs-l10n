@@ -175,7 +175,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Callable_constructor_Callable:
@@ -214,7 +214,7 @@ Crea un nuevo **Callable** para el método llamado ``method`` en el ``object`` e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Callable_method_bind:
@@ -530,7 +530,7 @@ Devuelve una copia de este **Callable** con un número de argumentos desvinculad
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Callable_operator_neq_Callable:

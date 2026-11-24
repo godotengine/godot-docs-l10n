@@ -67,7 +67,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ENetMultiplayerPeer_property_host:
@@ -88,7 +88,7 @@ The underlying :ref:`ENetConnection<class_ENetConnection>` created after :ref:`c
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ENetMultiplayerPeer_method_add_mesh_peer:

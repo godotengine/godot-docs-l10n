@@ -405,7 +405,7 @@ Rayo objetivo desde la pantalla táctil, ratón u otro dispositivo de entrada t�
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_WebXRInterface_property_disable_webxr_layers:
@@ -577,7 +577,7 @@ Los valores posibles provienen de `XRVisibilityState de WebXR <https://developer
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_WebXRInterface_method_get_available_display_refresh_rates:

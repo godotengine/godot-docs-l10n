@@ -230,7 +230,7 @@ Cuando :ref:`Node.process_mode<class_Node_property_process_mode>` se establece e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CollisionObject2D_property_collision_layer:
@@ -324,7 +324,7 @@ Si es ``true``, este objeto es seleccionable. Un objeto seleccionable puede dete
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CollisionObject2D_private_method__input_event:

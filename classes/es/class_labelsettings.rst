@@ -108,7 +108,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_LabelSettings_property_font:
@@ -387,7 +387,7 @@ The size of the shadow outline at ``index``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_LabelSettings_method_add_stacked_outline:

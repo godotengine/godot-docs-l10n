@@ -225,7 +225,7 @@ Representa el tamaño del enum :ref:`Condition<enum_VisualShaderNodeCompare_Cond
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeCompare_property_condition:

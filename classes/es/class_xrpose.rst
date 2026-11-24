@@ -104,7 +104,7 @@ La información de seguimiento se considera precisa y actualizada.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRPose_property_angular_velocity:
@@ -219,7 +219,7 @@ La transformación que contiene la transformación original y la transformación
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRPose_method_get_adjusted_transform:

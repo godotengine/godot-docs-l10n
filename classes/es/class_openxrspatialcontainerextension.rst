@@ -123,7 +123,7 @@ Emitted when the runtime denies the visibility request of the spatial container 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialContainerExtension_method_get_spatial_container_bounds:

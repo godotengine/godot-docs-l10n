@@ -137,7 +137,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MultiplayerAPIExtension_private_method__get_multiplayer_peer:

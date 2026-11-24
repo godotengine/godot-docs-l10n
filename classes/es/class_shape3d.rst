@@ -59,7 +59,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Shape3D_property_custom_solver_bias:
@@ -104,7 +104,7 @@ Los márgenes de colisión permiten que la detección de colisiones sea más efi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Shape3D_method_get_debug_mesh:

@@ -57,7 +57,7 @@ Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ResourceImporterOBJ_property_force_disable_mesh_compression:

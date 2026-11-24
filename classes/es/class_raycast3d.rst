@@ -107,7 +107,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RayCast3D_property_collide_with_areas:
@@ -284,7 +284,7 @@ El punto de destino del rayo, relativo a la :ref:`Node3D.position<class_Node3D_p
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RayCast3D_method_add_exception:

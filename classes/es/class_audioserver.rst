@@ -291,7 +291,7 @@ Representa el tamaño del enum :ref:`PlaybackType<enum_AudioServer_PlaybackType>
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioServer_property_bus_count:
@@ -366,7 +366,7 @@ Scales the rate at which audio is played (i.e. setting it to ``0.5`` will make t
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioServer_method_add_bus:

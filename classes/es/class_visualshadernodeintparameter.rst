@@ -101,7 +101,7 @@ Representa el tamaño del enum :ref:`Hint<enum_VisualShaderNodeIntParameter_Hint
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeIntParameter_property_default_value:

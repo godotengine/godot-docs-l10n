@@ -131,7 +131,7 @@ Emitida si la fuente de cualquier archivo importado cambia.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorFileSystem_method_get_file_type:

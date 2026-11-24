@@ -84,7 +84,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorNode3DGizmo_private_method__begin_handle_action:

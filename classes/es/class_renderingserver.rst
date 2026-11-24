@@ -6286,7 +6286,7 @@ La partícula comienza con los datos ``CUSTOM`` especificados.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RenderingServer_property_render_loop_enabled:
@@ -6308,7 +6308,7 @@ Si es ``false``, desactiva el renderizado completamente, pero la lógica del mot
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RenderingServer_method_area_light_create:

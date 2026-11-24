@@ -117,7 +117,7 @@ Represents the size of the :ref:`LimitMode<enum_Trail3D_LimitMode>` enum.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Trail3D_property_color:
@@ -416,7 +416,7 @@ Width across the length of the trail.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Trail3D_method_clear:

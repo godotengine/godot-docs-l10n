@@ -122,7 +122,7 @@ Repite la textura central a través del NinePatchRect, pero también estirará l
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NinePatchRect_property_axis_stretch_horizontal:
@@ -280,7 +280,7 @@ El recurso de textura del nodo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NinePatchRect_method_get_patch_margin:

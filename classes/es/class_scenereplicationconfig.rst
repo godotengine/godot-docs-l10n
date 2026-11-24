@@ -90,7 +90,7 @@ Replicate the given property on process by sending updates using reliable transf
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SceneReplicationConfig_method_add_property:

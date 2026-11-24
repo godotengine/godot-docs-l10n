@@ -262,7 +262,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FontFile_property_allow_system_fallback:
@@ -651,7 +651,7 @@ Font glyph subpixel positioning mode. Subpixel positioning provides shaper text 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FontFile_method_clear_cache:

@@ -69,7 +69,7 @@ The spatial container is in immersive mode.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialContainerState_method_get_bounds_mode:

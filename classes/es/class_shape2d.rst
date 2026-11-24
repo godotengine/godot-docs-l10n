@@ -67,7 +67,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Shape2D_property_custom_solver_bias:
@@ -91,7 +91,7 @@ When set to ``0``, the default value from :ref:`ProjectSettings.physics/2d/solve
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Shape2D_method_collide:

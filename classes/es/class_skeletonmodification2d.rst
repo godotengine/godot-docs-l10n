@@ -70,7 +70,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModification2D_property_enabled:
@@ -109,7 +109,7 @@ El modo de ejecución para la modificación. Esto le dice a la pila de modificac
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModification2D_private_method__draw_editor_gizmo:

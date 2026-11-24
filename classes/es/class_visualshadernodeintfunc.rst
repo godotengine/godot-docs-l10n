@@ -89,7 +89,7 @@ Representa el tamaño del enum :ref:`Function<enum_VisualShaderNodeIntFunc_Funct
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeIntFunc_property_function:

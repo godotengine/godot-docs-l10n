@@ -1095,7 +1095,7 @@ Constante para obtener el número de regiones espaciales donde podría ocurrir u
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicsServer2D_method_area_add_shape:

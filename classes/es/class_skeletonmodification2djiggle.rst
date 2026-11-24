@@ -104,7 +104,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModification2DJiggle_property_damping:
@@ -228,7 +228,7 @@ Whether the gravity vector, :ref:`gravity<class_SkeletonModification2DJiggle_pro
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModification2DJiggle_method_get_collision_mask:

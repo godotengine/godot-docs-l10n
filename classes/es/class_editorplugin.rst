@@ -517,7 +517,7 @@ Pasa el :ref:`InputEvent<class_InputEvent>` a otros plugins del editor, excepto 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorPlugin_private_method__apply_changes:

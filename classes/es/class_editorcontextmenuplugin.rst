@@ -161,7 +161,7 @@ Context menu of an editor property in the inspector. The data :ref:`Dictionary<c
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorContextMenuPlugin_private_method__get_menu_options:

@@ -319,7 +319,7 @@ ID del menú del clic derecho del icono del Dock (en macOS este menú incluye el
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NativeMenu_method_add_check_item:

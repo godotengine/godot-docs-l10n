@@ -66,7 +66,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AimModifier3D_property_setting_count:
@@ -88,7 +88,7 @@ El número de configuraciones en el modificador.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AimModifier3D_method_get_forward_axis:

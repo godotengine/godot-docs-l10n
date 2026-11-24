@@ -75,7 +75,7 @@ Representa el tamaño del enum :ref:`Source<enum_VisualShaderNodeSample3D_Source
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeSample3D_property_source:

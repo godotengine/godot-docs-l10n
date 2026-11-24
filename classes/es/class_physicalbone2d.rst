@@ -63,7 +63,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PhysicalBone2D_property_auto_configure_joint:
@@ -155,7 +155,7 @@ Si es ``true``, el **PhysicalBone2D** comenzará a simular usando la física. Si
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicalBone2D_method_get_joint:

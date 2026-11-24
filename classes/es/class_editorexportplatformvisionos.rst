@@ -426,7 +426,7 @@ Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorExportPlatformVisionOS_property_application/additional_plist_content:

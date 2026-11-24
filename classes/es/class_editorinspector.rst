@@ -195,7 +195,7 @@ Emitida cuando una propiedad que requiere un reinicio para ser aplicada es edita
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorInspector_method_collapse_all_folding:

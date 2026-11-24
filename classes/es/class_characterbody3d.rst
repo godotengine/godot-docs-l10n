@@ -196,7 +196,7 @@ No hacer nada al salir de una plataforma.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CharacterBody3D_property_floor_block_on_wall:
@@ -470,7 +470,7 @@ Vector de velocidad actual (normalmente en metros por segundo), utilizado y modi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CharacterBody3D_method_apply_floor_snap:

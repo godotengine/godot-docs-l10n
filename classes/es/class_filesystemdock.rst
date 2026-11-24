@@ -165,7 +165,7 @@ Emitted when the selection changes. Use :ref:`EditorInterface.get_selected_paths
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FileSystemDock_method_add_resource_tooltip_plugin:

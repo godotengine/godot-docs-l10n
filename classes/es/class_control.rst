@@ -1416,7 +1416,7 @@ Enviado cuando la dirección de la disposición del control cambia de LTR o RTL 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Control_property_accessibility_controls_nodes:
@@ -2550,7 +2550,7 @@ El contexto de traducción utilizado al traducir el texto mostrado por este cont
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Control_private_method__accessibility_get_contextual_info:

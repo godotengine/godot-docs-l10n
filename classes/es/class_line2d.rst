@@ -202,7 +202,7 @@ Estira la textura a través de la polilínea. :ref:`CanvasItem.texture_repeat<cl
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Line2D_property_antialiased:
@@ -457,7 +457,7 @@ La curva de anchura de la polilínea. La anchura de la polilínea a lo largo de 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Line2D_method_add_point:

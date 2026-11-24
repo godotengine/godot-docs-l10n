@@ -122,7 +122,7 @@ Notifica cuando la :ref:`NavigationMesh<class_NavigationMesh>` ha cambiado.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationRegion3D_property_enabled:
@@ -229,7 +229,7 @@ Si está habilitada, la región de navegación utilizará conexiones de borde pa
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationRegion3D_method_bake_navigation_mesh:

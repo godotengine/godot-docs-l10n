@@ -91,7 +91,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Script_property_source_code:
@@ -113,7 +113,7 @@ El código fuente del script o una string vacía si el código fuente no está d
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Script_method_can_instantiate:

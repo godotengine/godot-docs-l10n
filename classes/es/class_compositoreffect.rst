@@ -130,7 +130,7 @@ Representa el tamaño del enum :ref:`EffectCallbackType<enum_CompositorEffect_Ef
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CompositorEffect_property_access_resolved_color:
@@ -295,7 +295,7 @@ Si es ``true``, esto activa que los datos especulares se rendericen en un búfer
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CompositorEffect_private_method__render_callback:

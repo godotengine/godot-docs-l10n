@@ -156,7 +156,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -506,7 +506,7 @@ Dibuja la cuadrícula usando puntos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GraphEdit_property_connection_lines_antialiased:
@@ -950,7 +950,7 @@ El paso de cada nivel de zoom.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GraphEdit_private_method__get_connection_line:

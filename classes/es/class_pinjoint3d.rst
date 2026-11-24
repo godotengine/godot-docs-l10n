@@ -91,7 +91,7 @@ Si es mayor que 0, este valor es el valor máximo para un impulso que produce es
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PinJoint3D_property_params/bias:
@@ -147,7 +147,7 @@ Si es mayor que 0, este valor es el valor máximo para un impulso que produce es
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PinJoint3D_method_get_param:

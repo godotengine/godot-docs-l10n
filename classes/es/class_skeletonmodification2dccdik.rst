@@ -84,7 +84,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModification2DCCDIK_property_ccdik_data_chain_length:
@@ -140,7 +140,7 @@ La posición final de la cadena CCDIK. Típicamente, este debería ser un hijo d
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModification2DCCDIK_method_get_ccdik_joint_bone2d_node:

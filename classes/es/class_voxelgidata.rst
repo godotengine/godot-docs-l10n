@@ -79,7 +79,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VoxelGIData_property_bias:
@@ -203,7 +203,7 @@ Si es ``true``, realiza dos rebotes de iluminación indirecta en lugar de uno. E
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VoxelGIData_method_allocate:

@@ -108,7 +108,7 @@ Emitida cuando se cambia la clave de una :ref:`Animation<class_Animation>` de ``
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationLibrary_method_add_animation:

@@ -86,7 +86,7 @@ Representa el tamaño del enum :ref:`BoneUpdate<enum_XRHandModifier3D_BoneUpdate
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRHandModifier3D_property_bone_update:

@@ -69,7 +69,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioEffectCapture_property_buffer_length:
@@ -93,7 +93,7 @@ Longitud del búfer de anillo interno, en segundos. Los valores más altos manti
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioEffectCapture_method_can_get_buffer:

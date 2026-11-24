@@ -164,7 +164,7 @@ Representa el tamaño del enum :ref:`PortType<enum_VisualShaderNode_PortType>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNode_property_linked_parent_graph_frame:
@@ -203,7 +203,7 @@ Establece el índice del puerto de salida que se mostrará para la vista previa.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VisualShaderNode_method_clear_default_input_values:

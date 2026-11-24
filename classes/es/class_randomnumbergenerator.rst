@@ -77,7 +77,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RandomNumberGenerator_property_seed:
@@ -141,7 +141,7 @@ The current state of the random number generator. Save and restore this property
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RandomNumberGenerator_method_rand_weighted:

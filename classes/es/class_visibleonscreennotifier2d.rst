@@ -90,7 +90,7 @@ Emitida cuando el VisibleOnScreenNotifier2D sale de la pantalla.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisibleOnScreenNotifier2D_property_rect:
@@ -129,7 +129,7 @@ Si es ``true``, muestra el área del rectángulo de :ref:`rect<class_VisibleOnSc
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VisibleOnScreenNotifier2D_method_is_on_screen:

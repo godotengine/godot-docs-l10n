@@ -193,7 +193,7 @@ Representa el tamaño del enum :ref:`Flag<enum_HingeJoint3D_Flag>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_HingeJoint3D_property_angular_limit/bias:
@@ -368,7 +368,7 @@ La velocidad con la que los dos cuerpos se juntan cuando se mueven en diferentes
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_HingeJoint3D_method_get_flag:

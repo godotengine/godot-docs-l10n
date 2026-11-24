@@ -68,7 +68,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RDTextureFormat_property_array_layers:
@@ -262,7 +262,7 @@ El ancho de la textura (en píxeles).
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RDTextureFormat_method_add_shareable_format:

@@ -84,7 +84,7 @@ Disables the buffering mode. This means the **BackBufferCopy** node will directl
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BackBufferCopy_property_copy_mode:

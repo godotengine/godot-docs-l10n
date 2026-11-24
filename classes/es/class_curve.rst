@@ -174,7 +174,7 @@ El número total de modos tangentes disponibles.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Curve_property_bake_resolution:
@@ -351,7 +351,7 @@ El ángulo de la tangente derecha (en grados) para el punto en ``index``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Curve_method_add_point:

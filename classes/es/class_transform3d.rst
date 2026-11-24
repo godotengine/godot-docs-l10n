@@ -214,7 +214,7 @@ Si un :ref:`Vector3<class_Vector3>`, un :ref:`AABB<class_AABB>`, un :ref:`Plane<
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Transform3D_property_basis:
@@ -243,7 +243,7 @@ El desplazamiento de traslación de esta transformación. En el espacio 3D, esto
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Transform3D_constructor_Transform3D:
@@ -304,7 +304,7 @@ Los tres primeros argumentos son los ejes de la :ref:`basis<class_Transform3D_pr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Transform3D_method_affine_inverse:
@@ -503,7 +503,7 @@ Esto puede verse como transformar con respecto al marco local.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Transform3D_operator_neq_Transform3D:

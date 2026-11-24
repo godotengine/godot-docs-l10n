@@ -89,7 +89,7 @@ Constante para la descomposición convexa aproximada basada en tetraedros.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MeshConvexDecompositionSettings_property_convex_hull_approximation:

@@ -128,7 +128,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -193,7 +193,7 @@ Emitida cuando se actualiza la ranura de cualquier GraphNode.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GraphNode_property_ignore_invalid_connection_type:
@@ -255,7 +255,7 @@ El texto que se muestra en la barra de título del GraphNode.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GraphNode_private_method__draw_port:

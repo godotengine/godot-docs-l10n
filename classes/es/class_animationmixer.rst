@@ -333,7 +333,7 @@ Lo mismo ocurre con las matrices y vectores que las contienen, como :ref:`@Globa
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationMixer_property_active:
@@ -528,7 +528,7 @@ El nodo desde el cual viajarán las referencias de la ruta del nodo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationMixer_private_method__post_process_key_value:

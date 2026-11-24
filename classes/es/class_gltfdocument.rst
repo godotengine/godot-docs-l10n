@@ -246,7 +246,7 @@ Si es ``true``, la compresión de la malla no se utilizará. Considera activar e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFDocument_property_fallback_image_format:
@@ -376,7 +376,7 @@ How to deal with node visibility during export. This setting does nothing if all
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFDocument_method_append_from_buffer:

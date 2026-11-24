@@ -467,7 +467,7 @@ Constante para obtener el número de obstáculos de navegación activos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationServer2D_method_agent_create:

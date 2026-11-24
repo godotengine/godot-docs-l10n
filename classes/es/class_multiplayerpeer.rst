@@ -213,7 +213,7 @@ Packets are sent to the remote peer acting as server.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MultiplayerPeer_property_refuse_new_connections:
@@ -271,7 +271,7 @@ The manner in which to send packets to the target peer. See the :ref:`set_target
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MultiplayerPeer_method_close:

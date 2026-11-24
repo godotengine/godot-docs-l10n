@@ -70,7 +70,7 @@ Emitida cuando se cambia la entrada a través de :ref:`input_name<class_VisualSh
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeInput_property_input_name:
@@ -92,7 +92,7 @@ Una de las varias constantes de entrada en minúsculas como: "vertex" (\ ``VERTE
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VisualShaderNodeInput_method_get_input_real_name:

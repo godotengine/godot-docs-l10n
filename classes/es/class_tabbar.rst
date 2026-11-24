@@ -142,7 +142,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -483,7 +483,7 @@ Representa el tamaño del enum :ref:`CloseButtonDisplayPolicy<enum_TabBar_CloseB
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TabBar_property_clip_tabs:
@@ -801,7 +801,7 @@ Establecer esto como ``-1`` desactivará la reorganización entre **TabBar**\ s.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TabBar_method_add_tab:

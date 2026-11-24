@@ -84,7 +84,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CodeHighlighter_property_color_regions:
@@ -208,7 +208,7 @@ Establece el color de los símbolos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CodeHighlighter_method_add_color_region:

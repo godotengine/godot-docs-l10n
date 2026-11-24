@@ -58,7 +58,7 @@ Emitida cuando se cambia la :ref:`texture<class_MultiMeshInstance2D_property_tex
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MultiMeshInstance2D_property_multimesh:

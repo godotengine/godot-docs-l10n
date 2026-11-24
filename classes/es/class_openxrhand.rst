@@ -191,7 +191,7 @@ Modo de actualización de hueso máximo admitido.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRHand_property_bone_update:

@@ -175,7 +175,7 @@ Cada subrecurso encontrado será duplicado, incluso si tiene una ruta no local. 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Resource_property_resource_local_to_scene:
@@ -260,7 +260,7 @@ A unique identifier relative to this resource's scene. If left empty, the ID is 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Resource_private_method__get_rid:

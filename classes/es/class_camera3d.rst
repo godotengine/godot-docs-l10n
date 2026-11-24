@@ -218,7 +218,7 @@ Simular el `efecto Doppler <https://es.wikipedia.org/wiki/Efecto_Doppler>`__ ras
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Camera3D_property_attributes:
@@ -500,7 +500,7 @@ El desplazamiento vertical (Y) del viewport de la cámara.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Camera3D_method_clear_current:

@@ -347,7 +347,7 @@ Detección de colisión continua habilitada mediante el uso de "shapecasting". E
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RigidBody2D_property_angular_damp:
@@ -799,7 +799,7 @@ If ``true``, the body will not move and will not calculate forces until woken up
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RigidBody2D_private_method__integrate_forces:

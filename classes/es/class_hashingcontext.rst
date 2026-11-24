@@ -134,7 +134,7 @@ Algoritmo de Hasheado: SHA-256.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_HashingContext_method_finish:

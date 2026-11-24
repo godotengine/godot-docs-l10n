@@ -53,7 +53,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamGeneratorPlayback_method_can_push_buffer:

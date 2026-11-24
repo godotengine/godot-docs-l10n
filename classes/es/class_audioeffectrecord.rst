@@ -65,7 +65,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioEffectRecord_property_format:
@@ -87,7 +87,7 @@ Especifica el formato en que se grabará la muestra.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioEffectRecord_method_get_recording:

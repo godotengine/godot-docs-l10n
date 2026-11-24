@@ -189,7 +189,7 @@ Se aplica una articulación de 6 grados de libertad al PhysicsBone3D.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PhysicalBone3D_property_angular_damp:
@@ -474,7 +474,7 @@ La masa del cuerpo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicalBone3D_private_method__integrate_forces:

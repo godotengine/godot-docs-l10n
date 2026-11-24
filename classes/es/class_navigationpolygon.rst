@@ -282,7 +282,7 @@ Representa el tamaño del enum :ref:`SourceGeometryMode<enum_NavigationPolygon_S
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationPolygon_property_agent_radius:
@@ -465,7 +465,7 @@ La fuente de la geometría utilizada al hornear.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationPolygon_method_add_outline:

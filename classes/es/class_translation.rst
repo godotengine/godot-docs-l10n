@@ -81,7 +81,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Translation_property_locale:
@@ -122,7 +122,7 @@ Si está vacía o es inválida, se usan las reglas plurales predeterminadas de :
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Translation_private_method__get_message:

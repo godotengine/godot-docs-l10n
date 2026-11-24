@@ -66,7 +66,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationMeshSourceGeometryData2D_method_add_obstruction_outline:

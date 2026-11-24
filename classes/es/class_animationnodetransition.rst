@@ -127,7 +127,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationNodeTransition_property_allow_transition_to_self:
@@ -202,7 +202,7 @@ La duración del cross-fading (en segundos) entre cada animación conecta las en
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationNodeTransition_method_is_input_loop_broken_at_end:

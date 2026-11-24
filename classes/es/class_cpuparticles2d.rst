@@ -491,7 +491,7 @@ Representa el tamaño del enum :ref:`EmissionShape<enum_CPUParticles2D_EmissionS
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CPUParticles2D_property_amount:
@@ -1693,7 +1693,7 @@ Si es ``true``, las partículas usarán la misma semilla para cada simulación u
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CPUParticles2D_method_convert_from_particles:

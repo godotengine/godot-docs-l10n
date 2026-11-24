@@ -125,7 +125,7 @@ Asumir las rutas de los subrecursos guardados (véase :ref:`Resource.take_over_p
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ResourceSaver_method_add_resource_format_saver:

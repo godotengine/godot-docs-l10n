@@ -289,7 +289,7 @@ Representa el tamaño del enum :ref:`Param<enum_SliderJoint3D_Param>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SliderJoint3D_property_angular_limit/damping:
@@ -674,7 +674,7 @@ Un factor aplicado al movimiento a través de ejes ortogonales al deslizador.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SliderJoint3D_method_get_param:

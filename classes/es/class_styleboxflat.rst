@@ -123,7 +123,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_StyleBoxFlat_property_anti_aliasing:
@@ -537,7 +537,7 @@ If set to a non-zero value on either axis, :ref:`skew<class_StyleBoxFlat_propert
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StyleBoxFlat_method_get_border_width:

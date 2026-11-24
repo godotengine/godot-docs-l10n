@@ -304,7 +304,7 @@ Representa el tamaño del enum :ref:`CellShape<enum_AStarGrid2D_CellShape>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AStarGrid2D_property_cell_shape:
@@ -466,7 +466,7 @@ El tamaño de la cuadrícula (número de celdas de tamaño :ref:`cell_size<class
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AStarGrid2D_private_method__compute_cost:

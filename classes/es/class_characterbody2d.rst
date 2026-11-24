@@ -192,7 +192,7 @@ No hacer nada al salir de una plataforma.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CharacterBody2D_property_floor_block_on_wall:
@@ -466,7 +466,7 @@ Vector de velocidad actual en píxeles por segundo, utilizado y modificado duran
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CharacterBody2D_method_apply_floor_snap:

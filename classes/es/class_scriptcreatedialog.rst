@@ -90,7 +90,7 @@ Emitida cuando el usuario hace clic en el botón OK.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ScriptCreateDialog_method_config:

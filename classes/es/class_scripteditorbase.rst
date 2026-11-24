@@ -181,7 +181,7 @@ Emitida cuando el usuario solicita buscar texto en el sistema de archivos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ScriptEditorBase_method_add_syntax_highlighter:

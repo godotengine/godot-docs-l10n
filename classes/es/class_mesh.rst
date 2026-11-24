@@ -634,7 +634,7 @@ Las formas de la mezcla son relativas al peso base.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Mesh_property_lightmap_size_hint:
@@ -656,7 +656,7 @@ Sets a hint to be used for lightmap resolution.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Mesh_private_method__get_aabb:

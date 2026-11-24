@@ -381,7 +381,7 @@ Error desconocido.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_UPNP_property_discover_ipv6:
@@ -437,7 +437,7 @@ Interfaz de multidifusión para usar para el descubrimiento. Utiliza la interfaz
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_UPNP_method_add_device:

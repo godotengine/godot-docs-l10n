@@ -259,7 +259,7 @@ Si no se encuentra :ref:`Node3D<class_Node3D>`, el :ref:`Skeleton3D<class_Skelet
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SpringBoneSimulator3D_property_external_force:
@@ -319,7 +319,7 @@ El número de configuraciones.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SpringBoneSimulator3D_method_are_all_child_collisions_enabled:

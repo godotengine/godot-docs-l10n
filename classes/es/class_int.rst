@@ -177,7 +177,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_int_constructor_int:
@@ -234,7 +234,7 @@ Construye un nuevo **int** a partir de un :ref:`float<class_float>`. Esto trunca
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_int_operator_neq_float:

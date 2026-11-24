@@ -93,7 +93,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFDocumentExtension_private_method__convert_scene_node:

@@ -63,7 +63,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -120,7 +120,7 @@ Emitida cuando :ref:`ColorPicker<class_ColorPicker>` está cerrado.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ColorPickerButton_property_color:
@@ -176,7 +176,7 @@ Si es ``true``, el deslizador de intensidad del :ref:`ColorPicker<class_ColorPic
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ColorPickerButton_method_get_picker:

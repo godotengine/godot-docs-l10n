@@ -36,7 +36,7 @@ Propiedades
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -111,7 +111,7 @@ El progreso se llena de abajo hacia arriba.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ProgressBar_property_editor_preview_indeterminate:

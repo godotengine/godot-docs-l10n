@@ -118,7 +118,7 @@ Device ID used for input from a mouse. This can be used to distinguish mouse inp
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_InputEvent_property_device:
@@ -142,7 +142,7 @@ El ID del dispositivo del evento.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_InputEvent_method_accumulate:

@@ -212,7 +212,7 @@ Representa la bandera de transposición de la celda. Véase :ref:`TRANSFORM_FLIP
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TileSetAtlasSource_property_margins:
@@ -304,7 +304,7 @@ Deshabilitar esta opción podría conducir a una pequeña mejora en el rendimien
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TileSetAtlasSource_method_clear_tiles_outside_texture:

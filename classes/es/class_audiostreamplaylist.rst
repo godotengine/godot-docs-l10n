@@ -80,7 +80,7 @@ Cantidad máxima de transmisiones soportados en la lista de reproducción.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamPlaylist_property_fade_time:
@@ -153,7 +153,7 @@ Cantidad de transmisiones en la lista de reproducción.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamPlaylist_method_get_bpm:

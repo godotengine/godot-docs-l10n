@@ -83,7 +83,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PhysicsBody3D_property_axis_lock_angular_x:
@@ -190,7 +190,7 @@ Bloquear el movimiento lineal del cuerpo en el eje Z.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicsBody3D_method_add_collision_exception_with:

@@ -147,7 +147,7 @@ La conexion ya existe.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationNodeBlendTree_property_graph_offset:
@@ -169,7 +169,7 @@ El desplazamiento global de todos los subnodos de animación.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationNodeBlendTree_method_add_node:

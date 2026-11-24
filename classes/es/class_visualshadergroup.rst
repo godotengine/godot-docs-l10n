@@ -120,7 +120,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderGroup_property_group_name:
@@ -224,7 +224,7 @@ The :ref:`PortType<enum_VisualShaderNode_PortType>` of the output port at ``inde
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VisualShaderGroup_method_add_node:

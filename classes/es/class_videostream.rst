@@ -57,7 +57,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VideoStream_property_file:
@@ -81,7 +81,7 @@ Para :ref:`VideoStreamTheora<class_VideoStreamTheora>`, este nombre de archivo d
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VideoStream_private_method__instantiate_playback:

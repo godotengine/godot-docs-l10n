@@ -97,7 +97,7 @@ Modo de mezcla Mix. Se supone que los colores se premultiplican por el valor alf
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BlitMaterial_property_blend_mode:

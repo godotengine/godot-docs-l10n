@@ -72,7 +72,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRActionMap_property_action_sets:
@@ -111,7 +111,7 @@ Collection of :ref:`OpenXRInteractionProfile<class_OpenXRInteractionProfile>`\ s
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRActionMap_method_add_action_set:

@@ -119,7 +119,7 @@ Emitida cuando el :ref:`MultiplayerAPI.multiplayer_peer<class_MultiplayerAPI_pro
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SceneMultiplayer_property_allow_object_decoding:
@@ -268,7 +268,7 @@ Enable or disable the server feature that notifies clients of other peers' conne
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SceneMultiplayer_method_clear:

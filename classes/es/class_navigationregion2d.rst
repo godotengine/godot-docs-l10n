@@ -122,7 +122,7 @@ Se emite cuando el polígono de navegación utilizado se reemplaza o se confirma
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationRegion2D_property_enabled:
@@ -229,7 +229,7 @@ Si está habilitada, la región de navegación utilizará conexiones de borde pa
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationRegion2D_method_bake_navigation_polygon:

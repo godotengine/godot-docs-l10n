@@ -72,7 +72,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModification2DFABRIK_property_fabrik_data_chain_length:
@@ -111,7 +111,7 @@ The NodePath to the node that is the target for the FABRIK modification. This no
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModification2DFABRIK_method_get_fabrik_joint_bone2d_node:

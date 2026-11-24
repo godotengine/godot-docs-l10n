@@ -161,7 +161,7 @@ Error desconocido.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_UPNPDevice_property_description_url:
@@ -268,7 +268,7 @@ Tipo de servicio.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_UPNPDevice_method_add_port_mapping:

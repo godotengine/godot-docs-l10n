@@ -149,7 +149,7 @@ Utiliza automáticamente esta transición si las comprobaciones de :ref:`advance
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationNodeStateMachineTransition_property_advance_condition:

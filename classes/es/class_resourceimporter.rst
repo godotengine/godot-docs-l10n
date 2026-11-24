@@ -74,7 +74,7 @@ El orden de importación para las escenas, que asegura que las escenas se import
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ResourceImporter_private_method__get_build_dependencies:

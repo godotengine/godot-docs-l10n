@@ -120,7 +120,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_PackedInt32Array_constructor_PackedInt32Array:
@@ -157,7 +157,7 @@ Construye un nuevo **PackedInt32Array**. Opcionalmente, puedes pasar un :ref:`Ar
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PackedInt32Array_method_append:
@@ -450,7 +450,7 @@ El tamaño del nuevo array será ``int32_array.size() * 4``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_PackedInt32Array_operator_neq_PackedInt32Array:

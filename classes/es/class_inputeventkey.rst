@@ -81,7 +81,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_InputEventKey_property_echo:
@@ -258,7 +258,7 @@ The key Unicode character code (when relevant), shifted by modifier keys. Unicod
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_InputEventKey_method_as_text_key_label:

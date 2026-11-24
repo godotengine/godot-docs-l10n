@@ -85,7 +85,7 @@ enum **Orientation**: :ref:`🔗<enum_PlaneMesh_Orientation>`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PlaneMesh_property_center_offset:

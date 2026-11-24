@@ -315,7 +315,7 @@ Representa el tamaño del enum :ref:`TextureSource<enum_VisualShaderNodeTextureP
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeTextureParameter_property_color_default:

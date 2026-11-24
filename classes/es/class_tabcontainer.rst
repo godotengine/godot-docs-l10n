@@ -135,7 +135,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -351,7 +351,7 @@ Representa el tamaño del enum :ref:`TabPosition<enum_TabContainer_TabPosition>`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TabContainer_property_all_tabs_in_front:
@@ -643,7 +643,7 @@ Si es ``true``, los nodos hijos :ref:`Control<class_Control>` que están ocultos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TabContainer_method_get_current_tab_control:

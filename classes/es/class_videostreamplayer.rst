@@ -106,7 +106,7 @@ Emitida cuando se termina la reproducción.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VideoStreamPlayer_property_audio_track:
@@ -315,7 +315,7 @@ Volumen de audio en dB.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VideoStreamPlayer_method_get_stream_length:

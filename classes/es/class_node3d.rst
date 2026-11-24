@@ -287,7 +287,7 @@ Notificación recibida cuando la :ref:`transform<class_Node3D_property_transform
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Node3D_property_basis:
@@ -619,7 +619,7 @@ Si es ``true``, este nodo puede ser visible. El nodo solo se renderiza cuando to
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Node3D_method_add_gizmo:

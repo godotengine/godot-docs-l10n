@@ -327,7 +327,7 @@ Representa el tamaño del enum :ref:`DockSlot<enum_EditorDock_DockSlot>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorDock_property_allow_switch_screen:
@@ -555,7 +555,7 @@ If ``true``, the dock is not automatically opened or closed when loading an edit
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorDock_private_method__load_layout_from_config:

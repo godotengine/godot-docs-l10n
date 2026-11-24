@@ -105,7 +105,7 @@ Emitted when :ref:`value<class_Range_property_value>` changes. When used on a :r
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Range_property_allow_greater:
@@ -280,7 +280,7 @@ Range's current value. Changing this property (even via code) will trigger :ref:
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Range_private_method__value_changed:

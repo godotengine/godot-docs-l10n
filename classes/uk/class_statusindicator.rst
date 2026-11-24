@@ -10,9 +10,16 @@ StatusIndicator
 
 **Успадковує:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Індикатор стану заявки (знака значка області повідомлення).
+Application status indicator (also known as notification area icon, or tray icon).
 
-\ **Примітка:** Індикатор стану реалізується на macOS і Windows.
+.. rst-class:: classref-introduction-group
+
+Опис
+--------
+
+Displays an icon in the system tray when visible. The icon and tooltip can be customized, and the indicator also supports custom menu.
+
+\ **Note:** Status indicator is implemented on macOS and Windows.
 
 .. rst-class:: classref-reftable-group
 

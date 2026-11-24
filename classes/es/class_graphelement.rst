@@ -42,7 +42,7 @@ Propiedades
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -159,7 +159,7 @@ Emitida cuando se pide que el GraphElement sea redimensionado. Ocurre al arrastr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GraphElement_property_draggable:

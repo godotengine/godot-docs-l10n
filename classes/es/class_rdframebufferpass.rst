@@ -63,7 +63,7 @@ El adjunto no se utiliza.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RDFramebufferPass_property_color_attachments:

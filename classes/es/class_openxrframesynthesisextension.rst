@@ -50,7 +50,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRFrameSynthesisExtension_property_enabled:
@@ -89,7 +89,7 @@ If ``true`` this informs the XR runtime we will be providing frames at a greatly
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRFrameSynthesisExtension_method_is_available:

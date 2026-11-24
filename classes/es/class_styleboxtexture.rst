@@ -121,7 +121,7 @@ Repite la textura de la stylebox para que coincida con el tamaño de la caja de 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_StyleBoxTexture_property_axis_stretch_horizontal:
@@ -384,7 +384,7 @@ Este es también el valor usado como respaldo para :ref:`StyleBox.content_margin
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StyleBoxTexture_method_get_expand_margin:

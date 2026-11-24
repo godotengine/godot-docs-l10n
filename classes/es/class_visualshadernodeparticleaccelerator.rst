@@ -81,7 +81,7 @@ Representa el tamaño del enum :ref:`Mode<enum_VisualShaderNodeParticleAccelerat
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeParticleAccelerator_property_mode:

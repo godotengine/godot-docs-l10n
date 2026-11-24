@@ -241,7 +241,7 @@ Fusiona esta acción con la anterior si tienen el mismo nombre.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_UndoRedo_property_max_steps:
@@ -263,7 +263,7 @@ El número máximo de pasos que se pueden almacenar en el historial de deshacer/
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_UndoRedo_method_add_do_method:

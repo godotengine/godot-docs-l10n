@@ -57,7 +57,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ArrayOccluder3D_property_indices:
@@ -112,7 +112,7 @@ Las posiciones de los vértices del oclusor en coordenadas 3D locales.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ArrayOccluder3D_method_set_arrays:

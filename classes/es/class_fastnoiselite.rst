@@ -359,7 +359,7 @@ Distorsionar el espacio independientemente para cada octava, resulta en una dist
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FastNoiseLite_property_cellular_distance_function:

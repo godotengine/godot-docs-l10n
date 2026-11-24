@@ -187,7 +187,7 @@ Flag is set if the "Visible Navigation" remote debug option is enabled. If set, 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorExportPlatform_method_add_message:

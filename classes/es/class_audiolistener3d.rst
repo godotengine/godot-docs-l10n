@@ -94,7 +94,7 @@ Simula el `efecto Doppler <https://es.wikipedia.org/wiki/Efecto_Doppler>`__ rast
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioListener3D_property_doppler_tracking:
@@ -118,7 +118,7 @@ Si no es :ref:`DOPPLER_TRACKING_DISABLED<class_AudioListener3D_constant_DOPPLER_
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioListener3D_method_clear_current:

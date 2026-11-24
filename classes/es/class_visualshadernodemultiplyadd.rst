@@ -89,7 +89,7 @@ Representa el tamaño del enum :ref:`OpType<enum_VisualShaderNodeMultiplyAdd_OpT
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeMultiplyAdd_property_op_type:

@@ -169,7 +169,7 @@ Representa el tamaño del enum :ref:`Feature<enum_EditorFeatureProfile_Feature>`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorFeatureProfile_method_get_feature_name:

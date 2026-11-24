@@ -74,7 +74,7 @@ Emitida cuando la configuración de :ref:`Bone2D<class_Bone2D>` adjunta a este e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Skeleton2D_method_execute_modifications:

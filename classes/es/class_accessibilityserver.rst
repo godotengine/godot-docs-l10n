@@ -1037,7 +1037,7 @@ Una posición preferida para el nodo desplazado a la vista. Borde derecho del co
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AccessibilityServer_method_create_element:

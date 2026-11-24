@@ -149,7 +149,7 @@ Convertir con escala. Transfiere la proporción, no la diferencia.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ConvertTransformModifier3D_property_setting_count:
@@ -171,7 +171,7 @@ El número de configuraciones en el modificador.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ConvertTransformModifier3D_method_get_apply_axis:

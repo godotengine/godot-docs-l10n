@@ -71,7 +71,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamOggVorbis_property_bar_beats:
@@ -199,7 +199,7 @@ Las etiquetas utilizadas habitualmente incluyen ``title``, ``artist``, ``album``
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamOggVorbis_method_load_from_buffer:

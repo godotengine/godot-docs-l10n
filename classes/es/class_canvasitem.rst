@@ -570,7 +570,7 @@ Notificación recibida cuando este **CanvasItem** se registra en un nuevo :ref:`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CanvasItem_property_clip_children:
@@ -869,7 +869,7 @@ The order in which this node is drawn. A node with a higher Z index will display
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CanvasItem_private_method__draw:

@@ -186,7 +186,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_UDPServer_property_max_pending_connections:
@@ -208,7 +208,7 @@ Definir el número máximo de conexiones pendientes, durante el :ref:`poll()<cla
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_UDPServer_method_get_local_port:

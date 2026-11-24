@@ -317,7 +317,7 @@ No reajusta la orientación del HMD, sólo la posición del jugador se centra.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRServer_property_camera_locked_to_origin:
@@ -394,7 +394,7 @@ La escala del mundo del juego en comparación con el mundo real. Por defecto, la
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRServer_method_add_interface:

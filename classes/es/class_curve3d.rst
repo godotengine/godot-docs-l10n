@@ -108,7 +108,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Curve3D_property_bake_interval:
@@ -237,7 +237,7 @@ Si es ``true``, la curva calculará los vectores utilizados para la orientación
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Curve3D_method_add_point:

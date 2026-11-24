@@ -114,7 +114,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_StreamPeer_property_big_endian:
@@ -136,7 +136,7 @@ Si es ``true``, este **StreamPeer** usará el formato big-endian para codificar 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StreamPeer_method_get_8:

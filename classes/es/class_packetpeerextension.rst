@@ -35,7 +35,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PacketPeerExtension_private_method__get_available_packet_count:

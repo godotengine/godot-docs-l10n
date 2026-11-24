@@ -143,7 +143,7 @@ El espacio de color `Oklab <https://bottosson.github.io/posts/oklab/>`__. Este e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Gradient_property_colors:
@@ -234,7 +234,7 @@ Los desplazamientos del gradiente como un :ref:`PackedFloat32Array<class_PackedF
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Gradient_method_add_point:

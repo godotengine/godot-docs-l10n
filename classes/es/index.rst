@@ -1118,7 +1118,7 @@ Otros objetos
     class_zippacker
     class_zipreader
 
-Solo para el Editor
+Solo para el editor
 ======================================
 
 .. toctree::

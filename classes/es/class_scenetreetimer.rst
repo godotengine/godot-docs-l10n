@@ -78,7 +78,7 @@ Emitida cuando el temporizador llega a 0.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SceneTreeTimer_property_time_left:

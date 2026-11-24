@@ -94,7 +94,7 @@ La librería se inicializa al mismo tiempo que las clases del editor del motor. 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GDExtension_method_get_minimum_library_initialization_level:

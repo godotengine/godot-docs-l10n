@@ -69,7 +69,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OccluderInstance3D_property_bake_mask:
@@ -137,7 +137,7 @@ Alternatively, you can select a primitive occluder to use: :ref:`QuadOccluder3D<
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OccluderInstance3D_method_get_bake_mask_value:

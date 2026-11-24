@@ -75,7 +75,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFPhysicsBody_property_angular_velocity:
@@ -226,7 +226,7 @@ La masa del cuerpo físico, en kilogramos. Esto solo se usa cuando el tipo de cu
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFPhysicsBody_method_from_dictionary:

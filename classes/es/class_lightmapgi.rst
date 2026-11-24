@@ -352,7 +352,7 @@ Utiliza :ref:`environment_custom_color<class_LightmapGI_property_environment_cus
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_LightmapGI_property_bias:

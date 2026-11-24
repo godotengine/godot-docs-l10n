@@ -207,7 +207,7 @@ Representa el tamaño del enum :ref:`TrackerHand<enum_XRPositionalTracker_Tracke
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRPositionalTracker_property_hand:
@@ -246,7 +246,7 @@ El perfil asociado a este rastreador depende de la interfaz, pero indicará el t
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRPositionalTracker_method_get_input:

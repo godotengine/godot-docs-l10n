@@ -145,7 +145,7 @@ Representa el tamaño del enum :ref:`Function<enum_VisualShaderNodeColorFunc_Fun
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeColorFunc_property_function:

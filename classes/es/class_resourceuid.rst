@@ -77,7 +77,7 @@ Su representación de texto es ``uid://<invalid>``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ResourceUID_method_add_id:

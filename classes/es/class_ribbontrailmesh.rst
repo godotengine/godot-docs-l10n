@@ -86,7 +86,7 @@ Da a la malla dos caras planas perpendiculares, formando una forma de cruz.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RibbonTrailMesh_property_curve:

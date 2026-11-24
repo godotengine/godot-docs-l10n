@@ -89,7 +89,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FuzzySearch_property_case_sensitive:
@@ -230,7 +230,7 @@ If ``true``, only targets which contain each token as a non-overlapping substrin
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FuzzySearch_method_search:

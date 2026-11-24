@@ -132,7 +132,7 @@ Este ancla está siendo rastreada actualmente.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRSpatialEntityTracker_property_entity:
@@ -171,7 +171,7 @@ El estado de seguimiento espacial para este rastreador.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialEntityTracker_method_add_next:

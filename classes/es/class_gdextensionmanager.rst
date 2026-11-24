@@ -157,7 +157,7 @@ La extensión requiere que la aplicación se reinicie para cargarse completament
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GDExtensionManager_method_get_extension:

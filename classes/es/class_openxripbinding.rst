@@ -62,7 +62,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRIPBinding_property_action:
@@ -145,7 +145,7 @@ Rutas que definen las entradas o salidas enlazadas en el dispositivo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRIPBinding_method_add_path:

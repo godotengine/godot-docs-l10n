@@ -237,7 +237,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -735,7 +735,7 @@ Escala el icono derecho para que se ajuste al LineEdit.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_LineEdit_property_alignment:
@@ -1387,7 +1387,7 @@ Especifica el tipo de teclado virtual que se mostrará.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_LineEdit_method_apply_ime:

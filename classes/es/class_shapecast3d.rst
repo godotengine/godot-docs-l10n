@@ -104,7 +104,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ShapeCast3D_property_collide_with_areas:
@@ -297,7 +297,7 @@ El punto de destino de la forma, relativo a la :ref:`Node3D.position<class_Node3
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ShapeCast3D_method_add_exception:

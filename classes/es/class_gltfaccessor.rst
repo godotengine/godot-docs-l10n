@@ -264,7 +264,7 @@ Tipo de componente "UNSIGNED_LONG". El valor es ``0x140F`` que proviene de OpenG
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFAccessor_property_accessor_type:
@@ -538,7 +538,7 @@ El tipo de accessor glTF, como un :ref:`int<class_int>`. Los valores posibles so
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFAccessor_method_from_dictionary:

@@ -89,7 +89,7 @@ El número máximo de fotogramas soportados por **AnimatedTexture**. Si necesita
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimatedTexture_property_current_frame:
@@ -179,7 +179,7 @@ La velocidad de la animación se multiplica por este valor. Si se establece un v
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimatedTexture_method_get_frame_duration:

@@ -118,7 +118,7 @@ Aplana la onda de forma suave, hasta que alcanza un pico brusco a ``drive = 1``,
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioEffectDistortion_property_drive:

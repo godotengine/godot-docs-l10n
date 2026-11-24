@@ -92,7 +92,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonIK3D_property_interpolation:
@@ -269,7 +269,7 @@ Si es ``true``, instruye al solucionador de IK para que considere el objetivo ma
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonIK3D_method_get_parent_skeleton:

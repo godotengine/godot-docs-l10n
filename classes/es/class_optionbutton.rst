@@ -137,7 +137,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -188,7 +188,7 @@ Emitida cuando el elemento actual ha sido cambiado por el usuario. El índice de
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OptionButton_property_allow_reselect:
@@ -402,7 +402,7 @@ El índice del artículo actualmente seleccionado, o ``-1`` si no hay ningún ar
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OptionButton_method_add_icon_item:

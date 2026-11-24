@@ -99,7 +99,7 @@ April tag.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialMarkerTrackingCapability_method_do_entity_update:

@@ -1384,7 +1384,7 @@ Color verde amarillo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Color_property_a:
@@ -1559,7 +1559,7 @@ El valor HSV (brillo) de este color, en el rango de 0 a 1.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Color_constructor_Color:
@@ -1677,7 +1677,7 @@ Constructs a **Color** from RGBA values, typically between 0.0 and 1.0.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Color_method_blend:
@@ -2299,7 +2299,7 @@ Returns the color converted to a 64-bit integer in RGBA format (each component i
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Color_operator_neq_Color:

@@ -96,7 +96,7 @@ Valor mínimo del parámetro :ref:`render_priority<class_Material_property_rende
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Material_property_next_pass:
@@ -143,7 +143,7 @@ Sets the render priority for objects in 3D scenes. Higher priority objects will 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Material_private_method__can_do_next_pass:

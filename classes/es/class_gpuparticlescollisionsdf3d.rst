@@ -137,7 +137,7 @@ Representa el tamaño del enum :ref:`Resolution<enum_GPUParticlesCollisionSDF3D_
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GPUParticlesCollisionSDF3D_property_bake_mask:
@@ -227,7 +227,7 @@ El grosor de la forma de colisión. A diferencia de otros colisionadores de part
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GPUParticlesCollisionSDF3D_method_get_bake_mask_value:

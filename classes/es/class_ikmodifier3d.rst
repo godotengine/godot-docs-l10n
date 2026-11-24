@@ -61,7 +61,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_IKModifier3D_property_mutable_bone_axes:
@@ -87,7 +87,7 @@ If ``false``, the solver retrieves the bone axis from the bone rest and caches i
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_IKModifier3D_method_clear_settings:

@@ -347,7 +347,7 @@ Este modo también admite el dibujo personalizado mediante :ref:`set_custom_draw
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TreeItem_property_collapsed:
@@ -422,7 +422,7 @@ Ten en cuenta que si un **TreeItem** se establece como no visible, ninguno de su
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TreeItem_method_add_button:

@@ -89,7 +89,7 @@ Representa el tamaño del enum :ref:`Operator<enum_VisualShaderNodeTransformVecM
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeTransformVecMult_property_operator:

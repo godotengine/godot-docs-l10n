@@ -313,7 +313,7 @@ Representa el tamaño del enum :ref:`Function<enum_VisualShaderNodeFloatFunc_Fun
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeFloatFunc_property_function:

@@ -152,7 +152,7 @@ Inicia un archivo con el mejor nivel de compresión de Deflate (\ ``9``). Esto e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ZIPPacker_property_compression_level:
@@ -174,7 +174,7 @@ El nivel de compresión utilizado al llamar a :ref:`start_file()<class_ZIPPacker
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ZIPPacker_method_add_directory:

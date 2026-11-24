@@ -381,7 +381,7 @@ The texture contains a Metal ``rasterizationRateMap``, used for foveated renderi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRInterface_property_ar_is_anchor_detection_enabled:
@@ -454,7 +454,7 @@ El modo de área de juego para esta interfaz.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRInterface_method_get_camera_feed_id:

@@ -54,7 +54,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PhysicsCollideShapeResult2D_property_max_collisions:
@@ -76,7 +76,7 @@ The maximum number of collisions this object can store.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicsCollideShapeResult2D_method_get_collision_count:

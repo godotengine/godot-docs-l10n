@@ -52,7 +52,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorFileDialog_property_disable_overwrite_warning:
@@ -76,7 +76,7 @@ Si es ``true``, el **EditorFileDialog** no avisará al usuario antes de sobrescr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorFileDialog_method_add_side_menu:

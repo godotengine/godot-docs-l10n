@@ -70,7 +70,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFSkin_property_godot_skin:
@@ -232,7 +232,7 @@ Descripciones de Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFSkin_method_get_inverse_binds:

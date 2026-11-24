@@ -94,7 +94,7 @@ Este segmento de la ruta pasa por un enlace.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationPathQueryResult2D_property_path:
@@ -202,7 +202,7 @@ El tipo de primitiva de navegación (región o enlace) por la que pasa cada punt
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationPathQueryResult2D_method_reset:

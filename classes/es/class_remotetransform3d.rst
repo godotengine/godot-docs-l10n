@@ -56,7 +56,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RemoteTransform3D_property_remote_path:
@@ -146,7 +146,7 @@ Si es ``true``, se utilizan las coordenadas globales. Si ``false``, se utilizan 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RemoteTransform3D_method_force_update_cache:

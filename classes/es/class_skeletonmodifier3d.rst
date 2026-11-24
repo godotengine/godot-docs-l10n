@@ -341,7 +341,7 @@ Enumerated value for an optional rotation axis.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModifier3D_property_active:
@@ -382,7 +382,7 @@ Establece la influencia de la modificación.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModifier3D_private_method__process_modification:

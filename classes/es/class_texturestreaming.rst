@@ -77,7 +77,7 @@ Emitted when a texture streaming flush operation finishes, after :ref:`flush_tex
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TextureStreaming_property_max_lod_override:
@@ -133,7 +133,7 @@ Overrides the minimum LOD (mipmap level) that textures start at when loaded. Hig
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TextureStreaming_method_flush_texture_streaming:

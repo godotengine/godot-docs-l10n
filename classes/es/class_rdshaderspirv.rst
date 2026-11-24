@@ -92,7 +92,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RDShaderSPIRV_property_bytecode_any_hit:
@@ -497,7 +497,7 @@ El mensaje de error de compilación para la etapa de shader de vértices (establ
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RDShaderSPIRV_method_get_stage_bytecode:

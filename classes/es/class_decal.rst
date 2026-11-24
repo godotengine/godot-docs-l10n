@@ -144,7 +144,7 @@ El tamaño del enum :ref:`DecalTexture<enum_Decal_DecalTexture>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Decal_property_albedo_mix:
@@ -422,7 +422,7 @@ Establece la curva sobre la que el Decal se desvanecerá a medida que la superfi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Decal_method_get_texture:

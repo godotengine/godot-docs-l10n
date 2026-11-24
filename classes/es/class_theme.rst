@@ -280,7 +280,7 @@ Valor máximo para la enumeración DataType.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Theme_property_default_base_scale:
@@ -342,7 +342,7 @@ Los valores inferiores a ``1`` no son válidos y pueden utilizarse para sobrescr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Theme_method_add_type:

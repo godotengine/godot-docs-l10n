@@ -61,7 +61,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Joint3D_property_exclude_nodes_from_collision:
@@ -144,7 +144,7 @@ Negative values are not allowed and will be silently ``max(0, solver_priority)``
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Joint3D_method_get_rid:

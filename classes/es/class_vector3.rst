@@ -401,7 +401,7 @@ Vector unitario que apunta hacia el lado trasero (parte posterior) de los activo
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Vector3_property_x:
@@ -442,7 +442,7 @@ El componente Z del vector. También se puede acceder usando la posición del í
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Vector3_constructor_Vector3:
@@ -489,7 +489,7 @@ Devuelve un **Vector3** con los componentes dados.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Vector3_method_abs:
@@ -1104,7 +1104,7 @@ Devuelve un nuevo vector con cada componente ajustado al múltiplo más cercano 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Vector3_operator_neq_Vector3:

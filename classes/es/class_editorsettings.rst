@@ -1111,7 +1111,7 @@ Emitida después de que cualquier ajuste del editor haya cambiado. Es usado por 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorSettings_property_asset_store/available_urls:
@@ -7264,7 +7264,7 @@ Nombre de usuario predeterminado para la integración del Control de Versiones d
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorSettings_method_add_property_info:

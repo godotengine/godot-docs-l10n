@@ -18,7 +18,7 @@ Una barra de desplazamiento horizontal, utilizada típicamente para navegar por 
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::

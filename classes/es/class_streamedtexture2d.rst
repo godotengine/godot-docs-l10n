@@ -58,7 +58,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_StreamedTexture2D_property_load_path:
@@ -114,7 +114,7 @@ Overrides the minimum LOD (mipmap level) this texture starts at when loaded. Hig
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StreamedTexture2D_method_load:

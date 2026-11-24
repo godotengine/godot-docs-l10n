@@ -102,7 +102,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FontVariation_property_base_font:
@@ -342,7 +342,7 @@ Por ejemplo, para simular un tipo de letra cursiva mediante la inclinación, apl
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FontVariation_method_set_spacing:

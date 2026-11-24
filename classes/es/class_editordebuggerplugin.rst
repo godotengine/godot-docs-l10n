@@ -119,7 +119,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorDebuggerPlugin_private_method__breakpoint_set_in_tree:

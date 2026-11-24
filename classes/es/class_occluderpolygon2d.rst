@@ -77,7 +77,7 @@ La selección se realiza en sentido contrario a las agujas del reloj. Véase :re
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OccluderPolygon2D_property_closed:

@@ -257,7 +257,7 @@ Emitida cuando se selecciona. Se utiliza internamente.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorProperty_property_checkable:
@@ -466,7 +466,7 @@ Used by the inspector, set to ``true`` when the property is using folding.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorProperty_private_method__set_read_only:

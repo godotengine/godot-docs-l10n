@@ -211,7 +211,7 @@ Los puntos finales se redondean y se amplían con unidades ``delta``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Geometry2D_method_bresenham_line:

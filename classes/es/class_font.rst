@@ -116,7 +116,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Font_property_fallbacks:
@@ -140,7 +140,7 @@ Si este array está vacío en una :ref:`FontVariation<class_FontVariation>`, se 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Font_method_draw_char:

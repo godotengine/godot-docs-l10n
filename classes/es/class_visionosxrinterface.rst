@@ -137,7 +137,7 @@ The element is hidden.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisionOSXRInterface_property_immersion_style:

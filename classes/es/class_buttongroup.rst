@@ -72,7 +72,7 @@ Emitida cuando se presiona uno de los botones del grupo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ButtonGroup_property_allow_unpress:
@@ -94,7 +94,7 @@ Si es ``true``, es posible deseleccionar todos los botones de este **ButtonGroup
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ButtonGroup_method_get_buttons:

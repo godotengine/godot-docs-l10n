@@ -58,7 +58,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PhysicsIntersectShapeResult2D_property_max_intersections:
@@ -80,7 +80,7 @@ The maximum number of intersections this result object can store.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicsIntersectShapeResult2D_method_get_collider:

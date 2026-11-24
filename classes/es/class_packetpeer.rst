@@ -60,7 +60,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PacketPeer_property_encode_buffer_max_size:
@@ -84,7 +84,7 @@ El método :ref:`put_var()<class_PacketPeer_method_put_var>` asigna memoria en l
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PacketPeer_method_get_available_packet_count:

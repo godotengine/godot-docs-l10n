@@ -104,7 +104,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -188,7 +188,7 @@ Propiedades del Tema
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SpinBox_property_alignment:
@@ -396,7 +396,7 @@ Establece el valor del :ref:`Range<class_Range>` para este **SpinBox** cuando el
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SpinBox_method_apply:

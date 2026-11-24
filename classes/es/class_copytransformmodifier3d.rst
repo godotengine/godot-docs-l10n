@@ -213,7 +213,7 @@ Si se establece, permite procesar todos los ejes.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CopyTransformModifier3D_property_setting_count:
@@ -235,7 +235,7 @@ El número de configuraciones en el modificador.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CopyTransformModifier3D_method_get_axis_flags:

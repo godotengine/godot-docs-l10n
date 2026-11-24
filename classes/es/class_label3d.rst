@@ -231,7 +231,7 @@ Este modo corta todos los valores por debajo de un umbral espacialmente determin
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Label3D_property_alpha_antialiasing_edge:
@@ -807,7 +807,7 @@ Ancho del texto (en píxeles), usado para el ajuste automático de línea y la a
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Label3D_method_generate_triangle_mesh:

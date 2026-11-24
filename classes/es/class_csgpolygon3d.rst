@@ -178,7 +178,7 @@ Cuando :ref:`mode<class_CSGPolygon3D_property_mode>` se establece en :ref:`MODE_
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CSGPolygon3D_property_depth:

@@ -270,7 +270,7 @@ El diccionario de detalles puede contener las siguientes claves dependiendo del 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationAgent2D_property_avoidance_enabled:
@@ -795,7 +795,7 @@ Establece la nueva velocidad deseada para el agente. La simulación de evitació
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationAgent2D_method_distance_to_target:

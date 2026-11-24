@@ -67,7 +67,7 @@ Emitida cuando la :ref:`debug_custom_color<class_Path3D_property_debug_custom_co
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Path3D_property_curve:

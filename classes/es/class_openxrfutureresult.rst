@@ -98,7 +98,7 @@ La función asíncrona ha sido cancelada.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRFutureResult_method_cancel_future:

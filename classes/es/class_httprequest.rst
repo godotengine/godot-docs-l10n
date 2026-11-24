@@ -393,7 +393,7 @@ La solicitud falló debido a un tiempo de espera excedido. Si esperas que las so
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_HTTPRequest_property_accept_gzip:
@@ -565,7 +565,7 @@ Si es ``true``, se utiliza el multihilo para mejorar el rendimiento.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_HTTPRequest_method_cancel_request:

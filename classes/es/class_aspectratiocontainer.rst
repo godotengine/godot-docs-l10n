@@ -130,7 +130,7 @@ Alinea los controles hijos con el extremo (derecho o inferior) del contenedor.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AspectRatioContainer_property_alignment_horizontal:

@@ -153,7 +153,7 @@ Cuando :ref:`is_end_bone_extended()<class_BoneTwistDisperser3D_method_is_end_bon
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BoneTwistDisperser3D_property_mutable_bone_axes:
@@ -194,7 +194,7 @@ El número de configuraciones.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BoneTwistDisperser3D_method_clear_settings:

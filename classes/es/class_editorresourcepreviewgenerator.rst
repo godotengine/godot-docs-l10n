@@ -44,7 +44,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorResourcePreviewGenerator_private_method__can_generate_small_preview:

@@ -194,7 +194,7 @@ La cámara se actualiza en cada frame de imagen (mira :ref:`Node.NOTIFICATION_IN
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Camera2D_property_anchor_mode:
@@ -689,7 +689,7 @@ El zoom de la cámara. Los valores más altos acercan más la vista. Por ejemplo
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Camera2D_method_align:

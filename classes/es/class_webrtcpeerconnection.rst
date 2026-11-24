@@ -275,7 +275,7 @@ El **WebRTCPeerConnection** ha sido cerrado.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_WebRTCPeerConnection_method_add_ice_candidate:

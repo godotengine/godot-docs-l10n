@@ -88,7 +88,7 @@ Esta señal se emite cuando cambia el valor de la clave en el perfil o cambia la
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BoneMap_property_profile:
@@ -110,7 +110,7 @@ Un :ref:`SkeletonProfile<class_SkeletonProfile>` del objetivo de la asignación.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BoneMap_method_find_profile_bone_name:

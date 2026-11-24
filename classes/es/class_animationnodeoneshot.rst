@@ -202,7 +202,7 @@ Combina dos animaciones de forma aditiva. Véase también :ref:`AnimationNodeAdd
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationNodeOneShot_property_abort_on_reset:

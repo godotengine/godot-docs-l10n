@@ -133,7 +133,7 @@ La textura se rellena comenzando desde los desplazamientos :ref:`fill_from<class
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GradientTexture2D_property_fill:

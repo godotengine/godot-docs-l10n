@@ -56,7 +56,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SubViewportContainer_property_mouse_target:
@@ -122,7 +122,7 @@ For example, a 1280×720 sub-viewport with :ref:`stretch_shrink<class_SubViewpor
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SubViewportContainer_private_method__propagate_input_event:

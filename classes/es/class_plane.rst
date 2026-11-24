@@ -158,7 +158,7 @@ Un plano que se extiende en los ejes X e Y (puntos de vector normal +Z).
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Plane_property_d:
@@ -227,7 +227,7 @@ El componente Z del vector :ref:`normal<class_Plane_property_normal>` del plano.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Plane_constructor_Plane:
@@ -310,7 +310,7 @@ Crea un plano a partir de los tres puntos, dados en el sentido de las agujas del
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Plane_method_distance_to:
@@ -447,7 +447,7 @@ Devuelve la proyección ortogonal de ``point`` en un punto del plano.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Plane_operator_neq_Plane:

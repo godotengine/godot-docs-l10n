@@ -105,7 +105,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AStar2D_property_neighbor_filter_enabled:
@@ -127,7 +127,7 @@ Si es ``true``, habilita el filtrado de vecinos a través de :ref:`_filter_neigh
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AStar2D_private_method__compute_cost:

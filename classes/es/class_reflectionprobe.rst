@@ -145,7 +145,7 @@ Aplica iluminación ambiental personalizada dentro de la caja de **ReflectionPro
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ReflectionProbe_property_ambient_color:

@@ -52,7 +52,7 @@ Propiedades
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -129,7 +129,7 @@ El LinkButton nunca mostrará un subrayado en la parte inferior de su texto.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_LinkButton_property_ellipsis_char:

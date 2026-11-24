@@ -125,7 +125,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MeshLibrary_property_item/{index}/category:
@@ -250,7 +250,7 @@ The item's collision shapes. The array should consist of :ref:`Shape3D<class_Sha
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MeshLibrary_method_clear:

@@ -90,7 +90,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TranslationDomain_property_enabled:
@@ -283,7 +283,7 @@ Sufijo que se añadirá a la string pseudolocalizada.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TranslationDomain_method_add_translation:

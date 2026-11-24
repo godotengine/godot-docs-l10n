@@ -92,7 +92,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_IterateIK3D_property_angular_delta_limit:
@@ -186,7 +186,7 @@ El número de configuraciones.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_IterateIK3D_method_get_joint_limitation:

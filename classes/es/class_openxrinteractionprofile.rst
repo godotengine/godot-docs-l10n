@@ -58,7 +58,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRInteractionProfile_property_binding_modifiers:
@@ -114,7 +114,7 @@ La ruta del perfil de interacción que identifica el dispositivo XR.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRInteractionProfile_method_get_binding:

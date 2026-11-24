@@ -146,7 +146,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ArrayMesh_property_blend_shape_mode:
@@ -204,7 +204,7 @@ Una malla opcional que puede ser usada para renderizar sombras y el pre-pase de 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ArrayMesh_method_add_blend_shape:

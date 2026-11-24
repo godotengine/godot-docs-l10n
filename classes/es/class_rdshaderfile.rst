@@ -52,7 +52,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RDShaderFile_property_base_error:
@@ -74,7 +74,7 @@ The base compilation error message, which indicates errors not related to a spec
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RDShaderFile_method_get_spirv:

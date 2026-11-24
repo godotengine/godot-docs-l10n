@@ -990,7 +990,7 @@ Comienza a ignorar los tipos de advertencias enumerados hasta el final del archi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_@GDScript_method_Color8:

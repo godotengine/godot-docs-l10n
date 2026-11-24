@@ -90,7 +90,7 @@ El mensaje recibido es un error de shader.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Logger_private_method__log_error:

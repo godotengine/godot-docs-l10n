@@ -64,7 +64,7 @@ Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorExportPlatformLinuxBSD_property_binary_format/architecture:

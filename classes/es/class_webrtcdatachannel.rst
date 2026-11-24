@@ -138,7 +138,7 @@ El canal se cerró, o la conexión falló.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_WebRTCDataChannel_property_write_mode:
@@ -160,7 +160,7 @@ Modo de transferencia a usar cuando se mande el paquete de salido. Puede ser tex
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_WebRTCDataChannel_method_close:

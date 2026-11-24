@@ -77,7 +77,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -203,7 +203,7 @@ El icono del divisor no está visible, y la barra divisoria se reduce a cero de 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SplitContainer_property_collapsed:
@@ -426,7 +426,7 @@ No se puede cambiar cuando se usa :ref:`HSplitContainer<class_HSplitContainer>` 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SplitContainer_method_clamp_split_offset:

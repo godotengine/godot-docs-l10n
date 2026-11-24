@@ -126,7 +126,7 @@ Visible sólo en las pantallas táctiles.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TouchScreenButton_property_action:
@@ -286,7 +286,7 @@ Modo de visibilidad del botón.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TouchScreenButton_method_is_pressed:

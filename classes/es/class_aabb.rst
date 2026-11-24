@@ -149,7 +149,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AABB_property_end:
@@ -192,7 +192,7 @@ El ancho, la altura y la profundidad del cuadro delimitador, a partir de :ref:`p
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_AABB_constructor_AABB:
@@ -229,7 +229,7 @@ Construye un **AABB** con ``position`` y ``size``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AABB_method_abs:
@@ -719,7 +719,7 @@ Devuelve un **AABB** que engloba tanto este cuadro delimitador como ``with`` alr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_AABB_operator_neq_AABB:

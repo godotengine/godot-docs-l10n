@@ -92,7 +92,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Curve2D_property_bake_interval:
@@ -173,7 +173,7 @@ La posición del vértice en ``index``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Curve2D_method_add_point:

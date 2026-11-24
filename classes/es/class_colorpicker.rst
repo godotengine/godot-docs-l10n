@@ -83,7 +83,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -319,7 +319,7 @@ Rectángulo del modelo de color OKHSL con saturación constante.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ColorPicker_property_can_add_swatches:
@@ -528,7 +528,7 @@ Si es ``true``, los deslizadores de color estarán visibles.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ColorPicker_method_add_preset:

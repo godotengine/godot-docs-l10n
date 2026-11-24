@@ -322,7 +322,7 @@ Tracking is enabled and running.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialEntityExtension_method_add_spatial_entity:

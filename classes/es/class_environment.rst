@@ -586,7 +586,7 @@ Use 100% scale for SDFGI on the Y (vertical) axis. SDFGI cells will be as tall a
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Environment_property_adjustment_brightness:
@@ -2383,7 +2383,7 @@ Enables temporal reprojection in the volumetric fog. Temporal reprojection blend
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Environment_method_get_glow_level:

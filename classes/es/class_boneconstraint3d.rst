@@ -103,7 +103,7 @@ In other words, the reference target's coordinates are treated as if it was plac
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BoneConstraint3D_method_clear_setting:

@@ -73,7 +73,7 @@ Guarda la curva solo en el canal rojo. Esto ahorra memoria de video, pero alguno
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CurveTexture_property_curve:

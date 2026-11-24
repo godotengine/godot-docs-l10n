@@ -113,7 +113,7 @@ The animation alternates direction each time it reaches the end or start, playin
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SpriteFrames_method_add_animation:

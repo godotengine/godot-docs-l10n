@@ -70,7 +70,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_RDShaderSource_property_language:
@@ -262,7 +262,7 @@ Código fuente para la etapa de vértice del shader.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RDShaderSource_method_get_stage_source:

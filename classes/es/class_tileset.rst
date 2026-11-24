@@ -546,7 +546,7 @@ Requiere que los lados coincidan con los terrenos de los tiles vecinos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TileSet_property_tile_layout:
@@ -636,7 +636,7 @@ Activa/desactiva el recorte UV al renderizar los tiles.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TileSet_method_add_custom_data_layer:

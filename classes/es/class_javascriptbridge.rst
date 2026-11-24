@@ -78,7 +78,7 @@ Emitida cuando se ha detectado una actualización para esta aplicación web prog
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_JavaScriptBridge_method_create_callback:

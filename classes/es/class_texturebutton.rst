@@ -134,7 +134,7 @@ Escala la textura para que el lado más corto se ajuste al rectángulo delimitad
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TextureButton_property_flip_h:

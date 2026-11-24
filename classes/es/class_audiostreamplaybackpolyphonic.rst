@@ -59,7 +59,7 @@ Devuelto por :ref:`play_stream()<class_AudioStreamPlaybackPolyphonic_method_play
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamPlaybackPolyphonic_method_is_stream_playing:

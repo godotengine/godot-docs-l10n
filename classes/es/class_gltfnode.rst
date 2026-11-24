@@ -89,7 +89,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFNode_property_camera:
@@ -338,7 +338,7 @@ La transformación del nodo glTF relativa a su padre. Esta propiedad generalment
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFNode_method_append_child_index:

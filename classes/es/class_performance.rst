@@ -603,7 +603,7 @@ La salida del monitor está formateada como un porcentaje. Los valores enviados 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Performance_method_add_custom_monitor:

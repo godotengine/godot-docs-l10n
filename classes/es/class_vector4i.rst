@@ -238,7 +238,7 @@ Vector máximo, un vector con todos los componentes iguales a ``INT32_MAX``. Se 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Vector4i_property_w:
@@ -291,7 +291,7 @@ El componente Z del vector. También se puede acceder usando la posición del í
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Vector4i_constructor_Vector4i:
@@ -338,7 +338,7 @@ Devuelve un **Vector4i** con los componentes dados.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Vector4i_method_abs:
@@ -539,7 +539,7 @@ Devuelve un nuevo vector con cada componente ajustado al múltiplo más cercano 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Vector4i_operator_neq_Vector4i:

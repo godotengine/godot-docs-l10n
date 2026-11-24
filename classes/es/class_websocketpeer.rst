@@ -194,7 +194,7 @@ La conexión está cerrada o no se pudo abrir.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_WebSocketPeer_property_handshake_headers:
@@ -317,7 +317,7 @@ Los subprotocolos de WebSocket permitidos durante el establecimiento de comunica
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_WebSocketPeer_method_accept_stream:

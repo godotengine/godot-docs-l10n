@@ -89,7 +89,7 @@ Shadows are rendered to a cubemap. Slower than :ref:`SHADOW_DUAL_PARABOLOID<clas
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OmniLight3D_property_omni_attenuation:

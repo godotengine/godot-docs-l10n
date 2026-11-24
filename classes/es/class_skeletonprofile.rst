@@ -161,7 +161,7 @@ La dirección no se calcula.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonProfile_property_bone_size:
@@ -238,7 +238,7 @@ Un nombre de hueso que utilizará la altura del modelo como coeficiente para la 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonProfile_method_find_bone:

@@ -1678,7 +1678,7 @@ La fuente de mapa de bits se escala a un tamaño arbitrario (fraccionario). Esta
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TextServer_method_create_font:

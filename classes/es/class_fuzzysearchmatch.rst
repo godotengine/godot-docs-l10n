@@ -45,7 +45,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FuzzySearchMatch_property_original_index:
@@ -101,7 +101,7 @@ Target string which was matched against.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FuzzySearchMatch_method_get_matched_substrings:

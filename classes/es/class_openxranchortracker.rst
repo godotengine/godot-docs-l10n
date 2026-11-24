@@ -65,7 +65,7 @@ Emitted when the UUID for this anchor was changed.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRAnchorTracker_property_uuid:
@@ -87,7 +87,7 @@ The UUID provided for persistent anchors.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRAnchorTracker_method_has_uuid:

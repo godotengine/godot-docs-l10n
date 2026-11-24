@@ -52,7 +52,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRStructureBase_property_next:
@@ -74,7 +74,7 @@ Establecer otro objeto de estructura aquí encadena estas estructuras para exten
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRStructureBase_private_method__get_header:

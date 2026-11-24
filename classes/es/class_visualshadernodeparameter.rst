@@ -95,7 +95,7 @@ Representa el tamaño del enum :ref:`Qualifier<enum_VisualShaderNodeParameter_Qu
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeParameter_property_instance_index:

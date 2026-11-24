@@ -229,7 +229,7 @@ La partícula comienza con los datos ``CUSTOM`` especificados.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GPUParticles2D_property_amount:
@@ -698,7 +698,7 @@ Aumenta el Rect si las partículas aparecen/desaparecen repentinamente cuando el
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GPUParticles2D_method_capture_rect:

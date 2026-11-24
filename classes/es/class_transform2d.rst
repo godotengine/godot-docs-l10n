@@ -221,7 +221,7 @@ Cuando :ref:`FLIP_Y<class_Transform2D_constant_FLIP_Y>` se multiplica por cualqu
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Transform2D_property_origin:
@@ -266,7 +266,7 @@ En la transformación identidad, este vector apunta hacia abajo (:ref:`Vector2.D
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Transform2D_constructor_Transform2D:
@@ -325,7 +325,7 @@ Construye un **Transform2D** a partir de 3 valores :ref:`Vector2<class_Vector2>`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Transform2D_method_affine_inverse:
@@ -653,7 +653,7 @@ Esto puede ser visto como una transformación con respecto al marco local.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Transform2D_operator_neq_Transform2D:

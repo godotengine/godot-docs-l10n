@@ -62,7 +62,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFSkeleton_property_joints:
@@ -117,7 +117,7 @@ Descripciones de Propiedades
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFSkeleton_method_get_bone_attachment:

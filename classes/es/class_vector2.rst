@@ -325,7 +325,7 @@ Vector de la unidad de descenso. Y está abajo en 2D, así que este vector apunt
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Vector2_property_x:
@@ -354,7 +354,7 @@ El componente Y del vector. También se puede acceder usando la posición del í
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Vector2_constructor_Vector2:
@@ -401,7 +401,7 @@ Construye un nuevo **Vector2** a partir de los ``x`` y ``y`` dados.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Vector2_method_abs:
@@ -1046,7 +1046,7 @@ Devuelve un nuevo vector con cada componente ajustado al múltiplo más cercano 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Vector2_operator_neq_Vector2:

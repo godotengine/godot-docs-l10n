@@ -222,7 +222,7 @@ Total de paquetes UDP recibidos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ENetConnection_method_bandwidth_limit:

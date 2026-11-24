@@ -481,7 +481,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -1127,7 +1127,7 @@ Cuando un medianil se establece como personalizado usando :ref:`set_gutter_type(
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TextEdit_property_autowrap_mode:
@@ -1958,7 +1958,7 @@ Establece el modo de ajuste de línea a usar.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TextEdit_private_method__backspace:

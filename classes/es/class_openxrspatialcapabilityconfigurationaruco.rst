@@ -191,7 +191,7 @@ enum **ArucoDict**: :ref:`🔗<enum_OpenXRSpatialCapabilityConfigurationAruco_Ar
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRSpatialCapabilityConfigurationAruco_property_aruco_dict:
@@ -215,7 +215,7 @@ Dictionary to use to decode ArUco markers.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialCapabilityConfigurationAruco_method_get_enabled_components:

@@ -161,7 +161,7 @@ Uses the fast filtering algorithm to process the radiance map. In general this r
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Sky_property_process_mode:

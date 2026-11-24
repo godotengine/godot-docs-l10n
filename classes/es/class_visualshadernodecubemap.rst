@@ -119,7 +119,7 @@ Representa el tamaño del enum :ref:`TextureType<enum_VisualShaderNodeCubemap_Te
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeCubemap_property_cube_map:

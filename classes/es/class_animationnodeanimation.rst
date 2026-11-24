@@ -90,7 +90,7 @@ Reproduce la animación en dirección hacia atrás.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationNodeAnimation_property_advance_on_start:

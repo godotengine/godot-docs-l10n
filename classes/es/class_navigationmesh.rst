@@ -252,7 +252,7 @@ Representa el tamaño del enum :ref:`SourceGeometryMode<enum_NavigationMesh_Sour
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationMesh_property_agent_height:
@@ -687,7 +687,7 @@ El número máximo de vértices permitidos para los polígonos generados durante
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationMesh_method_add_polygon:

@@ -145,7 +145,7 @@ Emitida cuando se cambia alguna de las propiedades.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TileData_property_flip_h:
@@ -337,7 +337,7 @@ Punto vertical del tile utilizado para determinar el orden de clasificación Y.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TileData_method_add_collision_polygon:

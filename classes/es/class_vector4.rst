@@ -262,7 +262,7 @@ Vector infinito, un vector con todos los componentes ajustados a :ref:`@GDScript
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Vector4_property_w:
@@ -315,7 +315,7 @@ El componente Z del vector. También se puede acceder usando la posición del í
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Vector4_constructor_Vector4:
@@ -362,7 +362,7 @@ Devuelve un **Vector4** con los componentes dados.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Vector4_method_abs:
@@ -763,7 +763,7 @@ Devuelve un nuevo vector con cada componente ajustado al múltiplo más cercano 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Vector4_operator_neq_Vector4:

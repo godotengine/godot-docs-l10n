@@ -65,7 +65,7 @@ Emitida cuando la ruta de nivel superior de este modelo de renderizado ha cambia
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRRenderModel_property_render_model:
@@ -87,7 +87,7 @@ El RID del modelo de renderizado para el modelo de renderizado a cargar, tal com
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRRenderModel_method_get_top_level_path:

@@ -212,7 +212,7 @@ Ejecuta el seguimiento Doppler durante los fotogramas de la física (véase :ref
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamPlayer3D_property_area_mask:
@@ -603,7 +603,7 @@ El nivel de sonido base antes de la atenuación, como un valor lineal.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamPlayer3D_method_get_playback_position:

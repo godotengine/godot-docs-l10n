@@ -75,7 +75,7 @@ La notificación toast se mostrará con una severidad ERROR y tendrá un color c
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorToaster_method_push_toast:

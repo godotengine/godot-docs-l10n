@@ -155,7 +155,7 @@ Los filtros de visibilidad no se actualizan automáticamente y deben ser actuali
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MultiplayerSynchronizer_property_delta_interval:
@@ -264,7 +264,7 @@ Especifica cuándo se actualizan los filtros de visibilidad.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MultiplayerSynchronizer_method_add_visibility_filter:

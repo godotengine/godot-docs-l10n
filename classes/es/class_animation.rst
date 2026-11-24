@@ -541,7 +541,7 @@ Encuentra solo la clave que coincide con el tiempo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Animation_property_capture_included:
@@ -615,7 +615,7 @@ El valor del paso de la animación.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Animation_method_add_marker:

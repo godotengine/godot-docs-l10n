@@ -133,7 +133,7 @@ Si se pasa a :ref:`PackedScene.instantiate()<class_PackedScene_method_instantiat
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SceneState_method_get_base_scene_state:

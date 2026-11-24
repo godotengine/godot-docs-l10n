@@ -149,7 +149,7 @@ Esta es una máquina de estados agrupada que puede ser controlada desde una máq
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationNodeStateMachine_property_allow_transition_to_self:
@@ -207,7 +207,7 @@ Esta propiedad puede definir el proceso de transiciones para diferentes casos de
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationNodeStateMachine_method_add_node:

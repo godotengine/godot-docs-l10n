@@ -241,7 +241,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Array_constructor_Array:
@@ -412,7 +412,7 @@ Construye un array a partir de un :ref:`PackedVector2Array<class_PackedVector2Ar
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Array_method_all:
@@ -1441,7 +1441,7 @@ También puede ser necesario usar este método para ordenar cadenas por orden na
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Array_operator_neq_Array:

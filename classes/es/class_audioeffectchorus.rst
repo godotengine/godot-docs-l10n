@@ -137,7 +137,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioEffectChorus_property_dry:
@@ -601,7 +601,7 @@ La relación de volumen de todas las voces. El valor puede oscilar entre 0 y 1.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioEffectChorus_method_get_voice_cutoff_hz:

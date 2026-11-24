@@ -67,7 +67,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ResourceImporterOggVorbis_property_bar_beats:
@@ -144,7 +144,7 @@ Un editor más conveniente para :ref:`loop_offset<class_ResourceImporterOggVorbi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ResourceImporterOggVorbis_method_load_from_buffer:

@@ -126,7 +126,7 @@ Representa el tamaño del enum :ref:`Subdiv<enum_VoxelGI_Subdiv>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VoxelGI_property_camera_attributes:
@@ -201,7 +201,7 @@ El número de veces que se subdivide la cuadrícula en la que opera el **VoxelGI
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VoxelGI_method_bake:

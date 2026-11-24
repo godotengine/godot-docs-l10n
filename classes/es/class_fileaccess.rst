@@ -437,7 +437,7 @@ Bit de borrado restringido (sticky bit).
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_FileAccess_property_big_endian:
@@ -461,7 +461,7 @@ Si es ``true``, el archivo se lee con endianness big-endian (`endianness <https:
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_FileAccess_method_close:

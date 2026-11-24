@@ -14,7 +14,9 @@ TextureRect
 描述
 ----
 
-显示纹理的控件，例如显示 GUI 中的图标。可以使用 :ref:`stretch_mode<class_TextureRect_property_stretch_mode>` 属性控制纹理的放置。可以在边界框中进行缩放、平铺、居中。
+A control that displays a texture, for example an icon inside a GUI. The texture's placement can be controlled with the :ref:`stretch_mode<class_TextureRect_property_stretch_mode>` property. It can scale, tile, or stay centered inside its bounding rectangle.
+
+By default, the minimum size of **TextureRect** is equal to the assigned :ref:`texture<class_TextureRect_property_texture>`'s size. If you want it to be smaller, set :ref:`expand_mode<class_TextureRect_property_expand_mode>` to :ref:`EXPAND_IGNORE_SIZE<class_TextureRect_constant_EXPAND_IGNORE_SIZE>`.
 
 .. rst-class:: classref-introduction-group
 

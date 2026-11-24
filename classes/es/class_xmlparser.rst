@@ -176,7 +176,7 @@ Un tipo de nodo desconocido.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XMLParser_method_get_attribute_count:

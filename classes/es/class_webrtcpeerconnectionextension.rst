@@ -49,7 +49,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_WebRTCPeerConnectionExtension_private_method__add_ice_candidate:

@@ -81,7 +81,7 @@ Emitida cuando el **VisibleOnScreenNotifier3D** sale de la pantalla.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisibleOnScreenNotifier3D_property_aabb:
@@ -103,7 +103,7 @@ El cuadro delimitador del **VisibleOnScreenNotifier3D**.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VisibleOnScreenNotifier3D_method_is_on_screen:

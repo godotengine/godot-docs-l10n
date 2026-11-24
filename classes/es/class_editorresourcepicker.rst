@@ -91,7 +91,7 @@ Emitida cuando se establece el valor del recurso y el usuario hace clic para edi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorResourcePicker_property_base_type:
@@ -164,7 +164,7 @@ Si es ``true``, el botón principal con la vista previa del recurso funciona en 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorResourcePicker_private_method__handle_menu_selected:

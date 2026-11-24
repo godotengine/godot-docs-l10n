@@ -95,7 +95,7 @@ Emitida cuando el editor está a punto de cerrar el script activo. El argumento 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ScriptEditor_method_clear_docs_from_script:

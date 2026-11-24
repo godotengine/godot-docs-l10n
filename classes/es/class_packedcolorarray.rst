@@ -120,7 +120,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_PackedColorArray_constructor_PackedColorArray:
@@ -163,7 +163,7 @@ Construye un nuevo **PackedColorArray**. Opcionalmente, puedes pasar un :ref:`Ar
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PackedColorArray_method_append:
@@ -454,7 +454,7 @@ Devuelve un :ref:`PackedByteArray<class_PackedByteArray>` con cada color codific
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_PackedColorArray_operator_neq_PackedColorArray:

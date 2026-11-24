@@ -141,7 +141,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PhysicsDirectBodyState3D_property_angular_velocity:
@@ -410,7 +410,7 @@ La matriz de transformación del cuerpo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicsDirectBodyState3D_method_add_constant_central_force:

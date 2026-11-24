@@ -135,7 +135,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_PackedStringArray_constructor_PackedStringArray:
@@ -172,7 +172,7 @@ Construye un nuevo **PackedStringArray**. Opcionalmente, puedes pasar un :ref:`A
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PackedStringArray_method_append:
@@ -463,7 +463,7 @@ Devuelve un :ref:`PackedByteArray<class_PackedByteArray>` con cada strings codif
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_PackedStringArray_operator_neq_PackedStringArray:

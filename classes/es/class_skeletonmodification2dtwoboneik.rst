@@ -70,7 +70,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_SkeletonModification2DTwoBoneIK_property_flip_bend_direction:
@@ -143,7 +143,7 @@ La NodePath al nodo que es el objetivo para la modificación TwoBoneIK. Este nod
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SkeletonModification2DTwoBoneIK_method_get_joint_one_bone2d_node:

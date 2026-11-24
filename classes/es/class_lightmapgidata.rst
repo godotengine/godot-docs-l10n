@@ -99,7 +99,7 @@ El shadowmasking está habilitado. Las sombras direccionales se renderizarán co
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_LightmapGIData_property_light_texture:
@@ -157,7 +157,7 @@ Las texturas del atlas de máscaras de sombra generadas por el lightmapper.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_LightmapGIData_method_add_user:

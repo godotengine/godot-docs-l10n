@@ -56,7 +56,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -97,7 +97,7 @@ Emitida cuando :ref:`autoshrink_enabled<class_GraphFrame_property_autoshrink_ena
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GraphFrame_property_autoshrink_enabled:
@@ -204,7 +204,7 @@ Título del marco.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GraphFrame_method_get_titlebar_hbox:

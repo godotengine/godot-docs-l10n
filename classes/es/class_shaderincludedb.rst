@@ -38,7 +38,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ShaderIncludeDB_method_get_built_in_include_file:

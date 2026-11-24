@@ -71,7 +71,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFCamera_property_depth_far:
@@ -161,7 +161,7 @@ El tamaño de la cámara. Esta clase y glTF definen la magnitud del tamaño de l
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFCamera_method_from_dictionary:

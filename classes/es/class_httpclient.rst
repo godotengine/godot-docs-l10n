@@ -802,7 +802,7 @@ Código de estado HTTP ``511 Network Authentication Required``. El cliente neces
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_HTTPClient_property_blocking_mode_enabled:
@@ -858,7 +858,7 @@ El tamaño de la memoria intermedia utilizada y el máximo de bytes a leer por i
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_HTTPClient_method_close:

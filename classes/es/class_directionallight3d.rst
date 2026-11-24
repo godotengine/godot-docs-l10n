@@ -137,7 +137,7 @@ Hace que la luz sea visible solo para los shaders del cielo. Al usar este modo, 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_DirectionalLight3D_property_directional_shadow_blend_splits:

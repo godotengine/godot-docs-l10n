@@ -343,7 +343,7 @@ Indica un nodo de salida de **VisualShader**.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShader_property_graph_offset:
@@ -367,7 +367,7 @@ Obsoleto.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_VisualShader_method_add_node:

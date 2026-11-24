@@ -341,7 +341,7 @@ Mark the packet to be sent unreliable even if the packet is too big and needs fr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ENetPacketPeer_method_get_channels:

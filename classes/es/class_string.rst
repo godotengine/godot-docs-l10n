@@ -331,7 +331,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_String_constructor_String:
@@ -378,7 +378,7 @@ Construye una nueva **String** desde el :ref:`StringName<class_StringName>` dado
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_String_method_begins_with:
@@ -2338,7 +2338,7 @@ Devuelve una copia de la string con los caracteres escapados reemplazados por su
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_String_operator_neq_String:

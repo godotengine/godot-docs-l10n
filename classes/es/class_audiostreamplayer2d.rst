@@ -115,7 +115,7 @@ Emitida cuando el audio deja de reproducirse.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamPlayer2D_property_area_mask:
@@ -364,7 +364,7 @@ Volumen base antes de la atenuación, como un valor lineal.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamPlayer2D_method_get_playback_position:

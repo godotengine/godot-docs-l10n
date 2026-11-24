@@ -38,7 +38,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorFileSystemImportFormatSupportQuery_private_method__get_file_extensions:

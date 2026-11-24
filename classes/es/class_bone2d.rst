@@ -68,7 +68,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Bone2D_property_rest:
@@ -90,7 +90,7 @@ La transformación en reposo del hueso. Puedes reajustar las transformaciones de
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Bone2D_method_apply_rest:

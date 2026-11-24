@@ -62,7 +62,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PhysicsRayQueryParameters3D_property_collide_with_areas:
@@ -205,7 +205,7 @@ El punto final del rayo que se está consultando, en coordenadas globales.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PhysicsRayQueryParameters3D_method_create:

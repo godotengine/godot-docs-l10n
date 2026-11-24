@@ -169,7 +169,7 @@ Constante de ID no válida. Se devuelve si se excede el valor :ref:`RESOLVER_MAX
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_IP_method_clear_cache:

@@ -264,7 +264,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_Signal_constructor_Signal:
@@ -301,7 +301,7 @@ Crea un objeto **Signal** que hace referencia a una señal llamada ``signal`` en
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Signal_method_connect:
@@ -444,7 +444,7 @@ Devuelve ``true`` si esta **Signal** no tiene objeto y el nombre de la señal es
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_Signal_operator_neq_Signal:

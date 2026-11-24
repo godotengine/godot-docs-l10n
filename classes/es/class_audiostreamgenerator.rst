@@ -159,7 +159,7 @@ Valor máximo para la enumeración del modo de velocidad de mezcla.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamGenerator_property_buffer_length:

@@ -591,7 +591,7 @@ Representa el tamaño del enum :ref:`Flag<enum_Generic6DOFJoint3D_Flag>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Generic6DOFJoint3D_property_angular_drive_x/torque_limit:
@@ -2200,7 +2200,7 @@ La velocidad que el motor lineal intentará alcanzar en el eje Z.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Generic6DOFJoint3D_method_clear_angular_target_rotation:

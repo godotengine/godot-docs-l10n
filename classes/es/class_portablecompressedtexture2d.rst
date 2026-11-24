@@ -165,7 +165,7 @@ enum **CompressionMode**: :ref:`🔗<enum_PortableCompressedTexture2D_Compressio
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PortableCompressedTexture2D_property_keep_compressed_buffer:
@@ -206,7 +206,7 @@ Allows overriding the texture's size (for 2D only).
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PortableCompressedTexture2D_method_create_from_image:

@@ -161,7 +161,7 @@ Update the heightmap every frame. This has a significant performance cost. This 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GPUParticlesCollisionHeightField3D_property_follow_camera_enabled:
@@ -257,7 +257,7 @@ The update policy to use for the generated heightmap.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GPUParticlesCollisionHeightField3D_method_get_heightfield_mask_value:

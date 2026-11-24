@@ -173,7 +173,7 @@ Attempt to interpolate using Basis slerping (spherical linear interpolation) whe
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MultiMesh_property_buffer:
@@ -427,7 +427,7 @@ Limita el número de instancias dibujadas, -1 dibuja todas las instancias. Cambi
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MultiMesh_method_get_aabb:

@@ -66,7 +66,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_WebSocketMultiplayerPeer_property_handshake_headers:
@@ -185,7 +185,7 @@ Los subprotocolos WebSocket soportados. Véase :ref:`WebSocketPeer.supported_pro
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_WebSocketMultiplayerPeer_method_create_client:

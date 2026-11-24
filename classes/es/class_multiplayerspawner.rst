@@ -94,7 +94,7 @@ Emitted when a spawnable scene or custom spawn was spawned by the multiplayer au
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MultiplayerSpawner_property_spawn_function:
@@ -154,7 +154,7 @@ Path to the spawn root. Spawnable scenes that are added as direct children are r
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MultiplayerSpawner_method_add_spawnable_scene:

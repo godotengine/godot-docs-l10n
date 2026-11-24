@@ -79,7 +79,7 @@ Emitida cuando se quita una interfaz.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TextServerManager_method_add_interface:

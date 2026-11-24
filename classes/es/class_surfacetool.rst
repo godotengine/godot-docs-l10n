@@ -251,7 +251,7 @@ Each individual vertex can be influenced by up to 8 bone weights.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_SurfaceTool_method_add_index:

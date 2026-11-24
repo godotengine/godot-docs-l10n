@@ -50,7 +50,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OggPacketSequence_property_granule_positions:
@@ -112,7 +112,7 @@ Holds sample rate information about this sequence. Must be set by another class 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OggPacketSequence_method_get_length:

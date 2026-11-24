@@ -42,7 +42,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRInteractionProfileMetadata_method_register_interaction_profile:

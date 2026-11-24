@@ -106,7 +106,7 @@ Emitida cuando :ref:`texture<class_Sprite2D_property_texture>` cambia.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Sprite2D_property_centered:
@@ -321,7 +321,7 @@ El número de filas en la hoja de sprites. Cuando se cambia esta propiedad, :ref
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Sprite2D_method_get_rect:

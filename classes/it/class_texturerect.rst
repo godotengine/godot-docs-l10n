@@ -14,7 +14,9 @@ Un controllo che visualizza una texture.
 Descrizione
 ----------------------
 
-Un controllo che visualizza una texture, ad esempio un'icona all'interno di una GUI. Il posizionamento della texture può essere controllato con la proprietà :ref:`stretch_mode<class_TextureRect_property_stretch_mode>`. La texture può essere ridimensionata, ripetuta o centrata all'interno del suo rettangolo di delimitazione.
+A control that displays a texture, for example an icon inside a GUI. The texture's placement can be controlled with the :ref:`stretch_mode<class_TextureRect_property_stretch_mode>` property. It can scale, tile, or stay centered inside its bounding rectangle.
+
+By default, the minimum size of **TextureRect** is equal to the assigned :ref:`texture<class_TextureRect_property_texture>`'s size. If you want it to be smaller, set :ref:`expand_mode<class_TextureRect_property_expand_mode>` to :ref:`EXPAND_IGNORE_SIZE<class_TextureRect_constant_EXPAND_IGNORE_SIZE>`.
 
 .. rst-class:: classref-introduction-group
 

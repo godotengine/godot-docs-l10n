@@ -171,7 +171,7 @@ Convierte el nodo en una barra radial. El :ref:`texture_progress<class_TexturePr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TextureProgressBar_property_fill_mode:
@@ -456,7 +456,7 @@ Multiplica el color de la textura :ref:`texture_under<class_TextureProgressBar_p
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TextureProgressBar_method_get_stretch_margin:

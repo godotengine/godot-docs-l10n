@@ -155,7 +155,7 @@ La posición global del :ref:`Node3D<class_Node3D>` especificado en :ref:`origin
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_LookAtModifier3D_property_bone:
@@ -709,7 +709,7 @@ Si es ``true``, proporciona rotación en dos ejes.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_LookAtModifier3D_method_get_interpolation_remaining:

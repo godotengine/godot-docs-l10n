@@ -80,7 +80,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_StyleBox_property_content_margin_bottom:
@@ -165,7 +165,7 @@ Véase :ref:`content_margin_bottom<class_StyleBox_property_content_margin_bottom
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StyleBox_private_method__draw:

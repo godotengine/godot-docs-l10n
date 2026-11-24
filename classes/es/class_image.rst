@@ -1011,7 +1011,7 @@ La altura máxima permitida para los recursos **Image**.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Image_property_data:
@@ -1028,7 +1028,7 @@ Contiene todos los datos de color de la imagen en un formato dado. Véase las co
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Image_method_adjust_bcs:

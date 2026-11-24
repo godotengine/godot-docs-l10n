@@ -10,9 +10,16 @@ StatusIndicator
 
 **继承：** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-应用程序状态指示器（即通知区域图标）。
+Application status indicator (also known as notification area icon, or tray icon).
 
-\ **注意：**\ 状态指示器在 macOS 和 Windows 上实现。
+.. rst-class:: classref-introduction-group
+
+描述
+----
+
+Displays an icon in the system tray when visible. The icon and tooltip can be customized, and the indicator also supports custom menu.
+
+\ **Note:** Status indicator is implemented on macOS and Windows.
 
 .. rst-class:: classref-reftable-group
 

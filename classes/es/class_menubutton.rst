@@ -98,7 +98,7 @@ Emitida cuando el :ref:`PopupMenu<class_PopupMenu>` de este MenuButton está a p
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MenuButton_property_item_count:
@@ -253,7 +253,7 @@ Si es ``true``, cuando el cursor se sitúa sobre otro **MenuButton** dentro del 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MenuButton_method_get_popup:

@@ -84,7 +84,7 @@ Emitted when the :ref:`ProjectSettings<class_ProjectSettings>` **InputMap** has 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_InputMap_method_action_add_event:

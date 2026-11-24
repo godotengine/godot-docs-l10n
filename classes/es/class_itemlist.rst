@@ -192,7 +192,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -458,7 +458,7 @@ Solo se mostrará la pista de desplazamiento inferior.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ItemList_property_allow_reselect:
@@ -839,7 +839,7 @@ Si es ``false``, el control añadirá una barra de desplazamiento horizontal par
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ItemList_method_add_icon_item:

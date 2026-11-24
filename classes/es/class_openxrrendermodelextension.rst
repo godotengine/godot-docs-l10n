@@ -99,7 +99,7 @@ Emitida cuando cambia la ruta de nivel superior asociada con un modelo de render
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRRenderModelExtension_method_is_active:

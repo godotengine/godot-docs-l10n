@@ -87,7 +87,7 @@ Un estado que representa a un **StreamPeerSocket** en estado de error.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StreamPeerSocket_method_disconnect_from_host:

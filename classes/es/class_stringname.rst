@@ -312,7 +312,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_StringName_constructor_StringName:
@@ -349,7 +349,7 @@ Crea un nuevo **StringName** desde la :ref:`String<class_String>` dada. En GDScr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_StringName_method_begins_with:
@@ -2170,7 +2170,7 @@ Devuelve una copia de la string con los caracteres escapados reemplazados por su
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_StringName_operator_neq_String:

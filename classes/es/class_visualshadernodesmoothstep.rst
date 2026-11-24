@@ -115,7 +115,7 @@ Representa el tamaño del enum :ref:`OpType<enum_VisualShaderNodeSmoothStep_OpTy
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeSmoothStep_property_op_type:

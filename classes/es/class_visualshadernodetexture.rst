@@ -167,7 +167,7 @@ Representa el tamaño del enum :ref:`TextureType<enum_VisualShaderNodeTexture_Te
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeTexture_property_source:

@@ -75,7 +75,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFLight_property_color:
@@ -188,7 +188,7 @@ El alcance de la luz, más allá del cual la luz no tiene efecto. Las luces glTF
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFLight_method_from_dictionary:

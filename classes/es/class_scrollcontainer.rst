@@ -81,7 +81,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -305,7 +305,7 @@ Scroll hint will be shown on the right.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ScrollContainer_property_draw_focus_border:
@@ -532,7 +532,7 @@ Controla si la barra de desplazamiento vertical puede ser usada y cuándo deber�
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ScrollContainer_method_ensure_control_visible:

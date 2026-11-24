@@ -75,7 +75,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CameraAttributesPhysical_property_auto_exposure_max_exposure_value:
@@ -220,7 +220,7 @@ Valor de reemplazo para :ref:`Camera3D.near<class_Camera3D_property_near>`. Se u
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CameraAttributesPhysical_method_get_fov:

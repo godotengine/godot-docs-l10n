@@ -103,7 +103,7 @@ Emitida cuando una instancia remota se desvincula de esta sesión (es decir, la 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorDebuggerSession_method_add_session_tab:

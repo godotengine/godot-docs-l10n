@@ -44,7 +44,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RenderSceneDataExtension_private_method__get_cam_projection:

@@ -80,7 +80,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_RID_constructor_RID:
@@ -107,7 +107,7 @@ Construye un **RID** como copia del **RID** dado.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_RID_method_get_id:
@@ -136,7 +136,7 @@ Devuelve ``true`` si el **RID** no es ``0``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_RID_operator_neq_RID:

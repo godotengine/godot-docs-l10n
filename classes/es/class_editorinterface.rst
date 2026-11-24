@@ -202,7 +202,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_EditorInterface_property_distraction_free_mode:
@@ -241,7 +241,7 @@ If ``true``, the Movie Maker mode is enabled in the editor. See :ref:`MovieWrite
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorInterface_method_add_root_node:

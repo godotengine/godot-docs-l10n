@@ -202,7 +202,7 @@ La cámara está montada en la parte trasera del dispositivo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CameraFeed_property_feed_is_active:
@@ -257,7 +257,7 @@ Formatos compatibles con la fuente. Cada entrada es un :ref:`Dictionary<class_Di
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CameraFeed_private_method__activate_feed:

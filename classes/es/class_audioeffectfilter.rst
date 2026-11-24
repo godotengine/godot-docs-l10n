@@ -106,7 +106,7 @@ Corte a 24 dB por octava. Una octava es el doble de la frecuencia por encima de 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioEffectFilter_property_cutoff_hz:

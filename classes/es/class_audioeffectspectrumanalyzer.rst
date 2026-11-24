@@ -112,7 +112,7 @@ Representa el tamaño del enum :ref:`FFTSize<enum_AudioEffectSpectrumAnalyzer_FF
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioEffectSpectrumAnalyzer_property_buffer_length:

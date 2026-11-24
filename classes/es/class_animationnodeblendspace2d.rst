@@ -226,7 +226,7 @@ Todas las animaciones se escalan en el tiempo para completar un ciclo en :ref:`c
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AnimationNodeBlendSpace2D_property_auto_triangles:
@@ -403,7 +403,7 @@ El nombre del eje Y del espacio de mezcla.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationNodeBlendSpace2D_method_add_blend_point:

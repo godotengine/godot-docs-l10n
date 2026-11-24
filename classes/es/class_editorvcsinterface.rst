@@ -200,7 +200,7 @@ A file is encountered from the unstaged area.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorVCSInterface_private_method__allow_amends:

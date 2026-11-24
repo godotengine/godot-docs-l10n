@@ -183,7 +183,7 @@ Used with :ref:`Node.rpc_config()<class_Node_method_rpc_config>` to set a method
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MultiplayerAPI_property_multiplayer_peer:
@@ -205,7 +205,7 @@ The peer object to handle the RPC system (effectively enabling networking when s
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MultiplayerAPI_method_create_default_interface:

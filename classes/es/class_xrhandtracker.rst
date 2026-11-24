@@ -418,7 +418,7 @@ Los datos de velocidad angular de la articulación de la mano son válidos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_XRHandTracker_property_hand_tracking_source:
@@ -457,7 +457,7 @@ Si es ``true``, los datos de seguimiento de la mano son válidos.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRHandTracker_method_get_hand_joint_angular_velocity:

@@ -60,7 +60,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_PrimitiveMesh_property_add_uv2:
@@ -154,7 +154,7 @@ If the size of the lightmap texture can't be determined when generating the mesh
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PrimitiveMesh_private_method__create_mesh_array:

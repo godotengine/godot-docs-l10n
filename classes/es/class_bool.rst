@@ -114,7 +114,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_bool_constructor_bool:
@@ -161,7 +161,7 @@ Casts an :ref:`int<class_int>` value to a **bool**. Returns ``false`` if ``from`
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_bool_operator_neq_bool:

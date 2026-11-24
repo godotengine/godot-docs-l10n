@@ -447,7 +447,7 @@ Cursor de ayuda. Normalmente un signo de interrogación.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Input_property_emulate_mouse_from_touch:
@@ -541,7 +541,7 @@ Input accumulation can be disabled to get slightly more precise/reactive input a
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Input_method_action_press:

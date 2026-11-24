@@ -177,7 +177,7 @@ Representa el tamaño del enum :ref:`Precision<enum_VisualShaderNodeDerivativeFu
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeDerivativeFunc_property_function:

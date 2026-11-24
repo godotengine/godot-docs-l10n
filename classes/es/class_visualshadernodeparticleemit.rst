@@ -89,7 +89,7 @@ Si está habilitado, la partícula comienza con los datos ``CUSTOM`` definidos p
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeParticleEmit_property_flags:

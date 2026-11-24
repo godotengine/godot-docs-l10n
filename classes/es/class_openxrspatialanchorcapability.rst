@@ -91,7 +91,7 @@ Las operaciones de persistencia y el acceso a los datos están limitados a las a
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialAnchorCapability_method_create_default_persistence_context:

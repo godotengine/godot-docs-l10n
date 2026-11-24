@@ -36,7 +36,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialCapabilityConfigurationAnchor_method_get_enabled_components:

@@ -93,7 +93,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_MeshInstance3D_property_mesh:
@@ -151,7 +151,7 @@ La :ref:`Skin<class_Skin>` que usará esta instancia.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_MeshInstance3D_method_bake_mesh_from_current_blend_shape_mix:

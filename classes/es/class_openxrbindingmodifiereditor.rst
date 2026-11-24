@@ -53,7 +53,7 @@ Signal emitted when the user presses the delete binding modifier button for this
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRBindingModifierEditor_method_get_binding_modifier:

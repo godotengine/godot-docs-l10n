@@ -76,7 +76,7 @@ Númeor máximo de transmisiones que se pueden sincronizar.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamSynchronized_property_stream_count:
@@ -98,7 +98,7 @@ Set the total amount of streams that will be played back synchronized.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamSynchronized_method_get_sync_stream:

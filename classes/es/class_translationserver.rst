@@ -119,7 +119,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TranslationServer_property_pseudolocalization_enabled:
@@ -141,7 +141,7 @@ Si es ``true``, habilita el uso de pseudolocalización en el dominio de traducci
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TranslationServer_method_add_translation:

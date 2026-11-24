@@ -91,7 +91,7 @@ El plano representa la superficie de una mesa.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialComponentPlaneSemanticLabelList_method_get_plane_semantic_label:

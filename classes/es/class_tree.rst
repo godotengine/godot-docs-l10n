@@ -189,7 +189,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -679,7 +679,7 @@ Solo se mostrará la pista de desplazamiento inferior.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Tree_property_allow_reselect:
@@ -960,7 +960,7 @@ If ``true``, the scroll hint texture will be tiled instead of stretched. See :re
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Tree_method_clear:

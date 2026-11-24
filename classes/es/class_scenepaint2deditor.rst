@@ -80,7 +80,7 @@ Emitted for each new node created during drawing.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ScenePaint2DEditor_method_get_painted_scene:

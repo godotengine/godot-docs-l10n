@@ -116,7 +116,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -156,7 +156,7 @@ Propiedades del Tema
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Label_property_autowrap_mode:
@@ -600,7 +600,7 @@ La fracción de caracteres que se mostrarán, en relación con el número total 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Label_method_get_character_bounds:

@@ -298,7 +298,7 @@ Esta área reemplaza cualquier gravedad/amortiguación calculada hasta ahora (en
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Area2D_property_angular_damp:
@@ -564,7 +564,7 @@ La prioridad del área. Las áreas de mayor prioridad se procesan primero. La f�
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Area2D_method_get_overlapping_areas:

@@ -95,7 +95,7 @@ enum **AprilTagDict**: :ref:`🔗<enum_OpenXRSpatialCapabilityConfigurationApril
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRSpatialCapabilityConfigurationAprilTag_property_april_dict:
@@ -119,7 +119,7 @@ Dictionary to use to decode April tags.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialCapabilityConfigurationAprilTag_method_get_enabled_components:

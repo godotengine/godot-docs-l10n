@@ -116,7 +116,7 @@ Reproduce los flujos en el orden en que aparecen en la colección. Si solo hay 1
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_AudioStreamRandomizer_property_playback_mode:
@@ -238,7 +238,7 @@ El número de transmisiones en el grupo de transmisiones.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AudioStreamRandomizer_method_add_stream:

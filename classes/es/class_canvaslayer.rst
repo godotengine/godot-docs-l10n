@@ -104,7 +104,7 @@ Emitida cuando se modifica la visibilidad de la capa. Véase :ref:`visible<class
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CanvasLayer_property_custom_viewport:
@@ -270,7 +270,7 @@ A diferencia de :ref:`CanvasItem.visible<class_CanvasItem_property_visible>`, la
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CanvasLayer_method_get_canvas:

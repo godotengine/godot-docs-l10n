@@ -62,7 +62,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CompressedTexture2D_property_load_path:
@@ -84,7 +84,7 @@ La ruta del archivo **CompressedTexture2D** a un archivo ``.ctex``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CompressedTexture2D_method_load:

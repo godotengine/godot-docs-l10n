@@ -120,7 +120,7 @@ Emitida cuando se cambia el perfil de interacción en este controlador.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_XRController3D_method_get_float:

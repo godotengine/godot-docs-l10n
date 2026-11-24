@@ -220,7 +220,7 @@ Siempre muestra las formas de depuración de colisiones o navegación.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_TileMapLayer_property_collision_enabled:
@@ -460,7 +460,7 @@ Este valor de origen de ordenación Y se agrega al valor de origen de ordenació
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_TileMapLayer_private_method__tile_data_runtime_update:

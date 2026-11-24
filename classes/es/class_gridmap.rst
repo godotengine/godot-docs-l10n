@@ -239,7 +239,7 @@ Elemento celular inválido que puede ser usado en :ref:`set_cell_item()<class_Gr
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GridMap_property_bake_navigation:
@@ -505,7 +505,7 @@ Sobrescribe las propiedades físicas predeterminadas de fricción y rebote para 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GridMap_method_clear:

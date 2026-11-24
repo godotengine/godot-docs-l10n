@@ -238,7 +238,7 @@ Métodos
 
 .. rst-class:: classref-reftable-group
 
-Propiedades del Tema
+Propiedades del tema
 ----------------------------------------
 
 .. table::
@@ -518,7 +518,7 @@ La opción es de otro código del motor, no cubierto por las otras constantes de
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CodeEdit_property_auto_brace_completion_enabled:
@@ -897,7 +897,7 @@ Si es ``true``, la señal :ref:`symbol_hovered<class_CodeEdit_signal_symbol_hove
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CodeEdit_private_method__confirm_code_completion:

@@ -122,7 +122,7 @@ Operadores
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Constructores
+Descripciones de constructores
 ------------------------------------------------------------
 
 .. _class_PackedInt64Array_constructor_PackedInt64Array:
@@ -159,7 +159,7 @@ Construye un nuevo **PackedInt64Array**. Opcionalmente, puedes pasar un :ref:`Ar
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_PackedInt64Array_method_append:
@@ -452,7 +452,7 @@ El tamaño del nuevo array será ``int64_array.size() * 8``.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Operadores
+Descripciones de operadores
 ------------------------------------------------------
 
 .. _class_PackedInt64Array_operator_neq_PackedInt64Array:

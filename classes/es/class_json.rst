@@ -98,7 +98,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_JSON_property_data:
@@ -120,7 +120,7 @@ Contiene los datos JSON analizados en formato :ref:`Variant<class_Variant>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_JSON_method_from_native:

@@ -74,7 +74,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_LimitAngularVelocityModifier3D_property_chain_count:
@@ -144,7 +144,7 @@ La velocidad angular máxima por segundo.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_LimitAngularVelocityModifier3D_method_clear_chains:

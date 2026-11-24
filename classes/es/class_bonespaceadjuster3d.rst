@@ -69,7 +69,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_BoneSpaceAdjuster3D_property_setting_size:
@@ -110,7 +110,7 @@ If ``false``, this modifier allows you to configure whether to process bone skin
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_BoneSpaceAdjuster3D_method_clear_setting:

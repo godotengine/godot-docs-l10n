@@ -170,7 +170,7 @@ Valor máximo para el modo enum.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AESContext_method_finish:

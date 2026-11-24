@@ -129,7 +129,7 @@ Si es ``true``, la compresión de la malla no se utilizará. Considera activar e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_EditorSceneFormatImporter_private_method__get_extensions:

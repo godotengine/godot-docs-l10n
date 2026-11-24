@@ -81,7 +81,7 @@ Emitted when our mesh data has changed the mesh instance and collision needs to 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRPlaneTracker_property_bounds_size:
@@ -137,7 +137,7 @@ The semantic label for this plane.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRPlaneTracker_method_clear_mesh_data:

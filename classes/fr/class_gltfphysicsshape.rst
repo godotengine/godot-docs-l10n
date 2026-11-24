@@ -110,7 +110,7 @@ La hauteur de la forme, en mètres. Ce n'est utilisé que lorsque le type de for
 - |void| **set_importer_mesh**\ (\ value\: :ref:`ImporterMesh<class_ImporterMesh>`\ )
 - :ref:`ImporterMesh<class_ImporterMesh>` **get_importer_mesh**\ (\ )
 
-La ressource :ref:`ImporterMesh<class_ImporterMesh>` de la forme. Ce n'est utilisé que lorsque le type de forme est ``"hull"`` (enveloppe convexe) ou ``"trimesh"`` (maillage triangulaire concave).
+The :ref:`ImporterMesh<class_ImporterMesh>` resource of the shape. This is only used when the shape type is ``"convex"`` (convex hull) or ``"trimesh"`` (concave trimesh).
 
 .. rst-class:: classref-item-separator
 
@@ -146,7 +146,7 @@ This is the only variable not used in the :ref:`to_node()<class_GLTFPhysicsShape
 - |void| **set_mesh_index**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_mesh_index**\ (\ )
 
-L'index du maillage de la forme dans le fichier glTF. Ce n'est utilisé que lorsque le type de forme est ``"hull"`` (enveloppe convexe) ou ``"trimesh"`` (maillage triangulaire concave).
+The index of the shape's mesh in the glTF file. This is only used when the shape type is ``"convex"`` (convex hull) or ``"trimesh"`` (concave trimesh).
 
 .. rst-class:: classref-item-separator
 
@@ -180,7 +180,7 @@ Le rayon de la forme, en mètres. Ceci n'est utilisé que lorsque le type de for
 - |void| **set_shape_type**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_shape_type**\ (\ )
 
-Le type de forme que cette forme représente. Les valeurs valides sont ``"box"``, ``"capsule"``, ``"cylinder"``, ``"sphere"``, ``"hull"``, et ``"trimesh"``.
+The type of shape this shape represents. Valid values are ``"box"``, ``"capsule"``, ``"cylinder"``, ``"sphere"``, ``"convex"``, and ``"trimesh"``.
 
 .. rst-class:: classref-item-separator
 

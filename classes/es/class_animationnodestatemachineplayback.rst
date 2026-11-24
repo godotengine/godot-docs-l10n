@@ -125,7 +125,7 @@ Emitida cuando el ``state`` inicia la reproducción. Si ``state`` es una máquin
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_AnimationNodeStateMachinePlayback_method_get_current_length:

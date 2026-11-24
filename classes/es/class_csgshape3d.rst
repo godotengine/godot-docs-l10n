@@ -132,7 +132,7 @@ La segunda forma se resta de la primera, dejando una depresión con su forma.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_CSGShape3D_property_autosmooth:
@@ -300,7 +300,7 @@ Adds a collision shape to the physics engine for our CSG shape. This will always
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_CSGShape3D_method_bake_collision_shape:

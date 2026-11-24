@@ -83,7 +83,7 @@ El plano tiene una alineación arbitraria.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_OpenXRSpatialComponentPlaneAlignmentList_method_get_plane_alignment:

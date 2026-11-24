@@ -80,7 +80,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_HeightMapShape3D_property_map_data:
@@ -142,7 +142,7 @@ Número de vértices en el ancho del mapa de altura. Cambiar esto redimensionar�
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_HeightMapShape3D_method_get_max_height:

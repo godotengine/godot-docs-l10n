@@ -77,7 +77,7 @@ Emitida cuando uno de los valores de respaldo ha sido cambiado. Utilízalo para 
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_ThemeDB_property_fallback_base_scale:
@@ -190,7 +190,7 @@ El stylebox de respaldo de cada nodo :ref:`Control<class_Control>` y recurso :re
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_ThemeDB_method_get_default_theme:

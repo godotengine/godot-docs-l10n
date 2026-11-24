@@ -331,7 +331,7 @@ Notificación recibida cuando el objeto termina la recarga en caliente. Esta not
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Object_private_method__get:

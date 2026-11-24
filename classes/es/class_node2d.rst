@@ -101,7 +101,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_Node2D_property_global_position:
@@ -318,7 +318,7 @@ La :ref:`Transform2D<class_Transform2D>` del nodo, relativa a su nodo padre. Vé
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_Node2D_method_apply_scale:

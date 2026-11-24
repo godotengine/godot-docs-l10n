@@ -110,7 +110,7 @@ GLTFPhysicsShape
 - |void| **set_importer_mesh**\ (\ value\: :ref:`ImporterMesh<class_ImporterMesh>`\ )
 - :ref:`ImporterMesh<class_ImporterMesh>` **get_importer_mesh**\ (\ )
 
-Ресурс :ref:`ImporterMesh<class_ImporterMesh>` фігури. Використовується лише тоді, коли тип фігури — ``"hull"`` (опукла оболонка) або ``"trimesh"`` (увігнута trimesh).
+The :ref:`ImporterMesh<class_ImporterMesh>` resource of the shape. This is only used when the shape type is ``"convex"`` (convex hull) or ``"trimesh"`` (concave trimesh).
 
 .. rst-class:: classref-item-separator
 
@@ -146,7 +146,7 @@ GLTFPhysicsShape
 - |void| **set_mesh_index**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_mesh_index**\ (\ )
 
-Індекс сітки фігури у файлі glTF. Використовується лише тоді, коли тип фігури — ``"hull"`` (опукла оболонка) або ``"trimesh"`` (увігнута trimesh).
+The index of the shape's mesh in the glTF file. This is only used when the shape type is ``"convex"`` (convex hull) or ``"trimesh"`` (concave trimesh).
 
 .. rst-class:: classref-item-separator
 
@@ -180,7 +180,7 @@ GLTFPhysicsShape
 - |void| **set_shape_type**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_shape_type**\ (\ )
 
-Тип фігури, яку представляє ця фігура. Дійсні значення: ``"box"``, ``"capsule"``, ``"cylinder"``, ``"sphere"``, ``"hull"`` та ``"trimesh"``.
+The type of shape this shape represents. Valid values are ``"box"``, ``"capsule"``, ``"cylinder"``, ``"sphere"``, ``"convex"``, and ``"trimesh"``.
 
 .. rst-class:: classref-item-separator
 

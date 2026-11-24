@@ -79,7 +79,7 @@ Métodos
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_NavigationObstacle2D_property_affect_navigation_mesh:
@@ -215,7 +215,7 @@ The outline vertices of the obstacle. If the vertices are winded in clockwise or
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_NavigationObstacle2D_method_get_avoidance_layer_value:

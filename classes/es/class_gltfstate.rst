@@ -267,7 +267,7 @@ Incrusta texturas comprimidas sin pérdida en la escena generada, coincidiendo c
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_GLTFState_property_bake_fps:
@@ -551,7 +551,7 @@ El nombre de la escena. Al importar, si no se especifica, este será el nombre d
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Métodos
+Descripciones de métodos
 ------------------------------------------------
 
 .. _class_GLTFState_method_add_used_extension:

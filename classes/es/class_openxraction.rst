@@ -95,7 +95,7 @@ This action provides a :ref:`Vector2<class_Vector2>` value and can be bound to e
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_OpenXRAction_property_action_type:

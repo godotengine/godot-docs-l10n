@@ -113,7 +113,7 @@ Representa el tamaño del enum :ref:`OpType<enum_VisualShaderNodeRemap_OpType>`.
 
 .. rst-class:: classref-descriptions-group
 
-Descripciones de Propiedades
+Descripciones de propiedades
 --------------------------------------------------------
 
 .. _class_VisualShaderNodeRemap_property_op_type:
