@@ -77,36 +77,6 @@ msgstr "gsampler3D"
 msgid "Operation"
 msgstr "Operación"
 
-msgid "``sqrt(vec2(4, 64))``"
-msgstr "``sqrt(vec2(4, 64))``"
-
-msgid "``vec2(sqrt(4), sqrt(64))``"
-msgstr "``vec2(sqrt(4), sqrt(64))``"
-
-msgid "``min(vec2(3, 4), 1)``"
-msgstr "``min(vec2(3, 4), 1)``"
-
-msgid "``vec2(min(3, 1), min(4, 1))``"
-msgstr "``vec2(min(3, 1), min(4, 1))``"
-
-msgid "``min(vec3(1, 2, 3),vec3(5, 1, 3))``"
-msgstr "``min(vec3(1, 2, 3),vec3(5, 1, 3))``"
-
-msgid "``vec3(min(1, 5), min(2, 1), min(3, 3))``"
-msgstr "``vec3(min(1, 5), min(2, 1), min(3, 3))``"
-
-msgid "``pow(vec3(3, 8, 5 ), 2)``"
-msgstr "``pow(vec3(3, 8, 5 ), 2)``"
-
-msgid "``vec3(pow(3, 2), pow(8, 2), pow(5, 2))``"
-msgstr "``vec3(pow(3, 2), pow(8, 2), pow(5, 2))``"
-
-msgid "``pow(vec3(3, 8, 5), vec3(1, 2, 4))``"
-msgstr "``pow(vec3(3, 8, 5), vec3(1, 2, 4))``"
-
-msgid "``vec3(pow(3, 1), pow(8, 2), pow(5, 4))``"
-msgstr "``vec3(pow(3, 1), pow(8, 2), pow(5, 4))``"
-
 msgid "Trigonometric functions"
 msgstr "Funciones trigonométricas"
 
@@ -1058,6 +1028,13 @@ msgstr ""
 "float **distance**\\ (\\ |vec_type| a, |vec_type| "
 "b) :ref:`🔗<shader_func_distance>`"
 
+msgid ""
+"Returns the distance between the two points ``a`` and ``b``, i.e., "
+"``length(b - a);``"
+msgstr ""
+"Devuelve la distancia entre los dos puntos ``a`` y ``b``, es decir, "
+"``length(b - a);``"
+
 msgid "The first point."
 msgstr "El primer punto."
 
@@ -1647,6 +1624,11 @@ msgid ""
 msgstr ""
 ":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler3D| s, "
 "vec4 p, vec3 dPdx, vec3 dPdy)"
+
+msgid ""
+"Performs a texture read with projection/LOD and with explicit gradients."
+msgstr ""
+"Realiza una lectura de textura con proyección/LOD y gradientes explícitos."
 
 msgid ""
 ":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler2D| s, ivec2 p, int "

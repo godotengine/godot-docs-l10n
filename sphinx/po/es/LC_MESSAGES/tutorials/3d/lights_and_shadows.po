@@ -465,6 +465,33 @@ msgstr ""
 "si notas que faltan sombras y el problema no está relacionado con el sesgo "
 "de sombras (shadow biasing)."
 
+msgid "Directional contact shadows"
+msgstr "Sombras de contacto direccionales"
+
+msgid "Contact shadows are only available in the Forward+ renderer."
+msgstr ""
+"Las sombras de contacto solo están disponibles en el renderizador Forward+."
+
+msgid ""
+"DirectionalLight3D offers several properties to control contact shadows:"
+msgstr ""
+"DirectionalLight3D ofrece varias propiedades para controlar las sombras de "
+"contacto:"
+
+msgid ""
+"Lastly, you can also adjust the **Rendering > Lights and Shadows > Contact "
+"Shadow > Surface Thickness** project setting. Higher values widen the depth "
+"interval in which an occluder is considered to block light, which can fill "
+"in gaps in thin geometry but may also cause shadows to bleed through "
+"surfaces if set too high."
+msgstr ""
+"Por último, también puedes ajustar la configuración del proyecto "
+"**Renderizado > Luces y sombras > Sombra de contacto > Grosor de "
+"superficie**. Los valores más altos amplían el intervalo de profundidad en "
+"el que se considera que un oclusor bloquea la luz, lo que puede rellenar "
+"huecos en geometrías delgadas, pero también puede hacer que las sombras se "
+"filtren a través de las superficies si el valor es demasiado alto."
+
 msgid "Omni light"
 msgstr "Omni light (luz omnidireccional)"
 

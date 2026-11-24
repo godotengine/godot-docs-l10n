@@ -797,10 +797,6 @@ msgid "Light, decal and reflection probe rendering"
 msgstr "조명, 데칼 및 반사 프로브 렌더링"
 
 msgid ""
-"Decal rendering is currently not available in the Compatibility renderer."
-msgstr "데칼 렌더링은 현재 호환성 렌더러에서 사용할 수 없습니다."
-
-msgid ""
 "The Forward+ renderer uses clustered lighting. This allows using as many "
 "lights as you want; performance largely depends on screen coverage. Shadow-"
 "less lights can be almost free if they don't occupy much space on screen."
@@ -858,12 +854,6 @@ msgstr ""
 "다. 성능을 향상시키기 위해 조명은 조명이 수정되거나 해당 반경 내의 객체가 수"
 "정될 때만 업데이트됩니다. Godot는 현재 정적 그림자 렌더링과 동적 그림자 렌더"
 "링을 분리하지 않지만 이는 향후 릴리스에서 계획되어 있습니다."
-
-msgid ""
-"Clustering is also used for reflection probes and decal rendering in the "
-"Forward+ renderer."
-msgstr ""
-"클러스터링은 Forward+ 렌더러에서 반사 프로브와 데칼 렌더링에도 사용됩니다."
 
 msgid "Shadow mapping"
 msgstr "그림자 매핑"

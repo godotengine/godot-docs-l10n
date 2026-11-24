@@ -219,9 +219,6 @@ msgstr "``--quit``"
 msgid "|release| Quit after the first iteration."
 msgstr "Выйти после первой итерации."
 
-msgid "``--quit-after``"
-msgstr "``--quit-after``"
-
 msgid ""
 "|release| Quit after the given number of iterations. Set to 0 to disable."
 msgstr ""
@@ -278,14 +275,8 @@ msgstr ""
 msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <address>``"
 
-msgid "|release| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr "|release| Удаленная файловая система (адрес ``<host/IP>[:<port>]``)."
-
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs-password <пароль>``"
-
-msgid "|release| Password for remote filesystem."
-msgstr "|release| Пароль для удаленного доступа к файловой системе."
 
 msgid "``--audio-driver <driver>``"
 msgstr "``--audio-driver <driver>``"
@@ -354,9 +345,6 @@ msgstr ""
 msgid "``--text-driver <driver>``"
 msgstr "``--text-driver <драйвер>``"
 
-msgid "|release| Text driver (Fonts, BiDi, shaping)."
-msgstr "|release| Текстовый драйвер (Шрифты, BiDi, shaping)."
-
 msgid "``--tablet-driver <driver>``"
 msgstr "``--tablet-driver <драйвер>``"
 
@@ -372,9 +360,6 @@ msgid ""
 msgstr ""
 "|release| Включает headless (безоконный) режим (``--display-driver headless "
 "--audio-driver Dummy``). Полезен для серверов и со ``--script``."
-
-msgid "``--log-file``"
-msgstr "``--log-file``"
 
 msgid ""
 "|release| Write output/error log to the specified path instead of the "
@@ -481,32 +466,14 @@ msgstr "**Опции отладки**"
 msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
-msgid "|release| Debug (local stdout debugger)."
-msgstr "|release| Отладка (локальный отладчик стандартного вывода)."
-
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
-
-msgid ""
-"|release| Breakpoint list as source::line comma-separated pairs, no spaces "
-"(use ``%20`` instead)."
-msgstr ""
-"|release| Список точек останова в виде пар source::line, разделенных "
-"запятыми, без пробелов (вместо этого используйте ``%20``)."
 
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
-msgid "|release| If debugger is connected, prevents sending error breakpoints."
-msgstr ""
-"|release| Если подключен отладчик, предотвращает отправку точек останова при "
-"ошибках."
-
 msgid "``--profiling``"
 msgstr "``--profiling``"
-
-msgid "|release| Enable profiling in the script debugger."
-msgstr "|release| Включить профилирование в отладчике скриптов."
 
 msgid "``--gpu-profile``"
 msgstr "``--gpu-profile``"
@@ -541,13 +508,6 @@ msgstr ""
 msgid "``--generate-spirv-debug-info``"
 msgstr "``--generate-spirv-debug-info``"
 
-msgid ""
-"|debug| Generate SPIR-V debug information. This allows source-level shader "
-"debugging with RenderDoc."
-msgstr ""
-"|debug| Генерация отладочной информации SPIR-V. Это позволяет отлаживать "
-"шейдеры на уровне исходного кода с помощью RenderDoc."
-
 msgid "``--extra-gpu-memory-tracking``"
 msgstr "``--extra-gpu-memory-tracking``"
 
@@ -580,23 +540,6 @@ msgstr ""
 
 msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <uri>``"
-
-msgid ""
-"|release| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
-"127.0.0.1:6007``)."
-msgstr ""
-"|release| Удаленная отладка (``<protocol>://<host/IP>[:<port>]``, например, "
-"``tcp://127.0.0.1:6007``)."
-
-msgid "``--single-threaded-scene``"
-msgstr "``--single-threaded-scene``"
-
-msgid ""
-"|release| Scene tree runs in single-threaded mode. Sub-thread groups are "
-"disabled and run on the main thread."
-msgstr ""
-"|release| Запустить дерево сцены в однопоточном режиме. Дочерние потоки "
-"отключены и будут запущенны в основном потоке."
 
 msgid "``--debug-collisions``"
 msgstr "``--debug-collisions``"
@@ -728,6 +671,9 @@ msgstr "``--print-fps``"
 
 msgid "|release| Print the frames per second to the stdout."
 msgstr "|release| Вывести количество кадров в секунду на стандартный вывод."
+
+msgid "``--single-threaded-scene``"
+msgstr "``--single-threaded-scene``"
 
 msgid "``--editor-pseudolocalization``"
 msgstr "``--editor-pseudolocalization``"
@@ -948,25 +894,8 @@ msgstr ""
 msgid "``--dump-extension-api-with-docs``"
 msgstr "``--dump-extension-api-with-docs``"
 
-msgid ""
-"|editor| Generate JSON dump of the Godot API like the previous option, but "
-"including documentation."
-msgstr ""
-"|editor| Сгенерировать JSON-выгрузку API Godot, как в предыдущей опции, но "
-"включая документацию."
-
 msgid "``--validate-extension-api <path>``"
 msgstr "``--validate-extension-api <путь>``"
-
-msgid ""
-"|editor| Validate an extension API file dumped (with the option above) from "
-"a previous version of the engine to ensure API compatibility. If "
-"incompatibilities or errors are detected, the return code will be non-zero."
-msgstr ""
-"|editor| Проверить файл API расширения, выгруженный (с использованием "
-"предыдущей опции) из предыдущей версии движка, чтобы обеспечить "
-"совместимость API. Если будут обнаружены несоответствия или ошибки, код "
-"возврата будет отличен от нуля."
 
 msgid "``--benchmark``"
 msgstr "``--benchmark``"

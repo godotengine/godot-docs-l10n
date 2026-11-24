@@ -11,6 +11,29 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid ""
+"FSR1 upscaling works best when coupled with another form of antialiasing. "
+"Temporal antialiasing (TAA) or multisample antialiasing (MSAA) should "
+"preferably be used in this case, as FXAA does not add temporal information "
+"and introduces more blurring to the image."
+msgstr ""
+"El reescalado FSR 1 funciona mejor cuando se combina con otra forma de "
+"antialiasing. En este caso, es preferible utilizar antialiasing temporal "
+"(TAA) o antialiasing multimuestra (MSAA), ya que FXAA no aporta información "
+"temporal y añade más desenfoque a la imagen."
+
+msgid ""
+"Resolution scales *above* ``1.0`` can be used for supersample antialiasing "
+"(SSAA). This will provide antialiasing at a *very* high performance cost, "
+"and is **not recommended** for most use cases. "
+"See :ref:`doc_3d_antialiasing` for more information."
+msgstr ""
+"Los factores de escala de resolución *superiores* a ``1.0`` se pueden "
+"utilizar para aplicar antialiasing por supermuestreo (SSAA). Esto "
+"proporciona antialiasing a un coste de rendimiento *muy* elevado, por lo que "
+"**no se recomienda** en la mayoría de los casos. "
+"Consulta :ref:`doc_3d_antialiasing` para obtener más información."
+
 msgid "Resolution scale factor"
 msgstr "Factor de escala de resolución"
 
@@ -59,17 +82,26 @@ msgstr "**1920×1080**"
 msgid "**2.07 MPix**"
 msgstr "**2,07 Mpx**"
 
+msgid "``1.33`` (supersampling)"
+msgstr "``1.33`` (supermuestreo)"
+
 msgid "2553×1436"
 msgstr "2553×1436"
 
 msgid "3.67 MPix"
 msgstr "3,67 Mpx"
 
+msgid "``1.50`` (supersampling)"
+msgstr "``1.50`` (supermuestreo)"
+
 msgid "2880×1620"
 msgstr "2880×1620"
 
 msgid "4.67 MPix"
 msgstr "4,67 Mpx"
+
+msgid "``2.00`` (supersampling)"
+msgstr "``2.00`` (supermuestreo)"
 
 msgid "3840×2160"
 msgstr "3840×2160"

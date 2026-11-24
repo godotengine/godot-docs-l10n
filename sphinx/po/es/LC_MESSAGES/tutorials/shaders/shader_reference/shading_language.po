@@ -410,6 +410,15 @@ msgstr ""
 "Acceder y utilizar un valor constante es ligeramente más rápido que utilizar "
 "un uniforme. Las constantes deben ser inicializadas en su declaración."
 
+msgid ""
+"Constants cannot be modified and additionally cannot have hints, but "
+"multiple of them (if they have the same type) can be declared in a single "
+"expression."
+msgstr ""
+"Las constantes no se pueden modificar ni pueden tener anotaciones de tipos. "
+"Sin embargo, se pueden declarar varias en una misma expresión, siempre que "
+"sean del mismo tipo."
+
 msgid "Similar to variables, arrays can also be declared with ``const``."
 msgstr ""
 "Al igual que las variables, los arrays también pueden ser declarados con "
@@ -562,24 +571,6 @@ msgstr "**||**"
 msgid "Operation"
 msgstr "Operación"
 
-msgid "``vec3(4, 5, 6) + 2``"
-msgstr "``vec3(4, 5, 6) + 2``"
-
-msgid "``vec3(4 + 2, 5 + 2, 6 + 2)``"
-msgstr "``vec3(4 + 2, 5 + 2, 6 + 2)``"
-
-msgid "``vec2(3, 4) * vec2(10, 20)``"
-msgstr "``vec2(3, 4) * vec2(10, 20)``"
-
-msgid "``vec2(3 * 10, 4 * 20)``"
-msgstr "``vec2(3 * 10, 4 * 20)``"
-
-msgid "``mat2(vec2(1, 2), vec2(3, 4)) + 10``"
-msgstr "``mat2(vec2(1, 2), vec2(3, 4)) + 10``"
-
-msgid "``mat2(vec2(1 + 10, 2 + 10), vec2(3 + 10, 4 + 10))``"
-msgstr "``mat2(vec2(1 + 10, 2 + 10), vec2(3 + 10, 4 + 10))``"
-
 msgid "Flow control"
 msgstr "Control de Flujo"
 
@@ -641,10 +632,9 @@ msgid ""
 "*varying* keyword. To do so you can assign it in the *fragment* and later "
 "use it in the *light* function."
 msgstr ""
-"También es posible enviar datos desde el procesador de fragmentos al "
-"procesador de luz utilizando la palabra clave *varying*. Para hacerlo, "
-"puedes asignar un valor a una variable *varying* en el procesador de "
-"fragmentos y luego utilizarla en la función de luz."
+"También es posible enviar datos desde el procesador *fragment* al procesador "
+"*light* utilizando la palabra clave *varying*. Para hacerlo, puedes "
+"asignarle un valor en *fragment* y luego utilizarla en la función *light*."
 
 msgid ""
 "Note that varying may not be assigned in custom functions or a *light "

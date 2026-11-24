@@ -205,9 +205,6 @@ msgstr "``--quiet``"
 msgid "|release| Quit after the first iteration."
 msgstr "|release| 首次迭代後退出。"
 
-msgid "``--quit-after``"
-msgstr "``--quiet``"
-
 msgid ""
 "|release| Quit after the given number of iterations. Set to 0 to disable."
 msgstr "|release|在給定的迭代次數後退出。設定為 0 以停用。"
@@ -262,14 +259,8 @@ msgstr ""
 msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <address>``"
 
-msgid "|release| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr "|release| 遠端檔案系統（ ``<host/IP>[:<port>]`` 位址）。"
-
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs <address>``"
-
-msgid "|release| Password for remote filesystem."
-msgstr "|release| 遠端檔案系統密碼。"
 
 msgid "``--audio-driver <driver>``"
 msgstr "``--audio-driver <driver>``"
@@ -333,9 +324,6 @@ msgstr ""
 msgid "``--text-driver <driver>``"
 msgstr "``--video-driver <driver>``"
 
-msgid "|release| Text driver (Fonts, BiDi, shaping)."
-msgstr "|release|文字驅動程式（字形、BiDi、整形）。"
-
 msgid "``--tablet-driver <driver>``"
 msgstr "``--audio-driver <driver>``"
 
@@ -351,9 +339,6 @@ msgid ""
 msgstr ""
 "|release|啟用無頭模式（``--display-driver headless --audio-driver Dummy``）。"
 "對於伺服器和“``--script``”很有用。"
-
-msgid "``--log-file``"
-msgstr "``--log-file``"
 
 msgid ""
 "|release| Write output/error log to the specified path instead of the "
@@ -457,30 +442,14 @@ msgstr "**偵錯選項**"
 msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
-msgid "|release| Debug (local stdout debugger)."
-msgstr "|release| 除錯（本機標準輸出 (Stdout) 除錯工具）。"
-
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
-
-msgid ""
-"|release| Breakpoint list as source::line comma-separated pairs, no spaces "
-"(use ``%20`` instead)."
-msgstr ""
-"|release| 以 source::line 形式列出中斷點，以逗號分隔、不得包含空格（請使用 "
-"``%20`` 代替）。"
 
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
-msgid "|release| If debugger is connected, prevents sending error breakpoints."
-msgstr "|release| 若偵錯器已連線，則避免傳送錯誤中斷點 。"
-
 msgid "``--profiling``"
 msgstr "``--profiling``"
-
-msgid "|release| Enable profiling in the script debugger."
-msgstr "|release| 在腳本除錯工具中啟用分析。"
 
 msgid "``--gpu-profile``"
 msgstr "``--profiling``"
@@ -512,12 +481,6 @@ msgstr ""
 msgid "``--generate-spirv-debug-info``"
 msgstr "``--generate-spirv-debug-info``"
 
-msgid ""
-"|debug| Generate SPIR-V debug information. This allows source-level shader "
-"debugging with RenderDoc."
-msgstr ""
-"|debug| 產生 SPIR-V 除錯資訊。可配合 RenderDoc 進行著色器原始碼層級的除錯 。"
-
 msgid "``--extra-gpu-memory-tracking``"
 msgstr "``--extra-gpu-memory-tracking``"
 
@@ -548,21 +511,6 @@ msgstr ""
 
 msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <address>``"
-
-msgid ""
-"|release| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
-"127.0.0.1:6007``)."
-msgstr ""
-"|release|遠端偵錯（``<protocol>://<host/IP>[:<port>]``，例如 ``tcp://"
-"127.0.0.1:6007``）。"
-
-msgid "``--single-threaded-scene``"
-msgstr "``--render-thread <mode>``"
-
-msgid ""
-"|release| Scene tree runs in single-threaded mode. Sub-thread groups are "
-"disabled and run on the main thread."
-msgstr "|release|場景樹以單執行緒模式運作。子線程組被禁用並在主線程上運作。"
 
 msgid "``--debug-collisions``"
 msgstr "``--debug-collisions``"
@@ -674,6 +622,9 @@ msgstr "``--print-fps``"
 
 msgid "|release| Print the frames per second to the stdout."
 msgstr "|release| 在標準輸出上印出 FPS。"
+
+msgid "``--single-threaded-scene``"
+msgstr "``--render-thread <mode>``"
 
 msgid "``--editor-pseudolocalization``"
 msgstr "``--editor-pseudolocalization``"
@@ -877,23 +828,8 @@ msgstr ""
 msgid "``--dump-extension-api-with-docs``"
 msgstr "``--dump-extension-api-with-docs``"
 
-msgid ""
-"|editor| Generate JSON dump of the Godot API like the previous option, but "
-"including documentation."
-msgstr ""
-"|editor| 和前一個選項一樣，在目前資料夾中生成 Godot API 的 JSON 轉儲，但是包"
-"括文件。"
-
 msgid "``--validate-extension-api <path>``"
 msgstr "``--gdnative-generate-json-api``"
-
-msgid ""
-"|editor| Validate an extension API file dumped (with the option above) from "
-"a previous version of the engine to ensure API compatibility. If "
-"incompatibilities or errors are detected, the return code will be non-zero."
-msgstr ""
-"|editor| 驗證從舊版引擎傾印（使用上述選項）的擴充功能 API 檔案, 以確保 API 相"
-"容性. 如果偵測到不相容或錯誤，回傳碼將為非零."
 
 msgid "``--benchmark``"
 msgstr "``--benchmark``"

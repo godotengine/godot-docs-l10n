@@ -493,13 +493,6 @@ msgstr ""
 "a menos que você tenha ativado os mipmaps nas texturas 2D na aba Import."
 
 msgid ""
-"The formula used to determine the texture mipmap bias is: "
-"``log2f(min(scaling_3d_scale, 1.0)) + custom_texture_mipmap_bias``"
-msgstr ""
-"A fórmula usada para determinar a compensação de mipmap de textura é: "
-"``log2f(min(scaling_3d_scale, 1.0)) + custom_texture_mipmap_bias``"
-
-msgid ""
 "To counteract the blurriness added by some antialiasing methods, Godot also "
 "adds a ``-0.25`` offset when FXAA is enabled, and a ``-0.5`` offset when TAA "
 "is enabled. If both are enabled at the same time, a ``-0.75`` offset is "

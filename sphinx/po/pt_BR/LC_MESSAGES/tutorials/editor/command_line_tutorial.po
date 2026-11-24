@@ -222,9 +222,6 @@ msgstr "``--quit``"
 msgid "|release| Quit after the first iteration."
 msgstr "|release| Sai após a primeira iteração."
 
-msgid "``--quit-after``"
-msgstr "``--quit-after``"
-
 msgid ""
 "|release| Quit after the given number of iterations. Set to 0 to disable."
 msgstr ""
@@ -285,15 +282,8 @@ msgstr ""
 msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <endereço>``"
 
-msgid "|release| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr ""
-"|release| Sistema de arquivos remoto (endereço ``<host/IP>[:<port>]``)."
-
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs-password <senha>``"
-
-msgid "|release| Password for remote filesystem."
-msgstr "|release| Senha para Arquivos remoto."
 
 msgid "``--audio-driver <driver>``"
 msgstr "``--audio-driver <driver>``"
@@ -362,9 +352,6 @@ msgstr ""
 msgid "``--text-driver <driver>``"
 msgstr "``--text-driver <driver>``"
 
-msgid "|release| Text driver (Fonts, BiDi, shaping)."
-msgstr "|release| Driver de texto (fontes, BiDi, modelagem)."
-
 msgid "``--tablet-driver <driver>``"
 msgstr "``--tablet-driver <driver>``"
 
@@ -380,9 +367,6 @@ msgid ""
 msgstr ""
 "|release| Habilita o modo headless (``--display-driver headless --audio-"
 "driver Dummy``). Útil para servidores e com ``--script``."
-
-msgid "``--log-file``"
-msgstr "``--log-file``"
 
 msgid ""
 "|release| Write output/error log to the specified path instead of the "
@@ -488,33 +472,14 @@ msgstr "**Opções de Depuração**"
 msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
-msgid "|release| Debug (local stdout debugger)."
-msgstr "|release| Depuração (depurador local na saída padrão stdout)."
-
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
-
-msgid ""
-"|release| Breakpoint list as source::line comma-separated pairs, no spaces "
-"(use ``%20`` instead)."
-msgstr ""
-"|release| Lista de pontos de interrupção (breakpoints) como pares "
-"fonte::linha separados por vírgula, sem espaços (use ``%20`` em seu lugar)."
 
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
-msgid "|release| If debugger is connected, prevents sending error breakpoints."
-msgstr ""
-"|release| Se o depurador estiver conectado, impede o envio de breakpoints de "
-"erro."
-
 msgid "``--profiling``"
 msgstr "``--profiling``"
-
-msgid "|release| Enable profiling in the script debugger."
-msgstr ""
-"|release| Habilita a criação de perfil (profiling) no depurador de script."
 
 msgid "``--gpu-profile``"
 msgstr "``--gpu-profile`` (perfil da gpu)"
@@ -550,13 +515,6 @@ msgstr ""
 msgid "``--generate-spirv-debug-info``"
 msgstr "``--generate-spirv-debug-info``"
 
-msgid ""
-"|debug| Generate SPIR-V debug information. This allows source-level shader "
-"debugging with RenderDoc."
-msgstr ""
-"|debug| Gera informações de depuração SPIR-V. Isso permite a depuração de "
-"shaders em nível de código-fonte com o RenderDoc."
-
 msgid "``--extra-gpu-memory-tracking``"
 msgstr "``--extra-gpu-memory-tracking``"
 
@@ -589,23 +547,6 @@ msgstr ""
 
 msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <uri>``"
-
-msgid ""
-"|release| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
-"127.0.0.1:6007``)."
-msgstr ""
-"|release| Depuração remota (``<protocol>://<host/IP>[:<port>]``, por exemplo "
-"``tcp://127.0.0.1:6007``)."
-
-msgid "``--single-threaded-scene``"
-msgstr "``--single-threaded-scene`` (cena única)"
-
-msgid ""
-"|release| Scene tree runs in single-threaded mode. Sub-thread groups are "
-"disabled and run on the main thread."
-msgstr ""
-"|release| A árvore de cenas é executada em modo de thread única. Os grupos "
-"de subthreads são desabilitados e executados na thread principal."
 
 msgid "``--debug-collisions``"
 msgstr "``--debug-collisions``"
@@ -736,6 +677,9 @@ msgstr "``--print-fps``"
 
 msgid "|release| Print the frames per second to the stdout."
 msgstr "|release| Imprime os quadros por segundo na saída padrão (stdout)."
+
+msgid "``--single-threaded-scene``"
+msgstr "``--single-threaded-scene`` (cena única)"
 
 msgid "``--editor-pseudolocalization``"
 msgstr "``--editor-pseudolocalization``"
@@ -956,25 +900,8 @@ msgstr ""
 msgid "``--dump-extension-api-with-docs``"
 msgstr "``--dump-extension-api-with-docs``"
 
-msgid ""
-"|editor| Generate JSON dump of the Godot API like the previous option, but "
-"including documentation."
-msgstr ""
-"|editor| Gera um despejo JSON da API do Godot como na opção anterior, mas "
-"incluindo documentação."
-
 msgid "``--validate-extension-api <path>``"
 msgstr "``--validate-extension-api <caminho>``"
-
-msgid ""
-"|editor| Validate an extension API file dumped (with the option above) from "
-"a previous version of the engine to ensure API compatibility. If "
-"incompatibilities or errors are detected, the return code will be non-zero."
-msgstr ""
-"|editor| Valida um arquivo de API de extensão despejado (com a opção acima) "
-"de uma versão anterior da engine para garantir a compatibilidade da API. Se "
-"incompatibilidades ou erros forem detectados, o código de retorno será "
-"diferente de zero."
 
 msgid "``--benchmark``"
 msgstr "``--benchmark``"

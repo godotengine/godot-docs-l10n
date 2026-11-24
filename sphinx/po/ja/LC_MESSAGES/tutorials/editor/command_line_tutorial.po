@@ -148,9 +148,6 @@ msgstr "\\ ``--quit``"
 msgid "|release| Quit after the first iteration."
 msgstr "|release| 最初のイテレーションの後に終了します。"
 
-msgid "``--quit-after``"
-msgstr "\\ ``--quit-after``"
-
 msgid ""
 "|release| Quit after the given number of iterations. Set to 0 to disable."
 msgstr ""
@@ -183,14 +180,8 @@ msgstr "\\ ``--render-thread <mode>``"
 msgid "``--remote-fs <address>``"
 msgstr "\\ ``--remote-fs <address>``"
 
-msgid "|release| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr "|release| リモートファイルシステム (``<host/IP>[:<port>]`` アドレス)。"
-
 msgid "``--remote-fs-password <password>``"
 msgstr "\\ ``--remote-fs-password <password>``"
-
-msgid "|release| Password for remote filesystem."
-msgstr "|release| リモートファイルシステムのパスワード。"
 
 msgid "``--audio-driver <driver>``"
 msgstr "\\ ``--audio-driver <driver>``"
@@ -230,9 +221,6 @@ msgstr "\\ ``--gpu-index <device_index>``"
 
 msgid "``--text-driver <driver>``"
 msgstr "\\ ``--text-driver <driver>``"
-
-msgid "|release| Text driver (Fonts, BiDi, shaping)."
-msgstr "|release| テキストドライバー (フォント、BiDi、シェーピング)。"
 
 msgid "``--tablet-driver <driver>``"
 msgstr "\\ ``--tablet-driver <driver>``"
@@ -328,24 +316,11 @@ msgstr "**デバッグオプション**"
 msgid "``-d``, ``--debug``"
 msgstr "\\ ``-d``, ``--debug``"
 
-msgid "|release| Debug (local stdout debugger)."
-msgstr "|release| デバッグ (ローカル stdout デバッガー)。"
-
 msgid "``-b``, ``--breakpoints``"
 msgstr "\\ ``-b``, ``--breakpoints``"
 
-msgid ""
-"|release| Breakpoint list as source::line comma-separated pairs, no spaces "
-"(use ``%20`` instead)."
-msgstr ""
-"|release| ブレークポイントとしてソースの行番号をカンマで区切って列挙します。"
-"スペースは使えません (代わりに ``%20`` を使用できます)。"
-
 msgid "``--profiling``"
 msgstr "\\ ``--profiling``"
-
-msgid "|release| Enable profiling in the script debugger."
-msgstr "|release| スクリプトデバッガーでプロファイリングを有効にします。"
 
 msgid "``--gpu-profile``"
 msgstr "\\ ``--gpu-profile``"
@@ -379,23 +354,6 @@ msgstr ""
 
 msgid "``--remote-debug <uri>``"
 msgstr "\\ ``--remote-debug <uri>``"
-
-msgid ""
-"|release| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
-"127.0.0.1:6007``)."
-msgstr ""
-"|release| リモートデバッグ (``<protocol>://<host/IP>[:<port>]`` 、例: "
-"``tcp://127.0.0.1:6007``)。"
-
-msgid "``--single-threaded-scene``"
-msgstr "\\ ``--single-threaded-scene``"
-
-msgid ""
-"|release| Scene tree runs in single-threaded mode. Sub-thread groups are "
-"disabled and run on the main thread."
-msgstr ""
-"|release| シーンツリーはシングルスレッドモードで実行されます。サブスレッドグ"
-"ループは無効になり、メインスレッドで実行されます。"
 
 msgid "``--debug-collisions``"
 msgstr "\\ ``--debug-collisions``"
@@ -485,6 +443,9 @@ msgstr "\\ ``--print-fps``"
 
 msgid "|release| Print the frames per second to the stdout."
 msgstr "|release| 1秒あたりのフレーム数を stdout に出力します。"
+
+msgid "``--single-threaded-scene``"
+msgstr "\\ ``--single-threaded-scene``"
 
 msgid "**Standalone tools**"
 msgstr "**スタンドアロンツール**"
@@ -583,15 +544,6 @@ msgstr "\\ ``--dump-extension-api``"
 
 msgid "``--validate-extension-api <path>``"
 msgstr "\\ ``--validate-extension-api <path>``"
-
-msgid ""
-"|editor| Validate an extension API file dumped (with the option above) from "
-"a previous version of the engine to ensure API compatibility. If "
-"incompatibilities or errors are detected, the return code will be non-zero."
-msgstr ""
-"|editor| 以前のバージョンのエンジンからダンプされたGDExtension API ファイルを"
-"検証し (上記のオプションを使用)、API の互換性を確認します。非互換性またはエ"
-"ラーが検出された場合、戻りコードはゼロ以外になります。"
 
 msgid "``--benchmark``"
 msgstr "\\ ``--benchmark``"

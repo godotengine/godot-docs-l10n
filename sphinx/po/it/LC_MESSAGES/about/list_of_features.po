@@ -274,11 +274,26 @@ msgid "**Plugins:**"
 msgstr "**Plugins:**"
 
 msgid ""
+"Editor plugins can be downloaded from the :ref:`Asset Store "
+"<doc_what_is_asset_store>` to extend editor functionality."
+msgstr ""
+"Le estensioni dell'editor si possono scaricare dal :ref:`negozio degli Asset "
+"<doc_what_is_asset_store>` per estendere la funzionalità dell'editor."
+
+msgid ""
 ":ref:`Create your own plugins <doc_making_plugins>` using GDScript to add "
 "new features or speed up your workflow."
 msgstr ""
 ":ref:`Crea i tuoi plugin <doc_making_plugins>` usando GDScript per "
 "aggiungere nuove funzionalità o velocizzare il tuo flusso di lavoro."
+
+msgid ""
+":ref:`Download projects from the Asset Store <doc_using_asset_store_editor>` "
+"in the Project Manager and import them directly."
+msgstr ""
+":ref:`Scarica progetti dal negozio degli Asset "
+"<doc_using_asset_store_editor>` nel Gestore dei progetti e importali "
+"direttamente."
 
 msgid "Rendering"
 msgstr "Renderer"
@@ -337,6 +352,12 @@ msgstr ""
 "Strumenti di alto livello per disegnare linee e poligoni "
 "come :ref:`class_Polygon2D` e :ref:`class_Line2D`, con supporto per le "
 "texture."
+
+msgid ""
+":ref:`class_AnimatedSprite2D` as a helper for creating animated sprites."
+msgstr ""
+":ref:`class_AnimatedSprite2D` come supporto per la creazione di sprite "
+"animati."
 
 msgid "Parallax layers."
 msgstr "Livelli di parallasse."
@@ -624,6 +645,9 @@ msgstr ""
 
 msgid "Detail mapping for the albedo and normal maps."
 msgstr "Mappatura dettagliata per le mappe di albedo e di normali."
+
+msgid "Subsurface scattering and transmittance."
+msgstr "Diffusione e trasmissione sotto-superficiale."
 
 msgid ""
 "Screen-space refraction with support for material roughness (resulting in "
@@ -1468,6 +1492,12 @@ msgstr ""
 "Confezionato in un binario separato per mantenere basse le dimensioni e le "
 "dipendenze dei file."
 
+msgid "Supports .NET 10 and higher."
+msgstr "Supporta .NET 10 e versioni superiori."
+
+msgid "Full support for the C# 14.0 syntax and features."
+msgstr "Pieno supporto per la sintassi e le funzionalità di C# 14.0."
+
 msgid ""
 "Supports Windows, Linux, and macOS. Since Godot 4.2, experimental support "
 "for Android and iOS is also available."
@@ -1935,6 +1965,9 @@ msgstr ""
 "Richiedere attenzione (farà lampeggiare la barra del titolo sulla maggior "
 "parte delle piattaforme)."
 
+msgid "Fullscreen mode (borderless and exclusive)."
+msgstr "Modalità a schermo intero (senza bordi ed esclusiva)."
+
 msgid "Borderless windows (fullscreen or non-fullscreen)."
 msgstr "Finestre senza bordi (a schermo intero o non)."
 
@@ -2031,6 +2064,48 @@ msgstr "Supporto per la modalità picture-in-picture su Android."
 
 msgid "XR support (AR and VR)"
 msgstr "Supporto XR (AR e VR)"
+
+msgid ""
+"Support for desktop headsets using :ref:`OpenXR <doc_setting_up_xr>`. If a "
+"headset works with SteamVR, it should work with Godot."
+msgstr ""
+"Supporto per i visori usando:ref:`OpenXR <doc_setting_up_xr>`. Se dei visori "
+"funzionano con SteamVR dovrebbero funzionare anche con Godot."
+
+msgid ""
+"Godot also supports Quest over Link, AndroidXR Direct Preview, and Pico "
+"Connect."
+msgstr ""
+"Godot supporta anche Quest tramite Link, AndroidXR Direct Preview e Pico "
+"Connect."
+
+msgid ""
+"Support for :ref:`Android-based headsets <doc_deploying_to_android>` using "
+"OpenXR. Including support for the following standalone headsets:"
+msgstr ""
+"Supporto per :ref:`visori basati su Android <doc_deploying_to_android>` che "
+"utilizzano OpenXR. I seguenti visori sono inclusi:"
+
+msgid "Meta Quest 1/2/3 and Pro"
+msgstr "Meta Quest 1/2/3 e Pro"
+
+msgid "Pico 4/4 Ultra"
+msgstr "Pico 4/4 Ultra"
+
+msgid "Magic Leap 2"
+msgstr "Magic Leap 2"
+
+msgid "Lynx R1"
+msgstr "Lynx R1"
+
+msgid "HTC Vive Focus Vision"
+msgstr "HTC Vive Focus Vision"
+
+msgid "Android XR headsets"
+msgstr "Visori Android XR"
+
+msgid "Limited support for visionOS Apple headsets."
+msgstr "Supporto limitato per i visori Apple visionOS."
 
 msgid ""
 "Currently only exporting an application for use on a flat plane within the "
@@ -2392,6 +2467,13 @@ msgstr ""
 
 msgid "Licensed under the permissive MIT license."
 msgstr "Concesso sotto la licenza permissiva MIT."
+
+msgid ""
+"Open development process with `contributions welcome <https://"
+"contributing.godotengine.org/en/latest/index.html>`__."
+msgstr ""
+"Processo di sviluppo aperto con `contribuzioni benvenute <https://"
+"contributing.godotengine.org/en/latest/index.html>`__."
 
 msgid ""
 "The `Godot proposals repository <https://github.com/godotengine/godot-"

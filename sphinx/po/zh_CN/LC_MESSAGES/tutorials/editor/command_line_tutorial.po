@@ -196,9 +196,6 @@ msgstr "``--quit``"
 msgid "|release| Quit after the first iteration."
 msgstr "|release| 第一次迭代后退出。"
 
-msgid "``--quit-after``"
-msgstr "``--quit-after``"
-
 msgid ""
 "|release| Quit after the given number of iterations. Set to 0 to disable."
 msgstr "|release| 指定迭代次数后退出。设置为 0 则禁用。"
@@ -253,14 +250,8 @@ msgstr ""
 msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <address>``"
 
-msgid "|release| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr "|release| 远程文件系统（\\ ``<主机名/IP>[:<端口号>]`` 地址）。"
-
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs-password <password>``"
-
-msgid "|release| Password for remote filesystem."
-msgstr "|release| 远程文件系统的密码。"
 
 msgid "``--audio-driver <driver>``"
 msgstr "``--audio-driver <driver>``"
@@ -322,9 +313,6 @@ msgstr ""
 msgid "``--text-driver <driver>``"
 msgstr "``--text-driver <driver>``"
 
-msgid "|release| Text driver (Fonts, BiDi, shaping)."
-msgstr "|release| 文本驱动程序（字体、BiDi、塑形）。"
-
 msgid "``--tablet-driver <driver>``"
 msgstr "``--tablet-driver <driver>``"
 
@@ -340,9 +328,6 @@ msgid ""
 msgstr ""
 "|release| 启用无头模式（\\ ``--display-driver headless --audio-driver "
 "Dummy``\\ ）。适用于服务器和 ``--script``\\ 。"
-
-msgid "``--log-file``"
-msgstr "``--log-file``"
 
 msgid ""
 "|release| Write output/error log to the specified path instead of the "
@@ -446,30 +431,14 @@ msgstr "**调试选项**"
 msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
-msgid "|release| Debug (local stdout debugger)."
-msgstr "|release| 调试（本地标准输出调试器）。"
-
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
-
-msgid ""
-"|release| Breakpoint list as source::line comma-separated pairs, no spaces "
-"(use ``%20`` instead)."
-msgstr ""
-"|release| 断点列表，形式为英文逗号分隔的“源文件::行号”，不带空格（空格用 "
-"``%20`` 代替）。"
 
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
-msgid "|release| If debugger is connected, prevents sending error breakpoints."
-msgstr "|release| 调试器连接时禁用错误断点发送。"
-
 msgid "``--profiling``"
 msgstr "``--profiling``"
-
-msgid "|release| Enable profiling in the script debugger."
-msgstr "|release| 在脚本调试器中启用分析功能。"
 
 msgid "``--gpu-profile``"
 msgstr "``--gpu-profile``"
@@ -501,12 +470,6 @@ msgstr ""
 msgid "``--generate-spirv-debug-info``"
 msgstr "``--generate-spirv-debug-info``"
 
-msgid ""
-"|debug| Generate SPIR-V debug information. This allows source-level shader "
-"debugging with RenderDoc."
-msgstr ""
-"|debug| 生成 SPIR-V 调试信息（支持通过 RenderDoc 进行着色器源码级调试）。"
-
 msgid "``--extra-gpu-memory-tracking``"
 msgstr "``--extra-gpu-memory-tracking``"
 
@@ -537,21 +500,6 @@ msgstr ""
 
 msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <uri>``"
-
-msgid ""
-"|release| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
-"127.0.0.1:6007``)."
-msgstr ""
-"|release| 远程调试（\\ ``<协议>://<主机/IP>[:<端口>]``\\ ，例如 ``tcp://"
-"127.0.0.1:6007``\\ ）。"
-
-msgid "``--single-threaded-scene``"
-msgstr "``--single-threaded-scene``"
-
-msgid ""
-"|release| Scene tree runs in single-threaded mode. Sub-thread groups are "
-"disabled and run on the main thread."
-msgstr "|release| 场景树以单线程模式运行。子线程组被禁用，在主线程上运行。"
 
 msgid "``--debug-collisions``"
 msgstr "``--debug-collisions``"
@@ -664,6 +612,9 @@ msgstr "``--print-fps``"
 
 msgid "|release| Print the frames per second to the stdout."
 msgstr "|release| 将每秒帧数打印到标准输出。"
+
+msgid "``--single-threaded-scene``"
+msgstr "``--single-threaded-scene``"
 
 msgid "``--editor-pseudolocalization``"
 msgstr "``--editor-pseudolocalization``"
@@ -867,23 +818,8 @@ msgstr ""
 msgid "``--dump-extension-api-with-docs``"
 msgstr "``--dump-extension-api-with-docs``"
 
-msgid ""
-"|editor| Generate JSON dump of the Godot API like the previous option, but "
-"including documentation."
-msgstr ""
-"|editor| 和前一个选项一样，在当前文件夹中生成 Godot API 的 JSON 转储，但是包"
-"括文档。"
-
 msgid "``--validate-extension-api <path>``"
 msgstr "``--validate-extension-api <path>``"
-
-msgid ""
-"|editor| Validate an extension API file dumped (with the option above) from "
-"a previous version of the engine to ensure API compatibility. If "
-"incompatibilities or errors are detected, the return code will be non-zero."
-msgstr ""
-"|editor| 验证从上一版本引擎转储（使用上述选项）的扩展 API 文件，以确保 API 的"
-"兼容性。如果检测到不兼容或错误，返回代码将为非零。"
 
 msgid "``--benchmark``"
 msgstr "``--benchmark``"

@@ -173,9 +173,6 @@ msgstr "``--quit``"
 msgid "|release| Quit after the first iteration."
 msgstr "|release| Nach der ersten Iteration beenden."
 
-msgid "``--quit-after``"
-msgstr "``--quit-after``"
-
 msgid ""
 "|release| Quit after the given number of iterations. Set to 0 to disable."
 msgstr ""
@@ -211,14 +208,8 @@ msgstr "``--render-thread <mode>``"
 msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <address>``"
 
-msgid "|release| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr "|release| Remote-Dateisystem (``<host/IP>[:<port>]``-Adresse)."
-
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs-password <password>``"
-
-msgid "|release| Password for remote filesystem."
-msgstr "|release| Passwort für Remote-Dateisystem."
 
 msgid "``--audio-driver <driver>``"
 msgstr "``--audio-driver <driver>``"
@@ -262,9 +253,6 @@ msgstr "``--gpu-index <device_index>``"
 msgid "``--text-driver <driver>``"
 msgstr "``--text-driver <driver>``"
 
-msgid "|release| Text driver (Fonts, BiDi, shaping)."
-msgstr "|release| Texttreiber (Schriftarten, BiDi, Shaping)."
-
 msgid "``--tablet-driver <driver>``"
 msgstr "``--tablet-driver <driver>``"
 
@@ -280,9 +268,6 @@ msgid ""
 msgstr ""
 "|release| Aktivieren Sie den Headless-Modus (``--display-driver headless --"
 "audio-driver Dummy``). Nützlich für Server und mit ``--script``."
-
-msgid "``--log-file``"
-msgstr "``--log-file``"
 
 msgid "``--write-movie <file>``"
 msgstr "``--write-movie <file>``"
@@ -367,27 +352,14 @@ msgstr "**Debug-Optionen**"
 msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
-msgid "|release| Debug (local stdout debugger)."
-msgstr "|release| Debug (lokaler stdout-Debugger)."
-
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
-
-msgid ""
-"|release| Breakpoint list as source::line comma-separated pairs, no spaces "
-"(use ``%20`` instead)."
-msgstr ""
-"|release| Haltepunktliste als source::line Komma-getrennte Paare, keine "
-"Leerzeichen (stattdessen ``%20`` verwenden)."
 
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
 msgid "``--profiling``"
 msgstr "``--profiling``"
-
-msgid "|release| Enable profiling in the script debugger."
-msgstr "|release| Profiling im Skript-Debugger einschalten."
 
 msgid "``--gpu-profile``"
 msgstr "``--gpu-profile``"
@@ -430,23 +402,6 @@ msgstr "``--accurate-breadcrumbs``"
 
 msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <uri>``"
-
-msgid ""
-"|release| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
-"127.0.0.1:6007``)."
-msgstr ""
-"|release| Remote-Debug (``<protocol>://<host/IP>[:<port>]``, z. B. ``tcp://"
-"127.0.0.1:6007``)."
-
-msgid "``--single-threaded-scene``"
-msgstr "``--single-threaded-scene``"
-
-msgid ""
-"|release| Scene tree runs in single-threaded mode. Sub-thread groups are "
-"disabled and run on the main thread."
-msgstr ""
-"|release| Szenenbaum läuft im Single-Thread-Modus. Sub-Thread-Gruppen sind "
-"deaktiviert und laufen auf dem Haupt-Thread."
 
 msgid "``--debug-collisions``"
 msgstr "``--debug-collisions``"
@@ -547,6 +502,9 @@ msgstr "``--print-fps``"
 
 msgid "|release| Print the frames per second to the stdout."
 msgstr "|release| Frames pro Sekunde auf stdout ausgeben."
+
+msgid "``--single-threaded-scene``"
+msgstr "``--single-threaded-scene``"
 
 msgid "``--editor-pseudolocalization``"
 msgstr "``--editor-pseudolocalization``"
@@ -670,16 +628,6 @@ msgstr "``--dump-extension-api-with-docs``"
 
 msgid "``--validate-extension-api <path>``"
 msgstr "``--validate-extension-api <path>``"
-
-msgid ""
-"|editor| Validate an extension API file dumped (with the option above) from "
-"a previous version of the engine to ensure API compatibility. If "
-"incompatibilities or errors are detected, the return code will be non-zero."
-msgstr ""
-"|editor| Erweiterungs-API-Datei validieren, die (mit der obigen Option) aus "
-"einer früheren Version der Engine kopiert wurde, um die API-Kompatibilität "
-"sicherzustellen. Wenn Inkompatibilitäten oder Fehler entdeckt werden, ist "
-"der Rückgabewert ungleich Null."
 
 msgid "``--benchmark``"
 msgstr "``--benchmark``"

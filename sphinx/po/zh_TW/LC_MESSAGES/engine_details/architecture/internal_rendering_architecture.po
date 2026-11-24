@@ -941,10 +941,6 @@ msgid "Light, decal and reflection probe rendering"
 msgstr "燈光、貼花與反射探查算繪"
 
 msgid ""
-"Decal rendering is currently not available in the Compatibility renderer."
-msgstr "目前 Compatibility 算繪器尚不支援貼花（Decal）算繪。"
-
-msgid ""
 "The Forward+ renderer uses clustered lighting. This allows using as many "
 "lights as you want; performance largely depends on screen coverage. Shadow-"
 "less lights can be almost free if they don't occupy much space on screen."
@@ -998,11 +994,6 @@ msgstr ""
 "在這三種算繪方法中，無陰影的燈光運算成本遠低於有陰影的燈光。為了提升效能，只"
 "有當燈光本身或其半徑內物件變動時，才會更新燈光。Godot 目前尚未將靜態陰影與動"
 "態陰影算繪分離，未來版本計畫加入此功能。"
-
-msgid ""
-"Clustering is also used for reflection probes and decal rendering in the "
-"Forward+ renderer."
-msgstr "Forward+ 算繪器也利用集群技術進行反射探查與貼花算繪。"
 
 msgid ""
 "Area lights make use of the `Linearly Transformed Cosines <https://"

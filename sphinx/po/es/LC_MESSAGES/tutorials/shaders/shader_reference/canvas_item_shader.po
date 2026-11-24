@@ -144,6 +144,15 @@ msgstr "Siempre ``false``."
 msgid "in vec2 **TEXTURE_PIXEL_SIZE**"
 msgstr "in vec2 **TEXTURE_PIXEL_SIZE**"
 
+msgid ""
+"Normalized pixel size of the default 2D texture. For a Sprite2D with a "
+"texture of size 64×32 pixels, ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / 64.0, "
+"1.0 / 32.0)``."
+msgstr ""
+"Tamaño de píxel normalizado de la textura 2D predeterminado. Para un nodo "
+"Sprite2D con una textura de tamaño 64 × 32 píxeles, ``TEXTURE_PIXEL_SIZE`` = "
+"``vec2(1.0 / 64.0, 1.0 / 32.0)``."
+
 msgid "inout vec2 **VERTEX**"
 msgstr "inout vec2 **VERTEX**"
 
@@ -230,6 +239,14 @@ msgstr "in vec3 **NORMAL**"
 
 msgid "in vec4 **COLOR**"
 msgstr "in vec4 **COLOR**"
+
+msgid ""
+"Normalized pixel size of ``TEXTURE``. For a Sprite2D with a ``TEXTURE`` of "
+"size 64×32 pixels, ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / 64.0, 1.0 / 32.0)``."
+msgstr ""
+"Tamaño de píxel normalizado de ``TEXTURE``. Para un nodo Sprite2D con una "
+"``TEXTURE`` de tamaño 64 × 32 píxeles, ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / "
+"64.0, 1.0 / 32.0)``."
 
 msgid "UV for Point Sprite."
 msgstr "UV para Point Sprite."

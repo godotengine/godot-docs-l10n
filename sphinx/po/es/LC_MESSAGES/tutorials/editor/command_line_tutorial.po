@@ -168,9 +168,6 @@ msgstr "``--quit``"
 msgid "|release| Quit after the first iteration."
 msgstr "|release| Salir después de la primera iteración."
 
-msgid "``--quit-after``"
-msgstr "``--quit-after``"
-
 msgid ""
 "|release| Quit after the given number of iterations. Set to 0 to disable."
 msgstr ""
@@ -206,15 +203,8 @@ msgstr "``--render-thread <modo>``"
 msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <dirección>``"
 
-msgid "|release| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr ""
-"|release| Sistema de archivos remoto (``<host/IP>[:<port>]`` dirección)."
-
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs-password <password>``"
-
-msgid "|release| Password for remote filesystem."
-msgstr "|release| Contraseña para el sistema de archivos remoto."
 
 msgid "``--audio-driver <driver>``"
 msgstr "``--audio-driver <driver>``"
@@ -262,9 +252,6 @@ msgstr "``--gpu-index <device_index>``"
 msgid "``--text-driver <driver>``"
 msgstr "``--text-driver <driver>``"
 
-msgid "|release| Text driver (Fonts, BiDi, shaping)."
-msgstr "|release| Driver de texto (Fuentes, BiDi, shaping)."
-
 msgid "``--tablet-driver <driver>``"
 msgstr "``--tablet-driver <driver>``"
 
@@ -280,9 +267,6 @@ msgid ""
 msgstr ""
 "|release| Habilitar el modo descabezado (``--display-driver headless --audio-"
 "driver Dummy``). Útil para servidores y con ``--script``."
-
-msgid "``--log-file``"
-msgstr "``--log-file``"
 
 msgid "``--write-movie <file>``"
 msgstr "``--write-movie <file>``"
@@ -351,7 +335,7 @@ msgid "``--single-window``"
 msgstr "``--single-window``"
 
 msgid "|release| Use a single window (no separate subwindows)."
-msgstr "|release| Utiliza una ventana única (no sub-ventanas separadas)."
+msgstr "|release| Utiliza una ventana única (no subventanas separadas)."
 
 msgid "``--xr-mode <mode>``"
 msgstr "``--xr-mode <mode>``"
@@ -368,28 +352,14 @@ msgstr "**Opciones de depuración**"
 msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
-msgid "|release| Debug (local stdout debugger)."
-msgstr "|release| Depurar (depurador stdout local)."
-
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
-
-msgid ""
-"|release| Breakpoint list as source::line comma-separated pairs, no spaces "
-"(use ``%20`` instead)."
-msgstr ""
-"|release| Lista de puntos de interrupción como fuente::pares separados por "
-"comas, sin espacios (usar ``%20`` en su lugar)."
 
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
 msgid "``--profiling``"
 msgstr "``--profiling``"
-
-msgid "|release| Enable profiling in the script debugger."
-msgstr ""
-"|release| Habilitar la creación de perfiles en el depurador de scripts."
 
 msgid "``--gpu-profile``"
 msgstr "``--gpu-profile``"
@@ -441,23 +411,6 @@ msgstr ""
 
 msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <uri>``"
-
-msgid ""
-"|release| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
-"127.0.0.1:6007``)."
-msgstr ""
-"|release| Depuración remota (``<protocolo>://<host/IP>[:<puerto>]``, p. ej. "
-"``tcp://127.0.01:6007``)."
-
-msgid "``--single-threaded-scene``"
-msgstr "``--single-threaded-scene``"
-
-msgid ""
-"|release| Scene tree runs in single-threaded mode. Sub-thread groups are "
-"disabled and run on the main thread."
-msgstr ""
-"|release| El árbol de escena se ejecuta en modo de un solo hilo. Los grupos "
-"de sub-hilos son desactivados y corren en el hilo principal."
 
 msgid "``--debug-collisions``"
 msgstr "``--debug-collisions``"
@@ -567,6 +520,9 @@ msgstr "``--print-fps``"
 
 msgid "|release| Print the frames per second to the stdout."
 msgstr "|release| Imprime los fotogramas por segundo en la stdout."
+
+msgid "``--single-threaded-scene``"
+msgstr "``--single-threaded-scene``"
 
 msgid "``--editor-pseudolocalization``"
 msgstr "``--editor-pseudolocalization``"
@@ -701,16 +657,6 @@ msgstr "``--dump-extension-api-with-docs``"
 
 msgid "``--validate-extension-api <path>``"
 msgstr "``--validate-extension-api <path>``"
-
-msgid ""
-"|editor| Validate an extension API file dumped (with the option above) from "
-"a previous version of the engine to ensure API compatibility. If "
-"incompatibilities or errors are detected, the return code will be non-zero."
-msgstr ""
-"|editor| Valida el archivo de una API de extensión (con la opción anterior) "
-"volcado desde una versión anterior del motor para garantizar la "
-"compatibilidad de la API. Si se detectan incompatibilidades o errores, el "
-"código retornado será distinto de cero."
 
 msgid "``--benchmark``"
 msgstr "``--benchmark``"

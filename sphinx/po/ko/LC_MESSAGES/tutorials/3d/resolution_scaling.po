@@ -469,13 +469,6 @@ msgstr ""
 "습니다."
 
 msgid ""
-"The formula used to determine the texture mipmap bias is: "
-"``log2f(min(scaling_3d_scale, 1.0)) + custom_texture_mipmap_bias``"
-msgstr ""
-"텍스처 밉맵 편향을 결정하는 데 사용되는 공식은 다음과 같습니다. "
-"``log2f(min(scaling_3d_scale, 1.0)) + custom_texture_mipmap_bias``"
-
-msgid ""
 "To counteract the blurriness added by some antialiasing methods, Godot also "
 "adds a ``-0.25`` offset when FXAA is enabled, and a ``-0.5`` offset when TAA "
 "is enabled. If both are enabled at the same time, a ``-0.75`` offset is "

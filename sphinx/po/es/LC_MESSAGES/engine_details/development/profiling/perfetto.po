@@ -15,6 +15,16 @@ msgid "Perfetto"
 msgstr "Perfetto"
 
 msgid ""
+"In the **Project > Export** dialog, **Advanced Options** and **Use Gradle "
+"Build** must be enabled."
+msgstr ""
+"En el diálogo **Proyecto > Exportar**, las opciones **Opciones avanzadas** y "
+"**Usar compilación con Gradle** deben estar habilitadas."
+
+msgid "**Use Gradle Build** must be disabled"
+msgstr "**Usar compilación con Gradle** debe estar deshabilitado"
+
+msgid ""
 "Next, build the Android debug or release templates for your architecture "
 "using ``scons`` (per :ref:`Compiling for Android "
 "<doc_compiling_for_android>`), but adding the ``profiler=perfetto`` argument."
