@@ -27,162 +27,258 @@ msgstr ""
 msgid "These controller features are currently only supported on Windows, macOS, iOS, and Linux."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:17
+#: ../../docs/tutorials/inputs/controller_features.rst:16
 msgid "Unless you specifically advertise your game as requiring specific controllers, remember that there is no guarantee that players will have a controller with any given features."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:21
+#: ../../docs/tutorials/inputs/controller_features.rst:20
 msgid "As a result, we suggest using these features to enhance the gameplay experience for players whose controllers support them, without detracting from those who don't have controllers."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:28
-msgid "LED color"
-msgstr ""
-
-#: ../../docs/tutorials/inputs/controller_features.rst:30
-msgid "Games can use the LED lights on certain controllers to subtly complement the on-screen gameplay by providing some matching visuals in the player's hands. Here are some notable examples:"
+#: ../../docs/tutorials/inputs/controller_features.rst:26
+msgid "You can test your controller's advanced features in the `Joypads demo project <https://github.com/godotengine/godot-demo-projects/tree/master/misc/joypads>`__."
 msgstr ""
 
 #: ../../docs/tutorials/inputs/controller_features.rst:33
-msgid "In *Hades*, the color of the light matches the god you're receiving a boon from."
-msgstr ""
-
-#: ../../docs/tutorials/inputs/controller_features.rst:34
-msgid "In *Resident Evil 2*, the color of the light indicates your health (green for full, yellow for medium, red for low)."
+msgid "LED color"
 msgstr ""
 
 #: ../../docs/tutorials/inputs/controller_features.rst:35
-msgid "In *Star Wars Jedi: Fallen Order*, the color of the light matches your lightsaber's color."
+msgid "Games can use the LED lights on certain controllers to subtly complement the on-screen gameplay by providing some matching visuals in the player's hands. Here are some notable examples:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:37
-msgid "Use the method :ref:`Input.set_joy_light()<class_Input_method_set_joy_light>` to set the color of a given controller's LEDs."
+#: ../../docs/tutorials/inputs/controller_features.rst:38
+msgid "In *Hades*, the color of the light matches the god you're receiving a boon from."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:39
+msgid "In *Resident Evil 2*, the color of the light indicates your health (green for full, yellow for medium, red for low)."
 msgstr ""
 
 #: ../../docs/tutorials/inputs/controller_features.rst:40
+msgid "In *Star Wars Jedi: Fallen Order*, the color of the light matches your lightsaber's color."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:42
+msgid "Use the method :ref:`Input.set_joy_light()<class_Input_method_set_joy_light>` to set the color of a given controller's LEDs."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:45
 msgid "To determine if a given controller supports setting LED lights, use the :ref:`Input.has_joy_light()<class_Input_method_has_joy_light>` method. The PlayStation DualShock and DualSense controllers are known to support LED lights."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:43
+#: ../../docs/tutorials/inputs/controller_features.rst:48
 msgid "The following ``_process()`` method sets the LED color according to the currently pressed button, and turns it off if no button is being pressed:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:63
+#: ../../docs/tutorials/inputs/controller_features.rst:68
 msgid "The following example smoothly fades the LED through hues in a loop:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:74
+#: ../../docs/tutorials/inputs/controller_features.rst:79
 msgid "The following example makes the LED blink red three times when the south button (Cross/X on PlayStation controllers) is pressed:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:99
+#: ../../docs/tutorials/inputs/controller_features.rst:104
 msgid "Motion sensors (gyroscope and accelerometer)"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:101
+#: ../../docs/tutorials/inputs/controller_features.rst:106
 msgid "With motion controls, games can track the controller's physical rotation and movement. This can be used to let the player turn the in-game camera by moving their controller, or shaking their controller to perform a special action."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:104
+#: ../../docs/tutorials/inputs/controller_features.rst:109
 msgid "There are several controller brands that have implemented gyroscope and accelerometer sensors into their modern controllers, the biggest two being PlayStation and Nintendo. Note that the Xbox controllers don't have motion sensors inside of them."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:108
+#: ../../docs/tutorials/inputs/controller_features.rst:113
 msgid "To check if a connected controller has motion sensors, use :ref:`Input.has_joy_motion_sensors()<class_Input_method_has_joy_motion_sensors>`."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:110
+#: ../../docs/tutorials/inputs/controller_features.rst:115
 msgid "Motion sensors are disabled by default to avoid draining the controller battery when games don't use those features. To enable them, call :ref:`Input.set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:113
+#: ../../docs/tutorials/inputs/controller_features.rst:118
 msgid "Note that the axes of the values that controller's motion sensors report are always relative to the controller's natural orientation. Here's an image of the axes mapping for more clarity:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:118
+#: ../../docs/tutorials/inputs/controller_features.rst:123
 msgid "The controller's gyroscope values show rotation around their respective axes:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:120
+#: ../../docs/tutorials/inputs/controller_features.rst:125
 msgid "the X value of the gyroscope data shows the rotation around the X axis (pitch)."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:121
+#: ../../docs/tutorials/inputs/controller_features.rst:126
 msgid "the Y value of the gyroscope data shows the rotation around the Y axis (yaw)."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:122
+#: ../../docs/tutorials/inputs/controller_features.rst:127
 msgid "the Z value of the gyroscope data shows the rotation around the Z axis (roll)."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:124
+#: ../../docs/tutorials/inputs/controller_features.rst:129
 msgid "The controller's accelerometer will provide values in the following ways, respectively:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:126
+#: ../../docs/tutorials/inputs/controller_features.rst:131
 msgid "Movement left and right are reported as **+X** and **-X**."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:127
+#: ../../docs/tutorials/inputs/controller_features.rst:132
 msgid "Movement down and up are reported as **+Y** and **-Y**."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:128
+#: ../../docs/tutorials/inputs/controller_features.rst:133
 msgid "Movement away from and towards the user are reported as **+Z** and **-Z**."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:131
+#: ../../docs/tutorials/inputs/controller_features.rst:136
 msgid "Gyroscope"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:133
+#: ../../docs/tutorials/inputs/controller_features.rst:138
 msgid "A **gyroscope** is a type of sensor that detects the controller's rotation. Here are some notable examples of gyroscope use in games:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:136
+#: ../../docs/tutorials/inputs/controller_features.rst:141
 msgid "In *Helldivers 2*, *Horizon Forbidden West*, *Star Wars: Dark Forces Remaster*, and *Fortnite*, tilting the controller causes the camera to rotate accordingly (\"gyro aiming\"). `This video by *Daven On The Moon* <https://www.youtube.com/watch?v=Vlfg9yku2hY>`_ demonstrates and discusses gyro aiming in more detail."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:139
+#: ../../docs/tutorials/inputs/controller_features.rst:144
 msgid "In *Death Stranding*, BB can be soothed by rotating the controller softly."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:141
-msgid "The following example rotates an object using a controller's gyroscope sensor. You can also access this example by taking a look at the :ref:`Input.start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>` documentation."
+#: ../../docs/tutorials/inputs/controller_features.rst:146
+msgid "Note that before using the gyroscope's data, we must first *calibrate* it. This is like how a weighing scale can need calibration to tell it what \"zero\" is. Like a weighing scale, only a correctly calibrated gyroscope will give an accurate reading. During calibration, the user sets the controller down on a flat surface. The controller then determines what values its gyroscope reports when it is actually not moving at all (its \"bias\"), and uses this information to make its rotation data more accurate."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:186
-msgid "Note that before using the gyroscope's data, we must first calibrate it by calling :ref:`Input.start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>` and :ref:`Input.stop_joy_motion_sensors_calibration()<class_Input_method_stop_joy_motion_sensors_calibration>`. That's because modern gyroscopes often need calibration. This is like how a weighing scale can need calibration to tell it what \"zero\" is. Like a weighing scale, only a correctly calibrated gyroscope will give an accurate reading. During calibration, the user sets the controller down on a flat surface. The controller then determines what values its gyroscope reports when it is actually not moving at all (its \"bias\"), and uses this information to make its rotation data more accurate."
+#: ../../docs/tutorials/inputs/controller_features.rst:153
+msgid "Godot supports two approaches to gyroscope calibration:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:194
-msgid "See `the article on GyroWiki <http://gyrowiki.jibbsmart.com/blog:good-gyro-controls-part-1:the-gyro-is-a-mouse>`__ for information on how to use gyroscope input as a mouse."
+#: ../../docs/tutorials/inputs/controller_features.rst:155
+msgid "**Automatic sensor calibration**"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:197
-msgid "After the controller's gyroscope has been enabled and correctly calibrated, you can read its reported values by using :ref:`Input.get_joy_gyroscope()<class_Input_method_get_joy_gyroscope>`."
+#: ../../docs/tutorials/inputs/controller_features.rst:157
+msgid "In Godot 4.8 and later, automatic sensor calibration is available and enabled by default. This removes the need for a manual calibration step, where the user would have to lay the controller on a flat surface for manual calibration."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:201
-msgid "Accelerometer"
+#: ../../docs/tutorials/inputs/controller_features.rst:161
+msgid "Automatic calibration is convenient, but it can be less precise than manual calibration, especially with slow or subtle movements. Therefore, disabling automatic calibration is still desirable in some cases. To get the best of both worlds, you can do this:"
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:166
+msgid "Enable automatic calibration when menus are open."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:167
+msgid "Disable automatic calibration at all other times, including during regular gameplay, so that it never messes with the player's aim while they're aiming."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:170
+msgid "Automatic calibration can be toggled using :ref:`Input.set_joy_motion_sensors_auto_calibration_enabled() <class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`, and you can check whether it's enabled using :ref:`Input.is_joy_motion_sensors_auto_calibration_enabled() <class_Input_method_is_joy_motion_sensors_auto_calibration_enabled>`."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:175
+msgid "The following example rotates an object using a controller's gyroscope sensor, relying on the default automatic calibration."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:203
+msgid "**Manual sensor calibration**"
 msgstr ""
 
 #: ../../docs/tutorials/inputs/controller_features.rst:205
+msgid "The following example rotates an object using a controller's gyroscope sensor, with support for manual calibration. You can also access this example by taking a look at the :ref:`Input.start_joy_motion_sensors_calibration() <class_Input_method_start_joy_motion_sensors_calibration>` documentation."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:251
+msgid "Before using the gyroscope's data, we first calibrate it by calling :ref:`Input.start_joy_motion_sensors_calibration() <class_Input_method_start_joy_motion_sensors_calibration>` and :ref:`Input.stop_joy_motion_sensors_calibration() <class_Input_method_stop_joy_motion_sensors_calibration>`."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:255
+msgid "See `the article on GyroWiki <http://gyrowiki.jibbsmart.com/blog:good-gyro-controls-part-1:the-gyro-is-a-mouse>`__ for information on how to use gyroscope input as a mouse."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:258
+msgid "After the controller's gyroscope has been enabled and correctly calibrated, you can read its reported values by using :ref:`Input.get_joy_gyroscope()<class_Input_method_get_joy_gyroscope>`."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:262
+msgid "Accelerometer"
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:266
 msgid "Do not use accelerometer data to find the controller's position in 3D space; the accelerometers in general are not precise enough for this."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:208
+#: ../../docs/tutorials/inputs/controller_features.rst:269
 msgid "An **accelerometer** is a type of sensor that detects a controller's acceleration in m/s². For example, it can detect if the player quickly raises their controller, moves it to the side, or shakes it."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:211
+#: ../../docs/tutorials/inputs/controller_features.rst:272
 msgid "The acceleration that an accelerometer detects includes gravity by default. To get *only* the acceleration imparted by the user, subtract gravity from the detected acceleration:"
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:218
+#: ../../docs/tutorials/inputs/controller_features.rst:279
 msgid "Due to how accelerometers work physically, after movement in one direction stops they almost immediately report movement in the opposite direction. After detecting movement in one direction, you may want to ignore further readings for a small period of time to avoid detecting this opposite movement."
 msgstr ""
 
-#: ../../docs/tutorials/inputs/controller_features.rst:223
+#: ../../docs/tutorials/inputs/controller_features.rst:284
 msgid "The following example prints the controller movement when it's being quickly moved by using its accelerometer. If the sensitivity doesn't feel right for you, you can tweak the ``THRESHOLD`` constant or you can replace it by using a different value in the code below."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:341
+msgid "Touchpad"
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:343
+msgid "Games can use the touchpad on certain controllers to provide an additional way to interact with the game. This is mainly used for navigating menus, controlling in-game cursors, or interacting with maps."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:347
+msgid "Here are some notable examples of touchpad use in games:"
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:349
+msgid "In *Deep Rock Galactic*, the touchpad can be swiped in different directions to change weapons/equipment. You can use it to rotate the 3D map as well."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:351
+msgid "In *Final Fantasy XIV*, the touchpad can be used as a mouse pad."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:353
+msgid "Touchpads can support multitouch input, with the maximum number of simultaneous touch points varying depending on the controller. Some controllers may also feature multiple touchpads altogether. For example, the DualShock 4, DualSense, and DualSense Edge all support reporting 2 simultaneous touch points, which allows for two-finger pan/pinch gestures to be implemented. The Steam Controller (2026) features two touchpads, but only one finger is reported per touchpad (additional fingers will average out the touch position)."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:361
+msgid "Pressing the touchpad sends a standard button press event, which is recognized as :ref:`JOY_BUTTON_TOUCHPAD <class_@GlobalScope_constant_JOY_BUTTON_TOUCHPAD>`. In games, pressing the touchpad is generally used to open/close a map menu."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:365
+msgid "Use the method :ref:`Input.get_joy_num_touchpads() <class_Input_method_get_joy_num_touchpads>` to detect whether touchpad input is supported by the controller. If supported, the reported number will be greater than ``0``."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:369
+msgid "To get the position of touchpad presses, use :ref:`Input.get_joy_touchpad_finger_position() <class_Input_method_get_joy_touchpad_finger_position>` with the finger IDs returned by :ref:`Input.get_joy_touchpad_fingers() <class_Input_method_get_joy_touchpad_fingers>`. The coordinates are given in normalized space, with ``(0, 0)`` representing the top-left corner and ``(1, 1)`` representing the bottom-right corner of the touchpad. If an invalid touchpad or finger ID is used, the method returns ``(-1, -1)``. Keep in mind the touchpad generally does not have a square aspect ratio, so make sure to account for this when interpreting touchpad coordinates."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:379
+msgid "Some touchpads can also return the pressure applied with each finger using :ref:`Input.get_joy_touchpad_finger_pressure() <class_Input_method_get_joy_touchpad_finger_pressure>`. The Steam Controller (2026) supports reporting touchpad pressure, but the DualShock 4, DualSense, and DualSense Edge do not support reporting touchpad pressure (it will always be reported as ``1.0``)."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:385
+msgid "This example code resizes a sprite according to a two-finger pinching gesture performed on the touchpad:"
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:417
+msgid "On some operating systems, using the touchpad will also automatically move the system mouse cursor, and pressing the touchpad will send a left mouse button click."
+msgstr ""
+
+#: ../../docs/tutorials/inputs/controller_features.rst:421
+msgid "This behavior cannot be controlled by Godot, and may lead to the mouse cursor leaving the game window when playing in windowed mode. This can be countered by setting the mouse mode to :ref:`Input.MOUSE_MODE_CAPTURED <class_Input_constant_MOUSE_MODE_CAPTURED>` or :ref:`Input.MOUSE_MODE_CONFINED_HIDDEN <class_Input_constant_MOUSE_MODE_CONFINED_HIDDEN>`, so that touchpad presses can't accidentally cause the game window to lose focus."
 msgstr ""

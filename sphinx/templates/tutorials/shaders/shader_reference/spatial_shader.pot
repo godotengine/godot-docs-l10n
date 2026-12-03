@@ -1119,7 +1119,7 @@ msgid "Albedo (default white). Base color."
 msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:466
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:638
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:646
 msgid "out float **ALPHA**"
 msgstr ""
 
@@ -1332,7 +1332,7 @@ msgid "The texture coordinates used to sample streamed textures, for :ref:`textu
 msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:542
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:644
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:652
 msgid "Shaders going through the transparent pipeline when ``ALPHA`` is written to may exhibit transparency sorting issues. Read the :ref:`transparency sorting section in the 3D rendering limitations page <doc_3d_rendering_limitations_transparency_sorting>` for more information and ways to avoid issues."
 msgstr ""
 
@@ -1405,61 +1405,85 @@ msgid "``true`` if this pass is a :ref:`class_DirectionalLight3D`."
 msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:624
-msgid "in float **ATTENUATION**"
+msgid "in bool **LIGHT_IS_AREA**"
 msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:624
+msgid "``true`` if this pass is an :ref:`class_AreaLight3D`."
+msgstr ""
+
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:626
+msgid "in vec3 **LIGHT_AREA_DIFFUSE_MULTIPLIER**"
+msgstr ""
+
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:626
+msgid "Diffuse multiplier for :ref:`class_AreaLight3D`. Use it to scale the light's diffuse contribution."
+msgstr ""
+
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:629
+msgid "in vec3 **LIGHT_AREA_SPECULAR_MULTIPLIER**"
+msgstr ""
+
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:629
+msgid "Specular multiplier for :ref:`class_AreaLight3D`. Use it to scale the light's specular contribution."
+msgstr ""
+
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:632
+msgid "in float **ATTENUATION**"
+msgstr ""
+
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:632
 msgid "Attenuation based on distance or shadow."
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:626
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:634
 msgid "in vec3 **ALBEDO**"
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:626
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:634
 msgid "Base albedo."
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:628
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:636
 msgid "in vec3 **BACKLIGHT**"
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:630
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:638
 msgid "in float **METALLIC**"
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:630
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:638
 msgid "Metallic."
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:632
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:640
 msgid "in float **ROUGHNESS**"
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:632
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:640
 msgid "Roughness."
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:634
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:642
 msgid "out vec3 **DIFFUSE_LIGHT**"
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:634
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:642
 msgid "Diffuse light result."
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:636
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:644
 msgid "out vec3 **SPECULAR_LIGHT**"
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:636
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:644
 msgid "Specular light result."
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:638
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:646
 msgid "Alpha (range ``[0.0, 1.0]``). If written to on any branch, the material will go through the transparent pipeline."
 msgstr ""
 
-#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:649
+#: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:657
 msgid "Transparent materials also cannot cast shadows or appear in ``hint_screen_texture`` and ``hint_depth_texture`` uniforms. This in turn prevents those materials from appearing in screen-space reflections or refraction. :ref:`SDFGI <doc_using_sdfgi>` sharp reflections are not visible on transparent materials (only rough reflections are visible on transparent materials)."
 msgstr ""
