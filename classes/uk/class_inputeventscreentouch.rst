@@ -116,9 +116,9 @@ InputEventScreenTouch
 - |void| **set_long_press**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_long_press**\ (\ )
 
-If ``true``, the touch's state is a long press.
+Якщо ``true``, діалогове вікно покаже приховані файли.
 
-\ **Note:** This is only supported on Android and iOS.
+\ **Примітка:** Ця властивість ігнорується рідними діалоговими вікнами файлів на Android і Linux.
 
 .. rst-class:: classref-item-separator
 

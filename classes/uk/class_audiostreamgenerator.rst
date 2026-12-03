@@ -88,7 +88,7 @@ AudioStreamGenerator
 
 - :doc:`Звукові потоки <../tutorials/audio/audio_streams>`
 
-- `Демонстрація аудіогенератора <https://godotengine.org/asset-library/asset/2759>`__
+- `Демонстрація аудіогенератора <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

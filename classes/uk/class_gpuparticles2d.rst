@@ -27,9 +27,9 @@ GPUParticles2D
 
 - :doc:`Системи частинок (2D) <../tutorials/2d/particle_systems_2d>`
 
-- `2D Демотація частинок <https://godotengine.org/asset-library/asset/2724>`__
+- `2D Демотація частинок <https://store.godotengine.org/asset/godot-foundation/particles-2d-demo/>`__
 
-- `2D Dodge The Creeps Demo (використовує GPUPaarticle2D для стежки за гравця) <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps Demo (використовує GPUPaarticle2D для стежки за гравця) <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -733,13 +733,13 @@ Multiplier для радіусу зіткнення частинок. ``1.0`` в
 
 |void| **emit_particle**\ (\ xform\: :ref:`Transform2D<class_Transform2D>`, velocity\: :ref:`Vector2<class_Vector2>`, color\: :ref:`Color<class_Color>`, custom\: :ref:`Color<class_Color>`, flags\: :ref:`int<class_int>`\ ) :ref:`🔗<class_GPUParticles2D_method_emit_particle>`
 
-Emits a single particle. Whether ``xform``, ``velocity``, ``color`` and ``custom`` are applied depends on the value of ``flags``. See :ref:`EmitFlags<enum_GPUParticles2D_EmitFlags>`.
+Випускає одну частинку. Застосування параметрів ``xform``, ``velocity``, ``color`` та ``custom`` залежить від значення ``flags``. Див. :ref:`EmitFlags<enum_GPUParticles2D_EmitFlags>`.
 
-The default ParticleProcessMaterial needs to have :ref:`ParticleProcessMaterial.particle_flag_preserve_color<class_ParticleProcessMaterial_property_particle_flag_preserve_color>` set to ``true`` to correctly use the color given from this function.
+Щоб правильно використовувати колір, заданий цією функцією, у ParticleProcessMaterial за замовчуванням потрібно встановити для :ref:`ParticleProcessMaterial.particle_flag_preserve_color<class_ParticleProcessMaterial_property_particle_flag_preserve_color>` значення ``true``.
 
-Additionally, it will use the contents of ``custom`` as ``(rotation, lifetime, animation, lifetime randomness)``.
+Крім того, він використовуватиме вміст ``custom`` як ``(обертання, час існування, анімацію, випадковість часу існування)``.
 
-\ **Note:** :ref:`emit_particle()<class_GPUParticles2D_method_emit_particle>` is only supported on the Forward+ and Mobile rendering methods, not Compatibility.
+\ **Примітка:** :ref:`emit_particle()<class_GPUParticles2D_method_emit_particle>` підтримується лише у методах рендерингу Forward+ та Mobile, але не у методі Compatibility.
 
 .. rst-class:: classref-item-separator
 

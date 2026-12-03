@@ -25,7 +25,7 @@ NavigationMesh
 
 - :doc:`Использование NavigationMeshes <../tutorials/navigation/navigation_using_navigationmeshes>`
 
-- `Демонстрация 3D-навигации <https://godotengine.org/asset-library/asset/2743>`__
+- `Демонстрация 3D-навигации <https://store.godotengine.org/asset/godot-foundation/navigation-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

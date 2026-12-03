@@ -47,7 +47,7 @@ Tutoriales
 
 - :doc:`Dibujo personalizado en 2D <../tutorials/2d/custom_drawing_in_2d>`
 
-- :doc:`Galería de nodos de Control <../tutorials/ui/control_node_gallery>`
+- :doc:`Galería de nodos Control <../tutorials/ui/control_node_gallery>`
 
 - :doc:`Múltiples resoluciones <../tutorials/rendering/multiple_resolutions>`
 
@@ -3907,9 +3907,9 @@ Devuelve ``true`` si el diseño es de derecha a izquierda. Véase también :ref:
 
 |void| **play_theme_sound**\ (\ stream\: :ref:`AudioStream<class_AudioStream>`\ ) :ref:`🔗<class_Control_method_play_theme_sound>`
 
-Plays the sound from the ``stream`` resource non-positionally in the bus specified by the :ref:`ProjectSettings.audio/buses/gui_theme_bus<class_ProjectSettings_property_audio/buses/gui_theme_bus>` project setting. Typically, the ``stream`` resource is obtained using :ref:`get_theme_sound()<class_Control_method_get_theme_sound>`.
+Reproduce el sonido del recurso ``stream`` sin posicionamiento espacial en el bus especificado en el ajuste del proyecto :ref:`ProjectSettings.audio/buses/gui_theme_bus<class_ProjectSettings_property_audio/buses/gui_theme_bus>`. Normalmente, el recurso ``stream`` se obtiene mediante :ref:`get_theme_sound()<class_Control_method_get_theme_sound>`.
 
-\ **Note:** This method should only be used to play UI-related sounds. It should not be used to play general game sounds, as it offers very limited control. Use the :ref:`AudioStreamPlayer<class_AudioStreamPlayer>`, :ref:`AudioStreamPlayer2D<class_AudioStreamPlayer2D>`, and :ref:`AudioStreamPlayer3D<class_AudioStreamPlayer3D>` nodes for general game audio instead.
+\ **Nota:** Este método solo debe utilizarse para reproducir sonidos relacionados con la interfaz de usuario. No debe utilizarse para reproducir sonidos generales del juego, ya que ofrece un control muy limitado. En su lugar, utiliza los nodos :ref:`AudioStreamPlayer<class_AudioStreamPlayer>`, :ref:`AudioStreamPlayer2D<class_AudioStreamPlayer2D>` y :ref:`AudioStreamPlayer3D<class_AudioStreamPlayer3D>` para el audio general del juego.
 
 .. rst-class:: classref-item-separator
 

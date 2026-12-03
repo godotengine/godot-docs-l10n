@@ -23,7 +23,7 @@ Peut jouer, boucler, faire pause dans l'audio. Voir :ref:`AudioStream<class_Audi
 Tutoriels
 ------------------
 
-- `Démo du générateur audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Démo du générateur audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

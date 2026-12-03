@@ -236,9 +236,9 @@ Dictionary
 
 - `GDScript 基础：字典 <../tutorials/scripting/gdscript/gdscript_basics.html#dictionary>`__
 
-- `3D 体素演示 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `操作系统测试演示 <https://godotengine.org/asset-library/asset/2789>`__
+- `操作系统测试演示 <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

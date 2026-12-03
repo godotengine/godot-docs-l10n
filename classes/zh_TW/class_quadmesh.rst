@@ -21,9 +21,9 @@ QuadMesh
 教學
 ----
 
-- `3D 檢視埠 GUI 範例 <https://godotengine.org/asset-library/asset/2807>`__
+- `3D 檢視埠 GUI 範例 <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `3D 視埠中的 2D 演示 <https://godotengine.org/asset-library/asset/2803>`__
+- `3D 視埠中的 2D 演示 <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -21,9 +21,9 @@ Descrizione
 Tutorial
 ----------------
 
-- `Demo di gioco di ruolo (RPG) 2D <https://godotengine.org/asset-library/asset/2729>`__
+- `Demo di gioco di ruolo (RPG) 2D <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `Demo di macchina a stati finiti gerarchica <https://godotengine.org/asset-library/asset/2714>`__
+- `Demo di macchina a stati finiti gerarchica <https://store.godotengine.org/asset/godot-foundation/hierarchical-finite-state-machine-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

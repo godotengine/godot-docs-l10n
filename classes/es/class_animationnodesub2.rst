@@ -27,7 +27,7 @@ En general, el valor de mezcla debe estar en el rango de ``[0.0, 1.0]``, pero se
 Tutoriales
 --------------------
 
-- :doc:`Árbol de Animación <../tutorials/animation/animation_tree>`
+- :doc:`AnimationTree <../tutorials/animation/animation_tree>`
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

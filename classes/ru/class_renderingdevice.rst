@@ -3016,7 +3016,7 @@ enum **TextureSliceType**: :ref:`🔗<enum_RenderingDevice_TextureSliceType>`
 
 :ref:`TextureSliceType<enum_RenderingDevice_TextureSliceType>` **TEXTURE_SLICE_2D_ARRAY** = ``3``
 
-2-dimensional texture array slice.
+Срез двумерного массива текстур.
 
 .. rst-class:: classref-item-separator
 
@@ -3289,7 +3289,7 @@ flags **BufferCreationBits**: :ref:`🔗<enum_RenderingDevice_BufferCreationBits
 
 **Экспериментальное:** Эта постоянная может быть изменена или удалена в будущих версиях.
 
-Allows usage of this buffer as input data for an acceleration structure build operation. You must first check that the GPU supports it:
+Позволяет использовать этот буфер в качестве входных данных для операции построения структуры ускорения. Сначала необходимо убедиться, что графический процессор поддерживает это:
 
 
 .. tabs::
@@ -4851,7 +4851,7 @@ enum **Features**: :ref:`🔗<enum_RenderingDevice_Features>`
 
 :ref:`Features<enum_RenderingDevice_Features>` **SUPPORTS_RASTERIZATION_RATE_MAP** = ``14``
 
-Support for rasterization rate maps. The current implementation targets Metal on Apple platforms. This allows for foveated rendering, which is used by the visionOS XR module.
+Поддержка карт интенсивности растеризации (rasterization rate maps). Текущая реализация ориентирована на API Metal на платформах Apple. Это позволяет использовать фовеальный рендеринг (foveated rendering), который применяется в модуле XR для visionOS.
 
 .. rst-class:: classref-item-separator
 
@@ -6363,7 +6363,7 @@ flags **DrawFlags**: :ref:`🔗<enum_RenderingDevice_DrawFlags>`
 
 :ref:`int<class_int>` **get_captured_timestamp_gpu_time**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_RenderingDevice_method_get_captured_timestamp_gpu_time>`
 
-Returns the timestamp in GPU time for the rendering step specified by ``index`` (in nanoseconds since the engine started). See also :ref:`get_captured_timestamp_cpu_time()<class_RenderingDevice_method_get_captured_timestamp_cpu_time>` and :ref:`capture_timestamp()<class_RenderingDevice_method_capture_timestamp>`.
+Возвращает временную метку (в формате времени GPU) для этапа отрисовки, заданного параметром ``index`` (в наносекундах с момента запуска движка). См. также :ref:`get_captured_timestamp_cpu_time()<class_RenderingDevice_method_get_captured_timestamp_cpu_time>` и :ref:`capture_timestamp()<class_RenderingDevice_method_capture_timestamp>`.
 
 .. rst-class:: classref-item-separator
 
@@ -7363,11 +7363,11 @@ Returns the timestamp in GPU time for the rendering step specified by ``index`` 
 
 :ref:`RID<class_RID>` **texture_create_shared_from_slice**\ (\ view\: :ref:`RDTextureView<class_RDTextureView>`, with_texture\: :ref:`RID<class_RID>`, layer\: :ref:`int<class_int>`, mipmap\: :ref:`int<class_int>`, mipmaps\: :ref:`int<class_int>` = 1, slice_type\: :ref:`TextureSliceType<enum_RenderingDevice_TextureSliceType>` = 0, layers\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_RenderingDevice_method_texture_create_shared_from_slice>`
 
-Creates a shared texture using the specified ``view`` and the texture information from ``with_texture``'s ``layer`` and ``mipmap``. The number of included mipmaps from the original texture can be controlled using the ``mipmaps`` parameter. The ``layers`` parameter controls the number of included layers from the original texture for 2D texture arrays, and must be ``0`` for all other texture types. If ``layers`` is ``0`` for a 2D texture array, ``layer`` must also be ``0``, and all available layers will be included. Only relevant for textures with multiple layers, such as 3D textures, texture arrays and cubemaps. For single-layer textures, use :ref:`texture_create_shared()<class_RenderingDevice_method_texture_create_shared>`.
+Создает общую текстуру, используя указанный ``view``, а также информацию о текстуре из ``layer`` и ``mipmap`` объекта ``with_texture``. Количество включаемых мип-уровней (mipmap) из исходной текстуры можно задать с помощью параметра ``mipmaps``. Параметр ``layers`` определяет количество слоев, включаемых из исходной текстуры (для массивов 2D-текстур); для всех остальных типов текстур он должен быть равен ``0``. Если для массива 2D-текстур параметр ``layers`` равен ``0``, то параметр ``layer`` также должен быть равен ``0`` — в этом случае будут включены все доступные слои. Это применимо только к текстурам, состоящим из нескольких слоев, таким как 3D-текстуры, массивы текстур и кубические текстуры (cubemaps). Для однослойных текстур используйте метод :ref:`texture_create_shared()<class_RenderingDevice_method_texture_create_shared>`.
 
-For 2D textures (which only have one layer), ``layer`` must be ``0``.
+Для 2D-текстур (которые имеют только один слой) параметр ``layer`` должен быть равен ``0``.
 
-This will be freed automatically when the ``with_texture`` is freed.
+Данный объект будет автоматически освобожден при удалении ``with_texture``.
 
 .. rst-class:: classref-item-separator
 
@@ -7450,7 +7450,7 @@ This will be freed automatically when the ``with_texture`` is freed.
 
 :ref:`TextureSamples<enum_RenderingDevice_TextureSamples>` **texture_get_nearest_supported_samples**\ (\ format\: :ref:`RDTextureFormat<class_RDTextureFormat>`\ ) :ref:`🔗<class_RenderingDevice_method_texture_get_nearest_supported_samples>`
 
-Returns the sample count that :ref:`texture_create()<class_RenderingDevice_method_texture_create>` will use for ``format``. This is :ref:`RDTextureFormat.samples<class_RDTextureFormat_property_samples>` if the driver supports that sample count for the format and usage, otherwise the nearest lower supported sample count. Use this to know the actual sample count in advance, for example when choosing a matching sample count for shaders or pipelines.
+Возвращает количество выборок (сэмплов), которое будет использовано методом :ref:`texture_create()<class_RenderingDevice_method_texture_create>` для формата ``format``. Это значение соответствует :ref:`RDTextureFormat.samples<class_RDTextureFormat_property_samples>`, если драйвер поддерживает такое количество выборок для данного формата и варианта использования; в противном случае возвращается ближайшее меньшее поддерживаемое значение. Используйте этот метод, чтобы заранее узнать фактическое количество выборок — например, при подборе соответствующего значения для шейдеров или конвейеров (пайплайнов).
 
 .. rst-class:: classref-item-separator
 

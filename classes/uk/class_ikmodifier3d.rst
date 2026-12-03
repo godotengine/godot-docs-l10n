@@ -75,11 +75,11 @@ IKModifier3D
 - |void| **set_mutable_bone_axes**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **are_bone_axes_mutable**\ (\ )
 
-If ``true``, the solver retrieves the bone axis from the bone pose every frame.
+Якщо ``true``, вирішувач отримує вісь кістки з її положення в кожному кадрі.
 
-If ``false``, the solver retrieves the bone axis from the bone rest and caches it, which increases performance slightly, but position changes in the bone pose made before processing this **IKModifier3D** are ignored.
+Якщо ``false``, вирішувач отримує вісь кістки з її стану спокою та зберігає її в кеші, що дещо підвищує продуктивність, але зміни положення кістки, зроблені до обробки цього **IKModifier3D**, ігноруються.
 
-\ **Note:** The rendered gizmo's forward vector (a line between parent and child joints) will only respect the bone pose when this modifier is active.
+\ **Примітка:** Вектор напрямку візуалізованого гізмо (лінія між батьківським та дочірнім суглобами) враховуватиме положення кістки лише тоді, коли цей модифікатор активний.
 
 .. rst-class:: classref-section-separator
 

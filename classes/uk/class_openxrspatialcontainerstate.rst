@@ -7,14 +7,14 @@ OpenXRSpatialContainerState
 
 **Успадковує:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-An object representing the state of an OpenXR spatial container.
+Об’єкт, що представляє стан просторового контейнера OpenXR.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-The **OpenXRSpatialContainerState** object holds information about the current state of a spatial container, including its visibility, interactability, and bounds mode.
+Об’єкт **OpenXRSpatialContainerState** містить відомості про поточний стан просторового контейнера, зокрема його видимість, можливість взаємодії та режим меж.
 
 .. rst-class:: classref-reftable-group
 
@@ -53,7 +53,7 @@ enum **BoundsMode**: :ref:`🔗<enum_OpenXRSpatialContainerState_BoundsMode>`
 
 :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>` **BOUNDS_MODE_BOUNDED** = ``0``
 
-The spatial container is in bounded mode.
+Просторовий контейнер перебуває в обмеженому режимі.
 
 .. _class_OpenXRSpatialContainerState_constant_BOUNDS_MODE_IMMERSIVE:
 
@@ -61,7 +61,7 @@ The spatial container is in bounded mode.
 
 :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>` **BOUNDS_MODE_IMMERSIVE** = ``1``
 
-The spatial container is in immersive mode.
+Просторовий контейнер перебуває в режимі занурення.
 
 .. rst-class:: classref-section-separator
 
@@ -78,7 +78,7 @@ The spatial container is in immersive mode.
 
 :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>` **get_bounds_mode**\ (\ ) |const| :ref:`🔗<class_OpenXRSpatialContainerState_method_get_bounds_mode>`
 
-Returns the current bounds mode of the spatial container.
+Повертає поточний стан з'єднання.
 
 .. rst-class:: classref-item-separator
 
@@ -90,7 +90,7 @@ Returns the current bounds mode of the spatial container.
 
 :ref:`bool<class_bool>` **is_interactable**\ (\ ) |const| :ref:`🔗<class_OpenXRSpatialContainerState_method_is_interactable>`
 
-Returns the current interactability of the spatial container.
+Повертає поточний стан з'єднання.
 
 .. rst-class:: classref-item-separator
 
@@ -102,7 +102,7 @@ Returns the current interactability of the spatial container.
 
 :ref:`bool<class_bool>` **is_visible**\ (\ ) |const| :ref:`🔗<class_OpenXRSpatialContainerState_method_is_visible>`
 
-Returns the current visibility state of the spatial container.
+Повертає поточний стан з'єднання.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

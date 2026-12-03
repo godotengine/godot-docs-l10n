@@ -29,11 +29,11 @@ Tutoriales
 
 - :doc:`Configuración del proyecto <../tutorials/editor/project_settings>`
 
-- `Demo de Pruebas de Física en 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo de Pruebas de Física en 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Demo de Plataformas en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo de Plataformas en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo de Prueba de Sistema Operativo <https://godotengine.org/asset-library/asset/2789>`__
+- `Demo de prueba de sistema operativo <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -2173,7 +2173,7 @@ If ``true``, :ref:`AnimationMixer<class_AnimationMixer>` prints the warning of n
 
 :ref:`Color<class_Color>` **application/boot_splash/bg_color** = ``Color(0.14, 0.14, 0.14, 1)`` :ref:`🔗<class_ProjectSettings_property_application/boot_splash/bg_color>`
 
-Color de fondo para la imagen de arranque.
+Color de fondo de la pantalla de presentación.
 
 .. rst-class:: classref-item-separator
 
@@ -2185,13 +2185,13 @@ Color de fondo para la imagen de arranque.
 
 :ref:`String<class_String>` **application/boot_splash/image** = ``""`` :ref:`🔗<class_ProjectSettings_property_application/boot_splash/image>`
 
-Path to an image used as the boot splash. If left empty, the default Godot Engine splash will be displayed instead.
+Ruta a una imagen que se utilizará como pantalla de presentación. Si se deja vacía, se mostrará en su lugar la pantalla de presentación predeterminada de Godot Engine.
 
-\ **Note:** Only effective if :ref:`application/boot_splash/show_image<class_ProjectSettings_property_application/boot_splash/show_image>` is ``true``.
+\ **Nota:** Solo tiene efecto si :ref:`application/boot_splash/show_image<class_ProjectSettings_property_application/boot_splash/show_image>` es ``true``.
 
-\ **Note:** The only supported format is PNG. Using another image format will result in an error.
+\ **Nota:** El único formato compatible es PNG. Si se utiliza otro formato de imagen, se producirá un error.
 
-\ **Note:** The image will also show when opening the project in the editor. If you want to display the default splash image in the editor, add an empty override for ``editor_hint`` feature.
+\ **Nota:** La imagen también se mostrará al abrir el proyecto en el editor. Si quieres mostrar la imagen de presentación predeterminada en el editor, añade una sobreescritura vacía para la característica ``editor_hint``.
 
 .. rst-class:: classref-item-separator
 
@@ -2203,7 +2203,7 @@ Path to an image used as the boot splash. If left empty, the default Godot Engin
 
 :ref:`int<class_int>` **application/boot_splash/minimum_display_time** = ``0`` :ref:`🔗<class_ProjectSettings_property_application/boot_splash/minimum_display_time>`
 
-Minimum boot splash display time (in milliseconds). It is not recommended to set too high values for this setting.
+Tiempo mínimo de visualización de la pantalla de presentación (en milisegundos). No se recomienda establecer valores demasiado altos para este ajuste.
 
 .. rst-class:: classref-item-separator
 
@@ -2215,7 +2215,7 @@ Minimum boot splash display time (in milliseconds). It is not recommended to set
 
 :ref:`bool<class_bool>` **application/boot_splash/show_image** = ``true`` :ref:`🔗<class_ProjectSettings_property_application/boot_splash/show_image>`
 
-If ``true``, displays the image specified in :ref:`application/boot_splash/image<class_ProjectSettings_property_application/boot_splash/image>` when the engine starts. If ``false``, only displays the plain color specified in :ref:`application/boot_splash/bg_color<class_ProjectSettings_property_application/boot_splash/bg_color>`.
+Si es ``true``, muestra la imagen especificada en :ref:`application/boot_splash/image<class_ProjectSettings_property_application/boot_splash/image>` al iniciar el motor. Si es ``false``, solo muestra el color uniforme especificado en :ref:`application/boot_splash/bg_color<class_ProjectSettings_property_application/boot_splash/bg_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2227,7 +2227,7 @@ If ``true``, displays the image specified in :ref:`application/boot_splash/image
 
 :ref:`int<class_int>` **application/boot_splash/stretch_mode** = ``1`` :ref:`🔗<class_ProjectSettings_property_application/boot_splash/stretch_mode>`
 
-Specifies how the splash image will be stretched. For the original size without stretching, set to disabled. See :ref:`SplashStretchMode<enum_RenderingServer_SplashStretchMode>` constants for more information.
+Especifica cómo se ajustará la imagen de presentación. Para mantener su tamaño original sin estirarla, establece el valor en Disabled. Consulta las constantes de :ref:`SplashStretchMode<enum_RenderingServer_SplashStretchMode>` para obtener más información.
 
 .. rst-class:: classref-item-separator
 
@@ -5805,7 +5805,7 @@ This setting is provided for compatibility with existing projects that relied on
 
 :ref:`bool<class_bool>` **gui/fonts/dynamic_fonts/use_oversampling** = ``true`` :ref:`🔗<class_ProjectSettings_property_gui/fonts/dynamic_fonts/use_oversampling>`
 
-If set to ``true`` and :ref:`display/window/stretch/mode<class_ProjectSettings_property_display/window/stretch/mode>` is set to ``"canvas_items"``, font and :ref:`DPITexture<class_DPITexture>` oversampling is enabled in the main window. Use :ref:`Viewport.oversampling<class_Viewport_property_oversampling>` to control oversampling in other viewports and windows.
+Si se establece en ``true`` y :ref:`display/window/stretch/mode<class_ProjectSettings_property_display/window/stretch/mode>` está establecido en ``"canvas_items"``, se habilita el sobremuestreo de fuentes e imágenes :ref:`DPITexture<class_DPITexture>` en la ventana principal. Utiliza :ref:`Viewport.oversampling<class_Viewport_property_oversampling>` para controlar el sobremuestreo en otros viewports y ventanas.
 
 .. rst-class:: classref-item-separator
 
@@ -7391,9 +7391,9 @@ Si es ``true``, deshabilita la zona muerta de desplazamiento en Android, permiti
 
 **Obsoleto:** Use :ref:`InputEventScreenTouch.long_press<class_InputEventScreenTouch_property_long_press>` instead.
 
-If ``true``, long press events on an Android touchscreen are transformed into right click events.
+Si es ``true``, los eventos de pulsación larga en una pantalla táctil de Android se transforman en eventos de clic derecho.
 
-\ **Note:** Some control nodes might ignore this event, use :ref:`InputEventScreenTouch.long_press<class_InputEventScreenTouch_property_long_press>` instead.
+\ **Nota:** Algunos nodos de control pueden ignorar este evento; utiliza :ref:`InputEventScreenTouch.long_press<class_InputEventScreenTouch_property_long_press>` en su lugar.
 
 .. rst-class:: classref-item-separator
 
@@ -11349,11 +11349,11 @@ La cantidad de memoria a preasignar para el asignador de pila utilizado dentro d
 
 :ref:`float<class_float>` **physics/jolt_physics_3d/limits/world_boundary_shape_size** = ``2000.0`` :ref:`🔗<class_ProjectSettings_property_physics/jolt_physics_3d/limits/world_boundary_shape_size>`
 
-El tamaño de los límites de :ref:`WorldBoundaryShape3D<class_WorldBoundaryShape3D>`, para las tres dimensiones. El plano está efectivamente centrado dentro de una caja de este tamaño, y cualquier cosa fuera de la caja no colisionará con él. Esto es necesario ya que :ref:`WorldBoundaryShape3D<class_WorldBoundaryShape3D>` no es ilimitado cuando se usa Jolt, para evitar problemas de precisión.
+El tamaño de los límites de :ref:`WorldBoundaryShape3D<class_WorldBoundaryShape3D>` en las tres dimensiones. El plano está efectivamente centrado dentro de una caja de este tamaño, y cualquier elemento situado fuera de la caja no colisionará con él. Esto es necesario ya que :ref:`WorldBoundaryShape3D<class_WorldBoundaryShape3D>` no es ilimitado cuando se usa Jolt, para evitar problemas de precisión.
 
-\ **Nota:** Establecer este valor demasiado alto puede hacer que la detección de colisiones sea menos precisa.
+\ **Nota:** Establecer este valor demasiado alto puede reducir la precisión de la detección de colisiones.
 
-\ **Nota:** Las colisiones contra los bordes efectivos de un :ref:`WorldBoundaryShape3D<class_WorldBoundaryShape3D>` serán inconsistentes.
+\ **Nota:** Las colisiones con los bordes efectivos de un :ref:`WorldBoundaryShape3D<class_WorldBoundaryShape3D>` serán inconsistentes.
 
 .. rst-class:: classref-item-separator
 
@@ -11755,11 +11755,11 @@ Si es ``true``, los vértices de los nodos :ref:`CanvasItem<class_CanvasItem>` s
 
 :ref:`int<class_int>` **rendering/anti_aliasing/quality/msaa_2d** = ``0`` :ref:`🔗<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_2d>`
 
-Sets the number of multisample antialiasing (MSAA) samples to use for 2D/Canvas rendering (as a power of two). MSAA is used to reduce aliasing around the edges of polygons. A higher MSAA value results in smoother edges but can be significantly slower on some hardware, especially integrated graphics due to their limited memory bandwidth. This has no effect on shader-induced aliasing or texture aliasing.
+Establece el número de muestras de antialiasing multimuestra (MSAA) que se utilizarán para el renderizado 2D/Canvas (como una potencia de dos). MSAA se utiliza para reducir el aliasing en los bordes de los polígonos. Un valor de MSAA más alto produce bordes más suaves, pero puede reducir significativamente el rendimiento en algunos equipos, especialmente en aquellos con gráficos integrados debido a su limitado ancho de banda de memoria. Esto no tiene ningún efecto sobre el aliasing provocado por los sombreadores ni sobre el aliasing de las texturas.
 
-\ **Note:** MSAA is only supported in the Forward+ and Mobile rendering methods, not Compatibility.
+\ **Nota:** MSAA solo es compatible con los métodos de renderizado Forward+ y Mobile, no con Compatibility.
 
-\ **Note:** This property is only read when the project starts. To set the number of 2D MSAA samples at runtime, set :ref:`Viewport.msaa_2d<class_Viewport_property_msaa_2d>` or use :ref:`RenderingServer.viewport_set_msaa_2d()<class_RenderingServer_method_viewport_set_msaa_2d>`.
+\ **Nota:** Esta propiedad solo se lee al iniciar el proyecto. Para establecer el número de muestras de MSAA 2D durante la ejecución, establece :ref:`Viewport.msaa_2d<class_Viewport_property_msaa_2d>` o utiliza :ref:`RenderingServer.viewport_set_msaa_2d()<class_RenderingServer_method_viewport_set_msaa_2d>`.
 
 .. rst-class:: classref-item-separator
 
@@ -11771,9 +11771,9 @@ Sets the number of multisample antialiasing (MSAA) samples to use for 2D/Canvas 
 
 :ref:`int<class_int>` **rendering/anti_aliasing/quality/msaa_3d** = ``0`` :ref:`🔗<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>`
 
-Sets the number of multisample antialiasing (MSAA) samples to use for 3D rendering (as a power of two). MSAA is used to reduce aliasing around the edges of polygons. A higher MSAA value results in smoother edges but can be significantly slower on some hardware, especially integrated graphics due to their limited memory bandwidth. See also :ref:`rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>` for supersampling, which provides higher quality but is much more expensive. This has no effect on shader-induced aliasing or texture aliasing.
+Establece el número de muestras de antialising multimuestra (MSAA) que se utilizarán para el renderizado 3D (como una potencia de dos). La MSAA se utiliza para reducir el aliasing en los bordes de los polígonos. Un valor de MSAA más alto produce bordes más suaves, pero puede reducir significativamente el rendimiento en algunos equipos, especialmente en aquellos con gráficos integrados debido a su limitado ancho de banda de memoria. Consulta también :ref:`rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>` para obtener información sobre el supermuestreo, que ofrece una mayor calidad, pero tiene un coste de rendimiento mucho más elevado. Esta propiedad no tiene ningún efecto sobre el aliasing provocado por los sombreadores ni sobre el aliasing de las texturas.
 
-\ **Note:** This property is only read when the project starts. To set the number of 3D MSAA samples at runtime, set :ref:`Viewport.msaa_3d<class_Viewport_property_msaa_3d>` or use :ref:`RenderingServer.viewport_set_msaa_3d()<class_RenderingServer_method_viewport_set_msaa_3d>`.
+\ **Nota:** Esta propiedad solo se lee al iniciar el proyecto. Para establecer el número de muestras MSAA 3D durante la ejecución, establece :ref:`Viewport.msaa_3d<class_Viewport_property_msaa_3d>` o utiliza :ref:`RenderingServer.viewport_set_msaa_3d()<class_RenderingServer_method_viewport_set_msaa_3d>`.
 
 .. rst-class:: classref-item-separator
 
@@ -12793,7 +12793,7 @@ Controls the maximum distance contact shadows can be cast from their caster. Hig
 
 :ref:`float<class_float>` **rendering/lights_and_shadows/contact_shadow/surface_thickness** = ``0.01`` :ref:`🔗<class_ProjectSettings_property_rendering/lights_and_shadows/contact_shadow/surface_thickness>`
 
-The assumed depth thickness of surfaces, as a fraction of the depth range. A larger value widens the depth interval in which an occluder is considered to block light, which can fill in gaps in thin geometry but may also cause shadows to bleed through surfaces if set too high.
+El grosor de profundidad asumido de las superficies, expresado como una fracción del rango de profundidad. Un valor mayor amplía el intervalo de profundidad en el que se considera que un oclusor bloquea la luz, lo que puede rellenar huecos en geometrías delgadas, pero también puede hacer que las sombras se filtren a través de las superficies si el valor es demasiado alto.
 
 .. rst-class:: classref-item-separator
 
@@ -13763,9 +13763,9 @@ Determines how sharp the upscaled image will be when using the FSR upscaling mod
 
 :ref:`int<class_int>` **rendering/scaling_3d/mode** = ``0`` :ref:`🔗<class_ProjectSettings_property_rendering/scaling_3d/mode>`
 
-Sets the scaling 3D mode. Bilinear scaling renders at different resolution to either undersample or supersample the viewport. FidelityFX Super Resolution 1.0, abbreviated to FSR, is an upscaling technology that produces high quality images at fast framerates by using a spatially-aware upscaling algorithm. FSR is slightly more expensive than bilinear, but it produces significantly higher image quality. On particularly low-end GPUs, the added cost of FSR may not be worth it (compared to using bilinear scaling with a slightly higher resolution scale to match performance).
+Establece el modo de escalado 3D. El escalado bilineal renderiza a una resolución diferente para reducir o aumentar el muestreo del viewport. FidelityFX Super Resolution 1.0, abreviado como FSR, es una tecnología de reescalado que genera imágenes de alta calidad con una alta tasa de fotogramas mediante el uso de un algoritmo de reescalado que tiene en cuenta la información espacial. FSR tiene un coste de rendimiento ligeramente superior al del escalado bilineal, pero ofrece una calidad de imagen significativamente mejor. En GPU especialmente poco potentes, el coste adicional de FSR puede no compensar (en comparación con utilizar el escalado bilineal con un factor de escala de resolución ligeramente superior para obtener un rendimiento equivalente).
 
-\ **Note:** FSR is only effective when using the Forward+ rendering method, not Mobile or Compatibility. If using an incompatible rendering method, FSR will fall back to bilinear scaling.
+\ **Nota:** FSR solo es efectivo cuando se utiliza el método de renderizado Forward+, no con Mobile ni Compatibility. Si se utiliza un método de renderizado incompatible, FSR recurrirá al escalado bilineal.
 
 .. rst-class:: classref-item-separator
 
@@ -13801,9 +13801,9 @@ macOS override for :ref:`rendering/scaling_3d/mode<class_ProjectSettings_propert
 
 :ref:`float<class_float>` **rendering/scaling_3d/scale** = ``1.0`` :ref:`🔗<class_ProjectSettings_property_rendering/scaling_3d/scale>`
 
-Scales the 3D render buffer based on the viewport size uses an image filter specified in :ref:`rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>` to scale the output image to the full viewport size. Values lower than ``1.0`` can be used to speed up 3D rendering at the cost of quality (undersampling). Values greater than ``1.0`` are only valid for bilinear mode and can be used to improve 3D rendering quality at a high performance cost (supersampling). See also :ref:`rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` for multi-sample antialiasing, which is significantly cheaper but only smooths the edges of polygons.
+Escala el búfer de renderizado 3D en función del tamaño del viewport. Utiliza un filtro de imagen especificado en :ref:`rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>` para escalar la imagen de salida al tamaño completo del viewport. Los valores inferiores a ``1.0`` pueden utilizarse para acelerar el renderizado 3D a costa de la calidad (submuestreo). Los valores superiores a ``1.0`` solo son válidos para el modo bilineal y pueden utilizarse para mejorar la calidad del renderizado 3D a costa de un mayor rendimiento (sobremuestreo). Véase también :ref:`rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` para el antialiasing multimuestra, que tiene un coste de rendimiento menor, pero solo suaviza los bordes de los polígonos.
 
-\ **Note:** When using the **Nearest** scaling mode, to avoid uneven pixel scaling, it's highly recommended to use a value equal to an integer divisor with a dividend of ``1``. For example, it's best to use a scale of ``0.5`` (1/2), ``0.3333`` (1/3), ``0.25`` (1/4), ``0.2`` (1/5), and so on.
+\ **Nota:** Al utilizar el modo de escalado **Nearest**, para evitar un escalado irregular de los píxeles, se recomienda encarecidamente utilizar un valor igual al resultado de dividir ``1`` entre un número entero. Por ejemplo, es preferible utilizar una escala de ``0.5`` (1/2), ``0.3333`` (1/3), ``0.25`` (1/4), ``0.2`` (1/5), etc.
 
 .. rst-class:: classref-item-separator
 
@@ -14550,7 +14550,7 @@ Specifies the starting bounds for the main spatial container, in meters.
 
 :ref:`int<class_int>` **xr/openxr/extensions/spatial_container/bounds_mode** = ``"0"`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/spatial_container/bounds_mode>`
 
-Specifies the bounds mode, ``bounded`` or ``immersive``, for the main spatial container.
+Especifica el modo de límites, ``bounded`` o ``immersive``, del contenedor espacial principal.
 
 .. rst-class:: classref-item-separator
 
@@ -14772,9 +14772,9 @@ Applied foveation level if supported.
 
 :ref:`bool<class_bool>` **xr/openxr/foveation_with_subsampled_images** = ``true`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/foveation_with_subsampled_images>`
 
-If ``true`` and foveation is also enabled, subsampled images will be used on Vulkan. This can improve the performance gain from foveated rendering, especially when using high foveation levels.
+Si es ``true`` y también está habilitada la renderización foveada, se utilizarán imágenes con submuestreo en Vulkan. Esto puede mejorar las ganancias de rendimiento de la renderización foveada, especialmente cuando se utilizan niveles elevados de foveación.
 
-\ **Note:** Using subsampled images is incompatible with many screen-space rendering features or post-processing effects like FXAA or glow. If any such effects are enabled, subsampled images will automatically be disabled and a warning shown in the log.
+\ **Nota:** El uso de imágenes con submuestreo es incompatible con muchas de las características de renderizado en espacio de pantalla y con efectos de posprocesamiento, como FXAA o el resplandor (glow). Si se habilita alguno de estos efectos, las imágenes con submuestreo se desactivarán automáticamente y se mostrará una advertencia en el registro.
 
 .. rst-class:: classref-item-separator
 

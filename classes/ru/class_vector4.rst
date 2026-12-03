@@ -419,7 +419,7 @@ Z компонент вектора. Также может быть доступ
 
 :ref:`Vector4<class_Vector4>` **cubic_interpolate**\ (\ b\: :ref:`Vector4<class_Vector4>`, pre_a\: :ref:`Vector4<class_Vector4>`, post_b\: :ref:`Vector4<class_Vector4>`, weight\: :ref:`float<class_float>`\ ) |const| :ref:`🔗<class_Vector4_method_cubic_interpolate>`
 
-Performs a cubic interpolation between this vector and ``b`` using ``pre_a`` and ``post_b`` as handles, and returns the result at position ``weight``. ``weight`` is on the range of ``0.0`` to ``1.0``, representing the amount of interpolation.
+Выполняет кубическую интерполяцию между данным вектором и вектором ``b``, используя ``pre_a`` и ``post_b`` в качестве опорных точек (манипуляторов), и возвращает результат для заданного значения ``weight``. Параметр ``weight`` находится в диапазоне от ``0.0`` до ``1.0`` и определяет степень интерполяции.
 
 .. rst-class:: classref-item-separator
 
@@ -431,9 +431,9 @@ Performs a cubic interpolation between this vector and ``b`` using ``pre_a`` and
 
 :ref:`Vector4<class_Vector4>` **cubic_interpolate_in_time**\ (\ b\: :ref:`Vector4<class_Vector4>`, pre_a\: :ref:`Vector4<class_Vector4>`, post_b\: :ref:`Vector4<class_Vector4>`, weight\: :ref:`float<class_float>`, b_t\: :ref:`float<class_float>`, pre_a_t\: :ref:`float<class_float>`, post_b_t\: :ref:`float<class_float>`\ ) |const| :ref:`🔗<class_Vector4_method_cubic_interpolate_in_time>`
 
-Performs a cubic interpolation between this vector and ``b`` using ``pre_a`` and ``post_b`` as handles, and returns the result at position ``weight``. ``weight`` is on the range of ``0.0`` to ``1.0``, representing the amount of interpolation.
+Выполняет кубическую интерполяцию между данным вектором и вектором ``b``, используя ``pre_a`` и ``post_b`` в качестве опорных точек (манипуляторов), и возвращает результат для заданного значения ``weight``. Параметр ``weight`` находится в диапазоне от ``0.0`` до ``1.0`` и определяет степень интерполяции.
 
-It can perform smoother interpolation than :ref:`cubic_interpolate()<class_Vector4_method_cubic_interpolate>` by the time values.
+Этот метод позволяет добиться более плавной интерполяции по сравнению с :ref:`cubic_interpolate()<class_Vector4_method_cubic_interpolate>`, учитывая значения времени.
 
 .. rst-class:: classref-item-separator
 

@@ -9,7 +9,7 @@ FuzzySearchMatch
 
 **Наследует:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Result returned by :ref:`FuzzySearch<class_FuzzySearch>` containing match information.
+Результат, возвращаемый :ref:`FuzzySearch<class_FuzzySearch>` и содержащий информацию о совпадении.
 
 .. rst-class:: classref-reftable-group
 
@@ -59,7 +59,7 @@ Result returned by :ref:`FuzzySearch<class_FuzzySearch>` containing match inform
 - |void| **set_original_index**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_original_index**\ (\ )
 
-The original index of :ref:`target<class_FuzzySearchMatch_property_target>` in the provided array of targets when using :ref:`FuzzySearch.search_all()<class_FuzzySearch_method_search_all>` otherwise ``-1``.
+Исходный индекс :ref:`target<class_FuzzySearchMatch_property_target>` в предоставленном массиве целей при использовании :ref:`FuzzySearch.search_all()<class_FuzzySearch_method_search_all>`; в противном случае — ``-1``.
 
 .. rst-class:: classref-item-separator
 
@@ -76,7 +76,7 @@ The original index of :ref:`target<class_FuzzySearchMatch_property_target>` in t
 - |void| **set_score**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_score**\ (\ )
 
-Match score determined by :ref:`FuzzySearch<class_FuzzySearch>`. Scores are not normalized and generally should not be directly compared between different queries.
+Оценка соответствия определена с помощью :ref:`FuzzySearch<class_FuzzySearch>`. Оценки не нормализованы, поэтому, как правило, их не следует напрямую сравнивать между разными поисковыми запросами.
 
 .. rst-class:: classref-item-separator
 
@@ -93,7 +93,7 @@ Match score determined by :ref:`FuzzySearch<class_FuzzySearch>`. Scores are not 
 - |void| **set_target**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_target**\ (\ )
 
-Target string which was matched against.
+Целевая строка, с которой проводилось сопоставление.
 
 .. rst-class:: classref-section-separator
 
@@ -110,7 +110,7 @@ Target string which was matched against.
 
 :ref:`Array<class_Array>`\[:ref:`Vector2i<class_Vector2i>`\] **get_matched_substrings**\ (\ ) |const| :ref:`🔗<class_FuzzySearchMatch_method_get_matched_substrings>`
 
-Returns each matched substring interval of :ref:`target<class_FuzzySearchMatch_property_target>`. The :ref:`Vector2i.x<class_Vector2i_property_x>` component is the start of the interval and the :ref:`Vector2i.y<class_Vector2i_property_y>` component is the length, corresponding to the arguments for :ref:`String.substr()<class_String_method_substr>`.
+Возвращает интервалы для каждой найденной подстроки в :ref:`target<class_FuzzySearchMatch_property_target>`. Компонент :ref:`Vector2i.x<class_Vector2i_property_x>` указывает начало интервала, а компонент :ref:`Vector2i.y<class_Vector2i_property_y>` — его длину; эти значения соответствуют аргументам метода :ref:`String.substr()<class_String_method_substr>`.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

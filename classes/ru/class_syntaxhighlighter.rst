@@ -111,11 +111,11 @@ SyntaxHighlighter
 
 :ref:`Dictionary<class_Dictionary>` **get_line_syntax_highlighting**\ (\ line\: :ref:`int<class_int>`\ ) :ref:`🔗<class_SyntaxHighlighter_method_get_line_syntax_highlighting>`
 
-Returns the syntax highlighting data for the line at index ``line``. If the line is not cached, calls :ref:`_get_line_syntax_highlighting()<class_SyntaxHighlighter_private_method__get_line_syntax_highlighting>` first to calculate the data.
+Возвращает данные о подсветке синтаксиса для строки с индексом ``line``. Если данные для этой строки отсутствуют в кэше, сначала вызывается метод :ref:`_get_line_syntax_highlighting()<class_SyntaxHighlighter_private_method__get_line_syntax_highlighting>` для их вычисления.
 
-Each entry is a column number containing a nested :ref:`Dictionary<class_Dictionary>`. The column number denotes the start of a region, the region will end if another region is found, or at the end of the line. The nested :ref:`Dictionary<class_Dictionary>` contains the data for that region. Currently only the key ``"color"`` is supported.
+Каждый элемент представляет собой номер столбца, связанный с вложенным словарем :ref:`Dictionary<class_Dictionary>`. Номер столбца указывает на начало области; область заканчивается либо при обнаружении начала следующей области, либо в конце строки. Вложенный словарь :ref:`Dictionary<class_Dictionary>` содержит данные для этой области. На данный момент поддерживается только ключ ``"color"``.
 
-\ **Example:** Possible return value. This means columns ``0`` to ``4`` should be red, and columns ``5`` to the end of the line should be green:
+\ **Пример:** Возможный вариант возвращаемого значения. Это означает, что столбцы с ``0`` по ``4`` должны быть окрашены в красный цвет, а столбцы с ``5`` и до конца строки — в зеленый:
 
 ::
 
@@ -128,7 +128,7 @@ Each entry is a column number containing a nested :ref:`Dictionary<class_Diction
         }
     }
 
-\ **Example:** Sample implementation. Colors the word ``Godot`` blue.
+\ **Пример:** Вариант реализации. Окрашивает слово ``Godot`` в синий цвет.
 
 
 .. tabs::

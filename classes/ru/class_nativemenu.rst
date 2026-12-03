@@ -974,11 +974,11 @@ enum **SystemMenus**: :ref:`🔗<enum_NativeMenu_SystemMenus>`
 
 :ref:`bool<class_bool>` **is_item_indeterminate**\ (\ rid\: :ref:`RID<class_RID>`, idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_NativeMenu_method_is_item_indeterminate>`
 
-Returns ``true`` if the item at index ``idx`` is indeterminate.
+Возвращает ``true``, если элемент с индексом ``idx`` находится в неопределенном состоянии.
 
-See :ref:`set_item_indeterminate()<class_NativeMenu_method_set_item_indeterminate>` for more info on how to set an item.
+Подробнее о том, как задать это состояние для элемента, см. в описании метода :ref:`set_item_indeterminate()<class_NativeMenu_method_set_item_indeterminate>`.
 
-\ **Note:** This method is implemented only on macOS.
+\ **Примечание:** Этот метод реализован только в macOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1210,9 +1210,9 @@ See :ref:`set_item_indeterminate()<class_NativeMenu_method_set_item_indeterminat
 
 |void| **set_item_indeterminate**\ (\ rid\: :ref:`RID<class_RID>`, idx\: :ref:`int<class_int>`, indeterminate\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_NativeMenu_method_set_item_indeterminate>`
 
-Sets the indeterminate status of the item at index ``idx``.
+Устанавливает неопределённое состояние для элемента с индексом ``idx``.
 
-\ **Note:** This method is implemented only on macOS.
+\ **Примечание:** Этот метод реализован только в macOS.
 
 .. rst-class:: classref-item-separator
 

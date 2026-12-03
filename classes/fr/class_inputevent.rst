@@ -27,9 +27,9 @@ Tutoriels
 
 - :doc:`Transformations du canevas et de la fenêtre d'affichage <../tutorials/2d/2d_transforms>`
 
-- `Démo 2D « Dodge The Creeps » <https://godotengine.org/asset-library/asset/2712>`__
+- `Démo 2D « Dodge The Creeps » <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Démo voxel 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

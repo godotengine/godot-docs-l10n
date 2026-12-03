@@ -10,16 +10,16 @@ BoneSpaceAdjuster3D
 
 **Успадковує:** :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Inputs a scale and converts it to the position of a child bone.
+Приймає масштаб і перетворює його на позицію дочірньої кістки.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-Inputs a scale and converts it to the position of a child bone. Intended for use in combination with :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>`.
+Приймає масштаб і перетворює його на позицію дочірньої кістки. Призначено для використання разом із :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>`.
 
-This modifier repositions child bones to follow the skin transformation by :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` in cases when you want to adjust bone length using :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` or when the bone has multiple child bones.
+Цей модифікатор змінює позиції дочірніх кісток, щоб вони слідували за перетворенням шкіри через :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` у випадках, коли потрібно змінити довжину кістки за допомогою :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` або коли кістка має кілька дочірніх кісток.
 
 .. rst-class:: classref-reftable-group
 
@@ -100,9 +100,9 @@ This modifier repositions child bones to follow the skin transformation by :ref:
 - |void| **set_use_bone_skin_scale_for_all_bones**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **are_all_bones_using_bone_skin_scale**\ (\ )
 
-If ``true``, this modifier processes all bones for which :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` is not ``Vector3(1, 1, 1)``.
+Якщо ``true``, цей модифікатор обробляє всі кістки, для яких :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` не дорівнює ``Vector3(1, 1, 1)``.
 
-If ``false``, this modifier allows you to configure whether to process bone skin scaling individually in the settings.
+Якщо ``false``, цей модифікатор дає змогу окремо налаштувати в параметрах, чи обробляти масштабування шкіри кожної кістки.
 
 .. rst-class:: classref-section-separator
 
@@ -131,7 +131,7 @@ If ``false``, this modifier allows you to configure whether to process bone skin
 
 :ref:`int<class_int>` **get_bone**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_get_bone>`
 
-Returns the scaled bone of the setting at ``index``.
+Повертає застосовану величину налаштування в ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -143,7 +143,7 @@ Returns the scaled bone of the setting at ``index``.
 
 :ref:`StringName<class_StringName>` **get_bone_name**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_get_bone_name>`
 
-Returns the scaled bone name of the setting at ``index``.
+Повертає застосовану величину налаштування в ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -155,7 +155,7 @@ Returns the scaled bone name of the setting at ``index``.
 
 :ref:`Vector3<class_Vector3>` **get_bone_scale**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_get_bone_scale>`
 
-Returns the scale of the setting at ``index``.
+Повертає прапорці осі налаштування в ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -167,7 +167,7 @@ Returns the scale of the setting at ``index``.
 
 :ref:`bool<class_bool>` **is_using_bone_skin_scale**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_is_using_bone_skin_scale>`
 
-Returns whether to use the ``skin_scale`` property of a :ref:`Skeleton3D<class_Skeleton3D>`'s bone of the setting at ``index``.
+Повертає, чи слід використовувати властивість ``skin_scale`` кістки :ref:`Skeleton3D<class_Skeleton3D>` для налаштування з індексом ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -179,7 +179,7 @@ Returns whether to use the ``skin_scale`` property of a :ref:`Skeleton3D<class_S
 
 |void| **set_bone**\ (\ index\: :ref:`int<class_int>`, bone\: :ref:`int<class_int>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_bone>`
 
-Sets the scaled bone of the setting at ``index``.
+Повертає застосовану величину налаштування в ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -191,7 +191,7 @@ Sets the scaled bone of the setting at ``index``.
 
 |void| **set_bone_name**\ (\ index\: :ref:`int<class_int>`, bone_name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_bone_name>`
 
-Sets the scaled bone name of the setting at ``index``.
+Повертає застосовану величину налаштування в ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -203,9 +203,9 @@ Sets the scaled bone name of the setting at ``index``.
 
 |void| **set_bone_scale**\ (\ index\: :ref:`int<class_int>`, scale\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_bone_scale>`
 
-When :ref:`is_using_bone_skin_scale()<class_BoneSpaceAdjuster3D_method_is_using_bone_skin_scale>` returns ``false``, sets the scale of the setting at ``index``.
+Коли :ref:`is_using_bone_skin_scale()<class_BoneSpaceAdjuster3D_method_is_using_bone_skin_scale>` повертає ``false``, задає масштаб параметра з індексом ``index``.
 
-\ **Note:** The ``scale`` value is recommended to be non-zero.
+\ **Примітка:** Рекомендується, щоб значення ``scale`` було ненульовим.
 
 .. rst-class:: classref-item-separator
 
@@ -217,7 +217,7 @@ When :ref:`is_using_bone_skin_scale()<class_BoneSpaceAdjuster3D_method_is_using_
 
 |void| **set_use_bone_skin_scale**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_use_bone_skin_scale>`
 
-Sets whether to use the ``skin_scale`` property of a :ref:`Skeleton3D<class_Skeleton3D>`'s bone of the setting at ``index``.
+Встановлює, чи слід використовувати властивість ``skin_scale`` кістки :ref:`Skeleton3D<class_Skeleton3D>` для налаштування з індексом ``index``.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

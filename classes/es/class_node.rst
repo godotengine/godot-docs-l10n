@@ -47,7 +47,7 @@ Tutoriales
 
 - :doc:`Nodos y escenas <../getting_started/step_by_step/nodes_and_scenes>`
 
-- `Todos los Demos <https://github.com/godotengine/godot-demo-projects/>`__
+- `Todos las demos <https://github.com/godotengine/godot-demo-projects/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -1399,11 +1399,11 @@ The node's execution order of the process callbacks (:ref:`_process()<class_Node
 - |void| **set_process_thread_group**\ (\ value\: :ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>`\ )
 - :ref:`ProcessThreadGroup<enum_Node_ProcessThreadGroup>` **get_process_thread_group**\ (\ )
 
-Establece el grupo de hilos de procesamiento para este nodo; básicamente, si recibe :ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>`, :ref:`NOTIFICATION_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>`, :ref:`_process()<class_Node_private_method__process>` o :ref:`_physics_process()<class_Node_private_method__physics_process>` (y sus versiones internas) en el hilo principal o en un sub-hilo.
+Establece el grupo de hilos de procesamiento para este nodo; básicamente, si recibe :ref:`NOTIFICATION_PROCESS<class_Node_constant_NOTIFICATION_PROCESS>`, :ref:`NOTIFICATION_PHYSICS_PROCESS<class_Node_constant_NOTIFICATION_PHYSICS_PROCESS>`, :ref:`_process()<class_Node_private_method__process>` o :ref:`_physics_process()<class_Node_private_method__physics_process>` (y sus versiones internas) en el hilo principal o en un subhilo.
 
-Por defecto, el grupo de hilos es :ref:`PROCESS_THREAD_GROUP_INHERIT<class_Node_constant_PROCESS_THREAD_GROUP_INHERIT>`, lo que significa que este nodo pertenece al mismo grupo de hilos que el nodo padre. Los grupos de hilos permiten que los nodos de un grupo específico se procesen juntos, separados de otros grupos (dependiendo de :ref:`process_thread_group_order<class_Node_property_process_thread_group_order>`). Si el valor establecido es :ref:`PROCESS_THREAD_GROUP_SUB_THREAD<class_Node_constant_PROCESS_THREAD_GROUP_SUB_THREAD>`, este grupo de hilos se ejecutará en un sub-hilo (no en el principal); de lo contrario, si se establece en :ref:`PROCESS_THREAD_GROUP_MAIN_THREAD<class_Node_constant_PROCESS_THREAD_GROUP_MAIN_THREAD>`, se procesará en el hilo principal. Si no hay un nodo padre o abuelo con un valor distinto a "inherit", el nodo pertenecerá al *grupo de hilos predeterminado*. Este grupo predeterminado se procesará en el hilo principal y su orden de grupo es 0.
+Por defecto, el grupo de hilos es :ref:`PROCESS_THREAD_GROUP_INHERIT<class_Node_constant_PROCESS_THREAD_GROUP_INHERIT>`, lo que significa que este nodo pertenece al mismo grupo de hilos que el nodo padre. Los grupos de hilos permiten que los nodos de un grupo específico se procesen juntos, separados de otros grupos (dependiendo de :ref:`process_thread_group_order<class_Node_property_process_thread_group_order>`). Si el valor establecido es :ref:`PROCESS_THREAD_GROUP_SUB_THREAD<class_Node_constant_PROCESS_THREAD_GROUP_SUB_THREAD>`, este grupo de hilos se ejecutará en un subhilo (no en el principal); de lo contrario, si se establece en :ref:`PROCESS_THREAD_GROUP_MAIN_THREAD<class_Node_constant_PROCESS_THREAD_GROUP_MAIN_THREAD>`, se procesará en el hilo principal. Si no hay un nodo padre o abuelo con un valor distinto a "inherit", el nodo pertenecerá al *grupo de hilos predeterminado*. Este grupo predeterminado se procesará en el hilo principal y su orden de grupo es 0.
 
-Durante el procesamiento en un sub-hilo, está prohibido acceder a la mayoría de las funciones de nodos fuera del grupo de hilos (y resultará en un error en modo depuración). Usa :ref:`Object.call_deferred()<class_Object_method_call_deferred>`, :ref:`call_thread_safe()<class_Node_method_call_thread_safe>`, :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>` y similares para comunicarte desde los grupos de hilos con el hilo principal (o con otros grupos de hilos).
+Durante el procesamiento en un subhilo, está prohibido acceder a la mayoría de las funciones de nodos fuera del grupo de hilos (y resultará en un error en modo depuración). Usa :ref:`Object.call_deferred()<class_Object_method_call_deferred>`, :ref:`call_thread_safe()<class_Node_method_call_thread_safe>`, :ref:`call_deferred_thread_group()<class_Node_method_call_deferred_thread_group>` y similares para comunicarte desde los grupos de hilos con el hilo principal (o con otros grupos de hilos).
 
 Para entender mejor los grupos de hilos de procesamiento, la idea es que cualquier nodo configurado con un valor distinto de :ref:`PROCESS_THREAD_GROUP_INHERIT<class_Node_constant_PROCESS_THREAD_GROUP_INHERIT>` incluirá a cualquier nodo hijo (y nieto) configurado como "inherit" dentro de su grupo de hilos de procesamiento. Esto significa que el procesamiento de todos los nodos del grupo ocurrirá a la vez, al mismo tiempo que el nodo que los incluye.
 
@@ -1701,17 +1701,17 @@ For gameplay input, this method is usually a better fit than :ref:`_input()<clas
 
 |void| **_unhandled_key_input**\ (\ event\: :ref:`InputEvent<class_InputEvent>`\ ) |virtual| :ref:`🔗<class_Node_private_method__unhandled_key_input>`
 
-Called when an :ref:`InputEventKey<class_InputEventKey>` hasn't been consumed by :ref:`_input()<class_Node_private_method__input>` or any GUI :ref:`Control<class_Control>` item. It is called after :ref:`_shortcut_input()<class_Node_private_method__shortcut_input>` but before :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>`. The input event propagates up through the node tree until a node consumes it.
+Llamado cuando un :ref:`InputEventKey<class_InputEventKey>` no ha sido consumido por :ref:`_input()<class_Node_private_method__input>` o cualquier elemento :ref:`Control<class_Control>` de la GUI. El evento de entrada se propaga a través del árbol de nodos hasta que un nodo lo consume.
 
-It is only called if unhandled key input processing is enabled, which is done automatically if this method is overridden, and can be toggled with :ref:`set_process_unhandled_key_input()<class_Node_method_set_process_unhandled_key_input>`.
+Solo se llama si se activa el procesamiento de entrada de teclado no consumida, lo que se hace automáticamente si se sobrescribe este método, y se puede alternar con :ref:`set_process_unhandled_key_input()<class_Node_method_set_process_unhandled_key_input>`.
 
-To consume the input event and stop it propagating further to other nodes, :ref:`Viewport.set_input_as_handled()<class_Viewport_method_set_input_as_handled>` can be called.
+Para consumir el evento de entrada y evitar que se propague a otros nodos, se puede llamar al :ref:`Viewport.set_input_as_handled()<class_Viewport_method_set_input_as_handled>`.
 
-This method can be used to handle Unicode character input with :kbd:`Alt`, :kbd:`Alt + Ctrl`, and :kbd:`Alt + Shift` modifiers, after shortcuts were handled.
+Este método se puede utilizar para gestionar la entrada de caracteres Unicode con los modificadores :kbd:`Alt`, :kbd:`Alt + Ctrl` y :kbd:`Alt + Shift`, después de que se hayan procesado los atajos de teclado.
 
-For gameplay input, this and :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>` are usually a better fit than :ref:`_input()<class_Node_private_method__input>`, as GUI events should be handled first. This method also performs better than :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>`, since unrelated events such as :ref:`InputEventMouseMotion<class_InputEventMouseMotion>` are automatically filtered. For shortcuts, consider using :ref:`_shortcut_input()<class_Node_private_method__shortcut_input>` instead.
+Para la entrada del juego, este método y :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>` suelen encajar mejor que :ref:`_input()<class_Node_private_method__input>` ya que permiten que la GUI intercepte los eventos primero. Este método también ofrece un mejor rendimiento que :ref:`_unhandled_input()<class_Node_private_method__unhandled_input>`, ya que filtra automáticamente eventos no relacionados, como :ref:`InputEventMouseMotion<class_InputEventMouseMotion>`. Para los atajos de teclado, considera utilizar :ref:`_shortcut_input()<class_Node_private_method__shortcut_input>`.
 
-\ **Note:** This method is only called if the node is present in the scene tree (i.e. if it's not an orphan).
+\ **Nota:** Este método sólo se llama si el nodo está presente en el árbol de escenas (es decir, si no es huérfano).
 
 .. rst-class:: classref-item-separator
 
@@ -2391,9 +2391,9 @@ Returns the :ref:`SceneTree<class_SceneTree>` that contains this node. If this n
 
 :ref:`String<class_String>` **get_tree_string**\ (\ ) :ref:`🔗<class_Node_method_get_tree_string>`
 
-Returns the tree as a :ref:`String<class_String>`. Used mainly for debugging purposes. This version displays the path relative to the current node, and is good for copy/pasting into the :ref:`get_node()<class_Node_method_get_node>` function. It also can be used in game UI/UX.
+Devuelve el árbol como un :ref:`String<class_String>`. Se utiliza principalmente para fines de depuración. Esta versión muestra la ruta relativa al nodo actual y resulta útil para copiarla y pegarla en la función :ref:`get_node()<class_Node_method_get_node>`. También se puede utilizar en la interfaz del juego y en su experiencia de usuario.
 
-May print, for example:
+Por ejemplo, puede devolver:
 
 .. code:: text
 
@@ -2414,9 +2414,9 @@ May print, for example:
 
 :ref:`String<class_String>` **get_tree_string_pretty**\ (\ ) :ref:`🔗<class_Node_method_get_tree_string_pretty>`
 
-Similar to :ref:`get_tree_string()<class_Node_method_get_tree_string>`, this returns the tree as a :ref:`String<class_String>`. This version displays a more graphical representation similar to what is displayed in the Scene Dock. It is useful for inspecting larger trees.
+Al igual que :ref:`get_tree_string()<class_Node_method_get_tree_string>`, devuelve el árbol como un :ref:`String<class_String>`. Esta versión muestra una representación más gráfica, similar a la que aparece en el panel «Escena». Es útil para inspeccionar árboles más grandes.
 
-May print, for example:
+Por ejemplo, puede devolver:
 
 .. code:: text
 
@@ -2595,9 +2595,9 @@ Returns ``true`` if the node is part of the scene currently opened in the editor
 
 :ref:`bool<class_bool>` **is_physics_interpolated**\ (\ ) |const| :ref:`🔗<class_Node_method_is_physics_interpolated>`
 
-Returns ``true`` if physics interpolation is enabled for this node (see :ref:`physics_interpolation_mode<class_Node_property_physics_interpolation_mode>`).
+Devuelve ``true`` si la interpolación física está habilitada para este nodo (consulta :ref:`physics_interpolation_mode<class_Node_property_physics_interpolation_mode>`).
 
-\ **Note:** Interpolation will only be active if both the flag is set **and** physics interpolation is enabled within the :ref:`SceneTree<class_SceneTree>`. This can be tested using :ref:`is_physics_interpolated_and_enabled()<class_Node_method_is_physics_interpolated_and_enabled>`.
+\ **Nota:** La interpolación solo estará activa si se cumple lo siguiente: la marca está establecida **y** la interpolación física está habilitada en :ref:`SceneTree<class_SceneTree>`. Esto se puede comprobar mediante :ref:`is_physics_interpolated_and_enabled()<class_Node_method_is_physics_interpolated_and_enabled>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2802,12 +2802,12 @@ Por ejemplo, se vería así:
 
 .. code:: text
 
-    ┖╴ElJuego
-    ┠╴Menu
-    ┃  ┠╴Etiqueta
-    ┃  ┖╴Camara2D
-    ┖╴PantallaDeInicio
-    ┖╴Camara2D
+     ┖╴TheGame
+        ┠╴Menu
+        ┃  ┠╴Label
+        ┃  ┖╴Camera2D
+        ┖╴SplashScreen
+           ┖╴Camera2D
 
 .. rst-class:: classref-item-separator
 

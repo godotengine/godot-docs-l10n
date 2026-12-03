@@ -27,9 +27,9 @@ GPUParticles2D
 
 - :doc:`粒子系統（2D） <../tutorials/2d/particle_systems_2d>`
 
-- `2D 粒子演示 <https://godotengine.org/asset-library/asset/2724>`__
+- `2D 粒子演示 <https://store.godotengine.org/asset/godot-foundation/particles-2d-demo/>`__
 
-- `2D Dodge The Creeps 演示（玩家身後的拖尾使用的是 GPUParticles2D） <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps 演示（玩家身後的拖尾使用的是 GPUParticles2D） <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

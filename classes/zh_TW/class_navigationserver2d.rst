@@ -39,7 +39,7 @@ This server keeps tracks of any call and executes them during the sync phase. Th
 
 - :doc:`使用 NavigationServer <../tutorials/navigation/navigation_using_navigationservers>`
 
-- `2D 導航多邊形演示 <https://godotengine.org/asset-library/asset/2722>`__
+- `2D 導航多邊形演示 <https://store.godotengine.org/asset/godot-foundation/navigation-polygon-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

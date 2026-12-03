@@ -109,7 +109,7 @@ Limit the trail length in size.
 
 :ref:`LimitMode<enum_Trail3D_LimitMode>` **LIMIT_MODE_MAX** = ``2``
 
-Represents the size of the :ref:`LimitMode<enum_Trail3D_LimitMode>` enum.
+Representa el tamaño de la enumeración :ref:`LimitMode<enum_Trail3D_LimitMode>`.
 
 .. rst-class:: classref-section-separator
 

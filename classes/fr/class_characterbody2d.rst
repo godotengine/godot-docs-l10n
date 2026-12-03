@@ -31,9 +31,9 @@ Tutoriels
 
 - :doc:`Utiliser CharacterBody2D <../tutorials/physics/using_character_body_2d>`
 
-- `Démo de personnage cinématique en 2D <https://godotengine.org/asset-library/asset/2719>`__
+- `Démo de personnage cinématique en 2D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
-- `Démo de jeu de plateforme en 2D <https://godotengine.org/asset-library/asset/2727>`__
+- `Démo de jeu de plateforme en 2D <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

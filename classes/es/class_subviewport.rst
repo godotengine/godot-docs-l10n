@@ -27,21 +27,21 @@ Descripción
 Tutoriales
 --------------------
 
-- :doc:`Usando Viewports <../tutorials/rendering/viewports>`
+- :doc:`Usando viewports <../tutorials/rendering/viewports>`
 
 - :doc:`Transformaciones de la ventana gráfica y del lienzo <../tutorials/2d/2d_transforms>`
 
-- `Demostración GUI en el Viewport 3D <https://godotengine.org/asset-library/asset/2807>`__
+- `Demostración GUI en el Viewport 3D <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `Demo de Viewport 3D en 2D <https://godotengine.org/asset-library/asset/2804>`__
+- `Demo de Viewport 3D en 2D <https://store.godotengine.org/asset/godot-foundation/viewport-3d-in-2d-demo/>`__
 
-- `2D in 3D Viewport Demo <https://godotengine.org/asset-library/asset/2803>`__
+- `2D in 3D Viewport Demo <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
-- `Demo de Captura de Pantalla <https://godotengine.org/asset-library/asset/2808>`__
+- `Demo de captura de pantalla <https://store.godotengine.org/asset/godot-foundation/screen-capture-demo/>`__
 
-- `Demo de División Dinámica de Pantalla <https://godotengine.org/asset-library/asset/2806>`__
+- `Demo de división dinámica de pantalla <https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/>`__
 
-- `Demo de Escalado de Resolución en 3D <https://godotengine.org/asset-library/asset/2805>`__
+- `Demo de Escalado de Resolución en 3D <https://store.godotengine.org/asset/godot-foundation/viewport-3d-resolution-scaling-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -229,7 +229,7 @@ The width and height of the sub-viewport. Must be set to a value greater than or
 - |void| **set_size_2d_override**\ (\ value\: :ref:`Vector2i<class_Vector2i>`\ )
 - :ref:`Vector2i<class_Vector2i>` **get_size_2d_override**\ (\ )
 
-The 2D size override of the sub-viewport. If either the width or height is ``0``, the override is disabled.
+El tamaño 2D sobrescrito del subviewport. Si el ancho o la altura son ``0``, se desactiva la sobrescritura.
 
 .. rst-class:: classref-item-separator
 

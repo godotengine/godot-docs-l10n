@@ -51,13 +51,13 @@ Basis
 
 - :doc:`使用 3D 变换 <../tutorials/3d/using_transforms>`
 
-- `矩阵变换演示 <https://godotengine.org/asset-library/asset/2787>`__
+- `矩阵变换演示 <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `3D 平台跳跃演示 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳跃演示 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `3D 体素演示 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `2.5D 游戏演示 <https://godotengine.org/asset-library/asset/2783>`__
+- `2.5D 游戏演示 <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -744,9 +744,9 @@ Basis
 
 :ref:`Basis<class_Basis>` **scaled_local**\ (\ scale\: :ref:`Vector3<class_Vector3>`\ ) |const| :ref:`🔗<class_Basis_method_scaled_local>`
 
-Returns this basis with each axis scaled by the corresponding component in the given ``scale``.
+返回该基，其中每个轴都按给定的 ``scale`` 中的相应分量缩放。
 
-The basis matrix's columns are multiplied by ``scale``'s components. This operation is a local scale (relative to self).
+该基矩阵的列乘以 ``scale`` 的分量。该操作是局部缩放（相对于自身）。
 
 
 .. tabs::
@@ -760,9 +760,9 @@ The basis matrix's columns are multiplied by ``scale``'s components. This operat
     )
     my_basis = my_basis.scaled_local(Vector3(0, 2, -2))
 
-    print(my_basis.x) # Prints (0.0, 0.0, 0.0)
-    print(my_basis.y) # Prints (4.0, 4.0, 4.0)
-    print(my_basis.z) # Prints (-6.0, -6.0, -6.0)
+    print(my_basis.x) # 输出 (0.0, 0.0, 0.0)
+    print(my_basis.y) # 输出 (4.0, 4.0, 4.0)
+    print(my_basis.z) # 输出 (-6.0, -6.0, -6.0)
 
  .. code-tab:: csharp
 
@@ -773,9 +773,9 @@ The basis matrix's columns are multiplied by ``scale``'s components. This operat
     );
     myBasis = myBasis.ScaledLocal(new Vector3(0.0f, 2.0f, -2.0f));
 
-    GD.Print(myBasis.X); // Prints (0, 0, 0)
-    GD.Print(myBasis.Y); // Prints (4, 4, 4)
-    GD.Print(myBasis.Z); // Prints (-6, -6, -6)
+    GD.Print(myBasis.X); // 输出 (0, 0, 0)
+    GD.Print(myBasis.Y); // 输出 (4, 4, 4)
+    GD.Print(myBasis.Z); // 输出 (-6, -6, -6)
 
 
 

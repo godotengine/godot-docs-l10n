@@ -12,13 +12,13 @@ PackedByteArray
 Описание
 ----------------
 
-An array specifically designed to hold bytes (integers between ``0`` and ``255``). Packs data tightly, so it saves memory for large array sizes.
+Массив, специально предназначенный для хранения байтов (целых чисел в диапазоне от ``0`` до ``255``). Данные упаковываются плотно, что позволяет экономить память при работе с массивами большого размера.
 
-\ **PackedByteArray** also provides methods to encode/decode various types to/from bytes. The way values are encoded is an implementation detail and shouldn't be relied upon when interacting with external apps.
+\ **PackedByteArray** также предоставляет методы для кодирования различных типов данных в байты и их декодирования обратно. Способ кодирования значений является внутренней особенностью реализации, поэтому на него не следует полагаться при взаимодействии с внешними приложениями.
 
-\ **Note:** Packed arrays are always passed by reference. To get a copy of an array that can be modified independently of the original array, use :ref:`duplicate()<class_PackedByteArray_method_duplicate>`. This is *not* the case for built-in properties and methods. In these cases the returned packed array is a copy, and changing it will *not* affect the original value. To update a built-in property of this type, modify the returned array and then assign it to the property again.
+\ **Примечание:** Упакованные массивы (packed arrays) всегда передаются по ссылке. Чтобы получить копию массива, которую можно изменять независимо от оригинала, используйте метод :ref:`duplicate()<class_PackedByteArray_method_duplicate>`. Это *не* относится к встроенным свойствам и методам: в таких случаях возвращаемый упакованный массив является копией, и его изменение *не* повлияет на исходное значение. Чтобы обновить встроенное свойство этого типа, измените полученный массив, а затем снова присвойте его этому свойству.
 
-\ **Note:** In a boolean context, a packed array will evaluate to ``false`` if it's empty. Otherwise, a packed array will always evaluate to ``true``.
+\ **Примечание:** В логическом контексте упакованный массив оценивается как ``false``, если он пуст. В противном случае упакованный массив всегда оценивается как ``true``.
 
 .. note::
 
@@ -241,25 +241,25 @@ An array specifically designed to hold bytes (integers between ``0`` and ``255``
 
 :ref:`PackedByteArray<class_PackedByteArray>` **PackedByteArray**\ (\ from\: :ref:`Array<class_Array>`\ )
 
-Constructs a new **PackedByteArray** from a generic :ref:`Array<class_Array>`.
+Создает новый **PackedByteArray** на основе обычного :ref:`Array<class_Array>`.
 
-Boolean ``false`` and ``true`` are converted to ``0`` and ``1`` respectively.
+Логические значения ``false`` и ``true`` преобразуются в ``0`` и ``1`` соответственно.
 
-Integers from the generic Array outside the byte range will overflow and roll over.
+Целые числа из исходного массива, выходящие за пределы диапазона байта, подвергаются переполнению (значения «зацикливаются»).
 
-Floating-point numbers from the generic Array are converted to integers by truncating the decimal part. If the resulting integer is outside the byte range, it will overflow and roll over.
+Числа с плавающей запятой из исходного массива преобразуются в целые числа путем отбрасывания дробной части. Если полученное целое число выходит за пределы диапазона байта, происходит переполнение (значение «зацикливается»).
 
-Strings from the generic Array are converted to integers using :ref:`String.to_int()<class_String_method_to_int>`, with ``0`` as a fallback value if no integer can be parsed from the string. If the resulting integer is outside the byte range, it will overflow and roll over.
+Строки из исходного массива преобразуются в целые числа с помощью метода :ref:`String.to_int()<class_String_method_to_int>`; если преобразование невозможно, используется значение по умолчанию — ``0``. Если полученное целое число выходит за пределы диапазона байта, происходит переполнение (значение «зацикливается»).
 
-Other values from the generic Array that cannot be converted into an integer are initialized to ``0``.
+Прочие значения из исходного массива, которые невозможно преобразовать в целое число, приводятся к ``0``.
 
 ::
 
-    print(PackedByteArray([true, false])) # Prints [1, 0]
-    print(PackedByteArray([-1, 0, 255, 256, 300])) # Prints [255, 0, 255, 0, 44]
-    print(PackedByteArray([-1.0, 0.0, 1.0, 1.9, 2.0, 500.0])) # Prints [255, 0, 1, 1, 2, 244]
-    print(PackedByteArray(["", "10", "123.456", "-1 but valid", "invalid"])) # Prints [0, 10, 123, 255, 0]
-    print(PackedByteArray([Object.new(), Callable(), Signal()])) # Prints [0, 0, 0]
+    print(PackedByteArray([true, false])) # Выведет [1, 0]
+    print(PackedByteArray([-1, 0, 255, 256, 300])) # Выведет [255, 0, 255, 0, 44]
+    print(PackedByteArray([-1.0, 0.0, 1.0, 1.9, 2.0, 500.0])) # Выведет [255, 0, 1, 1, 2, 244]
+    print(PackedByteArray(["", "10", "123.456", "-1 but valid", "invalid"])) # Выведет [0, 10, 123, 255, 0]
+    print(PackedByteArray([Object.new(), Callable(), Signal()])) # Выведет [0, 0, 0]
 
 .. rst-class:: classref-section-separator
 
@@ -556,13 +556,13 @@ Other values from the generic Array that cannot be converted into an integer are
 
 :ref:`PackedByteArray<class_PackedByteArray>` **decompress_dynamic**\ (\ max_output_size\: :ref:`int<class_int>`, compression_mode\: :ref:`int<class_int>` = 0\ ) |const| :ref:`🔗<class_PackedByteArray_method_decompress_dynamic>`
 
-Returns a new **PackedByteArray** with the data decompressed. Set the compression mode using one of :ref:`CompressionMode<enum_FileAccess_CompressionMode>`'s constants. **This method only accepts brotli, gzip, and deflate compression modes.**\ 
+Возвращает новый объект **PackedByteArray** с распакованными данными. Режим сжатия задается с помощью одной из констант перечисления :ref:`CompressionMode<enum_FileAccess_CompressionMode>`. **Данный метод поддерживает только режимы сжатия brotli, gzip и deflate.**\ 
 
-This method is potentially slower than :ref:`decompress()<class_PackedByteArray_method_decompress>`, as it may have to re-allocate its output buffer multiple times while decompressing, whereas :ref:`decompress()<class_PackedByteArray_method_decompress>` knows the size of its output buffer from the beginning.
+Этот метод может работать медленнее, чем :ref:`decompress()<class_PackedByteArray_method_decompress>`, поскольку в процессе распаковки ему, возможно, придется неоднократно перераспределять выходной буфер, тогда как :ref:`decompress()<class_PackedByteArray_method_decompress>` заранее знает необходимый размер буфера.
 
-GZIP has a maximal compression ratio of 1032:1, meaning it's very possible for a small compressed payload to decompress to a potentially very large output. To guard against this, you may provide a maximum size this function is allowed to allocate in bytes via ``max_output_size``. Passing -1 will allow for unbounded output. If any positive value is passed, and the decompression exceeds that amount in bytes, then an error will be returned.
+Максимальная степень сжатия для GZIP составляет 1032:1; это означает, что небольшой сжатый блок данных после распаковки может превратиться в очень большой объем данных. Чтобы избежать чрезмерного потребления памяти, можно ограничить максимальный объем выделяемой памяти (в байтах) с помощью параметра ``max_output_size``. Если передать значение -1, размер выходных данных не будет ограничен. Если же передать положительное число, то при превышении этого лимита в процессе распаковки будет возвращена ошибка.
 
-\ **Note:** Decompression is not guaranteed to work with data not compressed by Godot, for example if data compressed with the deflate compression mode lacks a checksum or header.
+\ **Примечание:** Нет гарантии, что распаковка сработает для данных, сжатых не в Godot — например, если в данных, сжатых методом deflate, отсутствуют контрольная сумма или заголовок.
 
 .. rst-class:: classref-item-separator
 
@@ -718,7 +718,7 @@ GZIP has a maximal compression ratio of 1032:1, meaning it's very possible for a
 
 :ref:`int<class_int>` **encode_var**\ (\ byte_offset\: :ref:`int<class_int>`, value\: :ref:`Variant<class_Variant>`, allow_objects\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_PackedByteArray_method_encode_var>`
 
-Encodes a :ref:`Variant<class_Variant>` at the index of ``byte_offset`` bytes. A sufficient space must be allocated, depending on the encoded variant's size. If ``allow_objects`` is ``false``, :ref:`Object<class_Object>`-derived values are not permitted and will instead be serialized as ID-only. Returns the length of the encoded data in bytes.
+Выполняет кодирование :ref:`Variant<class_Variant>` по смещению, заданному параметром ``byte_offset`` (в байтах). Необходимо выделить достаточный объем памяти в зависимости от размера кодируемого варианта. Если параметр ``allow_objects`` имеет значение ``false``, то значения, производные от :ref:`Object<class_Object>`, не допускаются — вместо них будет сериализован только их идентификатор (ID). Возвращает длину закодированных данных в байтах.
 
 .. rst-class:: classref-item-separator
 
@@ -945,7 +945,7 @@ Encodes a :ref:`Variant<class_Variant>` at the index of ``byte_offset`` bytes. A
 
 |void| **remove_at**\ (\ index\: :ref:`int<class_int>`\ ) :ref:`🔗<class_PackedByteArray_method_remove_at>`
 
-Removes an element from the array by index. If ``index`` is out-of-bounds or negative, this method fails.
+Удаляет элемент из массива по индексу. Если ``index`` выходит за границы массива или является отрицательным, метод завершается неудачей.
 
 .. rst-class:: classref-item-separator
 

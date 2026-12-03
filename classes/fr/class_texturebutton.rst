@@ -25,7 +25,7 @@ Voir aussi :ref:`BaseButton<class_BaseButton>` qui contient les propriétés et 
 Tutoriels
 ------------------
 
-- `Démo voxel 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

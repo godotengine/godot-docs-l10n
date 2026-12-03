@@ -144,9 +144,9 @@ PrimitiveMesh
 - |void| **set_uv2_padding**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_uv2_padding**\ (\ )
 
-If :ref:`add_uv2<class_PrimitiveMesh_property_add_uv2>` is set, specifies the padding in pixels applied along seams of the mesh. Lower padding values allow making better use of the lightmap texture (resulting in higher texel density), but may introduce visible lightmap bleeding along edges.
+Если задан параметр :ref:`add_uv2<class_PrimitiveMesh_property_add_uv2>`, то определяется величина отступа (в пикселях) вдоль швов сетки (меша). Меньшие значения отступа позволяют более эффективно использовать текстуру карты освещенности (lightmap) — что ведет к увеличению плотности текселей, — однако могут привести к появлению заметных артефактов («просачивания» света) вдоль краев.
 
-If the size of the lightmap texture can't be determined when generating the mesh, UV2 is calculated assuming a texture size of 1024×1024.
+Если при генерации сетки невозможно определить размер текстуры карты освещенности, расчет UV2 выполняется исходя из предположения, что размер текстуры составляет 1024×1024.
 
 .. rst-class:: classref-section-separator
 

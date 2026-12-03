@@ -3413,7 +3413,7 @@ Un color de fondo personalizado para la pantalla de inicio del guión gráfico.
 
 :ref:`String<class_String>` **storyboard/custom_image@2x** :ref:`🔗<class_EditorExportPlatformIOS_property_storyboard/custom_image@2x>`
 
-Application launch screen image file (2× DPI). If left empty, it will fall back to :ref:`ProjectSettings.application/boot_splash/image<class_ProjectSettings_property_application/boot_splash/image>`.
+Archivo de imagen de la pantalla de presentación de la aplicación (2x PPP). Si se deja vacío, recurrirá a :ref:`ProjectSettings.application/boot_splash/image<class_ProjectSettings_property_application/boot_splash/image>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3425,7 +3425,7 @@ Application launch screen image file (2× DPI). If left empty, it will fall back
 
 :ref:`String<class_String>` **storyboard/custom_image@3x** :ref:`🔗<class_EditorExportPlatformIOS_property_storyboard/custom_image@3x>`
 
-Application launch screen image file (3× DPI). If left empty, it will fall back to :ref:`ProjectSettings.application/boot_splash/image<class_ProjectSettings_property_application/boot_splash/image>`.
+Archivo de imagen de la pantalla de presentación de la aplicación (3x PPP). Si se deja vacío, recurrirá a :ref:`ProjectSettings.application/boot_splash/image<class_ProjectSettings_property_application/boot_splash/image>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3449,7 +3449,7 @@ Modo de escala de imagen de pantalla de lanzamiento.
 
 :ref:`bool<class_bool>` **storyboard/use_custom_bg_color** :ref:`🔗<class_EditorExportPlatformIOS_property_storyboard/use_custom_bg_color>`
 
-If ``true``, :ref:`storyboard/custom_bg_color<class_EditorExportPlatformIOS_property_storyboard/custom_bg_color>` is used as a launch screen background color, otherwise the ``application/boot_splash/bg_color`` project setting is used.
+Si es ``true``, :ref:`storyboard/custom_bg_color<class_EditorExportPlatformIOS_property_storyboard/custom_bg_color>` se utiliza como color de fondo de la pantalla de presentación; de lo contrario, se utiliza la configuración del proyecto ``application/boot_splash/bg_color``.
 
 .. rst-class:: classref-item-separator
 

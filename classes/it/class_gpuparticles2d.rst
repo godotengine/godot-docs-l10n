@@ -27,9 +27,9 @@ Tutorial
 
 - :doc:`Sistema di particelle (2D) <../tutorials/2d/particle_systems_2d>`
 
-- `Demo di particelle in 2D <https://godotengine.org/asset-library/asset/2724>`__
+- `Demo di particelle in 2D <https://store.godotengine.org/asset/godot-foundation/particles-2d-demo/>`__
 
-- `Demo 2D Dodge The Creeps (utilizza GPUParticles2D per la scia dietro il giocatore) <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo 2D Dodge The Creeps (utilizza GPUParticles2D per la scia dietro il giocatore) <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

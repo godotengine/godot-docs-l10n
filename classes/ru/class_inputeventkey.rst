@@ -114,11 +114,11 @@ InputEventKey
 - |void| **set_key_label**\ (\ value\: :ref:`Key<enum_@GlobalScope_Key>`\ )
 - :ref:`Key<enum_@GlobalScope_Key>` **get_key_label**\ (\ )
 
-Represents the localized label printed on the key in the current keyboard layout, which corresponds to one of the :ref:`Key<enum_@GlobalScope_Key>` constants or any valid Unicode character. Key labels are meant for key prompts.
+Представляет локализованную метку, нанесённую на клавишу в текущей раскладке клавиатуры; она соответствует одной из констант перечисления :ref:`Key<enum_@GlobalScope_Key>` или любому допустимому символу Unicode. Метки клавиш предназначены для отображения подсказок.
 
-For keyboard layouts with a single label on the key, it is equivalent to :ref:`keycode<class_InputEventKey_property_keycode>`.
+Для раскладок, в которых на клавише присутствует только одна метка, это значение эквивалентно :ref:`keycode<class_InputEventKey_property_keycode>`.
 
-To get a human-readable representation of the **InputEventKey**, use ``OS.get_keycode_string(event.key_label)`` where ``event`` is the **InputEventKey**.
+Чтобы получить удобочитаемое представление **InputEventKey**, используйте ``OS.get_keycode_string(event.key_label)``, где ``event`` — это объект **InputEventKey**.
 
 .. code:: text
 
@@ -142,9 +142,9 @@ To get a human-readable representation of the **InputEventKey**, use ``OS.get_ke
 - |void| **set_keycode**\ (\ value\: :ref:`Key<enum_@GlobalScope_Key>`\ )
 - :ref:`Key<enum_@GlobalScope_Key>` **get_keycode**\ (\ )
 
-Latin label printed on the key in the current keyboard layout, which corresponds to one of the :ref:`Key<enum_@GlobalScope_Key>` constants. Key codes are meant for shortcuts expressed with a standard Latin keyboard, such as :kbd:`Ctrl + S` for a "Save" shortcut.
+Латинский символ, нанесённый на клавишу в текущей раскладке клавиатуры; соответствует одной из констант перечисления :ref:`Key<enum_@GlobalScope_Key>`. Коды клавиш используются для обозначения сочетаний клавиш, основанных на стандартной латинской раскладке — например, :kbd:`Ctrl + S` для команды «Сохранить».
 
-To get a human-readable representation of the **InputEventKey**, use ``OS.get_keycode_string(event.keycode)`` where ``event`` is the **InputEventKey**.
+Чтобы получить понятное для пользователя текстовое представление **InputEventKey**, воспользуйтесь методом ``OS.get_keycode_string(event.keycode)``, где ``event`` — это объект **InputEventKey**.
 
 .. code:: text
 

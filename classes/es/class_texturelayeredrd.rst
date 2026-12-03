@@ -25,7 +25,7 @@ Clase base para :ref:`Texture2DArrayRD<class_Texture2DArrayRD>`, :ref:`TextureCu
 Tutoriales
 --------------------
 
-- `Demostración de textura de cómputo <https://godotengine.org/asset-library/asset/2764>`__
+- `Demostración de textura de cómputo <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

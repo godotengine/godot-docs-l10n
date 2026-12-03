@@ -336,7 +336,7 @@ enum **ControlState**: :ref:`🔗<enum_EditorSpinSlider_ControlState>`
 
 :ref:`Color<class_Color>` **label_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_EditorSpinSlider_theme_color_label_color>`
 
-Font color of the left label (see :ref:`label<class_EditorSpinSlider_property_label>`).
+Цвет шрифта левого label'а (см. :ref:`label<class_EditorSpinSlider_property_label>`).
 
 .. rst-class:: classref-item-separator
 
@@ -348,7 +348,7 @@ Font color of the left label (see :ref:`label<class_EditorSpinSlider_property_la
 
 :ref:`Color<class_Color>` **read_only_label_color** = ``Color(0, 0, 0, 1)`` :ref:`🔗<class_EditorSpinSlider_theme_color_read_only_label_color>`
 
-Font color of the left label, when :ref:`read_only<class_EditorSpinSlider_property_read_only>` is enabled.
+Цвет шрифта левого Label'а, когда включен параметр :ref:`read_only<class_EditorSpinSlider_property_read_only>`.
 
 .. rst-class:: classref-item-separator
 
@@ -360,7 +360,7 @@ Font color of the left label, when :ref:`read_only<class_EditorSpinSlider_proper
 
 :ref:`int<class_int>` **line_edit_margin** = ``0`` :ref:`🔗<class_EditorSpinSlider_theme_constant_line_edit_margin>`
 
-Left margin of the internal :ref:`LineEdit<class_LineEdit>`, used to align text.
+Левый отступ внутреннего :ref:`LineEdit<class_LineEdit>`, используемый для выравнивания текста.
 
 .. rst-class:: classref-item-separator
 
@@ -372,7 +372,7 @@ Left margin of the internal :ref:`LineEdit<class_LineEdit>`, used to align text.
 
 :ref:`int<class_int>` **line_edit_margin_empty** = ``0`` :ref:`🔗<class_EditorSpinSlider_theme_constant_line_edit_margin_empty>`
 
-Left margin of the internal :ref:`LineEdit<class_LineEdit>`, when :ref:`label<class_EditorSpinSlider_property_label>` is empty.
+Левый отступ внутреннего :ref:`LineEdit<class_LineEdit>`, когда :ref:`label<class_EditorSpinSlider_property_label>` пуст.
 
 .. rst-class:: classref-item-separator
 
@@ -408,7 +408,7 @@ Left margin of the internal :ref:`LineEdit<class_LineEdit>`, when :ref:`label<cl
 
 :ref:`StyleBox<class_StyleBox>` **label_bg** :ref:`🔗<class_EditorSpinSlider_theme_style_label_bg>`
 
-Background stylebox for the left label, displayed when :ref:`flat<class_EditorSpinSlider_property_flat>` is enabled.
+StyleBox фона для левого Label'а; отображается, когда включен параметр :ref:`flat<class_EditorSpinSlider_property_flat>`.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

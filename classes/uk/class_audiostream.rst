@@ -25,11 +25,11 @@ AudioStream
 
 - :doc:`Звукові потоки <../tutorials/audio/audio_streams>`
 
-- `Демонстрація аудіогенератора <https://godotengine.org/asset-library/asset/2759>`__
+- `Демонстрація аудіогенератора <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
-- `Демонстраційний запис аудіо з мікрофона <https://godotengine.org/asset-library/asset/2760>`__
+- `Демонстраційний запис аудіо з мікрофона <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
-- `Демонстрація візуалізатора аудіоспектру <https://godotengine.org/asset-library/asset/2762>`__
+- `Демонстрація візуалізатора аудіоспектру <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -171,7 +171,7 @@ AudioStream
 
 **Застаріло:** This method is not used by the engine.
 
-Override this method to customize the name assigned to this audio stream.
+Перевизначте цей метод, щоб налаштувати назву, призначену цьому аудіопотоку. Не використовувався двигуном.
 
 .. rst-class:: classref-item-separator
 

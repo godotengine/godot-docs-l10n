@@ -790,29 +790,29 @@ Renvoie l'index de la **première** occurrence de l'objet ``what`` dans ce table
 
 :ref:`int<class_int>` **find_custom**\ (\ callable\: :ref:`Callable<class_Callable>`, from\: :ref:`int<class_int>` = 0\ ) |const| :ref:`🔗<class_Array_method_find_custom>`
 
-Returns the index of the **first** element in the array that causes ``callable`` to return ``true``, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the end of the array.
+Renvoie l'index du **premier** élément du tableau qui cause la méthode ``method`` de renvoyer ``true``, ou ``-1`` s'il n'y en a aucun. Le début de la recherche peut être spécifié avec ``from``, continuant vers la fin du tableau.
 
-\ ``callable`` takes an element of the array and returns a :ref:`bool<class_bool>`.
+\ ``method`` est un objet appelable qui attend un élément du tableau et renvoie un :ref:`bool<class_bool>`.
 
-\ **Note:** If you just want to know whether the array contains *anything* that satisfies ``callable``, use :ref:`any()<class_Array_method_any>`.
+\ **Note :** Si vous voulez juste savoir si le tableau contient *quelque chose* qui satisfait ``callable``, utilisez :ref:`any()<class_Array_method_any>`.
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    func is_even(number):
-        return number % 2 == 0
+    func est_pair(nombre):
+        return nombre % 2 == 0
 
     func _ready():
-        print([1, 3, 4, 7].find_custom(is_even.bind())) # Prints 2
+        print([1, 3, 4, 7].find_custom(est_pair.bind())) # Affiche 2
 
-    # Another example using `bind()` to pass an additional parameter:
-    func is_specific_number(number, expected):
-        return number == expected
+    # Autre exemple utilisant `bind()` pour passer un paramètre supplémentaire :
+    func est_nombre_particulier(nombre, attendu):
+        return nombre == attendu
 
     func _ready():
-        print([1, 3, 4, 7].find_custom(is_specific_number.bind(4))) # Prints 2
+        print([1, 3, 4, 7].find_custom(est_nombre_particulier.bind(4))) # Affiche 2
 
 
 
@@ -1033,22 +1033,22 @@ En GDScript, les tableaux sont automatiquement en lecture seule s'ils sont décl
 
 :ref:`Array<class_Array>` **map**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_map>`
 
-Calls the given :ref:`Callable<class_Callable>` for each element in the array and returns a new array filled with values returned by the ``callable``.
+Appelle le :ref:`Callable<class_Callable>` donné pour chaque élément dans le tableau et renvoie un nouveau tableau rempli de valeurs renvoyées par la méthode ``method``\ 
 
-The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and can return any :ref:`Variant<class_Variant>`.
+La méthode ``method`` devrait prendre un paramètre :ref:`Variant<class_Variant>` (l'élément actuel du tableau) et peut renvoyer n'importe quel :ref:`Variant<class_Variant>`.
 
 ::
 
-    func double(number):
-        return number * 2
+    func doubler(nombre):
+        return nombre * 2
 
     func _ready():
-        print([1, 2, 3].map(double)) # Prints [2, 4, 6]
+        print([1, 2, 3].map(doubler)) # Affiche [2, 4, 6]
 
-        # Same as above, but using a lambda function.
+        # La même qu'au dessus, mais en utilisant une fonction lambda.
         print([1, 2, 3].map(func(element): return element * 2))
 
-See also :ref:`filter()<class_Array_method_filter>`, :ref:`reduce()<class_Array_method_reduce>`, :ref:`any()<class_Array_method_any>` and :ref:`all()<class_Array_method_all>`.
+Voir aussi :ref:`filter()<class_Array_method_filter>`, :ref:`reduce()<class_Array_method_reduce>`, :ref:`any()<class_Array_method_any>` et :ref:`all()<class_Array_method_all>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1291,7 +1291,7 @@ Renvoie l'index de la **dernière** occurrence de l'objet\ ``what`` dans ce tabl
 
 :ref:`int<class_int>` **rfind_custom**\ (\ callable\: :ref:`Callable<class_Callable>`, from\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_Array_method_rfind_custom>`
 
-Returns the index of the **last** element of the array that causes ``callable`` to return ``true``, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the beginning of the array. This method is the reverse of :ref:`find_custom()<class_Array_method_find_custom>`.
+Renvoie l'index du **dernier** élément du tableau qui fait que ``method`` renvoie ``true``, ou ``-1`` s'il n'y en a pas. Le début de la recherche peut être spécifié avec ``from``, continuant vers le début du tableau. Cette méthode est l'inverse de :ref:`find_custom()<class_Array_method_find_custom>`.
 
 .. rst-class:: classref-item-separator
 

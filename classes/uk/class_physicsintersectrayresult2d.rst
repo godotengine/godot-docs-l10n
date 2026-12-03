@@ -7,18 +7,18 @@ PhysicsIntersectRayResult2D
 
 **Успадковує:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the result of a ray intersection query.
+Представляємо результат запиту 2D.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-This object contains the intersection information produced by :ref:`PhysicsDirectSpaceState2D.intersect_ray_into()<class_PhysicsDirectSpaceState2D_method_intersect_ray_into>`.
+Цей об’єкт містить відомості про перетин, створені методом :ref:`PhysicsDirectSpaceState2D.intersect_ray_into()<class_PhysicsDirectSpaceState2D_method_intersect_ray_into>`.
 
-After calling :ref:`PhysicsDirectSpaceState2D.intersect_ray_into()<class_PhysicsDirectSpaceState2D_method_intersect_ray_into>`, the fields of this object will be populated with the hit information if the ray intersects a shape. If no intersection occurred, the values remain unchanged from the previous state.
+Після виклику :ref:`PhysicsDirectSpaceState2D.intersect_ray_into()<class_PhysicsDirectSpaceState2D_method_intersect_ray_into>` поля цього об’єкта буде заповнено відомостями про влучання, якщо промінь перетинає форму. Якщо перетину не відбулося, значення залишаються незмінними з попереднього стану.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примітка:** Для найкращої продуктивності рекомендується створити цей об’єкт заздалегідь, зберігати його й повторно використовувати для кожного наступного запиту.
 
 .. rst-class:: classref-reftable-group
 
@@ -61,7 +61,7 @@ After calling :ref:`PhysicsDirectSpaceState2D.intersect_ray_into()<class_Physics
 
 - :ref:`Object<class_Object>` **get_collider**\ (\ )
 
-The colliding object.
+Повертає об'єкт Collider.
 
 .. rst-class:: classref-item-separator
 
@@ -77,7 +77,7 @@ The colliding object.
 
 - :ref:`int<class_int>` **get_collider_id**\ (\ )
 
-The colliding object's ID.
+Режим культування для використання.
 
 .. rst-class:: classref-item-separator
 
@@ -93,7 +93,7 @@ The colliding object's ID.
 
 - :ref:`RID<class_RID>` **get_collider_rid**\ (\ )
 
-The intersecting object's :ref:`RID<class_RID>`.
+Повернення об'єкта :ref:`RID<class_RID>`.
 
 .. rst-class:: classref-item-separator
 
@@ -109,7 +109,7 @@ The intersecting object's :ref:`RID<class_RID>`.
 
 - :ref:`int<class_int>` **get_collider_shape**\ (\ )
 
-The shape index of the colliding shape.
+Актуальна форма, яка належить цій формі зіткнення.
 
 .. rst-class:: classref-item-separator
 
@@ -125,7 +125,7 @@ The shape index of the colliding shape.
 
 - :ref:`Vector2<class_Vector2>` **get_normal**\ (\ )
 
-The object's surface normal at the intersection point, or ``Vector2(0, 0)`` if the ray starts inside the shape and :ref:`PhysicsRayQueryParameters2D.hit_from_inside<class_PhysicsRayQueryParameters2D_property_hit_from_inside>` is ``true``.
+Нормаль поверхні об’єкта в точці перетину або ``Vector2(0, 0)``, якщо промінь починається всередині форми й :ref:`PhysicsRayQueryParameters2D.hit_from_inside<class_PhysicsRayQueryParameters2D_property_hit_from_inside>` має значення ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -141,7 +141,7 @@ The object's surface normal at the intersection point, or ``Vector2(0, 0)`` if t
 
 - :ref:`Vector2<class_Vector2>` **get_position**\ (\ )
 
-The intersection point.
+Приклад – це відбиття.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

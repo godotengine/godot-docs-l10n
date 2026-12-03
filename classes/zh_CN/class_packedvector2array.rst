@@ -29,7 +29,7 @@ PackedVector2Array
 教程
 ----
 
-- `AStarGrid2D 的网格导航演示 <https://godotengine.org/asset-library/asset/2723>`__
+- `AStarGrid2D 的网格导航演示 <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

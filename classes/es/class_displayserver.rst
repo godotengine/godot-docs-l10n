@@ -2944,11 +2944,11 @@ enum **VSyncMode**: :ref:`🔗<enum_DisplayServer_VSyncMode>`
 
 :ref:`VSyncMode<enum_DisplayServer_VSyncMode>` **VSYNC_DISABLED** = ``0``
 
-No vertical synchronization, which means the engine will display frames as fast as possible (tearing may be visible). Framerate is unlimited (regardless of :ref:`Engine.max_fps<class_Engine_property_max_fps>`).
+Sincronización vertical desactivada, lo que significa que el motor mostrará los fotogramas lo más rápido posible (puede producirse tearing). La velocidad de fotogramas es ilimitada (independientemente de :ref:`Engine.max_fps<class_Engine_property_max_fps>`).
 
 .. classref_note::
 
-    Since the framerate may reach very high values, this can lead to audible coil whine depending on the hardware. To avoid this, cap the framerate with :ref:`Engine.max_fps<class_Engine_property_max_fps>` (lower values result in less coil whine).
+    Como la velocidad de fotogramas puede alcanzar valores muy elevados, esto puede provocar un zumbido audible en las bobinas, dependiendo del hardware. Para evitarlo, limita la velocidad de fotogramas mediante :ref:`Engine.max_fps<class_Engine_property_max_fps>` (cuanto menor sea el valor, menor será el zumbido).
 
 .. _class_DisplayServer_constant_VSYNC_ENABLED:
 
@@ -5849,9 +5849,9 @@ Establece los callbacks de búsqueda del sistema de ayuda nativo.
 
 |void| **hide_toast_notification**\ (\ id\: :ref:`int<class_int>`\ ) :ref:`🔗<class_DisplayServer_method_hide_toast_notification>`
 
-Hides the toast notification with ``id`` returned by :ref:`send_toast_notification()<class_DisplayServer_method_send_toast_notification>`.
+Oculta la notificación toast con el ``id`` devuelto por :ref:`send_toast_notification()<class_DisplayServer_method_send_toast_notification>`.
 
-\ **Note:** This method is only implemented on Windows.
+\ **Nota:** Este método solo está implementado en Windows.
 
 .. rst-class:: classref-item-separator
 

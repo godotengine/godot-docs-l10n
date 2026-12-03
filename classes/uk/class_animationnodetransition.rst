@@ -14,11 +14,11 @@ AnimationNodeTransition
 Опис
 --------
 
-Simple state machine for cases which don't require a more advanced :ref:`AnimationNodeStateMachine<class_AnimationNodeStateMachine>`. Animations can be connected to the inputs and transition times can be specified.
+Простий автомат станів для випадків, де не потрібен складніший :ref:`AnimationNodeStateMachine<class_AnimationNodeStateMachine>`. До входів можна підключати анімації та задавати час переходу.
 
-After setting the request and changing the animation playback, the transition node automatically clears the request on the next process frame by setting its ``transition_request`` value to empty.
+Після встановлення запиту й зміни відтворення анімації вузол переходу автоматично очищає запит у наступному кадрі обробки, встановлюючи ``transition_request`` у порожнє значення.
 
-\ **Note:** When using a cross-fade, ``current_state`` and ``current_index`` change to the next state immediately after the cross-fade begins.
+\ **Примітка:** Під час перехресного згасання ``current_state`` і ``current_index`` змінюються на наступний стан одразу після початку згасання.
 
 
 .. tabs::
@@ -53,7 +53,7 @@ After setting the request and changing the animation playback, the transition no
 
 
 
-Optionally, signals can be used by setting an :ref:`AnimationNodeObserverTransition<class_AnimationNodeObserverTransition>` through :ref:`AnimationTree<class_AnimationTree>`.
+За бажанням можна використовувати сигнали, задавши :ref:`AnimationNodeObserverTransition<class_AnimationNodeObserverTransition>` через :ref:`AnimationTree<class_AnimationTree>`.
 
 
 .. tabs::
@@ -77,9 +77,9 @@ Optionally, signals can be used by setting an :ref:`AnimationNodeObserverTransit
 
 - :doc:`Використання Дерева анімації <../tutorials/animation/animation_tree>`
 
-- `Демонстрація 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демонстрація 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

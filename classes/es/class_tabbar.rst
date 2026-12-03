@@ -433,7 +433,7 @@ Size tabs equally, expanding to the full width of the tab bar if there is room, 
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_MAX** = ``4``
 
-Represents the size of the :ref:`SizingMode<enum_TabBar_SizingMode>` enum.
+Representa el tamaño de la enumeración :ref:`SizingMode<enum_TabBar_SizingMode>`.
 
 .. rst-class:: classref-item-separator
 

@@ -7,9 +7,9 @@ AudioEffectReverb
 
 **Hérite de :** :ref:`AudioEffect<class_AudioEffect>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Adds a reverberation audio effect to an audio bus.
+Ajoute un effet audio de réverbération à un bus audio.
 
-Emulates an echo by playing a blurred version of the input audio.
+Émule un écho en jouant une version floue de l'audio d'entrée.
 
 .. rst-class:: classref-introduction-group
 
@@ -29,7 +29,7 @@ Tutoriels
 
 - :doc:`Effets audio <../tutorials/audio/audio_effects>`
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

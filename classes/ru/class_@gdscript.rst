@@ -96,9 +96,9 @@
 
 **INF** = ``inf`` :ref:`🔗<class_@GDScript_constant_INF>`
 
-Positive floating-point infinity. This is the result of floating-point division when the divisor is ``0.0``. For negative infinity, use ``-INF``. Dividing by ``-0.0`` will result in negative infinity if the numerator is positive, so dividing by ``0.0`` is not the same as dividing by ``-0.0`` (despite ``0.0 == -0.0`` returning ``true``).
+Положительная бесконечность для чисел с плавающей запятой. Такой результат получается при делении числа с плавающей запятой на ``0.0``. Для обозначения отрицательной бесконечности используется ``-INF``. Деление на ``-0,0`` приведет к отрицательной бесконечности, если числитель положительный, поэтому деление на ``0,0`` — это не то же самое, что деление на ``-0,0`` (несмотря на то, что ``0,0 == -0,0`` возвращает ``true``).
 
-\ **Warning:** Numeric infinity is only a concept with floating-point numbers, and has no equivalent for integers. Dividing an integer number by ``0`` will not result in :ref:`INF<class_@GDScript_constant_INF>` and will result in a run-time error instead. Casting ``INF`` or ``-INF`` to an integer (\ ``int(INF)`` or equivalent) is **undefined behavior**.
+\ **Предупреждение:** Понятие бесконечности применимо только к числам с плавающей запятой; для целых чисел аналога не существует. Деление целого числа на ``0`` не приводит к получению :ref:`INF<class_@GDScript_constant_INF>`, а вызывает ошибку во время выполнения программы. Приведение ``INF`` или ``-INF`` к целому типу (например, через ``int(INF)`` или аналогичные конструкции) является **неопределенным поведением**.
 
 .. _class_@GDScript_constant_NAN:
 
@@ -106,11 +106,11 @@ Positive floating-point infinity. This is the result of floating-point division 
 
 **NAN** = ``nan`` :ref:`🔗<class_@GDScript_constant_NAN>`
 
-"Not a Number", an invalid floating-point value. It is returned by some invalid operations, such as dividing floating-point ``0.0`` by ``0.0``.
+«Not a Number» (не число) — это некорректное значение с плавающей запятой. Оно возникает в результате выполнения некоторых недопустимых операций, например, при делении числа с плавающей запятой ``0.0`` на ``0.0``.
 
-\ :ref:`NAN<class_@GDScript_constant_NAN>` has special properties, including that ``!=`` always returns ``true``, while other comparison operators always return ``false``. This is true even when comparing with itself (\ ``NAN == NAN`` returns ``false`` and ``NAN != NAN`` returns ``true``). Due to this, you must use :ref:`@GlobalScope.is_nan()<class_@GlobalScope_method_is_nan>` to check whether a number is equal to :ref:`NAN<class_@GDScript_constant_NAN>`.
+\ :ref:`NAN<class_@GDScript_constant_NAN>` обладает особыми свойствами: оператор ``!=`` при её участии всегда возвращает ``true``, тогда как остальные операторы сравнения — всегда ``false``. Это справедливо даже при сравнении с самим собой (выражение ``NAN == NAN`` вернёт ``false``, а ``NAN != NAN`` — ``true``). В связи с этим для проверки того, является ли число значением :ref:`NAN<class_@GDScript_constant_NAN>`, необходимо использовать метод :ref:`@GlobalScope.is_nan()<class_@GlobalScope_method_is_nan>`.
 
-\ **Warning:** "Not a Number" is only a concept with floating-point numbers, and has no equivalent for integers. Dividing an integer ``0`` by ``0`` will not result in :ref:`NAN<class_@GDScript_constant_NAN>` and will result in a run-time error instead. Casting ``NAN`` to an integer (\ ``int(NAN)`` or equivalent) is **undefined behavior**.
+\ **Предупреждение:** Понятие «Not a Number» применимо только к числам с плавающей запятой; для целых чисел аналога не существует. Деление целого числа ``0`` на ``0`` не приводит к получению :ref:`NAN<class_@GDScript_constant_NAN>`, а вызывает ошибку во время выполнения программы. Приведение ``NAN`` к целому типу (например, через ``int(NAN)`` или аналогичные конструкции) приводит к **неопределённому поведению**.
 
 .. rst-class:: classref-section-separator
 
@@ -282,26 +282,26 @@ Positive floating-point infinity. This is the result of floating-point division 
 
 **@export_enum**\ (\ names\: :ref:`String<class_String>`, ...\ ) |vararg| :ref:`🔗<class_@GDScript_annotation_@export_enum>`
 
-Export an :ref:`int<class_int>`, :ref:`String<class_String>`, :ref:`StringName<class_StringName>`, :ref:`Array<class_Array>`\ \[:ref:`int<class_int>`\ \], :ref:`Array<class_Array>`\ \[:ref:`String<class_String>`\ \], :ref:`Array<class_Array>`\ \[:ref:`StringName<class_StringName>`\ \], :ref:`PackedByteArray<class_PackedByteArray>`, :ref:`PackedInt32Array<class_PackedInt32Array>`, :ref:`PackedInt64Array<class_PackedInt64Array>`, or :ref:`PackedStringArray<class_PackedStringArray>` property as an enumerated list of options (or an array of options). If the property is an :ref:`int<class_int>`, then the index of the value is stored, in the same order the values are provided. You can add explicit values using a colon. If the property is a :ref:`String<class_String>`, then the value is stored.
+Экспортирует свойство типа :ref:`int<class_int>`, :ref:`String<class_String>`, :ref:`StringName<class_StringName>`, :ref:`Array<class_Array>`\ \[:ref:`int<class_int>`\ \], :ref:`Array<class_Array>`\ \[:ref:`String<class_String>`\ \], :ref:`Array<class_Array>`\ \[:ref:`StringName<class_StringName>`\ \], :ref:`PackedByteArray<class_PackedByteArray>`, :ref:`PackedInt32Array<class_PackedInt32Array>`, :ref:`PackedInt64Array<class_PackedInt64Array>` или :ref:`PackedStringArray<class_PackedStringArray>` в виде перечисляемого списка (или массива) вариантов выбора. Если свойство имеет тип :ref:`int<class_int>`, то сохраняется индекс выбранного значения (в том порядке, в котором они были указаны). С помощью двоеточия можно задать явные значения. Если свойство имеет тип :ref:`String<class_String>`, то сохраняется само значение.
 
-See also :ref:`@GlobalScope.PROPERTY_HINT_ENUM<class_@GlobalScope_constant_PROPERTY_HINT_ENUM>`.
+См. также :ref:`@GlobalScope.PROPERTY_HINT_ENUM<class_@GlobalScope_constant_PROPERTY_HINT_ENUM>`.
 
 ::
 
-    @export_enum("Warrior", "Magician", "Thief") var character_class: int
-    @export_enum("Slow:30", "Average:60", "Very Fast:200") var character_speed: int
-    @export_enum("Rebecca", "Mary", "Leah") var character_name: String
+    @export_enum("Воин", "Маг", "Вор") var character_class: int
+    @export_enum("Медленный:30", "Средний:60", "Очень быстрый:200") var character_speed: int
+    @export_enum("Ребекка", "Мэри", "Лия") var character_name: String
 
-    @export_enum("Sword", "Spear", "Mace") var character_items: Array[int]
+    @export_enum("Меч", "Копьё", "Булава") var character_items: Array[int]
     @export_enum("double_jump", "climb", "dash") var character_skills: Array[String]
 
-If you want to set an initial value, you must specify it explicitly:
+Если вы хотите задать начальное значение, его необходимо указать явно:
 
 ::
 
-    @export_enum("Rebecca", "Mary", "Leah") var character_name: String = "Rebecca"
+    @export_enum("Ребекка", "Мэри", "Лия") var character_name: String = "Ребекка"
 
-If you want to use named GDScript enums, then use :ref:`@export<class_@GDScript_annotation_@export>` instead:
+Если вы хотите использовать именованные перечисления (enums) в GDScript, то вместо этого воспользуйтесь :ref:`@export<class_@GDScript_annotation_@export>`:
 
 ::
 

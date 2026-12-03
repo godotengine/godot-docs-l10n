@@ -310,9 +310,9 @@ Signal
 
 :ref:`int<class_int>` **connect**\ (\ callable\: :ref:`Callable<class_Callable>`, flags\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_Signal_method_connect>`
 
-Connects this signal to the specified ``callable``. Optional ``flags`` can be also added to configure the connection's behavior (see :ref:`ConnectFlags<enum_Object_ConnectFlags>` constants). You can provide additional arguments to the connected ``callable`` by using :ref:`Callable.bind()<class_Callable_method_bind>`. Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` if the signal was successfully connected, or :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the :ref:`Callable<class_Callable>` is null or invalid.
+Подключает данный сигнал к указанному ``callable``. Также можно добавить необязательные ``flags`` для настройки поведения соединения (см. константы :ref:`ConnectFlags<enum_Object_ConnectFlags>`). С помощью метода :ref:`Callable.bind()<class_Callable_method_bind>` можно передать дополнительные аргументы подключаемому ``callable``. Возвращает :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` в случае успешного подключения сигнала или :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>`, если :ref:`Callable<class_Callable>` является нулевым (null) или недействительным.
 
-A signal can only be connected once to the same :ref:`Callable<class_Callable>`. If the signal is already connected, this method returns :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` and prints an error, unless the signal is connected with :ref:`Object.CONNECT_REFERENCE_COUNTED<class_Object_constant_CONNECT_REFERENCE_COUNTED>`. To prevent this, use :ref:`is_connected()<class_Signal_method_is_connected>` first to check for existing connections.
+Один и тот же :ref:`Callable<class_Callable>` можно подключить к сигналу только один раз. Если сигнал уже подключен, данный метод возвращает :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` и выводит сообщение об ошибке (за исключением случаев, когда сигнал был подключен с использованием флага :ref:`Object.CONNECT_REFERENCE_COUNTED<class_Object_constant_CONNECT_REFERENCE_COUNTED>`). Чтобы избежать этого, предварительно проверьте наличие существующих соединений с помощью метода :ref:`is_connected()<class_Signal_method_is_connected>`.
 
 ::
 
@@ -320,9 +320,9 @@ A signal can only be connected once to the same :ref:`Callable<class_Callable>`.
         button.pressed.connect(_on_pressed.bind(button))
 
     func _on_pressed(button):
-        print(button.name, " was pressed")
+        print(button.name, " была нажата")
 
-\ **Note:** If the ``callable``'s object is freed, the connection will be lost.
+\ **Примечание:** Если объект, связанный с ``callable``, будет освобождён, соединение будет утрачено.
 
 .. rst-class:: classref-item-separator
 
@@ -334,7 +334,7 @@ A signal can only be connected once to the same :ref:`Callable<class_Callable>`.
 
 |void| **disconnect**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) :ref:`🔗<class_Signal_method_disconnect>`
 
-Disconnects this signal from the specified :ref:`Callable<class_Callable>`. If the connection does not exist, prints an error. Use :ref:`is_connected()<class_Signal_method_is_connected>` to make sure that the connection exists.
+Отключает этот сигнал от указанного :ref:`Callable<class_Callable>`. Если соединение не существует, выводится ошибка. Используйте :ref:`is_connected()<class_Signal_method_is_connected>`, чтобы убедиться в наличии соединения.
 
 .. rst-class:: classref-item-separator
 

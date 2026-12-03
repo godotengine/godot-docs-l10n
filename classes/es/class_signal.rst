@@ -12,9 +12,9 @@ Un tipo incorporado que representa una señal de un :ref:`Object<class_Object>`.
 Descripción
 ----------------------
 
-**Signal** is a built-in :ref:`Variant<class_Variant>` type that represents a signal of an :ref:`Object<class_Object>` instance. Like all :ref:`Variant<class_Variant>` types, it can be stored in variables and passed to functions. Signals allow all connected :ref:`Callable<class_Callable>`\ s (and by extension their respective objects) to listen and react to events, without directly referencing one another. This keeps the code flexible and easier to manage. You can check whether an :ref:`Object<class_Object>` has a given signal name using :ref:`Object.has_signal()<class_Object_method_has_signal>`.
+**Signal** es un tipo :ref:`Variant<class_Variant>` integrado que representa una señal de una instancia de :ref:`Object<class_Object>`. Al igual que todos los tipos :ref:`Variant<class_Variant>`, puede almacenarse en variables y pasarse a funciones. Las señales permiten que todos los :ref:`Callable<class_Callable>` conectados (y, por extensión, sus respectivos objetos) escuchen y reaccionen a eventos sin necesidad de hacer referencia directa unos a otros. Esto hace que el código sea más flexible y fácil de gestionar. Puedes comprobar si un :ref:`Object<class_Object>` tiene una señal con un nombre determinado mediante :ref:`Object.has_signal()<class_Object_method_has_signal>`.
 
-In GDScript, signals can be declared with the ``signal`` keyword. In C#, you may use the ``[Signal]`` attribute on a delegate.
+En GDScript, las señales se pueden declarar con la palabra clave ``signal``. En C#, se puede utilizar el atributo ``[Signal]`` en un delegado.
 
 
 .. tabs::
@@ -23,8 +23,8 @@ In GDScript, signals can be declared with the ``signal`` keyword. In C#, you may
 
     signal attacked
 
-    # Additional arguments may be declared.
-    # These arguments must be passed when the signal is emitted.
+    # Se pueden declarar argumentos adicionales.
+    # Estos argumentos deben pasarse al emitir la señal.
     signal item_dropped(item_name, amount)
 
  .. code-tab:: csharp
@@ -32,14 +32,14 @@ In GDScript, signals can be declared with the ``signal`` keyword. In C#, you may
     [Signal]
     delegate void AttackedEventHandler();
 
-    // Additional arguments may be declared.
-    // These arguments must be passed when the signal is emitted.
+    // Se pueden declarar argumentos adicionales.
+    // Estos argumentos deben pasarse al emitir la señal.
     [Signal]
     delegate void ItemDroppedEventHandler(string itemName, int amount);
 
 
 
-Connecting signals is one of the most common operations in Godot and the API gives many options to do so, which are described further down. The code block below shows the recommended approach.
+Conectar una señal es una de las operaciones más comunes en Godot y la API ofrece muchas opciones para hacerlo, que se describen más adelante. El bloque de código a continuación muestra el enfoque recomendado.
 
 
 .. tabs::
@@ -48,51 +48,51 @@ Connecting signals is one of the most common operations in Godot and the API giv
 
     func _ready():
         var button = Button.new()
-        # `button_down` here is a Signal Variant type. We therefore call the Signal.connect() method, not Object.connect().
-        # See discussion below for a more in-depth overview of the API.
+        # Aquí, `button_down` es un tipo de variante de Signal, y por lo tanto llamamos al método Signal.connect(), no a Object.connect().
+        # Consulta la explicación siguiente para obtener una descripción más detallada de la API.
         button.button_down.connect(_on_button_down)
 
-        # This assumes that a `Player` class exists, which defines a `hit` signal.
+        # Se asume que existe una clase `Player` que define una señal `hit`.
         var player = Player.new()
-        # We use Signal.connect() again, and we also use the Callable.bind() method,
-        # which returns a new Callable with the parameter binds.
-        player.hit.connect(_on_player_hit.bind("sword", 100))
+        # Volvemos a utilizar Signal.connect() y también usamos el método Callable.bind(),
+        # que devuelve un nuevo Callable con los parámetros vinculados.
+        player.hit.connect(_on_player_hit.bind("espada", 100))
 
     func _on_button_down():
-        print("Button down!")
+        print("¡Botón pulsado!")
 
     func _on_player_hit(weapon_type, damage):
-        print("Hit with weapon %s for %d damage." % [weapon_type, damage])
+        print("Golpeado con el arma %s, que inflige %d de daño." % [weapon_type, damage])
 
  .. code-tab:: csharp
 
     public override void _Ready()
     {
         var button = new Button();
-        // C# supports passing signals as events, so we can use this idiomatic construct:
+        // C# permite utilizar señales como eventos, por lo que podemos utilizar esta sintaxis habitual:
         button.ButtonDown += OnButtonDown;
 
-        // This assumes that a `Player` class exists, which defines a `Hit` signal.
+        // Se asume que existe una clase `Player` que define una señal `Hit`.
         var player = new Player();
-        // We can use lambdas when we need to bind additional parameters.
-        player.Hit += () => OnPlayerHit("sword", 100);
+        // Podemos utilizar expresiones lambda cuando necesitamos vincular parámetros adicionales.
+        player.Hit += () => OnPlayerHit("espada", 100);
     }
 
     private void OnButtonDown()
     {
-        GD.Print("Button down!");
+        GD.Print("¡Botón pulsado!");
     }
 
     private void OnPlayerHit(string weaponType, int damage)
     {
-        GD.Print($"Hit with weapon {weaponType} for {damage} damage.");
+        GD.Print($"Golpeado con el arma {weaponType}, que inflige {damage} de daño.");
     }
 
 
 
-\ ``Object.connect()`` **or** ``Signal.connect()``\ **?**\ 
+\ ``Object.connect()`` **o** ``Signal.connect()``\ **?**\ 
 
-As seen above, the recommended method to connect signals is not :ref:`Object.connect()<class_Object_method_connect>`. The code block below shows the four options for connecting signals, using either this legacy method or the recommended :ref:`connect()<class_Signal_method_connect>`, and using either an implicit :ref:`Callable<class_Callable>` or a manually defined one.
+Como se ha visto anteriormente, el método recomendado para conectar señales no es :ref:`Object.connect()<class_Object_method_connect>`. El siguiente bloque de código muestra las cuatro opciones para conectar señales, utilizando tanto el método heredado como el método recomendado :ref:`connect()<class_Signal_method_connect>`, y tanto un :ref:`Callable<class_Callable>` implícito como uno definido manualmente.
 
 
 .. tabs::
@@ -101,45 +101,45 @@ As seen above, the recommended method to connect signals is not :ref:`Object.con
 
     func _ready():
         var button = Button.new()
-        # Option 1: Object.connect() with an implicit Callable for the defined function.
+        # Opción 1: Object.connect() con un Callable implícito para la función definida.
         button.connect("button_down", _on_button_down)
-        # Option 2: Object.connect() with a constructed Callable using a target object and method name.
+        # Opción 2: Object.connect() con un Callable construido mediante un objeto de destino y un nombre de método.
         button.connect("button_down", Callable(self, "_on_button_down"))
-        # Option 3: Signal.connect() with an implicit Callable for the defined function.
+        # Opción 3: Signal.connect() con un Callable implícito para la función definida.
         button.button_down.connect(_on_button_down)
-        # Option 4: Signal.connect() with a constructed Callable using a target object and method name.
+        # Opción 4: Signal.connect() con un Callable construido mediante un objeto de destino y un nombre de método.
         button.button_down.connect(Callable(self, "_on_button_down"))
 
     func _on_button_down():
-        print("Button down!")
+        print("¡Botón pulsado!")
 
  .. code-tab:: csharp
 
     public override void _Ready()
     {
         var button = new Button();
-        // Option 1: In C#, we can use signals as events and connect with this idiomatic syntax:
+        // Opción 1: En C#, podemos usar señales como eventos y conectarnos con esta sintaxis habitual:
         button.ButtonDown += OnButtonDown;
-        // Option 2: GodotObject.Connect() with a constructed Callable from a method group.
+        // Opción 2: GodotObject.Connect() con un Callable construido a partir de un grupo de métodos.
         button.Connect(Button.SignalName.ButtonDown, Callable.From(OnButtonDown));
-        // Option 3: GodotObject.Connect() with a constructed Callable using a target object and method name.
+        // Opción 3: GodotObject.Connect() con un Callable construido mediante un objeto de destino y un nombre de método.
         button.Connect(Button.SignalName.ButtonDown, new Callable(this, MethodName.OnButtonDown));
     }
 
     private void OnButtonDown()
     {
-        GD.Print("Button down!");
+        GD.Print("¡Botón pulsado!");
     }
 
 
 
-While all options have the same outcome (\ ``button``'s :ref:`BaseButton.button_down<class_BaseButton_signal_button_down>` signal will be connected to ``_on_button_down``), **option 3** offers the best validation: it will print a compile-time error if either the ``button_down`` **Signal** or the ``_on_button_down`` :ref:`Callable<class_Callable>` are not defined. On the other hand, **option 2** only relies on string names and will only be able to validate either names at runtime: it will generate an error at runtime if ``"button_down"`` is not a signal, or if ``"_on_button_down"`` is not a method in the object ``self``. The main reason for using options 1, 2, or 4 would be if you actually need to use strings (e.g. to connect signals programmatically based on strings read from a configuration file). Otherwise, option 3 is the recommended (and fastest) method.
+Aunque todas las opciones tienen el mismo resultado (la señal :ref:`BaseButton.button_down<class_BaseButton_signal_button_down>` de ``button`` se conectará a ``_on_button_down``), la **opción 3** ofrece la mejor validación: se mostrará un error en tiempo de compilación si no se ha definido la señal **Signal** ``button_down`` o el :ref:`Callable<class_Callable>` ``_on_button_down``. Por otro lado, la **opción 2** solo depende de nombres de strings y solo puede validar los nombres en tiempo de ejecución: se producirá un error de tiempo de ejecución si ``"button_down"`` no es una señal o si ``"_on_button_down"`` no es un método del objeto ``self``. El principal motivo para usar las opciones 1, 2 o 4 sería necesitar strings (por ejemplo, para conectar señales mediante código a partir de strings leídos de un archivo de configuración). De lo contrario, la opción 3 es el método recomendado y más rápido.
 
-\ **Binding and passing parameters:**\ 
+\ **Vincular y pasar parámetros:**\ 
 
-The syntax to bind parameters is through :ref:`Callable.bind()<class_Callable_method_bind>`, which returns a copy of the :ref:`Callable<class_Callable>` with its parameters bound.
+La sintaxis para vincular parámetros utiliza :ref:`Callable.bind()<class_Callable_method_bind>`, que devuelve una copia de :ref:`Callable<class_Callable>` con sus parámetros vinculados.
 
-When calling :ref:`emit()<class_Signal_method_emit>` or :ref:`Object.emit_signal()<class_Object_method_emit_signal>`, the signal parameters can be also passed. The examples below show the relationship between these signal parameters and bound parameters.
+Al llamar a :ref:`emit()<class_Signal_method_emit>` o :ref:`Object.emit_signal()<class_Object_method_emit_signal>`, también se pueden pasar los parámetros de la señal. Los siguientes ejemplos muestran la relación entre estos parámetros y los parámetros vinculados.
 
 
 .. tabs::
@@ -147,43 +147,43 @@ When calling :ref:`emit()<class_Signal_method_emit>` or :ref:`Object.emit_signal
  .. code-tab:: gdscript
 
     func _ready():
-        # This assumes that a `Player` class exists, which defines a `hit` signal.
+        # Se asume que existe una clase `Player` que define una señal `hit`.
         var player = Player.new()
-        # Using Callable.bind().
-        player.hit.connect(_on_player_hit.bind("sword", 100))
+        # Uso de Callable.bind().
+        player.hit.connect(_on_player_hit.bind("espada", 100))
 
-        # Parameters added when emitting the signal are passed first.
-        player.hit.emit("Dark lord", 5)
+        # Los parámetros añadidos al emitir la señal se pasan primero.
+        player.hit.emit("Señor oscuro", 5)
 
-    # We pass two arguments when emitting (`hit_by`, `level`),
-    # and bind two more arguments when connecting (`weapon_type`, `damage`).
+    # Pasamos dos argumentos al emitir (`hit_by`, `level`),
+    # y vinculamos otros dos al conectar (`weapon_type`, `damage`).
     func _on_player_hit(hit_by, level, weapon_type, damage):
-        print("Hit by %s (level %d) with weapon %s for %d damage." % [hit_by, level, weapon_type, damage])
+        print("Golpeado por %s (nivel %d) con el arma %s, que inflige %d de daño." % [hit_by, level, weapon_type, damage])
 
  .. code-tab:: csharp
 
     public override void _Ready()
     {
-        // This assumes that a `Player` class exists, which defines a `Hit` signal.
+        // Se asume que existe una clase `Player` que define una señal `Hit`.
         var player = new Player();
-        // Using lambda expressions that create a closure that captures the additional parameters.
-        // The lambda only receives the parameters defined by the signal's delegate.
-        player.Hit += (hitBy, level) => OnPlayerHit(hitBy, level, "sword", 100);
+        // Utilizamos expresiones lambda que crean una clausura para capturar los parámetros adicionales.
+        // La lambda solo recibe los parámetros definidos por el delegado de la señal.
+        player.Hit += (hitBy, level) => OnPlayerHit(hitBy, level, "espada", 100);
 
-        // Parameters added when emitting the signal are passed first.
-        player.EmitSignal(SignalName.Hit, "Dark lord", 5);
+        // Los parámetros añadidos al emitir la señal se pasan primero.
+        player.EmitSignal(SignalName.Hit, "Señor oscuro", 5);
     }
 
-    // We pass two arguments when emitting (`hit_by`, `level`),
-    // and bind two more arguments when connecting (`weapon_type`, `damage`).
+    // Pasamos dos argumentos al emitir (`hit_by`, `level`),
+    // y vinculamos dos al conectar (`weapon_type`, `damage`).
     private void OnPlayerHit(string hitBy, int level, string weaponType, int damage)
     {
-        GD.Print($"Hit by {hitBy} (level {level}) with weapon {weaponType} for {damage} damage.");
+        GD.Print($"Golpeado por {hitBy} (nivel {level}) con el arma {weaponType}, que inflige {damage} de daño.");
     }
 
 
 
-\ **Note:** In a boolean context, a signal will evaluate to ``false`` if it's null (see :ref:`is_null()<class_Signal_method_is_null>`). Otherwise, a signal will always evaluate to ``true``.
+\ **Nota:** En un contexto booleano, una señal se evalúa como ``false`` si es nula (consulta :ref:`is_null()<class_Signal_method_is_null>`). En caso contrario, siempre se evalúa como ``true``.
 
 .. note::
 
@@ -194,7 +194,7 @@ When calling :ref:`emit()<class_Signal_method_emit>` or :ref:`Object.emit_signal
 Tutoriales
 --------------------
 
-- :doc:`Usar Señales <../getting_started/step_by_step/signals>`
+- :doc:`Usar señales <../getting_started/step_by_step/signals>`
 
 - `Bases de GDScript <../tutorials/scripting/gdscript/gdscript_basics.html#signals>`__
 

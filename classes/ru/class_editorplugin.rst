@@ -893,11 +893,11 @@ enum **AfterGUIInput**: :ref:`🔗<enum_EditorPlugin_AfterGUIInput>`
 
 :ref:`String<class_String>` **_get_plugin_name**\ (\ ) |virtual| |const| :ref:`🔗<class_EditorPlugin_private_method__get_plugin_name>`
 
-Override this method in your plugin to provide the name of the plugin when displayed in the Godot editor.
+Переопределите этот метод в своём плагине, чтобы задать название, которое будет отображаться в редакторе Godot.
 
-For main screen plugins, this appears at the top of the screen, to the right of the "2D", "3D", "Script", "Game", and "Asset Store" buttons.
+Для плагинов, добавляющих вкладки на главный экран, это название отображается в верхней части экрана — справа от кнопок «2D», «3D», «Script», «Game» и «Asset Store».
 
-\ **Note:** Main screen plugins should instead use :ref:`EditorDock.title<class_EditorDock_property_title>` of a main screen dock.
+\ **Примечание:** В случае с плагинами для главного экрана следует использовать свойство :ref:`EditorDock.title<class_EditorDock_property_title>` соответствующей панели (dock).
 
 .. rst-class:: classref-item-separator
 
@@ -1007,9 +1007,9 @@ For main screen plugins, this appears at the top of the screen, to the right of 
 
 **Устарело:** Use :ref:`add_dock()<class_EditorPlugin_method_add_dock>` instead, with :ref:`EditorDock.default_slot<class_EditorDock_property_default_slot>` set to :ref:`EditorDock.DOCK_SLOT_MAIN_SCREEN<class_EditorDock_constant_DOCK_SLOT_MAIN_SCREEN>`.
 
-Return ``true`` if this is a main screen editor plugin (it goes in the workspace selector together with **2D**, **3D**, **Script**, **Game**, and **Asset Store**).
+Возвращает ``true``, если это плагин редактора для главного экрана (он размещается в переключателе рабочих пространств — там же, где находятся **2D**, **3D**, **Script**, **Game** и **Asset Store**).
 
-You can add a main screen dock by using :ref:`EditorDock<class_EditorDock>` with :ref:`EditorDock.DOCK_LAYOUT_MAIN_SCREEN<class_EditorDock_constant_DOCK_LAYOUT_MAIN_SCREEN>` as available layout.
+Вы можете добавить панель на главный экран, используя :ref:`EditorDock<class_EditorDock>` с параметром :ref:`EditorDock.DOCK_LAYOUT_MAIN_SCREEN<class_EditorDock_constant_DOCK_LAYOUT_MAIN_SCREEN>` в качестве варианта компоновки.
 
 .. rst-class:: classref-item-separator
 
@@ -1133,11 +1133,11 @@ You can add a main screen dock by using :ref:`EditorDock<class_EditorDock>` with
 
 **Устарело:** Use :ref:`add_dock()<class_EditorPlugin_method_add_dock>` instead, with :ref:`EditorDock.default_slot<class_EditorDock_property_default_slot>` set to :ref:`EditorDock.DOCK_SLOT_BOTTOM<class_EditorDock_constant_DOCK_SLOT_BOTTOM>`.
 
-Adds a control to the bottom panel (together with Output, Debug, Animation, etc.). Returns a reference to a button that is outside the scene tree. It's up to you to hide/show the button when needed. When your plugin is deactivated, make sure to remove your custom control with :ref:`remove_control_from_bottom_panel()<class_EditorPlugin_method_remove_control_from_bottom_panel>` and free it with :ref:`Node.queue_free()<class_Node_method_queue_free>`.
+Добавляет элемент управления на нижнюю панель (наряду с вкладками «Вывод», «Отладка», «Анимация» и т. д.). Возвращает ссылку на кнопку, которая находится вне дерева сцены. Вы сами должны управлять её отображением (скрывать или показывать) по мере необходимости. При деактивации плагина обязательно удалите созданный вами элемент управления с помощью метода :ref:`remove_control_from_bottom_panel()<class_EditorPlugin_method_remove_control_from_bottom_panel>` и освободите занимаемую им память, вызвав :ref:`Node.queue_free()<class_Node_method_queue_free>`.
 
-\ ``shortcut`` is a shortcut that, when activated, will toggle the bottom panel's visibility. The shortcut object is only set when this control is added to the bottom panel.
+Параметр ``shortcut`` задаёт сочетание клавиш, которое при нажатии переключает видимость нижней панели. Объект сочетания клавиш (shortcut) назначается только в момент добавления элемента управления на нижнюю панель.
 
-\ **Note:** See the default editor bottom panel shortcuts in the Editor Settings for inspiration. By convention, they all use the :kbd:`Alt` modifier.
+\ **Примечание:** Примеры можно найти в настройках редактора (Editor Settings) в разделе сочетаний клавиш для нижней панели. По сложившейся практике, во всех таких сочетаниях используется клавиша-модификатор :kbd:`Alt`.
 
 .. rst-class:: classref-item-separator
 

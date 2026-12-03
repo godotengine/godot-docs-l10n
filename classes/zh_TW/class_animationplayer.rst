@@ -31,7 +31,7 @@ AnimationPlayer
 
 - :doc:`動畫文件索引 <../tutorials/animation/index>`
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -27,9 +27,9 @@ Notez que la position globale (:ref:`Node2D.global_position<class_Node2D_propert
 Tutoriels
 ------------------
 
-- `Démo de jeu de plateforme en 2D <https://godotengine.org/asset-library/asset/2727>`__
+- `Démo de jeu de plateforme en 2D <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `Démo 2D isométrique <https://godotengine.org/asset-library/asset/2718>`__
+- `Démo 2D isométrique <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

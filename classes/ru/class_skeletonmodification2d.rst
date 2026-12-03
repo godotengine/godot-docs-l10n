@@ -118,9 +118,9 @@ SkeletonModification2D
 
 |void| **_draw_editor_gizmo**\ (\ ) |virtual| :ref:`🔗<class_SkeletonModification2D_private_method__draw_editor_gizmo>`
 
-Used for drawing **editor-only** modification gizmos. This function will only be called in the Godot editor and can be overridden to draw custom gizmos.
+Используется для отрисовки вспомогательных элементов (гизмо), предназначенных **только для редактора**. Эта функция вызывается исключительно в редакторе Godot; её можно переопределить для отрисовки пользовательских элементов.
 
-\ **Note:** You will need to use the Skeleton2D from :ref:`SkeletonModificationStack2D.get_skeleton()<class_SkeletonModificationStack2D_method_get_skeleton>` and its draw functions, as the **SkeletonModification2D** resource cannot draw on its own.
+\ **Примечание:** Вам потребуется использовать объект Skeleton2D, полученный через :ref:`SkeletonModificationStack2D.get_skeleton()<class_SkeletonModificationStack2D_method_get_skeleton>`, и его методы отрисовки, поскольку ресурс **SkeletonModification2D** не может выполнять отрисовку самостоятельно.
 
 .. rst-class:: classref-item-separator
 

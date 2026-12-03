@@ -596,7 +596,7 @@ EditorExportPlatformMacOS
 
 :ref:`String<class_String>` **application/icon** :ref:`🔗<class_EditorExportPlatformMacOS_property_application/icon>`
 
-Application icon file. If left empty, it will fall back to :ref:`ProjectSettings.application/config/macos_native_icon<class_ProjectSettings_property_application/config/macos_native_icon>`, and then to :ref:`ProjectSettings.application/config/icon<class_ProjectSettings_property_application/config/icon>`.
+Файл значка приложения. Если оставить поле пустым, будет использовано значение из :ref:`ProjectSettings.application/config/macos_native_icon<class_ProjectSettings_property_application/config/macos_native_icon>`, а если и оно не задано — из :ref:`ProjectSettings.application/config/icon<class_ProjectSettings_property_application/config/icon>`.
 
 .. rst-class:: classref-item-separator
 
@@ -716,7 +716,7 @@ Application icon file. If left empty, it will fall back to :ref:`ProjectSettings
 
 :ref:`String<class_String>` **codesign/apple_team_id** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/apple_team_id>`
 
-Apple Team ID, unique 10-character string. To locate your Team ID check the "Membership details" section in your Apple developer account dashboard, or "Organizational Unit" of your code signing certificate. See `Locate your Team ID <https://developer.apple.com/help/account/manage-your-team/locate-your-team-id>`__.
+Apple Team ID — уникальная строка из 10 символов. Чтобы найти свой Team ID, проверьте раздел «Membership details» (Сведения о членстве) в панели управления вашей учетной записи разработчика Apple или поле «Organizational Unit» (Подразделение организации) в сертификате для подписи кода. См. `Поиск вашего Team ID <https://developer.apple.com/help/account/manage-your-team/locate-your-team-id>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -803,7 +803,7 @@ Apple Team ID, unique 10-character string. To locate your Team ID check the "Mem
 
 :ref:`bool<class_bool>` **codesign/entitlements/address_book** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/entitlements/address_book>`
 
-Enable to allow access to contacts in the user's address book, if it's enabled you should also provide a usage message in the :ref:`privacy/address_book_usage_description<class_EditorExportPlatformMacOS_property_privacy/address_book_usage_description>` option. See `com.apple.security.personal-information.addressbook <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_personal-information_addressbook>`__.
+Включите эту опцию, чтобы разрешить доступ к контактам в адресной книге пользователя. Если она включена, вам также следует предоставить пояснение о целях использования данных в параметре :ref:`privacy/address_book_usage_description<class_EditorExportPlatformMacOS_property_privacy/address_book_usage_description>`. См. `com.apple.security.personal-information.addressbook <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_personal-information_addressbook>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -949,7 +949,7 @@ Enable to allow access to contacts in the user's address book, if it's enabled y
 
 :ref:`Array<class_Array>` **codesign/entitlements/app_sandbox/helper_executables** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/entitlements/app_sandbox/helper_executables>`
 
-List of helper executables to be embedded in the app bundle. Sandboxed apps are limited to execute only these executables. See `Embedding a command-line tool in a sandboxed app <https://developer.apple.com/documentation/xcode/embedding-a-helper-tool-in-a-sandboxed-app>`__.
+Список вспомогательных исполняемых файлов, которые должны быть включены в пакет приложения. В приложениях, работающих в «песочнице» (sandbox), разрешено запускать только эти исполняемые файлы. См. `Встраивание инструмента командной строки в приложение, работающее в «песочнице» <https://developer.apple.com/documentation/xcode/embedding-a-helper-tool-in-a-sandboxed-app>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -997,7 +997,7 @@ List of helper executables to be embedded in the app bundle. Sandboxed apps are 
 
 :ref:`bool<class_bool>` **codesign/entitlements/audio_input** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/entitlements/audio_input>`
 
-Enable if you need to use the microphone or other audio input sources, if it's enabled you should also provide a usage message in the :ref:`privacy/microphone_usage_description<class_EditorExportPlatformMacOS_property_privacy/microphone_usage_description>` option. See `com.apple.security.device.audio-input <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_device_audio-input>`__.
+Включите эту опцию, если вам необходимо использовать микрофон или другие источники аудиовхода. Если она включена, также следует предоставить пояснение о целях использования в параметре :ref:`privacy/microphone_usage_description<class_EditorExportPlatformMacOS_property_privacy/microphone_usage_description>`. См. `com.apple.security.device.audio-input <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_device_audio-input>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -1009,7 +1009,7 @@ Enable if you need to use the microphone or other audio input sources, if it's e
 
 :ref:`bool<class_bool>` **codesign/entitlements/calendars** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/entitlements/calendars>`
 
-Enable to allow access to the user's calendar, if it's enabled you should also provide a usage message in the :ref:`privacy/calendar_usage_description<class_EditorExportPlatformMacOS_property_privacy/calendar_usage_description>` option. See `com.apple.security.personal-information.calendars <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_personal-information_calendars>`__.
+Включите этот параметр, чтобы разрешить доступ к календарю пользователя. Если он включен, вам также следует предоставить пояснение о целях использования в поле :ref:`privacy/calendar_usage_description<class_EditorExportPlatformMacOS_property_privacy/calendar_usage_description>`. См. `com.apple.security.personal-information.calendars <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_personal-information_calendars>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -1021,7 +1021,7 @@ Enable to allow access to the user's calendar, if it's enabled you should also p
 
 :ref:`bool<class_bool>` **codesign/entitlements/camera** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/entitlements/camera>`
 
-Enable if you need to use the camera, if it's enabled you should also provide a usage message in the :ref:`privacy/camera_usage_description<class_EditorExportPlatformMacOS_property_privacy/camera_usage_description>` option. See `com.apple.security.device.camera <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_device_camera>`__.
+Включите эту опцию, если вам необходимо использовать камеру. Если она включена, также следует предоставить пояснение о целях использования в параметре :ref:`privacy/camera_usage_description<class_EditorExportPlatformMacOS_property_privacy/camera_usage_description>`. См. `com.apple.security.device.camera <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_device_camera>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -1033,7 +1033,7 @@ Enable if you need to use the camera, if it's enabled you should also provide a 
 
 :ref:`String<class_String>` **codesign/entitlements/custom_file** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/entitlements/custom_file>`
 
-Custom entitlements ``.plist`` file, if specified the rest of the entitlements in the export config are ignored.
+Пользовательский файл ``.plist`` с правами доступа (entitlements); если он указан, остальные права доступа в конфигурации экспорта игнорируются.
 
 .. rst-class:: classref-item-separator
 
@@ -1069,7 +1069,7 @@ Custom entitlements ``.plist`` file, if specified the rest of the entitlements i
 
 :ref:`bool<class_bool>` **codesign/entitlements/location** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/entitlements/location>`
 
-Enable if you need to use location information from Location Services, if it's enabled you should also provide a usage message in the :ref:`privacy/location_usage_description<class_EditorExportPlatformMacOS_property_privacy/location_usage_description>` option. See `com.apple.security.personal-information.location <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_personal-information_location>`__.
+Включите эту опцию, если вам необходимо использовать данные о местоположении, предоставляемые службами геолокации (Location Services). Если эта функция включена, вам также следует добавить пояснение о целях использования данных в параметре :ref:`privacy/location_usage_description<class_EditorExportPlatformMacOS_property_privacy/location_usage_description>`. См. `com.apple.security.personal-information.location <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_personal-information_location>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -1081,7 +1081,7 @@ Enable if you need to use location information from Location Services, if it's e
 
 :ref:`bool<class_bool>` **codesign/entitlements/photos_library** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/entitlements/photos_library>`
 
-Enable to allow access to the user's Photos library, if it's enabled you should also provide a usage message in the :ref:`privacy/photos_library_usage_description<class_EditorExportPlatformMacOS_property_privacy/photos_library_usage_description>` option. See `com.apple.security.personal-information.photos-library <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_personal-information_photos-library>`__.
+Включите эту опцию, чтобы разрешить доступ к медиатеке фотографий пользователя. Если она включена, вам также следует добавить пояснение о целях использования в параметре :ref:`privacy/photos_library_usage_description<class_EditorExportPlatformMacOS_property_privacy/photos_library_usage_description>`. См. `com.apple.security.personal-information.photos-library <https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_security_personal-information_photos-library>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -1093,7 +1093,7 @@ Enable to allow access to the user's Photos library, if it's enabled you should 
 
 :ref:`String<class_String>` **codesign/identity** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/identity>`
 
-The "Full Name", "Common Name", or SHA-1 hash of the signing identity used to sign ``.app`` bundle.
+"Полное имя", "общепринятое имя" или SHA-1-хеш подписывающего субъекта, использованного для подписи пакета ``.app``.
 
 .. rst-class:: classref-item-separator
 
@@ -1105,7 +1105,7 @@ The "Full Name", "Common Name", or SHA-1 hash of the signing identity used to si
 
 :ref:`String<class_String>` **codesign/installer_identity** :ref:`🔗<class_EditorExportPlatformMacOS_property_codesign/installer_identity>`
 
-The "Full Name", "Common Name", or SHA-1 hash of the signing identity used to sign ``.pkg`` installer package for App Store distribution, use ``3rd Party Mac Developer Installer: Name.`` identity.
+В качестве «полного имени» (Full Name), «общепринятого имени» (Common Name) или SHA-1 хеша сертификата подписи, использованного для подписания пакета установщика ``.pkg`` (предназначенного для распространения через App Store), укажите сертификат с именем ``3rd Party Mac Developer Installer: Name.``.
 
 .. rst-class:: classref-item-separator
 
@@ -1167,11 +1167,11 @@ The "Full Name", "Common Name", or SHA-1 hash of the signing identity used to si
 
 :ref:`int<class_int>` **debug/export_debug_symbols** :ref:`🔗<class_EditorExportPlatformMacOS_property_debug/export_debug_symbols>`
 
-If ``true``, a debug symbol bundle (\ ``.dSYM``) is exported alongside the main executable.
+Если установлено значение ``true``, то вместе с основным исполняемым файлом экспортируется пакет отладочных символов (\ ``.dSYM``).
 
-\ **Note:** This requires a separate debug symbols bundle. This bundle must have the same name as the export template archive and an additional ``.dSYM`` extension, and must be present in the same directory as the export template binary, or in a ZIP archive with a ``.dSYM.zip`` extension.
+\ **Примечание:** Для этого требуется отдельный пакет отладочных символов. Он должен иметь то же имя, что и архив шаблона экспорта, с добавлением расширения ``.dSYM``, и находиться в той же директории, что и исполняемый файл шаблона экспорта, либо в ZIP-архиве с расширением ``.dSYM.zip``.
 
-\ **Note:** If debug symbols are embedded in the export template binary, they will remain embedded in the exported project binary regardless of this option, so it should be disabled in that case.
+\ **Примечание:** Если отладочные символы уже встроены в исполняемый файл шаблона экспорта, они останутся в исполняемом файле экспортированного проекта независимо от настройки этого параметра; в таком случае данную опцию следует отключить.
 
 .. rst-class:: classref-item-separator
 
@@ -1793,7 +1793,7 @@ UUID издателя API Apple App Store Connect.
 
 :ref:`bool<class_bool>` **privacy/collected_data/email_address/collected** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/email_address/collected>`
 
-Indicates whether your app collects email addresses.
+Указывает, собирает ли ваше приложение адреса электронной почты.
 
 .. rst-class:: classref-item-separator
 
@@ -1805,7 +1805,7 @@ Indicates whether your app collects email addresses.
 
 :ref:`int<class_int>` **privacy/collected_data/email_address/collection_purposes** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/email_address/collection_purposes>`
 
-The reasons your app collects email addresses. See `Describing data use in privacy manifests <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
+Причины, по которым ваше приложение собирает адреса электронной почты. См. раздел `«Описание использования данных в манифестах конфиденциальности» <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -1817,7 +1817,7 @@ The reasons your app collects email addresses. See `Describing data use in priva
 
 :ref:`bool<class_bool>` **privacy/collected_data/email_address/linked_to_user** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/email_address/linked_to_user>`
 
-Indicates whether your app links email addresses to the user's identity.
+Указывает, связывает ли ваше приложение адреса электронной почты с личностью пользователя.
 
 .. rst-class:: classref-item-separator
 
@@ -1829,7 +1829,7 @@ Indicates whether your app links email addresses to the user's identity.
 
 :ref:`bool<class_bool>` **privacy/collected_data/email_address/used_for_tracking** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/email_address/used_for_tracking>`
 
-Indicates whether your app uses email addresses for tracking.
+Указывает, использует ли ваше приложение адреса электронной почты для отслеживания.
 
 .. rst-class:: classref-item-separator
 
@@ -2609,7 +2609,7 @@ Indicates whether your app uses email addresses for tracking.
 
 :ref:`bool<class_bool>` **privacy/collected_data/phone_number/collected** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/phone_number/collected>`
 
-Indicates whether your app collects phone numbers.
+Указывает, собирает ли ваше приложение номера телефонов.
 
 .. rst-class:: classref-item-separator
 
@@ -2621,7 +2621,7 @@ Indicates whether your app collects phone numbers.
 
 :ref:`int<class_int>` **privacy/collected_data/phone_number/collection_purposes** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/phone_number/collection_purposes>`
 
-The reasons your app collects phone numbers. See `Describing data use in privacy manifests <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
+Причины, по которым ваше приложение собирает номера телефонов. См. раздел `«Описание использования данных в манифестах конфиденциальности» <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -2633,7 +2633,7 @@ The reasons your app collects phone numbers. See `Describing data use in privacy
 
 :ref:`bool<class_bool>` **privacy/collected_data/phone_number/linked_to_user** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/phone_number/linked_to_user>`
 
-Indicates whether your app links phone numbers to the user's identity.
+Указывает, связывает ли ваше приложение номера телефонов с личностью пользователя.
 
 .. rst-class:: classref-item-separator
 
@@ -2645,7 +2645,7 @@ Indicates whether your app links phone numbers to the user's identity.
 
 :ref:`bool<class_bool>` **privacy/collected_data/phone_number/used_for_tracking** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/phone_number/used_for_tracking>`
 
-Indicates whether your app uses phone numbers for tracking.
+Указывает, использует ли ваше приложение номера телефонов для отслеживания.
 
 .. rst-class:: classref-item-separator
 
@@ -2717,7 +2717,7 @@ Indicates whether your app uses phone numbers for tracking.
 
 :ref:`int<class_int>` **privacy/collected_data/physical_address/collection_purposes** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/physical_address/collection_purposes>`
 
-The reasons your app collects physical addresses. See `Describing data use in privacy manifests <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
+Причины, по которым ваше приложение собирает физические адреса. См. раздел `«Описание использования данных в манифестах конфиденциальности» <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -2729,7 +2729,7 @@ The reasons your app collects physical addresses. See `Describing data use in pr
 
 :ref:`bool<class_bool>` **privacy/collected_data/physical_address/linked_to_user** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/physical_address/linked_to_user>`
 
-Indicates whether your app links physical addresses to the user's identity.
+Указывает, связывает ли ваше приложение физические адреса с личностью пользователя.
 
 .. rst-class:: classref-item-separator
 
@@ -2741,7 +2741,7 @@ Indicates whether your app links physical addresses to the user's identity.
 
 :ref:`bool<class_bool>` **privacy/collected_data/physical_address/used_for_tracking** :ref:`🔗<class_EditorExportPlatformMacOS_property_privacy/collected_data/physical_address/used_for_tracking>`
 
-Indicates whether your app uses physical addresses for tracking.
+Указывает, использует ли ваше приложение физические адреса для отслеживания.
 
 .. rst-class:: classref-item-separator
 

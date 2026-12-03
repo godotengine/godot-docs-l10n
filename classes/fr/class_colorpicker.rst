@@ -23,7 +23,7 @@ Un widget qui fournit une interface pour sélectionner ou modifier une couleur. 
 Tutoriels
 ------------------
 
-- `Démo d'interpolation tween <https://godotengine.org/asset-library/asset/2733>`__
+- `Démo d'interpolation tween <https://store.godotengine.org/asset/godot-foundation/tween-interpolation-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

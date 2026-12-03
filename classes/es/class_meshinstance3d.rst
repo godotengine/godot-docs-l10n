@@ -23,13 +23,13 @@ MeshInstance3D es un nodo que toma un recurso :ref:`Mesh<class_Mesh>` y lo añad
 Tutoriales
 --------------------
 
-- `Demo de Prueba de Materiales en 3D <https://godotengine.org/asset-library/asset/2742>`__
+- `Demo de Prueba de Materiales en 3D <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Demo de Personaje Cinemático en 3D <https://godotengine.org/asset-library/asset/2739>`__
+- `Demo de Personaje Cinemático en 3D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Demo de Plataformas en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo de Plataformas en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -302,9 +302,9 @@ Returns the internal :ref:`SkinReference<class_SkinReference>` containing the sk
 
 :ref:`Material<class_Material>` **get_surface_override_material**\ (\ surface\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_MeshInstance3D_method_get_surface_override_material>`
 
-Returns the override :ref:`Material<class_Material>` for the specified ``surface`` of the :ref:`Mesh<class_Mesh>` resource. See also :ref:`get_surface_override_material_count()<class_MeshInstance3D_method_get_surface_override_material_count>`.
+Devuelve el :ref:`Material<class_Material>` de sobrescritura de la ``surface`` especificada del recurso :ref:`Mesh<class_Mesh>`. Consulta también :ref:`get_surface_override_material_count()<class_MeshInstance3D_method_get_surface_override_material_count>`.
 
-\ **Note:** This returns the :ref:`Material<class_Material>` associated to the **MeshInstance3D**'s Surface Material Override properties, not the material within the :ref:`Mesh<class_Mesh>` resource. To get the material within the :ref:`Mesh<class_Mesh>` resource, use :ref:`Mesh.surface_get_material()<class_Mesh_method_surface_get_material>` instead.
+\ **Nota:** Esto devuelve el :ref:`Material<class_Material>` asociado a la propiedad Sobrescritura del material de superficie de **MeshInstance3D**, no el material contenido en el recurso :ref:`Mesh<class_Mesh>`. Para obtener el material contenido en el recurso :ref:`Mesh<class_Mesh>`, utiliza :ref:`Mesh.surface_get_material()<class_Mesh_method_surface_get_material>`.
 
 .. rst-class:: classref-item-separator
 
@@ -340,9 +340,9 @@ Sets the value of the blend shape at ``blend_shape_idx`` to ``value``. Produces 
 
 |void| **set_surface_override_material**\ (\ surface\: :ref:`int<class_int>`, material\: :ref:`Material<class_Material>`\ ) :ref:`🔗<class_MeshInstance3D_method_set_surface_override_material>`
 
-Sets the override ``material`` for the specified ``surface`` of the :ref:`Mesh<class_Mesh>` resource. This material is associated with this **MeshInstance3D** rather than with :ref:`mesh<class_MeshInstance3D_property_mesh>`.
+Establece el ``material`` de sobrescritura para la ``surface`` especificada del recurso :ref:`Mesh<class_Mesh>`. Este material está asociado a este **MeshInstance3D**, no a :ref:`mesh<class_MeshInstance3D_property_mesh>`.
 
-\ **Note:** This assigns the :ref:`Material<class_Material>` associated to the **MeshInstance3D**'s Surface Material Override properties, not the material within the :ref:`Mesh<class_Mesh>` resource. To set the material within the :ref:`Mesh<class_Mesh>` resource, use :ref:`Mesh.surface_set_material()<class_Mesh_method_surface_set_material>` instead.
+\ **Nota:** Esto asigna el :ref:`Material<class_Material>` asociado a la propiedad Sobrescritura del material de superficie de **MeshInstance3D**, no el material contenido en el recurso :ref:`Mesh<class_Mesh>`. Para establecer el material contenido en el recurso :ref:`Mesh<class_Mesh>`, utiliza :ref:`Mesh.surface_set_material()<class_Mesh_method_surface_set_material>`.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

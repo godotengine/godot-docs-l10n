@@ -101,7 +101,7 @@ Può servire per salvare un nodo in un file. Durante il salvataggio, il nodo e t
 Tutorial
 ----------------
 
-- `Demo di gioco di ruolo (RPG) 2D <https://godotengine.org/asset-library/asset/2729>`__
+- `Demo di gioco di ruolo (RPG) 2D <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -23,7 +23,7 @@ ColorPicker
 Посібники
 ------------------
 
-- `Демонстрація інтерполяції Tween <https://godotengine.org/asset-library/asset/2733>`__
+- `Демонстрація інтерполяції Tween <https://store.godotengine.org/asset/godot-foundation/tween-interpolation-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -60,13 +60,13 @@ ParallaxLayer должен быть дочерним элементом узла
 - |void| **set_mirroring**\ (\ value\: :ref:`Vector2<class_Vector2>`\ )
 - :ref:`Vector2<class_Vector2>` **get_mirroring**\ (\ )
 
-The interval, in pixels, at which the **ParallaxLayer** is drawn repeatedly. Useful for creating an infinitely scrolling background. If an axis is set to ``0``, the **ParallaxLayer** will be drawn only once along that direction.
+Интервал (в пикселях), с которым **ParallaxLayer** отрисовывается повторно. Полезно для создания бесконечно прокручивающегося фона. Если для какой-либо оси задано значение ``0``, то вдоль этого направления **ParallaxLayer** будет отрисован только один раз.
 
-\ **Note:** If you want the repetition to pixel-perfect match a :ref:`Texture2D<class_Texture2D>` displayed by a child node, you should account for any scale applied to the texture when defining this interval. For example, if you use a child :ref:`Sprite2D<class_Sprite2D>` scaled to ``0.5`` to display a 600×600 texture, and want this sprite to be repeated continuously horizontally, you should set the mirroring to ``Vector2(300, 0)``.
+\ **Примечание:** Если вы хотите, чтобы повторение было попиксельно точным относительно :ref:`Texture2D<class_Texture2D>`, отображаемой дочерним узлом, при определении этого интервала необходимо учитывать масштаб, примененный к текстуре. Например, если вы используете дочерний узел :ref:`Sprite2D<class_Sprite2D>`, масштабированный до ``0.5``, для отображения текстуры размером 600×600, и хотите, чтобы этот спрайт непрерывно повторялся по горизонтали, следует установить параметр зеркалирования (mirroring) в значение ``Vector2(300, 0)``.
 
-\ **Note:** If the length of the viewport axis is bigger than twice the repeated axis size, it will not repeat infinitely, as the parallax layer only draws 2 instances of the layer at any given time. The visibility window is calculated from the parent :ref:`ParallaxBackground<class_ParallaxBackground>`'s position, not the layer's own position. So, if you use mirroring, **do not** change the **ParallaxLayer** position relative to its parent. Instead, if you need to adjust the background's position, set the :ref:`CanvasLayer.offset<class_CanvasLayer_property_offset>` property in the parent :ref:`ParallaxBackground<class_ParallaxBackground>`.
+\ **Примечание:** Если размер области просмотра (viewport) по какой-либо оси превышает удвоенный размер повторяющегося элемента по этой же оси, бесконечное повторение работать не будет, поскольку **ParallaxLayer** в любой момент времени отрисовывает лишь два экземпляра слоя. Область видимости рассчитывается исходя из позиции родительского узла :ref:`ParallaxBackground<class_ParallaxBackground>`, а не из позиции самого слоя. Поэтому, если вы используете зеркалирование, **не** меняйте позицию **ParallaxLayer** относительно его родителя. Вместо этого, если вам нужно скорректировать положение фона, измените свойство :ref:`CanvasLayer.offset<class_CanvasLayer_property_offset>` у родительского :ref:`ParallaxBackground<class_ParallaxBackground>`.
 
-\ **Note:** Despite the name, the layer will not be mirrored, it will only be repeated.
+\ **Примечание:** Несмотря на название, слой не «отражается» (зеркально), а просто повторяется.
 
 .. rst-class:: classref-item-separator
 

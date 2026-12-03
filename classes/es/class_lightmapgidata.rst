@@ -75,7 +75,7 @@ enum **ShadowmaskMode**: :ref:`🔗<enum_LightmapGIData_ShadowmaskMode>`
 
 :ref:`ShadowmaskMode<enum_LightmapGIData_ShadowmaskMode>` **SHADOWMASK_MODE_NONE** = ``0``
 
-El enmascaramiento de sombras está desactivado. No se creará ninguna textura de máscara de sombra al procesar lightmaps. Las texturas de máscara de sombra existentes se eliminarán durante el baking.
+El enmascaramiento de sombras está desactivado. No se creará ninguna textura de máscara de sombras al procesar lightmaps. Las texturas de máscara de sombras existentes se eliminarán durante el baking.
 
 .. _class_LightmapGIData_constant_SHADOWMASK_MODE_REPLACE:
 
@@ -83,7 +83,7 @@ El enmascaramiento de sombras está desactivado. No se creará ninguna textura d
 
 :ref:`ShadowmaskMode<enum_LightmapGIData_ShadowmaskMode>` **SHADOWMASK_MODE_REPLACE** = ``1``
 
-El shadowmasking está habilitado. Las sombras direccionales que estén fuera de :ref:`DirectionalLight3D.directional_shadow_max_distance<class_DirectionalLight3D_property_directional_shadow_max_distance>` se renderizarán usando la textura de shadowmask. Las sombras que estén dentro del rango se renderizarán usando exclusivamente sombras en tiempo real. Este modo permite sombras en tiempo real más precisas de cerca, sin el potencial efecto de "manchado" que puede ocurrir al usar lightmaps con un tamaño de téxel alto. La desventaja es que cuando la cámara se mueve rápido, la transición entre la luz en tiempo real y el shadowmask puede ser obvia. Además, los objetos que solo tienen sombras procesadas en el shadowmask (y no sombras en tiempo real) no mostrarán ninguna sombra de cerca.
+El enmascaramiento de sombras está habilitado. Las sombras direccionales que estén fuera de :ref:`DirectionalLight3D.directional_shadow_max_distance<class_DirectionalLight3D_property_directional_shadow_max_distance>` se renderizarán usando la textura de máscara de sombras. Las sombras que estén dentro del rango se renderizarán usando exclusivamente sombras en tiempo real. Este modo permite sombras en tiempo real más precisas de cerca, sin el potencial efecto de "manchado" que puede ocurrir al usar lightmaps con un tamaño de téxel alto. La desventaja es que cuando la cámara se mueve rápido, la transición entre la luz en tiempo real y la máscara de sombras puede ser obvia. Además, los objetos que solo tienen sombras procesadas en la máscara de sombras (y no sombras en tiempo real) no mostrarán ninguna sombra de cerca.
 
 .. _class_LightmapGIData_constant_SHADOWMASK_MODE_OVERLAY:
 
@@ -91,7 +91,7 @@ El shadowmasking está habilitado. Las sombras direccionales que estén fuera de
 
 :ref:`ShadowmaskMode<enum_LightmapGIData_ShadowmaskMode>` **SHADOWMASK_MODE_OVERLAY** = ``2``
 
-El shadowmasking está habilitado. Las sombras direccionales se renderizarán con sombras en tiempo real superpuestas sobre la textura de shadowmask. Este modo permite transiciones de sombra más suaves cuando la cámara se mueve rápido, a costa de un potencial efecto de manchado para las sombras direccionales que están de cerca (debido a que la sombra en tiempo real se mezcla con un shadowmask de baja resolución). Los objetos que solo tienen sombras procesadas en el shadowmask (y no sombras en tiempo real) mantendrán sus sombras de cerca.
+El enmascaramiento de sombras está habilitado. Las sombras direccionales se renderizarán con sombras en tiempo real superpuestas sobre la textura de máscara de sombras. Este modo permite transiciones de sombra más suaves cuando la cámara se mueve rápido, a costa de un potencial efecto de manchado para las sombras direccionales que están de cerca (debido a que la sombra en tiempo real se mezcla con una máscara de sombras de baja resolución). Los objetos que solo tienen sombras procesadas en la máscara de sombras (y no sombras en tiempo real) mantendrán sus sombras de cerca.
 
 .. rst-class:: classref-section-separator
 

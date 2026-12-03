@@ -25,9 +25,9 @@ Input
 
 - :doc:`输入文档索引 <../tutorials/inputs/index>`
 
-- `2D Dodge The Creeps 演示 <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps 演示 <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `3D 体素演示 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -25,7 +25,7 @@ Tutoriales
 
 - :doc:`Exportar a Windows <../tutorials/export/exporting_for_windows>`
 
-- :doc:`Exportando a Linux <../tutorials/export/exporting_for_linux>`
+- :doc:`Exportar a Linux <../tutorials/export/exporting_for_linux>`
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

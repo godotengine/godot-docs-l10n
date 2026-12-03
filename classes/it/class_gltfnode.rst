@@ -25,7 +25,7 @@ Tutorial
 
 - :doc:`Caricamento e salvataggio di file a tempo di esecuzione <../tutorials/io/runtime_file_loading_and_saving>`
 
-- `Specifiche di scene e nodi glTF <https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_004_ScenesNodes.md">`__
+- `Specifiche di scene e nodi glTF <https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_004_ScenesNodes.md>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -30,9 +30,9 @@ WorldEnvironment
 
 - :doc:`環境和後期處理 <../tutorials/3d/environment_and_post_processing>`
 
-- `3D 材質測試演示 <https://godotengine.org/asset-library/asset/2742>`__
+- `3D 材質測試演示 <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

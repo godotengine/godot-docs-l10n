@@ -27,9 +27,9 @@ GPUParticles2D
 
 - :doc:`Системы частиц (2D) <../tutorials/2d/particle_systems_2d>`
 
-- `Демонстрация 2D-частиц <https://godotengine.org/asset-library/asset/2724>`__
+- `Демонстрация 2D-частиц <https://store.godotengine.org/asset/godot-foundation/particles-2d-demo/>`__
 
-- `2D Dodge The Creeps Demo (использует GPUParticles2D для следа позади игрока) <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps Demo (использует GPUParticles2D для следа позади игрока) <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -733,13 +733,13 @@ enum **EmitFlags**: :ref:`🔗<enum_GPUParticles2D_EmitFlags>`
 
 |void| **emit_particle**\ (\ xform\: :ref:`Transform2D<class_Transform2D>`, velocity\: :ref:`Vector2<class_Vector2>`, color\: :ref:`Color<class_Color>`, custom\: :ref:`Color<class_Color>`, flags\: :ref:`int<class_int>`\ ) :ref:`🔗<class_GPUParticles2D_method_emit_particle>`
 
-Emits a single particle. Whether ``xform``, ``velocity``, ``color`` and ``custom`` are applied depends on the value of ``flags``. See :ref:`EmitFlags<enum_GPUParticles2D_EmitFlags>`.
+Создаёт одну частицу. Применение параметров ``xform``, ``velocity``, ``color`` и ``custom`` зависит от значения ``flags``. См. :ref:`EmitFlags<enum_GPUParticles2D_EmitFlags>`.
 
-The default ParticleProcessMaterial needs to have :ref:`ParticleProcessMaterial.particle_flag_preserve_color<class_ParticleProcessMaterial_property_particle_flag_preserve_color>` set to ``true`` to correctly use the color given from this function.
+Чтобы корректно использовать цвет, передаваемый через эту функцию, в используемом по умолчанию :ref:`ParticleProcessMaterial<class_ParticleProcessMaterial>` необходимо установить свойство :ref:`ParticleProcessMaterial.particle_flag_preserve_color<class_ParticleProcessMaterial_property_particle_flag_preserve_color>` в значение ``true``.
 
-Additionally, it will use the contents of ``custom`` as ``(rotation, lifetime, animation, lifetime randomness)``.
+Кроме того, данные из ``custom`` интерпретируются как ``(rotation, lifetime, animation, lifetime randomness)``.
 
-\ **Note:** :ref:`emit_particle()<class_GPUParticles2D_method_emit_particle>` is only supported on the Forward+ and Mobile rendering methods, not Compatibility.
+\ **Примечание:** Метод :ref:`emit_particle()<class_GPUParticles2D_method_emit_particle>` поддерживается только в режимах рендеринга Forward+ и Mobile; в режиме Compatibility он не работает.
 
 .. rst-class:: classref-item-separator
 

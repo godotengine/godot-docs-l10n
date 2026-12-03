@@ -9,14 +9,14 @@ FuzzySearch
 
 **Наследует:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Provides fuzzy string searching and matching capabilities.
+Обеспечивает возможности нечеткого поиска и сопоставления строк.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-The fuzzy search algorithm is designed to find target strings which mostly match a query string while allowing for breaks, typos, and out of order matches.
+Алгоритм нечеткого поиска предназначен для нахождения целевых строк, которые в значительной степени соответствуют поисковому запросу, при этом допуская наличие пропусков, опечаток и нарушение порядка следования элементов.
 
 
 .. tabs::
@@ -27,7 +27,7 @@ The fuzzy search algorithm is designed to find target strings which mostly match
     var fuzzy := FuzzySearch.new()
 
     for result in fuzzy.search_all("health potion", items):
-        # Prints "Greater Health Potion", "Potion of Healing"
+        # Выводит "Greater Health Potion", "Potion of Healing"
         print(result.target)
 
  .. code-tab:: csharp
@@ -37,7 +37,7 @@ The fuzzy search algorithm is designed to find target strings which mostly match
 
     foreach (var result in fuzzy.SearchAll("health potion", items))
     {
-        // Prints "Greater Health Potion", "Potion of Healing"
+        // Выводит "Greater Health Potion", "Potion of Healing"
         GD.Print(result.Target);
     }
 
@@ -103,7 +103,7 @@ The fuzzy search algorithm is designed to find target strings which mostly match
 - |void| **set_case_sensitive**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_case_sensitive**\ (\ )
 
-Whether the query character casing should be matched exactly or not.
+Должен ли регистр символов в запросе точно совпадать или нет.
 
 .. rst-class:: classref-item-separator
 
@@ -120,7 +120,7 @@ Whether the query character casing should be matched exactly or not.
 - |void| **set_filter_cutoff**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_filter_cutoff**\ (\ )
 
-Minimum score for filtering results returned by :ref:`search_all()<class_FuzzySearch_method_search_all>`.
+Минимальный балл для фильтрации результатов, возвращаемых методом :ref:`search_all()<class_FuzzySearch_method_search_all>`.
 
 .. rst-class:: classref-item-separator
 
@@ -137,7 +137,7 @@ Minimum score for filtering results returned by :ref:`search_all()<class_FuzzySe
 - |void| **set_filter_factor**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_filter_factor**\ (\ )
 
-Biases the filtering cutoff score between the average score and max score. Value should be between ``0`` and ``1``.
+Смещает пороговое значение фильтрации в сторону между средним и максимальным показателями. Значение должно находиться в диапазоне от ``0`` до ``1``.
 
 .. rst-class:: classref-item-separator
 
@@ -154,7 +154,7 @@ Biases the filtering cutoff score between the average score and max score. Value
 - |void| **set_filter_low_scores**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_filter_low_scores**\ (\ )
 
-If ``true``, lower quality matches are not returned by :ref:`search_all()<class_FuzzySearch_method_search_all>`. The default filtering behavior is tuned to keep exact matches and reject significantly broken up matches. Setting this to ``false`` can potentially improve results when searching a small number of items.
+Если задано значение ``true``, метод :ref:`search_all()<class_FuzzySearch_method_search_all>` не возвращает результаты с более низким качеством соответствия. По умолчанию фильтрация настроена так, чтобы сохранять точные совпадения и отсеивать варианты, в которых исходная последовательность сильно фрагментирована. Установка значения ``false`` может улучшить результаты при поиске среди небольшого количества элементов.
 
 .. rst-class:: classref-item-separator
 
@@ -171,7 +171,7 @@ If ``true``, lower quality matches are not returned by :ref:`search_all()<class_
 - |void| **set_max_misses**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_misses**\ (\ )
 
-Maximum number of non-matched characters in the query before skipping a target as non-matching. This option is ignored if :ref:`use_exact_tokens<class_FuzzySearch_property_use_exact_tokens>` is ``true``.
+Максимально допустимое количество несовпадающих символов в поисковом запросе, прежде чем целевой элемент будет признан неподходящим. Этот параметр игнорируется, если для :ref:`use_exact_tokens<class_FuzzySearch_property_use_exact_tokens>` задано значение ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -188,7 +188,7 @@ Maximum number of non-matched characters in the query before skipping a target a
 - |void| **set_max_results**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_results**\ (\ )
 
-Maximum number of results which can be returned by :ref:`search_all()<class_FuzzySearch_method_search_all>`.
+Максимальное количество результатов, которое может быть возвращено методом :ref:`search_all()<class_FuzzySearch_method_search_all>`.
 
 .. rst-class:: classref-item-separator
 
@@ -205,7 +205,7 @@ Maximum number of results which can be returned by :ref:`search_all()<class_Fuzz
 - |void| **set_start_offset**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_start_offset**\ (\ )
 
-Number of leading characters to omit from matching. For example, this can be used to skip a common prefix such as ``res://``.
+Количество начальных символов, которые следует исключить из сопоставления. Например, это можно использовать для пропуска общего префикса, такого как ``res://``.
 
 .. rst-class:: classref-item-separator
 
@@ -222,7 +222,7 @@ Number of leading characters to omit from matching. For example, this can be use
 - |void| **set_use_exact_tokens**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_use_exact_tokens**\ (\ )
 
-If ``true``, only targets which contain each token as a non-overlapping substring are returned. Gaps and missed characters are not considered valid matches, but :ref:`case_sensitive<class_FuzzySearch_property_case_sensitive>` is still used.
+Если задано значение ``true``, возвращаются только те цели, которые содержат каждый токен в виде неперекрывающейся подстроки. Пропуски или отсутствие отдельных символов не считаются допустимыми совпадениями; при этом параметр :ref:`case_sensitive<class_FuzzySearch_property_case_sensitive>` по-прежнему учитывается.
 
 .. rst-class:: classref-section-separator
 
@@ -239,7 +239,7 @@ If ``true``, only targets which contain each token as a non-overlapping substrin
 
 :ref:`FuzzySearchMatch<class_FuzzySearchMatch>` **search**\ (\ query\: :ref:`String<class_String>`, target\: :ref:`String<class_String>`\ ) |const| :ref:`🔗<class_FuzzySearch_method_search>`
 
-Searches the ``target`` for ``query``, returning a :ref:`FuzzySearchMatch<class_FuzzySearchMatch>` instance on success or ``null`` otherwise.
+Выполняет поиск ``query`` в ``target``; в случае успеха возвращает экземпляр :ref:`FuzzySearchMatch<class_FuzzySearchMatch>`, в противном случае — ``null``.
 
 .. rst-class:: classref-item-separator
 
@@ -251,7 +251,7 @@ Searches the ``target`` for ``query``, returning a :ref:`FuzzySearchMatch<class_
 
 :ref:`Array<class_Array>`\[:ref:`FuzzySearchMatch<class_FuzzySearchMatch>`\] **search_all**\ (\ query\: :ref:`String<class_String>`, targets\: :ref:`PackedStringArray<class_PackedStringArray>`\ ) |const| :ref:`🔗<class_FuzzySearch_method_search_all>`
 
-Searches all of ``targets`` for ``query`` and returns up to the top :ref:`max_results<class_FuzzySearch_property_max_results>` scoring values. The results are sorted by score in descending order. Low quality results are removed if :ref:`filter_low_scores<class_FuzzySearch_property_filter_low_scores>` is ``true``.
+Выполняет поиск ``query`` во всех ``targets`` и возвращает до :ref:`max_results<class_FuzzySearch_property_max_results>` наиболее релевантных результатов. Результаты отсортированы по оценке в порядке убывания. Если параметр :ref:`filter_low_scores<class_FuzzySearch_property_filter_low_scores>` имеет значение ``true``, результаты низкого качества исключаются.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

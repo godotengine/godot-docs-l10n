@@ -33,17 +33,17 @@ TileSet 可以設定圖塊暴露哪些屬性。為了做到這一點，TileSet �
 
 - :doc:`使用 Tilemap <../tutorials/2d/using_tilemaps>`
 
-- `2D 平台範例 <https://godotengine.org/asset-library/asset/2727>`__
+- `2D 平台範例 <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `2D 等軸演示 <https://godotengine.org/asset-library/asset/2718>`__
+- `2D 等軸演示 <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
-- `2D 六邊形演示 <https://godotengine.org/asset-library/asset/2717>`__
+- `2D 六邊形演示 <https://store.godotengine.org/asset/godot-foundation/hexagonal-game-demo/>`__
 
-- `AStarGrid2D 的 2D 網格導航演示 <https://godotengine.org/asset-library/asset/2723>`__
+- `AStarGrid2D 的 2D 網格導航演示 <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
-- `2D 角色扮演遊戲範例 <https://godotengine.org/asset-library/asset/2729>`__
+- `2D 角色扮演遊戲範例 <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `2D 運動學角色演示 <https://godotengine.org/asset-library/asset/2719>`__
+- `2D 運動學角色演示 <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

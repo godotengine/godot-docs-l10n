@@ -27,9 +27,9 @@ Tutoriales
 
 - :doc:`Transformaciones de la ventana gráfica y del lienzo <../tutorials/2d/2d_transforms>`
 
-- `Demo de Dodge The Creeps en 2D <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo de Dodge The Creeps en 2D <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Demo de Vóxeles en 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

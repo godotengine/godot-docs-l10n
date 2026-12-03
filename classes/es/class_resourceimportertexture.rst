@@ -122,13 +122,13 @@ Controls how color channels should be used in the imported texture.
 
 :ref:`int<class_int>` **compress/hdr_compression** = ``1`` :ref:`🔗<class_ResourceImporterTexture_property_compress/hdr_compression>`
 
-Controla cómo se debe realizar la compresión VRAM para las imágenes HDR.
+Controla cómo se debe realizar la compresión de VRAM para las imágenes HDR.
 
-\ **Desactivado:** Nunca uses la compresión VRAM para texturas HDR, independientemente de si son opacas o transparentes. En su lugar, la textura se convierte a RGBE9995 (9 bits por canal + exponente de 5 bits = 32 bits por píxel) para reducir el uso de memoria en comparación con un formato de imagen de punto flotante de media precisión o de precisión simple.
+\ **Desactivado:** Nunca uses la compresión de VRAM para texturas HDR, independientemente de si son opacas o transparentes. En su lugar, la textura se convierte a RGBE9995 (9 bits por canal + exponente de 5 bits = 32 bits por píxel) para reducir el uso de memoria en comparación con un formato de imagen de punto flotante de media precisión o de precisión simple.
 
-\ **Solo opaco:** Solo usa la compresión VRAM para texturas HDR opacas. Esto se debe a una limitación de los formatos HDR, ya que no hay un formato HDR comprimido en VRAM que admita la transparencia al mismo tiempo.
+\ **Solo opaco:** Solo usa la compresión de VRAM para texturas HDR opacas. Esto se debe a una limitación de los formatos HDR, ya que no hay un formato HDR comprimido en VRAM que admita la transparencia al mismo tiempo.
 
-\ **Siempre:** Fuerza la compresión VRAM incluso para texturas HDR con un canal alfa. Para realizar esto, el canal alfa se descarta en la importación.
+\ **Siempre:** Fuerza la compresión de VRAM incluso para texturas HDR con un canal alfa. Para realizar esto, el canal alfa se descarta en la importación.
 
 \ **Nota:** Solo es efectivo en imágenes Radiance HDR (\ ``.hdr``) y OpenEXR (\ ``.exr``).
 
@@ -146,7 +146,7 @@ Si es ``true``, usa la compresión BPTC en plataformas de escritorio y la compre
 
 Si es ``false``, usa la compresión S3TC más rápida pero de menor calidad en plataformas de escritorio y ETC2 en plataformas móviles/web. Cuando se usa S3TC, DXT1 (BC1) se usa para texturas opacas y DXT5 (BC3) se usa para texturas transparentes o mapas normales (RGTC).
 
-BPTC y ASTC admiten la compresión VRAM para texturas HDR, pero S3TC y ETC2 no (ver :ref:`compress/hdr_compression<class_ResourceImporterTexture_property_compress/hdr_compression>`).
+BPTC y ASTC admiten la compresión de VRAM para texturas HDR, pero S3TC y ETC2 no (ver :ref:`compress/hdr_compression<class_ResourceImporterTexture_property_compress/hdr_compression>`).
 
 .. rst-class:: classref-item-separator
 
@@ -158,17 +158,17 @@ BPTC y ASTC admiten la compresión VRAM para texturas HDR, pero S3TC y ETC2 no (
 
 :ref:`int<class_int>` **compress/high_quality_mode** = ``0`` :ref:`🔗<class_ResourceImporterTexture_property_compress/high_quality_mode>`
 
-Controls the priorities of the VRAM compression when :ref:`compress/high_quality<class_ResourceImporterTexture_property_compress/high_quality>` is enabled.
+Controla las prioridades de la compresión de VRAM cuando está activada la opción :ref:`compress/high_quality<class_ResourceImporterTexture_property_compress/high_quality>`.
 
-\ **Automatic:** Automatically adjusts the quality level based on the number of unique color channels present in the image. For ASTC, this corresponds to picking 8×8 when only one channel is detected (R, L), 6×6 when two channels are detected (RG, LA), and 4×4 in all other cases.
+\ **Automática:** Ajusta automáticamente el nivel de calidad en función del número de canales de color únicos presentes en la imagen. En el caso de ASTC, esto corresponde a utilizar bloques de 8×8 cuando se detecta un solo canal (R, L), de 6 × 6 cuando se detectan dos canales (RG, LA) y de 4 × 4 en todos los demás casos.
 
-\ **Max Quality:** Prioritizes highest quality over compression. For ASTC, this corresponds to using a 4×4 block size.
+\ **Calidad máxima:** Prioriza la máxima calidad frente a la compresión. En el caso de ASTC, esto corresponde a utilizar un tamaño de bloque de 4 × 4.
 
-\ **Compressed:** Prioritizes some compression over quality. For ASTC, this corresponds to using a 6×6 block size.
+\ **Comprimida:** Prioriza cierto grado de compresión frente a la calidad. En el caso de ASTC, esto corresponde a utilizar un tamaño de bloque de 6 × 6.
 
-\ **Max Compression:** Prioritizes highest compression over quality. For ASTC, this corresponds to using an 8×8 block size.
+\ **Compresión máxima:** Prioriza la máxima compresión frente a la calidad. En el caso de ASTC, esto corresponde a utilizar un tamaño de bloque de 8 × 8.
 
-\ **Note:** Currently, only the ASTC compressor uses this setting. Other compressors will ignore it.
+\ **Nota:** Actualmente, solo el compresor ASTC utiliza este ajuste. Los demás compresores lo ignoran.
 
 .. rst-class:: classref-item-separator
 
@@ -572,7 +572,7 @@ Si se establece en un valor mayor que ``0``, el tamaño de la textura se limita 
 
 Esto se puede usar para reducir el uso de memoria sin afectar las imágenes de origen, o evitar problemas con las texturas que no se muestran en plataformas móviles/web (ya que estas generalmente no pueden mostrar texturas más grandes que 4096×4096).
 
-\ **Nota:** Incluso si esto se establece en ``0``, el tamaño de importación está limitado a las siguientes dimensiones por razones técnicas. Dependiendo de :ref:`compress/mode<class_ResourceImporterTexture_property_compress/mode>`, las texturas se reducirán al importar si es necesario:
+\ **Nota:** Incluso si esto se establece en ``0``, el tamaño de importación está limitado a las siguientes dimensiones por razones técnicas. Dependiendo de :ref:`compress/mode<class_ResourceImporterTexture_property_compress/mode>`, las texturas se reducirán se someterán a una reducción de muestreo al importar si es necesario:
 
 - **Con pérdida:** 16383 píxeles de ancho o alto, el que sea mayor;
 

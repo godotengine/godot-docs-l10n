@@ -7,18 +7,18 @@ PhysicsCollideShapeResult2D
 
 **Успадковує:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the collision points of a shape collision query.
+Додає контурні точки форми як обстрункої ділянки.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-This class contains the contact points computed by :ref:`PhysicsDirectSpaceState2D.collide_shape_into()<class_PhysicsDirectSpaceState2D_method_collide_shape_into>`.
+Цей клас містить точки контакту, обчислені методом :ref:`PhysicsDirectSpaceState2D.collide_shape_into()<class_PhysicsDirectSpaceState2D_method_collide_shape_into>`.
 
-Each collision is represented as a pair of points: one on the query shape and one on the colliding shape.
+Кожне зіткнення представлено парою точок: одна на формі запиту, інша — на формі, з якою відбулося зіткнення.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примітка:** Для найкращої продуктивності рекомендується створити цей об’єкт заздалегідь, зберігати його й повторно використовувати для кожного наступного запиту.
 
 .. rst-class:: classref-reftable-group
 
@@ -68,7 +68,7 @@ Each collision is represented as a pair of points: one on the query shape and on
 - |void| **set_max_collisions**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_collisions**\ (\ )
 
-The maximum number of collisions this object can store.
+Максимальна кількість поверхонь сітки може мати.
 
 .. rst-class:: classref-section-separator
 
@@ -85,7 +85,7 @@ The maximum number of collisions this object can store.
 
 :ref:`int<class_int>` **get_collision_count**\ (\ ) |const| :ref:`🔗<class_PhysicsCollideShapeResult2D_method_get_collision_count>`
 
-Returns the number of point pairs detected by the query.
+Повертає кількість прихованих вкладок, зміщених зліва.
 
 .. rst-class:: classref-item-separator
 
@@ -97,7 +97,7 @@ Returns the number of point pairs detected by the query.
 
 :ref:`Vector2<class_Vector2>` **get_point_on_colliding_shape**\ (\ collision_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsCollideShapeResult2D_method_get_point_on_colliding_shape>`
 
-Returns the collision point on the colliding shape for the collision at the given index.
+Повертає точку зіткнення на формі, що зіткнулася, для зіткнення із заданим індексом.
 
 .. rst-class:: classref-item-separator
 
@@ -109,7 +109,7 @@ Returns the collision point on the colliding shape for the collision at the give
 
 :ref:`Vector2<class_Vector2>` **get_point_on_queried_shape**\ (\ collision_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsCollideShapeResult2D_method_get_point_on_queried_shape>`
 
-Returns the collision point on the query shape for the collision at the given index.
+Видаляє виняток зіткнення, щоб фігура повідомляла про зіткнення з указаним вузлом.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

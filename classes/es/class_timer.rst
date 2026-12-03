@@ -34,7 +34,7 @@ Without requiring much code, a timer node can be added and configured in the edi
 Tutoriales
 --------------------
 
-- `Demo de Dodge The Creeps en 2D <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo de Dodge The Creeps en 2D <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

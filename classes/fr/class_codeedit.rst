@@ -1322,7 +1322,7 @@ Obtient la clé de fin pour un index de chaîne ou région de commentaire.
 
 :ref:`Vector2<class_Vector2>` **get_delimiter_end_position**\ (\ line\: :ref:`int<class_int>`, column\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_CodeEdit_method_get_delimiter_end_position>`
 
-If ``line`` ``column`` is in a string or comment, returns the end position of the region. If not or no end could be found, both :ref:`Vector2<class_Vector2>` values will be ``-1``.
+Si ``line`` ``column`` est dans une chaîne ou un commentaire, renvoie la position de fin de la région. Sinon ou si aucune fin n'a été trouvée, les deux valeurs du :ref:`Vector2<class_Vector2>` vaudront ``-1``.
 
 .. rst-class:: classref-item-separator
 
@@ -1478,7 +1478,7 @@ Indente toutes les lignes qui sont sélectionnées ou qui ont un curseur sur ell
 
 :ref:`int<class_int>` **is_in_comment**\ (\ line\: :ref:`int<class_int>`, column\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_CodeEdit_method_is_in_comment>`
 
-Returns delimiter index if ``line`` ``column`` is in a comment. If ``column`` is not provided, will return delimiter index if the entire ``line`` is a comment. Otherwise ``-1``.
+Renvoie l'index du délimiteur si ``line`` ``column`` est dans un commentaire. Si ``column`` n'est pas fourni, renvoie l'index du délimiteur si l'entièreté de ``line`` est un commentaire. Sinon, ``-1``.
 
 .. rst-class:: classref-item-separator
 
@@ -1490,7 +1490,7 @@ Returns delimiter index if ``line`` ``column`` is in a comment. If ``column`` is
 
 :ref:`int<class_int>` **is_in_string**\ (\ line\: :ref:`int<class_int>`, column\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_CodeEdit_method_is_in_string>`
 
-Returns the delimiter index if ``line`` ``column`` is in a string. If ``column`` is not provided, will return the delimiter index if the entire ``line`` is a string. Otherwise ``-1``.
+Renvoie l'index du délimiteur si ``line`` ``column`` est dans une chaîne. Si ``column`` n'est pas fourni, renvoie l'index du délimiteur si l'entièreté de ``line`` est une chaîne. Sinon, ``-1``.
 
 .. rst-class:: classref-item-separator
 
@@ -1586,7 +1586,7 @@ Joins all selected lines or lines containing a caret with their next line. White
 
 |void| **move_lines_down**\ (\ ) :ref:`🔗<class_CodeEdit_method_move_lines_down>`
 
-Moves all lines down that are selected or have a caret on them.
+Déplace vers le bas toutes les lignes qui sont sélectionnées ou qui ont un curseur sur elles.
 
 .. rst-class:: classref-item-separator
 
@@ -1598,7 +1598,7 @@ Moves all lines down that are selected or have a caret on them.
 
 |void| **move_lines_up**\ (\ ) :ref:`🔗<class_CodeEdit_method_move_lines_up>`
 
-Moves all lines up that are selected or have a caret on them.
+Déplace vers le haut toutes les lignes qui sont sélectionnées ou qui ont un curseur sur elles.
 
 .. rst-class:: classref-item-separator
 
@@ -1682,7 +1682,7 @@ If ``true``, the code hint will draw below the main caret. If ``false``, the cod
 
 |void| **set_code_region_tags**\ (\ start\: :ref:`String<class_String>` = "region", end\: :ref:`String<class_String>` = "endregion"\ ) :ref:`🔗<class_CodeEdit_method_set_code_region_tags>`
 
-Sets the code region start and end tags (without comment delimiter).
+Définit les marqueurs de début et de fin de la région de code (sans délimiteur de commentaire).
 
 .. rst-class:: classref-item-separator
 
@@ -1694,7 +1694,7 @@ Sets the code region start and end tags (without comment delimiter).
 
 |void| **set_line_as_bookmarked**\ (\ line\: :ref:`int<class_int>`, bookmarked\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CodeEdit_method_set_line_as_bookmarked>`
 
-Sets the given line as bookmarked. If ``true`` and :ref:`gutters_draw_bookmarks<class_CodeEdit_property_gutters_draw_bookmarks>` is ``true``, draws the :ref:`bookmark<class_CodeEdit_theme_icon_bookmark>` icon in the gutter for this line. See :ref:`get_bookmarked_lines()<class_CodeEdit_method_get_bookmarked_lines>` and :ref:`is_line_bookmarked()<class_CodeEdit_method_is_line_bookmarked>`.
+Définit la ligne donnée comme marquée. Si ``true`` et que :ref:`gutters_draw_bookmarks<class_CodeEdit_property_gutters_draw_bookmarks>` est ``true``, dessine l’icône :ref:`bookmark<class_CodeEdit_theme_icon_bookmark>` dans la gouttière pour cette ligne. Voir :ref:`get_bookmarked_lines()<class_CodeEdit_method_get_bookmarked_lines>` et :ref:`is_line_bookmarked()<class_CodeEdit_method_is_line_bookmarked>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1706,7 +1706,7 @@ Sets the given line as bookmarked. If ``true`` and :ref:`gutters_draw_bookmarks<
 
 |void| **set_line_as_breakpoint**\ (\ line\: :ref:`int<class_int>`, breakpointed\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CodeEdit_method_set_line_as_breakpoint>`
 
-Sets the given line as a breakpoint. If ``true`` and :ref:`gutters_draw_breakpoints_gutter<class_CodeEdit_property_gutters_draw_breakpoints_gutter>` is ``true``, draws the :ref:`breakpoint<class_CodeEdit_theme_icon_breakpoint>` icon in the gutter for this line. See :ref:`get_breakpointed_lines()<class_CodeEdit_method_get_breakpointed_lines>` and :ref:`is_line_breakpointed()<class_CodeEdit_method_is_line_breakpointed>`.
+Définit la ligne donnée comme un point d'arrêt. Si ``true`` et que :ref:`gutters_draw_breakpoints_gutter<class_CodeEdit_property_gutters_draw_breakpoints_gutter>` est ``true``, dessine l'icône :ref:`breakpoint<class_CodeEdit_theme_icon_breakpoint>` dans la gouttière pour cette ligne. Voir :ref:`get_breakpointed_lines()<class_CodeEdit_method_get_breakpointed_lines>` et :ref:`is_line_breakpointed()<class_CodeEdit_method_is_line_breakpointed>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1718,7 +1718,7 @@ Sets the given line as a breakpoint. If ``true`` and :ref:`gutters_draw_breakpoi
 
 |void| **set_line_as_executing**\ (\ line\: :ref:`int<class_int>`, executing\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CodeEdit_method_set_line_as_executing>`
 
-Sets the given line as executing. If ``true`` and :ref:`gutters_draw_executing_lines<class_CodeEdit_property_gutters_draw_executing_lines>` is ``true``, draws the :ref:`executing_line<class_CodeEdit_theme_icon_executing_line>` icon in the gutter for this line. See :ref:`get_executing_lines()<class_CodeEdit_method_get_executing_lines>` and :ref:`is_line_executing()<class_CodeEdit_method_is_line_executing>`.
+Définit la ligne donnée comme en cours d'exécution. Si ``true`` et que :ref:`gutters_draw_executing_lines<class_CodeEdit_property_gutters_draw_executing_lines>` est ``true``, dessine l'icône :ref:`executing_line<class_CodeEdit_theme_icon_executing_line>` dans la gouttière pour cette ligne. Voir :ref:`get_executing_lines()<class_CodeEdit_method_get_executing_lines>` et :ref:`is_line_executing()<class_CodeEdit_method_is_line_executing>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1754,7 +1754,7 @@ Réduit le bloc de code à la ligne donnée.
 
 |void| **toggle_foldable_lines_at_carets**\ (\ ) :ref:`🔗<class_CodeEdit_method_toggle_foldable_lines_at_carets>`
 
-Toggle the folding of the code block on all lines with a caret on them.
+Réduit le bloc de code sur toutes les lignes ayant un curseur.
 
 .. rst-class:: classref-item-separator
 

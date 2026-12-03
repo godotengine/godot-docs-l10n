@@ -9,7 +9,7 @@ AnimationNodeObserverBlendSpace
 
 **Успадковує:** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeBlendSpace1D<class_AnimationNodeBlendSpace1D>` and :ref:`AnimationNodeBlendSpace2D<class_AnimationNodeBlendSpace2D>` instances.
+Спостерігач за подіями екземплярів :ref:`AnimationNodeBlendSpace1D<class_AnimationNodeBlendSpace1D>` і :ref:`AnimationNodeBlendSpace2D<class_AnimationNodeBlendSpace2D>`.
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Observer for events from :ref:`AnimationNodeBlendSpace1D<class_AnimationNodeBlen
 
 **closest_point_changed**\ (\ closest_point_name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_AnimationNodeObserverBlendSpace_signal_closest_point_changed>`
 
-Emitted when the closest point to the current blend position changes.
+Випробувано при зміні вибору.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

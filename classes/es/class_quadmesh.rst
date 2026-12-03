@@ -14,16 +14,16 @@ Clase que representa una malla cuadrada que mira hacia la cámara.
 Descripción
 ----------------------
 
-Class representing a square :ref:`PrimitiveMesh<class_PrimitiveMesh>`. This flat mesh does not have a thickness. By default, this mesh is aligned on the X and Y axes; this rotation is more suited for use with billboarded materials. A **QuadMesh** is equivalent to a :ref:`PlaneMesh<class_PlaneMesh>` except its default :ref:`PlaneMesh.orientation<class_PlaneMesh_property_orientation>` is :ref:`PlaneMesh.FACE_Z<class_PlaneMesh_constant_FACE_Z>`.
+Clase que representa un cuadrado :ref:`PrimitiveMesh<class_PrimitiveMesh>`. Esta malla plana no tiene grosor. Por defecto, esta malla está alineada con los ejes X e Y; esta orientación es más adecuada para su uso con materiales de tipo billboard. Un **QuadMesh** equivale a un :ref:`PlaneMesh<class_PlaneMesh>`, salvo que su :ref:`PlaneMesh.orientation<class_PlaneMesh_property_orientation>` predeterminada es :ref:`PlaneMesh.FACE_Z<class_PlaneMesh_constant_FACE_Z>`.
 
 .. rst-class:: classref-introduction-group
 
 Tutoriales
 --------------------
 
-- `Demostración GUI en el Viewport 3D <https://godotengine.org/asset-library/asset/2807>`__
+- `Demostración GUI en el Viewport 3D <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `2D in 3D Viewport Demo <https://godotengine.org/asset-library/asset/2803>`__
+- `2D in 3D Viewport Demo <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

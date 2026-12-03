@@ -363,9 +363,9 @@ Devuelve si la capa especificada de :ref:`collision_mask<class_CSGShape3D_proper
 
 :ref:`Array<class_Array>` **get_meshes**\ (\ ) |const| :ref:`🔗<class_CSGShape3D_method_get_meshes>`
 
-Retorna un :ref:`Array<class_Array>` con 2 elementos, el primero es el :ref:`Transform3D<class_Transform3D>` de este nodo y el segundo es el :ref:`Mesh<class_Mesh>` raíz de este nodo. Solo funciona cuando este nodo es la forma raíz.
+Devuelve un :ref:`Array<class_Array>` con 2 elementos, el primero es el :ref:`Transform3D<class_Transform3D>` de este nodo y el segundo es el :ref:`Mesh<class_Mesh>` raíz de este nodo. Solo funciona cuando este nodo es la forma raíz.
 
-\ **Nota:** Las actualizaciones de los datos de mesh de CSG son diferidas, lo que significa que se actualizan con un delay de un frame renderizado. Para evitar obtener una forma vacía o datos de mesh desactualizados, asegúrate de llamar a ``await get_tree().process_frame`` antes de usar :ref:`get_meshes()<class_CSGShape3D_method_get_meshes>` en :ref:`Node._ready()<class_Node_private_method__ready>` o después de cambiar propiedades en el **CSGShape3D**.
+\ **Nota:** Las actualizaciones de los datos de mesh CSG son diferidas, lo que significa que se actualizan con un fotograma de retraso respecto al renderizado. Para evitar obtener una forma vacía o datos de mesh desactualizados, asegúrate de llamar a ``await get_tree().process_frame`` antes de usar :ref:`get_meshes()<class_CSGShape3D_method_get_meshes>` en :ref:`Node._ready()<class_Node_private_method__ready>` o después de cambiar las propiedades del **CSGShape3D**.
 
 .. rst-class:: classref-item-separator
 

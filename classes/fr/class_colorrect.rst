@@ -21,7 +21,7 @@ Affiche un rectangle rempli de la couleur unie :ref:`color<class_ColorRect_prope
 Tutoriels
 ------------------
 
-- `Démo 2D « Dodge The Creeps » <https://godotengine.org/asset-library/asset/2712>`__
+- `Démo 2D « Dodge The Creeps » <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

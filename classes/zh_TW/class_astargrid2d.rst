@@ -48,7 +48,7 @@ A\* 的一種實作，用於尋找疏鬆 2D 網格中兩點之間的最短路徑
 教學
 ----
 
-- `使用 AStarGrid2D 的網格導航範例 <https://godotengine.org/asset-library/asset/2723>`__
+- `使用 AStarGrid2D 的網格導航範例 <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

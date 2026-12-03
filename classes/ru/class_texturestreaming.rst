@@ -9,20 +9,20 @@ TextureStreaming
 
 **Наследует:** :ref:`Object<class_Object>`
 
-Manages dynamic texture mipmap streaming to optimize VRAM usage.
+Управляет динамической потоковой передачей мип-уровней текстур для оптимизации использования видеопамяти (VRAM).
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-The TextureStreaming singleton manages dynamic loading and unloading of texture mipmap levels based on what is visible in the current frame. This allows projects with many large textures to significantly reduce VRAM usage while maintaining visual quality for visible textures.
+Синглтон TextureStreaming управляет динамической загрузкой и выгрузкой мип-уровней (mipmap levels) текстур в зависимости от того, что отображается в текущем кадре. Это позволяет проектам, содержащим большое количество текстур высокого разрешения, существенно сократить использование видеопамяти (VRAM), сохраняя при этом визуальное качество видимых объектов.
 
-Texture streaming works by analyzing shader feedback to determine which textures are actively being used and at what resolution they're being displayed. Textures that are far from the camera or not currently visible have their higher-resolution mipmap levels unloaded, while textures being displayed up close are loaded at higher resolutions.
+Механизм потоковой передачи текстур (texture streaming) работает на основе анализа обратной связи от шейдеров (shader feedback), что позволяет определить, какие текстуры используются в данный момент и в каком разрешении они отображаются. Мип-уровни высокого разрешения для текстур, находящихся далеко от камеры или скрытых из виду, выгружаются из памяти, в то время как текстуры, расположенные близко к камере, загружаются в более высоком разрешении.
 
-The system includes a memory budget feature that automatically manages texture resolutions to stay within a specified VRAM limit. When the budget is exceeded, the system prioritizes textures based on how recently they were used and how much screen space they occupy.
+Система включает функцию ограничения объема памяти (memory budget), которая автоматически регулирует разрешение текстур, чтобы их общий объем не превышал заданный лимит видеопамяти. При превышении этого лимита система расставляет приоритеты для текстур, основываясь на том, как давно они использовались и какую площадь экрана занимают.
 
-\ **Note:** Texture streaming must be enabled in the Project Settings (:ref:`ProjectSettings.rendering/textures/streaming/enabled<class_ProjectSettings_property_rendering/textures/streaming/enabled>`) and textures must be imported with streaming support to use this feature.
+\ **Примечание:** Для использования этой функции необходимо включить потоковую передачу текстур в настройках проекта (:ref:`ProjectSettings.rendering/textures/streaming/enabled<class_ProjectSettings_property_rendering/textures/streaming/enabled>`), а сами текстуры должны быть импортированы с поддержкой данной технологии.
 
 .. rst-class:: classref-reftable-group
 
@@ -69,7 +69,7 @@ The system includes a memory budget feature that automatically manages texture r
 
 **flush_completed**\ (\ ) :ref:`🔗<class_TextureStreaming_signal_flush_completed>`
 
-Emitted when a texture streaming flush operation finishes, after :ref:`flush_texture_streaming()<class_TextureStreaming_method_flush_texture_streaming>` has been called and all managed textures have reached their target resolutions.
+Испускается по завершении операции сброса (flush) потоковой передачи текстур — после того, как был вызван метод :ref:`flush_texture_streaming()<class_TextureStreaming_method_flush_texture_streaming>` и все управляемые текстуры достигли своих целевых разрешений.
 
 .. rst-class:: classref-section-separator
 
@@ -91,7 +91,7 @@ Emitted when a texture streaming flush operation finishes, after :ref:`flush_tex
 - |void| **set_max_lod_override**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_lod_override**\ (\ )
 
-Overrides the maximum LOD (mipmap level) that can be loaded for streamed textures at runtime. Lower values allow higher resolution textures. Valid values are ``0`` (full resolution) to ``13`` (lowest resolution). Values outside that range clear the override and use the default from :ref:`ProjectSettings.rendering/textures/streaming/max_lod<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`; when no override is active this property returns ``-1``.
+Переопределяет максимальный уровень детализации (LOD, или уровень мип-карты), который может быть загружен для потоковых текстур во время выполнения. Более низкие значения позволяют использовать текстуры с более высоким разрешением. Допустимые значения — от ``0`` (полное разрешение) до ``13`` (минимальное разрешение). Значения вне этого диапазона отменяют переопределение, после чего используется значение по умолчанию из :ref:`ProjectSettings.rendering/textures/streaming/max_lod<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`; если переопределение не задано, свойство возвращает ``-1``.
 
 .. rst-class:: classref-item-separator
 
@@ -108,7 +108,7 @@ Overrides the maximum LOD (mipmap level) that can be loaded for streamed texture
 - |void| **set_memory_budget_mb_override**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_memory_budget_mb_override**\ (\ )
 
-Overrides the memory budget for streamed textures at runtime (in megabytes). When the budget is exceeded, the system reduces texture resolution to stay within the limit. A value of ``UINT32_MAX`` (\ ``4294967295``, the maximum unsigned 32-bit integer) disables the override and uses the default from :ref:`ProjectSettings.rendering/textures/streaming/memory_budget_mb<class_ProjectSettings_property_rendering/textures/streaming/memory_budget_mb>`.
+Переопределяет лимит памяти для потоковых текстур во время выполнения (в мегабайтах). При превышении этого лимита система снижает разрешение текстур, чтобы уложиться в заданный объем. Значение ``UINT32_MAX`` (\ ``4294967295`` — максимальное 32-битное целое число без знака) отключает переопределение, после чего используется значение по умолчанию из :ref:`ProjectSettings.rendering/textures/streaming/memory_budget_mb<class_ProjectSettings_property_rendering/textures/streaming/memory_budget_mb>`.
 
 .. rst-class:: classref-item-separator
 
@@ -125,7 +125,7 @@ Overrides the memory budget for streamed textures at runtime (in megabytes). Whe
 - |void| **set_min_lod_override**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_min_lod_override**\ (\ )
 
-Overrides the minimum LOD (mipmap level) that textures start at when loaded. Higher values result in lower initial resolution. Valid values are ``0`` (full resolution) to ``13`` (lowest resolution). Values outside that range clear the override and use the default from :ref:`ProjectSettings.rendering/textures/streaming/min_lod<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`; when no override is active this property returns ``-1``.
+Переопределяет минимальный уровень детализации (LOD, или уровень мип-карты), с которого текстуры начинают загружаться. Более высокие значения приводят к более низкому начальному разрешению. Допустимые значения — от ``0`` (полное разрешение) до ``13`` (минимальное разрешение). Значения вне этого диапазона отменяют переопределение, и система начинает использовать значение по умолчанию из :ref:`ProjectSettings.rendering/textures/streaming/min_lod<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`; если переопределение не задано, свойство возвращает ``-1``.
 
 .. rst-class:: classref-section-separator
 
@@ -142,7 +142,7 @@ Overrides the minimum LOD (mipmap level) that textures start at when loaded. Hig
 
 |void| **flush_texture_streaming**\ (\ ) :ref:`🔗<class_TextureStreaming_method_flush_texture_streaming>`
 
-Forces all currently queued texture streaming operations to complete immediately, bypassing the normal gradual transition and I/O throttling. This immediately loads or unloads mipmap levels to reach the target resolution for all managed textures, then emits the :ref:`flush_completed<class_TextureStreaming_signal_flush_completed>` signal. Useful during loading screens or when teleporting the player to ensure all textures are at their optimal resolution without a visible transition.
+Принудительно завершает все текущие операции потоковой передачи текстур, минуя стандартный процесс постепенного перехода и ограничения операций ввода-вывода. Это приводит к немедленной загрузке или выгрузке уровней детализации (мип-уровней) для достижения целевого разрешения всех управляемых текстур, после чего отправляется сигнал :ref:`flush_completed<class_TextureStreaming_signal_flush_completed>`. Данная функция полезна во время экранов загрузки или при телепортации игрока: она гарантирует, что все текстуры будут иметь оптимальное разрешение, исключая заметные визуальные переходы.
 
 .. rst-class:: classref-item-separator
 
@@ -154,7 +154,7 @@ Forces all currently queued texture streaming operations to complete immediately
 
 :ref:`int<class_int>` **get_memory_budget_bytes_used**\ (\ ) :ref:`🔗<class_TextureStreaming_method_get_memory_budget_bytes_used>`
 
-Returns the current VRAM usage of streamed textures in bytes. This represents the total memory consumed by all streamed textures at their currently loaded mipmap levels.
+Возвращает текущее использование видеопамяти (VRAM) потоковых текстур в байтах. Это представляет собой общий объем памяти, занимаемый всеми потоковыми текстурами на уровнях мипмапов, загруженных в данный момент.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

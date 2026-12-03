@@ -14,13 +14,13 @@ CodeEdit
 Описание
 ----------------
 
-CodeEdit is a specialized :ref:`TextEdit<class_TextEdit>` designed for editing plain text code files. It has many features commonly found in code editors such as line numbers, line folding, code completion, indent management, and string/comment management.
+CodeEdit — это специализированный компонент (на базе :ref:`TextEdit<class_TextEdit>`), предназначенный для редактирования текстовых файлов с исходным кодом. Он обладает множеством функций, характерных для редакторов кода: отображение номеров строк, сворачивание блоков кода, автодополнение, управление отступами, а также инструменты для работы со строками и комментариями.
 
-\ **Note:** Regardless of locale, **CodeEdit** will by default always use left-to-right text direction to correctly display source code.
+\ **Примечание:** Независимо от локали, **CodeEdit** по умолчанию всегда использует направление текста слева направо, что необходимо для корректного отображения исходного кода.
 
 .. classref_note::
 
-    Being a subclass of :ref:`TextEdit<class_TextEdit>`, line and column numbers are *zero-based*, like elements of an array. For example, the first line of text can be retrieved by ``get_line(0)``, the second line by ``get_line(1)``, and so on.
+    Поскольку **CodeEdit** является подклассом :ref:`TextEdit<class_TextEdit>`, нумерация строк и столбцов здесь начинается с *нуля* (как индексы элементов массива). Например, первую строку текста можно получить с помощью ``get_line(0)``, вторую — с помощью ``get_line(1)`` и так далее.
 
 .. rst-class:: classref-reftable-group
 

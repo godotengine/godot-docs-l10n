@@ -16,13 +16,13 @@ Descripción
 
 WebXR es un estándar abierto que permite crear aplicaciones de RV y RA que se ejecutan en el navegador web.
 
-Como tal, esta interfaz solo está disponible cuando se ejecuta en exportaciones web.
+Por tanto, esta interfaz solo está disponible al ejecutar exportaciones web.
 
-WebXR es compatible con una amplia gama de dispositivos, desde los muy capaces (como Valve Index, HTC Vive, Oculus Rift y Quest) hasta los mucho menos capaces (como Google Cardboard, Oculus Go, GearVR o teléfonos inteligentes comunes).
+WebXR es compatible con una amplia gama de dispositivos, desde los más capaces (como Valve Index, HTC Vive, Oculus Rift y Quest) hasta los mucho menos capaces (como Google Cardboard, Oculus Go, GearVR o teléfonos inteligentes comunes).
 
-Dado que WebXR se basa en JavaScript, hace un uso extensivo de los retrollamados, lo que significa que **WebXRInterface** se ve obligado a usar señales, donde otras interfaces XR usarían funciones que devuelven un resultado de inmediato. Esto hace que **WebXRInterface** sea un poco más complicado de inicializar que otras interfaces XR.
+Dado que WebXR se basa en JavaScript, hace un uso extensivo de los retrollamados, lo que significa que **WebXRInterface** debe utilizar señales, mientras que otras interfaces XR usarían funciones que devuelven un resultado de inmediato. Esto hace que **WebXRInterface** sea bastante más complicado de inicializar que otras interfaces XR.
 
-Aquí está el código mínimo requerido para iniciar una sesión de RV inmersiva:
+Este es el código mínimo requerido para iniciar una sesión de RV inmersiva:
 
 ::
 
@@ -45,9 +45,9 @@ Aquí está el código mínimo requerido para iniciar una sesión de RV inmersiv
             webxr_interface.session_ended.connect(self._webxr_session_ended)
             webxr_interface.session_failed.connect(self._webxr_session_failed)
 
-            # Esto regresa inmediatamente - nuestro método _webxr_session_supported()
-            # (que conectamos a la señal "session_supported" arriba) será
-            # llamado en algún momento posterior para hacernos saber si es soportado o no.
+            # Esto devuelve el control inmediatamente - nuestro método _webxr_session_supported()
+            # (que conectamos a la señal «session_supported» arriba)
+            # se llamará en algún momento posterior para hacernos saber si es compatible o no.
             webxr_interface.is_session_supported("immersive-vr")
 
     func _webxr_session_supported(session_mode, supported):
@@ -59,18 +59,18 @@ Aquí está el código mínimo requerido para iniciar una sesión de RV inmersiv
             OS.alert("Tu navegador no soporta VR")
             return
 
-        # Queremos una sesión de VR inmersiva, a diferencia de AR ('immersive-ar') o un
-        # visor simple de 3DoF ('viewer').
+        # Queremos una sesión de VR inmersiva, a diferencia de AR («immersive-ar»)
+        # o un visor simple de 3DoF («viewer»).
         webxr_interface.session_mode = 'immersive-vr'
-        # 'bounded-floor' es escala de habitación, 'local-floor' es una experiencia de pie o sentado
-        # (te pone 1.6m sobre el suelo si tienes un casco de 3DoF),
-        # mientras que 'local' te pone en el XROrigin.
-        # Esta lista significa que primero intentará solicitar 'bounded-floor', luego
-        # recurrirá a 'local-floor' y finalmente a 'local', si nada más es
-        # soportado.
+        # «bounded-floor» es escala de sala, «local-floor» es una experiencia de pie o sentado
+        # (te pone 1,6 m sobre el suelo si tienes un visor de 3DoF),
+        # mientras que «local» te pone en el XROrigin.
+        # Esta lista significa que primero intentará solicitar «bounded-floor», luego
+        # recurrirá a «local-floor» y finalmente a «local», si nada más es
+        # compatible.
         webxr_interface.requested_reference_space_types = 'bounded-floor, local-floor, local'
-        # Para usar 'local-floor' o 'bounded-floor' también debemos
-        # marcar las características como requeridas u opcionales. Al incluir 'hand-tracking'
+        # Para usar «local-floor» o «bounded-floor» también debemos
+        # marcar las características como requeridas u opcionales. Al incluir «hand-tracking»
         # como una característica opcional, se habilitará si es compatible.
         webxr_interface.required_features = 'local-floor'
         webxr_interface.optional_features = 'bounded-floor, hand-tracking'
@@ -85,11 +85,11 @@ Aquí está el código mínimo requerido para iniciar una sesión de RV inmersiv
 
     func _webxr_session_started():
         $Button.visible = false
-        # Esto le dice a Godot que empiece a renderizar al casco.
+        # Esto le dice a Godot que empiece a renderizar en el visor.
         get_viewport().use_xr = true
         # Este será el tipo de espacio de referencia que obtuviste finalmente, de los
         # tipos que solicitaste arriba. Esto es útil si quieres que el juego
-        # funcione un poco diferente en 'bounded-floor' versus 'local-floor'.
+        # funcione un poco diferente en «bounded-floor» versus «local-floor».
         print("Tipo de espacio de referencia: ", webxr_interface.reference_space_type)
         # Esta será la lista de características que se habilitaron con éxito
         # (excepto en los navegadores que no soportan esta propiedad).
@@ -104,7 +104,7 @@ Aquí está el código mínimo requerido para iniciar una sesión de RV inmersiv
     func _webxr_session_failed(message):
         OS.alert("Fallo al inicializar: " + message)
 
-Hay un par de formas de manejar la entrada del "controlador":
+Hay un par de formas de manejar la entrada del «controlador»:
 
 - Usando los nodos :ref:`XRController3D<class_XRController3D>` y sus señales :ref:`XRController3D.button_pressed<class_XRController3D_signal_button_pressed>` y :ref:`XRController3D.button_released<class_XRController3D_signal_button_released>`. Así es como se suelen manejar los controladores en las aplicaciones XR en Godot, sin embargo, esto solo funcionará con controladores de RV avanzados como los controladores Oculus Touch o Index, por ejemplo.
 

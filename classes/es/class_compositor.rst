@@ -23,7 +23,7 @@ El recurso compositor almacena atributos usados para personalizar cómo se rende
 Tutoriales
 --------------------
 
-- :doc:`El Compositor <../tutorials/rendering/compositor>`
+- :doc:`El compositor <../tutorials/rendering/compositor>`
 
 .. rst-class:: classref-reftable-group
 

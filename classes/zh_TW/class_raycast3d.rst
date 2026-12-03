@@ -29,7 +29,7 @@ Raycast 代表的是從它的原點到 :ref:`target_position<class_RayCast3D_pro
 
 - :doc:`發射射線 <../tutorials/physics/ray-casting>`
 
-- `3D 體素示範 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

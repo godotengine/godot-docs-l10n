@@ -32,19 +32,19 @@ Tutorial
 
 - :doc:`Utilizzo dei Tilemap <../tutorials/2d/using_tilemaps>`
 
-- `Demo di gioco di piattaforme in 2D <https://godotengine.org/asset-library/asset/2727>`__
+- `Demo di gioco di piattaforme in 2D <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `Demo isometrica 2D <https://godotengine.org/asset-library/asset/2718>`__
+- `Demo isometrica 2D <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
-- `Demo esagonale 2D <https://godotengine.org/asset-library/asset/2717>`__
+- `Demo esagonale 2D <https://store.godotengine.org/asset/godot-foundation/hexagonal-game-demo/>`__
 
-- `Demo di navigazione basata su griglia 2D con AStarGrid2D <https://godotengine.org/asset-library/asset/2723>`__
+- `Demo di navigazione basata su griglia 2D con AStarGrid2D <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
-- `Demo di gioco di ruolo (RPG) 2D <https://godotengine.org/asset-library/asset/2729>`__
+- `Demo di gioco di ruolo (RPG) 2D <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `Demo di personaggio cinematico in 2D <https://godotengine.org/asset-library/asset/2719>`__
+- `Demo di personaggio cinematico in 2D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
-- `Demo di livelli TileMap dinamici in 2D <https://godotengine.org/asset-library/asset/2713>`__
+- `Demo di livelli TileMap dinamici in 2D <https://store.godotengine.org/asset/godot-foundation/dynamic-tilemap-layers-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

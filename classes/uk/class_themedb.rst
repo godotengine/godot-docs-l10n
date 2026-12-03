@@ -165,7 +165,7 @@ ThemeDB
 - |void| **set_fallback_sound**\ (\ value\: :ref:`AudioStream<class_AudioStream>`\ )
 - :ref:`AudioStream<class_AudioStream>` **get_fallback_sound**\ (\ )
 
-The fallback sound of every :ref:`Control<class_Control>` node and :ref:`Theme<class_Theme>` resource. Used when no other value is available to the control.
+Резервний звук кожного вузла :ref:`Control<class_Control>` і ресурсу :ref:`Theme<class_Theme>`. Використовується, коли для елемента керування немає іншого значення.
 
 .. rst-class:: classref-item-separator
 

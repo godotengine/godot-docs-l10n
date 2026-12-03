@@ -23,9 +23,9 @@ Una forma di rettangolo 2D, progettata per l'uso in fisica. Solitamente utilizza
 Tutorial
 ----------------
 
-- `Demo 2D "Pong 2D" <https://godotengine.org/asset-library/asset/2728>`__
+- `Demo 2D "Pong 2D" <https://store.godotengine.org/asset/godot-foundation/pong-with-gdscript-demo/>`__
 
-- `Demo di personaggio cinematico in 2D <https://godotengine.org/asset-library/asset/2719>`__
+- `Demo di personaggio cinematico in 2D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

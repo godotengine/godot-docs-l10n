@@ -468,9 +468,9 @@ enum **MergeMode**: :ref:`🔗<enum_UndoRedo_MergeMode>`
 
 :ref:`int<class_int>` **get_version**\ (\ ) |const| :ref:`🔗<class_UndoRedo_method_get_version>`
 
-Gets the version. Every time a new action is committed, the **UndoRedo**'s version number is increased automatically.
+Возвращает версию. При каждом выполнении нового действия номер версии в **UndoRedo** автоматически увеличивается.
 
-This is useful mostly to check if something changed from a saved version. The initial version is ``1``.
+Это полезно, главным образом, для проверки того, произошли ли изменения по сравнению с сохранённой версией. Начальная версия — ``1``.
 
 .. rst-class:: classref-item-separator
 

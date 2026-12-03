@@ -23,7 +23,7 @@ ColorPicker
 教學
 ----
 
-- `補間插值演示 <https://godotengine.org/asset-library/asset/2733>`__
+- `補間插值演示 <https://store.godotengine.org/asset/godot-foundation/tween-interpolation-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

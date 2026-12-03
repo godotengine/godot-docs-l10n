@@ -25,7 +25,7 @@ TextureButton
 教學
 ----
 
-- `3D 體素示範 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

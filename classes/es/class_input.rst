@@ -25,9 +25,9 @@ Tutoriales
 
 - :doc:`Índice de documentación de entradas <../tutorials/inputs/index>`
 
-- `Demo de Dodge The Creeps en 2D <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo de Dodge The Creeps en 2D <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Demo de Vóxeles en 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -1454,13 +1454,13 @@ Returns ``true`` if you are pressing the key with the ``keycode`` printed on it.
 
 :ref:`bool<class_bool>` **is_key_pressed**\ (\ keycode\: :ref:`Key<enum_@GlobalScope_Key>`\ ) |const| :ref:`🔗<class_Input_method_is_key_pressed>`
 
-Returns ``true`` if you are pressing the Latin key in the current keyboard layout. You can pass a :ref:`Key<enum_@GlobalScope_Key>` constant.
+Devuelve ``true`` si estás pulsando la tecla latina en la distribución de teclado actual. Puedes pasar una constante :ref:`Key<enum_@GlobalScope_Key>`.
 
-\ :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` is only recommended over :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` in non-game applications. This ensures that shortcut keys behave as expected depending on the user's keyboard layout, as keyboard shortcuts are generally dependent on the keyboard layout in non-game applications. If in doubt, use :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>`.
+Se recomienda utilizar :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` en lugar de :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` únicamente en aplicaciones que no sean juegos. Esto garantiza que las teclas de acceso rápido se comporten como se espera según la distribución de teclado del usuario, ya que, en las aplicaciones que no son juegos, los atajos de teclado suelen depender de dicha distribución. En caso de duda, utiliza :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>`.
 
-\ **Note:** Due to keyboard ghosting, :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` may return ``false`` even if one of the action's keys is pressed. See `Input examples <../tutorials/inputs/input_examples.html#keyboard-events>`__ in the documentation for more information.
+\ **Nota:** Debido al efecto conocido como ghosting del teclado, :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` puede devolver ``false`` aunque se esté pulsando una de las teclas de la acción. Consulta los `ejemplos de entrada <../tutorials/inputs/input_examples.html#keyboard-events>`__ de la documentación para obtener más información.
 
-\ **Note:** If you want to check if a key was just pressed by using its keycode, use Godot's input action system with :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` or use the :ref:`Node._input()<class_Node_private_method__input>` method like this instead:
+\ **Nota:** Si quieres comprobar si se acaba de pulsar una tecla mediante su código, utiliza el sistema de acciones de entrada de Godot con :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` o utiliza el método :ref:`Node._input()<class_Node_private_method__input>` de la siguiente manera:
 
 
 .. tabs::
@@ -1469,7 +1469,7 @@ Returns ``true`` if you are pressing the Latin key in the current keyboard layou
 
     func _input(event):
         if event is InputEventKey and not event.is_echo() and event.is_pressed() and event.keycode == KEY_SPACE:
-            pass # Your code here.
+            pass # Tu código aquí.
 
  .. code-tab:: csharp
 
@@ -1477,7 +1477,7 @@ Returns ``true`` if you are pressing the Latin key in the current keyboard layou
     {
         if (@event is InputEventKey eventKey && !eventKey.IsEcho() && eventKey.Pressed && eventKey.Keycode == Key.Space)
         {
-            // Your code here.
+            // Tu código aquí.
         }
     }
 
@@ -1528,13 +1528,13 @@ Returns ``true`` if you are pressing the mouse button specified with :ref:`Mouse
 
 :ref:`bool<class_bool>` **is_physical_key_pressed**\ (\ keycode\: :ref:`Key<enum_@GlobalScope_Key>`\ ) |const| :ref:`🔗<class_Input_method_is_physical_key_pressed>`
 
-Returns ``true`` if you are pressing the key in the physical location on the 101/102-key US QWERTY keyboard. You can pass a :ref:`Key<enum_@GlobalScope_Key>` constant.
+Devuelve ``true`` si estás pulsando la tecla situada en la misma posición física que tendría en un teclado QWERTY estadounidense de 101/102 teclas. Puedes pasar una constante :ref:`Key<enum_@GlobalScope_Key>`.
 
-\ :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` is recommended over :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` for in-game actions, as it will make :kbd:`W`/:kbd:`A`/:kbd:`S`/:kbd:`D` layouts work regardless of the user's keyboard layout. :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` will also ensure that the top row number keys work on any keyboard layout. If in doubt, use :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>`.
+Se recomienda utilizar :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` en lugar de :ref:`is_key_pressed()<class_Input_method_is_key_pressed>` para las acciones dentro del juego, ya que permite utilizar las distribuciones :kbd:`W`/:kbd:`A`/:kbd:`S`/:kbd:`D` independientemente de la distribución de teclado del usuario. :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` también garantiza que las teclas numéricas de la fila superior funcionen con cualquier distribución de teclado. En caso de duda, utiliza :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>`.
 
-\ **Note:** Due to keyboard ghosting, :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` may return ``false`` even if one of the action's keys is pressed. See `Input examples <../tutorials/inputs/input_examples.html#keyboard-events>`__ in the documentation for more information.
+\ **Nota:** Debido al efecto conocido como ghosting del teclado, :ref:`is_physical_key_pressed()<class_Input_method_is_physical_key_pressed>` puede devolver ``false`` aunque se esté pulsando una de las teclas de la acción. Consulta los `ejemplos de entrada <../tutorials/inputs/input_examples.html#keyboard-events>`__ de la documentación para obtener más información.
 
-\ **Note:** If you want to check if a key was just pressed by using its physical keycode, use Godot's input action system with :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` or use the :ref:`Node._input()<class_Node_private_method__input>` method like this instead:
+\ **Nota:** Si quieres comprobar si se acaba de pulsar una tecla mediante su código físico, utiliza el sistema de acciones de entrada de Godot con :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>` o utiliza el método :ref:`Node._input()<class_Node_private_method__input>` de la siguiente manera:
 
 
 .. tabs::
@@ -1543,7 +1543,7 @@ Returns ``true`` if you are pressing the key in the physical location on the 101
 
     func _input(event):
         if event is InputEventKey and not event.is_echo() and event.is_pressed() and event.physical_keycode == KEY_SPACE:
-            pass # Your code here.
+            pass # Tu código aquí.
 
  .. code-tab:: csharp
 
@@ -1551,7 +1551,7 @@ Returns ``true`` if you are pressing the key in the physical location on the 101
     {
         if (@event is InputEventKey eventKey && !eventKey.IsEcho() && eventKey.Pressed && eventKey.PhysicalKeycode == Key.Space)
         {
-            // Your code here.
+            // Tu código aquí.
         }
     }
 

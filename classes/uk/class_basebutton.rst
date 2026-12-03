@@ -478,9 +478,9 @@ enum **ActionMode**: :ref:`🔗<enum_BaseButton_ActionMode>`
 
 |void| **press**\ (\ ) :ref:`🔗<class_BaseButton_method_press>`
 
-Presses the button. This causes the corresponding virtual method to be called and the corresponding signal to be emitted, depending on :ref:`toggle_mode<class_BaseButton_property_toggle_mode>`. If :ref:`disabled<class_BaseButton_property_disabled>` is ``true``, nothing happens.
+Натискає кнопку. Залежно від :ref:`toggle_mode<class_BaseButton_property_toggle_mode>`, це спричиняє виклик відповідного віртуального методу та випромінення відповідного сигналу. Якщо :ref:`disabled<class_BaseButton_property_disabled>` має значення ``true``, нічого не відбувається.
 
-\ **Note:** This method does not change the visual state of the button and does not grab focus to the button.
+\ **Примітка:** Цей метод не змінює візуальний стан кнопки й не переводить на неї фокус.
 
 .. rst-class:: classref-item-separator
 
@@ -511,7 +511,7 @@ Presses the button. This causes the corresponding virtual method to be called an
 
 :ref:`int<class_int>` **click_margin** = ``0`` :ref:`🔗<class_BaseButton_theme_constant_click_margin>`
 
-Defines the margin around the button's area that still counts as a valid click. This is useful to make it easier to click small buttons.
+Визначає відступ навколо області кнопки, який усе ще вважається дійсною зоною натискання. Це корисно, щоб полегшити натискання малих кнопок.
 
 .. rst-class:: classref-item-separator
 
@@ -523,7 +523,7 @@ Defines the margin around the button's area that still counts as a valid click. 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_BaseButton_theme_sound_focus_sound>`
 
-Played when this **BaseButton** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Відтворюється, коли цей **BaseButton** отримує фокус із клавіатури або геймпада. Фокус, отриманий мишею чи дотиком, не відтворює звук фокусу.
 
 .. rst-class:: classref-item-separator
 
@@ -535,7 +535,7 @@ Played when this **BaseButton** receives keyboard or gamepad-induced focus. Mous
 
 :ref:`AudioStream<class_AudioStream>` **hover_sound** :ref:`🔗<class_BaseButton_theme_sound_hover_sound>`
 
-Played when the button is hovered with the mouse.
+Увімкніть, коли вкладка передається мишкою.
 
 .. rst-class:: classref-item-separator
 
@@ -547,7 +547,7 @@ Played when the button is hovered with the mouse.
 
 :ref:`AudioStream<class_AudioStream>` **pressed_disabled_sound** :ref:`🔗<class_BaseButton_theme_sound_pressed_disabled_sound>`
 
-Played when the button is pressed with any input method, but has :ref:`disabled<class_BaseButton_property_disabled>` set to ``true``.
+Відтворюється, коли кнопку натиснуто будь-яким способом введення, але :ref:`disabled<class_BaseButton_property_disabled>` має значення ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -559,7 +559,7 @@ Played when the button is pressed with any input method, but has :ref:`disabled<
 
 :ref:`AudioStream<class_AudioStream>` **pressed_sound** :ref:`🔗<class_BaseButton_theme_sound_pressed_sound>`
 
-Played when the button is pressed with any input method.
+При натисканні кнопки (завантажити).
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

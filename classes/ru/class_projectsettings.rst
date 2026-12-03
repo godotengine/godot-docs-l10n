@@ -14,13 +14,13 @@ ProjectSettings
 Описание
 ----------------
 
-Stores variables that can be accessed from everywhere. Use :ref:`get_setting()<class_ProjectSettings_method_get_setting>`, :ref:`set_setting()<class_ProjectSettings_method_set_setting>` or :ref:`has_setting()<class_ProjectSettings_method_has_setting>` to access them. Variables stored in ``project.godot`` are also loaded into **ProjectSettings**, making this object very useful for reading custom game configuration options.
+Здесь хранятся переменные, доступные из любого места проекта. Для работы с ними используйте методы :ref:`get_setting()<class_ProjectSettings_method_get_setting>`, :ref:`set_setting()<class_ProjectSettings_method_set_setting>` или :ref:`has_setting()<class_ProjectSettings_method_has_setting>`. Переменные, сохранённые в файле ``project.godot``, также загружаются в **ProjectSettings**, что делает этот объект удобным для считывания пользовательских настроек игры.
 
-When naming a Project Settings property, use the full path to the setting including the category. For example, ``"application/config/name"`` for the project name. Category and property names can be viewed in the Project Settings dialog.
+При обращении к параметру настроек проекта указывайте его полный путь, включая категорию. Например, ``"application/config/name"`` — для названия проекта. Названия категорий и параметров можно найти в окне «Настройки проекта» (Project Settings).
 
-\ **Feature tags:** Project settings can be overridden for specific platforms and configurations (debug, release, ...) using :doc:`feature tags <../tutorials/export/feature_tags>`.
+\ **Теги функций (Feature tags):** Настройки проекта можно переопределять для конкретных платформ и конфигураций (например, для отладочной или финальной сборки) с помощью :doc:`тегов функций <../tutorials/export/feature_tags>`.
 
-\ **Overriding:** Any project setting can be overridden by creating a file named ``override.cfg`` in the project's root directory. This file is in the same format as ``project.godot``, and can also be written using :ref:`ConfigFile<class_ConfigFile>`. This can also be used in exported projects by placing this file in the same directory as the project binary. Overriding will still take the base project settings' :doc:`feature tags <../tutorials/export/feature_tags>` in account. Therefore, make sure to *also* override the setting with the desired feature tags if you want them to override base project settings on all platforms and configurations. Note that this file is only read during runtime, such as in exported builds or when running in the editor. As such, it cannot be used to enable/disable editor-only plugins.
+\ **Переопределение:** Любой параметр проекта можно переопределить, создав файл с именем ``override.cfg`` в корневом каталоге проекта. Этот файл имеет тот же формат, что и ``project.godot``; его также можно создавать программно с помощью класса :ref:`ConfigFile<class_ConfigFile>`. Данный механизм работает и в экспортированных проектах: достаточно разместить файл ``override.cfg`` в той же директории, где находится исполняемый файл проекта. При переопределении учитываются :doc:`теги функций <../tutorials/export/feature_tags>`, заданные в основных настройках проекта. Поэтому, если вы хотите, чтобы настройки переопределялись для всех платформ и конфигураций, не забудьте указать соответствующие теги функций и в файле переопределения. Обратите внимание, что этот файл считывается только во время выполнения программы (например, в экспортированной сборке или при запуске проекта в редакторе). Следовательно, его нельзя использовать для включения или отключения плагинов, предназначенных исключительно для редактора.
 
 .. rst-class:: classref-introduction-group
 
@@ -29,11 +29,11 @@ When naming a Project Settings property, use the full path to the setting includ
 
 - :doc:`Настройки проекта <../tutorials/editor/project_settings>`
 
-- `Демонстрация 3D-физических тестов <https://godotengine.org/asset-library/asset/2747>`__
+- `Демонстрация 3D-физических тестов <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Демо-версия 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демо-версия 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрация тестирования операционной системы <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрация тестирования операционной системы <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -2681,9 +2681,9 @@ When naming a Project Settings property, use the full path to the setting includ
 
 :ref:`StringName<class_StringName>` **audio/buses/gui_theme_bus** = ``&"Master"`` :ref:`🔗<class_ProjectSettings_property_audio/buses/gui_theme_bus>`
 
-The name of the audio bus to play GUI theme audio in (case-sensitive). All sounds played using :ref:`Control<class_Control>` theme items will go through the bus specified in :ref:`audio/buses/gui_theme_bus<class_ProjectSettings_property_audio/buses/gui_theme_bus>`. This can be used to put UI sounds in a dedicated audio bus, which allows for adjusting UI volume independently from other sounds in the project.
+Название аудиошины, через которую будет воспроизводиться звук темы графического интерфейса (регистр имеет значение). Все звуки, воспроизводимые с помощью элементов темы :ref:`Control<class_Control>`, будут проходить через шину, указанную в параметре :ref:`audio/buses/gui_theme_bus<class_ProjectSettings_property_audio/buses/gui_theme_bus>`. Это позволяет выделить звуки интерфейса в отдельную аудиошину, благодаря чему их громкость можно регулировать независимо от остальных звуков в проекте.
 
-If the specified audio bus doesn't exist, audio will play on the ``Master`` bus instead.
+Если указанная аудиошина не существует, звук будет воспроизводиться через шину ``Master``.
 
 .. rst-class:: classref-item-separator
 
@@ -2695,13 +2695,13 @@ If the specified audio bus doesn't exist, audio will play on the ``Master`` bus 
 
 :ref:`String<class_String>` **audio/driver/driver** :ref:`🔗<class_ProjectSettings_property_audio/driver/driver>`
 
-Specifies the audio driver to use. This setting is platform-dependent as each platform supports different audio drivers. If left empty, the default audio driver will be used.
+Указывает используемый аудиодрайвер. Этот параметр зависит от платформы, поскольку каждая из них поддерживает разные аудиодрайверы. Если оставить поле пустым, будет использоваться аудиодрайвер по умолчанию.
 
-The ``Dummy`` audio driver disables all audio playback and recording, which is useful for non-game applications as it reduces CPU usage. It also prevents the engine from appearing as an application playing audio in the OS's audio mixer.
+Аудиодрайвер ``Dummy`` отключает воспроизведение и запись звука; это полезно для приложений, не являющихся играми, так как позволяет снизить нагрузку на центральный процессор. Кроме того, благодаря этому движок не отображается в системном микшере звука как приложение, воспроизводящее аудио.
 
-To query the value that is being used at runtime (which may be overridden by command-line arguments or headless mode), use :ref:`AudioServer.get_driver_name()<class_AudioServer_method_get_driver_name>`.
+Чтобы узнать, какой драйвер используется во время работы программы (значение может быть изменено через аргументы командной строки или при запуске в режиме без графического интерфейса — headless mode), воспользуйтесь методом :ref:`AudioServer.get_driver_name()<class_AudioServer_method_get_driver_name>`.
 
-\ **Note:** The driver in use can be overridden at runtime via the ``--audio-driver`` :doc:`command line argument <../tutorials/editor/command_line_tutorial>`.
+\ **Примечание:** Используемый драйвер можно изменить во время выполнения программы с помощью :doc:`аргумента командной строки <../tutorials/editor/command_line_tutorial>` ``--audio-driver``.
 
 .. rst-class:: classref-item-separator
 
@@ -2713,9 +2713,9 @@ To query the value that is being used at runtime (which may be overridden by com
 
 :ref:`bool<class_bool>` **audio/driver/enable_input** = ``false`` :ref:`🔗<class_ProjectSettings_property_audio/driver/enable_input>`
 
-If ``true``, microphone input will be allowed. This requires appropriate permissions to be set when exporting to Android or iOS.
+Если установлено значение ``true``, будет разрешён ввод звука с микрофона. При экспорте проекта для Android или iOS для этого потребуется предоставить соответствующие разрешения.
 
-\ **Note:** If the operating system blocks access to audio input devices (due to the user's privacy settings), audio capture will only return silence. On Windows, make sure that apps are allowed to access the microphone in the OS's privacy settings.
+\ **Примечание:** Если операционная система блокирует доступ к устройствам ввода звука (из-за настроек конфиденциальности пользователя), при попытке записи звука будет получена только тишина. В Windows убедитесь, что в настройках конфиденциальности операционной системы приложениям разрешён доступ к микрофону.
 
 .. rst-class:: classref-item-separator
 
@@ -2785,9 +2785,9 @@ If ``true``, microphone input will be allowed. This requires appropriate permiss
 
 :ref:`float<class_float>` **audio/general/2d_panning_strength** = ``0.5`` :ref:`🔗<class_ProjectSettings_property_audio/general/2d_panning_strength>`
 
-The base strength of the panning effect for all :ref:`AudioStreamPlayer2D<class_AudioStreamPlayer2D>` nodes. The panning strength can be further scaled on each Node using :ref:`AudioStreamPlayer2D.panning_strength<class_AudioStreamPlayer2D_property_panning_strength>`. A value of ``0.0`` disables stereo panning entirely, leaving only volume attenuation in place. A value of ``1.0`` completely mutes one of the channels if the sound is located exactly to the left (or right) of the listener.
+Базовая интенсивность эффекта панорамирования для всех узлов :ref:`AudioStreamPlayer2D<class_AudioStreamPlayer2D>`. Интенсивность панорамирования можно дополнительно настроить для каждого отдельного узла с помощью свойства :ref:`AudioStreamPlayer2D.panning_strength<class_AudioStreamPlayer2D_property_panning_strength>`. Значение ``0.0`` полностью отключает стереопанорамирование, оставляя только изменение громкости в зависимости от расстояния. При значении ``1.0`` один из каналов полностью отключается, если источник звука находится строго слева (или справа) от слушателя.
 
-The default value of ``0.5`` is tuned for headphones which means that the opposite side channel goes no lower than 50% of the volume of the nearside channel. You may find that you can set this value higher for speakers to have the same effect since both ears can hear from each speaker.
+Значение по умолчанию, равное ``0.5``, оптимизировано для прослушивания в наушниках: в этом случае громкость канала, противоположного источнику звука, составляет не менее 50% от громкости канала, расположенного ближе к источнику. При использовании колонок это значение можно увеличить для достижения аналогичного эффекта, поскольку звук из каждой колонки слышен обоими ушами.
 
 .. rst-class:: classref-item-separator
 
@@ -3333,7 +3333,7 @@ The default value of ``0.5`` is tuned for headphones which means that the opposi
 
 :ref:`int<class_int>` **debug/gdscript/warnings/onready_with_cast** = ``1`` :ref:`🔗<class_ProjectSettings_property_debug/gdscript/warnings/onready_with_cast>`
 
-When set to **Warn** or **Error**, produces a warning or an error respectively when an ``@onready`` initializer uses a cast on a ``$GetNodeLiteral``, because it may unexpectedly assign ``null``.
+При выборе значения **Warn** или **Error** выдаётся, соответственно, предупреждение или ошибка, если в инициализаторе ``@onready`` выполняется приведение типа для ``$GetNodeLiteral`` — поскольку в результате может неожиданно оказаться значение ``null``.
 
 .. rst-class:: classref-item-separator
 
@@ -3943,7 +3943,7 @@ When set to **Warn** or **Error**, produces a warning or an error respectively w
 
 :ref:`Color<class_Color>` **debug/shapes/avoidance/2d/agents_radius_color** = ``Color(1, 1, 0, 0.25)`` :ref:`🔗<class_ProjectSettings_property_debug/shapes/avoidance/2d/agents_radius_color>`
 
-Color of the avoidance agents' radius, visible when "Visible Avoidance" is enabled in the Debug menu.
+Цвет радиуса агентов избегания; отображается, если в меню отладки (Debug menu) включена опция «Visible Avoidance» (видимость зон избегания).
 
 .. rst-class:: classref-item-separator
 
@@ -3955,7 +3955,7 @@ Color of the avoidance agents' radius, visible when "Visible Avoidance" is enabl
 
 :ref:`bool<class_bool>` **debug/shapes/avoidance/2d/enable_agents_radius** = ``true`` :ref:`🔗<class_ProjectSettings_property_debug/shapes/avoidance/2d/enable_agents_radius>`
 
-If enabled, displays avoidance agents' radius when "Visible Avoidance" is enabled in the Debug menu.
+Если эта опция включена, то при активации параметра «Visible Avoidance» в меню отладки (Debug menu) будет отображаться радиус агентов, отвечающих за обход препятствий.
 
 .. rst-class:: classref-item-separator
 
@@ -4051,7 +4051,7 @@ If enabled, displays avoidance agents' radius when "Visible Avoidance" is enable
 
 :ref:`Color<class_Color>` **debug/shapes/avoidance/3d/agents_radius_color** = ``Color(1, 1, 0, 0.25)`` :ref:`🔗<class_ProjectSettings_property_debug/shapes/avoidance/3d/agents_radius_color>`
 
-Color of the avoidance agents' radius, visible when "Visible Avoidance" is enabled in the Debug menu.
+Цвет радиуса агентов избегания; отображается, если в меню отладки (Debug menu) включена опция «Visible Avoidance» (видимость зон избегания).
 
 .. rst-class:: classref-item-separator
 
@@ -4063,7 +4063,7 @@ Color of the avoidance agents' radius, visible when "Visible Avoidance" is enabl
 
 :ref:`bool<class_bool>` **debug/shapes/avoidance/3d/enable_agents_radius** = ``true`` :ref:`🔗<class_ProjectSettings_property_debug/shapes/avoidance/3d/enable_agents_radius>`
 
-If enabled, displays avoidance agents' radius when "Visible Avoidance" is enabled in the Debug menu.
+Если эта опция включена, то при активации параметра «Visible Avoidance» в меню отладки (Debug menu) будет отображаться радиус агентов, отвечающих за обход препятствий.
 
 .. rst-class:: classref-item-separator
 
@@ -4913,7 +4913,7 @@ If enabled, displays avoidance agents' radius when "Visible Avoidance" is enable
 
 :ref:`bool<class_bool>` **display/window/size/enable_toggle_fullscreen_shortcut** = ``true`` :ref:`🔗<class_ProjectSettings_property_display/window/size/enable_toggle_fullscreen_shortcut>`
 
-If ``true``, allows the user to toggle fullscreen mode by pressing the shortcut defined in :ref:`input/ui_toggle_fullscreen<class_ProjectSettings_property_input/ui_toggle_fullscreen>` (:kbd:`Alt + Enter` by default).
+Если установлено значение ``true``, позволяет пользователю переключаться в полноэкранный режим с помощью сочетания клавиш, заданного в :ref:`input/ui_toggle_fullscreen<class_ProjectSettings_property_input/ui_toggle_fullscreen>` (по умолчанию — :kbd:`Alt + Enter`).
 
 .. rst-class:: classref-item-separator
 
@@ -5275,9 +5275,9 @@ V-Sync можно отключить в командной строке с по�
 
 :ref:`String<class_String>` **dotnet/project/solution_directory** = ``""`` :ref:`🔗<class_ProjectSettings_property_dotnet/project/solution_directory>`
 
-Directory that contains the ``.sln`` file. By default, the ``.sln`` files is in the root of the project directory, next to the ``project.godot`` and ``.csproj`` files.
+Каталог, содержащий файл ``.sln``. По умолчанию файл ``.sln`` находится в корневой директории проекта, рядом с файлами ``project.godot`` и ``.csproj``.
 
-Change this value to set up a multi-project scenario where there are multiple ``.csproj`` files. Keep in mind that the Godot project is considered one of the C# projects in the workspace and its root directory should contain the ``project.godot`` and ``.csproj`` files next to each other.
+Измените это значение, если вы используете сценарий с несколькими проектами, где присутствует несколько файлов ``.csproj``. Учтите, что проект Godot рассматривается как один из C#-проектов в рабочей области, поэтому в его корневой директории должны находиться файлы ``project.godot`` и ``.csproj``.
 
 .. rst-class:: classref-item-separator
 
@@ -5529,7 +5529,7 @@ Godot имеет 3 встроенных :ref:`MovieWriter<class_MovieWriter>`:
 
 :ref:`int<class_int>` **editor/naming/scene_name_casing** = ``2`` :ref:`🔗<class_ProjectSettings_property_editor/naming/scene_name_casing>`
 
-When generating scene file names from scene root node, set the type of casing to use in this project. This is mostly an editor setting. Uses the same options as :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>`.
+При создании имён файлов сцен на основе корневого узла сцены задаётся регистр символов, который будет использоваться в данном проекте. По сути, это настройка редактора. Доступны те же варианты, что и в :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>`.
 
 .. rst-class:: classref-item-separator
 
@@ -5541,7 +5541,7 @@ When generating scene file names from scene root node, set the type of casing to
 
 :ref:`int<class_int>` **editor/naming/script_name_casing** = ``0`` :ref:`🔗<class_ProjectSettings_property_editor/naming/script_name_casing>`
 
-When generating script file names from the selected node, set the type of casing to use in this project. This is mostly an editor setting. See :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>` for possible values.
+При создании имён файлов скриптов на основе выбранного узла укажите регистр символов, который будет использоваться в данном проекте. По сути, это настройка редактора. Возможные значения см. в :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>`.
 
 .. rst-class:: classref-item-separator
 
@@ -5689,11 +5689,11 @@ When generating script file names from the selected node, set the type of casing
 
 :ref:`int<class_int>` **gui/common/auto_focus_strategy** = ``0`` :ref:`🔗<class_ProjectSettings_property_gui/common/auto_focus_strategy>`
 
-Determines what strategy to use when inferring the top/left/right/bottom :ref:`Control<class_Control>` to focus if no neighbor is defined.
+Определяет стратегию выбора узла :ref:`Control<class_Control>` для передачи фокуса в заданном направлении (вверх, влево, вправо или вниз), если для этого направления не указан конкретный соседний узел.
 
-- **Legacy** is the old focus strategy up until Godot 4.8. It shouldn't be used for new projects, as the new default (Balloon) yields more intuitive results.
+- **Legacy** — это прежняя стратегия управления фокусом, использовавшаяся в версиях Godot вплоть до 4.8. Её не рекомендуется применять в новых проектах, поскольку новая стратегия по умолчанию (Balloon) — обеспечивает более интуитивно понятный результат.
 
-- **Balloon** searches for both the closest and most aligned :ref:`Control<class_Control>` node in the input direction, akin to an expanding balloon which stops at the first node it finds.
+- **Balloon** выполняет поиск узла :ref:`Control<class_Control>`, который находится ближе всего к текущему элементу и лучше всего выровнен по направлению перехода. Этот процесс напоминает расширяющийся воздушный шар, который останавливается при контакте с первым встреченным узлом.
 
 .. rst-class:: classref-item-separator
 
@@ -5793,9 +5793,9 @@ Determines what strategy to use when inferring the top/left/right/bottom :ref:`C
 
 :ref:`bool<class_bool>` **gui/fonts/compatibility/msdf_legacy_scaling** = ``false`` :ref:`🔗<class_ProjectSettings_property_gui/fonts/compatibility/msdf_legacy_scaling>`
 
-If set to ``true``, multichannel signed distance field (MSDF) glyph shapes are scaled using the divisor used before Godot 4.8, which was incorrect and made MSDF text render about 6.67% larger than intended.
+Если установлено значение ``true``, то при масштабировании контуров глифов в формате многоканального знакового поля расстояний (MSDF) используется делитель, применявшийся до версии Godot 4.8. Этот делитель был неверным, из-за чего текст в формате MSDF отображался примерно на 6,67% крупнее, чем было задумано.
 
-This setting is provided for compatibility with existing projects that relied on the incorrect scaling and would otherwise have their layout shifted by the fix. New projects should leave this disabled.
+Данная настройка предусмотрена для обеспечения совместимости с уже существующими проектами, которые опирались на этот некорректный коэффициент масштабирования; в противном случае исправление привело бы к смещению элементов верстки. В новых проектах эту настройку следует оставить отключенной.
 
 .. rst-class:: classref-item-separator
 
@@ -6293,7 +6293,7 @@ This setting is provided for compatibility with existing projects that relied on
 
 :ref:`Dictionary<class_Dictionary>` **input/ui_graph_delete.macos** :ref:`🔗<class_ProjectSettings_property_input/ui_graph_delete.macos>`
 
-macOS specific override for the shortcut to delete a :ref:`GraphNode<class_GraphNode>` in a :ref:`GraphEdit<class_GraphEdit>`.
+Специальное переопределение для macOS: сочетание клавиш для удаления :ref:`GraphNode<class_GraphNode>` в :ref:`GraphEdit<class_GraphEdit>`.
 
 .. rst-class:: classref-item-separator
 
@@ -7215,9 +7215,9 @@ macOS specific override for the shortcut to delete a :ref:`GraphNode<class_Graph
 
 :ref:`Dictionary<class_Dictionary>` **input/ui_toggle_fullscreen** :ref:`🔗<class_ProjectSettings_property_input/ui_toggle_fullscreen>`
 
-Default :ref:`InputEventAction<class_InputEventAction>` to toggle fullscreen mode on the main window. This input action is only effective if :ref:`display/window/size/enable_toggle_fullscreen_shortcut<class_ProjectSettings_property_display/window/size/enable_toggle_fullscreen_shortcut>` is ``true``. Game embedding currently does not make use of this shortcut, as it does not support fullscreen mode.
+Стандартное действие :ref:`InputEventAction<class_InputEventAction>` для переключения полноэкранного режима в главном окне. Это действие работает только в том случае, если для параметра :ref:`display/window/size/enable_toggle_fullscreen_shortcut<class_ProjectSettings_property_display/window/size/enable_toggle_fullscreen_shortcut>` установлено значение ``true``. При встраивании игры (embedding) данное сочетание клавиш не используется, поскольку полноэкранный режим в таком случае не поддерживается.
 
-\ **Note:** Default ``ui_*`` actions cannot be removed as they are necessary for the internal logic of several :ref:`Control<class_Control>`\ s. The events assigned to the action can however be modified.
+\ **Примечание:** Стандартные действия ``ui_*`` нельзя удалить, так как они необходимы для внутренней логики некоторых элементов управления (:ref:`Control<class_Control>`). Однако назначенные им события можно изменять.
 
 .. rst-class:: classref-item-separator
 
@@ -7229,7 +7229,7 @@ Default :ref:`InputEventAction<class_InputEventAction>` to toggle fullscreen mod
 
 :ref:`Dictionary<class_Dictionary>` **input/ui_toggle_fullscreen.macos** :ref:`🔗<class_ProjectSettings_property_input/ui_toggle_fullscreen.macos>`
 
-macOS specific override for the shortcut to toggle fullscreen mode on the main window.
+Специальный для macOS вариант переопределения сочетания клавиш для переключения полноэкранного режима в главном окне.
 
 .. rst-class:: classref-item-separator
 
@@ -7317,9 +7317,9 @@ macOS specific override for the shortcut to toggle fullscreen mode on the main w
 
 :ref:`bool<class_bool>` **input_devices/compatibility/windows/disable_raw_event_bulk_processing** = ``false`` :ref:`🔗<class_ProjectSettings_property_input_devices/compatibility/windows/disable_raw_event_bulk_processing>`
 
-If ``true``, disables bulk processing of raw input, enable it if you want to process ``WM_INPUT`` messages directly. Enabling this setting will significantly decrease performance with high polling rate devices.
+Если установлено значение ``true``, пакетная обработка необработанных входных данных отключается; включите эту опцию, если хотите обрабатывать сообщения ``WM_INPUT`` напрямую. Активация этого параметра приведет к значительному снижению производительности при использовании устройств с высокой частотой опроса.
 
-\ **Note:** This property is implemented only on Windows.
+\ **Примечание:** Это свойство реализовано только в ОС Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -7393,9 +7393,9 @@ If ``true``, disables bulk processing of raw input, enable it if you want to pro
 
 **Устарело:** Use :ref:`InputEventScreenTouch.long_press<class_InputEventScreenTouch_property_long_press>` instead.
 
-If ``true``, long press events on an Android touchscreen are transformed into right click events.
+Если установлено значение ``true``, события длительного нажатия на сенсорном экране Android преобразуются в события нажатия правой кнопки мыши.
 
-\ **Note:** Some control nodes might ignore this event, use :ref:`InputEventScreenTouch.long_press<class_InputEventScreenTouch_property_long_press>` instead.
+\ **Примечание:** Некоторые узлы управления (control) могут игнорировать это событие; в таких случаях используйте :ref:`InputEventScreenTouch.long_press<class_InputEventScreenTouch_property_long_press>`.
 
 .. rst-class:: classref-item-separator
 
@@ -7479,9 +7479,9 @@ If ``true``, long press events on an Android touchscreen are transformed into ri
 
 :ref:`bool<class_bool>` **input_devices/sensors/enable_device_orientation** = ``false`` :ref:`🔗<class_ProjectSettings_property_input_devices/sensors/enable_device_orientation>`
 
-If ``true``, the device orientation sensor is enabled and :ref:`Input.get_device_orientation()<class_Input_method_get_device_orientation>` returns valid data. This uses hardware-level sensor fusion (rotation vector on Android, ``CMDeviceMotion.attitude`` on iOS) to provide a stable device orientation quaternion without drift.
+Если установлено значение ``true``, датчик ориентации устройства активируется, и метод :ref:`Input.get_device_orientation()<class_Input_method_get_device_orientation>` начинает возвращать корректные данные. Для этого используется аппаратный механизм объединения данных с датчиков (вектор вращения в Android, ``CMDeviceMotion.attitude`` в iOS), что позволяет получать стабильный кватернион ориентации устройства без дрейфа.
 
-\ **Note:** On Android, this registers ``TYPE_GAME_ROTATION_VECTOR`` (preferred, no magnetometer) or ``TYPE_ROTATION_VECTOR`` (fallback). On iOS, the attitude is read from the already-active ``CMMotionManager.deviceMotion``.
+\ **Примечание:** В Android при этом задействуется ``TYPE_GAME_ROTATION_VECTOR`` (предпочтительный вариант, без использования магнитометра) или ``TYPE_ROTATION_VECTOR`` (резервный вариант). В iOS данные об ориентации считываются из уже активного объекта ``CMMotionManager.deviceMotion``.
 
 .. rst-class:: classref-item-separator
 
@@ -12765,13 +12765,13 @@ Texel_size, который используется для расчета :ref:`
 
 :ref:`bool<class_bool>` **rendering/lights_and_shadows/contact_shadow/enabled** = ``false`` :ref:`🔗<class_ProjectSettings_property_rendering/lights_and_shadows/contact_shadow/enabled>`
 
-If ``true``, screen-space contact shadows are enabled. These catch small-scale shadows that shadow maps miss, such as foliage, crevices, and the contact points where objects meet surfaces. Contact shadows are also cast by objects that have their :ref:`GeometryInstance3D.cast_shadow<class_GeometryInstance3D_property_cast_shadow>` property set to :ref:`GeometryInstance3D.SHADOW_CASTING_SETTING_OFF<class_GeometryInstance3D_constant_SHADOW_CASTING_SETTING_OFF>`, which can be useful for performance reasons.
+Если установлено значение ``true``, включаются контактные тени в экранном пространстве (screen-space contact shadows). Они позволяют отображать мелкомасштабные тени, которые не фиксируются обычными картами теней (shadow maps) — например, тени от листвы, в углублениях или в точках соприкосновения объектов с поверхностями. Контактные тени также могут отбрасываться объектами, у которых свойство :ref:`GeometryInstance3D.cast_shadow<class_GeometryInstance3D_property_cast_shadow>` установлено в :ref:`GeometryInstance3D.SHADOW_CASTING_SETTING_OFF<class_GeometryInstance3D_constant_SHADOW_CASTING_SETTING_OFF>`, что бывает полезно для оптимизации производительности.
 
-\ **Note:** Only objects visible on screen can cast screen-space contact shadows. Objects outside the viewport, occluded by other geometry, or using the :ref:`GeometryInstance3D.cast_shadow<class_GeometryInstance3D_property_cast_shadow>` property set to :ref:`GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY<class_GeometryInstance3D_constant_SHADOW_CASTING_SETTING_SHADOWS_ONLY>` will not contribute.
+\ **Примечание:** Контактные тени в экранном пространстве могут отбрасывать только те объекты, которые видны на экране. Объекты, находящиеся за пределами области просмотра (viewport), перекрытые другой геометрией или имеющие свойство :ref:`GeometryInstance3D.cast_shadow<class_GeometryInstance3D_property_cast_shadow>`, установленное в :ref:`GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY<class_GeometryInstance3D_constant_SHADOW_CASTING_SETTING_SHADOWS_ONLY>`, в формировании таких теней участвовать не будут.
 
-\ **Note:** Screen-space contact shadows are only supported in the Forward+ renderer, not Mobile or Compatibility.
+\ **Примечание:** Контактные тени в экранном пространстве поддерживаются только в режиме рендеринга Forward+; в режимах Mobile или Compatibility они недоступны.
 
-\ **Note:** Screen-space contact shadows only affect :ref:`DirectionalLight3D<class_DirectionalLight3D>` nodes that have shadows enabled. The :ref:`DirectionalLight3D<class_DirectionalLight3D>` node must also have :ref:`Light3D.shadow_contact_shadows_allow<class_Light3D_property_shadow_contact_shadows_allow>` set to ``true``.
+\ **Примечание:** Контактные тени в экранном пространстве влияют только на узлы :ref:`DirectionalLight3D<class_DirectionalLight3D>`, для которых включено отображение теней. Кроме того, у узла :ref:`DirectionalLight3D<class_DirectionalLight3D>` свойство :ref:`Light3D.shadow_contact_shadows_allow<class_Light3D_property_shadow_contact_shadows_allow>` должно быть установлено в ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -12783,7 +12783,7 @@ If ``true``, screen-space contact shadows are enabled. These catch small-scale s
 
 :ref:`int<class_int>` **rendering/lights_and_shadows/contact_shadow/shadow_length** = ``1`` :ref:`🔗<class_ProjectSettings_property_rendering/lights_and_shadows/contact_shadow/shadow_length>`
 
-Controls the maximum distance contact shadows can be cast from their caster. Higher settings sample further along the shadow ray, at a moderate performance cost. Note that the effective maximum distance depends on the distance between the camera and object, as well as the 3D rendering resolution (determined by the viewport resolution multiplied by :ref:`rendering/scaling_3d/scale<class_ProjectSettings_property_rendering/scaling_3d/scale>`).
+Определяет максимальное расстояние, на которое могут отбрасываться контактные тени от объекта. Более высокие значения позволяют выполнять выборку на большем протяжении вдоль луча тени, что приводит к умеренному снижению производительности. Обратите внимание, что фактическое максимальное расстояние зависит от дистанции между камерой и объектом, а также от разрешения 3D-рендеринга (которое определяется разрешением окна просмотра, умноженным на параметр :ref:`rendering/scaling_3d/scale<class_ProjectSettings_property_rendering/scaling_3d/scale>`).
 
 .. rst-class:: classref-item-separator
 
@@ -12795,7 +12795,7 @@ Controls the maximum distance contact shadows can be cast from their caster. Hig
 
 :ref:`float<class_float>` **rendering/lights_and_shadows/contact_shadow/surface_thickness** = ``0.01`` :ref:`🔗<class_ProjectSettings_property_rendering/lights_and_shadows/contact_shadow/surface_thickness>`
 
-The assumed depth thickness of surfaces, as a fraction of the depth range. A larger value widens the depth interval in which an occluder is considered to block light, which can fill in gaps in thin geometry but may also cause shadows to bleed through surfaces if set too high.
+Предполагаемая толщина поверхностей, выраженная как доля диапазона глубины. Более высокое значение расширяет интервал глубины, в пределах которого объект считается перекрывающим свет; это позволяет заполнить разрывы в тонких геометрических структурах, однако при слишком большом значении тени могут начать проступать сквозь поверхности.
 
 .. rst-class:: classref-item-separator
 
@@ -12843,11 +12843,11 @@ The assumed depth thickness of surfaces, as a fraction of the depth range. A lar
 
 :ref:`int<class_int>` **rendering/lights_and_shadows/directional_shadow/soft_shadow_filter_quality** = ``2`` :ref:`🔗<class_ProjectSettings_property_rendering/lights_and_shadows/directional_shadow/soft_shadow_filter_quality>`
 
-Quality setting for shadows cast by :ref:`DirectionalLight3D<class_DirectionalLight3D>`\ s. Higher quality settings use more samples when reading from shadow maps and are thus slower. Low quality settings may result in shadows looking grainy.
+Настройка качества теней, отбрасываемых источниками света типа :ref:`DirectionalLight3D<class_DirectionalLight3D>`. Более высокое качество требует большего количества выборок при чтении карт теней, что снижает производительность. При низком качестве тени могут выглядеть зернистыми.
 
-\ **Note:** The **Soft Very Low** option will automatically multiply all *constant* shadow blur by ``0.75`` to reduce the amount of noticeable noise. This automatic blur change only affects the constant blur factor defined in :ref:`Light3D.shadow_blur<class_Light3D_property_shadow_blur>`, not the variable blur performed by :ref:`DirectionalLight3D<class_DirectionalLight3D>`'s :ref:`Light3D.light_angular_distance<class_Light3D_property_light_angular_distance>`.
+\ **Примечание:** В режиме **Soft Very Low** (мягкие тени, очень низкое качество) значение *постоянного* размытия теней автоматически умножается на ``0,75``, чтобы уменьшить заметный шум. Это автоматическое изменение затрагивает только параметр :ref:`Light3D.shadow_blur<class_Light3D_property_shadow_blur>` (постоянное размытие) и не влияет на переменное размытие, определяемое свойством :ref:`Light3D.light_angular_distance<class_Light3D_property_light_angular_distance>` в :ref:`DirectionalLight3D<class_DirectionalLight3D>`.
 
-\ **Note:** The Soft High and Soft Ultra settings will automatically multiply *constant* shadow blur by 1.5× and 2× respectively to make better use of the increased sample count. This increased blur also improves stability of dynamic object shadows.
+\ **Примечание:** В режимах **Soft High** (мягкие тени, высокое качество) и **Soft Ultra** (мягкие тени, сверхвысокое качество) значение *постоянного* размытия теней автоматически умножается на 1,5× и 2× соответственно, что позволяет эффективнее использовать увеличенное количество выборок. Такое усиленное размытие также повышает стабильность теней от динамических объектов.
 
 .. rst-class:: classref-item-separator
 
@@ -12871,9 +12871,9 @@ Quality setting for shadows cast by :ref:`DirectionalLight3D<class_DirectionalLi
 
 :ref:`bool<class_bool>` **rendering/lights_and_shadows/multi_bounce_occlusion/enabled** = ``false`` :ref:`🔗<class_ProjectSettings_property_rendering/lights_and_shadows/multi_bounce_occlusion/enabled>`
 
-If ``true``, approximates local multi-bounce global illumination in ambient occlusion by integrating albedo information.
+Если ``true``, аппроксимирует локальное глобальное освещение с многократным отражением в условиях затенения окружающей среды путем интеграции информации об альбедо.
 
-\ **Note:** Multi-bounce occlusion is only supported in the Forward+ rendering method.
+\ **Примечание:** Затенение с многократным отражением поддерживается только в методе рендеринга Forward+.
 
 .. rst-class:: classref-item-separator
 
@@ -12969,11 +12969,11 @@ If ``true``, approximates local multi-bounce global illumination in ambient occl
 
 :ref:`int<class_int>` **rendering/lights_and_shadows/positional_shadow/soft_shadow_filter_quality** = ``2`` :ref:`🔗<class_ProjectSettings_property_rendering/lights_and_shadows/positional_shadow/soft_shadow_filter_quality>`
 
-Quality setting for shadows cast by :ref:`OmniLight3D<class_OmniLight3D>`\ s and :ref:`SpotLight3D<class_SpotLight3D>`\ s. Higher quality settings use more samples when reading from shadow maps and are thus slower. Low quality settings may result in shadows looking grainy.
+Настройка качества теней, отбрасываемых источниками света :ref:`OmniLight3D<class_OmniLight3D>` и :ref:`SpotLight3D<class_SpotLight3D>`. Более высокое качество подразумевает использование большего количества выборок при чтении карт теней, что приводит к снижению производительности. При низком качестве тени могут выглядеть зернистыми.
 
-\ **Note:** The **Soft Very Low** option will automatically multiply all *constant* shadow blur by ``0.75`` to reduce the amount of noticeable noise. This automatic blur change only affects the constant blur factor defined in :ref:`Light3D.shadow_blur<class_Light3D_property_shadow_blur>`, not the variable blur performed by :ref:`DirectionalLight3D<class_DirectionalLight3D>`'s :ref:`Light3D.light_angular_distance<class_Light3D_property_light_angular_distance>`.
+\ **Примечание:** В режиме **Soft Very Low** (мягкие тени, очень низкое качество) значение *постоянного* размытия теней автоматически умножается на ``0,75``, чтобы уменьшить заметность шума. Это автоматическое изменение затрагивает только параметр постоянного размытия, заданный в :ref:`Light3D.shadow_blur<class_Light3D_property_shadow_blur>`, и не влияет на переменное размытие, определяемое свойством :ref:`Light3D.light_angular_distance<class_Light3D_property_light_angular_distance>` для :ref:`DirectionalLight3D<class_DirectionalLight3D>`.
 
-\ **Note:** The Soft High and Soft Ultra settings will automatically multiply shadow blur by 1.5× and 2× respectively to make better use of the increased sample count. This increased blur also improves stability of dynamic object shadows.
+\ **Примечание:** В режимах «Soft High» (мягкие тени, высокое качество) и «Soft Ultra» (мягкие тени, сверхвысокое качество) значение размытия теней автоматически умножается на 1,5× и 2× соответственно, что позволяет эффективнее использовать увеличенное количество выборок. Кроме того, такое усиление размытия повышает стабильность отображения теней от динамических объектов.
 
 .. rst-class:: classref-item-separator
 
@@ -13053,11 +13053,11 @@ Quality setting for shadows cast by :ref:`OmniLight3D<class_OmniLight3D>`\ s and
 
 :ref:`int<class_int>` **rendering/limits/opengl/max_decals** = ``64`` :ref:`🔗<class_ProjectSettings_property_rendering/limits/opengl/max_decals>`
 
-Max number of decals that can be rendered in a frame. This is further limited by hardware support. Setting this low will reduce memory usage, may decrease shader compile times, and may result in faster rendering on low-end, mobile, or web devices.
+Максимальное количество декалей, которое может быть отрисовано в одном кадре. Этот показатель дополнительно ограничивается возможностями аппаратного обеспечения. Установка низкого значения позволит сократить использование памяти, может уменьшить время компиляции шейдеров, а также способствовать ускорению отрисовки на маломощных, мобильных или веб-устройствах.
 
-\ **Note:** This setting is only effective when using the Compatibility rendering method, not Forward+ and Mobile.
+\ **Примечание:** Данная настройка действует только при использовании метода отрисовки Compatibility (совместимость); для методов Forward+ и Mobile она не применяется.
 
-\ **Note:** Regardless of this setting's value, the number of decals on each surface is limited to 8.
+\ **Примечание:** Независимо от значения этой настройки, количество декалей на каждой отдельной поверхности ограничено 8.
 
 .. rst-class:: classref-item-separator
 
@@ -13959,9 +13959,9 @@ macOS переопределяет :ref:`rendering/rendering_device/driver<class
 
 :ref:`int<class_int>` **rendering/textures/canvas_textures/default_texture_filter** = ``1`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/canvas_textures/default_texture_filter>`
 
-The default texture filtering mode to use for :ref:`CanvasItem<class_CanvasItem>`'s built-in texture. In shaders, this texture is accessed as ``TEXTURE``.
+Режим фильтрации текстур, используемый по умолчанию для встроенной текстуры :ref:`CanvasItem<class_CanvasItem>`. В шейдерах доступ к этой текстуре осуществляется через ``TEXTURE``.
 
-\ **Note:** For pixel art aesthetics, see also :ref:`rendering/2d/snap/snap_2d_vertices_to_pixel<class_ProjectSettings_property_rendering/2d/snap/snap_2d_vertices_to_pixel>` and :ref:`rendering/2d/snap/snap_2d_transforms_to_pixel<class_ProjectSettings_property_rendering/2d/snap/snap_2d_transforms_to_pixel>`.
+\ **Примечание:** Для создания эстетики пиксель-арта см. также :ref:`rendering/2d/snap/snap_2d_vertices_to_pixel<class_ProjectSettings_property_rendering/2d/snap/snap_2d_vertices_to_pixel>` и :ref:`rendering/2d/snap/snap_2d_transforms_to_pixel<class_ProjectSettings_property_rendering/2d/snap/snap_2d_transforms_to_pixel>`.
 
 .. rst-class:: classref-item-separator
 
@@ -13973,7 +13973,7 @@ The default texture filtering mode to use for :ref:`CanvasItem<class_CanvasItem>
 
 :ref:`int<class_int>` **rendering/textures/canvas_textures/default_texture_repeat** = ``0`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/canvas_textures/default_texture_repeat>`
 
-The default texture repeating mode to use for :ref:`CanvasItem<class_CanvasItem>`'s built-in texture. In shaders, this texture is accessed as ``TEXTURE``.
+Режим повторения текстуры, используемый по умолчанию для встроенной текстуры :ref:`CanvasItem<class_CanvasItem>`. В шейдерах доступ к этой текстуре осуществляется через ``TEXTURE``.
 
 .. rst-class:: classref-item-separator
 
@@ -14073,7 +14073,7 @@ The default texture repeating mode to use for :ref:`CanvasItem<class_CanvasItem>
 
 :ref:`bool<class_bool>` **rendering/textures/streaming/enabled** = ``false`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/streaming/enabled>`
 
-If ``true``, enables texture streaming. This system dynamically loads and unloads texture mipmaps based on visibility, reducing VRAM usage. Useful for projects with many large textures.
+Если ``true``, включается потоковая передача текстур. Эта система динамически загружает и выгружает мипмапы текстур в зависимости от их видимости, что снижает использование видеопамяти. Полезно для проектов с большим количеством больших текстур.
 
 .. rst-class:: classref-item-separator
 
@@ -14085,11 +14085,11 @@ If ``true``, enables texture streaming. This system dynamically loads and unload
 
 :ref:`int<class_int>` **rendering/textures/streaming/inactivity_decay_rate_ms** = ``5000`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/streaming/inactivity_decay_rate_ms>`
 
-The time (in milliseconds) per mipmap level of quality decay for textures that are no longer visible. When a streamed texture is not requested by the feedback system (e.g., it's off-screen or occluded), its resolution will gradually decrease by one mipmap level for each interval of this duration.
+Время (в миллисекундах), по истечении которого качество текстур, ставших невидимыми, снижается на один уровень мип-маппинга (mipmap level). Если система обратной связи перестает запрашивать потоковую текстуру (например, когда та оказывается за пределами экрана или перекрыта другими объектами), ее разрешение будет постепенно уменьшаться — по одному уровню мип-маппинга через каждый заданный промежуток времени.
 
-For example, with the default value of ``5000`` ms, a texture that hasn't been visible for 10 seconds will have its quality reduced by 2 mipmap levels.
+Например, при значении по умолчанию, равном ``5000`` мс, качество текстуры, которая остается невидимой в течение 10 секунд, снизится на 2 уровня мип-маппинга.
 
-Set to ``0`` to disable inactivity decay entirely, keeping textures at their last requested resolution indefinitely.
+Установите значение ``0``, чтобы полностью отключить снижение качества при неактивности — в этом случае текстуры будут сохранять последнее запрошенное разрешение неограниченно долго.
 
 .. rst-class:: classref-item-separator
 
@@ -14101,7 +14101,7 @@ Set to ``0`` to disable inactivity decay entirely, keeping textures at their las
 
 :ref:`int<class_int>` **rendering/textures/streaming/max_lod** = ``3`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`
 
-The maximum LOD (mipmap level) that streamed textures can load. Lower values allow higher resolution textures but use more VRAM. Valid values are ``0`` (full resolution) to ``13`` (lowest resolution).
+Максимальный LOD (уровень MIP-карты), который могут загрузить потоковые текстуры. Более низкие значения позволяют использовать текстуры с более высоким разрешением, но использовать больше видеопамяти. Допустимые значения: от ``0`` (полное разрешение) до ``13`` (самое низкое разрешение).
 
 .. rst-class:: classref-item-separator
 
@@ -14113,7 +14113,7 @@ The maximum LOD (mipmap level) that streamed textures can load. Lower values all
 
 :ref:`int<class_int>` **rendering/textures/streaming/max_ops_per_second** = ``200`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/streaming/max_ops_per_second>`
 
-The maximum number of texture streaming operations (loading/unloading mipmaps) per second. Higher values allow faster adaptation to scene changes but may impact performance.
+Максимальное количество операций потоковой передачи текстур (загрузка/выгрузка мип-уровней) в секунду. Более высокие значения позволяют быстрее адаптироваться к изменениям сцены, но могут негативно повлиять на производительность.
 
 .. rst-class:: classref-item-separator
 
@@ -14125,7 +14125,7 @@ The maximum number of texture streaming operations (loading/unloading mipmaps) p
 
 :ref:`bool<class_bool>` **rendering/textures/streaming/memory_budget_enabled** = ``false`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/streaming/memory_budget_enabled>`
 
-If ``true``, limits the maximum VRAM allocated for streamed textures to the value specified in :ref:`rendering/textures/streaming/memory_budget_mb<class_ProjectSettings_property_rendering/textures/streaming/memory_budget_mb>`. If exceeded, the system reduces the resolution of textures to stay within budget.
+Если установлено значение ``true``, максимальный объём видеопамяти (VRAM), выделяемый для потоковых текстур, ограничивается значением, указанным в :ref:`rendering/textures/streaming/memory_budget_mb<class_ProjectSettings_property_rendering/textures/streaming/memory_budget_mb>`. При превышении этого лимита система снижает разрешение текстур, чтобы уложиться в заданный бюджет.
 
 .. rst-class:: classref-item-separator
 
@@ -14137,7 +14137,7 @@ If ``true``, limits the maximum VRAM allocated for streamed textures to the valu
 
 :ref:`int<class_int>` **rendering/textures/streaming/memory_budget_mb** = ``512`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/streaming/memory_budget_mb>`
 
-The maximum VRAM (in megabytes) allocated for streamed textures. If exceeded, the system reduces the resolution of less important textures to stay within budget.
+Максимальный объем видеопамяти (в мегабайтах), выделяемый для потоковых текстур. При его превышении система снижает разрешение менее важных текстур, чтобы уложиться в отведенный лимит.
 
 .. rst-class:: classref-item-separator
 
@@ -14149,7 +14149,7 @@ The maximum VRAM (in megabytes) allocated for streamed textures. If exceeded, th
 
 :ref:`int<class_int>` **rendering/textures/streaming/min_lod** = ``0`` :ref:`🔗<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`
 
-The minimum LOD (mipmap level) that streamed textures start at when loaded. Higher values result in lower initial resolution and faster loading. Valid values are ``0`` (full resolution) to ``13`` (lowest resolution).
+Минимальный уровень детализации (LOD/mipmap-уровень), с которого начинается загрузка потоковых текстур. Более высокие значения приводят к более низкому начальному разрешению и ускоряют загрузку. Допустимые значения — от ``0`` (полное разрешение) до ``13`` (минимальное разрешение).
 
 .. rst-class:: classref-item-separator
 
@@ -14360,7 +14360,7 @@ The minimum LOD (mipmap level) that streamed textures start at when loaded. High
 
 :ref:`bool<class_bool>` **xr/openxr/create_default_foveated_inset_viewport** = ``true`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/create_default_foveated_inset_viewport>`
 
-If ``true``, and :ref:`xr/openxr/view_configuration<class_ProjectSettings_property_xr/openxr/view_configuration>` is set to ``Stereo with Foveated Inset``, and foveated inset is supported, Godot will add and configure an :ref:`OpenXRFoveatedInsetViewport<class_OpenXRFoveatedInsetViewport>` node for rendering the foveated inset.
+Если задано значение ``true``, для :ref:`xr/openxr/view_configuration<class_ProjectSettings_property_xr/openxr/view_configuration>` выбрана настройка ``Stereo with Foveated Inset`` и поддерживается использование фовеальной вставки (foveated inset), то Godot добавит и настроит узел :ref:`OpenXRFoveatedInsetViewport<class_OpenXRFoveatedInsetViewport>` для отрисовки этой вставки.
 
 .. rst-class:: classref-item-separator
 
@@ -14458,9 +14458,9 @@ If ``true``, and :ref:`xr/openxr/view_configuration<class_ProjectSettings_proper
 
 :ref:`bool<class_bool>` **xr/openxr/extensions/frame_synthesis/flip_y** = ``false`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/frame_synthesis/flip_y>`
 
-If ``true`` the Y value of the motion vectors submitted to the frame synthesis extension will be flipped.
+Если установлено значение ``true``, Y-компонента векторов движения, передаваемых в расширение для синтеза кадров (frame synthesis), будет инвертирована.
 
-\ **Note:** Since this is only needed on some platforms, it should usually be set using a feature tag, for example, to target Android XR: ``xr/openxr/extensions/frame_synthesis/flip_y.androidxr``
+\ **Примечание:** Поскольку это требуется только на некоторых платформах, обычно следует использовать соответствующий тег функциональных возможностей (feature tag) — например, для целевой платформы Android XR: ``xr/openxr/extensions/frame_synthesis/flip_y.androidxr``
 
 .. rst-class:: classref-item-separator
 
@@ -14540,7 +14540,7 @@ If ``true`` the Y value of the motion vectors submitted to the frame synthesis e
 
 :ref:`Vector3<class_Vector3>` **xr/openxr/extensions/spatial_container/bounds** = ``Vector3(0.5, 0.5, 0.5)`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/spatial_container/bounds>`
 
-Specifies the starting bounds for the main spatial container, in meters.
+Задает начальные границы для основного пространственного контейнера (в метрах).
 
 .. rst-class:: classref-item-separator
 
@@ -14552,7 +14552,7 @@ Specifies the starting bounds for the main spatial container, in meters.
 
 :ref:`int<class_int>` **xr/openxr/extensions/spatial_container/bounds_mode** = ``"0"`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/spatial_container/bounds_mode>`
 
-Specifies the bounds mode, ``bounded`` or ``immersive``, for the main spatial container.
+Задает режим границ — ``bounded`` или ``immersive`` — для основного пространственного контейнера.
 
 .. rst-class:: classref-item-separator
 
@@ -14564,7 +14564,7 @@ Specifies the bounds mode, ``bounded`` or ``immersive``, for the main spatial co
 
 :ref:`bool<class_bool>` **xr/openxr/extensions/spatial_container/enabled** = ``false`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/spatial_container/enabled>`
 
-Enables the spatial container extension.
+Включает расширение "пространственный контейнер".
 
 .. rst-class:: classref-item-separator
 
@@ -14660,7 +14660,7 @@ Enables the spatial container extension.
 
 :ref:`int<class_int>` **xr/openxr/extensions/spatial_entity/marker_tracking/april_tag_dict** = ``"3"`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/spatial_entity/marker_tracking/april_tag_dict>`
 
-The April Tag marker type the built-in marker tracking is set to recognize (if April Tag marker tracking is available and enabled).
+Тип маркера AprilTag, который встроенная система отслеживания маркеров настроена распознавать (если функция отслеживания маркеров AprilTag доступна и включена).
 
 .. rst-class:: classref-item-separator
 
@@ -14672,7 +14672,7 @@ The April Tag marker type the built-in marker tracking is set to recognize (if A
 
 :ref:`int<class_int>` **xr/openxr/extensions/spatial_entity/marker_tracking/aruco_dict** = ``"15"`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/spatial_entity/marker_tracking/aruco_dict>`
 
-The ArUco marker type the built-in marker tracking is set to recognize (if ArUco marker tracking is available and enabled).
+Тип маркера ArUco, который встроенная система отслеживания маркеров настроена распознавать (если функция отслеживания маркеров ArUco доступна и включена).
 
 .. rst-class:: classref-item-separator
 
@@ -14684,9 +14684,9 @@ The ArUco marker type the built-in marker tracking is set to recognize (if ArUco
 
 :ref:`bool<class_bool>` **xr/openxr/extensions/spatial_entity/marker_tracking/enable** = ``false`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/spatial_entity/marker_tracking/enable>`
 
-If ``true``, support for the marker tracking extension is requested. If supported, you will be able to query information about markers detected by the XR runtime, e.g., QR codes, ArUco markers, and April tags.
+Если установлено значение ``true``, запрашивается поддержка расширения для отслеживания маркеров. При наличии такой поддержки вы сможете получать информацию о маркерах, обнаруженных средой выполнения XR (например, о QR-кодах, маркерах ArUco или AprilTag).
 
-\ **Note:** This requires that the OpenXR spatial entities and marker tracking extensions are supported by the XR runtime. If not supported this setting will be ignored. :ref:`xr/openxr/extensions/spatial_entity/enabled<class_ProjectSettings_property_xr/openxr/extensions/spatial_entity/enabled>` must be enabled for this setting to be used.
+\ **Примечание:** Для этого необходимо, чтобы среда выполнения XR поддерживала расширения OpenXR для работы с пространственными объектами (spatial entities) и отслеживания маркеров. Если поддержка отсутствует, данный параметр будет проигнорирован. Чтобы этот параметр можно было использовать, также должен быть включен :ref:`xr/openxr/extensions/spatial_entity/enabled<class_ProjectSettings_property_xr/openxr/extensions/spatial_entity/enabled>`.
 
 .. rst-class:: classref-item-separator
 
@@ -14698,9 +14698,9 @@ If ``true``, support for the marker tracking extension is requested. If supporte
 
 :ref:`int<class_int>` **xr/openxr/extensions/spatial_entity/marker_tracking/enable_builtin_for_types** = ``0`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/extensions/spatial_entity/marker_tracking/enable_builtin_for_types>`
 
-Enables the built-in logic for handling marker tracking for each selected marker type. Godot will query markers and manage :ref:`OpenXRMarkerTracker<class_OpenXRMarkerTracker>` instances for you. If disabled you'll need to create your own spatial context and perform your own discovery queries.
+Включает встроенную логику для обработки отслеживания маркеров для каждого выбранного типа маркеров. Godot будет выполнять запросы к маркерам и самостоятельно управлять экземплярами :ref:`OpenXRMarkerTracker<class_OpenXRMarkerTracker>`. Если эта функция отключена, вам потребуется создать собственный пространственный контекст и самостоятельно выполнять запросы для обнаружения маркеров.
 
-\ **Note:** This functionality requires that marker tracking is supported and enabled.
+\ **Примечание:** Для работы этой функции необходимо, чтобы отслеживание маркеров поддерживалось и было включено.
 
 .. rst-class:: classref-item-separator
 
@@ -14774,9 +14774,9 @@ Enables the built-in logic for handling marker tracking for each selected marker
 
 :ref:`bool<class_bool>` **xr/openxr/foveation_with_subsampled_images** = ``true`` :ref:`🔗<class_ProjectSettings_property_xr/openxr/foveation_with_subsampled_images>`
 
-If ``true`` and foveation is also enabled, subsampled images will be used on Vulkan. This can improve the performance gain from foveated rendering, especially when using high foveation levels.
+Если установлено значение ``true`` и при этом включена фовеация (foveation), то в Vulkan будут использоваться изображения с пониженным разрешением (subsampled images). Это позволяет повысить эффективность фовеационного рендеринга, особенно при использовании высоких уровней фовеации.
 
-\ **Note:** Using subsampled images is incompatible with many screen-space rendering features or post-processing effects like FXAA or glow. If any such effects are enabled, subsampled images will automatically be disabled and a warning shown in the log.
+\ **Примечание:** Использование изображений с пониженным разрешением несовместимо со многими методами рендеринга в экранном пространстве (screen-space rendering) и эффектами постобработки, такими как FXAA или свечение (glow). Если подобные эффекты включены, использование изображений с пониженным разрешением будет автоматически отключено, а в журнале (логе) появится соответствующее предупреждение.
 
 .. rst-class:: classref-item-separator
 
@@ -14860,7 +14860,7 @@ If ``true`` and foveation is also enabled, subsampled images will be used on Vul
 
 :ref:`bool<class_bool>` **xr/visionos/dynamic_render_quality/enable** = ``false`` :ref:`🔗<class_ProjectSettings_property_xr/visionos/dynamic_render_quality/enable>`
 
-If ``true``, enables Dynamic Render Quality for the visionOS XR module. If enabled, you can dynamically set the render quality according to the complexity of your rendered scene. Higher render qualities increase the resolution of the textures provided by the visionOS XR module.
+Если задано значение ``true``, включается функция динамического качества рендеринга (Dynamic Render Quality) для модуля visionOS XR. При её активации можно динамически настраивать качество рендеринга в зависимости от сложности отображаемой сцены. Более высокое качество рендеринга увеличивает разрешение текстур, предоставляемых модулем visionOS XR.
 
 .. rst-class:: classref-item-separator
 
@@ -14872,7 +14872,7 @@ If ``true``, enables Dynamic Render Quality for the visionOS XR module. If enabl
 
 :ref:`float<class_float>` **xr/visionos/dynamic_render_quality/maximum_quality** = ``0.38`` :ref:`🔗<class_ProjectSettings_property_xr/visionos/dynamic_render_quality/maximum_quality>`
 
-Set this value to the minimum value that makes sense for your app. The supported range is from ``0.0`` (exclusive) to ``1.0`` (inclusive). Setting a maximum render quality that you never use at runtime will use more memory than necessary.
+Установите для этого параметра минимально допустимое значение, которое имеет смысл для вашего приложения. Поддерживаемый диапазон — от ``0.0`` (не включая) до ``1.0`` (включая). Установка максимального качества рендеринга, которое вы не будете использовать во время работы приложения, приведет к излишнему потреблению памяти.
 
 .. rst-class:: classref-item-separator
 
@@ -14884,7 +14884,7 @@ Set this value to the minimum value that makes sense for your app. The supported
 
 :ref:`bool<class_bool>` **xr/visionos/enable_controller_tracking** = ``false`` :ref:`🔗<class_ProjectSettings_property_xr/visionos/enable_controller_tracking>`
 
-Enables and initializes visionOS controller tracking.
+Включает и инициализирует отслеживание контроллеров в visionOS.
 
 .. rst-class:: classref-item-separator
 
@@ -14896,7 +14896,7 @@ Enables and initializes visionOS controller tracking.
 
 :ref:`bool<class_bool>` **xr/visionos/enable_hand_tracking** = ``false`` :ref:`🔗<class_ProjectSettings_property_xr/visionos/enable_hand_tracking>`
 
-Enables and initializes visionOS hand tracking.
+Включает и инициализирует отслеживание рук в visionOS.
 
 .. rst-class:: classref-item-separator
 
@@ -14908,7 +14908,7 @@ Enables and initializes visionOS hand tracking.
 
 :ref:`int<class_int>` **xr/visionos/persistent_system_overlays** = ``0`` :ref:`🔗<class_ProjectSettings_property_xr/visionos/persistent_system_overlays>`
 
-Initial visibility of the system overlays, such as the Home indicator, for the visionOS XR module's immersive scene. Change it at runtime with :ref:`VisionOSXRInterface.persistent_system_overlays<class_VisionOSXRInterface_property_persistent_system_overlays>`. See `persistentSystemOverlays(_:) <https://developer.apple.com/documentation/swiftui/view/persistentsystemoverlays(_:)>`__.
+Начальная видимость системных наложений (например, индикатора «Домой») для иммерсивной сцены в модуле visionOS XR. Этот параметр можно изменить во время выполнения программы с помощью :ref:`VisionOSXRInterface.persistent_system_overlays<class_VisionOSXRInterface_property_persistent_system_overlays>`. См. `persistentSystemOverlays(_:) <https://developer.apple.com/documentation/swiftui/view/persistentsystemoverlays(_:)>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -14920,7 +14920,7 @@ Initial visibility of the system overlays, such as the Home indicator, for the v
 
 :ref:`int<class_int>` **xr/visionos/upper_limb_visibility** = ``0`` :ref:`🔗<class_ProjectSettings_property_xr/visionos/upper_limb_visibility>`
 
-Initial visibility of the user's upper limbs for the visionOS XR module's immersive scene. Change it at runtime with :ref:`VisionOSXRInterface.upper_limb_visibility<class_VisionOSXRInterface_property_upper_limb_visibility>`. See `upperLimbVisibility(_:) <https://developer.apple.com/documentation/swiftui/scene/upperlimbvisibility(_:)>`__.
+Начальная видимость верхних конечностей пользователя в иммерсивной сцене модуля visionOS XR. Этот параметр можно изменять во время выполнения программы с помощью :ref:`VisionOSXRInterface.upper_limb_visibility<class_VisionOSXRInterface_property_upper_limb_visibility>`. См. `upperLimbVisibility(_:) <https://developer.apple.com/documentation/swiftui/scene/upperlimbvisibility(_:)>`__.
 
 .. rst-class:: classref-section-separator
 

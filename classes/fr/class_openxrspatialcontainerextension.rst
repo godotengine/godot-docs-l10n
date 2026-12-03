@@ -7,7 +7,7 @@ OpenXRSpatialContainerExtension
 
 **Hérite de :** :ref:`OpenXRExtensionWrapper<class_OpenXRExtensionWrapper>` **<** :ref:`Object<class_Object>`
 
-OpenXR extension that handles spatial containers.
+Extension OpenXR pour gérer des conteneurs spatiaux.
 
 .. rst-class:: classref-introduction-group
 
@@ -144,7 +144,7 @@ Retrieves the bounds of the main spatial container.
 
 :ref:`OpenXRSpatialContainerState<class_OpenXRSpatialContainerState>` **get_spatial_container_state**\ (\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_method_get_spatial_container_state>`
 
-Retrieves the :ref:`OpenXRSpatialContainerState<class_OpenXRSpatialContainerState>` of the main spatial container.
+Récupère le :ref:`OpenXRSpatialContainerState<class_OpenXRSpatialContainerState>` du conteneur spatial principal.
 
 .. rst-class:: classref-item-separator
 

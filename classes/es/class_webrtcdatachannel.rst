@@ -247,7 +247,7 @@ Será ``65535`` si no se especifica.
 
 :ref:`String<class_String>` **get_protocol**\ (\ ) |const| :ref:`🔗<class_WebRTCDataChannel_method_get_protocol>`
 
-Devuelve el sub-protocolo asignado a este canal durante la creación. Una string vacía si no se especifica.
+Devuelve el subprotocolo asignado a este canal durante la creación. Si no se especifica ninguno, se devuelve un string vacío.
 
 .. rst-class:: classref-item-separator
 

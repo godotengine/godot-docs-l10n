@@ -7,18 +7,18 @@ PhysicsIntersectRayResult3D
 
 **Наследует:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the result of a ray intersection query.
+Сохраняет результат запроса на пересечение с лучом.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-This object contains the intersection information produced by :ref:`PhysicsDirectSpaceState3D.intersect_ray_into()<class_PhysicsDirectSpaceState3D_method_intersect_ray_into>`.
+Этот объект содержит информацию о пересечении, полученную в результате вызова :ref:`PhysicsDirectSpaceState3D.intersect_ray_into()<class_PhysicsDirectSpaceState3D_method_intersect_ray_into>`.
 
-After calling :ref:`PhysicsDirectSpaceState3D.intersect_ray_into()<class_PhysicsDirectSpaceState3D_method_intersect_ray_into>`, the fields of this object will be populated with the hit information if the ray intersects a shape. If no intersection occurred, the values remain unchanged from the previous state.
+После вызова :ref:`PhysicsDirectSpaceState3D.intersect_ray_into()<class_PhysicsDirectSpaceState3D_method_intersect_ray_into>` поля этого объекта заполняются данными о точке пересечения, если луч пересекает какую-либо фигуру. Если пересечения не произошло, значения остаются такими же, какими были до этого.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примечание:** Для достижения оптимальной производительности рекомендуется создать этот объект заранее, сохранить его и использовать повторно для каждого последующего запроса.
 
 .. rst-class:: classref-reftable-group
 
@@ -63,7 +63,7 @@ After calling :ref:`PhysicsDirectSpaceState3D.intersect_ray_into()<class_Physics
 
 - :ref:`Object<class_Object>` **get_collider**\ (\ )
 
-The colliding object.
+Сталкивающийся объект.
 
 .. rst-class:: classref-item-separator
 
@@ -79,9 +79,9 @@ The colliding object.
 
 - :ref:`int<class_int>` **get_collider_face_index**\ (\ )
 
-The face index at the intersection point.
+Индекс грани в точке пересечения.
 
-\ **Note:** Returns a valid number only if the intersected shape is a :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>`. Otherwise, ``-1`` is returned.
+\ **Примечание:** Возвращает корректное число, только если пересекаемая фигура является :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>`. В противном случае возвращается ``-1``.
 
 .. rst-class:: classref-item-separator
 
@@ -97,7 +97,7 @@ The face index at the intersection point.
 
 - :ref:`int<class_int>` **get_collider_id**\ (\ )
 
-The colliding object's ID.
+ID идентификатор сталкивающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -113,7 +113,7 @@ The colliding object's ID.
 
 - :ref:`RID<class_RID>` **get_collider_rid**\ (\ )
 
-The intersecting object's :ref:`RID<class_RID>`.
+:ref:`RID<class_RID>` пересекающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -129,7 +129,7 @@ The intersecting object's :ref:`RID<class_RID>`.
 
 - :ref:`int<class_int>` **get_collider_shape**\ (\ )
 
-The shape index of the colliding shape.
+Индекс формы сталкивающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -145,7 +145,7 @@ The shape index of the colliding shape.
 
 - :ref:`Vector3<class_Vector3>` **get_normal**\ (\ )
 
-The object's surface normal at the intersection point, or ``Vector3(0, 0, 0)`` if the ray starts inside the shape and :ref:`PhysicsRayQueryParameters3D.hit_from_inside<class_PhysicsRayQueryParameters3D_property_hit_from_inside>` is ``true``.
+Нормаль к поверхности объекта в точке пересечения; возвращает ``Vector3(0, 0, 0)``, если луч начинается внутри фигуры, а для :ref:`PhysicsRayQueryParameters3D.hit_from_inside<class_PhysicsRayQueryParameters3D_property_hit_from_inside>` задано значение ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -161,7 +161,7 @@ The object's surface normal at the intersection point, or ``Vector3(0, 0, 0)`` i
 
 - :ref:`Vector3<class_Vector3>` **get_position**\ (\ )
 
-The intersection point.
+Точка пересечения.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

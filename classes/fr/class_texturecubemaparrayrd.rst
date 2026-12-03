@@ -23,7 +23,7 @@ This texture class allows you to use a cubemap array texture created directly on
 Tutoriels
 ------------------
 
-- `Compute Texture demo <https://godotengine.org/asset-library/asset/2764>`__
+- `Compute Texture demo <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. |virtual| replace:: :abbr:`virtual (Cette méthode doit typiquement être redéfinie par l'utilisateur pour avoir un effet.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

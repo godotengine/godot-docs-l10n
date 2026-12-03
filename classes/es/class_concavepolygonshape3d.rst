@@ -29,7 +29,7 @@ Al ser simplemente una colección de triángulos interconectados, **ConcavePolyg
 Tutoriales
 --------------------
 
-- `Demo de Pruebas de Física en 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo de Pruebas de Física en 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

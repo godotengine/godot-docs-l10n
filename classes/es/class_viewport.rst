@@ -31,21 +31,21 @@ Finalmente, los viewports también pueden comportarse como objetivos de renderiz
 Tutoriales
 --------------------
 
-- :doc:`Usando Viewports <../tutorials/rendering/viewports>`
+- :doc:`Usando viewports <../tutorials/rendering/viewports>`
 
 - :doc:`Transformaciones de la ventana gráfica y del lienzo <../tutorials/2d/2d_transforms>`
 
-- `Demostración GUI en el Viewport 3D <https://godotengine.org/asset-library/asset/2807>`__
+- `Demostración GUI en el Viewport 3D <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `Demo de Viewport 3D en 2D <https://godotengine.org/asset-library/asset/2804>`__
+- `Demo de Viewport 3D en 2D <https://store.godotengine.org/asset/godot-foundation/viewport-3d-in-2d-demo/>`__
 
-- `2D in 3D Viewport Demo <https://godotengine.org/asset-library/asset/2803>`__
+- `2D in 3D Viewport Demo <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
-- `Demo de Captura de Pantalla <https://godotengine.org/asset-library/asset/2808>`__
+- `Demo de captura de pantalla <https://store.godotengine.org/asset/godot-foundation/screen-capture-demo/>`__
 
-- `Demo de División Dinámica de Pantalla <https://godotengine.org/asset-library/asset/2806>`__
+- `Demo de división dinámica de pantalla <https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/>`__
 
-- `Demo de Escalado de Resolución en 3D <https://godotengine.org/asset-library/asset/2805>`__
+- `Demo de Escalado de Resolución en 3D <https://store.godotengine.org/asset/godot-foundation/viewport-3d-resolution-scaling-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -371,7 +371,7 @@ enum **Scaling3DMode**: :ref:`🔗<enum_Viewport_Scaling3DMode>`
 
 :ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_BILINEAR** = ``0``
 
-Usa escalado bilineal para el búfer 3D del viewport. La cantidad de escalado se puede establecer usando :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Valores menores que ``1.0`` resultarán en submuestreo mientras que valores mayores a ``1.0`` resultarán en sobremuestreo. Un valor de ``1.0`` deshabilita el escalado.
+Usa escalado bilineal para el búfer 3D del viewport. La cantidad de escalado se puede establecer usando :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Valores menores que ``1.0`` resultarán en submuestreo mientras que valores mayores a ``1.0`` resultarán en supermuestreo. Un valor de ``1.0`` deshabilita el escalado.
 
 .. _class_Viewport_constant_SCALING_3D_MODE_FSR:
 
@@ -379,7 +379,7 @@ Usa escalado bilineal para el búfer 3D del viewport. La cantidad de escalado se
 
 :ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_FSR** = ``1``
 
-Usa el reescalado AMD FidelityFX Super Resolution 1.0 para el búfer 3D del viewport. La cantidad de escalado se puede establecer usando :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Valores menores a ``1.0`` resultarán en que el viewport sea reescalado usando FSR. Valores mayores a ``1.0`` no son soportados y en su lugar se usará un submuestreo bilineal. Un valor de ``1.0`` deshabilita el escalado.
+Usa el reescalado AMD FidelityFX Super Resolution 1.0 para el búfer 3D del viewport. La cantidad de escalado se puede establecer usando :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Valores menores a ``1.0`` resultarán en que el viewport sea reescalado usando FSR. Valores mayores a ``1.0`` no son soportados y en su lugar se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` deshabilita el escalado.
 
 .. _class_Viewport_constant_SCALING_3D_MODE_FSR2:
 
@@ -387,7 +387,7 @@ Usa el reescalado AMD FidelityFX Super Resolution 1.0 para el búfer 3D del view
 
 :ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_FSR2** = ``2``
 
-Utiliza el upscaling AMD FidelityFX Super Resolution 2.2 para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando FSR2. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará el submuestreo bilineal. Un valor de ``1.0`` utilizará FSR2 a resolución nativa como una solución TAA.
+Utiliza el upscaling AMD FidelityFX Super Resolution 2.2 para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando FSR2. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` utilizará FSR2 a resolución nativa como una solución TAA.
 
 .. _class_Viewport_constant_SCALING_3D_MODE_METALFX_SPATIAL:
 
@@ -399,7 +399,7 @@ Usa el `reescalador espacial MetalFX <https://developer.apple.com/documentation/
 
 La cantidad de escalado se puede establecer usando :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`.
 
-Valores menores a ``1.0`` resultarán en que el viewport sea reescalado usando MetalFX. Valores mayores a ``1.0`` no son soportados y en su lugar se usará submuestreo bilineal. Un valor de ``1.0`` deshabilita el escalado.
+Valores menores a ``1.0`` resultarán en que el viewport sea reescalado usando MetalFX. Valores mayores a ``1.0`` no son soportados y en su lugar se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` deshabilita el escalado.
 
 Más información: `MetalFX <https://developer.apple.com/documentation/metalfx>`__.
 
@@ -415,7 +415,7 @@ Utiliza el `reescalador temporal MetalFX <https://developer.apple.com/documentat
 
 La cantidad de escalado se puede establecer utilizando :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Para determinar la escala de entrada mínima, utiliza el método :ref:`RenderingDevice.limit_get()<class_RenderingDevice_method_limit_get>` con :ref:`RenderingDevice.LIMIT_METALFX_TEMPORAL_SCALER_MIN_SCALE<class_RenderingDevice_constant_LIMIT_METALFX_TEMPORAL_SCALER_MIN_SCALE>`.
 
-Los valores inferiores a ``1.0`` harán que el viewport se escale utilizando MetalFX. Los valores mayores que ``1.0`` no son compatibles y en su lugar se utilizará el submuestreo bilineal. Un valor de ``1.0`` utilizará MetalFX en la resolución nativa como una solución TAA.
+Los valores inferiores a ``1.0`` harán que el viewport se escale utilizando MetalFX. Los valores mayores que ``1.0`` no son compatibles y en su lugar se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` utilizará MetalFX en la resolución nativa como una solución TAA.
 
 Más información: `MetalFX <https://developer.apple.com/documentation/metalfx>`__.
 
@@ -427,9 +427,9 @@ Más información: `MetalFX <https://developer.apple.com/documentation/metalfx>`
 
 :ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **SCALING_3D_MODE_NEAREST** = ``5``
 
-Use nearest-neighbor filtering for the viewport's 3D buffer. This looks crisper than :ref:`SCALING_3D_MODE_BILINEAR<class_Viewport_constant_SCALING_3D_MODE_BILINEAR>` and has no additional rendering cost. The amount of scaling can be set using :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Values greater than ``1.0`` are not supported and bilinear downsampling will be used instead. A value of ``1.0`` disables scaling.
+Utiliza el filtrado por vecino más cercano para el búfer 3D del viewport. Esto ofrece una imagen más nítida que :ref:`SCALING_3D_MODE_BILINEAR<class_Viewport_constant_SCALING_3D_MODE_BILINEAR>` y no supone ningún coste adicional de renderizado. La cantidad de escalado se puede establecer mediante :ref:`scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores superiores a ``1.0`` no son compatibles y, en su lugar, se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` desactiva el escalado.
 
-\ **Note:** When using the **Nearest** scaling mode, to avoid uneven pixel scaling, it's highly recommended to use a value equal to an integer divisor with a dividend of ``1``. For example, it's best to use a scale of ``0.5`` (1/2), ``0.3333`` (1/3), ``0.25`` (1/4), ``0.2`` (1/5), and so on.
+\ **Nota:** Al utilizar el modo de escalado **Nearest**, para evitar un escalado desigual de los píxeles, se recomienda encarecidamente utilizar un valor que sea el resultado de dividir ``1`` entre un número entero. Por ejemplo, es preferible utilizar una escala de ``0.5`` (1/2), ``0.3333`` (1/3), ``0.25`` (1/4), ``0.2`` (1/5), etc.
 
 .. _class_Viewport_constant_SCALING_3D_MODE_MAX:
 
@@ -455,7 +455,7 @@ enum **MSAA**: :ref:`🔗<enum_Viewport_MSAA>`
 
 :ref:`MSAA<enum_Viewport_MSAA>` **MSAA_DISABLED** = ``0``
 
-Modo de antialiasing multisample desactivado. Este es el valor predeterminado, y también la configuración más rápida.
+Modo de antialiasing multimuestra desactivado. Este es el valor predeterminado, y también la configuración más rápida.
 
 .. _class_Viewport_constant_MSAA_2X:
 
@@ -463,7 +463,7 @@ Modo de antialiasing multisample desactivado. Este es el valor predeterminado, y
 
 :ref:`MSAA<enum_Viewport_MSAA>` **MSAA_2X** = ``1``
 
-Usar antialiasing multisample 2×. Esto tiene un coste de rendimiento moderado. Ayuda a reducir el aliasing notablemente, pero el MSAA 4× sigue viéndose sustancialmente mejor.
+Utilizar antialiasing multimuestra 2×. Esto tiene un coste de rendimiento moderado. Ayuda a reducir el aliasing notablemente, pero el MSAA 4× sigue viéndose sustancialmente mejor.
 
 .. _class_Viewport_constant_MSAA_4X:
 
@@ -471,7 +471,7 @@ Usar antialiasing multisample 2×. Esto tiene un coste de rendimiento moderado. 
 
 :ref:`MSAA<enum_Viewport_MSAA>` **MSAA_4X** = ``2``
 
-Usar antialiasing multisample 4×. Esto tiene un coste de rendimiento significativo, y generalmente es un buen compromiso entre rendimiento y calidad.
+Utilizar antialiasing multimuestra 4×. Esto tiene un coste de rendimiento significativo, y generalmente es un buen compromiso entre rendimiento y calidad.
 
 .. _class_Viewport_constant_MSAA_8X:
 
@@ -479,7 +479,7 @@ Usar antialiasing multisample 4×. Esto tiene un coste de rendimiento significat
 
 :ref:`MSAA<enum_Viewport_MSAA>` **MSAA_8X** = ``3``
 
-Usar antialiasing multisample 8×. Esto tiene un coste de rendimiento muy alto. La diferencia entre MSAA 4× y 8× puede no ser siempre visible en condiciones de juego reales. Probablemente no sea compatible con hardware de gama baja o antiguo.
+Utilizar antialiasing multimuestra 8×. Esto tiene un coste de rendimiento muy alto. La diferencia entre MSAA 4× y 8× puede no ser siempre visible en condiciones de juego reales. Probablemente no sea compatible con hardware de gama baja o antiguo.
 
 .. _class_Viewport_constant_MSAA_MAX:
 
@@ -1512,7 +1512,7 @@ The minimum distance the mouse cursor must move while pressed before a drag oper
 - |void| **set_embedding_subwindows**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_embedding_subwindows**\ (\ )
 
-Si es ``true``, las sub-ventanas (ventanas emergentes y diálogos) se incrustarán dentro de la ventana de la aplicación como nodos de tipo control. Si es ``false``, aparecerán como ventanas separadas manejadas por el sistema operativo.
+Si es ``true``, las subventanas (ventanas emergentes y diálogos) se incrustarán dentro de la ventana de la aplicación como nodos de tipo control. Si es ``false``, aparecerán como ventanas separadas manejadas por el sistema operativo.
 
 .. rst-class:: classref-item-separator
 
@@ -1590,7 +1590,7 @@ To control this property on the root viewport, set the :ref:`ProjectSettings.ren
 - |void| **set_msaa_2d**\ (\ value\: :ref:`MSAA<enum_Viewport_MSAA>`\ )
 - :ref:`MSAA<enum_Viewport_MSAA>` **get_msaa_2d**\ (\ )
 
-El modo de antialiasing multisample para el renderizado 2D/Canvas. Un número mayor resulta en bordes más suaves a costa de un rendimiento significativamente peor. Un valor de :ref:`MSAA_2X<class_Viewport_constant_MSAA_2X>` o :ref:`MSAA_4X<class_Viewport_constant_MSAA_4X>` es lo mejor a menos que se trate de sistemas de muy alta gama. Esto no tiene ningún efecto sobre el aliasing inducido por el sombreador o el aliasing de la textura.
+El modo de antialiasing multimuestra para el renderizado 2D/Canvas. Un número mayor resulta en bordes más suaves a costa de un rendimiento significativamente peor. Un valor de :ref:`MSAA_2X<class_Viewport_constant_MSAA_2X>` o :ref:`MSAA_4X<class_Viewport_constant_MSAA_4X>` es lo mejor a menos que se trate de sistemas de muy alta gama. Esto no tiene ningún efecto sobre el aliasing inducido por el sombreador o el aliasing de la textura.
 
 Véase también :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_2d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_2d>` y :ref:`RenderingServer.viewport_set_msaa_2d()<class_RenderingServer_method_viewport_set_msaa_2d>`.
 
@@ -1609,7 +1609,7 @@ Véase también :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_2d<cl
 - |void| **set_msaa_3d**\ (\ value\: :ref:`MSAA<enum_Viewport_MSAA>`\ )
 - :ref:`MSAA<enum_Viewport_MSAA>` **get_msaa_3d**\ (\ )
 
-El modo de antialiasing multisample para el renderizado 3D. Un número mayor resulta en bordes más suaves a costa de un rendimiento significativamente peor. Un valor de :ref:`MSAA_2X<class_Viewport_constant_MSAA_2X>` o :ref:`MSAA_4X<class_Viewport_constant_MSAA_4X>` es mejor a menos que se trate de sistemas de muy alta gama. Véase también el escalado bilineal 3D :ref:`scaling_3d_mode<class_Viewport_property_scaling_3d_mode>` para el supersampling, que proporciona mayor calidad pero es mucho más costoso. Esto no tiene ningún efecto sobre el aliasing inducido por el sombreador o el aliasing de la textura.
+El modo de antialiasing multimuestra para el renderizado 3D. Un número mayor resulta en bordes más suaves a costa de un rendimiento significativamente peor. Un valor de :ref:`MSAA_2X<class_Viewport_constant_MSAA_2X>` o :ref:`MSAA_4X<class_Viewport_constant_MSAA_4X>` es mejor a menos que se trate de sistemas de muy alta gama. Véase también el escalado bilineal 3D :ref:`scaling_3d_mode<class_Viewport_property_scaling_3d_mode>` para el supermuestreo, que proporciona mayor calidad pero es mucho más costoso. Esto no tiene ningún efecto sobre el aliasing inducido por el sombreador o el aliasing de la textura.
 
 Véase también :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` y :ref:`RenderingServer.viewport_set_msaa_3d()<class_RenderingServer_method_viewport_set_msaa_3d>`.
 
@@ -1844,7 +1844,7 @@ The shadow atlas's resolution (used for omni and spot lights). The final value i
 - |void| **set_scaling_3d_mode**\ (\ value\: :ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>`\ )
 - :ref:`Scaling3DMode<enum_Viewport_Scaling3DMode>` **get_scaling_3d_mode**\ (\ )
 
-Establece el modo de escalado 3D. El escalado bilineal renderiza a una resolución diferente para submuestrear o sobremuestrear el viewport. FidelityFX Super Resolution 1.0, abreviado como FSR, es una tecnología de reescalado que produce imágenes de alta calidad a velocidades de fotogramas rápidas mediante el uso de un algoritmo de reescalado espacialmente consciente. FSR es ligeramente más caro que el bilineal, pero produce una calidad de imagen significativamente mayor. FSR debe utilizarse siempre que sea posible.
+Establece el modo de escalado 3D. El escalado bilineal renderiza a una resolución diferente para submuestrear o supermuestrear el viewport. FidelityFX Super Resolution 1.0, abreviado como FSR, es una tecnología de reescalado que produce imágenes de alta calidad a velocidades de fotogramas rápidas mediante el uso de un algoritmo de reescalado espacialmente consciente. FSR es ligeramente más caro que el bilineal, pero produce una calidad de imagen significativamente mayor. FSR debe utilizarse siempre que sea posible.
 
 Para controlar esta propiedad en el viewport raíz, establece la configuración del proyecto :ref:`ProjectSettings.rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>`.
 
@@ -1863,9 +1863,9 @@ Para controlar esta propiedad en el viewport raíz, establece la configuración 
 - |void| **set_scaling_3d_scale**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_scaling_3d_scale**\ (\ )
 
-Escala el búfer de renderizado 3D basándose en el tamaño del viewport. Utiliza un filtro de imagen especificado en :ref:`ProjectSettings.rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>` para escalar la imagen de salida al tamaño completo del viewport. Los valores inferiores a ``1.0`` pueden utilizarse para acelerar el renderizado 3D a costa de la calidad (submuestreo). Los valores superiores a ``1.0`` sólo son válidos para el modo bilineal y pueden utilizarse para mejorar la calidad del renderizado 3D a un alto coste de rendimiento (sobremuestreo). Véase también :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` para el antialiasing multi-muestra, que es significativamente más barato, pero sólo suaviza los bordes de los polígonos.
+Escala el búfer de renderizado 3D basándose en el tamaño del viewport. Utiliza un filtro de imagen especificado en :ref:`ProjectSettings.rendering/scaling_3d/mode<class_ProjectSettings_property_rendering/scaling_3d/mode>` para escalar la imagen de salida al tamaño completo del viewport. Los valores inferiores a ``1.0`` pueden utilizarse para acelerar el renderizado 3D a costa de la calidad (submuestreo). Los valores superiores a ``1.0`` solo son válidos para el modo bilineal y pueden utilizarse para mejorar la calidad del renderizado 3D a un alto coste de rendimiento (supermuestreo). Véase también :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` para el antialiasing multimuestra, que es significativamente más barato, pero solo suaviza los bordes de los polígonos.
 
-Cuando se utiliza el escalado FSR, AMD recomienda exponer los siguientes valores como opciones preestablecidas para los usuarios "Ultra Calidad: 0.77", "Calidad: 0.67", "Balanceado: 0.59", "Rendimiento: 0.5" en lugar de exponer la escala completa.
+Cuando se utiliza el escalado FSR, AMD recomienda exponer los siguientes valores como opciones preestablecidas para los usuarios: «Calidad Ultra: 0.77», «Calidad: 0.67», «Balanceado: 0.59», «Rendimiento: 0.5», en lugar de exponer la escala completa.
 
 Para controlar esta propiedad en el viewport raíz, establece el ajuste del proyecto :ref:`ProjectSettings.rendering/scaling_3d/scale<class_ProjectSettings_property_rendering/scaling_3d/scale>`.
 
@@ -2404,9 +2404,9 @@ Devuelve la transformación de estiramiento 2D calculada automáticamente, tenie
 
 :ref:`ViewportTexture<class_ViewportTexture>` **get_texture**\ (\ ) |const| :ref:`🔗<class_Viewport_method_get_texture>`
 
-Returns the viewport's texture.
+Devuelve la textura del viewport.
 
-\ **Note:** When trying to store the current texture (e.g. in a file), it might be completely black or outdated if used too early, especially when used in e.g. :ref:`Node._ready()<class_Node_private_method__ready>`. To make sure the texture you get is correct, you can await :ref:`RenderingServer.frame_post_draw<class_RenderingServer_signal_frame_post_draw>` signal.
+\ **Nota:** Al intentar guardar la textura actual (por ejemplo, en un archivo), puede que esté completamente negra o desactualizada si se utiliza demasiado pronto, especialmente si se hace, por ejemplo, en :ref:`Node._ready()<class_Node_private_method__ready>`. Para asegurarse de que la textura obtenida es correcta, se puede esperar a que se emita la señal :ref:`RenderingServer.frame_post_draw<class_RenderingServer_signal_frame_post_draw>`.
 
 
 .. tabs::
@@ -2428,7 +2428,7 @@ Returns the viewport's texture.
 
 
 
-\ **Note:** When :ref:`use_hdr_2d<class_Viewport_property_use_hdr_2d>` is ``true`` the returned texture will be an HDR image using linear encoding.
+\ **Nota:** Cuando :ref:`use_hdr_2d<class_Viewport_property_use_hdr_2d>` es ``true``, la textura devuelta será una imagen HDR con codificación lineal.
 
 .. rst-class:: classref-item-separator
 

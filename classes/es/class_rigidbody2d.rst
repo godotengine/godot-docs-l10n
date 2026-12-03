@@ -37,9 +37,9 @@ Tutoriales
 
 - :doc:`Solución de problemas de física <../tutorials/physics/troubleshooting_physics_issues>`
 
-- `Demo de Plataformas de Física en 2D <https://godotengine.org/asset-library/asset/2725>`__
+- `Demo de Plataformas de Física en 2D <https://store.godotengine.org/asset/godot-foundation/physics-platformer-2d-demo/>`__
 
-- `Demo de Instanciación <https://godotengine.org/asset-library/asset/2716>`__
+- `Demo de instanciación <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -772,7 +772,7 @@ The maximum number of contacts that will be recorded. Requires a value greater t
 - |void| **set_physics_material_override**\ (\ value\: :ref:`PhysicsMaterial<class_PhysicsMaterial>`\ )
 - :ref:`PhysicsMaterial<class_PhysicsMaterial>` **get_physics_material_override**\ (\ )
 
-El material de la física se sobrescribe para el cuerpo.
+El material de físicas de sobrescritura del cuerpo.
 
 Si se asigna un material a esta propiedad, se utilizará en lugar de cualquier otro material de física, como por ejemplo uno heredado.
 

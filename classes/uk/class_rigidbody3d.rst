@@ -39,7 +39,7 @@ RigidBody3D
 
 - `3Д Вантажівка Таун Демо <https://store.godotengine.org/asset/godot-foundation/truck-town-demo/>`__
 
-- `Демонстрація тестів з 3D-фізики <https://godotengine.org/asset-library/asset/2747>`__
+- `Демонстрація тестів з 3D-фізики <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -958,11 +958,11 @@ enum **DampMode**: :ref:`🔗<enum_RigidBody3D_DampMode>`
 
 :ref:`Vector3<class_Vector3>` **get_velocity_at_local_position**\ (\ local_position\: :ref:`Vector3<class_Vector3>`\ ) |const| :ref:`🔗<class_RigidBody3D_method_get_velocity_at_local_position>`
 
-Returns the body's velocity at the given relative position.
+Повертає швидкість тіла у вказаній відносній позиції.
 
-\ ``local_position`` is the offset from the body origin in global coordinates.
+\ ``local_position`` — це зміщення від початку координат тіла в глобальних координатах.
 
-See also :ref:`get_velocity_at_position()<class_RigidBody3D_method_get_velocity_at_position>`.
+Див. також :ref:`get_velocity_at_position()<class_RigidBody3D_method_get_velocity_at_position>`.
 
 .. rst-class:: classref-item-separator
 
@@ -974,11 +974,11 @@ See also :ref:`get_velocity_at_position()<class_RigidBody3D_method_get_velocity_
 
 :ref:`Vector3<class_Vector3>` **get_velocity_at_position**\ (\ global_point\: :ref:`Vector3<class_Vector3>`\ ) |const| :ref:`🔗<class_RigidBody3D_method_get_velocity_at_position>`
 
-Returns the body's velocity at the given global position.
+Повертає швидкість тіла в заданій глобальній позиції.
 
-This is equivalent to ``get_velocity_at_local_position(global_point - global_position)``.
+Це еквівалентно ``get_velocity_at_local_position(global_point - global_position)``.
 
-See also :ref:`get_velocity_at_local_position()<class_RigidBody3D_method_get_velocity_at_local_position>`.
+Дивіться також :ref:`get_velocity_at_local_position()<class_RigidBody3D_method_get_velocity_at_local_position>`.
 
 .. rst-class:: classref-item-separator
 

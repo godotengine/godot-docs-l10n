@@ -9,7 +9,7 @@ AnimationNodeObserverTransition
 
 **继承：** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeTransition<class_AnimationNodeTransition>` instances.
+用于来自 :ref:`AnimationNodeTransition<class_AnimationNodeTransition>` 实例的事件的观察者。
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Observer for events from :ref:`AnimationNodeTransition<class_AnimationNodeTransi
 
 **state_finished**\ (\ state\: :ref:`String<class_String>`\ ) :ref:`🔗<class_AnimationNodeObserverTransition_signal_state_finished>`
 
-Emitted when transitioning out of a state. If crossfade time is greater than zero, emits when the crossfade finishes. Otherwise, emits immediately before :ref:`state_started<class_AnimationNodeObserverTransition_signal_state_started>` emits for the new state.
+当从某个状态转出时发出。如果交叉淡化时间大于零，则在交叉淡化完成时发出。否则，会在新状态的 :ref:`state_started<class_AnimationNodeObserverTransition_signal_state_started>` 发出之前立即发出。
 
 .. rst-class:: classref-item-separator
 
@@ -38,7 +38,7 @@ Emitted when transitioning out of a state. If crossfade time is greater than zer
 
 **state_started**\ (\ state\: :ref:`String<class_String>`\ ) :ref:`🔗<class_AnimationNodeObserverTransition_signal_state_started>`
 
-Emitted when a transition to a new state starts.
+当开始过渡到新状态时发出。
 
 .. |virtual| replace:: :abbr:`virtual (本方法通常需要用户覆盖才能生效。)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

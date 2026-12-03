@@ -12,7 +12,7 @@ Un tipo incorporado que representa un método o una función independiente.
 Descripción
 ----------------------
 
-**Callable** is a built-in :ref:`Variant<class_Variant>` type that represents a function. It can either be a method within an :ref:`Object<class_Object>` instance, or a custom callable used for different purposes (see :ref:`is_custom()<class_Callable_method_is_custom>`). Like all :ref:`Variant<class_Variant>` types, it can be stored in variables and passed to other functions. It is most commonly used for signal callbacks.
+**Callable** es un tipo :ref:`Variant<class_Variant>` integrado que representa una función. Puede ser un método de una instancia de :ref:`Object<class_Object>` o un callable personalizado utilizado para distintos fines (consulta :ref:`is_custom()<class_Callable_method_is_custom>`). Al igual que todos los tipos :ref:`Variant<class_Variant>`, puede almacenarse en variables y pasarse a otras funciones. Su uso más habitual es como callbacks de señales.
 
 
 .. tabs::
@@ -24,13 +24,13 @@ Descripción
 
     func test():
         var callable = Callable(self, "print_args")
-        callable.call("hello", "world")  # Prints "hello world ".
-        callable.call(Vector2.UP, 42, callable)  # Prints "(0.0, -1.0) 42 Node(node.gd)::print_args"
-        callable.call("invalid")  # Invalid call, should have at least 2 arguments.
+        callable.call("hello", "world")  # Imprime «hello world ».
+        callable.call(Vector2.UP, 42, callable)  # Imprime «(0.0, -1.0) 42 Node(node.gd)::print_args»
+        callable.call("invalid")  # Llamada inválida, debe tener al menos 2 argumentos.
 
  .. code-tab:: csharp
 
-    // Default parameter values are not supported.
+    // Los valores de parámetros predeterminados no son compatibles.
     public void PrintArgs(Variant arg1, Variant arg2, Variant arg3 = default)
     {
         GD.PrintS(arg1, arg2, arg3);
@@ -38,16 +38,16 @@ Descripción
 
     public void Test()
     {
-        // Invalid calls fail silently.
+        // Las llamadas inválidas fallan silenciosamente.
         Callable callable = new Callable(this, MethodName.PrintArgs);
-        callable.Call("hello", "world"); // Default parameter values are not supported, should have 3 arguments.
-        callable.Call(Vector2.Up, 42, callable); // Prints "(0, -1) 42 Node(Node.cs)::PrintArgs"
-        callable.Call("invalid"); // Invalid call, should have 3 arguments.
+        callable.Call("hello", "world"); // Los valores de parámetros predeterminados no son compatibles, debe tener 3 argumentos.
+        callable.Call(Vector2.Up, 42, callable); // Imprime «(0, -1) 42 Node(Node.cs)::PrintArgs»
+        callable.Call("invalid"); // Llamada inválida, debe tener 3 argumentos.
     }
 
 
 
-In GDScript, it's possible to create lambda functions within a method. Lambda functions are custom callables that are not associated with an :ref:`Object<class_Object>` instance. Optionally, lambda functions can also be named. The name will be displayed in the debugger, or when calling :ref:`get_method()<class_Callable_method_get_method>`.
+En GDScript, es posible crear funciones lambda dentro de un método. Las funciones lambda son callables personalizados que no están asociados a una instancia de :ref:`Object<class_Object>`. Opcionalmente, las funciones lambda también pueden ser nombradas. El nombre se mostrará en el depurador o al llamar a :ref:`get_method()<class_Callable_method_get_method>`.
 
 ::
 
@@ -55,33 +55,33 @@ In GDScript, it's possible to create lambda functions within a method. Lambda fu
         var my_lambda = func (message):
             print(message)
 
-        # Prints "Hello everyone!"
+        # Imprime «Hello everyone!»
         my_lambda.call("Hello everyone!")
 
-        # Prints "Attack!", when the button_pressed signal is emitted.
+        # Imprime «Attack!», cuando se emite la señal button_pressed.
         button_pressed.connect(func(): print("Attack!"))
 
-In GDScript, you can access methods and global functions as **Callable**\ s:
+En GDScript, puedes acceder a métodos y funciones globales como **Callable**:
 
 ::
 
-    tween.tween_callback(node.queue_free)  # Object methods.
-    tween.tween_callback(array.clear)  # Methods of built-in types.
-    tween.tween_callback(print.bind("Test"))  # Global functions.
+    tween.tween_callback(node.queue_free)  # Métodos de objeto.
+    tween.tween_callback(array.clear)  # Métodos de tipos integrados.
+    tween.tween_callback(print.bind("Test"))  # Funciones globales.
 
-\ **Note:** :ref:`Dictionary<class_Dictionary>` does not support the above due to ambiguity with keys.
+\ **Nota:** :ref:`Dictionary<class_Dictionary>` no admite lo anterior debido a la ambigüedad con las claves.
 
 ::
 
     var dictionary = { "hello": "world" }
 
-    # This will not work, `clear` is treated as a key.
+    # Esto no funcionará, `clear` se trata como una clave.
     tween.tween_callback(dictionary.clear)
 
-    # This will work.
+    # Esto sí funcionará.
     tween.tween_callback(Callable.create(dictionary, "clear"))
 
-\ **Note:** In a boolean context, a callable will evaluate to ``false`` if it's null (see :ref:`is_null()<class_Callable_method_is_null>`). Otherwise, a callable will always evaluate to ``true``.
+\ **Nota:** En un contexto booleano, un callable se evalúa como ``false`` si es nulo (consulta :ref:`is_null()<class_Callable_method_is_null>`). En cualquier otro caso, siempre se evalúa como ``true``.
 
 .. note::
 

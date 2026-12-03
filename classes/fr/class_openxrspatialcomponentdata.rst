@@ -91,7 +91,7 @@ Sets the expected capacity as provided by the spatial entities query system. Buf
 
 :ref:`int<class_int>` **get_component_type**\ (\ ) |const| :ref:`🔗<class_OpenXRSpatialComponentData_method_get_component_type>`
 
-Gets this **OpenXRSpatialComponentData**'s ``XrSpatialComponentTypeEXT``.
+Obtient le ``XrSpatialComponentTypeEXT`` de ce **OpenXRSpatialComponentData**.
 
 .. rst-class:: classref-item-separator
 

@@ -348,9 +348,9 @@ VideoStreamPlayer
 
 :ref:`Texture2D<class_Texture2D>` **get_video_texture**\ (\ ) |const| :ref:`🔗<class_VideoStreamPlayer_method_get_video_texture>`
 
-Returns the video playback texture.
+Повертає текстуру відтворення відео.
 
-The texture will be continually updated as the video plays, so call :ref:`Texture2D.get_image()<class_Texture2D_method_get_image>` to get a still frame.
+Текстура безперервно оновлюватиметься під час відтворення відео, тому для отримання нерухомого кадру викликайте :ref:`Texture2D.get_image()<class_Texture2D_method_get_image>`.
 
 .. rst-class:: classref-item-separator
 
@@ -376,9 +376,9 @@ The texture will be continually updated as the video plays, so call :ref:`Textur
 
 |void| **play**\ (\ ) :ref:`🔗<class_VideoStreamPlayer_method_play>`
 
-Starts the video playback from the beginning, unless the video is already playing.
+Запускає відтворення відео з початку, якщо відео ще не відтворюється.
 
-\ **Note:** If the video is paused, this will not unpause the video.
+\ **Примітка:** Якщо відтворення відео призупинено, ця команда не відновить його.
 
 .. rst-class:: classref-item-separator
 

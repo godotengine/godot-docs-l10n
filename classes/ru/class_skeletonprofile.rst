@@ -175,9 +175,9 @@ enum **TailDirection**: :ref:`🔗<enum_SkeletonProfile_TailDirection>`
 - |void| **set_bone_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_bone_size**\ (\ )
 
-The amount of bones in retargeting section's :ref:`BoneMap<class_BoneMap>` editor. For example, :ref:`SkeletonProfileHumanoid<class_SkeletonProfileHumanoid>` has 56 bones.
+Количество костей в редакторе :ref:`BoneMap<class_BoneMap>` раздела ретаргетинга. Например, :ref:`SkeletonProfileHumanoid<class_SkeletonProfileHumanoid>` содержит 56 костей.
 
-The size of elements in :ref:`BoneMap<class_BoneMap>` updates when changing this property in its assigned **SkeletonProfile**.
+Размер элементов в :ref:`BoneMap<class_BoneMap>` обновляется при изменении этого свойства в назначенном ему **SkeletonProfile**.
 
 .. rst-class:: classref-item-separator
 

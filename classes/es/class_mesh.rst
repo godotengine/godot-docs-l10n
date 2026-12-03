@@ -23,13 +23,13 @@ Mesh is a type of :ref:`Resource<class_Resource>` that contains vertex array-bas
 Tutoriales
 --------------------
 
-- `Demo de Prueba de Materiales en 3D <https://godotengine.org/asset-library/asset/2742>`__
+- `Demo de Prueba de Materiales en 3D <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Demo de Personaje Cinemático en 3D <https://godotengine.org/asset-library/asset/2739>`__
+- `Demo de Personaje Cinemático en 3D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Demo de Plataformas en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo de Plataformas en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -963,7 +963,7 @@ Devuelve los arrays de formas de mezcla para la superficie solicitada.
 
 Devuelve un :ref:`Material<class_Material>` en una superficie dada. La superficie se renderiza usando este material.
 
-\ **Nota:** Esto devuelve el material dentro del recurso **Mesh**, no el :ref:`Material<class_Material>` asociado a las propiedades de Surface Material Override de :ref:`MeshInstance3D<class_MeshInstance3D>`. Para obtener el :ref:`Material<class_Material>` asociado a las propiedades de Surface Material Override de :ref:`MeshInstance3D<class_MeshInstance3D>`, usa :ref:`MeshInstance3D.get_surface_override_material()<class_MeshInstance3D_method_get_surface_override_material>` en su lugar.
+\ **Nota:** Esto devuelve el material dentro del recurso **Mesh**, no el :ref:`Material<class_Material>` asociado a la propiedad Sobrescritura del material de superficie de :ref:`MeshInstance3D<class_MeshInstance3D>`. Para obtener el :ref:`Material<class_Material>` asociado a la propiedad Sobrescritura del material de superficie de :ref:`MeshInstance3D<class_MeshInstance3D>`, usa :ref:`MeshInstance3D.get_surface_override_material()<class_MeshInstance3D_method_get_surface_override_material>` en su lugar.
 
 .. rst-class:: classref-item-separator
 
@@ -977,7 +977,7 @@ Devuelve un :ref:`Material<class_Material>` en una superficie dada. La superfici
 
 Establece un :ref:`Material<class_Material>` para una superficie dada. La superficie se renderizará usando este material.
 
-\ **Nota:** Esto asigna el material dentro del recurso **Mesh**, no el :ref:`Material<class_Material>` asociado a las propiedades de Surface Material Override de :ref:`MeshInstance3D<class_MeshInstance3D>`. Para establecer el :ref:`Material<class_Material>` asociado a las propiedades de Surface Material Override de :ref:`MeshInstance3D<class_MeshInstance3D>`, usa :ref:`MeshInstance3D.set_surface_override_material()<class_MeshInstance3D_method_set_surface_override_material>` en su lugar.
+\ **Nota:** Esto asigna el material dentro del recurso **Mesh**, no el :ref:`Material<class_Material>` asociado a la propiedad Sobrescritura del material de superficie de :ref:`MeshInstance3D<class_MeshInstance3D>`. Para establecer el :ref:`Material<class_Material>` asociado a la propiedad Sobrescritura del material de superficie de :ref:`MeshInstance3D<class_MeshInstance3D>`, usa :ref:`MeshInstance3D.set_surface_override_material()<class_MeshInstance3D_method_set_surface_override_material>` en su lugar.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

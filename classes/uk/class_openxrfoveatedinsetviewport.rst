@@ -7,14 +7,14 @@ OpenXRFoveatedInsetViewport
 
 **Успадковує:** :ref:`SubViewport<class_SubViewport>` **<** :ref:`Viewport<class_Viewport>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-This viewport is used for rendering our foveated inset.
+Цей viewport використовується для рендерингу фовеальної вставки.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-This viewport is used for rendering our foveated inset. When foveated inset rendering is supported OpenXR will create and configure this viewport correctly and use its output. The viewport will be available after OpenXR reaches the "begun" state. You can access it by calling ``get_tree().get_root().get_node("OpenXRFoveatedInsetViewport")`` at this time.
+Цей Viewport використовується для рендерингу нашої фовеальної вставки. Коли фовеальний рендеринг вставки підтримується, OpenXR правильно створить і налаштує цей Viewport та використає його результат. Viewport стане доступним після переходу OpenXR у стан "begun". У цей момент до нього можна отримати доступ викликом ``get_tree().get_root().get_node("OpenXRFoveatedInsetViewport")``.
 
 .. rst-class:: classref-reftable-group
 
@@ -59,7 +59,7 @@ This viewport is used for rendering our foveated inset. When foveated inset rend
 
 :ref:`XRCamera3D<class_XRCamera3D>` **get_xr_camera3d**\ (\ ) |const| :ref:`🔗<class_OpenXRFoveatedInsetViewport_method_get_xr_camera3d>`
 
-Returns the :ref:`XRCamera3D<class_XRCamera3D>` node used for rendering the foveated inset.
+Повертає вузол :ref:`XRCamera3D<class_XRCamera3D>`, який використовується для рендерингу фовеальної вставки.
 
 .. rst-class:: classref-item-separator
 
@@ -71,7 +71,7 @@ Returns the :ref:`XRCamera3D<class_XRCamera3D>` node used for rendering the fove
 
 :ref:`XROrigin3D<class_XROrigin3D>` **get_xr_origin3d**\ (\ ) |const| :ref:`🔗<class_OpenXRFoveatedInsetViewport_method_get_xr_origin3d>`
 
-Returns the :ref:`XROrigin3D<class_XROrigin3D>` node used for tracking the foveated inset. Our built-in logic handles positioning this node. It will copy the position and orientation of the :ref:`XROrigin3D<class_XROrigin3D>` node marked as current.
+Повертає вузол :ref:`XROrigin3D<class_XROrigin3D>`, який використовується для відстеження фовеальної вставки. Вбудована логіка керує позиціюванням цього вузла. Він копіюватиме позицію та орієнтацію вузла :ref:`XROrigin3D<class_XROrigin3D>`, позначеного як поточний.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

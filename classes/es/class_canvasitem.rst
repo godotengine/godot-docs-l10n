@@ -35,7 +35,7 @@ Tutoriales
 
 - :doc:`Dibujo personalizado en 2D <../tutorials/2d/custom_drawing_in_2d>`
 
-- `Demo de Visualizador de Espectro de Audio <https://godotengine.org/asset-library/asset/2762>`__
+- `Demo de visualizador de espectro de audio <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -473,7 +473,7 @@ El **CanvasItem** heredará el modo de sobremuestreo de su padre.
 
 :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **OVERSAMPLING_WITH_SCALE_DISABLED** = ``1``
 
-El oversampling no se ve afectado por la escala de **CanvasItem** y es igual al oversampling del :ref:`Viewport<class_Viewport>`.
+El sobremuestreo no se ve afectado por la escala de **CanvasItem** y es igual al sobremuestreo del :ref:`Viewport<class_Viewport>`.
 
 .. _class_CanvasItem_constant_OVERSAMPLING_WITH_SCALE_ENABLED:
 
@@ -481,7 +481,7 @@ El oversampling no se ve afectado por la escala de **CanvasItem** y es igual al 
 
 :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **OVERSAMPLING_WITH_SCALE_ENABLED** = ``2``
 
-El oversampling es el producto de la escala de **CanvasItem** y el oversampling del :ref:`Viewport<class_Viewport>`.
+El sobremuestreo es el producto de la escala de **CanvasItem** y el sobremuestreo del :ref:`Viewport<class_Viewport>`.
 
 .. _class_CanvasItem_constant_OVERSAMPLING_WITH_SCALE_MAX:
 
@@ -489,7 +489,7 @@ El oversampling es el producto de la escala de **CanvasItem** y el oversampling 
 
 :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **OVERSAMPLING_WITH_SCALE_MAX** = ``3``
 
-Representa el tamaño del enum :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>`.
+Representa el tamaño de la enumeración :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>`.
 
 .. rst-class:: classref-section-separator
 
@@ -654,9 +654,9 @@ El color aplicado a este **CanvasItem**. Esta propiedad afecta a los **CanvasIte
 - |void| **set_oversampling_with_scale**\ (\ value\: :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>`\ )
 - :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **get_oversampling_with_scale**\ (\ )
 
-If enabled, oversampling for this **CanvasItem** is automatically adjusted with scale. This makes fonts and :ref:`DPITexture<class_DPITexture>` images automatically re-render to match the actual scale they are drawn at, for crisper visuals. This has a performance impact on the CPU every time the node's scale changes, so it is disabled by default.
+Si está habilitado, el sobremuestreo de este **CanvasItem** se ajusta automáticamente según la escala. Esto hace que las fuentes y las imágenes :ref:`DPITexture<class_DPITexture>` se vuelvan a renderizar automáticamente para adaptarse a la escala real a la que se dibujan, lo que proporciona imágenes más nítidas. Esto afecta al rendimiento de la CPU cada vez que cambia la escala del nodo, por lo que está deshabilitado de forma predeterminada.
 
-\ **Note:** For :ref:`Control<class_Control>` nodes with :ref:`Control.offset_transform_enabled<class_Control_property_offset_transform_enabled>` set to ``true``, scale-based oversampling is only effective if :ref:`Control.offset_transform_visual_only<class_Control_property_offset_transform_visual_only>` is ``false``. This ensures there is no performance overhead when using visual-only offset transforms (as often used in animations).
+\ **Nota:** En los nodos :ref:`Control<class_Control>` que tienen :ref:`Control.offset_transform_enabled<class_Control_property_offset_transform_enabled>` establecido en ``true``, el sobremuestreo basado en la escala solo es efectivo si :ref:`Control.offset_transform_visual_only<class_Control_property_offset_transform_visual_only>` es ``false``. Esto garantiza que no haya una sobrecarga de rendimiento al utilizar transformaciones de desplazamiento exclusivamente visuales (como suele ocurrir en las animaciones).
 
 .. rst-class:: classref-item-separator
 
@@ -920,7 +920,7 @@ El arco se dibuja desde ``start_angle`` hacia el valor de ``end_angle``, por lo 
 
 |void| **draw_char**\ (\ font\: :ref:`Font<class_Font>`, pos\: :ref:`Vector2<class_Vector2>`, char\: :ref:`String<class_String>`, font_size\: :ref:`int<class_int>` = 16, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_char>`
 
-Draws a string first character using a custom font. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used. ``pos`` is defined in local space.
+Dibuja el primer carácter de una cadena con una fuente personalizada. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo de la vista. ``pos`` se define en el espacio local.
 
 .. rst-class:: classref-item-separator
 
@@ -932,7 +932,7 @@ Draws a string first character using a custom font. If ``oversampling`` is great
 
 |void| **draw_char_outline**\ (\ font\: :ref:`Font<class_Font>`, pos\: :ref:`Vector2<class_Vector2>`, char\: :ref:`String<class_String>`, font_size\: :ref:`int<class_int>` = 16, size\: :ref:`int<class_int>` = -1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_char_outline>`
 
-Draws a string first character outline using a custom font. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used. ``pos`` is defined in local space.
+Dibuja el contorno del primer carácter de una cadena con una fuente personalizada. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo de la vista. ``pos`` se define en el espacio local.
 
 .. rst-class:: classref-item-separator
 
@@ -1149,7 +1149,7 @@ If ``width`` is negative, then two-point primitives will be drawn instead of fou
 
 |void| **draw_multiline_string**\ (\ font\: :ref:`Font<class_Font>`, pos\: :ref:`Vector2<class_Vector2>`, text\: :ref:`String<class_String>`, alignment\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\: :ref:`float<class_float>` = -1, font_size\: :ref:`int<class_int>` = 16, max_lines\: :ref:`int<class_int>` = -1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\: |bitfield|\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\] = 3, justification_flags\: |bitfield|\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\] = 3, direction\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_multiline_string>`
 
-Breaks ``text`` into lines and draws it using the specified ``font`` at the ``pos`` in local space. ``pos.x`` indicates the left side of the column of text (including the full ``width`` even if the text is narrower, and regardless of ``alignment``); ``pos.y`` indicates the vertical position of the baseline of the first line of text. The text will have its color multiplied by ``modulate``. If ``width`` is greater than or equal to 0, the text will be clipped if it exceeds the specified width. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Divide ``text`` en líneas y lo dibuja con la fuente especificada en ``font``, en la posición ``pos`` del espacio local. ``pos.x`` indica el lado izquierdo de la columna de texto (incluido todo el ancho de ``width``, incluso si el texto es más estrecho, e independientemente de ``alignment``); ``pos.y`` indica la posición vertical de la línea base de la primera línea de texto. El color del texto se multiplica por ``modulate``. Si ``width`` es mayor o igual que 0, el texto se recorta si supera el ancho especificado. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo de la vista.
 
 .. rst-class:: classref-item-separator
 
@@ -1161,7 +1161,7 @@ Breaks ``text`` into lines and draws it using the specified ``font`` at the ``po
 
 |void| **draw_multiline_string_outline**\ (\ font\: :ref:`Font<class_Font>`, pos\: :ref:`Vector2<class_Vector2>`, text\: :ref:`String<class_String>`, alignment\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\: :ref:`float<class_float>` = -1, font_size\: :ref:`int<class_int>` = 16, max_lines\: :ref:`int<class_int>` = -1, size\: :ref:`int<class_int>` = 1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\: |bitfield|\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\] = 3, justification_flags\: |bitfield|\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\] = 3, direction\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_multiline_string_outline>`
 
-Breaks ``text`` to the lines and draws text outline using the specified ``font`` at the ``pos`` in local space (top-left corner). The text will have its color multiplied by ``modulate``. If ``width`` is greater than or equal to 0, the text will be clipped if it exceeds the specified width. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Divide ``text`` en líneas y dibuja el contorno del texto con la fuente especificada en ``font``, en la posición ``pos`` del espacio local (esquina superior izquierda). El color del texto se multiplica por ``modulate``. Si ``width`` es mayor o igual que 0, el texto se recorta si supera el ancho especificado. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo de la vista.
 
 .. rst-class:: classref-item-separator
 
@@ -1320,7 +1320,7 @@ Véase también :ref:`Font.draw_string()<class_Font_method_draw_string>`.
 
 |void| **draw_string_outline**\ (\ font\: :ref:`Font<class_Font>`, pos\: :ref:`Vector2<class_Vector2>`, text\: :ref:`String<class_String>`, alignment\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\: :ref:`float<class_float>` = -1, font_size\: :ref:`int<class_int>` = 16, size\: :ref:`int<class_int>` = 1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), justification_flags\: |bitfield|\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\] = 3, direction\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_string_outline>`
 
-Draws ``text`` outline using the specified ``font`` at the ``pos`` in local space (bottom-left corner using the baseline of the font). The text will have its color multiplied by ``modulate``. If ``width`` is greater than or equal to 0, the text will be clipped if it exceeds the specified width. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Dibuja el contorno de ``text`` con la fuente especificada en ``font``, en la posición ``pos`` del espacio local (esquina inferior izquierda, tomando como referencia la línea base de la fuente). El color del texto se multiplica por ``modulate``. Si ``width`` es mayor o igual que 0, el texto se recorta si supera el ancho especificado. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo de la vista.
 
 .. rst-class:: classref-item-separator
 

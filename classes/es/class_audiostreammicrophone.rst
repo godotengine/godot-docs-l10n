@@ -23,11 +23,11 @@ Cuando se utiliza directamente en un nodo :ref:`AudioStreamPlayer<class_AudioStr
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 - :doc:`Grabando con micrófono <../tutorials/audio/recording_with_microphone>`
 
-- `Demo de Grabación de Micrófono de Audio <https://github.com/godotengine/godot-demo-projects/tree/master/audio/mic_record>`__
+- `Demo de grabación de micrófono de audio <https://github.com/godotengine/godot-demo-projects/tree/master/audio/mic_record>`__
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

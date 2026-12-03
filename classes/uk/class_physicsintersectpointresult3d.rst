@@ -7,18 +7,18 @@ PhysicsIntersectPointResult3D
 
 **Успадковує:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the results of a point intersection query.
+Представляємо результат запиту 2D.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-This class contains the intersection information produced by :ref:`PhysicsDirectSpaceState3D.intersect_point_into()<class_PhysicsDirectSpaceState3D_method_intersect_point_into>`.
+Цей клас містить відомості про перетини, створені методом :ref:`PhysicsDirectSpaceState3D.intersect_point_into()<class_PhysicsDirectSpaceState3D_method_intersect_point_into>`.
 
-It stores up to a user-defined number of overlapping shapes.
+Він зберігає до заданої користувачем кількості форм, що перекриваються.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примітка:** Для найкращої продуктивності рекомендується створити цей об’єкт заздалегідь, зберігати його й повторно використовувати для кожного наступного запиту.
 
 .. rst-class:: classref-reftable-group
 
@@ -72,7 +72,7 @@ It stores up to a user-defined number of overlapping shapes.
 - |void| **set_max_intersections**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_intersections**\ (\ )
 
-The maximum number of intersections this result object can store.
+Максимальна кількість сусідів для агента.
 
 .. rst-class:: classref-section-separator
 
@@ -89,7 +89,7 @@ The maximum number of intersections this result object can store.
 
 :ref:`Object<class_Object>` **get_collider**\ (\ intersection_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_collider>`
 
-The colliding object.
+Повертає об'єкт Collider.
 
 .. rst-class:: classref-item-separator
 
@@ -101,7 +101,7 @@ The colliding object.
 
 :ref:`int<class_int>` **get_collider_id**\ (\ intersection_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_collider_id>`
 
-The colliding object's ID.
+Режим культування для використання.
 
 .. rst-class:: classref-item-separator
 
@@ -113,7 +113,7 @@ The colliding object's ID.
 
 :ref:`RID<class_RID>` **get_collider_rid**\ (\ intersection_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_collider_rid>`
 
-The intersecting object's :ref:`RID<class_RID>`.
+Повернення об'єкта :ref:`RID<class_RID>`.
 
 .. rst-class:: classref-item-separator
 
@@ -125,7 +125,7 @@ The intersecting object's :ref:`RID<class_RID>`.
 
 :ref:`int<class_int>` **get_collider_shape**\ (\ intersection_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_collider_shape>`
 
-The shape index of the colliding shape.
+Актуальна форма, яка належить цій формі зіткнення.
 
 .. rst-class:: classref-item-separator
 
@@ -137,7 +137,7 @@ The shape index of the colliding shape.
 
 :ref:`int<class_int>` **get_intersection_count**\ (\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_intersection_count>`
 
-Returns the number of shapes that intersect the queried point.
+Повертаємо кількість форм, вказаних форм.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

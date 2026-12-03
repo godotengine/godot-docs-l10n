@@ -7,18 +7,18 @@ PhysicsCollideShapeResult3D
 
 **Наследует:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the collision points of a shape collision query.
+Сохраняет точки столкновения, полученные в результате запроса на обнаружение столкновений для фигуры.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-This class contains the contact points computed by :ref:`PhysicsDirectSpaceState3D.collide_shape_into()<class_PhysicsDirectSpaceState3D_method_collide_shape_into>`.
+Этот класс содержит точки контакта, вычисленные методом :ref:`PhysicsDirectSpaceState3D.collide_shape_into()<class_PhysicsDirectSpaceState3D_method_collide_shape_into>`.
 
-Each collision is represented as a pair of points: one on the query shape and one on the colliding shape.
+Каждое столкновение представлено парой точек: одна на исследуемой фигуре, а другая — на фигуре, с которой произошел контакт.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примечание:** Для достижения оптимальной производительности рекомендуется создать этот объект заранее, сохранить его и использовать повторно для каждого последующего запроса.
 
 .. rst-class:: classref-reftable-group
 
@@ -68,7 +68,7 @@ Each collision is represented as a pair of points: one on the query shape and on
 - |void| **set_max_collisions**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_collisions**\ (\ )
 
-The maximum number of collisions this object can store.
+Максимальное количество столкновений, которое может хранить этот объект.
 
 .. rst-class:: classref-section-separator
 
@@ -85,7 +85,7 @@ The maximum number of collisions this object can store.
 
 :ref:`int<class_int>` **get_collision_count**\ (\ ) |const| :ref:`🔗<class_PhysicsCollideShapeResult3D_method_get_collision_count>`
 
-Returns the number of point pairs detected by the query.
+Возвращает количество пар точек, обнаруженных в результате запроса.
 
 .. rst-class:: classref-item-separator
 
@@ -97,7 +97,7 @@ Returns the number of point pairs detected by the query.
 
 :ref:`Vector3<class_Vector3>` **get_point_on_colliding_shape**\ (\ collision_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsCollideShapeResult3D_method_get_point_on_colliding_shape>`
 
-Returns the collision point on the colliding shape for the collision at the given index.
+Возвращает точку столкновения на сталкивающейся фигуре для столкновения по заданному индексу.
 
 .. rst-class:: classref-item-separator
 
@@ -109,7 +109,7 @@ Returns the collision point on the colliding shape for the collision at the give
 
 :ref:`Vector3<class_Vector3>` **get_point_on_queried_shape**\ (\ collision_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsCollideShapeResult3D_method_get_point_on_queried_shape>`
 
-Returns the collision point on the query shape for the collision at the given index.
+Возвращает точку столкновения на запрашиваемой фигуре для столкновения с заданным индексом.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

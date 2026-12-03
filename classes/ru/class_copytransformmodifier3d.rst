@@ -14,27 +14,27 @@ CopyTransformModifier3D
 Описание
 ----------------
 
-Apply the copied transform of the bone set by :ref:`BoneConstraint3D.set_reference_bone()<class_BoneConstraint3D_method_set_reference_bone>` to the bone set by :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>` with processing it with some masks and options.
+Применяет скопированное преобразование от кости, заданной методом :ref:`BoneConstraint3D.set_reference_bone()<class_BoneConstraint3D_method_set_reference_bone>`, к кости, заданной методом :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>`, с учетом определенных масок и параметров.
 
-There are 4 ways to apply the transform, depending on the combination of :ref:`set_relative()<class_CopyTransformModifier3D_method_set_relative>` and :ref:`set_additive()<class_CopyTransformModifier3D_method_set_additive>`.
+Существует 4 способа применения преобразования, зависящих от комбинации настроек :ref:`set_relative()<class_CopyTransformModifier3D_method_set_relative>` и :ref:`set_additive()<class_CopyTransformModifier3D_method_set_additive>`.
 
-\ **Relative + Additive:**\ 
+\ **Относительное + Аддитивное:**\ 
 
-- Extract reference pose relative to the rest and add it to the apply bone's pose.
+- Извлекает опорную позу относительно позы покоя и добавляет её к текущей позе целевой кости.
 
-\ **Relative + Not Additive:**\ 
+\ **Относительное + Неаддитивное:**\ 
 
-- Extract reference pose relative to the rest and add it to the apply bone's rest.
+- Извлекает опорную позу относительно позы покоя и добавляет её к позе покоя целевой кости.
 
-\ **Not Relative + Additive:**\ 
+\ **Абсолютное + Аддитивное:**\ 
 
-- Extract reference pose absolutely and add it to the apply bone's pose.
+- Извлекает опорную позу в абсолютном виде и добавляет её к текущей позе целевой кости.
 
-\ **Not Relative + Not Additive:**\ 
+\ **Абсолютное + Неаддитивное:**\ 
 
-- Extract reference pose absolutely and the apply bone's pose is replaced with it.
+- Извлекает опорную позу в абсолютном виде; текущая поза целевой кости полностью заменяется на неё.
 
-\ **Note:** The relative and global options are only available when :ref:`BoneConstraint3D.get_reference_type()<class_BoneConstraint3D_method_get_reference_type>` is :ref:`BoneConstraint3D.REFERENCE_TYPE_BONE<class_BoneConstraint3D_constant_REFERENCE_TYPE_BONE>`. See also :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>`.
+\ **Примечание:** Опции «относительное» и «абсолютное» доступны только в том случае, если :ref:`BoneConstraint3D.get_reference_type()<class_BoneConstraint3D_method_get_reference_type>` имеет значение :ref:`BoneConstraint3D.REFERENCE_TYPE_BONE<class_BoneConstraint3D_constant_REFERENCE_TYPE_BONE>`. См. также :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -364,7 +364,7 @@ flags **AxisFlag**: :ref:`🔗<enum_CopyTransformModifier3D_AxisFlag>`
 
 :ref:`bool<class_bool>` **is_global**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_CopyTransformModifier3D_method_is_global>`
 
-Returns ``true`` if the global option is enabled in the setting at ``index``.
+Возвращает ``true``, если глобальная опция включена в настройке по индексу ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -424,11 +424,11 @@ Returns ``true`` if the global option is enabled in the setting at ``index``.
 
 |void| **set_additive**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_additive>`
 
-Sets additive option in the setting at ``index`` to ``enabled``. This mainly affects the process of applying transform to the :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>`.
+Устанавливает параметр аддитивности (additive) для настройки с индексом ``index`` в значение ``enabled``. Это в первую очередь влияет на процесс применения преобразования в методе :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>`.
 
-If ``enabled`` is ``true``, the processed transform is added to the pose of the current apply bone.
+Если ``enabled`` имеет значение ``true``, то обработанное преобразование добавляется к позе текущей кости, к которой применяется ограничение (apply bone).
 
-If ``enabled`` is ``false``, the pose of the current apply bone is replaced with the processed transform. However, if set :ref:`set_relative()<class_CopyTransformModifier3D_method_set_relative>` to ``true``, the transform is relative to rest.
+Если ``enabled`` имеет значение ``false``, то поза текущей кости заменяется на обработанное преобразование. Однако, если для параметра :ref:`set_relative()<class_CopyTransformModifier3D_method_set_relative>` установлено значение ``true``, преобразование будет рассчитываться относительно позы покоя (rest pose).
 
 .. rst-class:: classref-item-separator
 
@@ -452,7 +452,7 @@ If ``enabled`` is ``false``, the pose of the current apply bone is replaced with
 
 |void| **set_axis_x_enabled**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_x_enabled>`
 
-If ``enabled`` is ``true``, the X-axis will be copied.
+Если ``enabled`` имеет значение ``true``, ось X будет скопирована.
 
 .. rst-class:: classref-item-separator
 
@@ -464,7 +464,7 @@ If ``enabled`` is ``true``, the X-axis will be copied.
 
 |void| **set_axis_x_inverted**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_x_inverted>`
 
-If ``enabled`` is ``true``, the X-axis will be inverted.
+Если ``enabled`` имеет значение ``true``, ось X будет инвертирована.
 
 .. rst-class:: classref-item-separator
 
@@ -476,7 +476,7 @@ If ``enabled`` is ``true``, the X-axis will be inverted.
 
 |void| **set_axis_y_enabled**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_y_enabled>`
 
-If ``enabled`` is ``true``, the Y-axis will be copied.
+Если ``enabled`` имеет значение ``true``, ось Y будет скопирована.
 
 .. rst-class:: classref-item-separator
 
@@ -488,7 +488,7 @@ If ``enabled`` is ``true``, the Y-axis will be copied.
 
 |void| **set_axis_y_inverted**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_y_inverted>`
 
-If ``enabled`` is ``true``, the Y-axis will be inverted.
+Если ``enabled`` имеет значение ``true``, ось Y будет инвертирована.
 
 .. rst-class:: classref-item-separator
 
@@ -500,7 +500,7 @@ If ``enabled`` is ``true``, the Y-axis will be inverted.
 
 |void| **set_axis_z_enabled**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_z_enabled>`
 
-If ``enabled`` is ``true``, the Z-axis will be copied.
+Если ``enabled`` имеет значение ``true``, ось Z будет скопирована.
 
 .. rst-class:: classref-item-separator
 
@@ -512,7 +512,7 @@ If ``enabled`` is ``true``, the Z-axis will be copied.
 
 |void| **set_axis_z_inverted**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_axis_z_inverted>`
 
-If ``enabled`` is ``true``, the Z-axis will be inverted.
+Если ``enabled`` имеет значение ``true``, ось Z будет инвертирована.
 
 .. rst-class:: classref-item-separator
 
@@ -538,7 +538,7 @@ If ``enabled`` is ``true``, the Z-axis will be inverted.
 
 |void| **set_copy_position**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_copy_position>`
 
-If ``enabled`` is ``true``, the position will be copied.
+Если ``enabled`` имеет значение ``true``, позиция будет скопирована.
 
 .. rst-class:: classref-item-separator
 
@@ -550,7 +550,7 @@ If ``enabled`` is ``true``, the position will be copied.
 
 |void| **set_copy_rotation**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_copy_rotation>`
 
-If ``enabled`` is ``true``, the rotation will be copied.
+Если ``enabled`` имеет значение ``true``, вращение будет скопировано.
 
 .. rst-class:: classref-item-separator
 
@@ -562,7 +562,7 @@ If ``enabled`` is ``true``, the rotation will be copied.
 
 |void| **set_copy_scale**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_copy_scale>`
 
-If ``enabled`` is ``true``, the scale will be copied.
+Если ``enabled`` имеет значение ``true``, масштаб будет скопирован.
 
 .. rst-class:: classref-item-separator
 
@@ -574,13 +574,13 @@ If ``enabled`` is ``true``, the scale will be copied.
 
 |void| **set_global**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_global>`
 
-Sets the global option in the setting at ``index`` to ``enabled``.
+Устанавливает глобальную опцию для настройки с индексом ``index`` в значение ``enabled``.
 
-If ``enabled`` is ``true``, the global pose of the reference bone is extracted and applied so that the global pose of the apply bone coincides with it.
+Если ``enabled`` равно ``true``, извлекается глобальная поза эталонной кости и применяется таким образом, чтобы глобальная поза целевой кости совпала с ней.
 
-If ``enabled`` is ``false``, the local pose of the reference bone is extracted and applied to the local pose of the apply bone.
+Если ``enabled`` равно ``false``, извлекается локальная поза эталонной кости и применяется к локальной позе целевой кости.
 
-\ **Note:** If the parent of the reference bone has a non-uniform scale, the reference bone is sheared as seen from global space. Since the local pose cannot bring in the shear, the scale may not be applied as intended.
+\ **Примечание:** Если у родительского элемента эталонной кости задан неравномерный масштаб, то в глобальном пространстве эталонная кость будет подвергнута сдвигу (деформации сдвига). Поскольку локальная поза не может передать такой сдвиг, масштаб может быть применен не так, как ожидалось.
 
 .. rst-class:: classref-item-separator
 
@@ -608,11 +608,11 @@ If ``enabled`` is ``false``, the local pose of the reference bone is extracted a
 
 |void| **set_relative**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CopyTransformModifier3D_method_set_relative>`
 
-Sets relative option in the setting at ``index`` to ``enabled``.
+Устанавливает для параметра по индексу ``index`` значение ``enabled``.
 
-If ``enabled`` is ``true``, the extracted and applying transform is relative to the rest.
+Если ``enabled`` равно ``true``, то извлечённое и применяемое преобразование является относительным по отношению к остальным.
 
-If ``enabled`` is ``false``, the extracted transform is absolute.
+Если ``enabled`` равно ``false``, то извлечённое преобразование является абсолютным.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

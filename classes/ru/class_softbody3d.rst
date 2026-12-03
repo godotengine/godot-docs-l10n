@@ -14,11 +14,11 @@ SoftBody3D
 Описание
 ----------------
 
-A deformable 3D physics mesh. Used to create elastic or deformable objects such as cloth, rubber, or other flexible materials.
+Деформируемая 3D-физическая сетка. Используется для создания упругих или деформируемых объектов, таких как ткань, резина или другие гибкие материалы.
 
-Additionally, **SoftBody3D** is subject to wind forces defined in :ref:`Area3D<class_Area3D>` (see :ref:`Area3D.wind_source_path<class_Area3D_property_wind_source_path>`, :ref:`Area3D.wind_force_magnitude<class_Area3D_property_wind_force_magnitude>`, and :ref:`Area3D.wind_attenuation_factor<class_Area3D_property_wind_attenuation_factor>`).
+Кроме того, на **SoftBody3D** воздействуют ветровые нагрузки, заданные в :ref:`Area3D<class_Area3D>` (см. :ref:`Area3D.wind_source_path<class_Area3D_property_wind_source_path>`, :ref:`Area3D.wind_force_magnitude<class_Area3D_property_wind_force_magnitude>` и :ref:`Area3D.wind_attenuation_factor<class_Area3D_property_wind_attenuation_factor>`).
 
-\ **Note:** It's recommended to use Jolt Physics when using **SoftBody3D** instead of GodotPhysics3D, as Jolt Physics' soft body implementation is faster and more reliable. Jolt Physics is the default for projects created with Godot 4.6 or later. For projects created with older Godot versions, you can switch the physics engine using the :ref:`ProjectSettings.physics/3d/physics_engine<class_ProjectSettings_property_physics/3d/physics_engine>` project setting.
+\ **Примечание:** При использовании **SoftBody3D** рекомендуется применять Jolt Physics вместо GodotPhysics3D, поскольку реализация мягких тел (soft bodies) в Jolt Physics работает быстрее и надежнее. Jolt Physics используется по умолчанию в проектах, созданных в Godot 4.6 или более поздних версиях. Для проектов, созданных в более ранних версиях Godot, можно сменить физический движок в настройках проекта через параметр :ref:`ProjectSettings.physics/3d/physics_engine<class_ProjectSettings_property_physics/3d/physics_engine>`.
 
 .. rst-class:: classref-introduction-group
 
@@ -280,7 +280,7 @@ enum **DisableMode**: :ref:`🔗<enum_SoftBody3D_DisableMode>`
 
 - :ref:`int<class_int>` **get_point_count**\ (\ )
 
-The number of vertices (points) on the soft body mesh.
+Количество вершин (точек) в сетке мягкого тела.
 
 .. rst-class:: classref-item-separator
 

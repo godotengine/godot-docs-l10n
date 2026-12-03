@@ -2377,14 +2377,14 @@ Strips all escape characters from the string. These include all non-printable co
  
     print("I caught %d fishes!" % 2) # Виводить "I caught 2 fishes!" 
 
-    var my_message = "Подорож до %s зі швидкістю %2,2f км/год." 
+    var my_message = "Подорож до %s зі швидкістю %2.2f км/год." 
     var location = "Deep Valley" 
-    var speed = 40,3485 
+    var speed = 40.3485 
     print(my_message % [location, speed]) # Виводить "Подорож до Deep Valley зі швидкістю 40,35 км/год."  
 
 Додаткову інформацію див. у посібнику :doc:`Рядки формату GDScript <../tutorials/scripting/gdscript/gdscript_format_string>`. 
 
-\ **Примітка:** у C# цей оператор недоступний. Натомість подивіться `, як інтерполювати рядки за допомогою «$» <https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated>`__.
+\ **Примітка:** у C# цей оператор недоступний. Натомість подивіться `як інтерполювати рядки за допомогою «$» <https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated>`__.
 
 .. rst-class:: classref-item-separator
 

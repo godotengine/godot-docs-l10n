@@ -236,9 +236,9 @@ Dictionary
 
 - `Основи GDScript: Логін <../tutorials/scripting/gdscript/gdscript_basics.html#dictionary>`__
 
-- `Демонстрація 3D вокселів <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `Демонстрація тестування операційної системи <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрація тестування операційної системи <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

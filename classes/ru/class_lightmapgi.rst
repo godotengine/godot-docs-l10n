@@ -154,7 +154,7 @@ enum **GenerateProbes**: :ref:`🔗<enum_LightmapGI_GenerateProbes>`
 
 :ref:`GenerateProbes<enum_LightmapGI_GenerateProbes>` **GENERATE_PROBES_DISABLED** = ``0``
 
-Don't generate additional lightmap probes for lighting dynamic objects. Probes will still be generated on each corner of the LightmapGI's bounds (8 probes total), so that interpolation works correctly when using additional :ref:`LightmapProbe<class_LightmapProbe>` nodes.
+Не создавайте дополнительные зонды (probes) для освещения динамических объектов. Зонды в любом случае будут созданы по углам границ LightmapGI (всего 8 зондов) — это необходимо для корректной интерполяции при использовании дополнительных узлов :ref:`LightmapProbe<class_LightmapProbe>`.
 
 .. _class_LightmapGI_constant_GENERATE_PROBES_SUBDIV_4:
 
@@ -300,7 +300,7 @@ enum **BakeError**: :ref:`🔗<enum_LightmapGI_BakeError>`
 
 :ref:`BakeError<enum_LightmapGI_BakeError>` **BAKE_ERROR_TEXTURE_EXCEEDS_DEVICE_LIMIT** = ``12``
 
-Lightmap baking failed as the baking process requires a texture larger than the maximum texture size supported by the rendering device. This can happen when :ref:`supersampling<class_LightmapGI_property_supersampling>` is enabled with a high :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>`.
+Не удалось выполнить запекание карт освещения (lightmap baking), поскольку для этого процесса требуется текстура, размер которой превышает максимально допустимый размер текстуры, поддерживаемый графическим устройством. Это может произойти, если включено суперсэмплирование (:ref:`supersampling<class_LightmapGI_property_supersampling>`) с высоким коэффициентом :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>`.
 
 .. rst-class:: classref-item-separator
 
@@ -612,9 +612,9 @@ enum **EnvironmentMode**: :ref:`🔗<enum_LightmapGI_EnvironmentMode>`
 - |void| **set_max_texture_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_texture_size**\ (\ )
 
-The maximum texture size for the generated texture atlas. Higher values will result in fewer slices being generated, but may not work on all hardware as a result of hardware limitations on texture sizes. Leave :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>` at its default value of ``16384`` if unsure.
+Максимальный размер текстуры для создаваемого текстурного атласа. Более высокие значения приведут к созданию меньшего количества фрагментов (слайсов), однако могут не поддерживаться некоторым оборудованием из-за аппаратных ограничений на размер текстур. Если вы не уверены, оставьте для :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>` значение по умолчанию — ``16384``.
 
-\ **Note:** If :ref:`supersampling<class_LightmapGI_property_supersampling>` is enabled, the texture atlas used while baking may be up to :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>` times larger than :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>`, since it's downsampled before saving.
+\ **Примечание:** Если включена функция :ref:`supersampling<class_LightmapGI_property_supersampling>` (суперсэмплинг), то текстурный атлас, используемый в процессе запекания, может быть в :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>` раз больше, чем :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>`, поскольку перед сохранением выполняется его уменьшение (даунсэмплинг).
 
 .. rst-class:: classref-item-separator
 
@@ -675,9 +675,9 @@ The maximum texture size for the generated texture atlas. Higher values will res
 - |void| **set_specular_intensity**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_specular_intensity**\ (\ )
 
-The strength of the lightmap's approximated specular lobe. This helps make lightmapped scenes look closer to real-time lighting, which is particularly noticeable for lights that use the :ref:`Light3D.BAKE_STATIC<class_Light3D_constant_BAKE_STATIC>` bake mode. Only effective if :ref:`directional<class_LightmapGI_property_directional>` is ``true``.
+Интенсивность аппроксимированного зеркального блика (specular lobe) в карте освещения (lightmap). Это позволяет сделать сцены с запеченным освещением более похожими на сцены с освещением в реальном времени; эффект особенно заметен для источников света, использующих режим запекания :ref:`Light3D.BAKE_STATIC<class_Light3D_constant_BAKE_STATIC>`. Параметр действует только в том случае, если свойство :ref:`directional<class_LightmapGI_property_directional>` имеет значение ``true``.
 
-\ **Note:** The lightmap is only able to represent one light direction per texel, which means that the specular direction may appear to be incorrect in certain cases. This can manifest as specular lobes appearing to warp around as the camera moves.
+\ **Примечание:** Карта освещения может хранить только одно направление света для каждого текселя, из-за чего в некоторых случаях направление зеркального блика может отображаться некорректно. Это может проявляться в виде искажения или «перемещения» зеркальных бликов при движении камеры.
 
 .. rst-class:: classref-item-separator
 

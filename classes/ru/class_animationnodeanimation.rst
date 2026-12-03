@@ -23,9 +23,9 @@ AnimationNodeAnimation
 
 - :doc:`Использование дерева анимации <../tutorials/animation/animation_tree>`
 
-- `Демо-версия 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демо-версия 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

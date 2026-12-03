@@ -30,11 +30,11 @@ Tutorial
 
 - :doc:`Utilizzare l'Area2D <../tutorials/physics/using_area_2d>`
 
-- `Demo 2D "Dodge The Creeps" <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo 2D "Dodge The Creeps" <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Demo 2D "Pong 2D" <https://godotengine.org/asset-library/asset/2728>`__
+- `Demo 2D "Pong 2D" <https://store.godotengine.org/asset/godot-foundation/pong-with-gdscript-demo/>`__
 
-- `Demo di gioco di piattaforme in 2D <https://godotengine.org/asset-library/asset/2727>`__
+- `Demo di gioco di piattaforme in 2D <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

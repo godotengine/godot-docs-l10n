@@ -21,9 +21,9 @@ Description
 Tutoriels
 ------------------
 
-- `Démo de jeu de rôle 2D (RPG) <https://godotengine.org/asset-library/asset/2729>`__
+- `Démo de jeu de rôle 2D (RPG) <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `Hierarchical Finite State Machine Demo <https://godotengine.org/asset-library/asset/2714>`__
+- `Hierarchical Finite State Machine Demo <https://store.godotengine.org/asset/godot-foundation/hierarchical-finite-state-machine-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

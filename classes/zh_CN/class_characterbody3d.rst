@@ -29,13 +29,13 @@ CharacterBody3D
 
 - :doc:`运动学角色（2D） <../tutorials/physics/kinematic_character_2d>`
 
-- `3D 动力学角色演示 <https://godotengine.org/asset-library/asset/2739>`__
+- `3D 动力学角色演示 <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `3D 平台跳跃演示 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳跃演示 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `3D 体素演示 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `第三人称射击（TPS）演示 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人称射击（TPS）演示 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

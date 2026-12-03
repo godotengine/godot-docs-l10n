@@ -23,7 +23,7 @@ This class can also be used to store dynamically-generated PCM audio data. See a
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 - :doc:`Carga y guardado de archivos en tiempo de ejecución <../tutorials/io/runtime_file_loading_and_saving>`
 
@@ -140,7 +140,7 @@ El audio no se reproduce en bucle.
 
 :ref:`LoopMode<enum_AudioStreamWAV_LoopMode>` **LOOP_FORWARD** = ``1``
 
-El audio hace un bucle con los datos entre :ref:`loop_begin<class_AudioStreamWAV_property_loop_begin>` y :ref:`loop_end<class_AudioStreamWAV_property_loop_end>`, reproduciéndose sólo hacia adelante.
+El audio hace un bucle con los datos entre :ref:`loop_begin<class_AudioStreamWAV_property_loop_begin>` y :ref:`loop_end<class_AudioStreamWAV_property_loop_end>`, reproduciéndose solo hacia adelante.
 
 .. _class_AudioStreamWAV_constant_LOOP_PINGPONG:
 
@@ -156,7 +156,7 @@ El audio hace un bucle con los datos entre :ref:`loop_begin<class_AudioStreamWAV
 
 :ref:`LoopMode<enum_AudioStreamWAV_LoopMode>` **LOOP_BACKWARD** = ``3``
 
-El audio hace un bucle con los datos entre :ref:`loop_begin<class_AudioStreamWAV_property_loop_begin>` y :ref:`loop_end<class_AudioStreamWAV_property_loop_end>`, reproduciéndose sólo hacia atrás.
+El audio hace un bucle con los datos entre :ref:`loop_begin<class_AudioStreamWAV_property_loop_begin>` y :ref:`loop_end<class_AudioStreamWAV_property_loop_end>`, reproduciéndose solo hacia atrás.
 
 .. rst-class:: classref-section-separator
 

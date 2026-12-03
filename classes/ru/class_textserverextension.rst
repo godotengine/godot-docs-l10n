@@ -2179,7 +2179,7 @@ TextServerExtension
 
 :ref:`bool<class_bool>` **_font_validate**\ (\ font_rid\: :ref:`RID<class_RID>`\ ) |virtual| |const| :ref:`🔗<class_TextServerExtension_private_method__font_validate>`
 
-Returns ``true`` if the font data is valid.
+Возвращает ``true``, если данные шрифта корректны.
 
 .. rst-class:: classref-item-separator
 
@@ -2255,7 +2255,7 @@ Returns ``true`` if the font data is valid.
 
 :ref:`String<class_String>` **_get_short_name**\ (\ ) |virtual| |const| :ref:`🔗<class_TextServerExtension_private_method__get_short_name>`
 
-Returns the short name of the server interface. By convention, this should return a lowercase string that follows the ``snake_case`` naming scheme.
+Возвращает краткое имя серверного интерфейса. По общепринятому правилу, оно должно представлять собой строку в нижнем регистре, записанную в формате ``snake_case``.
 
 .. rst-class:: classref-item-separator
 

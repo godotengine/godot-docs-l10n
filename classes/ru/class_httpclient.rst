@@ -14,25 +14,23 @@ HTTPClient
 Описание
 ----------------
 
-Hyper-text transfer protocol client (sometimes called "User Agent"). Used to make HTTP requests to download web content, upload files and other data or to communicate with various services, among other use cases.
+Клиент протокола передачи гипертекста (иногда называемый «агентом пользователя» — User Agent). Используется для выполнения HTTP-запросов: загрузки веб-контента, отправки файлов и других данных, а также для взаимодействия с различными службами.
 
-See the :ref:`HTTPRequest<class_HTTPRequest>` node for a higher-level alternative.
+В качестве более высокоуровневой альтернативы можно рассмотреть узел :ref:`HTTPRequest<class_HTTPRequest>`.
 
-\ **Note:** This client only needs to connect to a host once (see :ref:`connect_to_host()<class_HTTPClient_method_connect_to_host>`) to send multiple requests. Because of this, methods that take URLs usually take just the part after the host instead of the full URL, as the client is already connected to a host. See :ref:`request()<class_HTTPClient_method_request>` for a full example and to get started.
+\ **Примечание:** Для отправки нескольких запросов клиенту достаточно подключиться к хосту всего один раз (см. :ref:`connect_to_host()<class_HTTPClient_method_connect_to_host>`). По этой причине методы, принимающие URL, обычно требуют указания только той части, которая идет после адреса хоста, поскольку клиент уже установлен. Подробный пример и руководство по началу работы см. в описании метода :ref:`request()<class_HTTPClient_method_request>`.
 
-An **HTTPClient** should be reused between multiple requests or to connect to different hosts instead of creating one client per request. Supports Transport Layer Security (TLS), including server certificate verification. HTTP status codes in the 2xx range indicate success, 3xx redirection (i.e. "try again, but over here"), 4xx something was wrong with the request, and 5xx something went wrong on the server's side.
+Экземпляр **HTTPClient** следует использовать повторно для выполнения нескольких запросов или подключения к разным хостам; создавать отдельный клиент для каждого запроса не рекомендуется. Поддерживается протокол TLS (Transport Layer Security), включая проверку сертификатов сервера. HTTP-коды состояния в диапазоне 2xx указывают на успешное выполнение, 3xx — на перенаправление («попробуйте обратиться по другому адресу»), 4xx — на ошибку в самом запросе, а 5xx — на ошибку на стороне сервера.
 
-For more information on HTTP, see `MDN's documentation on HTTP <https://developer.mozilla.org/en-US/docs/Web/HTTP>`__ (or read `RFC 2616 <https://tools.ietf.org/html/rfc2616>`__ to get it straight from the source).
+Дополнительную информацию об HTTP можно найти в `документации MDN <https://developer.mozilla.org/en-US/docs/Web/HTTP>`__ или непосредственно в первоисточнике — `RFC 2616 <https://tools.ietf.org/html/rfc2616>`__.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android обязательно включите разрешение ``INTERNET`` в настройках экспорта; в противном случае Android заблокирует любые сетевые соединения.
 
-\ **Note:** It's recommended to use transport encryption (TLS) and to avoid sending sensitive information (such as login credentials) in HTTP GET URL parameters. Consider using HTTP POST requests or HTTP headers for such information instead.
+\ **Примечание:** Рекомендуется использовать шифрование передаваемых данных (TLS) и избегать передачи конфиденциальной информации (например, учетных данных) в параметрах URL при использовании HTTP-запросов типа GET. Для таких целей лучше использовать HTTP-запросы типа POST или передавать данные через HTTP-заголовки. **Примечание:** При выполнении HTTP-запросов из проекта, экспортированного для веб-платформы, учитывайте, что удаленный сервер может блокировать запросы из других источников из-за политики `CORS <https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS>`__. Если вы сами управляете этим сервером, настройте его бэкенд так, чтобы он разрешал запросы из внешних источников, добавив HTTP-заголовок ``Access-Control-Allow-Origin: *``.
 
-\ **Note:** When performing HTTP requests from a project exported to Web, keep in mind the remote server may not allow requests from foreign origins due to `CORS <https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS>`__. If you host the server in question, you should modify its backend to allow requests from foreign origins by adding the ``Access-Control-Allow-Origin: *`` HTTP header.
+\ **Примечание:** В настоящее время поддерживаются только протоколы TLSv1.2 и TLSv1.3. При попытке подключения к серверу, который поддерживает только более старые (небезопасные) версии TLS, возникнет ошибка.
 
-\ **Note:** TLS support is currently limited to TLSv1.2 and TLSv1.3. Attempting to connect to a server that only supports older (insecure) TLS versions will return an error.
-
-\ **Warning:** TLS certificate revocation and certificate pinning are currently not supported. Revoked certificates are accepted as long as they are otherwise valid. If this is a concern, you may want to use automatically managed certificates with a short validity period.
+\ **Предупреждение:** Проверка отзыва TLS-сертификатов и привязка сертификатов (certificate pinning) в данный момент не поддерживаются. Отозванные сертификаты будут приниматься, если они остаются действительными по другим критериям. Если это вызывает опасения, рекомендуется использовать автоматически управляемые сертификаты с коротким сроком действия.
 
 .. rst-class:: classref-introduction-group
 

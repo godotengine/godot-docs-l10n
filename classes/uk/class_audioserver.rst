@@ -23,11 +23,11 @@ AudioServer
 
 - :doc:`Звукові шини <../tutorials/audio/audio_buses>`
 
-- `Демонстрація зміни аудіопристроїв <https://godotengine.org/asset-library/asset/2758>`__
+- `Демонстрація зміни аудіопристроїв <https://store.godotengine.org/asset/godot-foundation/audio-device-changer-demo/>`__
 
-- `Демонстраційний запис аудіо з мікрофона <https://godotengine.org/asset-library/asset/2760>`__
+- `Демонстраційний запис аудіо з мікрофона <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
-- `Демонстрація візуалізатора аудіоспектру <https://godotengine.org/asset-library/asset/2762>`__
+- `Демонстрація візуалізатора аудіоспектру <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

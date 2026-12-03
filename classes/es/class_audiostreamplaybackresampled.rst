@@ -49,7 +49,7 @@ Descripciones de métodos
 
 :ref:`float<class_float>` **_get_stream_sampling_rate**\ (\ ) |virtual| |required| |const| :ref:`🔗<class_AudioStreamPlaybackResampled_private_method__get_stream_sampling_rate>`
 
-Returns an :ref:`AudioStream<class_AudioStream>`'s sample rate, in Hz. Used to perform resampling.
+Devuelve la frecuencia de muestreo de un :ref:`AudioStream<class_AudioStream>`, en Hz. Se utiliza para realizar el remuestreo.
 
 .. rst-class:: classref-item-separator
 

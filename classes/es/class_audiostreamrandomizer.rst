@@ -21,7 +21,7 @@ Elige un AudioStream aleatorio del grupo, dependiendo del modo de reproducción,
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 .. rst-class:: classref-reftable-group
 

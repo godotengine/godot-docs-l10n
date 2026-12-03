@@ -25,7 +25,7 @@ TextureLayeredRD
 教學
 ----
 
-- `計算紋理演示 <https://godotengine.org/asset-library/asset/2764>`__
+- `計算紋理演示 <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

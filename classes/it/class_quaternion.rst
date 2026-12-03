@@ -39,7 +39,7 @@ Tutorial
 
 - `Utilizzare le trasformazioni 3D <../tutorials/3d/using_transforms.html#interpolating-with-quaternions>`__
 
-- `Demo di sparatutto in terza persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo di sparatutto in terza persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 - `Visualizzazione avanzata dei quaternioni <https://iwatake2222.github.io/rotation_master/rotation_master.html>`__
 

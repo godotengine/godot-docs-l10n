@@ -48,7 +48,7 @@ AStarGrid2D
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация AStarGrid2D с навигацией на основе сетки <https://godotengine.org/asset-library/asset/2723>`__
+- `Демонстрация AStarGrid2D с навигацией на основе сетки <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

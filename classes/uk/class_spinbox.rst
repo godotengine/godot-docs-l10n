@@ -17,11 +17,11 @@ SpinBox
 Опис
 --------
 
-**SpinBox** is a numerical input text field. It allows entering integers and floating-point numbers. The **SpinBox** also has up and down buttons that can be clicked to increase or decrease the value. The value can also be changed by dragging the mouse up or down over the **SpinBox**'s arrows.
+**SpinBox** — це текстове поле для введення чисел. Воно дозволяє вводити цілі та дійсні числа. **SpinBox** також має кнопки «вгору» та «вниз», натискання яких дозволяє збільшувати або зменшувати значення. Значення також можна змінити, перетягнувши курсор миші вгору або вниз по стрілках **SpinBox**.
 
-Additionally, mathematical expressions can be entered. These are evaluated when the user presses :kbd:`Enter` while editing the **SpinBox**'s text field. This uses the :ref:`Expression<class_Expression>` class to parse and evaluate the expression. The result of the expression is then set as the value of the **SpinBox**. Some examples of valid expressions are ``5 + 2 * 3``, ``pow(2, 4)``, and ``PI + sin(0.5)``. Expressions are case-sensitive.
+Крім того, можна вводити математичні вирази. Вони обчислюються, коли користувач натискає :kbd:`Enter` під час редагування текстового поля **SpinBox**. Для розбору та обчислення виразу використовується клас :ref:`Expression<class_Expression>`. Результат виразу потім встановлюється як значення **SpinBox**. Деякі приклади допустимих виразів: ``5 + 2 * 3``, ``pow(2, 4)`` та ``PI + sin(0.5)``. У виразах враховується регістр.
 
-\ **Example:** Create a **SpinBox**, disable its context menu and set its text alignment to right.
+\ **Приклад:** Створіть **SpinBox**, вимкніть його контекстне меню та встановіть вирівнювання тексту по правому краю.
 
 
 .. tabs::
@@ -44,13 +44,13 @@ Additionally, mathematical expressions can be entered. These are evaluated when 
 
 
 
-See :ref:`Range<class_Range>` class for more options over the **SpinBox**.
+Дивіться клас :ref:`Range<class_Range>` для додаткових опцій щодо **SpinBox**.
 
-\ **Note:** With the **SpinBox**'s context menu disabled, you can right-click the bottom half of the spinbox to set the value to its minimum, while right-clicking the top half sets the value to its maximum.
+\ **Примітка:** Якщо контекстне меню **SpinBox** вимкнено, ви можете клацнути правою кнопкою миші на нижній половині спінбокса, щоб встановити мінімальне значення, а клацнувши правою кнопкою миші на верхній половині — максимальне.
 
-\ **Note:** **SpinBox** relies on an underlying :ref:`LineEdit<class_LineEdit>` node. To theme a **SpinBox**'s background and audio feedback on its text field, add theme items for :ref:`LineEdit<class_LineEdit>` and customize them. The :ref:`LineEdit<class_LineEdit>` has the ``SpinBoxInnerLineEdit`` theme variation, so that you can give it a distinct appearance from regular :ref:`LineEdit<class_LineEdit>`\ s.
+\ **Примітка:** **SpinBox** базується на базовому вузлі :ref:`LineEdit<class_LineEdit>`. Щоб змінити тему фону **SpinBox**, додайте елементи теми для :ref:`LineEdit<class_LineEdit>` та налаштуйте їх. :ref:`LineEdit<class_LineEdit>` має варіант теми ``SpinBoxInnerLineEdit``, завдяки чому ви можете надати йому вигляд, відмінний від звичайних :ref:`LineEdit<class_LineEdit>`.
 
-\ **Note:** If you want to implement drag and drop for the underlying :ref:`LineEdit<class_LineEdit>`, you can use :ref:`Control.set_drag_forwarding()<class_Control_method_set_drag_forwarding>` on the node returned by :ref:`get_line_edit()<class_SpinBox_method_get_line_edit>`.
+\ **Примітка:** Якщо ви хочете реалізувати перетягування для базового :ref:`LineEdit<class_LineEdit>`, ви можете використовувати :ref:`Control.set_drag_forwarding()<class_Control_method_set_drag_forwarding>` на вузлі, поверненому :ref:`get_line_edit()<class_SpinBox_method_get_line_edit>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -272,15 +272,15 @@ See :ref:`Range<class_Range>` class for more options over the **SpinBox**.
 - |void| **set_format**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_format**\ (\ )
 
-The formatting of the displayed numeric value, using the same rules as :ref:`String<class_String>`'s ``%`` operator (see :doc:`GDScript format strings <../tutorials/scripting/gdscript/gdscript_format_string>`). If empty, the value is displayed with no special formatting. If the format string is invalid, the **SpinBox** will display ``"<Invalid>"``, with the error message available as a configuration warning.
+Форматування показаного числового значення за тими самими правилами, що й оператор ``%`` у :ref:`String<class_String>` (дивіться :doc:`рядки форматування GDScript <../tutorials/scripting/gdscript/gdscript_format_string>`). Якщо порожньо, значення показується без спеціального форматування. Якщо рядок форматування некоректний, **SpinBox** покаже ``"<Invalid>"``, а повідомлення про помилку буде доступне як попередження конфігурації.
 
-The following format strings can be used as examples:
+Можна використовувати, наприклад, такі рядки форматування:
 
-- ``"(%s)"`` displays as a number in parentheses (e.g. ``(6.9)``).
+- ``"(%s)"`` показує число в дужках (наприклад, ``(6.9)``).
 
-- ``"%d ms"`` displays as an integer with milliseconds unit (e.g. ``420 ms``).
+- ``"%d ms"`` показує ціле число з одиницею мілісекунд (наприклад, ``420 ms``).
 
-- ``"%0.2f%%"`` displays as a percentage, with 2 decimal places of precision (e.g. ``21.37%``).
+- ``"%0.2f%%"`` показує відсоток із точністю до 2 знаків після коми (наприклад, ``21.37%``).
 
 .. rst-class:: classref-item-separator
 
@@ -297,7 +297,7 @@ The following format strings can be used as examples:
 - |void| **set_format_auto_translate_mode**\ (\ value\: :ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>`\ )
 - :ref:`AutoTranslateMode<enum_Node_AutoTranslateMode>` **get_format_auto_translate_mode**\ (\ )
 
-Auto-translation mode for the :ref:`format<class_SpinBox_property_format>`. Useful when the format has a word that can be translated.
+Режим автоматичного перекладу для :ref:`format<class_SpinBox_property_format>`. Корисний, коли формат містить слово, яке можна перекласти.
 
 .. rst-class:: classref-item-separator
 
@@ -314,7 +314,7 @@ Auto-translation mode for the :ref:`format<class_SpinBox_property_format>`. Usef
 - |void| **set_plural_format**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_plural_format**\ (\ )
 
-Plural version of :ref:`format<class_SpinBox_property_format>`. Used only if :ref:`format<class_SpinBox_property_format>` is not empty and :ref:`format_auto_translate_mode<class_SpinBox_property_format_auto_translate_mode>` is not disabled. If either :ref:`format<class_SpinBox_property_format>` or this contain ``%s`` the other must also use it. See also :ref:`Object.tr_n()<class_Object_method_tr_n>`.
+Множинна версія :ref:`format<class_SpinBox_property_format>`. Використовується лише якщо :ref:`format<class_SpinBox_property_format>` не порожній і :ref:`format_auto_translate_mode<class_SpinBox_property_format_auto_translate_mode>` не вимкнено. Якщо :ref:`format<class_SpinBox_property_format>` або ця властивість містить ``%s``, інша також повинна його використовувати. Дивіться також :ref:`Object.tr_n()<class_Object_method_tr_n>`.
 
 .. rst-class:: classref-item-separator
 
@@ -333,7 +333,7 @@ Plural version of :ref:`format<class_SpinBox_property_format>`. Used only if :re
 
 **Застаріло:** Use :ref:`format<class_SpinBox_property_format>` instead.
 
-Adds the specified prefix string before the numerical value of the **SpinBox**. This is used only if :ref:`format<class_SpinBox_property_format>` is empty.
+Додає вказаний рядок-префікс перед числовим значенням **SpinBox**. Використовується лише тоді, коли :ref:`format<class_SpinBox_property_format>` порожній.
 
 .. rst-class:: classref-item-separator
 
@@ -369,7 +369,7 @@ Adds the specified prefix string before the numerical value of the **SpinBox**. 
 
 **Застаріло:** Use :ref:`format<class_SpinBox_property_format>` instead.
 
-Adds the specified suffix string after the numerical value of the **SpinBox**. This is used only if :ref:`format<class_SpinBox_property_format>` is empty.
+Додає вказаний рядок-суфікс після числового значення **SpinBox**. Використовується лише тоді, коли :ref:`format<class_SpinBox_property_format>` порожній.
 
 .. rst-class:: classref-item-separator
 
@@ -568,7 +568,7 @@ Adds the specified suffix string after the numerical value of the **SpinBox**. T
 
 :ref:`int<class_int>` **icon_max_width** = ``0`` :ref:`🔗<class_SpinBox_theme_constant_icon_max_width>`
 
-The maximum allowed width of the **SpinBox**'s up and down icons. The height is adjusted according to the icon's ratio.
+Максимально допустима ширина піктограм збільшення та зменшення **SpinBox**. Висота коригується відповідно до співвідношення сторін піктограми.
 
 .. rst-class:: classref-item-separator
 
@@ -700,7 +700,7 @@ The maximum allowed width of the **SpinBox**'s up and down icons. The height is 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_SpinBox_theme_sound_focus_sound>`
 
-Played when this **SpinBox** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Відтворюється, коли цей **SpinBox** отримує фокус із клавіатури або геймпада. Фокус, отриманий мишею чи дотиком, не відтворює звук фокусу.
 
 .. rst-class:: classref-item-separator
 
@@ -712,7 +712,7 @@ Played when this **SpinBox** receives keyboard or gamepad-induced focus. Mouse o
 
 :ref:`AudioStream<class_AudioStream>` **pressed_disabled_sound** :ref:`🔗<class_SpinBox_theme_sound_pressed_disabled_sound>`
 
-Played when the up or down button is pressed while the **SpinBox** is disabled due to :ref:`editable<class_SpinBox_property_editable>` being ``false``.
+Відтворюється, коли натискається кнопка вгору або вниз, поки **SpinBox** вимкнено через те, що :ref:`editable<class_SpinBox_property_editable>` має значення ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -724,7 +724,7 @@ Played when the up or down button is pressed while the **SpinBox** is disabled d
 
 :ref:`AudioStream<class_AudioStream>` **pressed_sound** :ref:`🔗<class_SpinBox_theme_sound_pressed_sound>`
 
-Played when the up or down button is pressed.
+Випромінюється при натисканні кнопки вгору вниз.
 
 .. rst-class:: classref-item-separator
 

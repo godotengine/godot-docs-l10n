@@ -63,7 +63,7 @@ NodePath
 Посібники
 ------------------
 
-- `2Д Рольова гра (RPG) Демо <https://godotengine.org/asset-library/asset/2729>`__
+- `2Д Рольова гра (RPG) Демо <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

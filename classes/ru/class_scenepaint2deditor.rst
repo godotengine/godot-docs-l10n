@@ -7,18 +7,18 @@ ScenePaint2DEditor
 
 **Наследует:** :ref:`Control<class_Control>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Class for interacting with the 2D editor's Scene Paint Mode.
+Класс для взаимодействия с режимом рисования сцены (Scene Paint Mode) в 2D-редакторе.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-This class is available only in the editor and cannot be instantiated. Access it using :ref:`EditorInterface.get_scene_paint_2d()<class_EditorInterface_method_get_scene_paint_2d>`.
+Этот класс доступен только в редакторе; создать его экземпляр нельзя. Доступ к нему осуществляется через :ref:`EditorInterface.get_scene_paint_2d()<class_EditorInterface_method_get_scene_paint_2d>`.
 
-It provides methods for editor plugins to interact with the scene painting tool.
+Он предоставляет методы, позволяющие плагинам редактора взаимодействовать с инструментом для размещения сцен (scene painting tool).
 
-Plugins can register custom scene providers, and set the scene to be painted.
+Плагины могут регистрировать собственные источники сцен (scene providers) и задавать сцену, которую требуется разместить.
 
 .. rst-class:: classref-reftable-group
 
@@ -53,9 +53,9 @@ Plugins can register custom scene providers, and set the scene to be painted.
 
 **scene_painted**\ (\ node\: :ref:`Node2D<class_Node2D>`\ ) :ref:`🔗<class_ScenePaint2DEditor_signal_scene_painted>`
 
-Emitted for each new node created during drawing.
+Испускается для каждого нового узла, созданного во время рисования.
 
-\ **Example:**\ 
+\ **Пример:**\ 
 
 
 .. tabs::
@@ -69,7 +69,7 @@ Emitted for each new node created during drawing.
         EditorInterface.get_scene_paint_2d().scene_painted.connect(_on_scene_painted)
 
     func _on_scene_painted(node: Node2D):
-        # Set random rotation when drawing nodes.
+        # Задавать случайный поворот при рисовании узлами.
         node.rotation = randf_range(0, 360)
 
 
@@ -89,9 +89,9 @@ Emitted for each new node created during drawing.
 
 :ref:`Node2D<class_Node2D>` **get_painted_scene**\ (\ ) |const| :ref:`🔗<class_ScenePaint2DEditor_method_get_painted_scene>`
 
-Returns the painted scene, or ``null`` if none is selected. The returned scene's properties can be edited.
+Возвращает отрисованную сцену или ``null``, если ничего не выбрано. Свойства возвращённой сцены можно редактировать.
 
-\ **Warning:** Removing and freeing this node will render the editor useless and may cause a crash.
+\ **Предупреждение:** Удаление и освобождение этого узла сделает редактор неработоспособным и может привести к его аварийному завершению.
 
 .. rst-class:: classref-item-separator
 
@@ -103,11 +103,11 @@ Returns the painted scene, or ``null`` if none is selected. The returned scene's
 
 |void| **register_scene_provider**\ (\ control\: :ref:`Control<class_Control>`, callback\: :ref:`Callable<class_Callable>`\ ) :ref:`🔗<class_ScenePaint2DEditor_method_register_scene_provider>`
 
-Registers a custom scene provider.
+Регистрирует пользовательский поставщик сцен.
 
-When the scene picker tool is active and the user clicks on ``control``, the ``callback`` is invoked and must return a :ref:`Node2D<class_Node2D>`.
+Когда активен инструмент выбора сцены и пользователь нажимает на ``control``, вызывается ``callback``, который должен вернуть объект :ref:`Node2D<class_Node2D>`.
 
-The returned scene becomes the new painting sample.
+Возвращенная сцена становится новым образцом для рисования.
 
 .. rst-class:: classref-item-separator
 
@@ -119,7 +119,7 @@ The returned scene becomes the new painting sample.
 
 |void| **set_painted_scene**\ (\ scene\: :ref:`Node2D<class_Node2D>`\ ) :ref:`🔗<class_ScenePaint2DEditor_method_set_painted_scene>`
 
-Sets the scene sample to be painted.
+Задает образец сцены, которым можно рисовать.
 
 .. rst-class:: classref-item-separator
 
@@ -131,7 +131,7 @@ Sets the scene sample to be painted.
 
 |void| **unregister_scene_provider**\ (\ control\: :ref:`Control<class_Control>`\ ) :ref:`🔗<class_ScenePaint2DEditor_method_unregister_scene_provider>`
 
-Removes a previously registered scene provider.
+Удаляет ранее зарегистрированный поставщик сцен.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

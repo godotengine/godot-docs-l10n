@@ -32,9 +32,9 @@ Tutorial
 
 - :doc:`Utilizzare l'Area2D <../tutorials/physics/using_area_2d>`
 
-- `Demo di gioco piattaforme 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo di gioco piattaforme 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo di GUI in Viewport 3D <https://godotengine.org/asset-library/asset/2807>`__
+- `Demo di GUI in Viewport 3D <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

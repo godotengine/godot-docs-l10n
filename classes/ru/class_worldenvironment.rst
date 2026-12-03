@@ -30,9 +30,9 @@ WorldEnvironment
 
 - :doc:`Окружающая среда и постобработка <../tutorials/3d/environment_and_post_processing>`
 
-- `Демонстрация 3D-испытателей материалов <https://godotengine.org/asset-library/asset/2742>`__
+- `Демонстрация 3D-испытателей материалов <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

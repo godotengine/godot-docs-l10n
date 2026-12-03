@@ -934,7 +934,7 @@ En GDScript, esto es equivalente al operador ``in``:
 
 Devuelve un valor entero hash de 32 bits que representa el array y su contenido.
 
-\ **Nota:** *No* se garantiza que los arrays con valores hash iguales sean idénticos, como resultado de las colisiones hash. Por el contrario, se garantiza que los arrays con valores hash diferentes sean distintos.
+\ **Nota:** *No* se garantiza que los arrays con valores hash iguales sean idénticos debido a una posible colisión de hash. Por el contrario, se garantiza que los arrays con valores hash diferentes sean distintos.
 
 .. rst-class:: classref-item-separator
 

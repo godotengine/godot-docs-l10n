@@ -7,16 +7,16 @@ Trail3D
 
 **Успадковує:** :ref:`LineBase3D<class_LineBase3D>` **<** :ref:`GeometryInstance3D<class_GeometryInstance3D>` **<** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-A node to draw lines behind moving objects.
+Режим використовується для малювання всіх об'єктів 3D.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-The **Trail3D** node draws a flat line in space, with an optional billboard mode.
+Вузол **Trail3D** малює пласку лінію в просторі з необов’язковим режимом білборда.
 
-\ **Note:** This node is designed for visual effects. For solid lines, pipes, and tubes, use a :ref:`CSGPolygon3D<class_CSGPolygon3D>` node in :ref:`CSGPolygon3D.MODE_PATH<class_CSGPolygon3D_constant_MODE_PATH>` mode.
+\ **Примітка:** Цей вузол призначений для візуальних ефектів. Для суцільних ліній, труб і трубок використовуйте вузол :ref:`CSGPolygon3D<class_CSGPolygon3D>` у режимі :ref:`CSGPolygon3D.MODE_PATH<class_CSGPolygon3D_constant_MODE_PATH>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -93,7 +93,7 @@ enum **LimitMode**: :ref:`🔗<enum_Trail3D_LimitMode>`
 
 :ref:`LimitMode<enum_Trail3D_LimitMode>` **LIMIT_MODE_LIFETIME** = ``0``
 
-Limit the trail length in time.
+Обмежує довжину сліду за часом.
 
 .. _class_Trail3D_constant_LIMIT_MODE_MAX_LENGTH:
 
@@ -101,7 +101,7 @@ Limit the trail length in time.
 
 :ref:`LimitMode<enum_Trail3D_LimitMode>` **LIMIT_MODE_MAX_LENGTH** = ``1``
 
-Limit the trail length in size.
+Обмежує довжину сліду за розміром.
 
 .. _class_Trail3D_constant_LIMIT_MODE_MAX:
 
@@ -109,7 +109,7 @@ Limit the trail length in size.
 
 :ref:`LimitMode<enum_Trail3D_LimitMode>` **LIMIT_MODE_MAX** = ``2``
 
-Represents the size of the :ref:`LimitMode<enum_Trail3D_LimitMode>` enum.
+Представляємо розмір занурення :ref:`LimitMode<enum_Trail3D_LimitMode>`.
 
 .. rst-class:: classref-section-separator
 
@@ -131,11 +131,11 @@ Represents the size of the :ref:`LimitMode<enum_Trail3D_LimitMode>` enum.
 - |void| **set_color**\ (\ value\: :ref:`Color<class_Color>`\ )
 - :ref:`Color<class_Color>` **get_color**\ (\ )
 
-The color of the trail.
+Колір сліду.
 
-\ **Note:** Colors with values above ``1.0`` (overbright) are not supported.
+\ **Примітка:** Кольори зі значеннями, більшими за ``1.0`` (надто яскраві), не підтримуються.
 
-\ **Note:** To have a visible effect on a :ref:`BaseMaterial3D<class_BaseMaterial3D>`, :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` *must* be ``true``. For a :ref:`ShaderMaterial<class_ShaderMaterial>`, ``ALBEDO *= COLOR.rgb;`` must be inserted in the shader's ``fragment()`` function. Otherwise, :ref:`color<class_Trail3D_property_color>` will have no visible effect.
+\ **Примітка:** Щоб ефект був помітним на :ref:`BaseMaterial3D<class_BaseMaterial3D>`, :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` *повинен* мати значення ``true``. Для :ref:`ShaderMaterial<class_ShaderMaterial>` у функції ``fragment()`` шейдера необхідно вставити ``ALBEDO *= COLOR.rgb;``. В іншому випадку :ref:`color<class_Trail3D_property_color>` не матиме видимого ефекту.
 
 .. rst-class:: classref-item-separator
 
@@ -152,11 +152,11 @@ The color of the trail.
 - |void| **set_color_gradient**\ (\ value\: :ref:`Gradient<class_Gradient>`\ )
 - :ref:`Gradient<class_Gradient>` **get_color_gradient**\ (\ )
 
-The color gradient over the trail length.
+Колірний градієнт по всій довжині траси.
 
-\ **Note:** Colors with values above ``1.0`` (overbright) are not supported.
+\ **Примітка:** Кольори зі значеннями вище ``1.0`` (надто яскраві) не підтримуються.
 
-\ **Note:** To have a visible effect on a :ref:`BaseMaterial3D<class_BaseMaterial3D>`, :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` *must* be ``true``. For a :ref:`ShaderMaterial<class_ShaderMaterial>`, ``ALBEDO *= COLOR.rgb;`` must be inserted in the shader's ``fragment()`` function. Otherwise, :ref:`color<class_Trail3D_property_color>` will have no visible effect.
+\ **Примітка:** Щоб ефект був помітним на :ref:`BaseMaterial3D<class_BaseMaterial3D>`, :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` *повинен* мати значення ``true``. Для :ref:`ShaderMaterial<class_ShaderMaterial>` у функції ``fragment()`` шейдера необхідно вставити ``ALBEDO *= COLOR.rgb;``. В іншому випадку :ref:`color<class_Trail3D_property_color>` не матиме видимого ефекту.
 
 .. rst-class:: classref-item-separator
 
@@ -173,9 +173,9 @@ The color gradient over the trail length.
 - |void| **set_emitting**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_emitting**\ (\ )
 
-If ``true``, the trail will generate new points from its head.
+Якщо ``true``, слід створюватиме нові точки зі своєї голови.
 
-\ **Note:** Only one active trail is supported. Setting this property to ``true`` will cause the existing trail mesh to be cleared.
+\ **Примітка:** Підтримується лише один активний слід. Установлення цієї властивості в ``true`` призведе до очищення наявного меша сліду.
 
 .. rst-class:: classref-item-separator
 
@@ -192,7 +192,7 @@ If ``true``, the trail will generate new points from its head.
 - |void| **set_lifetime**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_lifetime**\ (\ )
 
-The lifetime of the trail when :ref:`limit_mode<class_Trail3D_property_limit_mode>` is :ref:`LIMIT_MODE_LIFETIME<class_Trail3D_constant_LIMIT_MODE_LIFETIME>`.
+Масштабування значка, коли для :ref:`limit_mode<class_Trail3D_property_limit_mode>` встановлено значення :ref:`LIMIT_MODE_LIFETIME<class_Trail3D_constant_LIMIT_MODE_LIFETIME>`.
 
 .. rst-class:: classref-item-separator
 
@@ -209,7 +209,7 @@ The lifetime of the trail when :ref:`limit_mode<class_Trail3D_property_limit_mod
 - |void| **set_limit_mode**\ (\ value\: :ref:`LimitMode<enum_Trail3D_LimitMode>`\ )
 - :ref:`LimitMode<enum_Trail3D_LimitMode>` **get_limit_mode**\ (\ )
 
-Whether to limit the trail by lifetime or length.
+Визначає, чи обмежувати слід за часом існування або за довжиною.
 
 .. rst-class:: classref-item-separator
 
@@ -226,9 +226,9 @@ Whether to limit the trail by lifetime or length.
 - |void| **set_material**\ (\ value\: :ref:`ShaderMaterial<class_ShaderMaterial>`\ )
 - :ref:`ShaderMaterial<class_ShaderMaterial>` **get_material**\ (\ )
 
-The material to assign to the trail mesh when :ref:`material_mode<class_Trail3D_property_material_mode>` is :ref:`LineBase3D.MATERIAL_MODE_CUSTOM<class_LineBase3D_constant_MATERIAL_MODE_CUSTOM>`.
+Матеріал, який призначається мешу сліду, коли :ref:`material_mode<class_Trail3D_property_material_mode>` має значення :ref:`LineBase3D.MATERIAL_MODE_CUSTOM<class_LineBase3D_constant_MATERIAL_MODE_CUSTOM>`.
 
-\ **Tip:** To preserve billboarding, use the following shader as a base:
+\ **Порада:** Щоб зберегти білбординг, використовуйте такий шейдер як основу:
 
 ::
 
@@ -236,8 +236,8 @@ The material to assign to the trail mesh when :ref:`material_mode<class_Trail3D_
     render_mode blend_mix, depth_draw_never, unshaded, skip_vertex_transform, cull_disabled;
 
     void vertex() {
-        // Billboarding code for trails
-        // CUSTOM0 contains the tangent of the trail and the width.
+        // Код білбордингу для слідів
+        // CUSTOM0 містить дотичну сліду та ширину.
         if (dot(CUSTOM0.xyz, CUSTOM0.xyz) > 0.0) {
             vec3 p = (inverse(MODELVIEW_MATRIX) * vec4(0.0, 0.0, 0.0, 1.0)).xyz;
             p = VERTEX - p;
@@ -272,7 +272,7 @@ The material to assign to the trail mesh when :ref:`material_mode<class_Trail3D_
 - |void| **set_material_mode**\ (\ value\: :ref:`MaterialMode<enum_LineBase3D_MaterialMode>`\ )
 - :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **get_material_mode**\ (\ )
 
-The material mode for the trail.
+Матеріал, що використовується для рендерингу.
 
 .. rst-class:: classref-item-separator
 
@@ -289,7 +289,7 @@ The material mode for the trail.
 - |void| **set_max_length**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_max_length**\ (\ )
 
-The maximum length of the trail when :ref:`limit_mode<class_Trail3D_property_limit_mode>` is :ref:`LIMIT_MODE_MAX_LENGTH<class_Trail3D_constant_LIMIT_MODE_MAX_LENGTH>`.
+Масштабування значка, коли для :ref:`limit_mode<class_Trail3D_property_limit_mode>` встановлено значення :ref:`LIMIT_MODE_MAX_LENGTH<class_Trail3D_constant_LIMIT_MODE_MAX_LENGTH>`.
 
 .. rst-class:: classref-item-separator
 
@@ -306,7 +306,7 @@ The maximum length of the trail when :ref:`limit_mode<class_Trail3D_property_lim
 - |void| **set_mesh_alignment**\ (\ value\: :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>`\ )
 - :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **get_mesh_alignment**\ (\ )
 
-Alignment of the trail. Possible options are :ref:`LineBase3D.MESH_ALIGNMENT_LOCAL<class_LineBase3D_constant_MESH_ALIGNMENT_LOCAL>` for a 3D line, and :ref:`LineBase3D.MESH_ALIGNMENT_BILLBOARD<class_LineBase3D_constant_MESH_ALIGNMENT_BILLBOARD>` for a billboarded line.
+Вирівнювання сліду. Можливі варіанти: :ref:`LineBase3D.MESH_ALIGNMENT_LOCAL<class_LineBase3D_constant_MESH_ALIGNMENT_LOCAL>` для 3D-лінії та :ref:`LineBase3D.MESH_ALIGNMENT_BILLBOARD<class_LineBase3D_constant_MESH_ALIGNMENT_BILLBOARD>` для білборд-лінії.
 
 .. rst-class:: classref-item-separator
 
@@ -323,7 +323,7 @@ Alignment of the trail. Possible options are :ref:`LineBase3D.MESH_ALIGNMENT_LOC
 - |void| **set_min_section_length**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_min_section_length**\ (\ )
 
-Minimum required distance before adding a new section.
+Мінімальна потрібна відстань перед додаванням нової секції.
 
 .. rst-class:: classref-item-separator
 
@@ -340,7 +340,7 @@ Minimum required distance before adding a new section.
 - |void| **set_pin_uv**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_pin_uv**\ (\ )
 
-If ``true``, pins the UVs to their positions in space.
+Якщо ``true``, позиція віддаленого вузла оновлюється.
 
 .. rst-class:: classref-item-separator
 
@@ -357,7 +357,7 @@ If ``true``, pins the UVs to their positions in space.
 - |void| **set_tiling_mode**\ (\ value\: :ref:`TilingMode<enum_LineBase3D_TilingMode>`\ )
 - :ref:`TilingMode<enum_LineBase3D_TilingMode>` **get_tiling_mode**\ (\ )
 
-How to tile the UVs across the length of the trail.
+Повертає довжину шляху.
 
 .. rst-class:: classref-item-separator
 
@@ -374,7 +374,7 @@ How to tile the UVs across the length of the trail.
 - |void| **set_tiling_multiplier**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_tiling_multiplier**\ (\ )
 
-UV multiplier across the length of the trail.
+Повертає довжину шляху.
 
 .. rst-class:: classref-item-separator
 
@@ -391,7 +391,7 @@ UV multiplier across the length of the trail.
 - |void| **set_width**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_width**\ (\ )
 
-Width of the trail.
+Назва кадру.
 
 .. rst-class:: classref-item-separator
 
@@ -408,7 +408,7 @@ Width of the trail.
 - |void| **set_width_curve**\ (\ value\: :ref:`Curve<class_Curve>`\ )
 - :ref:`Curve<class_Curve>` **get_width_curve**\ (\ )
 
-Width across the length of the trail.
+Повертає довжину шляху.
 
 .. rst-class:: classref-section-separator
 
@@ -425,7 +425,7 @@ Width across the length of the trail.
 
 |void| **clear**\ (\ ) :ref:`🔗<class_Trail3D_method_clear>`
 
-Clears the trail.
+Очистити бібліотеку.
 
 .. rst-class:: classref-item-separator
 
@@ -437,7 +437,7 @@ Clears the trail.
 
 :ref:`float<class_float>` **get_current_length**\ (\ ) |const| :ref:`🔗<class_Trail3D_method_get_current_length>`
 
-Returns the current length of the trail.
+Повертає довжину шляху.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

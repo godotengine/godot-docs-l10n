@@ -37,7 +37,7 @@ If you want to join the strings in the array, use :ref:`String.join()<class_Stri
 Tutoriales
 --------------------
 
-- `Demo de Prueba de Sistema Operativo <https://godotengine.org/asset-library/asset/2789>`__
+- `Demo de prueba de sistema operativo <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

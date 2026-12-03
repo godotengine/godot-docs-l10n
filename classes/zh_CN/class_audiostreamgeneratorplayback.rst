@@ -21,7 +21,7 @@ AudioStreamGeneratorPlayback
 教程
 ----
 
-- `音频生成器演示 <https://godotengine.org/asset-library/asset/2759>`__
+- `音频生成器演示 <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 - `Godot 3.2 将获得新的音频功能 <https://godotengine.org/article/godot-32-will-get-new-audio-features>`__
 

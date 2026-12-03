@@ -155,7 +155,7 @@ OpenXRExtensionWrapper
 
 :ref:`Array<class_Array>`\[:ref:`Transform3D<class_Transform3D>`\] **_get_camera_offsets**\ (\ tracker_name\: :ref:`StringName<class_StringName>`\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_camera_offsets>`
 
-Returns an array of offsets for each view rendered for the given camera, if this camera is handled by this extension. ``tracker_name`` refers to the camera tracker for which we're retrieving this.
+Повертає масив зміщень для кожного виду, відрендереного для заданої камери, якщо ця камера обробляється цим розширенням. ``tracker_name`` позначає трекер камери, для якого отримуються ці дані.
 
 .. rst-class:: classref-item-separator
 
@@ -167,7 +167,7 @@ Returns an array of offsets for each view rendered for the given camera, if this
 
 :ref:`Array<class_Array>`\[:ref:`Projection<class_Projection>`\] **_get_camera_projections**\ (\ tracker_name\: :ref:`StringName<class_StringName>`, aspect\: :ref:`float<class_float>`, z_near\: :ref:`float<class_float>`, z_far\: :ref:`float<class_float>`\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__get_camera_projections>`
 
-Returns an array of projections for each view rendered for the given camera, if this camera is handled by this extension. ``tracker_name`` refers to the camera tracker for which we're retrieving this.
+Повертає масив проєкцій для кожного виду, відрендереного для заданої камери, якщо ця камера обробляється цим розширенням. ``tracker_name`` позначає трекер камери, для якого отримуються ці дані.
 
 .. rst-class:: classref-item-separator
 
@@ -717,7 +717,7 @@ Returns an array of projections for each view rendered for the given camera, if 
 
 :ref:`int<class_int>` **_set_spatial_container_create_info_and_get_next_pointer**\ (\ spatial_container\: :ref:`RID<class_RID>`, next_pointer\: ``void*``\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_spatial_container_create_info_and_get_next_pointer>`
 
-Add additional data structures when the spatial container is created.
+Додавайте додаткові структури даних під час створення кожного трекера рук.
 
 .. rst-class:: classref-item-separator
 
@@ -729,11 +729,11 @@ Add additional data structures when the spatial container is created.
 
 :ref:`int<class_int>` **_set_spatial_container_views_locate_info_and_get_next_pointer**\ (\ spatial_container\: :ref:`RID<class_RID>`, next_pointer\: ``void*``\ ) |virtual| :ref:`🔗<class_OpenXRExtensionWrapper_private_method__set_spatial_container_views_locate_info_and_get_next_pointer>`
 
-Add additional data structures to ``XrSpatialContainerViewsLocateInfoEXT`` for the spatial container specified by ``spatial_container``.
+Додає додаткові структури даних до ``XrSpatialContainerViewsLocateInfoEXT`` для просторового контейнера, заданого ``spatial_container``.
 
-This will only be called if the extension previously registered itself with :ref:`OpenXRAPIExtension.register_frame_info_extension()<class_OpenXRAPIExtension_method_register_frame_info_extension>`.
+Цей метод буде викликано лише тоді, коли розширення раніше зареєструвало себе за допомогою :ref:`OpenXRAPIExtension.register_frame_info_extension()<class_OpenXRAPIExtension_method_register_frame_info_extension>`.
 
-\ **Note:** This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time :ref:`_on_pre_render()<class_OpenXRExtensionWrapper_private_method__on_pre_render>` runs.
+\ **Примітка:** Цей віртуальний метод викликається в потоці рендерингу. Крім того, повернуті ним дані використовуватимуться невдовзі після виклику, тому вони мають залишатися дійсними до наступного запуску :ref:`_on_pre_render()<class_OpenXRExtensionWrapper_private_method__on_pre_render>`.
 
 .. rst-class:: classref-item-separator
 

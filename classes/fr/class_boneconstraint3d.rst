@@ -85,7 +85,7 @@ enum **ReferenceType**: :ref:`🔗<enum_BoneConstraint3D_ReferenceType>`
 
 :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>` **REFERENCE_TYPE_BONE** = ``0``
 
-The reference target is a bone. In this case, the reference target space is local space.
+La cible de référence est un os. Dans ce cas, l'espace de la cible de référence est l'espace local.
 
 .. _class_BoneConstraint3D_constant_REFERENCE_TYPE_NODE:
 
@@ -93,9 +93,9 @@ The reference target is a bone. In this case, the reference target space is loca
 
 :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>` **REFERENCE_TYPE_NODE** = ``1``
 
-The reference target is a :ref:`Node3D<class_Node3D>`. In this case, the reference target space is model space.
+La cible de référence est un :ref:`Node3D<class_Node3D>`. Dans ce cas, l'espace de la cible de référence est l'espace du modèle.
 
-In other words, the reference target's coordinates are treated as if it was placed directly under the :ref:`Skeleton3D<class_Skeleton3D>` parent of the **BoneConstraint3D**.
+En d'autres termes, les coordonnées de la cible de référence sont traitées comme si elles étaient placées directement sous le :ref:`Skeleton3D<class_Skeleton3D>` parent du **BoneConstraint3D**.
 
 .. rst-class:: classref-section-separator
 
@@ -188,9 +188,9 @@ Cet os sera uniquement référencé et non modifié par ce modificateur.
 
 :ref:`NodePath<class_NodePath>` **get_reference_node**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneConstraint3D_method_get_reference_node>`
 
-Returns the reference node path of the setting at ``index``.
+Renvoie le chemin du nœud de référence du paramètre à l'index ``index``.
 
-This node will only be referenced and not modified by this modifier.
+Ce nœud sera uniquement référencé et non modifié par ce modificateur.
 
 .. rst-class:: classref-item-separator
 
@@ -262,9 +262,9 @@ Définit l'os d'application du paramètre à l'index ``index`` à l'os ayant pou
 
 |void| **set_reference_bone**\ (\ index\: :ref:`int<class_int>`, bone\: :ref:`int<class_int>`\ ) :ref:`🔗<class_BoneConstraint3D_method_set_reference_bone>`
 
-Sets the reference bone of the setting at ``index`` to ``bone``.
+Définit l'os de référence du paramètre à l'index ``index`` à l'os ``bone``.
 
-This bone will only be referenced and not modified by this modifier.
+Cet os sera uniquement référencé et non modifié par ce modificateur.
 
 .. rst-class:: classref-item-separator
 
@@ -276,9 +276,9 @@ This bone will only be referenced and not modified by this modifier.
 
 |void| **set_reference_bone_name**\ (\ index\: :ref:`int<class_int>`, bone_name\: :ref:`String<class_String>`\ ) :ref:`🔗<class_BoneConstraint3D_method_set_reference_bone_name>`
 
-Sets the reference bone of the setting at ``index`` to ``bone_name``.
+Définit l'os de référence du paramètre à l'index ``index`` à l'os ayant pour nom ``bone_name``.
 
-This bone will only be referenced and not modified by this modifier.
+Cet os sera uniquement référencé et non modifié par ce modificateur.
 
 .. rst-class:: classref-item-separator
 
@@ -290,9 +290,9 @@ This bone will only be referenced and not modified by this modifier.
 
 |void| **set_reference_node**\ (\ index\: :ref:`int<class_int>`, node\: :ref:`NodePath<class_NodePath>`\ ) :ref:`🔗<class_BoneConstraint3D_method_set_reference_node>`
 
-Sets the reference node path of the setting at ``index`` to ``node``.
+Définit le chemin du nœud de référence du paramètre à l'index ``index`` au nœud ``node``.
 
-This node will only be referenced and not modified by this modifier.
+Ce nœud sera uniquement référencé et non modifié par ce modificateur.
 
 .. rst-class:: classref-item-separator
 

@@ -367,7 +367,7 @@ enum **ViewConfiguration**: :ref:`🔗<enum_OpenXRInterface_ViewConfiguration>`
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_MONO** = ``0``
 
-Our XR output configuration is monoscopic.
+Наша конфигурация вывода XR — моноскопическая.
 
 .. _class_OpenXRInterface_constant_VIEW_CONFIGURATION_STEREO:
 
@@ -375,7 +375,7 @@ Our XR output configuration is monoscopic.
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_STEREO** = ``1``
 
-Our XR output configuration is stereoscopic.
+Наша конфигурация вывода XR — стереоскопическая.
 
 .. _class_OpenXRInterface_constant_VIEW_CONFIGURATION_STEREO_WITH_INSET:
 
@@ -383,7 +383,7 @@ Our XR output configuration is stereoscopic.
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_STEREO_WITH_INSET** = ``2``
 
-Our XR output configuration is stereoscopic with an additional foveated inset render.
+Наша конфигурация вывода XR является стереоскопической и включает дополнительный фрагмент рендеринга с фовеальной детализацией.
 
 .. _class_OpenXRInterface_constant_VIEW_CONFIGURATION_UNSET:
 
@@ -391,7 +391,7 @@ Our XR output configuration is stereoscopic with an additional foveated inset re
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_UNSET** = ``254``
 
-Our XR output configuration has not yet been determined.
+Конфигурация нашего XR-вывода пока не определена.
 
 .. _class_OpenXRInterface_constant_VIEW_CONFIGURATION_UNKNOWN:
 
@@ -399,7 +399,7 @@ Our XR output configuration has not yet been determined.
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_UNKNOWN** = ``255``
 
-Our XR output configuration is unknown.
+Конфигурация нашего XR-вывода неизвестна.
 
 .. rst-class:: classref-item-separator
 
@@ -1068,9 +1068,9 @@ flags **HandJointFlags**: :ref:`🔗<enum_OpenXRInterface_HandJointFlags>`
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **get_active_view_configuration**\ (\ ) |const| :ref:`🔗<class_OpenXRInterface_method_get_active_view_configuration>`
 
-Gets the active view configuration.
+Возвращает конфигурацию активного представления (view).
 
-\ **Note:** This will only return a valid value after OpenXR is initialized.
+\ **Примечание:** Корректное значение будет возвращено только после инициализации OpenXR.
 
 .. rst-class:: classref-item-separator
 
@@ -1204,9 +1204,9 @@ Gets the active view configuration.
 
 :ref:`Vector2<class_Vector2>` **get_recommended_target_size**\ (\ ) |const| :ref:`🔗<class_OpenXRInterface_method_get_recommended_target_size>`
 
-Returns the recommended render target size from the OpenXR runtime.
+Возвращает рекомендуемый размер целевого буфера отрисовки (render target) от среды выполнения OpenXR.
 
-This may not match the current render target size returned by :ref:`XRInterface.get_render_target_size()<class_XRInterface_method_get_render_target_size>`.
+Это значение может не совпадать с текущим размером целевого буфера отрисовки, возвращаемым методом :ref:`XRInterface.get_render_target_size()<class_XRInterface_method_get_render_target_size>`.
 
 .. rst-class:: classref-item-separator
 

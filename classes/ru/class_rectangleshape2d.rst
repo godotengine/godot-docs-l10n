@@ -23,9 +23,9 @@ RectangleShape2D
 Обучающие материалы
 --------------------------------------
 
-- `Демоверсия 2D-понга <https://godotengine.org/asset-library/asset/2728>`__
+- `Демоверсия 2D-понга <https://store.godotengine.org/asset/godot-foundation/pong-with-gdscript-demo/>`__
 
-- `2D Kinematic Character Дэмо <https://godotengine.org/asset-library/asset/2719>`__
+- `2D Kinematic Character Дэмо <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

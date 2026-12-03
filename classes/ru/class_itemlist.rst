@@ -1475,7 +1475,7 @@ enum **ScrollHintMode**: :ref:`🔗<enum_ItemList_ScrollHintMode>`
 
 :ref:`Color<class_Color>` **font_disabled_color** = ``Color(0.875, 0.875, 0.875, 0.5)`` :ref:`🔗<class_ItemList_theme_color_font_disabled_color>`
 
-Text :ref:`Color<class_Color>` used when the item is disabled.
+:ref:`Color<class_Color>` текста, используемый, когда элемент отключен.
 
 .. rst-class:: classref-item-separator
 
@@ -1487,7 +1487,7 @@ Text :ref:`Color<class_Color>` used when the item is disabled.
 
 :ref:`Color<class_Color>` **font_disabled_hovered_color** = ``Color(0.875, 0.875, 0.875, 0.5)`` :ref:`🔗<class_ItemList_theme_color_font_disabled_hovered_color>`
 
-Text :ref:`Color<class_Color>` used when the item is disabled and hovered.
+:ref:`Color<class_Color>` текста, используемый, когда элемент отключен и на него наведен курсор.
 
 .. rst-class:: classref-item-separator
 
@@ -1621,7 +1621,7 @@ Text :ref:`Color<class_Color>` used when the item is disabled and hovered.
 
 :ref:`int<class_int>` **scrollbar_h_separation** = ``4`` :ref:`🔗<class_ItemList_theme_constant_scrollbar_h_separation>`
 
-The horizontal separation of items and the vertical scrollbar.
+Горизонтальное разделение элементов и вертикальная полоса прокрутки.
 
 .. rst-class:: classref-item-separator
 
@@ -1633,7 +1633,7 @@ The horizontal separation of items and the vertical scrollbar.
 
 :ref:`int<class_int>` **scrollbar_margin_bottom** = ``-1`` :ref:`🔗<class_ItemList_theme_constant_scrollbar_margin_bottom>`
 
-The bottom margin of the horizontal scrollbar. When negative, uses :ref:`panel<class_ItemList_theme_style_panel>`'s bottom margin.
+Нижний отступ горизонтальной полосы прокрутки. Если значение отрицательное, используется нижний отступ из :ref:`panel<class_ItemList_theme_style_panel>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1645,7 +1645,7 @@ The bottom margin of the horizontal scrollbar. When negative, uses :ref:`panel<c
 
 :ref:`int<class_int>` **scrollbar_margin_left** = ``-1`` :ref:`🔗<class_ItemList_theme_constant_scrollbar_margin_left>`
 
-The left margin of the horizontal scrollbar. When negative, uses :ref:`panel<class_ItemList_theme_style_panel>`'s left margin.
+Левый отступ горизонтальной полосы прокрутки. Если значение отрицательное, используется левый отступ из :ref:`panel<class_ItemList_theme_style_panel>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1657,7 +1657,7 @@ The left margin of the horizontal scrollbar. When negative, uses :ref:`panel<cla
 
 :ref:`int<class_int>` **scrollbar_margin_right** = ``-1`` :ref:`🔗<class_ItemList_theme_constant_scrollbar_margin_right>`
 
-The right margin of the horizontal scrollbar. When negative, uses :ref:`panel<class_ItemList_theme_style_panel>`'s right margin.
+Правый отступ горизонтальной полосы прокрутки. Если значение отрицательное, используется правый отступ из :ref:`panel<class_ItemList_theme_style_panel>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1669,7 +1669,7 @@ The right margin of the horizontal scrollbar. When negative, uses :ref:`panel<cl
 
 :ref:`int<class_int>` **scrollbar_margin_top** = ``-1`` :ref:`🔗<class_ItemList_theme_constant_scrollbar_margin_top>`
 
-The top margin of the horizontal scrollbar. When negative, uses :ref:`panel<class_ItemList_theme_style_panel>`'s top margin.
+Верхний отступ горизонтальной полосы прокрутки. Если значение отрицательное, используется верхний отступ из :ref:`panel<class_ItemList_theme_style_panel>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1729,7 +1729,7 @@ The top margin of the horizontal scrollbar. When negative, uses :ref:`panel<clas
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_ItemList_theme_sound_focus_sound>`
 
-Played when this **ItemList** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Воспроизводится, когда данный **ItemList** получает фокус с помощью клавиатуры или геймпада. При получении фокуса с помощью мыши или сенсорного ввода звук фокуса не воспроизводится.
 
 .. rst-class:: classref-item-separator
 
@@ -1741,7 +1741,7 @@ Played when this **ItemList** receives keyboard or gamepad-induced focus. Mouse 
 
 :ref:`AudioStream<class_AudioStream>` **item_hovered_sound** :ref:`🔗<class_ItemList_theme_sound_item_hovered_sound>`
 
-Played when an item is hovered. Disabled items do not play a hover sound.
+Воспроизводится при наведении курсора на элемент. Для отключенных элементов звук при наведении не воспроизводится.
 
 .. rst-class:: classref-item-separator
 
@@ -1753,7 +1753,7 @@ Played when an item is hovered. Disabled items do not play a hover sound.
 
 :ref:`AudioStream<class_AudioStream>` **item_selected_disabled_sound** :ref:`🔗<class_ItemList_theme_sound_item_selected_disabled_sound>`
 
-Played when selecting a disabled item is attempted.
+Воспроизводится при попытке выбрать недоступный элемент.
 
 .. rst-class:: classref-item-separator
 
@@ -1765,7 +1765,7 @@ Played when selecting a disabled item is attempted.
 
 :ref:`AudioStream<class_AudioStream>` **item_selected_sound** :ref:`🔗<class_ItemList_theme_sound_item_selected_sound>`
 
-Played when an item is selected.
+Воспроизводится при выборе элемента.
 
 .. rst-class:: classref-item-separator
 
@@ -1801,7 +1801,7 @@ Played when an item is selected.
 
 :ref:`StyleBox<class_StyleBox>` **disabled** :ref:`🔗<class_ItemList_theme_style_disabled>`
 
-:ref:`StyleBox<class_StyleBox>` for items that are disabled.
+:ref:`StyleBox<class_StyleBox>` для элементов, которые отключены.
 
 .. rst-class:: classref-item-separator
 
@@ -1813,7 +1813,7 @@ Played when an item is selected.
 
 :ref:`StyleBox<class_StyleBox>` **disabled_hovered** :ref:`🔗<class_ItemList_theme_style_disabled_hovered>`
 
-:ref:`StyleBox<class_StyleBox>` for items that are disabled, hovered, but not selected.
+:ref:`StyleBox<class_StyleBox>` для элементов, которые отключены или на которые наведен курсор, но которые при этом не выбраны.
 
 .. rst-class:: classref-item-separator
 

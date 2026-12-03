@@ -60,9 +60,9 @@ Vedi anche :ref:`BaseButton<class_BaseButton>` che contiene proprietà e metodi 
 Tutorial
 ----------------
 
-- `Demo 2D "Dodge The Creeps" <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo 2D "Dodge The Creeps" <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Demo di test di sistema operativo <https://godotengine.org/asset-library/asset/2789>`__
+- `Demo di test di sistema operativo <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

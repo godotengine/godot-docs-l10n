@@ -7,14 +7,14 @@ OpenXRFoveatedInsetViewport
 
 **Наследует:** :ref:`SubViewport<class_SubViewport>` **<** :ref:`Viewport<class_Viewport>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-This viewport is used for rendering our foveated inset.
+Этот видовой экран используется для отрисовки нашей области с повышенной детализацией (фовеальной вставки).
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-This viewport is used for rendering our foveated inset. When foveated inset rendering is supported OpenXR will create and configure this viewport correctly and use its output. The viewport will be available after OpenXR reaches the "begun" state. You can access it by calling ``get_tree().get_root().get_node("OpenXRFoveatedInsetViewport")`` at this time.
+Этот видовой экран (viewport) используется для рендеринга области с повышенной детализацией (foveated inset). Если поддерживается рендеринг с такой областью, OpenXR автоматически создаст и настроит этот видовой экран, а также будет использовать результат его отрисовки. Видовой экран станет доступен после того, как OpenXR перейдет в состояние «begun» (запущено). В этот момент вы сможете получить к нему доступ, вызвав ``get_tree().get_root().get_node("OpenXRFoveatedInsetViewport")``.
 
 .. rst-class:: classref-reftable-group
 
@@ -59,7 +59,7 @@ This viewport is used for rendering our foveated inset. When foveated inset rend
 
 :ref:`XRCamera3D<class_XRCamera3D>` **get_xr_camera3d**\ (\ ) |const| :ref:`🔗<class_OpenXRFoveatedInsetViewport_method_get_xr_camera3d>`
 
-Returns the :ref:`XRCamera3D<class_XRCamera3D>` node used for rendering the foveated inset.
+Возвращает узел :ref:`XRCamera3D<class_XRCamera3D>`, используемый для отрисовки фовеальной области.
 
 .. rst-class:: classref-item-separator
 
@@ -71,7 +71,7 @@ Returns the :ref:`XRCamera3D<class_XRCamera3D>` node used for rendering the fove
 
 :ref:`XROrigin3D<class_XROrigin3D>` **get_xr_origin3d**\ (\ ) |const| :ref:`🔗<class_OpenXRFoveatedInsetViewport_method_get_xr_origin3d>`
 
-Returns the :ref:`XROrigin3D<class_XROrigin3D>` node used for tracking the foveated inset. Our built-in logic handles positioning this node. It will copy the position and orientation of the :ref:`XROrigin3D<class_XROrigin3D>` node marked as current.
+Возвращает узел :ref:`XROrigin3D<class_XROrigin3D>`, используемый для отслеживания области сфокусированного зрения (foveated inset). Наша встроенная логика отвечает за позиционирование этого узла: он будет копировать положение и ориентацию узла :ref:`XROrigin3D<class_XROrigin3D>`, помеченного как текущий.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

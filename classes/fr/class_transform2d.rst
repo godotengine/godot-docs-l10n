@@ -35,9 +35,9 @@ Tutoriels
 
 - :doc:`Matrices et transformations <../tutorials/math/matrices_and_transforms>`
 
-- `Démo de transformation matricielle <https://godotengine.org/asset-library/asset/2787>`__
+- `Démo de transformation matricielle <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `Démo de jeu 2,5D <https://godotengine.org/asset-library/asset/2783>`__
+- `Démo de jeu 2,5D <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

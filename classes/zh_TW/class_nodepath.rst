@@ -63,7 +63,7 @@ NodePath
 教學
 ----
 
-- `2D 角色扮演遊戲範例 <https://godotengine.org/asset-library/asset/2729>`__
+- `2D 角色扮演遊戲範例 <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

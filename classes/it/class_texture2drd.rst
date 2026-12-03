@@ -23,7 +23,7 @@ Questa classe di texture consente di utilizzare una texture 2D creata direttamen
 Tutorial
 ----------------
 
-- `Demo di texture di calcolo <https://godotengine.org/asset-library/asset/2764>`__
+- `Demo di texture di calcolo <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

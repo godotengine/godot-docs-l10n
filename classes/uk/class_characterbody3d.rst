@@ -29,13 +29,13 @@ CharacterBody3D
 
 - :doc:`Кінематичний персонаж (2D) <../tutorials/physics/kinematic_character_2d>`
 
-- `Демонстрація тривимірного кінематичного персонажа <https://godotengine.org/asset-library/asset/2739>`__
+- `Демонстрація тривимірного кінематичного персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Демонстрація 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демонстрація 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрація 3D вокселів <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

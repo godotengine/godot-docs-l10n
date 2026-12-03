@@ -33,7 +33,7 @@ CanvasLayer
 
 - :doc:`Шари полотна <../tutorials/2d/canvas_layers>`
 
-- `2D демонстрація Dodge The Creeps <https://godotengine.org/asset-library/asset/2712>`__
+- `2D демонстрація Dodge The Creeps <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -291,7 +291,7 @@ CanvasLayer
 
 :ref:`Transform2D<class_Transform2D>` **get_final_transform**\ (\ ) |const| :ref:`🔗<class_CanvasLayer_method_get_final_transform>`
 
-Returns the transform from the **CanvasLayer**'s coordinate system to the :ref:`Viewport<class_Viewport>`'s coordinate system.
+Повертає перетворення з системи координат **CanvasLayer** у систему координат :ref:`Viewport<class_Viewport>`.
 
 .. rst-class:: classref-item-separator
 

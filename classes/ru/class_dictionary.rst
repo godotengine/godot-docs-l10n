@@ -236,9 +236,9 @@ Dictionaries (Словари) — это ассоциативные контей
 
 - `Основы GDScript: Словарь <../tutorials/scripting/gdscript/gdscript_basics.html#dictionary>`__
 
-- `Демоверсия 3D вокселей <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `Демонстрация тестирования операционной системы <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрация тестирования операционной системы <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

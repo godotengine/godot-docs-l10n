@@ -14,15 +14,15 @@ HeightMapShape3D
 Описание
 ----------------
 
-A 3D heightmap shape, intended for use in physics to provide a shape for a :ref:`CollisionShape3D<class_CollisionShape3D>`. This type is most commonly used for terrain with vertices placed in a fixed-width grid.
+Трехмерная форма на основе карты высот (heightmap), предназначенная для использования в физическом движке в качестве формы для узла :ref:`CollisionShape3D<class_CollisionShape3D>`. Чаще всего этот тип применяется для создания ландшафта, вершины которого расположены в узлах сетки с фиксированным шагом.
 
-The heightmap is represented as a 2D grid of height values, which represent the position of grid points on the Y axis. Grid points are spaced 1 unit apart on the X and Z axes, and the grid is centered on the origin of the :ref:`CollisionShape3D<class_CollisionShape3D>` node. Internally, each grid square is divided into two triangles.
+Карта высот представляет собой двумерную сетку значений, определяющих положение точек по оси Y. Точки сетки отстоят друг от друга на 1 единицу по осям X и Z, а сама сетка центрирована относительно начала координат узла :ref:`CollisionShape3D<class_CollisionShape3D>`. На внутреннем уровне каждая ячейка сетки разбивается на два треугольника.
 
-Due to the nature of the heightmap, it cannot be used to model overhangs or caves, which would require multiple vertices at the same vertical location. Holes can be punched through the collision by assigning :ref:`@GDScript.NAN<class_@GDScript_constant_NAN>` to the height of the desired vertices. You could then insert meshes with their own separate collision to provide overhangs, caves, and so on.
+Из-за особенностей структуры карты высот с ее помощью невозможно создать нависающие элементы или пещеры, поскольку для этого потребовалось бы наличие нескольких вершин в одной и той же точке по вертикали. В коллизионной оболочке можно проделать отверстия, присвоив значение :ref:`@GDScript.NAN<class_@GDScript_constant_NAN>` высоте соответствующих вершин. Для создания нависающих участков, пещер и подобных объектов можно добавить отдельные меши (сетки) с собственными коллизионными формами.
 
-\ **Performance:** **HeightMapShape3D** is faster to check collisions against than :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>`, but it is significantly slower than primitive shapes like :ref:`BoxShape3D<class_BoxShape3D>`.
+\ **Производительность:** Проверка столкновений с использованием **HeightMapShape3D** выполняется быстрее, чем с :ref:`ConcavePolygonShape3D<class_ConcavePolygonShape3D>`, однако она значительно медленнее, чем при использовании примитивных форм, таких как :ref:`BoxShape3D<class_BoxShape3D>`.
 
-A heightmap collision shape can also be built by using an :ref:`Image<class_Image>` reference:
+Коллизионную форму на основе карты высот также можно создать, используя ссылку на объект :ref:`Image<class_Image>`:
 
 
 .. tabs::
@@ -40,7 +40,7 @@ A heightmap collision shape can also be built by using an :ref:`Image<class_Imag
 
 
 
-\ **Note:** If you need to use a spacing different than 1 unit, you can adjust the :ref:`Node3D.scale<class_Node3D_property_scale>` of the shape. However, keep in mind that GodotPhysics3D does not support non-uniform scaling: you'll need to scale the Y axis by the same amount as the X and Z axes, which means the values in :ref:`map_data<class_HeightMapShape3D_property_map_data>` will need to be pre-scaled by the inverse of that scale. Also note that GodotPhysics3D does not support scaling at all for dynamic bodies (that is, non-frozen :ref:`RigidBody3D<class_RigidBody3D>` nodes); to use a scaled **HeightMapShape3D** with those, you will need to use Jolt Physics.
+\ **Примечание:** Если вам требуется шаг, отличный от 1 единицы, вы можете изменить параметр :ref:`Node3D.scale<class_Node3D_property_scale>` для данной формы. Однако учтите, что GodotPhysics3D не поддерживает неравномерное масштабирование: масштаб по оси Y должен быть таким же, как по осям X и Z. Это означает, что значения в :ref:`map_data<class_HeightMapShape3D_property_map_data>` должны быть предварительно скорректированы с учетом обратного коэффициента масштабирования. Кроме того, обратите внимание, что GodotPhysics3D вообще не поддерживает масштабирование для динамических тел (то есть для узлов :ref:`RigidBody3D<class_RigidBody3D>`, которые не зафиксированы); чтобы использовать масштабированный **HeightMapShape3D** в таких случаях, вам потребуется воспользоваться движком Jolt Physics.
 
 .. rst-class:: classref-reftable-group
 

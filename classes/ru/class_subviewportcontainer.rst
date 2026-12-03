@@ -14,11 +14,11 @@ SubViewportContainer
 Описание
 ----------------
 
-A container that displays the contents of underlying :ref:`SubViewport<class_SubViewport>` child nodes. It uses the combined size of the :ref:`SubViewport<class_SubViewport>`\ s as minimum size, unless :ref:`stretch<class_SubViewportContainer_property_stretch>` is enabled.
+Контейнер, отображающий содержимое вложенных узлов :ref:`SubViewport<class_SubViewport>`. В качестве минимального размера он использует суммарный размер всех дочерних :ref:`SubViewport<class_SubViewport>`, если только не включен параметр :ref:`stretch<class_SubViewportContainer_property_stretch>`.
 
-\ **Note:** Changing a **SubViewportContainer**'s :ref:`Control.scale<class_Control_property_scale>` will cause its contents to appear distorted. To change its visual size without causing distortion, adjust the node's offset properties instead (if it's not already in a container).
+\ **Примечание:** Изменение свойства :ref:`Control.scale<class_Control_property_scale>` у **SubViewportContainer** приведет к искажению его содержимого. Чтобы изменить визуальный размер без искажений, следует корректировать свойства смещения (offset) узла (при условии, что он сам не находится внутри другого контейнера).
 
-\ **Note:** The **SubViewportContainer** forwards mouse-enter and mouse-exit notifications to its sub-viewports.
+\ **Примечание:** **SubViewportContainer** перенаправляет уведомления о входе и выходе курсора мыши (mouse-enter и mouse-exit) своим дочерним :ref:`SubViewport<class_SubViewport>`.
 
 .. rst-class:: classref-reftable-group
 

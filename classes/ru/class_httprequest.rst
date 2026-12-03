@@ -14,15 +14,15 @@ HTTPRequest
 Описание
 ----------------
 
-A node with the ability to send HTTP requests. Uses :ref:`HTTPClient<class_HTTPClient>` internally.
+Узел с возможностью отправки HTTP-запросов. Внутри использует :ref:`HTTPClient<class_HTTPClient>`.
 
-Can be used to make HTTP requests, i.e. download or upload files or web content via HTTP.
+Может применяться для выполнения HTTP-запросов — например, для загрузки или выгрузки файлов либо веб-контента по протоколу HTTP.
 
-\ **Warning:** See the notes and warnings on :ref:`HTTPClient<class_HTTPClient>` for limitations, especially regarding TLS security.
+\ **Предупреждение:** Ознакомьтесь с примечаниями и предупреждениями для :ref:`HTTPClient<class_HTTPClient>`, чтобы узнать об имеющихся ограничениях — в частности, касающихся безопасности TLS.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android обязательно включите разрешение ``INTERNET`` в настройках экспорта (Android export preset) перед выполнением экспорта или использованием удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
-\ **Example:** Contact a REST API and print one of its returned fields:
+\ **Пример:** Обращение к REST API и вывод одного из полученных в ответе полей:
 
 
 .. tabs::
@@ -30,52 +30,52 @@ Can be used to make HTTP requests, i.e. download or upload files or web content 
  .. code-tab:: gdscript
 
     func _ready():
-        # Create an HTTP request node and connect its completion signal.
+        # Создайте узел HTTP-запроса и подключите его сигнал завершения.
         var http_request = HTTPRequest.new()
         add_child(http_request)
         http_request.request_completed.connect(self._http_request_completed)
 
-        # Perform a GET request. The URL below returns JSON as of writing.
+        # Выполните GET-запрос. По состоянию на момент написания текста указанный ниже URL возвращает данные в формате JSON.
         var error = http_request.request("https://httpbin.org/get")
         if error != OK:
-            push_error("An error occurred in the HTTP request.")
+            push_error("При выполнении HTTP-запроса произошла ошибка.")
 
-        # Perform a POST request. The URL below returns JSON as of writing.
-        # Note: Don't make simultaneous requests using a single HTTPRequest node.
-        # The snippet below is provided for reference only.
+        # Выполните POST-запрос. По указанному ниже URL-адресу возвращаются данные в формате JSON.
+        # Примечание: не выполняйте одновременные запросы с помощью одного узла HTTPRequest.
+        # Приведённый ниже фрагмент предоставляется только для справки.
         var body = JSON.stringify({"name": "Godette"})
         error = http_request.request("https://httpbin.org/post", [], HTTPClient.METHOD_POST, body)
         if error != OK:
-            push_error("An error occurred in the HTTP request.")
+            push_error("При выполнении HTTP-запроса произошла ошибка.")
 
-    # Called when the HTTP request is completed.
+    # Вызывается по завершении HTTP-запроса.
     func _http_request_completed(result, response_code, headers, body):
         var json = JSON.new()
         json.parse(body.get_string_from_utf8())
         var response = json.get_data()
 
-        # Will print the user agent string used by the HTTPRequest node (as recognized by httpbin.org).
+        # Выведет строку user agent, используемую узлом HTTPRequest (в том виде, в каком её распознаёт сервис httpbin.org).
         print(response.headers["User-Agent"])
 
  .. code-tab:: csharp
 
     public override void _Ready()
     {
-        // Create an HTTP request node and connect its completion signal.
+        // Создайте узел HTTP-запроса и подключите его сигнал завершения.
         var httpRequest = new HttpRequest();
         AddChild(httpRequest);
         httpRequest.RequestCompleted += HttpRequestCompleted;
 
-        // Perform a GET request. The URL below returns JSON as of writing.
+        // Выполните GET-запрос. По состоянию на момент написания текста указанный ниже URL возвращает данные в формате JSON.
         Error error = httpRequest.Request("https://httpbin.org/get");
         if (error != Error.Ok)
         {
-            GD.PushError("An error occurred in the HTTP request.");
+            GD.PushError("При выполнении HTTP-запроса произошла ошибка.");
         }
 
-        // Perform a POST request. The URL below returns JSON as of writing.
-        // Note: Don't make simultaneous requests using a single HTTPRequest node.
-        // The snippet below is provided for reference only.
+        // Выполните POST-запрос. По указанному ниже URL-адресу возвращаются данные в формате JSON.
+        // Примечание: не выполняйте одновременные запросы с помощью одного узла HTTPRequest.
+        // Приведённый ниже фрагмент предоставляется только для справки.
         string body = Json.Stringify(new Godot.Collections.Dictionary
         {
             { "name", "Godette" }
@@ -83,24 +83,24 @@ Can be used to make HTTP requests, i.e. download or upload files or web content 
         error = httpRequest.Request("https://httpbin.org/post", null, HttpClient.Method.Post, body);
         if (error != Error.Ok)
         {
-            GD.PushError("An error occurred in the HTTP request.");
+            GD.PushError("При выполнении HTTP-запроса произошла ошибка.");
         }
     }
 
-    // Called when the HTTP request is completed.
+    // Вызывается по завершении HTTP-запроса.
     private void HttpRequestCompleted(long result, long responseCode, string[] headers, byte[] body)
     {
         var json = new Json();
         json.Parse(body.GetStringFromUtf8());
         var response = json.GetData().AsGodotDictionary();
 
-        // Will print the user agent string used by the HTTPRequest node (as recognized by httpbin.org).
+        // Выведет строку user agent, используемую узлом HTTPRequest (в том виде, в каком её распознаёт сервис httpbin.org).
         GD.Print((response["headers"].AsGodotDictionary())["User-Agent"]);
     }
 
 
 
-\ **Example:** Load an image using **HTTPRequest** and display it:
+\ **Пример:** Загрузите изображение с помощью **HTTPRequest** и отобразите его:
 
 
 .. tabs::
@@ -108,29 +108,29 @@ Can be used to make HTTP requests, i.e. download or upload files or web content 
  .. code-tab:: gdscript
 
     func _ready():
-        # Create an HTTP request node and connect its completion signal.
+        # Создайте узел HTTP-запроса и подключите его сигнал завершения.
         var http_request = HTTPRequest.new()
         add_child(http_request)
         http_request.request_completed.connect(self._http_request_completed)
 
-        # Perform the HTTP request. The URL below returns a PNG image as of writing.
+        # Выполните HTTP-запрос. По указанному ниже URL-адресу, возвращается изображение в формате PNG.
         var error = http_request.request("https://placehold.co/512.png")
         if error != OK:
-            push_error("An error occurred in the HTTP request.")
+            push_error("При выполнении HTTP-запроса произошла ошибка.")
 
-    # Called when the HTTP request is completed.
+    # Вызывается по завершении HTTP-запроса.
     func _http_request_completed(result, response_code, headers, body):
         if result != HTTPRequest.RESULT_SUCCESS:
-            push_error("Image couldn't be downloaded. Try a different image.")
+            push_error("Не удалось загрузить изображение. Попробуйте другое изображение.")
 
         var image = Image.new()
         var error = image.load_png_from_buffer(body)
         if error != OK:
-            push_error("Couldn't load the image.")
+            push_error("Не удалось загрузить изображение.")
 
         var texture = ImageTexture.create_from_image(image)
 
-        # Display the image in a TextureRect node.
+        # Отобразите изображение в узле TextureRect.
         var texture_rect = TextureRect.new()
         add_child(texture_rect)
         texture_rect.texture = texture
@@ -139,36 +139,36 @@ Can be used to make HTTP requests, i.e. download or upload files or web content 
 
     public override void _Ready()
     {
-        // Create an HTTP request node and connect its completion signal.
+        // Создайте узел HTTP-запроса и подключите его сигнал завершения.
         var httpRequest = new HttpRequest();
         AddChild(httpRequest);
         httpRequest.RequestCompleted += HttpRequestCompleted;
 
-        // Perform the HTTP request. The URL below returns a PNG image as of writing.
+        // Выполните HTTP-запрос. По указанному ниже URL-адресу, возвращается изображение в формате PNG.
         Error error = httpRequest.Request("https://placehold.co/512.png");
         if (error != Error.Ok)
         {
-            GD.PushError("An error occurred in the HTTP request.");
+            GD.PushError("При выполнении HTTP-запроса произошла ошибка.");
         }
     }
 
-    // Called when the HTTP request is completed.
+    // Вызывается по завершении HTTP-запроса.
     private void HttpRequestCompleted(long result, long responseCode, string[] headers, byte[] body)
     {
         if (result != (long)HttpRequest.Result.Success)
         {
-            GD.PushError("Image couldn't be downloaded. Try a different image.");
+            GD.PushError("Не удалось загрузить изображение. Попробуйте другое изображение.");
         }
         var image = new Image();
         Error error = image.LoadPngFromBuffer(body);
         if (error != Error.Ok)
         {
-            GD.PushError("Couldn't load the image.");
+            GD.PushError("Не удалось загрузить изображение.");
         }
 
         var texture = ImageTexture.CreateFromImage(image);
 
-        // Display the image in a TextureRect node.
+        // Отобразите изображение в узле TextureRect.
         var textureRect = new TextureRect();
         AddChild(textureRect);
         textureRect.Texture = texture;
@@ -176,7 +176,7 @@ Can be used to make HTTP requests, i.e. download or upload files or web content 
 
 
 
-\ **Note:** **HTTPRequest** nodes will automatically handle decompression of response bodies. An ``Accept-Encoding`` header will be automatically added to each of your requests, unless one is already specified. Any response with a ``Content-Encoding: gzip`` header will automatically be decompressed and delivered to you as uncompressed bytes.
+\ **Примечание:** Узлы **HTTPRequest** автоматически выполняют распаковку тел ответов. К каждому запросу автоматически добавляется заголовок ``Accept-Encoding`` (если он еще не был указан). Любой ответ, содержащий заголовок ``Content-Encoding: gzip``, будет автоматически распакован, и вы получите его содержимое в виде несжатых байтов.
 
 .. rst-class:: classref-introduction-group
 
@@ -430,9 +430,9 @@ HTTPRequest не смог выполнить запись в загружаем�
 - |void| **set_append_to_download_file**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_appending_to_download_file**\ (\ )
 
-If ``true`` and the server responds with HTTP status code ``206 Partial Content``, the response body will be appended to the existing :ref:`download_file<class_HTTPRequest_property_download_file>` instead of overwriting it. If the server responds with ``200 OK`` (e.g. if it does not support range requests), the file will be overwritten as usual.
+Если установлено значение ``true``, а сервер отвечает HTTP-кодом состояния ``206 Partial Content``, то тело ответа будет добавлено к существующему файлу :ref:`download_file<class_HTTPRequest_property_download_file>` (вместо того чтобы перезаписать его). Если же сервер отвечает кодом ``200 OK`` (например, если он не поддерживает запросы диапазонов — range requests), файл будет перезаписан обычным образом.
 
-This is useful for resuming interrupted downloads when used together with an HTTP ``Range`` header in the request. See also :ref:`keep_partial_download<class_HTTPRequest_property_keep_partial_download>`.
+Это полезно для возобновления прерванных загрузок при использовании совместно с HTTP-заголовком ``Range`` в запросе. См. также :ref:`keep_partial_download<class_HTTPRequest_property_keep_partial_download>`.
 
 .. rst-class:: classref-item-separator
 
@@ -502,9 +502,9 @@ This is useful for resuming interrupted downloads when used together with an HTT
 - |void| **set_keep_partial_download**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_keeping_partial_download**\ (\ )
 
-If ``true``, the partially downloaded file set via :ref:`download_file<class_HTTPRequest_property_download_file>` will not be deleted when the request fails or is canceled. This allows resuming an interrupted download later by sending a new request with an HTTP ``Range`` header and :ref:`append_to_download_file<class_HTTPRequest_property_append_to_download_file>` set to ``true``.
+Если установлено значение ``true``, то частично загруженный файл, указанный в :ref:`download_file<class_HTTPRequest_property_download_file>`, не будет удален в случае сбоя или отмены запроса. Это позволяет возобновить прерванную загрузку позднее, отправив новый запрос с HTTP-заголовком ``Range`` и параметром :ref:`append_to_download_file<class_HTTPRequest_property_append_to_download_file>`, установленным в ``true``.
 
-If ``false`` (the default), incomplete download files are automatically deleted on failure or cancellation.
+Если установлено значение ``false`` (по умолчанию), то при сбое или отмене запроса неполные файлы загрузки удаляются автоматически.
 
 .. rst-class:: classref-item-separator
 

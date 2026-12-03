@@ -16,7 +16,7 @@ VisualShaderNode
 Описание
 ----------------
 
-A visual shader graph consists of various nodes. Each node in a graph is an individual resource, represented as a rectangular box containing a title and several related properties. Each node can also be connected to other nodes through their connection ports in order to control the shader's flow.
+Граф визуальных шейдеров состоит из различных узлов. Каждый узел в графе представляет собой отдельный ресурс — прямоугольный блок, содержащий заголовок и ряд сопутствующих свойств. Узлы можно соединять друг с другом через специальные порты, чтобы управлять логикой работы шейдера.
 
 .. rst-class:: classref-introduction-group
 

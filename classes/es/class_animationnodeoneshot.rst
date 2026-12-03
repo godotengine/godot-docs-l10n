@@ -91,7 +91,7 @@ Tutoriales
 
 - :doc:`Usando AnimationTree <../tutorials/animation/animation_tree>`
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -216,7 +216,7 @@ Descripciones de propiedades
 - |void| **set_abort_on_reset**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_aborted_on_reset**\ (\ )
 
-``true``, la sub-animación se abortará si se reanuda con un reinicio después de una interrupción previa.
+Si es ``true``, la subanimación se cancelará si se reanuda con un reinicio después de haber sido interrumpida.
 
 .. rst-class:: classref-item-separator
 

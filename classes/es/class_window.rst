@@ -2918,9 +2918,9 @@ Mueve IME a la posición indicada.
 
 |void| **set_ime_rect**\ (\ rect\: :ref:`Rect2i<class_Rect2i>`\ ) :ref:`🔗<class_Window_method_set_ime_rect>`
 
-Sets a rectangle which should not be obstructed by the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ popup.
+Establece un rectángulo que no debe quedar obstruido por la ventana emergente del `editor de métodos de entrada <https://es.wikipedia.org/wiki/M%C3%A9todo_de_entrada>`__.
 
-\ **Note:** This method is implemented only on Windows.
+\ **Nota:** Este método solo está implementado en Windows.
 
 .. rst-class:: classref-item-separator
 

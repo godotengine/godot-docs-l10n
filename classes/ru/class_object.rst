@@ -565,7 +565,7 @@ flags **ConnectFlags**: :ref:`🔗<enum_Object_ConnectFlags>`
 
 :ref:`bool<class_bool>` **_iter_init**\ (\ iter\: :ref:`Array<class_Array>`\ ) |virtual| :ref:`🔗<class_Object_private_method__iter_init>`
 
-Initializes the iterator. ``iter`` stores the iteration state. Since GDScript does not support passing arguments by reference, a single-element array is used as a wrapper. This array should not be resized. Returns ``true`` so long as the iterator has not reached the end.
+Инициализирует итератор. Параметр ``iter`` хранит состояние итерации. Поскольку в GDScript не поддерживается передача аргументов по ссылке, в качестве обертки используется массив из одного элемента. Размер этого массива изменять нельзя. Возвращает ``true``, пока итератор не достиг конца.
 
 ::
 
@@ -592,11 +592,11 @@ Initializes the iterator. ``iter`` stores the iteration state. Since GDScript do
     func _ready():
         var my_range = MyRange.new(2, 5)
         for x in my_range:
-            print(x) # Prints 2, 3, 4.
+            print(x) # Выводит 2, 3, 4.
 
-\ **Note:** Avoid storing iterator state in a member variable, use the ``iter`` parameter instead. Otherwise, you won't be able to reuse the same iterator instance in nested loops.
+\ **Примечание:** Старайтесь не сохранять состояние итератора в переменной-члене класса; вместо этого используйте параметр ``iter``. В противном случае вы не сможете повторно использовать один и тот же экземпляр итератора во вложенных циклах.
 
-See also `online docs <../tutorials/scripting/gdscript/gdscript_advanced.html#custom-iterators>`__.
+См. также `онлайн-документацию <../tutorials/scripting/gdscript/gdscript_advanced.html#custom-iterators>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -608,7 +608,7 @@ See also `online docs <../tutorials/scripting/gdscript/gdscript_advanced.html#cu
 
 :ref:`bool<class_bool>` **_iter_next**\ (\ iter\: :ref:`Array<class_Array>`\ ) |virtual| :ref:`🔗<class_Object_private_method__iter_next>`
 
-Moves the iterator to the next iteration. ``iter`` stores the iteration state. Since GDScript does not support passing arguments by reference, a single-element array is used as a wrapper. This array should not be resized. Returns ``true`` so long as the iterator has not reached the end.
+Перемещает итератор к следующей итерации. Параметр ``iter`` хранит состояние итерации. Поскольку в GDScript не поддерживается передача аргументов по ссылке, в качестве обертки используется массив из одного элемента. Размер этого массива изменять не следует. Возвращает ``true``, пока итератор не достигнет конца.
 
 .. rst-class:: classref-item-separator
 
@@ -1010,15 +1010,15 @@ Moves the iterator to the next iteration. ``iter`` stores the iteration state. S
 
 :ref:`Error<enum_@GlobalScope_Error>` **connect**\ (\ signal\: :ref:`StringName<class_StringName>`, callable\: :ref:`Callable<class_Callable>`, flags\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_Object_method_connect>`
 
-Connects a ``signal`` by name to a ``callable``. Optional ``flags`` can be also added to configure the connection's behavior (see :ref:`ConnectFlags<enum_Object_ConnectFlags>` constants). Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` if the signal was successfully connected, or :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the :ref:`Callable<class_Callable>` is null, invalid, or if the signal doesn't exist on the object.
+Подключает сигнал (указанный по имени в ``signal``) к объекту ``callable``. Дополнительно можно передать ``flags`` для настройки поведения соединения (см. константы :ref:`ConnectFlags<enum_Object_ConnectFlags>`). Возвращает :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>`, если сигнал был успешно подключен, или :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>`, если :ref:`Callable<class_Callable>` является пустым (null), недействительным, либо если указанный сигнал отсутствует у объекта.
 
-A signal can only be connected once to the same :ref:`Callable<class_Callable>`. If the signal is already connected, this method returns :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` and prints an error, unless the signal is connected with :ref:`CONNECT_REFERENCE_COUNTED<class_Object_constant_CONNECT_REFERENCE_COUNTED>`. To prevent this, use :ref:`is_connected()<class_Object_method_is_connected>` first to check for existing connections.
+Один и тот же сигнал можно подключить к конкретному :ref:`Callable<class_Callable>` только один раз. Если соединение уже существует, метод возвращает :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` и выводит ошибку (за исключением случаев, когда сигнал был подключен с использованием флага :ref:`CONNECT_REFERENCE_COUNTED<class_Object_constant_CONNECT_REFERENCE_COUNTED>`). Чтобы избежать этого, предварительно проверьте наличие соединения с помощью метода :ref:`is_connected()<class_Object_method_is_connected>`.
 
-\ **Note:** If the ``callable``'s object is freed, the connection will be lost.
+\ **Примечание:** Если объект, к которому привязан ``callable``, будет удален (освобожден), соединение будет разорвано.
 
-\ **Note:** In GDScript, it is generally recommended to connect signals with :ref:`Signal.connect()<class_Signal_method_connect>` instead.
+\ **Примечание:** В GDScript для подключения сигналов, как правило, рекомендуется использовать метод :ref:`Signal.connect()<class_Signal_method_connect>`.
 
-\ **Note:** This method, and all other signal-related methods, are thread-safe.
+\ **Примечание:** Данный метод, как и все остальные методы, связанные с сигналами, является потокобезопасным.
 
 .. rst-class:: classref-item-separator
 
@@ -1030,7 +1030,7 @@ A signal can only be connected once to the same :ref:`Callable<class_Callable>`.
 
 |void| **disconnect**\ (\ signal\: :ref:`StringName<class_StringName>`, callable\: :ref:`Callable<class_Callable>`\ ) :ref:`🔗<class_Object_method_disconnect>`
 
-Disconnects a ``signal`` by name from a given ``callable``. If the connection does not exist, prints an error. Use :ref:`is_connected()<class_Object_method_is_connected>` to make sure that the connection exists.
+Отключает сигнал ``signal`` с указанным именем от заданного вызываемого объекта (callable). Если соединение не существует, выводится ошибка. Используйте метод :ref:`is_connected()<class_Object_method_is_connected>`, чтобы убедиться в наличии соединения.
 
 .. rst-class:: classref-item-separator
 
@@ -1199,11 +1199,11 @@ Disconnects a ``signal`` by name from a given ``callable``. If the connection do
 
 :ref:`Variant<class_Variant>` **get_meta**\ (\ name\: :ref:`StringName<class_StringName>`, default\: :ref:`Variant<class_Variant>` = null\ ) |const| :ref:`🔗<class_Object_method_get_meta>`
 
-Returns the object's metadata value for the given entry ``name``. If the entry does not exist, returns ``default``. If ``default`` is ``null``, an error is also generated.
+Возвращает значение метаданных объекта для указанного элемента ``name``. Если элемент отсутствует, возвращается ``default``. Если ``default`` равно ``null``, также генерируется ошибка.
 
-\ **Note:** A metadata's name must be a valid identifier as per :ref:`StringName.is_valid_unicode_identifier()<class_StringName_method_is_valid_unicode_identifier>` method.
+\ **Примечание:** Имя метаданных должно быть допустимым идентификатором в соответствии с методом :ref:`StringName.is_valid_unicode_identifier()<class_StringName_method_is_valid_unicode_identifier>`.
 
-\ **Note:** Metadata that has a name starting with an underscore (\ ``_``) is considered editor-only. Editor-only metadata is not displayed in the Inspector and should not be edited, although it can still be found by this method.
+\ **Примечание:** Метаданные, имя которых начинается с символа подчеркивания (\ ``_``), считаются предназначенными только для редактора. Такие метаданные не отображаются в инспекторе и их не следует редактировать, хотя данный метод позволяет их обнаружить.
 
 .. rst-class:: classref-item-separator
 
@@ -1363,11 +1363,11 @@ Returns the object's metadata value for the given entry ``name``. If the entry d
 
 :ref:`bool<class_bool>` **has_meta**\ (\ name\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_Object_method_has_meta>`
 
-Returns ``true`` if a metadata entry is found with the given ``name``. See also :ref:`get_meta()<class_Object_method_get_meta>`, :ref:`set_meta()<class_Object_method_set_meta>` and :ref:`remove_meta()<class_Object_method_remove_meta>`.
+Возвращает ``true``, если найдена запись метаданных с указанным ``name``. См. также :ref:`get_meta()<class_Object_method_get_meta>`, :ref:`set_meta()<class_Object_method_set_meta>` и :ref:`remove_meta()<class_Object_method_remove_meta>`.
 
-\ **Note:** A metadata's name must be a valid identifier as per :ref:`StringName.is_valid_unicode_identifier()<class_StringName_method_is_valid_unicode_identifier>` method.
+\ **Примечание:** Имя метаданных должно быть допустимым идентификатором в соответствии с методом :ref:`StringName.is_valid_unicode_identifier()<class_StringName_method_is_valid_unicode_identifier>`.
 
-\ **Note:** Metadata that has a name starting with an underscore (\ ``_``) is considered editor-only. Editor-only metadata is not displayed in the Inspector and should not be edited, although it can still be found by this method.
+\ **Примечание:** Метаданные, имя которых начинается с символа подчеркивания (\ ``_``), считаются предназначенными только для редактора. Такие метаданные не отображаются в инспекторе (Inspector) и их не следует редактировать, хотя данный метод позволяет их обнаружить.
 
 .. rst-class:: classref-item-separator
 
@@ -1573,11 +1573,11 @@ Returns ``true`` if a metadata entry is found with the given ``name``. See also 
 
 |void| **remove_meta**\ (\ name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Object_method_remove_meta>`
 
-Removes the given entry ``name`` from the object's metadata. See also :ref:`has_meta()<class_Object_method_has_meta>`, :ref:`get_meta()<class_Object_method_get_meta>` and :ref:`set_meta()<class_Object_method_set_meta>`.
+Удаляет указанный элемент ``name`` из метаданных объекта. См. также :ref:`has_meta()<class_Object_method_has_meta>`, :ref:`get_meta()<class_Object_method_get_meta>` и :ref:`set_meta()<class_Object_method_set_meta>`.
 
-\ **Note:** A metadata's name must be a valid identifier as per :ref:`StringName.is_valid_unicode_identifier()<class_StringName_method_is_valid_unicode_identifier>` method.
+\ **Примечание:** Имя метаданных должно быть допустимым идентификатором в соответствии с методом :ref:`StringName.is_valid_unicode_identifier()<class_StringName_method_is_valid_unicode_identifier>`.
 
-\ **Note:** Metadata that has a name starting with an underscore (\ ``_``) is considered editor-only. Editor-only metadata is not displayed in the Inspector and should not be edited, although it can still be found by this method.
+\ **Примечание:** Метаданные, имя которых начинается с символа подчеркивания (\ ``_``), считаются предназначенными только для редактора. Такие метаданные не отображаются в инспекторе и их не следует редактировать, хотя данный метод позволяет их обнаружить.
 
 .. rst-class:: classref-item-separator
 
@@ -1730,13 +1730,13 @@ Removes the given entry ``name`` from the object's metadata. See also :ref:`has_
 
 |void| **set_meta**\ (\ name\: :ref:`StringName<class_StringName>`, value\: :ref:`Variant<class_Variant>`\ ) :ref:`🔗<class_Object_method_set_meta>`
 
-Adds or changes the entry ``name`` inside the object's metadata. The metadata ``value`` can be any :ref:`Variant<class_Variant>`, although some types cannot be serialized correctly.
+Добавляет или изменяет запись с именем ``name`` в метаданных объекта. Значение ``value`` может быть любого типа :ref:`Variant<class_Variant>`, однако некоторые типы не могут быть корректно сериализованы.
 
-If ``value`` is ``null``, the entry is removed. This is the equivalent of using :ref:`remove_meta()<class_Object_method_remove_meta>`. See also :ref:`has_meta()<class_Object_method_has_meta>` and :ref:`get_meta()<class_Object_method_get_meta>`.
+Если ``value`` равно ``null``, запись удаляется. Это равносильно вызову метода :ref:`remove_meta()<class_Object_method_remove_meta>`. См. также :ref:`has_meta()<class_Object_method_has_meta>` и :ref:`get_meta()<class_Object_method_get_meta>`.
 
-\ **Note:** A metadata's name must be a valid identifier as per :ref:`StringName.is_valid_unicode_identifier()<class_StringName_method_is_valid_unicode_identifier>` method.
+\ **Примечание:** Имя метаданных должно быть допустимым идентификатором в соответствии с методом :ref:`StringName.is_valid_unicode_identifier()<class_StringName_method_is_valid_unicode_identifier>`.
 
-\ **Note:** Metadata that has a name starting with an underscore (\ ``_``) is considered editor-only. Editor-only metadata is not displayed in the Inspector and should not be edited, although it can still be found by this method.
+\ **Примечание:** Метаданные, имя которых начинается с символа подчеркивания (\ ``_``), считаются предназначенными только для редактора. Такие метаданные не отображаются в инспекторе (Inspector) и не подлежат редактированию, хотя их по-прежнему можно обнаружить с помощью данного метода.
 
 .. rst-class:: classref-item-separator
 

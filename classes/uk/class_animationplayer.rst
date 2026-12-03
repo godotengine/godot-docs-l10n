@@ -31,7 +31,7 @@ AnimationPlayer
 
 - :doc:`Індекс анімаційної документації <../tutorials/animation/index>`
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -303,7 +303,7 @@ enum **AnimationMethodCallMode**: :ref:`🔗<enum_AnimationPlayer_AnimationMetho
 - |void| **set_clear_cache_on_stop_enabled**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_clear_cache_on_stop_enabled**\ (\ )
 
-If ``true``, the animation track cache is cleared when the animation is stopped or the playback queue becomes empty. If ``false``, the track cache is preserved, which can improve performance when animations are frequently started and stopped.
+Якщо ``true``, кеш доріжок анімації очищується, коли анімацію зупинено або черга відтворення стає порожньою. Якщо ``false``, кеш доріжок зберігається, що може підвищити продуктивність, коли анімації часто запускаються та зупиняються.
 
 .. rst-class:: classref-item-separator
 
@@ -713,11 +713,11 @@ If ``true``, the animation track cache is cleared when the animation is stopped 
 
 |void| **play_backwards**\ (\ name\: :ref:`StringName<class_StringName>` = &"", custom_blend\: :ref:`float<class_float>` = -1\ ) :ref:`🔗<class_AnimationPlayer_method_play_backwards>`
 
-Plays the animation with key ``name`` in reverse.
+Відтворює анімацію з ключем ``name`` у зворотному напрямку.
 
-This method is a shorthand for :ref:`play()<class_AnimationPlayer_method_play>` with ``custom_speed = -1.0`` and ``from_end = true``, so see its description for more information.
+Цей метод є скороченням для :ref:`play()<class_AnimationPlayer_method_play>` із ``custom_speed = -1.0`` і ``from_end = true``, тому докладніші відомості дивіться в описі цього методу.
 
-\ **Note:** Continuous tracks, including value tracks with :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>`, are simply interpolated on the reversed timeline, while value tracks with :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` apply a key only in the frame it is passed, so the value held between two keys can differ from forward playback.
+\ **Примітка:** Безперервні доріжки, зокрема доріжки значень із :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>`, просто інтерполюються на зворотній часовій шкалі, тоді як доріжки значень із :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` застосовують ключ лише в кадрі, у якому його пройдено, тому значення між двома ключами може відрізнятися від прямого відтворення.
 
 .. rst-class:: classref-item-separator
 

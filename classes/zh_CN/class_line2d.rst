@@ -25,9 +25,9 @@ Line2D
 教程
 ----
 
-- `矩阵变换演示 <https://godotengine.org/asset-library/asset/2787>`__
+- `矩阵变换演示 <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `2.5D 游戏演示 <https://godotengine.org/asset-library/asset/2783>`__
+- `2.5D 游戏演示 <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

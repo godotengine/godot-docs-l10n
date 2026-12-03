@@ -357,9 +357,9 @@ Interpolación lineal.
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_CUBIC** = ``2``
 
-Cubic interpolation. This looks smoother than linear interpolation, but is more expensive to interpolate. Stick to :ref:`INTERPOLATION_LINEAR<class_Animation_constant_INTERPOLATION_LINEAR>` for complex 3D animations imported from external software, even if it requires using a higher animation framerate in return.
+Interpolación cúbica. Produce resultados más suaves que la interpolación lineal, pero requiere más recursos de cálculo. Utiliza :ref:`INTERPOLATION_LINEAR<class_Animation_constant_INTERPOLATION_LINEAR>` para animaciones 3D complejas importadas de software externo, aunque esto requiera utilizar una mayor frecuencia de fotogramas de animación.
 
-\ **Note:** If the last and first keys have different values and are close to the ends of the track, a huge overshoot in interpolation may occur if :ref:`track_set_interpolation_loop_wrap()<class_Animation_method_track_set_interpolation_loop_wrap>` is set to ``true``.
+\ **Nota:** Si la última y la primera clave tienen valores diferentes y están cerca de los extremos de la pista, puede producirse una sobreoscilación muy pronunciada durante la interpolación si :ref:`track_set_interpolation_loop_wrap()<class_Animation_method_track_set_interpolation_loop_wrap>` está establecido en ``true``.
 
 .. _class_Animation_constant_INTERPOLATION_LINEAR_ANGLE:
 
@@ -387,7 +387,7 @@ Interpolación cúbica con rotación de la ruta más corta.
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_MAKIMA** = ``5``
 
-Modified Akima interpolation. Like :ref:`INTERPOLATION_CUBIC<class_Animation_constant_INTERPOLATION_CUBIC>`, this produces a smooth curve through the keys, but it overshoots less and stays flat where three or more adjacent keys have the same value. It uses two keys on each side of the current segment, so it is slightly more expensive than cubic interpolation.
+Interpolación Akima modificada. Al igual que :ref:`INTERPOLATION_CUBIC<class_Animation_constant_INTERPOLATION_CUBIC>`, produce una curva suave que pasa por las claves, pero presenta menos sobreoscilación y permanece plana cuando tres o más claves adyacentes tienen el mismo valor. Utiliza dos claves a cada lado del segmento actual, por lo que requiere algo más de recursos de cálculo que la interpolación cúbica.
 
 .. _class_Animation_constant_INTERPOLATION_MAKIMA_ANGLE:
 
@@ -395,9 +395,9 @@ Modified Akima interpolation. Like :ref:`INTERPOLATION_CUBIC<class_Animation_con
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_MAKIMA_ANGLE** = ``6``
 
-Modified Akima interpolation with shortest path rotation.
+Interpolación Akima modificada con rotación por la ruta más corta.
 
-\ **Note:** The result value is always normalized and may not match the key value.
+\ **Nota:** El valor resultante siempre está normalizado y puede no coincidir con el valor de la clave.
 
 .. rst-class:: classref-item-separator
 
@@ -908,9 +908,9 @@ Inserta una clave en una pista de la "blend shape" dada. Devuelve el índice de 
 
 :ref:`float<class_float>` **blend_shape_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_blend_shape_track_interpolate>`
 
-Returns the interpolated blend shape value at the given time (in seconds). The ``track_idx`` must be the index of a blend shape track.
+Devuelve el valor interpolado de la forma de mezcla en el instante indicado (en segundos). El ``track_idx`` debe ser el índice de una pista de este tipo.
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **Nota:** Si ``backward`` es ``true``, las claves se recuperan siguiendo la línea de tiempo en sentido inverso. Consulta también :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1116,9 +1116,9 @@ Inserta una clave en una posición de la pista 3D dada. Devuelve el índice de l
 
 :ref:`Vector3<class_Vector3>` **position_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_position_track_interpolate>`
 
-Returns the interpolated position value at the given time (in seconds). The ``track_idx`` must be the index of a 3D position track.
+Devuelve el valor de posición interpolado en el instante indicado (en segundos). El ``track_idx`` debe ser el índice de una pista de posición 3D.
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **Nota:** Si ``backward`` es ``true``, las claves se recuperan siguiendo la línea de tiempo en sentido inverso. Consulta también :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1166,9 +1166,9 @@ Inserta una clave en una pista de rotación 3D determinada. Devuelve el índice 
 
 :ref:`Quaternion<class_Quaternion>` **rotation_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_rotation_track_interpolate>`
 
-Returns the interpolated rotation value at the given time (in seconds). The ``track_idx`` must be the index of a 3D rotation track.
+Devuelve el valor de rotación interpolado en el instante indicado (en segundos). El ``track_idx`` debe ser el índice de una pista de rotación 3D.
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **Nota:** Si ``backward`` es ``true``, las claves se recuperan siguiendo la línea de tiempo en sentido inverso. Consulta también :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1192,9 +1192,9 @@ Inserta una clave en una pista de escala 3D determinada. Devuelve el índice de 
 
 :ref:`Vector3<class_Vector3>` **scale_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_scale_track_interpolate>`
 
-Returns the interpolated scale value at the given time (in seconds). The ``track_idx`` must be the index of a 3D scale track.
+Devuelve el valor de escala interpolado en el instante indicado (en segundos). El ``track_idx`` debe ser el índice de una pista de escala 3D.
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **Nota:** Si ``backward`` es ``true``, las claves se recuperan siguiendo la línea de tiempo en sentido inverso. Consulta también :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1464,9 +1464,9 @@ Establece la pista dada como importada o no.
 
 |void| **track_set_interpolation_loop_wrap**\ (\ track_idx\: :ref:`int<class_int>`, interpolation\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_Animation_method_track_set_interpolation_loop_wrap>`
 
-If ``true``, the track at ``track_idx`` wraps the interpolation loop.
+Si es ``true``, la pista indicada por ``track_idx`` hace que el bucle de interpolación en bucle.
 
-\ **Note:** If ``interpolation`` is ``true``, the animation interpolates between the last and first key of the track. If the last key is placed exactly at the end of the animation, it is ignored as being placed outside the looped animation range.
+\ **Nota:** Si ``interpolation`` es ``true``, la animación interpola entre la última y la primera clave de la pista. Si la última clave está situada exactamente al final de la animación, se ignora por encontrarse fuera del rango de la animación en bucle.
 
 .. rst-class:: classref-item-separator
 
@@ -1564,11 +1564,11 @@ Devuelve el modo de actualización de una pista de valores.
 
 :ref:`Variant<class_Variant>` **value_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_value_track_interpolate>`
 
-Returns the interpolated value at the given time (in seconds). The ``track_idx`` must be the index of a value track.
+Devuelve el valor interpolado en el instante indicado (en segundos). El ``track_idx`` debe ser el índice de una pista de valores.
 
-If ``backward`` is ``true``, the keys are retrieved on the reversed timeline, so the base key is the key after ``time_sec``. This changes the result only for :ref:`UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` and :ref:`INTERPOLATION_NEAREST<class_Animation_constant_INTERPOLATION_NEAREST>`; the other interpolation types give the same result as forward.
+Si ``backward`` es ``true``, las claves se recuperan siguiendo la línea de tiempo en sentido inverso, por lo que la clave base será la clave posterior a ``time_sec``. Esto solo cambia el resultado con :ref:`UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` y :ref:`INTERPOLATION_NEAREST<class_Animation_constant_INTERPOLATION_NEAREST>`; los demás tipos de interpolación producen el mismo resultado que en sentido directo.
 
-\ **Note:** :ref:`AnimationMixer<class_AnimationMixer>` always passes ``false`` for continuous tracks with playback API.
+\ **Nota:** :ref:`AnimationMixer<class_AnimationMixer>` siempre pasa ``false`` para las pistas continuas cuando se utiliza la API de reproducción.
 
 .. rst-class:: classref-item-separator
 

@@ -16,11 +16,11 @@ AcceptDialog
 Описание
 ----------------
 
-The default use of **AcceptDialog** is to allow it to only be accepted or closed, with the same result. However, the :ref:`confirmed<class_AcceptDialog_signal_confirmed>` and :ref:`canceled<class_AcceptDialog_signal_canceled>` signals allow to make the two actions different, and the :ref:`add_button()<class_AcceptDialog_method_add_button>` method allows to add custom buttons and actions.
+По умолчанию **AcceptDialog** предполагает только подтверждение или закрытие, причём оба действия приводят к одному и тому же результату. Однако сигналы :ref:`confirmed<class_AcceptDialog_signal_confirmed>` и :ref:`canceled<class_AcceptDialog_signal_canceled>` позволяют сделать эти действия различными, а метод :ref:`add_button()<class_AcceptDialog_method_add_button>` — добавить пользовательские кнопки и соответствующие им действия.
 
-\ **Note:** The dialog controls the size of its buttons, any manual size changes will be overridden. Use the :ref:`buttons_min_width<class_AcceptDialog_theme_constant_buttons_min_width>` and :ref:`buttons_min_height<class_AcceptDialog_theme_constant_buttons_min_height>` theme constants instead.
+\ **Примечание:** Диалоговое окно самостоятельно управляет размером своих кнопок; любые изменения размера, выполненные вручную, будут проигнорированы. Вместо этого используйте параметры темы :ref:`buttons_min_width<class_AcceptDialog_theme_constant_buttons_min_width>` и :ref:`buttons_min_height<class_AcceptDialog_theme_constant_buttons_min_height>`.
 
-\ **Note:** **AcceptDialog** is invisible by default. To make it visible, call one of the ``popup_*`` methods from :ref:`Window<class_Window>` on the node, such as :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
+\ **Примечание:** По умолчанию **AcceptDialog** не отображается. Чтобы сделать его видимым, вызовите для этого узла один из методов ``popup_*`` класса :ref:`Window<class_Window>`, например :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
 
 .. rst-class:: classref-reftable-group
 

@@ -10,16 +10,16 @@ BoneSpaceAdjuster3D
 
 **继承：** :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Inputs a scale and converts it to the position of a child bone.
+输入一个缩放值，并将其转换为子骨骼的位置。
 
 .. rst-class:: classref-introduction-group
 
 描述
 ----
 
-Inputs a scale and converts it to the position of a child bone. Intended for use in combination with :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>`.
+输入一个缩放值，并将其转换为子骨骼的位置。旨在与 :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` 结合使用。
 
-This modifier repositions child bones to follow the skin transformation by :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` in cases when you want to adjust bone length using :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` or when the bone has multiple child bones.
+当希望使用 :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` 调整骨骼长度，或骨骼具有多个子骨骼时，该修改器会重新定位子骨骼，以跟随由 :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` 产生的蒙皮变换。
 
 .. rst-class:: classref-reftable-group
 
@@ -100,9 +100,9 @@ This modifier repositions child bones to follow the skin transformation by :ref:
 - |void| **set_use_bone_skin_scale_for_all_bones**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **are_all_bones_using_bone_skin_scale**\ (\ )
 
-If ``true``, this modifier processes all bones for which :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` is not ``Vector3(1, 1, 1)``.
+如果为 ``true``\ ，该修改器会处理所有 :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` 不为 ``Vector3(1, 1, 1)`` 的骨骼。
 
-If ``false``, this modifier allows you to configure whether to process bone skin scaling individually in the settings.
+如果为 ``false``\ ，该修改器允许在设置中单独配置是否处理骨骼皮肤缩放。
 
 .. rst-class:: classref-section-separator
 
@@ -131,7 +131,7 @@ If ``false``, this modifier allows you to configure whether to process bone skin
 
 :ref:`int<class_int>` **get_bone**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_get_bone>`
 
-Returns the scaled bone of the setting at ``index``.
+返回位于 ``index`` 处的设置的缩放骨骼。
 
 .. rst-class:: classref-item-separator
 
@@ -143,7 +143,7 @@ Returns the scaled bone of the setting at ``index``.
 
 :ref:`StringName<class_StringName>` **get_bone_name**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_get_bone_name>`
 
-Returns the scaled bone name of the setting at ``index``.
+返回位于 ``index`` 处的设置的缩放骨骼名称。
 
 .. rst-class:: classref-item-separator
 
@@ -155,7 +155,7 @@ Returns the scaled bone name of the setting at ``index``.
 
 :ref:`Vector3<class_Vector3>` **get_bone_scale**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_get_bone_scale>`
 
-Returns the scale of the setting at ``index``.
+返回位于 ``index`` 处的设置的缩放。
 
 .. rst-class:: classref-item-separator
 
@@ -167,7 +167,7 @@ Returns the scale of the setting at ``index``.
 
 :ref:`bool<class_bool>` **is_using_bone_skin_scale**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_is_using_bone_skin_scale>`
 
-Returns whether to use the ``skin_scale`` property of a :ref:`Skeleton3D<class_Skeleton3D>`'s bone of the setting at ``index``.
+返回位于 ``index`` 处的设置是否使用 :ref:`Skeleton3D<class_Skeleton3D>` 骨骼的 ``skin_scale`` 属性。
 
 .. rst-class:: classref-item-separator
 
@@ -179,7 +179,7 @@ Returns whether to use the ``skin_scale`` property of a :ref:`Skeleton3D<class_S
 
 |void| **set_bone**\ (\ index\: :ref:`int<class_int>`, bone\: :ref:`int<class_int>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_bone>`
 
-Sets the scaled bone of the setting at ``index``.
+设置位于 ``index`` 处的设置的缩放骨骼。
 
 .. rst-class:: classref-item-separator
 
@@ -191,7 +191,7 @@ Sets the scaled bone of the setting at ``index``.
 
 |void| **set_bone_name**\ (\ index\: :ref:`int<class_int>`, bone_name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_bone_name>`
 
-Sets the scaled bone name of the setting at ``index``.
+设置位于 ``index`` 处的设置的缩放骨骼名称。
 
 .. rst-class:: classref-item-separator
 
@@ -203,9 +203,9 @@ Sets the scaled bone name of the setting at ``index``.
 
 |void| **set_bone_scale**\ (\ index\: :ref:`int<class_int>`, scale\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_bone_scale>`
 
-When :ref:`is_using_bone_skin_scale()<class_BoneSpaceAdjuster3D_method_is_using_bone_skin_scale>` returns ``false``, sets the scale of the setting at ``index``.
+当 :ref:`is_using_bone_skin_scale()<class_BoneSpaceAdjuster3D_method_is_using_bone_skin_scale>` 返回 ``false`` 时，设置位于 ``index`` 处的设置的缩放。
 
-\ **Note:** The ``scale`` value is recommended to be non-zero.
+\ **注意：**\ 建议将 ``scale`` 设为非零。
 
 .. rst-class:: classref-item-separator
 
@@ -217,7 +217,7 @@ When :ref:`is_using_bone_skin_scale()<class_BoneSpaceAdjuster3D_method_is_using_
 
 |void| **set_use_bone_skin_scale**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_use_bone_skin_scale>`
 
-Sets whether to use the ``skin_scale`` property of a :ref:`Skeleton3D<class_Skeleton3D>`'s bone of the setting at ``index``.
+设置位于 ``index`` 处的设置是否使用 :ref:`Skeleton3D<class_Skeleton3D>` 骨骼的 ``skin_scale`` 属性。
 
 .. |virtual| replace:: :abbr:`virtual (本方法通常需要用户覆盖才能生效。)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

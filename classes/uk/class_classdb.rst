@@ -512,9 +512,9 @@ enum **APIType**: :ref:`🔗<enum_ClassDB_APIType>`
 
 :ref:`bool<class_bool>` **is_class_exposed**\ (\ class\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_ClassDB_method_is_class_exposed>`
 
-Returns whether this ``class`` is exposed or not.
+Повертає, чи є цей ``class`` відкритим для використання.
 
-Godot uses internal and platform specific classes at run time. **ClassDB** is able to work with those and lists them like any other class. This method can be used to filter them out if your use-case requires it.
+Під час виконання Godot використовує внутрішні та специфічні для платформи класи. **ClassDB** може працювати з ними й перелічує їх так само, як будь-які інші класи. Цей метод можна використати, щоб відфільтрувати їх, якщо цього потребує ваш сценарій використання.
 
 .. rst-class:: classref-item-separator
 

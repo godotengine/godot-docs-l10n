@@ -39,7 +39,7 @@ Tutoriales
 
 - :doc:`Usar NavigationServer <../tutorials/navigation/navigation_using_navigationservers>`
 
-- `Demo de Navegación en 3D <https://godotengine.org/asset-library/asset/2743>`__
+- `Demo de Navegación en 3D <https://store.godotengine.org/asset/godot-foundation/navigation-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

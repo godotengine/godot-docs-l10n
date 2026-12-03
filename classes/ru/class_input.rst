@@ -25,9 +25,9 @@ Input
 
 - :doc:`Указатель документации ввода <../tutorials/inputs/index>`
 
-- `2D Dodge The Creeps Демо <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps Демо <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Демоверсия 3D вокселей <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -263,11 +263,11 @@ enum **MouseMode**: :ref:`🔗<enum_Input_MouseMode>`
 
 :ref:`MouseMode<enum_Input_MouseMode>` **MOUSE_MODE_CAPTURED** = ``2``
 
-Captures the mouse. The mouse will be hidden and its position locked at the center of the window manager's window.
+Захватывает мышь. Мышь будет скрыта, а ее положение зафиксировано в центре окна оконного менеджера.
 
-\ **Note:** If you want to process the mouse's movement in this mode, you need to use :ref:`InputEventMouseMotion.relative<class_InputEventMouseMotion_property_relative>` or :ref:`InputEventMouseMotion.screen_relative<class_InputEventMouseMotion_property_screen_relative>`.
+\ **Примечание:** Если вы хотите обрабатывать движение мыши в этом режиме, вам необходимо использовать :ref:`InputEventMouseMotion.relative<class_InputEventMouseMotion_property_relative>` или :ref:`InputEventMouseMotion.screen_relative<class_InputEventMouseMotion_property_screen_relative>`.
 
-\ **Note:** Even when captured, the mouse cursor is still able to press buttons if they overlap with the center of the window.
+\ **Примечание:** Даже после захвата курсор мыши все равно можно нажимать кнопки, если они перекрываются с центром окна.
 
 .. _class_Input_constant_MOUSE_MODE_CONFINED:
 
@@ -550,11 +550,11 @@ enum **CursorShape**: :ref:`🔗<enum_Input_CursorShape>`
 
 |void| **action_press**\ (\ action\: :ref:`StringName<class_StringName>`, strength\: :ref:`float<class_float>` = 1.0\ ) :ref:`🔗<class_Input_method_action_press>`
 
-Simulates pressing the specified input action.
+Имитирует нажатие указанного действия ввода.
 
-The ``strength`` can be used for non-boolean actions, it's ranged between ``0.0`` and ``1.0`` representing the intensity of the given action.
+Параметр ``strength`` может использоваться для действий, не являющихся булевыми; его значение варьируется от ``0.0`` до ``1.0`` и определяет интенсивность выполнения действия.
 
-\ **Note:** This method will not cause any :ref:`Node._input()<class_Node_private_method__input>` calls. It is intended to be used with :ref:`is_action_pressed()<class_Input_method_is_action_pressed>` and :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>`. If you want to simulate ``_input``, use :ref:`parse_input_event()<class_Input_method_parse_input_event>` instead.
+\ **Примечание:** Этот метод не вызывает срабатывание :ref:`Node._input()<class_Node_private_method__input>`. Он предназначен для использования совместно с методами :ref:`is_action_pressed()<class_Input_method_is_action_pressed>` и :ref:`is_action_just_pressed()<class_Input_method_is_action_just_pressed>`. Если вам нужно имитировать событие ``_input``, воспользуйтесь методом :ref:`parse_input_event()<class_Input_method_parse_input_event>`.
 
 .. rst-class:: classref-item-separator
 
@@ -566,7 +566,7 @@ The ``strength`` can be used for non-boolean actions, it's ranged between ``0.0`
 
 |void| **action_release**\ (\ action\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Input_method_action_release>`
 
-Releases the specified input action, if the action is currently pressed.
+Отпускает указанное действие ввода, если в данный момент оно нажато.
 
 .. rst-class:: classref-item-separator
 
@@ -578,9 +578,9 @@ Releases the specified input action, if the action is currently pressed.
 
 |void| **add_joy_mapping**\ (\ mapping\: :ref:`String<class_String>`, update_existing\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_Input_method_add_joy_mapping>`
 
-Adds a new joypad mapping entry (in SDL format) to the mapping database, and optionally updates the already connected devices.
+Добавляет новую запись привязки игрового контроллера (в формате SDL) в базу данных привязок, а также, при необходимости, обновляет настройки уже подключенных устройств.
 
-\ **Note:** See `SDL documentation <https://wiki.libsdl.org/SDL3/SDL_AddGamepadMapping#remarks>`__ for more information about the SDL controller mapping format.
+\ **Примечание:** Дополнительные сведения о формате привязки контроллеров SDL см. в `документации SDL <https://wiki.libsdl.org/SDL3/SDL_AddGamepadMapping#remarks>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -610,9 +610,9 @@ Adds a new joypad mapping entry (in SDL format) to the mapping database, and opt
 
 |void| **flush_buffered_events**\ (\ ) :ref:`🔗<class_Input_method_flush_buffered_events>`
 
-Sends all buffered input events to the game loop. These events may have been buffered as a result of accumulated input (:ref:`use_accumulated_input<class_Input_property_use_accumulated_input>`) or agile input flushing (:ref:`ProjectSettings.input_devices/buffering/agile_event_flushing<class_ProjectSettings_property_input_devices/buffering/agile_event_flushing>`).
+Отправляет все накопленные в буфере события ввода в игровой цикл. Эти события могли быть помещены в буфер в результате накопления ввода (:ref:`use_accumulated_input<class_Input_property_use_accumulated_input>`) или использования механизма гибкой обработки событий ввода (:ref:`ProjectSettings.input_devices/buffering/agile_event_flushing<class_ProjectSettings_property_input_devices/buffering/agile_event_flushing>`).
 
-The engine will already do this itself at key execution points (at least once per frame). However, this can be useful in advanced cases where you want precise control over the timing of event handling.
+Движок выполняет это действие автоматически в ключевые моменты работы (как минимум один раз за кадр). Тем не менее, это может быть полезно в более сложных случаях, когда требуется точный контроль над тем, в какой именно момент обрабатываются события.
 
 .. rst-class:: classref-item-separator
 
@@ -642,9 +642,9 @@ The engine will already do this itself at key execution points (at least once pe
 
 :ref:`float<class_float>` **get_action_raw_strength**\ (\ action\: :ref:`StringName<class_StringName>`, exact_match\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Input_method_get_action_raw_strength>`
 
-Returns a value between ``0.0`` and ``1.0`` representing the raw intensity of the given action, ignoring the action's deadzone. In most cases, you should use :ref:`get_action_strength()<class_Input_method_get_action_strength>` instead.
+Возвращает значение в диапазоне от ``0.0`` до ``1.0``, представляющее исходную интенсивность заданного действия, без учёта «мёртвой зоны» (deadzone) этого действия. В большинстве случаев рекомендуется использовать :ref:`get_action_strength()<class_Input_method_get_action_strength>`.
 
-If ``exact_match`` is ``false``, it ignores additional input modifiers for :ref:`InputEventKey<class_InputEventKey>` and :ref:`InputEventMouseButton<class_InputEventMouseButton>` events, and the direction for :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>` events.
+Если параметр ``exact_match`` имеет значение ``false``, то для событий :ref:`InputEventKey<class_InputEventKey>` и :ref:`InputEventMouseButton<class_InputEventMouseButton>` игнорируются дополнительные модификаторы ввода, а для событий :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>` — направление движения.
 
 .. rst-class:: classref-item-separator
 
@@ -656,9 +656,9 @@ If ``exact_match`` is ``false``, it ignores additional input modifiers for :ref:
 
 :ref:`float<class_float>` **get_action_strength**\ (\ action\: :ref:`StringName<class_StringName>`, exact_match\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Input_method_get_action_strength>`
 
-Returns a value between ``0.0`` and ``1.0`` representing the intensity of the given action. In a joypad, for example, the further away the axis (analog sticks or L2, R2 triggers) is from the dead zone, the closer the value will be to ``1.0``. If the action is mapped to a control that has no axis such as the keyboard, the value returned will be ``0.0`` or ``1.0``.
+Возвращает значение в диапазоне от ``0.0`` до ``1.0``, отражающее интенсивность выполнения заданного действия. Например, при использовании геймпада: чем дальше ось (аналоговые стики или триггеры L2, R2) отклоняется от «мёртвой зоны», тем ближе возвращаемое значение к ``1.0``. Если действие назначено на элемент управления, не имеющий оси (например, клавишу на клавиатуре), то возвращаемое значение будет равно либо ``0.0``, либо ``1.0``.
 
-If ``exact_match`` is ``false``, it ignores additional input modifiers for :ref:`InputEventKey<class_InputEventKey>` and :ref:`InputEventMouseButton<class_InputEventMouseButton>` events, and the direction for :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>` events.
+Если параметр ``exact_match`` имеет значение ``false``, то для событий :ref:`InputEventKey<class_InputEventKey>` и :ref:`InputEventMouseButton<class_InputEventMouseButton>` игнорируются дополнительные модификаторы ввода, а для событий :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>` — направление движения.
 
 .. rst-class:: classref-item-separator
 
@@ -670,9 +670,9 @@ If ``exact_match`` is ``false``, it ignores additional input modifiers for :ref:
 
 :ref:`float<class_float>` **get_axis**\ (\ negative_action\: :ref:`StringName<class_StringName>`, positive_action\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_Input_method_get_axis>`
 
-Returns axis input value by specifying two actions, one negative and one positive.
+Возвращает значение оси, определяемое двумя действиями — одним отрицательным и одним положительным.
 
-This is a shorthand for writing ``Input.get_action_strength("positive_action") - Input.get_action_strength("negative_action")``.
+Это сокращенная запись выражения ``Input.get_action_strength("positive_action") - Input.get_action_strength("negative_action")``.
 
 .. rst-class:: classref-item-separator
 
@@ -712,19 +712,19 @@ This is a shorthand for writing ``Input.get_action_strength("positive_action") -
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns the device's orientation as a :ref:`Quaternion<class_Quaternion>`, using hardware-level sensor fusion for stable, drift-free results. If the device does not support orientation sensing, the method returns :ref:`Quaternion.IDENTITY<class_Quaternion_constant_IDENTITY>`.
+Возвращает ориентацию устройства в виде :ref:`Quaternion<class_Quaternion>`, используя аппаратное объединение данных с датчиков (sensor fusion) для получения стабильных результатов без дрейфа. Если устройство не поддерживает определение ориентации, метод возвращает :ref:`Quaternion.IDENTITY<class_Quaternion_constant_IDENTITY>`.
 
-The returned quaternion represents the rotation from the device coordinate frame to the world coordinate frame. In portrait mode, the device's coordinate system is: X right, Y up, Z towards viewer.
+Возвращаемый кватернион описывает поворот из системы координат устройства в систему координат мира. В портретном режиме система координат устройства выглядит так: ось X направлена вправо, ось Y — вверх, ось Z — на наблюдателя.
 
-\ **Note:** This method only works on Android and iOS. On other platforms, it always returns :ref:`Quaternion.IDENTITY<class_Quaternion_constant_IDENTITY>`.
+\ **Примечание:** Этот метод работает только на Android и iOS. На других платформах он всегда возвращает :ref:`Quaternion.IDENTITY<class_Quaternion_constant_IDENTITY>`.
 
-\ **Note:** For Android, :ref:`ProjectSettings.input_devices/sensors/enable_device_orientation<class_ProjectSettings_property_input_devices/sensors/enable_device_orientation>` must be enabled.
+\ **Примечание:** Для Android необходимо включить параметр :ref:`ProjectSettings.input_devices/sensors/enable_device_orientation<class_ProjectSettings_property_input_devices/sensors/enable_device_orientation>`.
 
 ::
 
     var orientation := Input.get_device_orientation()
     var euler := orientation.get_euler()
-    var roll := euler.z  # Device roll angle in radians.
+    var roll := euler.z  # Угол крена устройства в радианах.
 
 .. rst-class:: classref-item-separator
 
@@ -770,19 +770,19 @@ The returned quaternion represents the rotation from the device coordinate frame
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns the acceleration, including the force of gravity, in m/s² of the joypad's accelerometer sensor, if the joypad has one and it's currently enabled. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`. See also :ref:`get_joy_gravity()<class_Input_method_get_joy_gravity>` and :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`.
+Возвращает ускорение (включая силу тяжести) в м/с², регистрируемое акселерометром игрового контроллера — при условии, что контроллер оснащен таким датчиком и тот в данный момент включен. В противном случае метод возвращает :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`. См. также :ref:`get_joy_gravity()<class_Input_method_get_joy_gravity>` и :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`.
 
-For a joypad held in front of you, the returned axes are defined as follows:
+Если держать игровой контроллер перед собой, оси определяются следующим образом:
 
-+X ... -X: left ... right;
++X ... -X: слева ... справа;
 
-+Y ... -Y: bottom ... top;
++Y ... -Y: снизу ... сверху;
 
-+Z ... -Z: farther ... closer.
++Z ... -Z: дальше ... ближе.
 
-The gravity part value is measured as a vector with length of ``9.8`` away from the center of the Earth, which is a negative Y value.
+Значение гравитации представляется в виде вектора длиной ``9.8``, направленный от центра Земли (что соответствует отрицательному значению по оси Y).
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в операционных системах Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -808,19 +808,19 @@ The gravity part value is measured as a vector with length of ``9.8`` away from 
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns the gravity in m/s² of the joypad's accelerometer sensor, if the joypad has one and it's currently enabled. Otherwise, the method returns :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`. See also :ref:`get_joy_accelerometer()<class_Input_method_get_joy_accelerometer>` and :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`.
+Возвращает значение гравитации (в м/с²) для акселерометра игрового контроллера — при условии, что контроллер оснащен таким датчиком и тот в данный момент включен. В противном случае метод возвращает :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>`. См. также :ref:`get_joy_accelerometer()<class_Input_method_get_joy_accelerometer>` и :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>`.
 
-For a joypad held in front of you, the returned axes are defined as follows:
+Если держать игровой контроллер перед собой, оси определяются следующим образом:
 
-+X ... -X: left ... right;
++X ... -X: слева ... справа;
 
-+Y ... -Y: bottom ... top;
++Y ... -Y: снизу ... сверху;
 
-+Z ... -Z: farther ... closer.
++Z ... -Z: дальше ... ближе.
 
-The gravity part value is measured as a vector with length of ``9.8`` away from the center of the Earth, which is a negative Y value.
+Значение гравитации представляется в виде вектора длиной ``9.8``, направленного от центра Земли (что соответствует отрицательному значению по оси Y).
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в операционных системах Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -832,7 +832,7 @@ The gravity part value is measured as a vector with length of ``9.8`` away from 
 
 :ref:`String<class_String>` **get_joy_guid**\ (\ device\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_Input_method_get_joy_guid>`
 
-Returns an SDL-compatible device GUID on platforms that use gamepad remapping, e.g. ``030000004c050000c405000000010000``. Returns an empty string if it cannot be found. Godot uses SDL's internal mappings, supplemented by community-contributed mappings, to determine gamepad names and mappings based on this GUID.
+Возвращает GUID устройства, совместимый с SDL, для платформ, использующих переназначение кнопок геймпада (например, ``030000004c050000c405000000010000``). Если GUID найти не удается, возвращается пустая строка. Godot использует внутренние схемы сопоставления SDL, дополненные схемами от сообщества, чтобы на основе этого GUID определять названия геймпадов и соответствующие им конфигурации кнопок.
 
 .. rst-class:: classref-item-separator
 
@@ -940,7 +940,7 @@ Z: Угловая скорость вокруг оси Z (крен).
 
 :ref:`String<class_String>` **get_joy_name**\ (\ device\: :ref:`int<class_int>`\ ) :ref:`🔗<class_Input_method_get_joy_name>`
 
-Returns the name of the joypad at the specified device index, e.g. ``PS4 Controller``. Godot uses the `SDL game controller database <https://github.com/gabomdq/SDL_GameControllerDB>`__ to determine gamepad names.
+Возвращает название геймпада по указанному индексу устройства, например: ``PS4 Controller``. Для определения названий геймпадов Godot использует `базу данных игровых контроллеров SDL <https://github.com/gabomdq/SDL_GameControllerDB>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -954,9 +954,9 @@ Returns the name of the joypad at the specified device index, e.g. ``PS4 Control
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns the number of touchpads on the specified joypad, if it has any. Otherwise, the method returns ``0``.
+Возвращает количество сенсорных панелей на указанном геймпаде (если они есть). В противном случае метод возвращает ``0``.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -970,11 +970,11 @@ Returns the number of touchpads on the specified joypad, if it has any. Otherwis
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns the position of the specified finger on the specified touchpad on the joypad. The X and Y values, if the specified finger is touching the specified touchpad, are in the range from ``0.0`` to ``1.0``, with ``(0.0, 0.0)`` representing the top-left corner of the touchpad and ``(1.0, 1.0)`` representing the bottom-right corner.
+Возвращает положение указанного пальца на заданном тачпаде игрового контроллера. Если палец касается тачпада, значения X и Y находятся в диапазоне от ``0.0`` до ``1.0``, где ``(0.0, 0.0)`` соответствует верхнему левому углу тачпада, а ``(1.0, 1.0)`` — правому нижнему углу.
 
-If the joypad doesn't have the specified touchpad or the specified finger is not currently touching the touchpad, this method returns ``Vector2(-1.0, -1.0)``.
+Если на контроллере отсутствует указанный тачпад или палец в данный момент не касается его поверхности, метод возвращает ``Vector2(-1.0, -1.0)``.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в операционных системах Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -988,11 +988,11 @@ If the joypad doesn't have the specified touchpad or the specified finger is not
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns the pressure of the specified finger on the specified touchpad on the joypad. The return value, if the specified finger is touching the specified touchpad, is in the range from ``0.0`` to ``1.0``.
+Возвращает силу нажатия указанного пальца на заданную сенсорную панель игрового контроллера. Если палец касается сенсорной панели, возвращаемое значение находится в диапазоне от ``0.0`` до ``1.0``.
 
-If the joypad doesn't have the specified touchpad or the specified finger is not currently touching the touchpad, this method returns ``-1.0``.
+Если на контроллере отсутствует указанная сенсорная панель или палец в данный момент не касается её, метод возвращает ``-1.0``.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в операционных системах Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1006,11 +1006,11 @@ If the joypad doesn't have the specified touchpad or the specified finger is not
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns an array of finger IDs that are currently touching the specified touchpad on the joypad. If the joypad doesn't have the specified touchpad or no fingers are currently touching this touchpad, this method returns an empty array.
+Возвращает массив идентификаторов пальцев, которые в данный момент касаются указанной сенсорной панели на джойстике. Если на джойстике нет указанной сенсорной панели или в данный момент к этой сенсорной панели не прикасаются пальцы, этот метод возвращает пустой массив.
 
-\ **Note:** To retrieve the positions of the touchpad fingers, use :ref:`get_joy_touchpad_finger_position()<class_Input_method_get_joy_touchpad_finger_position>`.
+\ **Примечание:** Чтобы получить положение пальцев сенсорной панели, используйте :ref:`get_joy_touchpad_finger_position()<class_Input_method_get_joy_touchpad_finger_position>`.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание.** Эта функция поддерживается только в Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1120,11 +1120,11 @@ Returns an array of finger IDs that are currently touching the specified touchpa
 
 :ref:`Vector2<class_Vector2>` **get_vector**\ (\ negative_x\: :ref:`StringName<class_StringName>`, positive_x\: :ref:`StringName<class_StringName>`, negative_y\: :ref:`StringName<class_StringName>`, positive_y\: :ref:`StringName<class_StringName>`, deadzone\: :ref:`float<class_float>` = -1.0\ ) |const| :ref:`🔗<class_Input_method_get_vector>`
 
-Returns an input vector by specifying four actions for the positive and negative X and Y axes.
+Возвращает входной вектор, сформированный на основе четырех действий, соответствующих положительным и отрицательным направлениям осей X и Y.
 
-This method is useful when getting vector input, such as from a joystick, directional pad, arrows, or WASD. The vector has its length limited to ``1.0`` and has a circular deadzone, which is useful for using vector input as movement.
+Этот метод удобен для получения векторного ввода — например, от джойстика, крестовины (D-pad), клавиш со стрелками или клавиш WASD. Длина вектора ограничена значением ``1.0``; также предусмотрена круговая «мертвая зона» (deadzone), что полезно при использовании векторного ввода для управления движением.
 
-By default, the deadzone is automatically calculated from the average of the action deadzones. However, you can override the deadzone to be whatever you want (on the range of ``0.0`` to ``1.0``).
+По умолчанию размер мертвой зоны рассчитывается автоматически как среднее арифметическое мертвых зон отдельных действий. При желании вы можете задать собственное значение мертвой зоны (в диапазоне от ``0.0`` до ``1.0``).
 
 .. rst-class:: classref-item-separator
 
@@ -1152,9 +1152,9 @@ By default, the deadzone is automatically calculated from the average of the act
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns ``true`` if the joypad has motion sensors (gyroscope and/or accelerometer).
+Возвращает ``true``, если геймпад оснащён датчиками движения (гироскопом и/или акселерометром).
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1335,9 +1335,9 @@ Returns ``true`` if the joypad has motion sensors (gyroscope and/or acceleromete
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns ``true`` if automatic calibration is enabled on the joypad's motion sensors. Automatic calibration is enabled by default. See also :ref:`set_joy_motion_sensors_auto_calibration_enabled()<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`.
+Возвращает ``true``, если для датчиков движения геймпада включена автоматическая калибровка. По умолчанию автоматическая калибровка включена. См. также :ref:`set_joy_motion_sensors_auto_calibration_enabled()<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1369,11 +1369,11 @@ Returns ``true`` if automatic calibration is enabled on the joypad's motion sens
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns ``true`` if the joypad's motion sensors are currently being manually calibrated.
+Возвращает ``true``, если датчики движения геймпада в данный момент проходят ручную калибровку.
 
-See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>` for an example on how to use joypad motion sensors and calibration in your games.
+Пример использования датчиков движения геймпада и их калибровки в играх см. в описании метода :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>`.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1387,11 +1387,11 @@ See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_mo
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Returns ``true`` if the requested joypad has motion sensors (gyroscope and/or accelerometer) and they are currently enabled. See also :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>` and :ref:`has_joy_motion_sensors()<class_Input_method_has_joy_motion_sensors>`.
+Возвращает ``true``, если у запрашиваемого геймпада есть датчики движения (гироскоп и/или акселерометр) и в данный момент они включены. См. также :ref:`set_joy_motion_sensors_enabled()<class_Input_method_set_joy_motion_sensors_enabled>` и :ref:`has_joy_motion_sensors()<class_Input_method_has_joy_motion_sensors>`.
 
-See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>` for an example on how to use joypad motion sensors and calibration in your games.
+Пример использования датчиков движения геймпада и их калибровки в играх можно найти в описании метода :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>`.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1666,9 +1666,9 @@ See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_mo
 
 |void| **set_device_orientation**\ (\ value\: :ref:`Quaternion<class_Quaternion>`\ ) :ref:`🔗<class_Input_method_set_device_orientation>`
 
-Sets the device orientation quaternion. Can be used for debugging on devices without a hardware sensor, for example in an editor on a PC.
+Задает кватернион ориентации устройства. Может использоваться для отладки на устройствах, не оснащенных аппаратным датчиком — например, при работе в редакторе на ПК.
 
-\ **Note:** This value can be immediately overwritten by the hardware sensor value on Android and iOS.
+\ **Примечание:** На платформах Android и iOS это значение может быть сразу же перезаписано данными, поступающими с аппаратного датчика.
 
 .. rst-class:: classref-item-separator
 
@@ -1726,13 +1726,13 @@ Sets the device orientation quaternion. Can be used for debugging on devices wit
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Enables or disables automatic calibration of the joypad's gyroscope. Automatic calibration is enabled by default, so most games don't need to call this or perform any calibration.
+Включает или отключает автоматическую калибровку гироскопа геймпада. По умолчанию автоматическая калибровка включена, поэтому в большинстве игр нет необходимости вызывать эту функцию или выполнять калибровку вручную.
 
-While enabled, the gyroscope calibration is continuously refined whenever the joypad is detected to be held still, easing corrections in gradually. This removes the need for a dedicated calibration step in most games and keeps up with calibration drift, e.g. from the controller warming up during play.
+Если функция включена, калибровка гироскопа постоянно уточняется, когда геймпад находится в неподвижном состоянии, при этом корректировки вносятся постепенно. Это избавляет от необходимости проводить отдельную процедуру калибровки в большинстве игр и позволяет компенсировать дрейф калибровки — например, возникающий из-за нагрева контроллера во время игры.
 
-When automatic calibration is disabled, the last calibrated values remain in effect.
+При отключении автоматической калибровки сохраняются последние установленные значения.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в операционных системах Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1764,15 +1764,15 @@ When automatic calibration is disabled, the last calibrated values remain in eff
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Enables or disables the motion sensors (gyroscope and/or accelerometer), if available, on the specified joypad.
+Включает или отключает датчики движения (гироскоп и/или акселерометр) на указанном геймпаде, если они доступны.
 
-While the motion sensors are enabled, the gyroscope is calibrated automatically by default; see :ref:`set_joy_motion_sensors_auto_calibration_enabled()<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`.
+Когда датчики движения включены, гироскоп по умолчанию калибруется автоматически; см. :ref:`set_joy_motion_sensors_auto_calibration_enabled()<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`.
 
-See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>` for an example on how to use joypad motion sensors and calibration in your games.
+Пример использования датчиков движения геймпада и их калибровки в играх можно найти в описании метода :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>`.
 
-It's recommended to disable the motion sensors when they're no longer being used, because otherwise it might drain the controller battery faster.
+Рекомендуется отключать датчики движения, когда они больше не используются, поскольку в противном случае заряд аккумулятора контроллера может расходоваться быстрее.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в операционных системах Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1798,9 +1798,9 @@ It's recommended to disable the motion sensors when they're no longer being used
 
 :ref:`bool<class_bool>` **should_ignore_device**\ (\ vendor_id\: :ref:`int<class_int>`, product_id\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_Input_method_should_ignore_device>`
 
-Queries whether an input device should be ignored or not. Devices can be ignored by setting the environment variable ``SDL_GAMECONTROLLER_IGNORE_DEVICES``. See `SDL documentation <https://wiki.libsdl.org/SDL3/SDL_HINT_GAMECONTROLLER_IGNORE_DEVICES>`__ for more information.
+Позволяет определить, следует ли игнорировать то или иное устройство ввода. Устройства можно добавить в список игнорируемых с помощью переменной окружения ``SDL_GAMECONTROLLER_IGNORE_DEVICES``. Дополнительные сведения см. в `документации SDL <https://wiki.libsdl.org/SDL3/SDL_HINT_GAMECONTROLLER_IGNORE_DEVICES>`__.
 
-\ **Note:** Some 3rd party tools can contribute to the list of ignored devices. For example, *SteamInput* creates virtual devices from physical devices for remapping purposes. To avoid handling the same input device twice, the original device is added to the ignore list.
+\ **Примечание:** Некоторые сторонние инструменты могут дополнять список игнорируемых устройств. Например, *SteamInput* создает виртуальные устройства на основе физических для целей переназначения элементов управления. Чтобы избежать повторной обработки одного и того же устройства ввода, исходное устройство добавляется в список игнорируемых.
 
 .. rst-class:: classref-item-separator
 
@@ -1814,13 +1814,13 @@ Queries whether an input device should be ignored or not. Devices can be ignored
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Starts the process of manually calibrating the specified joypad's gyroscope, if it has one.
+Запускает процесс ручной калибровки гироскопа указанного геймпада (если таковой имеется).
 
-Once a joypad's gyroscope has been calibrated correctly (e.g. laying still on a table without being rotated), :ref:`get_joy_gyroscope()<class_Input_method_get_joy_gyroscope>` will return values close or equal to :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>` when the joypad is not being rotated.
+После того как гироскоп геймпада будет правильно откалиброван (например, когда устройство неподвижно лежит на столе и не вращается), метод :ref:`get_joy_gyroscope()<class_Input_method_get_joy_gyroscope>` будет возвращать значения, близкие к :ref:`Vector3.ZERO<class_Vector3_constant_ZERO>` (или равные ему), в моменты, когда геймпад не вращается.
 
-Since the gyroscope is calibrated automatically by default (see :ref:`set_joy_motion_sensors_auto_calibration_enabled()<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`), most games don't need to calibrate manually. If automatic calibration is enabled, it's paused while the manual calibration is in progress, and resumes when :ref:`stop_joy_motion_sensors_calibration()<class_Input_method_stop_joy_motion_sensors_calibration>` is called.
+Поскольку по умолчанию гироскоп калибруется автоматически (см. :ref:`set_joy_motion_sensors_auto_calibration_enabled()<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`), большинству игр ручная калибровка не требуется. Если автоматическая калибровка включена, то на время выполнения ручной калибровки она приостанавливается и возобновляется после вызова метода :ref:`stop_joy_motion_sensors_calibration()<class_Input_method_stop_joy_motion_sensors_calibration>`.
 
-Here's an example of how to use joypad gyroscope and gyroscope calibration in your games:
+Ниже приведен пример того, как использовать гироскоп геймпада и его калибровку в ваших играх:
 
 
 .. tabs::
@@ -1830,41 +1830,41 @@ Here's an example of how to use joypad gyroscope and gyroscope calibration in yo
     const GYRO_SENSITIVITY = 10.0
 
     func _ready():
-        # In this example we only use the first connected joypad (id 0).
+        # В этом примере мы используем только первый подключённый геймпад (id 0).
         if 0 not in Input.get_connected_joypads():
             return
 
         if not Input.has_joy_motion_sensors(0):
             return
 
-        # We must enable the motion sensors before using them.
+        # Перед использованием датчиков движения их необходимо активировать.
         Input.set_joy_motion_sensors_enabled(0, true)
 
-        # (Tell the users here that they need to put their joypads on a flat surface and wait for confirmation.)
+        # (Скажите пользователям, что им нужно положить свои игровые контроллеры на ровную поверхность и дождаться подтверждения.)
 
-        # Start the calibration process.
+        # Запустите процесс калибровки.
         calibrate_motion()
 
     func _process(delta):
-        # Only move the object if the joypad motion sensors are calibrated.
+        # Перемещайте объект только в том случае, если датчики движения геймпада откалиброваны.
         if Input.is_joy_motion_sensors_calibrated(0):
             move_object(delta)
 
     func calibrate_motion():
         Input.start_joy_motion_sensors_calibration(0)
 
-        # Wait for some time.
+        # Подождите некоторое время.
         await get_tree().create_timer(1.0).timeout
 
         Input.stop_joy_motion_sensors_calibration(0)
-        # The joypad is now calibrated.
+        # Геймпад теперь откалиброван.
 
     func move_object(delta):
         var node: Node3D = ... # Put your node here.
 
         var gyro := Input.get_joy_gyroscope(0)
-        node.rotation.x -= -gyro.y * GYRO_SENSITIVITY * delta # Use rotation around the Y axis (yaw) here.
-        node.rotation.y += -gyro.x * GYRO_SENSITIVITY * delta # Use rotation around the X axis (pitch) here.
+        node.rotation.x -= -gyro.y * GYRO_SENSITIVITY * delta # Используйте здесь вращение вокруг оси Y (рыскание).
+        node.rotation.y += -gyro.x * GYRO_SENSITIVITY * delta # Используйте здесь вращение вокруг оси X (тангаж).
 
  .. code-tab:: csharp
 
@@ -1872,7 +1872,7 @@ Here's an example of how to use joypad gyroscope and gyroscope calibration in yo
 
     public override void _Ready()
     {
-        // In this example we only use the first connected joypad (id 0).
+        // В этом примере мы используем только первый подключённый геймпад (id 0).
         if (!Input.GetConnectedJoypads().Contains(0))
         {
             return;
@@ -1883,18 +1883,18 @@ Here's an example of how to use joypad gyroscope and gyroscope calibration in yo
             return;
         }
 
-        // We must enable the accelerometer and the gyroscope before using them.
+        // Перед использованием акселерометра и гироскопа их необходимо включить.
         Input.SetJoyMotionSensorsEnabled(0, true);
 
-        // (Tell the users here that they need to put their joypads on a flat surface and wait for confirmation.)
+        // (Скажите пользователям, что им нужно положить свои игровые контроллеры на ровную поверхность и дождаться подтверждения.)
 
-        // Start the calibration process.
+        // Запустите процесс калибровки.
         CalibrateMotion();
     }
 
     public override void _Process(double delta)
     {
-        // Only move the object if the joypad motion sensors are calibrated.
+        // Перемещайте объект только в том случае, если датчики движения геймпада откалиброваны.
         if (Input.IsJoyMotionSensorsCalibrated(0))
         {
             MoveObject(delta);
@@ -1905,28 +1905,28 @@ Here's an example of how to use joypad gyroscope and gyroscope calibration in yo
     {
         Input.StartJoyMotionSensorsCalibration(0);
 
-        // Wait for some time.
+        // Подождите некоторое время.
         await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
 
         Input.StopJoyMotionSensorsCalibration(0);
-        // The joypad is now calibrated.
+        // Геймпад теперь откалиброван.
     }
 
     private void MoveObject(double delta)
     {
-        Node3D node = ... ; // Put your object here.
+        Node3D node = ... ; // Поместите сюда свой объект.
         Vector3 gyro = Input.GetJoyGyroscope(0);
         Vector3 rotation = node.Rotation;
-        rotation.X -= -gyro.Y * GyroSensitivity * (float)delta; // Use rotation around the Y axis (yaw) here.
-        rotation.Y += -gyro.X * GyroSensitivity * (float)delta; // Use rotation around the X axis (pitch) here.
+        rotation.X -= -gyro.Y * GyroSensitivity * (float)delta; // Используйте здесь вращение вокруг оси Y (рыскание).
+        rotation.Y += -gyro.X * GyroSensitivity * (float)delta; // Используйте здесь вращение вокруг оси X (тангаж).
         node.Rotation = rotation;
     }
 
 
 
-\ **Note:** Accelerometer sensor doesn't usually require calibration.
+\ **Примечание:** Акселерометр, как правило, не требует калибровки.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1938,21 +1938,21 @@ Here's an example of how to use joypad gyroscope and gyroscope calibration in yo
 
 |void| **start_joy_vibration**\ (\ device\: :ref:`int<class_int>`, weak_magnitude\: :ref:`float<class_float>`, strong_magnitude\: :ref:`float<class_float>`, duration\: :ref:`float<class_float>` = 0\ ) :ref:`🔗<class_Input_method_start_joy_vibration>`
 
-Starts vibrating the joypad. See also :ref:`has_joy_vibration()<class_Input_method_has_joy_vibration>` and :ref:`is_joy_vibrating()<class_Input_method_is_joy_vibrating>`.
+Запускает вибрацию геймпада. См. также :ref:`has_joy_vibration()<class_Input_method_has_joy_vibration>` и :ref:`is_joy_vibrating()<class_Input_method_is_joy_vibrating>`.
 
-Joypads usually come with two rumble motors, a strong and a weak one.
+Геймпады обычно оснащены двумя вибромоторами: слабым и сильным.
 
-\ ``weak_magnitude`` is the strength of the weak motor (between ``0.0`` and ``1.0``).
+\ ``weak_magnitude`` — интенсивность работы слабого мотора (значение от ``0.0`` до ``1.0``).
 
-\ ``strong_magnitude`` is the strength of the strong motor (between ``0.0`` and ``1.0``).
+\ ``strong_magnitude`` — интенсивность работы сильного мотора (значение от ``0.0`` до ``1.0``).
 
-\ ``duration`` is the duration of the effect in seconds (a duration of ``0.0`` will try to play the vibration as long as possible, which is about 65 seconds).
+\ ``duration`` — длительность эффекта в секундах (значение ``0.0`` означает максимально возможную продолжительность вибрации — около 65 секунд).
 
-The vibration can be stopped early by calling :ref:`stop_joy_vibration()<class_Input_method_stop_joy_vibration>`.
+Вибрацию можно остановить досрочно, вызвав :ref:`stop_joy_vibration()<class_Input_method_stop_joy_vibration>`.
 
-See also :ref:`get_joy_vibration_strength()<class_Input_method_get_joy_vibration_strength>` and :ref:`get_joy_vibration_duration()<class_Input_method_get_joy_vibration_duration>`.
+См. также :ref:`get_joy_vibration_strength()<class_Input_method_get_joy_vibration_strength>` и :ref:`get_joy_vibration_duration()<class_Input_method_get_joy_vibration_duration>`.
 
-\ **Note:** For macOS, vibration is only supported in macOS 11 and later. When connected via USB, vibration is only supported for major brand controllers (except Xbox One and Xbox Series X/S controllers) due to macOS limitations.
+\ **Примечание:** В macOS вибрация поддерживается только в версии 11 и новее. При подключении по USB вибрация работает только для контроллеров крупных брендов (за исключением контроллеров Xbox One и Xbox Series X/S) из-за ограничений самой операционной системы macOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1966,11 +1966,11 @@ See also :ref:`get_joy_vibration_strength()<class_Input_method_get_joy_vibration
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Stops the manual calibration process of the specified joypad's motion sensors.
+Останавливает процесс ручной калибровки датчиков движения указанного геймпада.
 
-See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>` for an example on how to use joypad motion sensors and calibration in your games.
+Пример использования датчиков движения геймпада и их калибровки в играх см. в описании метода :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_motion_sensors_calibration>`.
 
-\ **Note:** This feature is only supported on Windows, Linux, macOS, and iOS.
+\ **Примечание:** Эта функция поддерживается только в Windows, Linux, macOS и iOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1994,21 +1994,21 @@ See :ref:`start_joy_motion_sensors_calibration()<class_Input_method_start_joy_mo
 
 |void| **vibrate_handheld**\ (\ duration_ms\: :ref:`int<class_int>` = 500, amplitude\: :ref:`float<class_float>` = -1.0\ ) :ref:`🔗<class_Input_method_vibrate_handheld>`
 
-Starts vibrating the handheld device for the specified duration in milliseconds.
+Запускает вибрацию мобильного устройства на указанный промежуток времени (в миллисекундах).
 
-\ ``amplitude`` is the strength of the vibration, as a value between ``0.0`` and ``1.0``. If set to ``-1.0``, the default vibration strength of the device is used.
+Параметр ``amplitude`` определяет интенсивность вибрации — значение в диапазоне от ``0.0`` до ``1.0``. Если задано значение ``-1.0``, используется стандартная интенсивность вибрации устройства.
 
-\ **Note:** This method is implemented on Android, iOS, and Web. It has no effect on other platforms.
+\ **Примечание:** Этот метод реализован для Android, iOS и веб-платформ. На других платформах он не оказывает никакого эффекта.
 
-\ **Note:** For Android, :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` requires enabling the ``VIBRATE`` permission in the export preset. Otherwise, :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` will have no effect.
+\ **Примечание:** Для Android использование метода :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` требует включения разрешения ``VIBRATE`` в настройках экспорта проекта. В противном случае метод :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` не сработает.
 
-\ **Note:** For iOS, specifying the duration is only supported in iOS 13 and later.
+\ **Примечание:** На iOS возможность указания длительности вибрации поддерживается только в версии iOS 13 и новее.
 
-\ **Note:** For Web, the amplitude cannot be changed.
+\ **Примечание:** В веб-версиях изменить интенсивность вибрации (амплитуду) невозможно.
 
-\ **Note:** Some web browsers such as Safari and Firefox for Android do not support :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>`.
+\ **Примечание:** Некоторые веб-браузеры, например Safari и Firefox для Android, не поддерживают метод :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>`.
 
-\ **Note:** Device settings such as vibration on/off, "do not disturb" mode or specific haptic feedback on/off may prevent :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` effects.
+\ **Примечание:** На работу метода :ref:`vibrate_handheld()<class_Input_method_vibrate_handheld>` могут влиять настройки самого устройства: например, отключенная вибрация, режим «Не беспокоить» или настройки тактильной отдачи (haptic feedback).
 
 .. rst-class:: classref-item-separator
 

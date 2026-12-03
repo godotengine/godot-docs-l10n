@@ -31,7 +31,7 @@ Tutoriels
 
 - :doc:`Truquer l’illumination globale <../tutorials/3d/global_illumination/faking_global_illumination>`
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

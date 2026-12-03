@@ -14,7 +14,7 @@ Marker2D
 Опис
 --------
 
-Generic 2D position hint for editing. This is like a plain :ref:`Node2D<class_Node2D>`, but it displays as a cross in the 2D editor.
+Універсальна підказка 2D-позиції для редагування. Подібна до звичайного :ref:`Node2D<class_Node2D>`, але в 2D-редакторі відображається як хрестик.
 
 .. rst-class:: classref-reftable-group
 

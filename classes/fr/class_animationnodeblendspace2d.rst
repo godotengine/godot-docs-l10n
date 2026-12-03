@@ -46,7 +46,7 @@ Tutoriels
 
 - :doc:`Utiliser les AnimationTree <../tutorials/animation/animation_tree>`
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -198,7 +198,7 @@ Inactive animations are frozen and do not advance.
 
 :ref:`SyncMode<enum_AnimationNodeBlendSpace2D_SyncMode>` **SYNC_MODE_INDEPENDENT** = ``1``
 
-Inactive animations advance with a weight of ``0``. This is equivalent to the previous ``sync = true`` behavior.
+Les animations inactives avancent avec un poids de ``0``. Ceci est équivalent au comportement ``sync = true`` précédent.
 
 .. _class_AnimationNodeBlendSpace2D_constant_SYNC_MODE_CYCLIC_MUTABLE:
 

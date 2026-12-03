@@ -14,9 +14,9 @@ EditorContextMenuPlugin
 Описание
 ----------------
 
-**EditorContextMenuPlugin** allows for the addition of custom options in the editor's context menu. Register them with :ref:`EditorPlugin.add_context_menu_plugin()<class_EditorPlugin_method_add_context_menu_plugin>`.
+**EditorContextMenuPlugin** позволяет добавлять пользовательские опции в контекстное меню редактора. Зарегистрируйте их с помощью метода :ref:`EditorPlugin.add_context_menu_plugin()<class_EditorPlugin_method_add_context_menu_plugin>`.
 
-See :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` for the list of available areas where context menu plugins are supported.
+Список доступных областей, в которых поддерживаются плагины для контекстного меню, можно найти в :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -61,9 +61,9 @@ enum **ContextMenuSlot**: :ref:`🔗<enum_EditorContextMenuPlugin_ContextMenuSlo
 
 :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_SCENE_TREE** = ``0``
 
-Context menu of Scene dock. The data :ref:`Dictionary<class_Dictionary>` contains:
+Контекстное меню панели «Сцена» (Scene dock). Данные :ref:`Dictionary<class_Dictionary>` содержат:
 
-\ ``&"selected_nodes": Array[Node]`` - The list of currently selected nodes (same as :ref:`EditorSelection.get_top_selected_nodes()<class_EditorSelection_method_get_top_selected_nodes>`).
+\ ``&"selected_nodes": Array[Node]`` — список выбранных в данный момент узлов (аналогично :ref:`EditorSelection.get_top_selected_nodes()<class_EditorSelection_method_get_top_selected_nodes>`).
 
 .. _class_EditorContextMenuPlugin_constant_CONTEXT_SLOT_FILESYSTEM:
 
@@ -71,9 +71,9 @@ Context menu of Scene dock. The data :ref:`Dictionary<class_Dictionary>` contain
 
 :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_FILESYSTEM** = ``1``
 
-Context menu of FileSystem dock. The data :ref:`Dictionary<class_Dictionary>` contains:
+Контекстное меню панели Файловая Система. Данные :ref:`Dictionary<class_Dictionary>` содержат:
 
-\ ``&"selected_files": PackedStringArray`` - The list of selected files.
+\ ``&"selected_files": PackedStringArray`` — список выбранных файлов.
 
 .. _class_EditorContextMenuPlugin_constant_CONTEXT_SLOT_SCRIPT_EDITOR:
 
@@ -81,11 +81,11 @@ Context menu of FileSystem dock. The data :ref:`Dictionary<class_Dictionary>` co
 
 :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_SCRIPT_EDITOR** = ``2``
 
-Context menu of Script editor's script tabs and Shader editor's shader tabs. The data :ref:`Dictionary<class_Dictionary>` contains:
+Контекстное меню вкладок скриптов в редакторе скриптов (Script editor) и вкладок шейдеров в редакторе шейдеров (Shader editor). Данные :ref:`Dictionary<class_Dictionary>` содержат:
 
-\ ``&"selected_resource": Resource`` - The currently selected resource. Can be a :ref:`Script<class_Script>`, a :ref:`Shader<class_Shader>`, a text file, or ``null`` in case of help pages.
+\ ``&"selected_resource": Resource`` — выбранный в данный момент ресурс. Это может быть :ref:`Script<class_Script>`, :ref:`Shader<class_Shader>`, текстовый файл или ``null``, если открыта страница справки.
 
-\ ``&"path": String`` - The path of the selected file. If a help page is selected, the path will be the name of the opened class, prefixed with ``help:``.
+\ ``&"path": String`` — путь к выбранному файлу. Если выбрана страница справки, путь будет представлять собой имя открытого класса с префиксом ``help:``.
 
 .. _class_EditorContextMenuPlugin_constant_CONTEXT_SLOT_FILESYSTEM_CREATE:
 
@@ -93,11 +93,11 @@ Context menu of Script editor's script tabs and Shader editor's shader tabs. The
 
 :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_FILESYSTEM_CREATE** = ``3``
 
-The "Create..." submenu of FileSystem dock's context menu, or the "New" section of the main context menu when empty space is clicked. The data :ref:`Dictionary<class_Dictionary>` contains:
+Подменю «Создать...» (Create...) в контекстном меню панели «Файловая система» (FileSystem) либо раздел «Новый» (New) в основном контекстном меню, которое появляется при щелчке по пустому пространству. Данные :ref:`Dictionary<class_Dictionary>` содержат:
 
-\ ``&"base_directory": String`` - Path to the base directory where a file should be created.
+\ ``&"base_directory": String`` — путь к базовой директории, в которой должен быть создан файл.
 
-\ ``&"needs_prefix": bool`` - Whether the option needs a "New" prefix (for consistency with native options).
+\ ``&"needs_prefix": bool`` — указывает, требуется ли для данного варианта префикс «Новый» (New) (для единообразия со стандартными опциями).
 
 ::
 
@@ -113,11 +113,11 @@ The "Create..." submenu of FileSystem dock's context menu, or the "New" section 
 
 :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_SCRIPT_EDITOR_CODE** = ``4``
 
-Context menu of Script editor's code editor. The data :ref:`Dictionary<class_Dictionary>` contains:
+Контекстное меню редактора кода в редакторе скриптов. Данные :ref:`Dictionary<class_Dictionary>` содержат:
 
-\ ``&"code_edit": CodeEdit`` - The code editor instance.
+\ ``&"code_edit": CodeEdit`` — экземпляр редактора кода.
 
-\ ``&"file_path": String`` - Path to the currently edited file.
+\ ``&"file_path": String`` — путь к редактируемому в данный момент файлу.
 
 .. _class_EditorContextMenuPlugin_constant_CONTEXT_SLOT_SCENE_TABS:
 
@@ -125,9 +125,9 @@ Context menu of Script editor's code editor. The data :ref:`Dictionary<class_Dic
 
 :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_SCENE_TABS** = ``5``
 
-Context menu of scene tabs. The data :ref:`Dictionary<class_Dictionary>` contains:
+Контекстное меню вкладок сцен. Данные :ref:`Dictionary<class_Dictionary>` содержат:
 
-\ ``&"selected_scene": String`` - Scene path of the selected/clicked scene tab. Empty if empty space was clicked.
+\ ``&"selected_scene": String`` — путь к выбранной (или той, по которой был выполнен клик) вкладке сцены. Если клик был выполнен по пустому пространству, значение будет пустым.
 
 .. _class_EditorContextMenuPlugin_constant_CONTEXT_SLOT_2D_EDITOR:
 
@@ -135,11 +135,11 @@ Context menu of scene tabs. The data :ref:`Dictionary<class_Dictionary>` contain
 
 :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_2D_EDITOR** = ``6``
 
-Context menu of the 2D editor's viewport. The data :ref:`Dictionary<class_Dictionary>` contains:
+Контекстное меню области просмотра 2D-редактора. Данные :ref:`Dictionary<class_Dictionary>` содержат:
 
-\ ``&"hovered_nodes": Array[CanvasItem]`` - The :ref:`CanvasItem<class_CanvasItem>` nodes under the cursor.
+\ ``&"hovered_nodes": Array[CanvasItem]`` — узлы :ref:`CanvasItem<class_CanvasItem>`, находящиеся под курсором.
 
-\ ``&"mouse_position": Vector2`` - The local mouse position in the 2D scene.
+\ ``&"mouse_position": Vector2`` — локальная позиция мыши в 2D-сцене.
 
 .. _class_EditorContextMenuPlugin_constant_CONTEXT_SLOT_INSPECTOR_PROPERTY:
 
@@ -147,13 +147,13 @@ Context menu of the 2D editor's viewport. The data :ref:`Dictionary<class_Dictio
 
 :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` **CONTEXT_SLOT_INSPECTOR_PROPERTY** = ``7``
 
-Context menu of an editor property in the inspector. The data :ref:`Dictionary<class_Dictionary>` contains:
+Контекстное меню свойства редактора в инспекторе. Данные :ref:`Dictionary<class_Dictionary>` содержат:
 
-\ ``&"property": EditorProperty`` - The clicked :ref:`EditorProperty<class_EditorProperty>` object.
+\ ``&"property": EditorProperty`` — объект :ref:`EditorProperty<class_EditorProperty>`, по которому был выполнен клик.
 
-\ ``&"object": Object`` - The object edited by the inspector.
+\ ``&"object": Object`` — объект, редактируемый в инспекторе.
 
-\ ``&"property_name": StringName`` - The name of the object's property that was clicked.
+\ ``&"property_name": StringName`` — имя свойства объекта, по которому был выполнен клик.
 
 .. rst-class:: classref-section-separator
 
@@ -170,7 +170,7 @@ Context menu of an editor property in the inspector. The data :ref:`Dictionary<c
 
 |void| **_get_menu_options**\ (\ data\: :ref:`Dictionary<class_Dictionary>`\[:ref:`StringName<class_StringName>`, :ref:`Variant<class_Variant>`\]\ ) |virtual| :ref:`🔗<class_EditorContextMenuPlugin_private_method__get_menu_options>`
 
-Called when creating a context menu, custom options can be added by using the :ref:`add_context_menu_item()<class_EditorContextMenuPlugin_method_add_context_menu_item>` or :ref:`add_context_menu_item_from_shortcut()<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>` functions. ``data`` contains the context data, which differs depending on the context menu slot. See the descriptions of :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>` for more information.
+Вызывается при создании контекстного меню; пользовательские опции можно добавить с помощью функций :ref:`add_context_menu_item()<class_EditorContextMenuPlugin_method_add_context_menu_item>` или :ref:`add_context_menu_item_from_shortcut()<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>`. Параметр ``data`` содержит контекстные данные, состав которых зависит от того, для какого элемента (слота) контекстного меню выполняется вызов. Дополнительные сведения см. в описании :ref:`ContextMenuSlot<enum_EditorContextMenuPlugin_ContextMenuSlot>`.
 
 .. rst-class:: classref-item-separator
 
@@ -184,7 +184,7 @@ Called when creating a context menu, custom options can be added by using the :r
 
 **Устарело:** Use :ref:`_get_menu_options()<class_EditorContextMenuPlugin_private_method__get_menu_options>` instead.
 
-**Note:** Implementing this method makes the shortcut callbacks receive legacy data (for compatibility reasons).
+**Примечание:** При использовании этого метода обратные вызовы для сочетаний клавиш получают устаревшие данные (в целях совместимости).
 
 .. rst-class:: classref-item-separator
 
@@ -196,14 +196,14 @@ Called when creating a context menu, custom options can be added by using the :r
 
 |void| **add_context_menu_item**\ (\ name\: :ref:`String<class_String>`, callback\: :ref:`Callable<class_Callable>`, icon\: :ref:`Texture2D<class_Texture2D>` = null\ ) :ref:`🔗<class_EditorContextMenuPlugin_method_add_context_menu_item>`
 
-Add custom option to the context menu of the plugin's specified slot. ``callback`` should be a method that takes a single argument of type :ref:`Dictionary<class_Dictionary>`. It will be called when the option is activated and the data received in the callback is the same as in :ref:`_get_menu_options()<class_EditorContextMenuPlugin_private_method__get_menu_options>`.
+Добавляет пользовательский пункт в контекстное меню для указанного слота плагина. Параметр ``callback`` должен представлять собой метод, принимающий один аргумент типа :ref:`Dictionary<class_Dictionary>`. Этот метод будет вызван при выборе данного пункта меню; при этом в него будут переданы те же данные, что и в :ref:`_get_menu_options()<class_EditorContextMenuPlugin_private_method__get_menu_options>`.
 
 ::
 
     func _get_menu_options(data):
         add_context_menu_item("File Custom options", handle, ICON)
 
-If you want to assign shortcut to the menu item, use :ref:`add_context_menu_item_from_shortcut()<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>` instead.
+Если вы хотите назначить сочетание клавиш для пункта меню, используйте вместо этого :ref:`add_context_menu_item_from_shortcut()<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>`.
 
 .. rst-class:: classref-item-separator
 
@@ -215,7 +215,7 @@ If you want to assign shortcut to the menu item, use :ref:`add_context_menu_item
 
 |void| **add_context_menu_item_from_shortcut**\ (\ name\: :ref:`String<class_String>`, shortcut\: :ref:`Shortcut<class_Shortcut>`, icon\: :ref:`Texture2D<class_Texture2D>` = null\ ) :ref:`🔗<class_EditorContextMenuPlugin_method_add_context_menu_item_from_shortcut>`
 
-Add custom option to the context menu of the plugin's specified slot. The option will have the ``shortcut`` assigned and reuse its callback. The shortcut has to be registered beforehand with :ref:`add_menu_shortcut()<class_EditorContextMenuPlugin_method_add_menu_shortcut>`.
+Добавьте пользовательский пункт в контекстное меню указанного слота плагина. Этот пункт будет связан с заданным сочетанием клавиш (``shortcut``) и использовать соответствующий ему обратный вызов (callback). Сочетание клавиш должно быть предварительно зарегистрировано с помощью метода :ref:`add_menu_shortcut()<class_EditorContextMenuPlugin_method_add_menu_shortcut>`.
 
 ::
 
@@ -235,7 +235,7 @@ Add custom option to the context menu of the plugin's specified slot. The option
 
 |void| **add_context_submenu_item**\ (\ name\: :ref:`String<class_String>`, menu\: :ref:`PopupMenu<class_PopupMenu>`, icon\: :ref:`Texture2D<class_Texture2D>` = null\ ) :ref:`🔗<class_EditorContextMenuPlugin_method_add_context_submenu_item>`
 
-Add a submenu to the context menu of the plugin's specified slot. The submenu is not automatically handled, you need to connect to its signals yourself. Also the submenu is freed on every popup, so provide a new :ref:`PopupMenu<class_PopupMenu>` every time.
+Добавьте подменю в контекстное меню для указанного слота плагина. Подменю не обрабатывается автоматически — вам потребуется самостоятельно подключиться к его сигналам. Кроме того, подменю удаляется при каждом открытии контекстного меню, поэтому каждый раз необходимо предоставлять новый экземпляр :ref:`PopupMenu<class_PopupMenu>`.
 
 ::
 
@@ -257,7 +257,7 @@ Add a submenu to the context menu of the plugin's specified slot. The submenu is
 
 |void| **add_menu_shortcut**\ (\ shortcut\: :ref:`Shortcut<class_Shortcut>`, callback\: :ref:`Callable<class_Callable>`\ ) :ref:`🔗<class_EditorContextMenuPlugin_method_add_menu_shortcut>`
 
-Registers a shortcut associated with the plugin's context menu. This method should be called once (e.g. in the plugin's :ref:`Object._init()<class_Object_private_method__init>`). ``callback`` will be called when user presses the specified ``shortcut`` while the menu's context is in effect (e.g. FileSystem dock is focused). Callback should take single data :ref:`Dictionary<class_Dictionary>`, same as in :ref:`add_context_menu_item()<class_EditorContextMenuPlugin_method_add_context_menu_item>`.
+Регистрирует сочетание клавиш, связанное с контекстным меню плагина. Этот метод следует вызывать один раз (например, в методе :ref:`Object._init()<class_Object_private_method__init>` плагина). ``callback`` будет вызван, когда пользователь нажмет указанное сочетание клавиш (``shortcut``) в тот момент, когда контекст меню активен (например, когда в фокусе находится панель файловой системы — FileSystem dock). Обратный вызов (callback) должен принимать один аргумент — :ref:`Dictionary<class_Dictionary>` с данными; формат такой же, как в методе :ref:`add_context_menu_item()<class_EditorContextMenuPlugin_method_add_context_menu_item>`.
 
 ::
 

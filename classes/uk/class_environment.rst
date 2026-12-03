@@ -35,9 +35,9 @@ Environment
 
 - :doc:`Висока динамічна підсвічування діапазону <../tutorials/3d/high_dynamic_range>`
 
-- `3D Матеріал Тестери Демо <https://godotengine.org/asset-library/asset/2742>`__
+- `3D Матеріал Тестери Демо <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

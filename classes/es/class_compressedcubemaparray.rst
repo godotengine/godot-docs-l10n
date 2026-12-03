@@ -28,7 +28,7 @@ Un array de cubemap que se carga desde un archivo ``.ccubearray``. Este formato 
 
 Solo **VRAM Comprimida** reduce realmente el uso de memoria en la GPU. Los métodos de compresión **Sin pérdida** y **Con pérdida** reducirán el almacenamiento necesario en el disco, pero no reducirán el uso de memoria en la GPU, ya que la textura se envía a la GPU sin comprimir.
 
-El uso de **VRAM Comprimida** también mejora los tiempos de carga, ya que las texturas comprimidas en VRAM se cargan más rápido en comparación con las texturas que utilizan compresión sin pérdida o con pérdida. La compresión VRAM puede mostrar artefactos notables y está destinada a ser utilizada para el renderizado 3D, no 2D.
+El uso de **VRAM Comprimida** también mejora los tiempos de carga, ya que las texturas comprimidas en VRAM se cargan más rápido en comparación con las texturas que utilizan compresión sin pérdida o con pérdida. La compresión de VRAM puede mostrar artefactos notables y está destinada a ser utilizada para el renderizado 3D, no 2D.
 
 Véase :ref:`CubemapArray<class_CubemapArray>` para obtener una descripción general de los arrays de cubemap.
 

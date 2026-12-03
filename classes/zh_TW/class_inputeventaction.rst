@@ -25,9 +25,9 @@ InputEventAction
 
 - `使用 InputEvent：動作 <../tutorials/inputs/inputevent.html#actions>`__
 
-- `2D Dodge The Creeps 範例 <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps 範例 <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `3D 體素示範 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -25,11 +25,11 @@ Una forma cilindrica 3D, progettata per l'uso in fisica. Solitamente utilizzata 
 Tutorial
 ----------------
 
-- `Demo di sparatutto in terza persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo di sparatutto in terza persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
-- `Demo dei test di fisica 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo dei test di fisica 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Demo di voxel 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

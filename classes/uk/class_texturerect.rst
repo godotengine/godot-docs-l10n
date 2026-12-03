@@ -14,16 +14,16 @@ TextureRect
 Опис
 --------
 
-A control that displays a texture, for example an icon inside a GUI. The texture's placement can be controlled with the :ref:`stretch_mode<class_TextureRect_property_stretch_mode>` property. It can scale, tile, or stay centered inside its bounding rectangle.
+Елемент управління, що відображає текстуру, наприклад, піктограму в графічному інтерфейсі користувача. Розташування текстури можна регулювати за допомогою властивості :ref:`stretch_mode<class_TextureRect_property_stretch_mode>`. Вона може масштабуватися, повторюватися або залишатися відцентрованою всередині обмежувального прямокутника.
 
-By default, the minimum size of **TextureRect** is equal to the assigned :ref:`texture<class_TextureRect_property_texture>`'s size. If you want it to be smaller, set :ref:`expand_mode<class_TextureRect_property_expand_mode>` to :ref:`EXPAND_IGNORE_SIZE<class_TextureRect_constant_EXPAND_IGNORE_SIZE>`.
+За замовчуванням мінімальний розмір **TextureRect** дорівнює розміру призначеної :ref:`texture<class_TextureRect_property_texture>`. Якщо ви хочете, щоб він був меншим, встановіть для :ref:`expand_mode<class_TextureRect_property_expand_mode>` значення :ref:`EXPAND_IGNORE_SIZE<class_TextureRect_constant_EXPAND_IGNORE_SIZE>`.
 
 .. rst-class:: classref-introduction-group
 
 Посібники
 ------------------
 
-- `Демонстрація 3D вокселів <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

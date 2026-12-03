@@ -893,11 +893,11 @@ enum **AfterGUIInput**: :ref:`🔗<enum_EditorPlugin_AfterGUIInput>`
 
 :ref:`String<class_String>` **_get_plugin_name**\ (\ ) |virtual| |const| :ref:`🔗<class_EditorPlugin_private_method__get_plugin_name>`
 
-Override this method in your plugin to provide the name of the plugin when displayed in the Godot editor.
+Перевизначте цей метод у своєму плагіні, щоб указати назву плагіна, яка відображатиметься в редакторі Godot.
 
-For main screen plugins, this appears at the top of the screen, to the right of the "2D", "3D", "Script", "Game", and "Asset Store" buttons.
+Для плагінів головного екрана вона з'являється у верхній частині екрана праворуч від кнопок «2D», «3D», «Скрипт», «Гра» та «Магазин ресурсів».
 
-\ **Note:** Main screen plugins should instead use :ref:`EditorDock.title<class_EditorDock_property_title>` of a main screen dock.
+\ **Примітка:** Плагінам головного екрана натомість слід використовувати :ref:`EditorDock.title<class_EditorDock_property_title>` доку головного екрана.
 
 .. rst-class:: classref-item-separator
 
@@ -1007,9 +1007,9 @@ For main screen plugins, this appears at the top of the screen, to the right of 
 
 **Застаріло:** Use :ref:`add_dock()<class_EditorPlugin_method_add_dock>` instead, with :ref:`EditorDock.default_slot<class_EditorDock_property_default_slot>` set to :ref:`EditorDock.DOCK_SLOT_MAIN_SCREEN<class_EditorDock_constant_DOCK_SLOT_MAIN_SCREEN>`.
 
-Return ``true`` if this is a main screen editor plugin (it goes in the workspace selector together with **2D**, **3D**, **Script**, **Game**, and **Asset Store**).
+Повертає ``true``, якщо це плагін редактора головного екрана (він з’являється у виборі робочого простору разом із **2D**, **3D**, **Script**, **Game** і **Asset Store**).
 
-You can add a main screen dock by using :ref:`EditorDock<class_EditorDock>` with :ref:`EditorDock.DOCK_LAYOUT_MAIN_SCREEN<class_EditorDock_constant_DOCK_LAYOUT_MAIN_SCREEN>` as available layout.
+Панель головного екрана можна додати за допомогою :ref:`EditorDock<class_EditorDock>`, указавши :ref:`EditorDock.DOCK_LAYOUT_MAIN_SCREEN<class_EditorDock_constant_DOCK_LAYOUT_MAIN_SCREEN>` як доступне компонування.
 
 .. rst-class:: classref-item-separator
 
@@ -1133,11 +1133,11 @@ You can add a main screen dock by using :ref:`EditorDock<class_EditorDock>` with
 
 **Застаріло:** Use :ref:`add_dock()<class_EditorPlugin_method_add_dock>` instead, with :ref:`EditorDock.default_slot<class_EditorDock_property_default_slot>` set to :ref:`EditorDock.DOCK_SLOT_BOTTOM<class_EditorDock_constant_DOCK_SLOT_BOTTOM>`.
 
-Adds a control to the bottom panel (together with Output, Debug, Animation, etc.). Returns a reference to a button that is outside the scene tree. It's up to you to hide/show the button when needed. When your plugin is deactivated, make sure to remove your custom control with :ref:`remove_control_from_bottom_panel()<class_EditorPlugin_method_remove_control_from_bottom_panel>` and free it with :ref:`Node.queue_free()<class_Node_method_queue_free>`.
+Додає елемент керування до нижньої панелі (разом із Output, Debug, Animation тощо). Повертає посилання на кнопку, яка знаходиться поза деревом сцени. Ви самі вирішуєте, чи приховувати/показувати кнопку за потреби. Коли ваш плагін деактивовано, обов’язково видаліть свій власний елемент керування за допомогою :ref:`remove_control_from_bottom_panel()<class_EditorPlugin_method_remove_control_from_bottom_panel>` та звільніть його за допомогою :ref:`Node.queue_free()<class_Node_method_queue_free>`.
 
-\ ``shortcut`` is a shortcut that, when activated, will toggle the bottom panel's visibility. The shortcut object is only set when this control is added to the bottom panel.
+\ ``shortcut`` – це ярлик, який при активації перемикатиме видимість нижньої панелі. Об’єкт shortcut встановлюється лише тоді, коли цей елемент керування додано до нижньої панелі.
 
-\ **Note:** See the default editor bottom panel shortcuts in the Editor Settings for inspiration. By convention, they all use the :kbd:`Alt` modifier.
+\ **Примітка** Дивіться стандартні ярлики нижньої панелі редактора в налаштуваннях редактора для натхнення. За домовленістю, всі вони використовують модифікатор :kbd:`Alt`.
 
 .. rst-class:: classref-item-separator
 

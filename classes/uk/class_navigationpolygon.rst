@@ -73,7 +73,7 @@ NavigationPolygon
 
 - :doc:`Використання навігації <../tutorials/navigation/navigation_using_navigationmeshes>`
 
-- `Навігація Polygon 2D демо <https://godotengine.org/asset-library/asset/2722>`__
+- `Навігація Polygon 2D демо <https://store.godotengine.org/asset/godot-foundation/navigation-polygon-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

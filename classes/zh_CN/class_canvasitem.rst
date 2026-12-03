@@ -35,7 +35,7 @@ CanvasItem
 
 - :doc:`2D 中的自定义绘图 <../tutorials/2d/custom_drawing_in_2d>`
 
-- `音频频谱可视化演示 <https://godotengine.org/asset-library/asset/2762>`__
+- `音频频谱可视化演示 <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -7,14 +7,14 @@ OpenXRSpatialContainerExtension
 
 **Успадковує:** :ref:`OpenXRExtensionWrapper<class_OpenXRExtensionWrapper>` **<** :ref:`Object<class_Object>`
 
-OpenXR extension that handles spatial containers.
+Розширення OpenXR, яке обробляє просторові об'єкти.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-OpenXR extension that handles spatial containers. Enabling this extension will automatically create a main spatial container, and update the lifecycle of the XR application.
+Розширення OpenXR, яке обробляє просторові контейнери. Увімкнення цього розширення автоматично створить головний просторовий контейнер і оновлюватиме життєвий цикл XR-застосунку.
 
 .. rst-class:: classref-reftable-group
 
@@ -55,7 +55,7 @@ OpenXR extension that handles spatial containers. Enabling this extension will a
 
 **spatial_container_bounds_changed**\ (\ spatial_container_rid\: :ref:`RID<class_RID>`, spatial_container_infinite_bounds\: :ref:`bool<class_bool>`, spatial_container_bounds_mode\: :ref:`int<class_int>`, spatial_container_bounds\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_changed>`
 
-Emitted when the bounds of the spatial container specified by ``spatial_container_rid`` are updated.
+Випромінюється, коли оновлюються межі просторового контейнера, указаного через ``spatial_container_rid``.
 
 .. rst-class:: classref-item-separator
 
@@ -67,7 +67,7 @@ Emitted when the bounds of the spatial container specified by ``spatial_containe
 
 **spatial_container_bounds_mode_request_denied**\ (\ spatial_container_rid\: :ref:`RID<class_RID>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_mode_request_denied>`
 
-Emitted when a request to update the bounds mode of the spatial container specified by ``spatial_container_rid`` is denied by the runtime.
+Випромінюється, коли середовище виконання відхиляє запит на оновлення режиму меж просторового контейнера, указаного через ``spatial_container_rid``.
 
 .. rst-class:: classref-item-separator
 
@@ -79,7 +79,7 @@ Emitted when a request to update the bounds mode of the spatial container specif
 
 **spatial_container_closed**\ (\ spatial_container_rid\: :ref:`RID<class_RID>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_signal_spatial_container_closed>`
 
-Emitted when the spatial container specified by ``spatial_container_rid`` is closed.
+Випромінюється, коли просторовий контейнер, указаний через ``spatial_container_rid``, закривається.
 
 .. rst-class:: classref-item-separator
 
@@ -91,7 +91,7 @@ Emitted when the spatial container specified by ``spatial_container_rid`` is clo
 
 **spatial_container_interactable_changed**\ (\ spatial_container_rid\: :ref:`RID<class_RID>`, spatial_container_interactable\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_signal_spatial_container_interactable_changed>`
 
-Emitted when the interactability of the spatial container specified by ``spatial_container_rid`` is updated.
+Випромінюється, коли оновлюється можливість взаємодії з просторовим контейнером, указаним через ``spatial_container_rid``.
 
 .. rst-class:: classref-item-separator
 
@@ -103,7 +103,7 @@ Emitted when the interactability of the spatial container specified by ``spatial
 
 **spatial_container_visible_changed**\ (\ spatial_container_rid\: :ref:`RID<class_RID>`, spatial_container_visible\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_signal_spatial_container_visible_changed>`
 
-Emitted when the visibility of the spatial container specified by ``spatial_container_rid`` is updated.
+Випромінюється, коли оновлюється видимість просторового контейнера, указаного через ``spatial_container_rid``.
 
 .. rst-class:: classref-item-separator
 
@@ -115,7 +115,7 @@ Emitted when the visibility of the spatial container specified by ``spatial_cont
 
 **spatial_container_visible_request_denied**\ (\ spatial_container_rid\: :ref:`RID<class_RID>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_signal_spatial_container_visible_request_denied>`
 
-Emitted when the runtime denies the visibility request of the spatial container specified by ``spatial_container_rid``.
+Випромінюється, коли середовище виконання відхиляє запит на зміну видимості просторового контейнера, указаного через ``spatial_container_rid``.
 
 .. rst-class:: classref-section-separator
 
@@ -132,7 +132,7 @@ Emitted when the runtime denies the visibility request of the spatial container 
 
 :ref:`Vector3<class_Vector3>` **get_spatial_container_bounds**\ (\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_method_get_spatial_container_bounds>`
 
-Retrieves the bounds of the main spatial container.
+Повернути межі даної м’якого тіла у глобальних координатах.
 
 .. rst-class:: classref-item-separator
 
@@ -144,7 +144,7 @@ Retrieves the bounds of the main spatial container.
 
 :ref:`OpenXRSpatialContainerState<class_OpenXRSpatialContainerState>` **get_spatial_container_state**\ (\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_method_get_spatial_container_state>`
 
-Retrieves the :ref:`OpenXRSpatialContainerState<class_OpenXRSpatialContainerState>` of the main spatial container.
+Отримує :ref:`OpenXRSpatialContainerState<class_OpenXRSpatialContainerState>` головного просторового контейнера.
 
 .. rst-class:: classref-item-separator
 
@@ -156,7 +156,7 @@ Retrieves the :ref:`OpenXRSpatialContainerState<class_OpenXRSpatialContainerStat
 
 :ref:`Array<class_Array>` **get_supported_bounds_modes**\ (\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_method_get_supported_bounds_modes>`
 
-Returns an array of supported spatial container bounds mode, see :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>`.
+Повертає масив підтримуваних режимів меж просторового контейнера; див. :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>`.
 
 .. rst-class:: classref-item-separator
 
@@ -168,7 +168,7 @@ Returns an array of supported spatial container bounds mode, see :ref:`BoundsMod
 
 :ref:`bool<class_bool>` **is_enabled**\ (\ ) |const| :ref:`🔗<class_OpenXRSpatialContainerExtension_method_is_enabled>`
 
-Returns ``true`` if spatial containers are enabled in the project settings and available on the current runtime.
+Повертає ``true``, якщо частинки не випромінюються і частинки встановлюються до неактивності.
 
 .. rst-class:: classref-item-separator
 
@@ -180,7 +180,7 @@ Returns ``true`` if spatial containers are enabled in the project settings and a
 
 :ref:`bool<class_bool>` **is_spatial_container_active**\ (\ ) |const| :ref:`🔗<class_OpenXRSpatialContainerExtension_method_is_spatial_container_active>`
 
-Returns ``true`` if the main spatial container is active.
+Повертаємо ``true``, якщо простір активний.
 
 .. rst-class:: classref-item-separator
 
@@ -192,11 +192,11 @@ Returns ``true`` if the main spatial container is active.
 
 :ref:`bool<class_bool>` **request_spatial_container_bounds_mode**\ (\ bounds_mode\: :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_method_request_spatial_container_bounds_mode>`
 
-Sends a request to the runtime to update the bounds mode of the main spatial container.
+Надсилає середовищу виконання запит на оновлення режиму меж головного просторового контейнера.
 
-If the request is accepted, :ref:`spatial_container_bounds_changed<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_changed>` will be emitted with the updated bounds mode.
+Якщо запит прийнято, буде випромінено :ref:`spatial_container_bounds_changed<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_changed>` з оновленим режимом меж.
 
-Otherwise, :ref:`spatial_container_bounds_mode_request_denied<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_mode_request_denied>` will be emitted.
+Інакше буде випромінено :ref:`spatial_container_bounds_mode_request_denied<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_mode_request_denied>`.
 
 .. rst-class:: classref-item-separator
 
@@ -208,11 +208,11 @@ Otherwise, :ref:`spatial_container_bounds_mode_request_denied<class_OpenXRSpatia
 
 :ref:`bool<class_bool>` **request_spatial_container_visible**\ (\ visible\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_method_request_spatial_container_visible>`
 
-Sends a request to the runtime to update the visibility of the spatial container.
+Надсилає середовищу виконання запит на оновлення видимості просторового контейнера.
 
-If the request is accepted, :ref:`spatial_container_visible_changed<class_OpenXRSpatialContainerExtension_signal_spatial_container_visible_changed>` will be emitted with the updated visibility.
+Якщо запит прийнято, буде випромінено :ref:`spatial_container_visible_changed<class_OpenXRSpatialContainerExtension_signal_spatial_container_visible_changed>` з оновленою видимістю.
 
-Otherwise, :ref:`spatial_container_visible_request_denied<class_OpenXRSpatialContainerExtension_signal_spatial_container_visible_request_denied>` will be emitted.
+Інакше буде випромінено :ref:`spatial_container_visible_request_denied<class_OpenXRSpatialContainerExtension_signal_spatial_container_visible_request_denied>`.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

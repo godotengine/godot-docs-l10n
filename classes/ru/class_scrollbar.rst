@@ -130,7 +130,7 @@ ScrollBar
 
 :ref:`int<class_int>` **icon_max_size** = ``0`` :ref:`🔗<class_ScrollBar_theme_constant_icon_max_size>`
 
-The maximum allowed size of the **ScrollBar**'s increment and decrement icons. The texture is scaled down so its widest axis is :ref:`icon_max_size<class_ScrollBar_theme_constant_icon_max_size>` and the other axis is scaled keeping the original ratio.
+Максимально допустимый размер значков увеличения и уменьшения в **ScrollBar**. Текстура масштабируется таким образом, чтобы её самая широкая сторона соответствовала значению :ref:`icon_max_size<class_ScrollBar_theme_constant_icon_max_size>`, а вторая сторона масштабируется с сохранением исходных пропорций.
 
 .. rst-class:: classref-item-separator
 
@@ -214,7 +214,7 @@ The maximum allowed size of the **ScrollBar**'s increment and decrement icons. T
 
 :ref:`AudioStream<class_AudioStream>` **drag_ended_sound** :ref:`🔗<class_ScrollBar_theme_sound_drag_ended_sound>`
 
-Played when mouse or touch drag ends.
+Воспроизводит по завершении перетаскивания с помощью мыши или сенсорного ввода.
 
 .. rst-class:: classref-item-separator
 
@@ -226,7 +226,7 @@ Played when mouse or touch drag ends.
 
 :ref:`AudioStream<class_AudioStream>` **drag_started_sound** :ref:`🔗<class_ScrollBar_theme_sound_drag_started_sound>`
 
-Played when mouse or touch drag begins.
+Воспроизводится в момент начала перетаскивания с помощью мыши или сенсорного ввода.
 
 .. rst-class:: classref-item-separator
 
@@ -238,7 +238,7 @@ Played when mouse or touch drag begins.
 
 :ref:`AudioStream<class_AudioStream>` **value_change_rejected_sound** :ref:`🔗<class_ScrollBar_theme_sound_value_change_rejected_sound>`
 
-Played when the value is attempted to be changed through keyboard or gamepad input, but the value is already at the minimum (or maximum).
+Воспроизводится, когда предпринимается попытка изменить значение с помощью клавиатуры или геймпада, но оно уже достигло минимума (или максимума).
 
 .. rst-class:: classref-item-separator
 
@@ -250,7 +250,7 @@ Played when the value is attempted to be changed through keyboard or gamepad inp
 
 :ref:`AudioStream<class_AudioStream>` **value_changed_sound** :ref:`🔗<class_ScrollBar_theme_sound_value_changed_sound>`
 
-Played when the value is changed through keyboard or gamepad input. If the value is already at the minimum (or maximum), :ref:`value_change_rejected_sound<class_ScrollBar_theme_sound_value_change_rejected_sound>` is played instead.
+Воспроизводится, когда значение изменяется с помощью клавиатуры или геймпада. Если значение уже достигло минимума (или максимума), вместо этого воспроизводится :ref:`value_change_rejected_sound<class_ScrollBar_theme_sound_value_change_rejected_sound>`.
 
 .. rst-class:: classref-item-separator
 

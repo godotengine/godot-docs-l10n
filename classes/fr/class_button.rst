@@ -60,9 +60,9 @@ See also :ref:`BaseButton<class_BaseButton>` which contains common properties an
 Tutoriels
 ------------------
 
-- `Démo 2D « Dodge The Creeps » <https://godotengine.org/asset-library/asset/2712>`__
+- `Démo 2D « Dodge The Creeps » <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Démo de test de système d'exploitation <https://godotengine.org/asset-library/asset/2789>`__
+- `Démo de test de système d'exploitation <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

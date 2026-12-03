@@ -371,9 +371,9 @@ enum **TitlePosition**: :ref:`🔗<enum_FoldableContainer_TitlePosition>`
 
 :ref:`Control<class_Control>` **get_title_bar_control**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_FoldableContainer_method_get_title_bar_control>`
 
-Returns the title bar :ref:`Control<class_Control>` at the given ``index``, or ``null`` if the index is out of bounds.
+Повертає :ref:`Control<class_Control>` панелі заголовка за вказаним ``index`` або ``null``, якщо індекс виходить за межі.
 
-Use :ref:`get_title_bar_control_count()<class_FoldableContainer_method_get_title_bar_control_count>` to get the total number of title bar controls.
+Щоб отримати загальну кількість елементів керування панелі заголовка, використовуйте :ref:`get_title_bar_control_count()<class_FoldableContainer_method_get_title_bar_control_count>`.
 
 .. rst-class:: classref-item-separator
 
@@ -385,7 +385,7 @@ Use :ref:`get_title_bar_control_count()<class_FoldableContainer_method_get_title
 
 :ref:`int<class_int>` **get_title_bar_control_count**\ (\ ) |const| :ref:`🔗<class_FoldableContainer_method_get_title_bar_control_count>`
 
-Returns the number of controls added to the title bar via :ref:`add_title_bar_control()<class_FoldableContainer_method_add_title_bar_control>`.
+Повернутися до максимальної кількості контактів, які можуть звітувати організм. Див. :ref:`add_title_bar_control()<class_FoldableContainer_method_add_title_bar_control>`.
 
 .. rst-class:: classref-item-separator
 
@@ -474,7 +474,7 @@ Returns the number of controls added to the title bar via :ref:`add_title_bar_co
 
 :ref:`int<class_int>` **icon_max_width** = ``0`` :ref:`🔗<class_FoldableContainer_theme_constant_icon_max_width>`
 
-The maximum allowed width of the **FoldableContainer**'s icon. The height is adjusted according to the icon's ratio.
+Максимально допустима ширина піктограми **FoldableContainer**. Висота коригується відповідно до співвідношення сторін піктограми.
 
 .. rst-class:: classref-item-separator
 
@@ -570,7 +570,7 @@ The maximum allowed width of the **FoldableContainer**'s icon. The height is adj
 
 :ref:`AudioStream<class_AudioStream>` **expanded_sound** :ref:`🔗<class_FoldableContainer_theme_sound_expanded_sound>`
 
-Played when the container is expanded with any input method.
+Випромінюється, коли контейнер складається/розгортається.
 
 .. rst-class:: classref-item-separator
 
@@ -582,7 +582,7 @@ Played when the container is expanded with any input method.
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_FoldableContainer_theme_sound_focus_sound>`
 
-Played when this **FoldableContainer** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Відтворюється, коли цей **FoldableContainer** отримує фокус із клавіатури або геймпада. Фокус, отриманий мишею чи дотиком, не відтворює звук фокусу.
 
 .. rst-class:: classref-item-separator
 
@@ -594,9 +594,9 @@ Played when this **FoldableContainer** receives keyboard or gamepad-induced focu
 
 :ref:`AudioStream<class_AudioStream>` **folded_sound** :ref:`🔗<class_FoldableContainer_theme_sound_folded_sound>`
 
-Played when the container is folded with any input method.
+Відтворюється, коли контейнер згортається будь-яким способом введення.
 
-\ **Note:** This does not play if the container is folded as a result of being part of a :ref:`FoldableGroup<class_FoldableGroup>` and another container in the same group was expanded.
+\ **Примітка:** Не відтворюється, якщо контейнер згорнувся через те, що він входить до :ref:`FoldableGroup<class_FoldableGroup>` і інший контейнер тієї самої групи було розгорнуто.
 
 .. rst-class:: classref-item-separator
 

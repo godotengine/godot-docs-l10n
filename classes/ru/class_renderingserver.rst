@@ -1325,9 +1325,9 @@ enum **TextureDrawableFormat**: :ref:`🔗<enum_RenderingServer_TextureDrawableF
 
 :ref:`TextureDrawableFormat<enum_RenderingServer_TextureDrawableFormat>` **TEXTURE_DRAWABLE_FORMAT_RGBA8_SRGB** = ``1``
 
-OpenGL texture format RGBA with four components, each with a bitdepth of 8.
+Формат текстуры OpenGL — RGBA, состоящий из четырех компонентов, каждый из которых имеет разрядность 8 бит.
 
-When drawn to, a linear to sRGB color encoding conversion is performed.
+При записи данных в такую текстуру выполняется преобразование цветового кодирования из линейного пространства в sRGB.
 
 .. _class_RenderingServer_constant_TEXTURE_DRAWABLE_FORMAT_RGBAH:
 
@@ -1847,7 +1847,7 @@ flags **ArrayFormat**: :ref:`🔗<enum_RenderingServer_ArrayFormat>`
 
 :ref:`ArrayFormat<enum_RenderingServer_ArrayFormat>` **ARRAY_FLAG_USE_STORAGE_BUFFER** = ``1073741824``
 
-Flag used to mark that the surface's vertex, attribute, skin, and index buffers must be created with the storage-buffer usage bit so they can be bound as storage buffers in compute shaders. This is required to write into them from a compute pipeline through the :ref:`RID<class_RID>`\ s returned by :ref:`mesh_surface_get_vertex_buffer_rd_rid()<class_RenderingServer_method_mesh_surface_get_vertex_buffer_rd_rid>` and the matching methods for the attribute, skin, and index buffers. Has no effect on the OpenGL backend, which does not expose :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>`\ s.
+Флаг, указывающий на то, что буферы вершин, атрибутов, скининга и индексов поверхности должны быть созданы с установленным битом использования «storage buffer» (буфер хранения). Это позволяет привязывать их в качестве буферов хранения (storage buffers) в вычислительных шейдерах (compute shaders). Данный флаг необходим для записи данных в эти буферы из вычислительного конвейера (compute pipeline) с использованием идентификаторов :ref:`RID<class_RID>`, возвращаемых методом :ref:`mesh_surface_get_vertex_buffer_rd_rid()<class_RenderingServer_method_mesh_surface_get_vertex_buffer_rd_rid>` (а также аналогичными методами для буферов атрибутов, скининга и индексов). Флаг не оказывает влияния при использовании бэкенда OpenGL, который не предоставляет доступ к :ref:`RID<class_RID>` объекта :ref:`RenderingDevice<class_RenderingDevice>`.
 
 .. _class_RenderingServer_constant_ARRAY_FLAG_FORMAT_VERSION_BASE:
 
@@ -2321,7 +2321,7 @@ enum **LightParam**: :ref:`🔗<enum_RenderingServer_LightParam>`
 
 :ref:`LightParam<enum_RenderingServer_LightParam>` **LIGHT_PARAM_CONTACT_SHADOW_BLUR** = ``21``
 
-Blurs the edges of the contact shadow. ``0.0`` produces sharp shadows; higher values increase the noise magnitude.
+Размывает края контактной тени. Значение ``0.0`` дает четкие тени; более высокие значения увеличивают интенсивность шума.
 
 .. _class_RenderingServer_constant_LIGHT_PARAM_MAX:
 
@@ -6575,7 +6575,7 @@ enum **Features**: :ref:`🔗<enum_RenderingServer_Features>`
 
 **Экспериментальное:** Этот метод может быть изменён или удалён в будущих версиях.
 
-Sets camera to use any set of ``projections``. You can specify one projection for each view set on the viewport. If the views are offset (e.g. ocular distance) and/or skewed, this data can be provided through ``offsets``.
+Настраивает камеру на использование заданного набора проекций (``projections``). Для каждого вида, установленного в окне просмотра (viewport), можно указать отдельную проекцию. Если виды смещены (например, на расстояние между глазами) и/или искажены (skewed), эти данные можно передать через параметр ``offsets``.
 
 .. rst-class:: classref-item-separator
 
@@ -8929,7 +8929,7 @@ Sets camera to use any set of ``projections``. You can specify one projection fo
 
 :ref:`bool<class_bool>` **has_os_feature**\ (\ feature\: :ref:`String<class_String>`\ ) |const| :ref:`🔗<class_RenderingServer_method_has_os_feature>`
 
-Returns ``true`` if the OS supports a certain ``feature``. Features might be ``s3tc``, ``rgtc``, ``bptc``, ``etc``, ``etc2``, ``astc``, and ``astc_hdr``.
+Возвращает ``true``, если операционная система поддерживает определённую ``feature`` (функцию/возможность). Примерами таких возможностей могут быть ``s3tc``, ``rgtc``, ``bptc``, ``etc``, ``etc2``, ``astc`` и ``astc_hdr``.
 
 .. rst-class:: classref-item-separator
 
@@ -9443,7 +9443,7 @@ Returns ``true`` if the OS supports a certain ``feature``. Features might be ``s
 
 |void| **light_set_allow_contact_shadows**\ (\ light\: :ref:`RID<class_RID>`, enable\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_RenderingServer_method_light_set_allow_contact_shadows>`
 
-If ``true``, allows screen-space contact shadows for this light. Only used when :ref:`ProjectSettings.rendering/lights_and_shadows/contact_shadow/enabled<class_ProjectSettings_property_rendering/lights_and_shadows/contact_shadow/enabled>` is enabled. Equivalent to :ref:`Light3D.shadow_contact_shadows_allow<class_Light3D_property_shadow_contact_shadows_allow>`.
+Если задано значение ``true``, для данного источника света разрешается использование контактных теней в экранном пространстве (screen-space contact shadows). Параметр учитывается только в том случае, если включена настройка :ref:`ProjectSettings.rendering/lights_and_shadows/contact_shadow/enabled<class_ProjectSettings_property_rendering/lights_and_shadows/contact_shadow/enabled>`. Аналогично свойству :ref:`Light3D.shadow_contact_shadows_allow<class_Light3D_property_shadow_contact_shadows_allow>`.
 
 .. rst-class:: classref-item-separator
 
@@ -9839,26 +9839,26 @@ If ``true``, allows screen-space contact shadows for this light. Only used when 
 
 |void| **mesh_add_surface**\ (\ mesh\: :ref:`RID<class_RID>`, surface\: :ref:`Dictionary<class_Dictionary>`\ ) :ref:`🔗<class_RenderingServer_method_mesh_add_surface>`
 
-Creates a new surface on the given ``mesh``. Equivalent to :ref:`mesh_add_surface_from_arrays()<class_RenderingServer_method_mesh_add_surface_from_arrays>`, but takes a single :ref:`Dictionary<class_Dictionary>` argument instead of separate arguments. The dictionary must follow this structure:
+Создаёт новую поверхность в указанном ``mesh``. Аналогично :ref:`mesh_add_surface_from_arrays()<class_RenderingServer_method_mesh_add_surface_from_arrays>`, но принимает один аргумент типа :ref:`Dictionary<class_Dictionary>` вместо отдельных аргументов. Словарь должен соответствовать следующей структуре:
 
 ::
 
     {
-        # Required:
+        # Необходимо:
         "primitive": RenderingServer.PrimitiveType,
         "format": RenderingServer.ArrayFormat,
         "vertex_data": PackedByteArray,
         "vertex_count": int,
         "aabb": AABB,
 
-        # Optional:
+        # Необязательный:
         "attribute_data": PackedByteArray,
         "skin_data": PackedByteArray,
         "index_data": PackedByteArray,
-        "index_count": int, # Required if `index_data` is specified.
+        "index_count": int, # Обязательно, если указан параметр `index_data`.
         "uv_scale": Vector4,
         "lods": [
-            # Both values are required for each LOD level.
+            # Для каждого уровня детализации (LOD) требуются оба значения.
             {
                 "edge_length": float,
                 "index_data": PackedByteArray,
@@ -9869,7 +9869,7 @@ Creates a new surface on the given ``mesh``. Equivalent to :ref:`mesh_add_surfac
         "material": Material,
     }
 
-See also :ref:`mesh_get_surface()<class_RenderingServer_method_mesh_get_surface>`, which returns data in the same structure defined above.
+См. также :ref:`mesh_get_surface()<class_RenderingServer_method_mesh_get_surface>`, который возвращает данные в той же структуре, что описана выше.
 
 .. rst-class:: classref-item-separator
 
@@ -10067,11 +10067,11 @@ See also :ref:`mesh_get_surface()<class_RenderingServer_method_mesh_get_surface>
 
 :ref:`RID<class_RID>` **mesh_surface_get_attribute_buffer_rd_rid**\ (\ mesh\: :ref:`RID<class_RID>`, surface\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_RenderingServer_method_mesh_surface_get_attribute_buffer_rd_rid>`
 
-Returns the :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>` handle of the attribute buffer of the given mesh surface (Color, UV, UV2, Custom0-3). The returned :ref:`RID<class_RID>` can be used like any other buffer on the :ref:`RenderingDevice<class_RenderingDevice>`, so the surface attributes can be read or written from a compute shader without a CPU round-trip.
+Возвращает дескриптор :ref:`RID<class_RID>` объекта :ref:`RenderingDevice<class_RenderingDevice>` для буфера атрибутов указанной поверхности меша (Color, UV, UV2, Custom0–3). Полученный :ref:`RID<class_RID>` можно использовать так же, как и любой другой буфер в :ref:`RenderingDevice<class_RenderingDevice>`, что позволяет считывать или записывать атрибуты поверхности из вычислительного шейдера (compute shader) без передачи данных через центральный процессор (CPU).
 
-To bind the buffer as a storage buffer in compute, the surface must have been created with the :ref:`ARRAY_FLAG_USE_STORAGE_BUFFER<class_RenderingServer_constant_ARRAY_FLAG_USE_STORAGE_BUFFER>` flag set in its format.
+Чтобы привязать этот буфер в качестве буфера хранения (storage buffer) в вычислительном шейдере, поверхность должна быть создана с установленным флагом :ref:`ARRAY_FLAG_USE_STORAGE_BUFFER<class_RenderingServer_constant_ARRAY_FLAG_USE_STORAGE_BUFFER>` в её формате.
 
-Returns an invalid :ref:`RID<class_RID>` if the surface has no attribute buffer or if the rendering backend does not expose :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>`\ s (such as the OpenGL backend).
+Возвращает недействительный :ref:`RID<class_RID>`, если у поверхности отсутствует буфер атрибутов или если используемый графический бэкенд не предоставляет доступ к :ref:`RID<class_RID>` объекта :ref:`RenderingDevice<class_RenderingDevice>` (например, в случае с бэкендом OpenGL).
 
 .. rst-class:: classref-item-separator
 
@@ -10167,11 +10167,11 @@ Returns an invalid :ref:`RID<class_RID>` if the surface has no attribute buffer 
 
 :ref:`RID<class_RID>` **mesh_surface_get_index_buffer_rd_rid**\ (\ mesh\: :ref:`RID<class_RID>`, surface\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_RenderingServer_method_mesh_surface_get_index_buffer_rd_rid>`
 
-Returns the :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>` handle of the index buffer of the given mesh surface. The returned :ref:`RID<class_RID>` can be used like any other buffer on the :ref:`RenderingDevice<class_RenderingDevice>`, so the indices can be read or written from a compute shader without a CPU round-trip.
+Возвращает дескриптор :ref:`RID<class_RID>` (типа :ref:`RenderingDevice<class_RenderingDevice>`) для буфера индексов указанной поверхности меша. Полученный :ref:`RID<class_RID>` можно использовать так же, как и любой другой буфер в :ref:`RenderingDevice<class_RenderingDevice>`, что позволяет считывать или записывать индексы из вычислительного шейдера (compute shader) без необходимости передачи данных обратно на центральный процессор (CPU).
 
-To bind the buffer as a storage buffer in compute, the surface must have been created with the :ref:`ARRAY_FLAG_USE_STORAGE_BUFFER<class_RenderingServer_constant_ARRAY_FLAG_USE_STORAGE_BUFFER>` flag set in its format.
+Чтобы привязать этот буфер в качестве буфера хранения (storage buffer) в вычислительном шейдере, поверхность должна быть создана с установленным флагом :ref:`ARRAY_FLAG_USE_STORAGE_BUFFER<class_RenderingServer_constant_ARRAY_FLAG_USE_STORAGE_BUFFER>` в её формате.
 
-Returns an invalid :ref:`RID<class_RID>` if the surface is not indexed or if the rendering backend does not expose :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>`\ s (such as the OpenGL backend).
+Метод возвращает недействительный :ref:`RID<class_RID>`, если поверхность не содержит индексов или если используемый графический бэкенд не предоставляет доступ к :ref:`RID<class_RID>` объекта :ref:`RenderingDevice<class_RenderingDevice>` (например, в случае с бэкендом OpenGL).
 
 .. rst-class:: classref-item-separator
 
@@ -10195,11 +10195,11 @@ Returns an invalid :ref:`RID<class_RID>` if the surface is not indexed or if the
 
 :ref:`RID<class_RID>` **mesh_surface_get_skin_buffer_rd_rid**\ (\ mesh\: :ref:`RID<class_RID>`, surface\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_RenderingServer_method_mesh_surface_get_skin_buffer_rd_rid>`
 
-Returns the :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>` handle of the skin buffer of the given mesh surface (Bones, Weights). The returned :ref:`RID<class_RID>` can be used like any other buffer on the :ref:`RenderingDevice<class_RenderingDevice>`, so the skin data can be read or written from a compute shader without a CPU round-trip.
+Возвращает дескриптор :ref:`RID<class_RID>` в :ref:`RenderingDevice<class_RenderingDevice>` для буфера скиннинга (кости, веса) указанной поверхности меша. Полученный :ref:`RID<class_RID>` можно использовать так же, как и любой другой буфер в :ref:`RenderingDevice<class_RenderingDevice>`, что позволяет считывать данные скиннинга или записывать их из вычислительного шейдера (compute shader) без необходимости передачи данных через центральный процессор (CPU).
 
-This buffer is created with the storage-buffer usage bit whenever the surface has skinning data, so it can be bound as a storage buffer in compute even without :ref:`ARRAY_FLAG_USE_STORAGE_BUFFER<class_RenderingServer_constant_ARRAY_FLAG_USE_STORAGE_BUFFER>`.
+Этот буфер создается с установленным флагом использования в качестве хранилища (storage buffer), если поверхность содержит данные скиннинга; благодаря этому его можно привязать как буфер-хранилище в вычислительном шейдере, даже если не задан флаг :ref:`ARRAY_FLAG_USE_STORAGE_BUFFER<class_RenderingServer_constant_ARRAY_FLAG_USE_STORAGE_BUFFER>`.
 
-Returns an invalid :ref:`RID<class_RID>` if the surface has no skin buffer or if the rendering backend does not expose :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>`\ s (such as the OpenGL backend).
+Если у поверхности нет буфера скиннинга или если используемый графический бэкенд не предоставляет доступ к :ref:`RID<class_RID>` в :ref:`RenderingDevice<class_RenderingDevice>` (например, в случае с бэкендом OpenGL), метод возвращает недействительный :ref:`RID<class_RID>`.
 
 .. rst-class:: classref-item-separator
 
@@ -10211,11 +10211,11 @@ Returns an invalid :ref:`RID<class_RID>` if the surface has no skin buffer or if
 
 :ref:`RID<class_RID>` **mesh_surface_get_vertex_buffer_rd_rid**\ (\ mesh\: :ref:`RID<class_RID>`, surface\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_RenderingServer_method_mesh_surface_get_vertex_buffer_rd_rid>`
 
-Returns the :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>` handle of the vertex buffer of the given mesh surface (Vertex, Normal, Tangent). The returned :ref:`RID<class_RID>` can be used like any other buffer on the :ref:`RenderingDevice<class_RenderingDevice>`, so the surface vertices can be read or written from a compute shader without a CPU round-trip. This is the :ref:`Mesh<class_Mesh>` equivalent of :ref:`multimesh_get_buffer_rd_rid()<class_RenderingServer_method_multimesh_get_buffer_rd_rid>` and is intended for GPU-driven mesh workflows (procedural meshes, ribbon trails, cloth, hair, grass) implemented from a :ref:`GDExtension<class_GDExtension>`.
+Возвращает дескриптор :ref:`RID<class_RID>` объекта :ref:`RenderingDevice<class_RenderingDevice>`, соответствующий вершинному буферу (вершины, нормали, касательные) указанной поверхности меша (:ref:`Mesh<class_Mesh>`). Полученный :ref:`RID<class_RID>` можно использовать так же, как и любой другой буфер в :ref:`RenderingDevice<class_RenderingDevice>`, что позволяет считывать данные вершин поверхности или записывать их из вычислительного шейдера (compute shader) без необходимости передачи данных через центральный процессор (CPU). Этот метод является аналогом :ref:`multimesh_get_buffer_rd_rid()<class_RenderingServer_method_multimesh_get_buffer_rd_rid>` для класса :ref:`Mesh<class_Mesh>` и предназначен для рабочих процессов, в которых обработка мешей выполняется на стороне графического процессора (GPU) — например, при создании процедурных мешей, «ленточных» шлейфов (ribbon trails), симуляции ткани, волос или травы — и реализуется через :ref:`GDExtension<class_GDExtension>`.
 
-To bind the buffer as a storage buffer in compute, the surface must have been created with the :ref:`ARRAY_FLAG_USE_STORAGE_BUFFER<class_RenderingServer_constant_ARRAY_FLAG_USE_STORAGE_BUFFER>` flag set in its format.
+Чтобы использовать этот буфер в качестве буфера хранения (storage buffer) в вычислительном шейдере, поверхность должна быть создана с установленным флагом :ref:`ARRAY_FLAG_USE_STORAGE_BUFFER<class_RenderingServer_constant_ARRAY_FLAG_USE_STORAGE_BUFFER>`.
 
-Returns an invalid :ref:`RID<class_RID>` if the surface has no vertex buffer or if the rendering backend does not expose :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>`\ s (such as the OpenGL backend).
+Если у поверхности отсутствует вершинный буфер или если используемый графический бэкенд не предоставляет доступ к :ref:`RID<class_RID>` объекта :ref:`RenderingDevice<class_RenderingDevice>` (например, в случае с бэкендом OpenGL), метод возвращает недействительный (invalid) :ref:`RID<class_RID>`.
 
 .. rst-class:: classref-item-separator
 
@@ -12341,11 +12341,11 @@ Returns an invalid :ref:`RID<class_RID>` if the surface has no vertex buffer or 
 
 |void| **texture_replace_compatible**\ (\ texture\: :ref:`RID<class_RID>`, by_texture\: :ref:`RID<class_RID>`\ ) :ref:`🔗<class_RenderingServer_method_texture_replace_compatible>`
 
-Replaces ``texture``'s texture data by the texture specified by the ``by_texture`` RID, without changing ``texture``'s RID.
+Заменяет данные текстуры ``texture`` на данные из текстуры, заданной через RID ``by_texture``, при этом сам RID объекта ``texture`` остается неизменным.
 
-Unlike :ref:`texture_replace()<class_RenderingServer_method_texture_replace>`, this method automatically patches any uniform sets that reference ``texture`` so they point to the new underlying resource. This makes it suitable for replacing textures that are already bound in materials or shaders without invalidating existing draw state. The new texture may have different dimensions (e.g. for texture streaming mip level changes).
+В отличие от метода :ref:`texture_replace()<class_RenderingServer_method_texture_replace>`, данный метод автоматически обновляет все наборы униформ (uniform sets), ссылающиеся на ``texture``, перенаправляя их на новый ресурс. Это позволяет заменять текстуры, уже привязанные к материалам или шейдерам, не нарушая текущее состояние отрисовки. Новая текстура может иметь другие размеры (например, при изменении уровня детализации (mip-уровня) в процессе потоковой загрузки текстур).
 
-Textures that are not compatible will likely cause rendering errors, so it's recommended to only use this method on textures that are compatible with each other (e.g. same format and usage flags).
+Использование несовместимых текстур, скорее всего, приведет к ошибкам рендеринга, поэтому рекомендуется применять этот метод только для текстур, совместимых друг с другом (например, имеющих одинаковый формат и флаги использования).
 
 .. rst-class:: classref-item-separator
 

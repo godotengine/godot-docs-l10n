@@ -17,77 +17,77 @@ Un campo de entrada para texto de una sola línea.
 Descripción
 ----------------------
 
-**LineEdit** provides an input field for editing a single line of text.
+**LineEdit** proporciona un campo de entrada para editar una sola línea de texto.
 
-- When the **LineEdit** control is focused using the keyboard arrow keys, it will only gain focus and not enter edit mode.
+- Cuando el control **LineEdit** recibe el foco mediante las teclas de flecha del teclado, solo recibe el foco, pero no entra en el modo de edición.
 
-- To enter edit mode, click on the control with the mouse, see also :ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`.
+- Para entrar en el modo de edición, haz clic en el control con el ratón. Consulta también :ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`.
 
-- To exit edit mode, press ``ui_text_submit`` or ``ui_cancel`` (by default :kbd:`Escape`) actions.
+- Para salir del modo de edición, pulsa las acciones ``ui_text_submit`` o ``ui_cancel`` (por defecto :kbd:`Escape`).
 
-- Check :ref:`edit()<class_LineEdit_method_edit>`, :ref:`unedit()<class_LineEdit_method_unedit>`, :ref:`is_editing()<class_LineEdit_method_is_editing>`, and :ref:`editing_toggled<class_LineEdit_signal_editing_toggled>` for more information.
+- Consulta :ref:`edit()<class_LineEdit_method_edit>`, :ref:`unedit()<class_LineEdit_method_unedit>`, :ref:`is_editing()<class_LineEdit_method_is_editing>` y :ref:`editing_toggled<class_LineEdit_signal_editing_toggled>` para obtener más información.
 
-While entering text, it is possible to insert special characters using Unicode, OEM or Windows alt codes:
+Al introducir texto, es posible insertar caracteres especiales utilizando códigos Alt de Unicode, OEM o Windows:
 
-- To enter Unicode codepoints, hold :kbd:`Alt` and type the codepoint on the numpad. For example, to enter the character ``á`` (U+00E1), hold :kbd:`Alt` and type :kbd:`+E1` on the numpad (the leading zeroes can be omitted).
+- Para introducir puntos de código Unicode, mantén pulsada la tecla :kbd:`Alt` y escribe el punto de código en el teclado numérico. Por ejemplo, para introducir el carácter ``á`` (U+00E1), mantén pulsada la tecla :kbd:`Alt` y escribe :kbd:`+E1` en el teclado numérico (se pueden omitir los ceros iniciales).
 
-- To enter OEM codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (OEM 160), hold :kbd:`Alt` and type ``160`` on the numpad.
+- Para introducir puntos de código OEM, mantén pulsada la tecla :kbd:`Alt` y escribe el código en el teclado numérico. Por ejemplo, para introducir el carácter ``á`` (OEM 160), mantén pulsada la tecla :kbd:`Alt` y escribe ``160`` en el teclado numérico.
 
-- To enter Windows codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (Windows 0225), hold :kbd:`Alt` and type :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` on the numpad. The leading zero here must **not** be omitted, as this is how Windows codepoints are distinguished from OEM codepoints.
+- Para introducir puntos de código de Windows, mantén pulsada la tecla :kbd:`Alt` y escribe el código en el teclado numérico. Por ejemplo, para introducir el carácter ``á`` (Windows 0225), mantén pulsada la tecla :kbd:`Alt` y escribe :kbd:`0`, :kbd:`2`, :kbd:`2` y :kbd:`5` en el teclado numérico. En este caso, el cero inicial **no** debe omitirse, ya que permite distinguir los puntos de código de Windows de los puntos de código OEM.
 
-\ **Important:**\ 
+\ **Importante:**\ 
 
-- Focusing the **LineEdit** with ``ui_focus_next`` (by default :kbd:`Tab`) or ``ui_focus_prev`` (by default :kbd:`Shift + Tab`) or :ref:`Control.grab_focus()<class_Control_method_grab_focus>` still enters edit mode (for compatibility).
+- Al dar el foco a **LineEdit** mediante ``ui_focus_next`` (por defecto, :kbd:`Tab`), ``ui_focus_prev`` (por defecto, :kbd:`Shift + Tab`) o :ref:`Control.grab_focus()<class_Control_method_grab_focus>`, también se entra en modo de edición (por compatibilidad).
 
-\ **LineEdit** features many built-in shortcuts that are always available (:kbd:`Ctrl` here maps to :kbd:`Cmd` on macOS):
+\ **LineEdit** incluye muchos atajos integrados que siempre están disponibles (:kbd:`Ctrl` equivale aquí a :kbd:`Cmd` en macOS):
 
-- :kbd:`Ctrl + C`: Copy
+- :kbd:`Ctrl + C`: Copiar
 
-- :kbd:`Ctrl + X`: Cut
+- :kbd:`Ctrl + X`: Cortar
 
-- :kbd:`Ctrl + V` or :kbd:`Ctrl + Y`: Paste/"yank"
+- :kbd:`Ctrl + V` o :kbd:`Ctrl + Y`: Pegar
 
-- :kbd:`Ctrl + Z`: Undo
+- :kbd:`Ctrl + Z`: Deshacer
 
-- :kbd:`Ctrl + ~`: Swap input direction.
+- :kbd:`Ctrl + ~`: Invertir la dirección de entrada
 
-- :kbd:`Ctrl + Shift + Z`: Redo
+- :kbd:`Ctrl + Shift + Z`: Rehacer
 
-- :kbd:`Ctrl + U`: Delete text from the caret position to the beginning of the line
+- :kbd:`Ctrl + U`: Borrar el texto desde la posición del cursor hasta el principio de la línea
 
-- :kbd:`Ctrl + K`: Delete text from the caret position to the end of the line
+- :kbd:`Ctrl + K`: Borrar el texto desde la posición del cursor hasta el final de la línea
 
-- :kbd:`Ctrl + A`: Select all text
+- :kbd:`Ctrl + A`: Seleccionar todo el texto
 
-- :kbd:`Up Arrow`/:kbd:`Down Arrow`: Move the caret to the beginning/end of the line
+- :kbd:`Flecha arriba`/:kbd:`Flecha abajo`: Mover el cursor al principio o al final de la línea
 
-On macOS, some extra keyboard shortcuts are available:
+En macOS, hay algunos atajos de teclado adicionales:
 
-- :kbd:`Cmd + F`: Same as :kbd:`Right Arrow`, move the caret one character right
+- :kbd:`Cmd + F`, igual que :kbd:`Flecha derecha`: mover el cursor un carácter a la derecha
 
-- :kbd:`Cmd + B`: Same as :kbd:`Left Arrow`, move the caret one character left
+- :kbd:`Cmd + B`, igual que :kbd:`Flecha izquierda`: mover el cursor un carácter a la izquierda
 
-- :kbd:`Cmd + P`: Same as :kbd:`Up Arrow`, move the caret to the previous line
+- :kbd:`Cmd + P`, igual que :kbd:`Flecha arriba`: mover el cursor a la línea anterior
 
-- :kbd:`Cmd + N`: Same as :kbd:`Down Arrow`, move the caret to the next line
+- :kbd:`Cmd + N`, igual que :kbd:`Flecha abajo`: mover el cursor a la línea siguiente
 
-- :kbd:`Cmd + D`: Same as :kbd:`Delete`, delete the character on the right side of caret
+- :kbd:`Cmd + D`, igual que :kbd:`Suprimir`: borrar el carácter situado a la derecha del cursor
 
-- :kbd:`Cmd + H`: Same as :kbd:`Backspace`, delete the character on the left side of the caret
+- :kbd:`Cmd + H`, igual que :kbd:`Retroceso`: borrar el carácter situado a la izquierda del cursor
 
-- :kbd:`Cmd + A`: Same as :kbd:`Home`, move the caret to the beginning of the line
+- :kbd:`Cmd + A`, igual que :kbd:`Inicio`: mover el cursor al principio de la línea
 
-- :kbd:`Cmd + E`: Same as :kbd:`End`, move the caret to the end of the line
+- :kbd:`Cmd + E`, igual que :kbd:`Fin`: mover el cursor al final de la línea
 
-- :kbd:`Cmd + Left Arrow`: Same as :kbd:`Home`, move the caret to the beginning of the line
+- :kbd:`Cmd + Flecha izquierda`, igual que :kbd:`Inicio`: mover el cursor al principio de la línea
 
-- :kbd:`Cmd + Right Arrow`: Same as :kbd:`End`, move the caret to the end of the line
+- :kbd:`Cmd + Flecha derecha`, igual que :kbd:`Fin`: mover el cursor al final de la línea
 
-\ **Note:** Caret movement shortcuts listed above are not affected by :ref:`shortcut_keys_enabled<class_LineEdit_property_shortcut_keys_enabled>`.
+\ **Nota:** Los atajos de movimiento del cursor indicados anteriormente no se ven afectados por :ref:`shortcut_keys_enabled<class_LineEdit_property_shortcut_keys_enabled>`.
 
 .. classref_note::
 
-    Column numbers are *zero-based*, like elements of an array. For example, :ref:`caret_column<class_LineEdit_property_caret_column>` being ``0`` indicates the caret is on the first column (i.e., before the first character).
+    Los números de columna empiezan en *cero*, al igual que los índices de los elementos de un array. Por ejemplo, si :ref:`caret_column<class_LineEdit_property_caret_column>` vale ``0``, significa que el cursor está en la primera columna (es decir, antes del primer carácter).
 
 .. rst-class:: classref-reftable-group
 

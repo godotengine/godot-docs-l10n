@@ -99,7 +99,7 @@ Clears the bind pose list.
 
 :ref:`int<class_int>` **get_bind_bone**\ (\ bind_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_Skin_method_get_bind_bone>`
 
-Returns the bone index associated with bind pose ``bind_index``.
+Devuelve el índice del hueso asociado a la pose de enlace ``bind_index``.
 
 .. rst-class:: classref-item-separator
 

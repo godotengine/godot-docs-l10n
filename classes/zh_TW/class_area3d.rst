@@ -32,9 +32,9 @@ Area3D
 
 - :doc:`使用 Area2D <../tutorials/physics/using_area_2d>`
 
-- `3D 平台跳躍示範 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳躍示範 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `3D 檢視埠 GUI 範例 <https://godotengine.org/asset-library/asset/2807>`__
+- `3D 檢視埠 GUI 範例 <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

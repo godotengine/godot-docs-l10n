@@ -35,11 +35,11 @@ Tutoriales
 
 - :doc:`Usar transformaciones 3D <../tutorials/3d/using_transforms>`
 
-- `Demo de Transformación de Matriz <https://godotengine.org/asset-library/asset/2787>`__
+- `Demo de transformación de matriz <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `Demo de Plataformas en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo de Plataformas en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo de Juego en 2.5D <https://godotengine.org/asset-library/asset/2783>`__
+- `Demo de Juego en 2.5D <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -39,7 +39,7 @@ Quaternion
 
 - `Использование 3D-преобразований <../tutorials/3d/using_transforms.html#interpolating-with-quaternions>`__
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 - `Расширенная визуализация кватерниона <https://iwatake2222.github.io/rotation_master/rotation_master.html>`__
 
@@ -551,7 +551,7 @@ Z-компонента кватерниона. Это значение вдол�
 
 :ref:`Quaternion<class_Quaternion>` **spherical_cubic_interpolate**\ (\ b\: :ref:`Quaternion<class_Quaternion>`, pre_a\: :ref:`Quaternion<class_Quaternion>`, post_b\: :ref:`Quaternion<class_Quaternion>`, weight\: :ref:`float<class_float>`\ ) |const| :ref:`🔗<class_Quaternion_method_spherical_cubic_interpolate>`
 
-Performs a spherical cubic interpolation between quaternions ``pre_a``, this quaternion, ``b``, and ``post_b``, by the given amount ``weight``.
+Выполняет сферическую кубическую интерполяцию между кватернионами ``pre_a``, данным кватернионом, ``b`` и ``post_b`` с учетом заданного коэффициента ``weight``.
 
 .. rst-class:: classref-item-separator
 
@@ -563,9 +563,9 @@ Performs a spherical cubic interpolation between quaternions ``pre_a``, this qua
 
 :ref:`Quaternion<class_Quaternion>` **spherical_cubic_interpolate_in_time**\ (\ b\: :ref:`Quaternion<class_Quaternion>`, pre_a\: :ref:`Quaternion<class_Quaternion>`, post_b\: :ref:`Quaternion<class_Quaternion>`, weight\: :ref:`float<class_float>`, b_t\: :ref:`float<class_float>`, pre_a_t\: :ref:`float<class_float>`, post_b_t\: :ref:`float<class_float>`\ ) |const| :ref:`🔗<class_Quaternion_method_spherical_cubic_interpolate_in_time>`
 
-Performs a spherical cubic interpolation between quaternions ``pre_a``, this quaternion, ``b``, and ``post_b``, by the given amount ``weight``.
+Выполняет сферическую кубическую интерполяцию между кватернионами ``pre_a``, текущим кватернионом, ``b`` и ``post_b`` с учетом заданного коэффициента ``weight``.
 
-It can perform smoother interpolation than :ref:`spherical_cubic_interpolate()<class_Quaternion_method_spherical_cubic_interpolate>` by the time values.
+Этот метод позволяет добиться более плавной интерполяции по сравнению с :ref:`spherical_cubic_interpolate()<class_Quaternion_method_spherical_cubic_interpolate>` за счет использования временных значений.
 
 .. rst-class:: classref-section-separator
 

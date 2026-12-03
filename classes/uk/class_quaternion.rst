@@ -39,7 +39,7 @@ Quaternion
 
 - `Використання 3D трансформацій <../tutorials/3d/using_transforms.html#interpolating-with-quaternions>`__
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 - `Розширена візуалізація запитів <https://iwatake2222.github.io/rotation_master/rotation_master.html>`__
 
@@ -551,7 +551,7 @@ Constructs **Quaternion**, визначений заданими значенн�
 
 :ref:`Quaternion<class_Quaternion>` **spherical_cubic_interpolate**\ (\ b\: :ref:`Quaternion<class_Quaternion>`, pre_a\: :ref:`Quaternion<class_Quaternion>`, post_b\: :ref:`Quaternion<class_Quaternion>`, weight\: :ref:`float<class_float>`\ ) |const| :ref:`🔗<class_Quaternion_method_spherical_cubic_interpolate>`
 
-Performs a spherical cubic interpolation between quaternions ``pre_a``, this quaternion, ``b``, and ``post_b``, by the given amount ``weight``.
+Виконує сферичне переполування кубічних між картерніями ``pre_a``, цей вектор, ``b``, а ``post_b``, за вказаною кількістю ``weight``.
 
 .. rst-class:: classref-item-separator
 
@@ -563,9 +563,9 @@ Performs a spherical cubic interpolation between quaternions ``pre_a``, this qua
 
 :ref:`Quaternion<class_Quaternion>` **spherical_cubic_interpolate_in_time**\ (\ b\: :ref:`Quaternion<class_Quaternion>`, pre_a\: :ref:`Quaternion<class_Quaternion>`, post_b\: :ref:`Quaternion<class_Quaternion>`, weight\: :ref:`float<class_float>`, b_t\: :ref:`float<class_float>`, pre_a_t\: :ref:`float<class_float>`, post_b_t\: :ref:`float<class_float>`\ ) |const| :ref:`🔗<class_Quaternion_method_spherical_cubic_interpolate_in_time>`
 
-Performs a spherical cubic interpolation between quaternions ``pre_a``, this quaternion, ``b``, and ``post_b``, by the given amount ``weight``.
+Виконує сферичне переполування кубічних між картерніями ``pre_a``, цей вектор, ``b``, а ``post_b``, за вказаною кількістю ``weight``.
 
-It can perform smoother interpolation than :ref:`spherical_cubic_interpolate()<class_Quaternion_method_spherical_cubic_interpolate>` by the time values.
+Він може виконувати плавлення інтерполяції, ніж :ref:`spherical_cubic_interpolate()<class_Quaternion_method_spherical_cubic_interpolate>` за цінностями часу..
 
 .. rst-class:: classref-section-separator
 

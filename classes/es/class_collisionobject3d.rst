@@ -312,13 +312,13 @@ Descripciones de métodos
 
 |void| **_input_event**\ (\ camera\: :ref:`Camera3D<class_Camera3D>`, event\: :ref:`InputEvent<class_InputEvent>`, event_position\: :ref:`Vector3<class_Vector3>`, normal\: :ref:`Vector3<class_Vector3>`, shape_idx\: :ref:`int<class_int>`\ ) |virtual| :ref:`🔗<class_CollisionObject3D_private_method__input_event>`
 
-Detects unhandled mouse and touch :ref:`InputEvent<class_InputEvent>`\ s through ``event`` when they happen while hovering over the object. Gesture events are not detected. ``camera`` is the :ref:`Camera3D<class_Camera3D>` that the event originated in (for cameras inside viewports other than the main one to be detected, the parent :ref:`Viewport.physics_object_picking<class_Viewport_property_physics_object_picking>` needs to be set to ``true``). ``event_position`` is the position hit by a raycast from the camera to the mouse, in global space. ``normal`` is the normal vector of the surface at that point in world space. ``shape_idx`` is the index of the detected shape from :ref:`PhysicsServer3D<class_PhysicsServer3D>`.
+Detecta los :ref:`InputEvent<class_InputEvent>` de ratón y táctiles no gestionados mediante ``event`` cuando se producen mientras el puntero está sobre el objeto. Los eventos de gestos no se detectan. ``camera`` es la :ref:`Camera3D<class_Camera3D>` en la que se originó el evento (para detectar eventos de cámaras dentro de viewports distintos de la principal, es necesario establecer :ref:`Viewport.physics_object_picking<class_Viewport_property_physics_object_picking>` del elemento padre en ``true``). ``event_position`` es la posición del impacto de un raycast desde la cámara hasta el ratón, en el espacio global. ``normal`` es el vector normal de la superficie en ese punto del espacio global. ``shape_idx`` es el índice de la forma detectada de :ref:`PhysicsServer3D<class_PhysicsServer3D>`.
 
-See also :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`, :ref:`shape_find_owner()<class_CollisionObject3D_method_shape_find_owner>`, and :ref:`shape_owner_get_owner()<class_CollisionObject3D_method_shape_owner_get_owner>`.
+Consulta también :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`, :ref:`shape_find_owner()<class_CollisionObject3D_method_shape_find_owner>` y :ref:`shape_owner_get_owner()<class_CollisionObject3D_method_shape_owner_get_owner>`.
 
-\ **Note:** :ref:`InputEventScreenDrag<class_InputEventScreenDrag>` events are triggered if the drag events started while hovering the object, or when the object is in the path of the drag event.
+\ **Nota:** Los eventos :ref:`InputEventScreenDrag<class_InputEventScreenDrag>` se generan si el arrastre comienza mientras el puntero está sobre el objeto o si el objeto se encuentra en la trayectoria del evento de arrastre.
 
-\ **Note:** :ref:`_input_event()<class_CollisionObject3D_private_method__input_event>` requires :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set.
+\ **Nota:** :ref:`_input_event()<class_CollisionObject3D_private_method__input_event>` requiere que :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` sea ``true`` y que haya al menos un bit de :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` activado.
 
 .. rst-class:: classref-item-separator
 

@@ -12,19 +12,23 @@ Color
 說明
 ----
 
-由紅（\ :ref:`r<class_Color_property_r>`\ ）、綠（\ :ref:`g<class_Color_property_g>`\ ）、藍（\ :ref:`b<class_Color_property_b>`\ ）和 alpha（\ :ref:`a<class_Color_property_a>`\ ）分量表示的 RGBA 格式的顏色。每個分量都是一個 32 位元浮點值，通常介於 ``0.0`` 到 ``1.0`` 之間。某些屬性（例如 :ref:`CanvasItem.modulate<class_CanvasItem_property_modulate>`\ ）可能支援大於 ``1.0`` 的值，用於表示過亮或 HDR（High Dynamic Range，高動態範圍）顏色。
+A color represented in RGBA format by a red (:ref:`r<class_Color_property_r>`), green (:ref:`g<class_Color_property_g>`), blue (:ref:`b<class_Color_property_b>`), and alpha (:ref:`a<class_Color_property_a>`) component. Each component is a 32-bit floating-point value, usually ranging from ``0.0`` to ``1.0``. Some properties (such as :ref:`CanvasItem.modulate<class_CanvasItem_property_modulate>`) may support values greater than ``1.0``, for overbright or HDR (High Dynamic Range) colors.
 
-建立顏色的方法有很多：可以使用 **Color** 的各種建構函式，\ :ref:`from_hsv()<class_Color_method_from_hsv>` 等靜態方法，以及來自基於 `X11 顏色名稱 <https://en.wikipedia.org/wiki/X11_color_names>`__\ 的標準化顏色集合（外加 :ref:`TRANSPARENT<class_Color_constant_TRANSPARENT>`\ ）的名稱。
+Colors can be created in a number of ways: By the various **Color** constructors, by static methods such as :ref:`from_hsv()<class_Color_method_from_hsv>`, and by using a name from the set of standardized colors based on `X11 color names <https://en.wikipedia.org/wiki/X11_color_names>`__ with the addition of :ref:`TRANSPARENT<class_Color_constant_TRANSPARENT>`.
 
-\ `Color 常數速查表 <https://raw.githubusercontent.com/godotengine/godot-docs/master/img/color_constants.png>`__\ 
+\ `Color constants cheatsheet <https://raw.githubusercontent.com/godotengine/godot-docs/master/img/color_constants.png>`__\ 
 
-儘管 **Color** 可以用於儲存任意編碼的值，除非有特殊說明，Godot 會認為其中紅（\ :ref:`r<class_Color_property_r>`\ ）、綠（\ :ref:`g<class_Color_property_g>`\ ）和藍（\ :ref:`b<class_Color_property_b>`\ ）的屬性是由 `nonlinear sRGB transfer function <https://en.wikipedia.org/wiki/SRGB#Transfer_function_(%22gamma%22)>`__ 編碼的。這個色彩編碼被大量傳統的藝術和網路工具使用，使得 Godot 和這些工具之間的色彩容易保持一致。Godot 與 sRGB 標準同樣使用 `Rec. ITU-R BT.709 <https://en.wikipedia.org/wiki/Rec._709>`__ 中的原色。
+Although **Color** may be used to store values of any encoding, the red (:ref:`r<class_Color_property_r>`), green (:ref:`g<class_Color_property_g>`), and blue (:ref:`b<class_Color_property_b>`) properties of **Color** are expected by Godot to be encoded using the `nonlinear sRGB transfer function <https://en.wikipedia.org/wiki/SRGB#Transfer_function_(%22gamma%22)>`__ unless otherwise stated. This color encoding is used by many traditional art and web tools, making it easy to match colors between Godot and these tools. Godot uses `Rec. ITU-R BT.709 <https://en.wikipedia.org/wiki/Rec._709>`__ color primaries, which are used by the sRGB standard.
 
-所有物理模擬，比如光照計算，以及色度變換，比如 :ref:`get_luminance()<class_Color_method_get_luminance>`\ ，都必須線上性編碼下進行運算才能得到正確結果。進行這些運算時，可以用 :ref:`srgb_to_linear()<class_Color_method_srgb_to_linear>` 和 :ref:`linear_to_srgb()<class_Color_method_linear_to_srgb>` 將 **Color** 在預設編碼和線性編碼之間轉換。
+All physical simulation, such as lighting calculations, and colorimetry transformations, such as :ref:`get_luminance()<class_Color_method_get_luminance>`, must be performed on linearly encoded values to produce correct results. When performing these calculations, convert **Color** to and from linear encoding using :ref:`srgb_to_linear()<class_Color_method_srgb_to_linear>` and :ref:`linear_to_srgb()<class_Color_method_linear_to_srgb>`.
 
-\ **注意：**\ 在布林運算的情境中，只有等於 ``Color(0, 0, 0, 1)``\ （不透明黑色）的 Color 才會被求值為 ``false``\ 。其餘情況下 Color 將始終被求值為 ``true``\ 。
+\ **Note:** In a boolean context, a Color will evaluate to ``false`` if it is equal to ``Color(0, 0, 0, 1)`` (opaque black). Otherwise, a Color will always evaluate to ``true``.
 
-\ **注意：**\ 在 C# 中，顏色常數定義在 ``Colors`` 靜態類中，而非 ``Color`` 類中。此外，命名顏色採用 ``PascalCase`` 語法，而非 ``UPPER_SNAKE_CASE``\ 。例如，GDScript 中的 ``Color.ALICE_BLUE`` 在 C# 中對應為 ``Colors.AliceBlue``\ 。
+\ **Note:** In C#, color constants are defined in the ``Colors`` static class instead of ``Color``. Additionally, named colors use ``PascalCase`` syntax instead of ``UPPER_SNAKE_CASE``. For example, ``Color.ALICE_BLUE`` in GDScript is ``Colors.AliceBlue`` in C#.
+
+.. classref_note::
+
+    Color has a constructor that accepts an integer parameter not listed below. The integer must be a 32-bit unsigned value and is best specified in hexadecimal, e.g. ``Color(0xRRGGBBAA)``. The alpha value must always be specified, as ``0xRRGGBB`` would be interpreted as ``0x00RRGGBB`` instead.
 
 .. note::
 
@@ -35,11 +39,11 @@ Color
 教學
 ----
 
-- `2D GD 畫圖演示 <https://godotengine.org/asset-library/asset/2768>`__
+- `2D GD 畫圖演示 <https://store.godotengine.org/asset/godot-foundation/gd-paint-demo/>`__
 
-- `補間插值演示 <https://godotengine.org/asset-library/asset/2733>`__
+- `補間插值演示 <https://store.godotengine.org/asset/godot-foundation/tween-interpolation-demo/>`__
 
-- `GUI 拖放演示 <https://godotengine.org/asset-library/asset/2767>`__
+- `GUI 拖放演示 <https://store.godotengine.org/asset/godot-foundation/drag-and-drop-gui-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

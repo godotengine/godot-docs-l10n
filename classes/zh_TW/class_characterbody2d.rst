@@ -31,9 +31,9 @@ CharacterBody2D
 
 - :doc:`使用 CharacterBody2D <../tutorials/physics/using_character_body_2d>`
 
-- `2D 運動學角色演示 <https://godotengine.org/asset-library/asset/2719>`__
+- `2D 運動學角色演示 <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
-- `2D 平台範例 <https://godotengine.org/asset-library/asset/2727>`__
+- `2D 平台範例 <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

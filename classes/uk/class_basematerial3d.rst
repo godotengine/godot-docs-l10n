@@ -620,7 +620,7 @@ enum **Transparency**: :ref:`🔗<enum_BaseMaterial3D_Transparency>`
 
 :ref:`Transparency<enum_BaseMaterial3D_Transparency>` **TRANSPARENCY_ALPHA_SCISSOR** = ``2``
 
-The material will cut off all values below a threshold, the rest will remain opaque. The opaque portions will be rendered in the depth prepass. This is faster to render than alpha blending, but slower than opaque rendering. This also supports casting shadows. For textures using this mode see the ``Preserve Alpha Test Coverage`` option in the texture import settings to improve distant rendering and popping.
+Цей матеріал відсікає всі значення, менші за порогове, а решта залишається непрозорою. Непрозорі ділянки будуть візуалізуватися під час попереднього проходу глибини. Такий спосіб візуалізації є швидшим, ніж альфа-змішування, але повільнішим, ніж візуалізація непрозорих об’єктів. Він також підтримує відтворення тіней. Для текстур, що використовують цей режим, скористайтеся опцією ``Зберегти покриття альфа-тесту`` у налаштуваннях імпорту текстур, щоб поліпшити візуалізацію віддалених об’єктів та зменшити ефект «поппінгу».
 
 .. _class_BaseMaterial3D_constant_TRANSPARENCY_ALPHA_HASH:
 
@@ -808,7 +808,7 @@ enum **Feature**: :ref:`🔗<enum_BaseMaterial3D_Feature>`
 
 :ref:`Feature<enum_BaseMaterial3D_Feature>` **FEATURE_PARTICLES_ANIMATION** = ``13``
 
-Constant for setting :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>`.
+Константа для налаштування :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>`.
 
 .. _class_BaseMaterial3D_constant_FEATURE_MAX:
 
@@ -1338,11 +1338,11 @@ enum **BillboardMode**: :ref:`🔗<enum_BaseMaterial3D_BillboardMode>`
 
 :ref:`BillboardMode<enum_BaseMaterial3D_BillboardMode>` **BILLBOARD_PARTICLES** = ``3``
 
-Used for particle systems when assigned to :ref:`GPUParticles3D<class_GPUParticles3D>` and :ref:`CPUParticles3D<class_CPUParticles3D>` nodes (flipbook animation). Enables ``particles_anim_*`` properties.
+Використовується для систем частинок, коли матеріал призначено вузлам :ref:`GPUParticles3D<class_GPUParticles3D>` і :ref:`CPUParticles3D<class_CPUParticles3D>` (анімація фліпбука). Вмикає властивості ``particles_anim_*``.
 
-The :ref:`ParticleProcessMaterial.anim_speed_min<class_ParticleProcessMaterial_property_anim_speed_min>` or :ref:`CPUParticles3D.anim_speed_min<class_CPUParticles3D_property_anim_speed_min>` should also be set to a value bigger than zero for the animation to play.
+Для відтворення анімації :ref:`ParticleProcessMaterial.anim_speed_min<class_ParticleProcessMaterial_property_anim_speed_min>` або :ref:`CPUParticles3D.anim_speed_min<class_CPUParticles3D_property_anim_speed_min>` також має бути встановлено в значення більше за нуль.
 
-For animations without bilboarding, see :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>`.
+Для анімацій без білбордингу див. :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2982,9 +2982,9 @@ enum **StencilCompare**: :ref:`🔗<enum_BaseMaterial3D_StencilCompare>`
 - |void| **set_feature**\ (\ feature\: :ref:`Feature<enum_BaseMaterial3D_Feature>`, enable\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_feature**\ (\ feature\: :ref:`Feature<enum_BaseMaterial3D_Feature>`\ ) |const|
 
-If ``true``, enables ``particles_anim_*`` properties. The :ref:`ParticleProcessMaterial.anim_speed_min<class_ParticleProcessMaterial_property_anim_speed_min>` or :ref:`CPUParticles3D.anim_speed_min<class_CPUParticles3D_property_anim_speed_min>` should also be set to a value bigger than zero for the animation to play.
+Якщо ``true``, вмикає властивості ``particles_anim_*``. Для відтворення анімації :ref:`ParticleProcessMaterial.anim_speed_min<class_ParticleProcessMaterial_property_anim_speed_min>` або :ref:`CPUParticles3D.anim_speed_min<class_CPUParticles3D_property_anim_speed_min>` також має бути встановлено в значення більше за нуль.
 
-\ **Note:** For compatibility reasons, this property is ignored and always enabled when :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` is set to :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
+\ **Примітка:** З міркувань сумісності ця властивість ігнорується та завжди вважається ввімкненою, коли :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` встановлено в :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3001,9 +3001,9 @@ If ``true``, enables ``particles_anim_*`` properties. The :ref:`ParticleProcessM
 - |void| **set_particles_anim_h_frames**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_particles_anim_h_frames**\ (\ )
 
-The number of horizontal frames in the particle sprite sheet.
+Кількість горизонтальних кадрів в атласі спрайтів частинок.
 
-Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` is ``true`` or :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` is set to :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
+Доступно лише тоді, коли :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` має значення ``true`` або :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` встановлено в :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3020,9 +3020,9 @@ Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_par
 - |void| **set_particles_anim_loop**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_particles_anim_loop**\ (\ )
 
-If ``true``, particle animations are looped.
+Якщо ``true``, анімації частинок відтворюються циклічно.
 
-Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` is ``true`` or :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` is set to :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
+Доступно лише тоді, коли :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` має значення ``true`` або :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` встановлено в :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3039,9 +3039,9 @@ Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_par
 - |void| **set_particles_anim_v_frames**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_particles_anim_v_frames**\ (\ )
 
-The number of vertical frames in the particle sprite sheet.
+Кількість вертикальних кадрів в атласі спрайтів частинок.
 
-Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` is ``true`` or :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` is set to :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
+Доступно лише тоді, коли :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` має значення ``true`` або :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` встановлено в :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
 
 .. rst-class:: classref-item-separator
 

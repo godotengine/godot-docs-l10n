@@ -23,7 +23,7 @@ This class is part of the audio stream system, which also supports WAV files thr
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 - :doc:`Carga y guardado de archivos en tiempo de ejecución <../tutorials/io/runtime_file_loading_and_saving>`
 

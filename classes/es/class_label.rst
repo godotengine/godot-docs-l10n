@@ -26,7 +26,7 @@ Un control para mostrar texto sin formato. Te da control sobre la alineación ho
 Tutoriales
 --------------------
 
-- `Demo de Dodge The Creeps en 2D <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo de Dodge The Creeps en 2D <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

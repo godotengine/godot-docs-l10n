@@ -31,7 +31,7 @@ Tutoriales
 
 - :doc:`Índice de documentación de animación <../tutorials/animation/index>`
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -303,7 +303,7 @@ La clave de la animación que se reproducirá cuando se cargue la escena.
 - |void| **set_clear_cache_on_stop_enabled**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_clear_cache_on_stop_enabled**\ (\ )
 
-If ``true``, the animation track cache is cleared when the animation is stopped or the playback queue becomes empty. If ``false``, the track cache is preserved, which can improve performance when animations are frequently started and stopped.
+Si es ``true``, la caché de pistas de animación se vacía cuando se detiene la animación o la cola de reproducción queda vacía. Si es ``false``, la caché de pistas se conserva, lo que puede mejorar el rendimiento cuando las animaciones se inician y se detienen con frecuencia.
 
 .. rst-class:: classref-item-separator
 
@@ -713,11 +713,11 @@ El **AnimationPlayer** mantiene un registro de su animación actual o la última
 
 |void| **play_backwards**\ (\ name\: :ref:`StringName<class_StringName>` = &"", custom_blend\: :ref:`float<class_float>` = -1\ ) :ref:`🔗<class_AnimationPlayer_method_play_backwards>`
 
-Plays the animation with key ``name`` in reverse.
+Reproduce la animación con la clave ``name`` en sentido inverso.
 
-This method is a shorthand for :ref:`play()<class_AnimationPlayer_method_play>` with ``custom_speed = -1.0`` and ``from_end = true``, so see its description for more information.
+Este método es una forma abreviada de llamar a :ref:`play()<class_AnimationPlayer_method_play>` con ``custom_speed = -1.0`` y ``from_end = true``. Consulta la descripción de dicho método para obtener más información.
 
-\ **Note:** Continuous tracks, including value tracks with :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>`, are simply interpolated on the reversed timeline, while value tracks with :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` apply a key only in the frame it is passed, so the value held between two keys can differ from forward playback.
+\ **Nota:** Las pistas continuas, incluidas las pistas de valores con :ref:`Animation.UPDATE_CONTINUOUS<class_Animation_constant_UPDATE_CONTINUOUS>`, simplemente se interpolan a lo largo de la línea de tiempo invertida. Por su parte, las pistas de valores con :ref:`Animation.UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` aplican una clave únicamente en el fotograma en el que se alcanza, por lo que el valor mantenido entre dos claves puede diferir del obtenido durante la reproducción hacia delante.
 
 .. rst-class:: classref-item-separator
 

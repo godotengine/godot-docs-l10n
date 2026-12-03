@@ -77,9 +77,9 @@ Tutoriales
 
 - :doc:`Usando AnimationTree <../tutorials/animation/animation_tree>`
 
-- `Demo de Plataformas en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo de Plataformas en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

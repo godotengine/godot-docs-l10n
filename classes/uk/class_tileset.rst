@@ -33,17 +33,17 @@ TileSet можна налаштувати таким чином, щоб його
 
 - :doc:`Використання TileMaps (Карти Плиток) <../tutorials/2d/using_tilemaps>`
 
-- `Демонстрація 2D-платформера <https://godotengine.org/asset-library/asset/2727>`__
+- `Демонстрація 2D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `2D ізометрична демонстрація <https://godotengine.org/asset-library/asset/2718>`__
+- `2D ізометрична демонстрація <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
-- `2D Hexagonal Демо <https://godotengine.org/asset-library/asset/2717>`__
+- `2D Hexagonal Демо <https://store.godotengine.org/asset/godot-foundation/hexagonal-game-demo/>`__
 
-- `2D Grid-навігація з AStarGrid2D Демонстрація <https://godotengine.org/asset-library/asset/2723>`__
+- `2D Grid-навігація з AStarGrid2D Демонстрація <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
-- `2Д Рольова гра (RPG) Демо <https://godotengine.org/asset-library/asset/2729>`__
+- `2Д Рольова гра (RPG) Демо <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `Демонстрація двовимірного кінематичного персонажа <https://godotengine.org/asset-library/asset/2719>`__
+- `Демонстрація двовимірного кінематичного персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -789,9 +789,9 @@ enum **TerrainMode**: :ref:`🔗<enum_TileSet_TerrainMode>`
 
 :ref:`Array<class_Array>` **get_alternative_level_tile_proxy**\ (\ source_from\: :ref:`int<class_int>`, coords_from\: :ref:`Vector2i<class_Vector2i>`, alternative_from\: :ref:`int<class_int>`\ ) :ref:`🔗<class_TileSet_method_get_alternative_level_tile_proxy>`
 
-Returns the alternative-level proxy for the given identifiers. The returned array contains the three proxies' target identifiers (source ID, atlas coordinate ID, and alternative tile ID).
+Повертає проксі-рівню альтернативного рівня для даної ідентифікації. Повернутий масив містить три цільові ідентифікатори проксі (ідентифікатор джерела, атласне кодування та альтернативний ідентифікатор плитки).
 
-If the TileSet has no proxy for the given identifiers, returns an empty Array.
+Якщо TileSet не має проксі-сервера, повертає порожній масив.
 
 .. rst-class:: classref-item-separator
 

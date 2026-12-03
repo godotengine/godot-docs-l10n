@@ -9,18 +9,18 @@ StreamedTexture2D
 
 **Успадковує:** :ref:`Texture2D<class_Texture2D>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-A texture that supports dynamic mipmap streaming for optimized VRAM usage.
+Текстура, що підтримує динамічне потокове завантаження mipmap-рівнів для оптимізації використання VRAM.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-StreamedTexture2D is a texture type that supports dynamic mipmap streaming. When texture streaming is enabled in the Project Settings (:ref:`ProjectSettings.rendering/textures/streaming/enabled<class_ProjectSettings_property_rendering/textures/streaming/enabled>`), these textures can have their mipmap levels dynamically loaded and unloaded based on usage.
+StreamedTexture2D — тип текстури, що підтримує динамічне потокове завантаження mipmap-рівнів. Коли потокове завантаження текстур увімкнено в параметрах проєкту (:ref:`ProjectSettings.rendering/textures/streaming/enabled<class_ProjectSettings_property_rendering/textures/streaming/enabled>`), mipmap-рівні цих текстур можуть динамічно завантажуватися й вивантажуватися залежно від використання.
 
-The texture streaming system monitors which textures are visible in each frame and at what resolution they're being displayed. Textures that are far from the camera or not currently visible have their higher-resolution mipmap levels unloaded to save VRAM, while textures being displayed up close are loaded at higher resolutions.
+Система потокового завантаження текстур відстежує, які текстури видимі в кожному кадрі та в якій роздільній здатності вони показуються. Для текстур, далеких від камери або наразі невидимих, mipmap-рівні вищої роздільної здатності вивантажуються для економії VRAM, а текстури, показані зблизька, завантажуються у вищій роздільній здатності.
 
-This texture type is automatically created when importing images with the streaming-compatible importer.
+Цей тип текстури автоматично створюється під час імпорту зображень імпортером із підтримкою потокового завантаження.
 
 .. rst-class:: classref-reftable-group
 
@@ -72,7 +72,7 @@ This texture type is automatically created when importing images with the stream
 - :ref:`Error<enum_@GlobalScope_Error>` **load**\ (\ path\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_load_path**\ (\ )
 
-The **StreamedTexture2D**'s file path to a ``.stex`` file.
+Шлях файла **StreamedTexture2D** до файла ``.stex``.
 
 .. rst-class:: classref-item-separator
 
@@ -89,7 +89,7 @@ The **StreamedTexture2D**'s file path to a ``.stex`` file.
 - |void| **set_max_lod_override**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_lod_override**\ (\ )
 
-Overrides the maximum LOD (mipmap level) that can be loaded for this specific texture. Lower values allow higher resolution. A value of ``0`` uses the global setting from :ref:`ProjectSettings.rendering/textures/streaming/max_lod<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`. Values ``1`` to ``14`` correspond to LOD levels ``0`` to ``13``.
+Перевизначає максимальний LOD (mipmap-рівень), який можна завантажити для цієї конкретної текстури. Менші значення дозволяють вищу роздільну здатність. Значення ``0`` використовує глобальний параметр із :ref:`ProjectSettings.rendering/textures/streaming/max_lod<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`. Значення від ``1`` до ``14`` відповідають рівням LOD від ``0`` до ``13``.
 
 .. rst-class:: classref-item-separator
 
@@ -106,7 +106,7 @@ Overrides the maximum LOD (mipmap level) that can be loaded for this specific te
 - |void| **set_min_lod_override**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_min_lod_override**\ (\ )
 
-Overrides the minimum LOD (mipmap level) this texture starts at when loaded. Higher values result in lower initial resolution. A value of ``0`` uses the global setting from :ref:`ProjectSettings.rendering/textures/streaming/min_lod<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`. Values ``1`` to ``14`` correspond to LOD levels ``0`` to ``13``.
+Перевизначає мінімальний LOD (mipmap-рівень), із якого ця текстура починає завантаження. Вищі значення дають нижчу початкову роздільну здатність. Значення ``0`` використовує глобальний параметр із :ref:`ProjectSettings.rendering/textures/streaming/min_lod<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`. Значення від ``1`` до ``14`` відповідають рівням LOD від ``0`` до ``13``.
 
 .. rst-class:: classref-section-separator
 

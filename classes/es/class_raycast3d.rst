@@ -29,7 +29,7 @@ Tutoriales
 
 - :doc:`Ray casting <../tutorials/physics/ray-casting>`
 
-- `Demo de Vóxeles en 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

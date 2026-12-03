@@ -33,9 +33,9 @@ A control for displaying text that can contain custom fonts, images, and basic f
 
 - :doc:`BBCode в RichTextLabel <../tutorials/ui/bbcode_in_richtextlabel>`
 
-- `Ярлык Rich Text с демонстрацией BBCode <https://godotengine.org/asset-library/asset/2774>`__
+- `Ярлык Rich Text с демонстрацией BBCode <https://store.godotengine.org/asset/godot-foundation/rich-text-label-with-bbcode-demo/>`__
 
-- `Демонстрация тестирования операционной системы <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрация тестирования операционной системы <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -467,7 +467,7 @@ enum **ListType**: :ref:`🔗<enum_RichTextLabel_ListType>`
 
 :ref:`ListType<enum_RichTextLabel_ListType>` **LIST_ROMAN** = ``2``
 
-Each list item has a Roman numeral marker.
+Каждый элемент списка имеет маркер в виде римской цифры.
 
 .. _class_RichTextLabel_constant_LIST_DOTS:
 
@@ -527,7 +527,7 @@ enum **MetaUnderline**: :ref:`🔗<enum_RichTextLabel_MetaUnderline>`
 
 :ref:`MetaUnderline<enum_RichTextLabel_MetaUnderline>` **META_UNDERLINE_NEVER** = ``0``
 
-The meta tag does not display an underline, even if :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` is ``true``.
+Метатег не отображается с подчёркиванием, даже если для :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` задано значение ``true``.
 
 .. _class_RichTextLabel_constant_META_UNDERLINE_ALWAYS:
 
@@ -535,7 +535,7 @@ The meta tag does not display an underline, even if :ref:`meta_underlined<class_
 
 :ref:`MetaUnderline<enum_RichTextLabel_MetaUnderline>` **META_UNDERLINE_ALWAYS** = ``1``
 
-If :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` is ``true``, the meta tag always displays an underline.
+Если :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` имеет значение ``true``, метатег всегда отображается с подчёркиванием.
 
 .. _class_RichTextLabel_constant_META_UNDERLINE_ON_HOVER:
 
@@ -543,7 +543,7 @@ If :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` is ``tru
 
 :ref:`MetaUnderline<enum_RichTextLabel_MetaUnderline>` **META_UNDERLINE_ON_HOVER** = ``2``
 
-If :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` is ``true``, the meta tag displays an underline when hovered by the mouse cursor.
+Если :ref:`meta_underlined<class_RichTextLabel_property_meta_underlined>` имеет значение ``true``, то при наведении на метатег курсора мыши он подчёркивается.
 
 .. rst-class:: classref-item-separator
 
@@ -635,7 +635,7 @@ flags **ResourceAccessFlag**: :ref:`🔗<enum_RichTextLabel_ResourceAccessFlag>`
 
 :ref:`ResourceAccessFlag<enum_RichTextLabel_ResourceAccessFlag>` **RESOURCE_ACCESS_RESOURCES** = ``1``
 
-Allows accessing files under the :ref:`Resource<class_Resource>` path (\ ``res://``).
+Позволяет получать доступ к файлам, расположенным по пути :ref:`Resource<class_Resource>` (\ ``res://``).
 
 .. _class_RichTextLabel_constant_RESOURCE_ACCESS_USERDATA:
 
@@ -643,7 +643,7 @@ Allows accessing files under the :ref:`Resource<class_Resource>` path (\ ``res:/
 
 :ref:`ResourceAccessFlag<enum_RichTextLabel_ResourceAccessFlag>` **RESOURCE_ACCESS_USERDATA** = ``2``
 
-Allows accessing files under the user data path (\ ``user://``).
+Позволяет получать доступ к файлам, расположенным по пути к пользовательским данным (\ ``user://``).
 
 .. _class_RichTextLabel_constant_RESOURCE_ACCESS_FILESYSTEM:
 
@@ -651,7 +651,7 @@ Allows accessing files under the user data path (\ ``user://``).
 
 :ref:`ResourceAccessFlag<enum_RichTextLabel_ResourceAccessFlag>` **RESOURCE_ACCESS_FILESYSTEM** = ``4``
 
-Allows accessing files on the whole local file system.
+Позволяет получать доступ к файлам во всей локальной файловой системе.
 
 .. _class_RichTextLabel_constant_RESOURCE_ACCESS_PIPE:
 
@@ -659,7 +659,7 @@ Allows accessing files on the whole local file system.
 
 :ref:`ResourceAccessFlag<enum_RichTextLabel_ResourceAccessFlag>` **RESOURCE_ACCESS_PIPE** = ``8``
 
-Allows accessing named pipes (\ ``pipe://``).
+Позволяет обращаться к именованным каналам (\ ``pipe://``).
 
 .. _class_RichTextLabel_constant_RESOURCE_ACCESS_NETWORK:
 
@@ -667,7 +667,7 @@ Allows accessing named pipes (\ ``pipe://``).
 
 :ref:`ResourceAccessFlag<enum_RichTextLabel_ResourceAccessFlag>` **RESOURCE_ACCESS_NETWORK** = ``16``
 
-Allows accessing files on network shares.
+Позволяет получать доступ к файлам в сетевых общих папках.
 
 .. rst-class:: classref-item-separator
 
@@ -685,7 +685,7 @@ enum **ImageUnit**: :ref:`🔗<enum_RichTextLabel_ImageUnit>`
 
 :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` **IMAGE_UNIT_PIXEL** = ``0``
 
-Image size is given in pixels.
+Размер изображения указан в пикселях.
 
 .. _class_RichTextLabel_constant_IMAGE_UNIT_PERCENT:
 
@@ -693,7 +693,7 @@ Image size is given in pixels.
 
 :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` **IMAGE_UNIT_PERCENT** = ``1``
 
-Image size is given as a percentage of the **RichTextLabel**'s width.
+Размер изображения задаётся в процентах от ширины **RichTextLabel**.
 
 .. _class_RichTextLabel_constant_IMAGE_UNIT_EM:
 
@@ -701,7 +701,7 @@ Image size is given as a percentage of the **RichTextLabel**'s width.
 
 :ref:`ImageUnit<enum_RichTextLabel_ImageUnit>` **IMAGE_UNIT_EM** = ``2``
 
-Image size is given as a multiplier of the surrounding font size.
+Размер изображения задаётся как множитель относительно размера окружающего шрифта.
 
 .. rst-class:: classref-section-separator
 
@@ -935,7 +935,7 @@ Image size is given as a multiplier of the surrounding font size.
 - |void| **set_maximum_font_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_maximum_font_size**\ (\ )
 
-The maximum font size used when :ref:`resize_font_to_fit<class_RichTextLabel_property_resize_font_to_fit>` is enabled. If :ref:`minimum_font_size<class_RichTextLabel_property_minimum_font_size>` is greater than :ref:`maximum_font_size<class_RichTextLabel_property_maximum_font_size>`, the minimum font size takes precedence.
+Максимальный размер шрифта, используемый при включённом параметре :ref:`resize_font_to_fit<class_RichTextLabel_property_resize_font_to_fit>`. Если :ref:`minimum_font_size<class_RichTextLabel_property_minimum_font_size>` больше, чем :ref:`maximum_font_size<class_RichTextLabel_property_maximum_font_size>`, приоритет имеет минимальный размер шрифта.
 
 .. rst-class:: classref-item-separator
 
@@ -969,7 +969,7 @@ The maximum font size used when :ref:`resize_font_to_fit<class_RichTextLabel_pro
 - |void| **set_minimum_font_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_minimum_font_size**\ (\ )
 
-The minimum font size used when :ref:`resize_font_to_fit<class_RichTextLabel_property_resize_font_to_fit>` is enabled. Also determines the minimum vertical size of this **RichTextLabel**, potentially used by a parent :ref:`Container<class_Container>`. If :ref:`minimum_font_size<class_RichTextLabel_property_minimum_font_size>` is greater than :ref:`maximum_font_size<class_RichTextLabel_property_maximum_font_size>`, the minimum font size takes precedence.
+Минимальный размер шрифта, используемый при включенном параметре :ref:`resize_font_to_fit<class_RichTextLabel_property_resize_font_to_fit>`. Также определяет минимальный вертикальный размер данного **RichTextLabel**, который может учитываться родительским :ref:`Container<class_Container>`. Если значение :ref:`minimum_font_size<class_RichTextLabel_property_minimum_font_size>` превышает :ref:`maximum_font_size<class_RichTextLabel_property_maximum_font_size>`, приоритет отдается минимальному размеру шрифта.
 
 .. rst-class:: classref-item-separator
 
@@ -986,9 +986,9 @@ The minimum font size used when :ref:`resize_font_to_fit<class_RichTextLabel_pro
 - |void| **set_progress_bar_delay**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_progress_bar_delay**\ (\ )
 
-The delay after which the loading progress bar is displayed, in milliseconds. Set to ``-1`` to disable the progress bar entirely.
+Задержка (в миллисекундах), по истечении которой отображается индикатор выполнения загрузки. Установите значение ``-1``, чтобы полностью отключить индикатор выполнения.
 
-\ **Note:** The progress bar is displayed only if :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled.
+\ **Примечание:** Индикатор выполнения отображается только в том случае, если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1005,9 +1005,9 @@ The delay after which the loading progress bar is displayed, in milliseconds. Se
 - |void| **set_resize_font_to_fit**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_resize_font_to_fit_enabled**\ (\ )
 
-If ``true``, the text size will automatically shrink or grow to fit within the node's bounding rectangle. It will pick the largest font size between :ref:`minimum_font_size<class_RichTextLabel_property_minimum_font_size>` and :ref:`maximum_font_size<class_RichTextLabel_property_maximum_font_size>` that doesn't cause the text to be truncated.
+Если установлено значение ``true``, размер текста будет автоматически уменьшаться или увеличиваться так, чтобы он помещался в ограничивающий прямоугольник узла. Система выберет максимально возможный размер шрифта (в диапазоне между :ref:`minimum_font_size<class_RichTextLabel_property_minimum_font_size>` и :ref:`maximum_font_size<class_RichTextLabel_property_maximum_font_size>`), при котором текст не будет обрезаться.
 
-Font sizes that are overridden with the ``[font_size]`` tag are scaled relative to the theme font size. For example, if the theme font size is ``16`` and ``[font_size=24]`` is used with an automatic font size determined to be ``32``, text in the overridden block will be in size ``48``.
+Размеры шрифта, заданные с помощью тега ``[font_size]``, масштабируются относительно размера шрифта, установленного в теме оформления. Например, если размер шрифта в теме равен ``16``, а в теге указано ``[font_size=24]`` при том, что автоматически подобранный размер шрифта составляет ``32``, то текст в этом блоке будет отображаться с размером ``48``.
 
 .. rst-class:: classref-item-separator
 
@@ -1024,7 +1024,7 @@ Font sizes that are overridden with the ``[font_size]`` tag are scaled relative 
 - |void| **set_resource_access_flags**\ (\ value\: |bitfield|\[:ref:`ResourceAccessFlag<enum_RichTextLabel_ResourceAccessFlag>`\]\ )
 - |bitfield|\[:ref:`ResourceAccessFlag<enum_RichTextLabel_ResourceAccessFlag>`\] **get_resource_access_flags**\ (\ )
 
-The set of locations BBCode is allowed to load resource files from.
+Набор местоположений, из которых BBCode разрешено загружать файлы ресурсов.
 
 .. rst-class:: classref-item-separator
 
@@ -1200,9 +1200,9 @@ The number of spaces associated with a single tab length. Does not affect ``\t``
 - |void| **set_text**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_text**\ (\ )
 
-The label's text in BBCode format. Is not representative of manual modifications to the internal tag stack. Erases changes made by other methods when edited.
+Текст метки в формате BBCode. Данное свойство не отражает изменения, внесенные вручную во внутренний стек тегов; при его редактировании все изменения, выполненные другими способами, будут удалены.
 
-\ **Note:** If :ref:`bbcode_enabled<class_RichTextLabel_property_bbcode_enabled>` is ``true``, it is recommended not to use the ``+=`` operator with :ref:`text<class_RichTextLabel_property_text>` (e.g., ``text += "some string"``) as it replaces the whole text and can cause slowdowns. It will also erase all BBCode that was added to the stack using the ``push_*`` methods. Use :ref:`append_text()<class_RichTextLabel_method_append_text>` for adding text instead, unless you absolutely need to close a tag that was opened in an earlier method call.
+\ **Примечание:** Если свойство :ref:`bbcode_enabled<class_RichTextLabel_property_bbcode_enabled>` имеет значение ``true``, не рекомендуется использовать оператор ``+=`` для работы с :ref:`text<class_RichTextLabel_property_text>` (например, ``text += "some string"``), так как это приводит к замене всего текста и может вызвать снижение производительности. Кроме того, это действие удалит из стека все BBCode-теги, добавленные с помощью методов ``push_*``. Для добавления текста используйте метод :ref:`append_text()<class_RichTextLabel_method_append_text>` — за исключением случаев, когда вам необходимо закрыть тег, открытый при вызове одного из предыдущих методов.
 
 .. rst-class:: classref-item-separator
 
@@ -1308,9 +1308,9 @@ The label's text in BBCode format. Is not representative of manual modifications
 - |void| **set_visible_ratio**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_visible_ratio**\ (\ )
 
-The fraction of characters to display, relative to the total number of characters (see :ref:`get_total_character_count()<class_RichTextLabel_method_get_total_character_count>`). If set to ``1.0``, all characters are displayed. If set to ``0.5``, only half of the characters are displayed. This can be useful when animating the text appearing in a dialog box.
+Доля отображаемых символов относительно их общего количества (см. :ref:`get_total_character_count()<class_RichTextLabel_method_get_total_character_count>`). Если задано значение ``1.0``, отображаются все символы. Если задано значение ``0.5``, отображается только половина символов. Это может быть полезно при создании анимации появления текста в диалоговом окне.
 
-\ **Note:** Setting this property updates :ref:`visible_characters<class_RichTextLabel_property_visible_characters>` accordingly.
+\ **Примечание:** Изменение этого свойства соответствующим образом обновляет :ref:`visible_characters<class_RichTextLabel_property_visible_characters>`.
 
 .. rst-class:: classref-section-separator
 
@@ -1419,9 +1419,9 @@ The fraction of characters to display, relative to the total number of character
 
 :ref:`int<class_int>` **get_character_line**\ (\ character\: :ref:`int<class_int>`\ ) :ref:`🔗<class_RichTextLabel_method_get_character_line>`
 
-Returns the line number of the character position provided. Line and character numbers are both zero-indexed.
+Возвращает номер строки для указанной позиции символа. Нумерация строк и символов начинается с нуля.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен режим :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для той части документа, которая уже загружена. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1433,9 +1433,9 @@ Returns the line number of the character position provided. Line and character n
 
 :ref:`int<class_int>` **get_character_paragraph**\ (\ character\: :ref:`int<class_int>`\ ) :ref:`🔗<class_RichTextLabel_method_get_character_paragraph>`
 
-Returns the paragraph number of the character position provided. Paragraph and character numbers are both zero-indexed.
+Возвращает номер абзаца для указанной позиции символа. Нумерация абзацев и символов начинается с нуля.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для той части документа, которая уже загружена. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1447,11 +1447,11 @@ Returns the paragraph number of the character position provided. Paragraph and c
 
 :ref:`int<class_int>` **get_content_height**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_content_height>`
 
-Returns the height of the content.
+Возвращает высоту содержимого.
 
-\ **Note:** This method always returns the full content size, and is not affected by :ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>` and :ref:`visible_characters<class_RichTextLabel_property_visible_characters>`. To get the visible content size, use :ref:`get_visible_content_rect()<class_RichTextLabel_method_get_visible_content_rect>`.
+\ **Примечание:** Этот метод всегда возвращает полный размер содержимого; на него не влияют :ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>` и :ref:`visible_characters<class_RichTextLabel_property_visible_characters>`. Чтобы получить размер видимой части содержимого, используйте :ref:`get_visible_content_rect()<class_RichTextLabel_method_get_visible_content_rect>`.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для уже загруженной части документа. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или сигнал :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1463,11 +1463,11 @@ Returns the height of the content.
 
 :ref:`int<class_int>` **get_content_width**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_content_width>`
 
-Returns the width of the content.
+Возвращает ширину содержимого.
 
-\ **Note:** This method always returns the full content size, and is not affected by :ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>` and :ref:`visible_characters<class_RichTextLabel_property_visible_characters>`. To get the visible content size, use :ref:`get_visible_content_rect()<class_RichTextLabel_method_get_visible_content_rect>`.
+\ **Примечание:** Этот метод всегда возвращает полный размер содержимого; на него не влияют :ref:`visible_ratio<class_RichTextLabel_property_visible_ratio>` и :ref:`visible_characters<class_RichTextLabel_property_visible_characters>`. Чтобы получить размер видимой части содержимого, используйте :ref:`get_visible_content_rect()<class_RichTextLabel_method_get_visible_content_rect>`.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для уже загруженной части документа. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или сигнал :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1479,9 +1479,9 @@ Returns the width of the content.
 
 :ref:`int<class_int>` **get_line_count**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_line_count>`
 
-Returns the total number of lines in the text. Wrapped text is counted as multiple lines.
+Возвращает общее количество строк в тексте. Перенесенные строки (текст, разбитый на несколько строк из-за переноса) учитываются как отдельные строки.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для той части документа, которая уже загружена. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или сигнал :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1507,9 +1507,9 @@ Returns the total number of lines in the text. Wrapped text is counted as multip
 
 :ref:`float<class_float>` **get_line_offset**\ (\ line\: :ref:`int<class_int>`\ ) :ref:`🔗<class_RichTextLabel_method_get_line_offset>`
 
-Returns the vertical offset of the line found at the provided index.
+Возвращает вертикальное смещение строки, находящейся по указанному индексу.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для той части документа, которая уже загружена. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1521,11 +1521,11 @@ Returns the vertical offset of the line found at the provided index.
 
 :ref:`Vector2i<class_Vector2i>` **get_line_range**\ (\ line\: :ref:`int<class_int>`\ ) :ref:`🔗<class_RichTextLabel_method_get_line_range>`
 
-Returns the indexes of the first and last visible characters for the given ``line``, as a :ref:`Vector2i<class_Vector2i>`.
+Возвращает индексы первого и последнего, видимых символов для указанной ``line`` в виде :ref:`Vector2i<class_Vector2i>`.
 
-\ **Note:** If :ref:`visible_characters_behavior<class_RichTextLabel_property_visible_characters_behavior>` is set to :ref:`TextServer.VC_CHARS_BEFORE_SHAPING<class_TextServer_constant_VC_CHARS_BEFORE_SHAPING>` only visible wrapped lines are counted.
+\ **Примечание:** Если для :ref:`visible_characters_behavior<class_RichTextLabel_property_visible_characters_behavior>` установлено значение :ref:`TextServer.VC_CHARS_BEFORE_SHAPING<class_TextServer_constant_VC_CHARS_BEFORE_SHAPING>`, учитываются только видимые символы в перенесенных строках.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен режим :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для той части документа, которая уже загружена. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или сигнал :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1622,9 +1622,9 @@ You can add custom menu items or remove standard ones. Make sure your IDs don't 
 
 :ref:`float<class_float>` **get_paragraph_offset**\ (\ paragraph\: :ref:`int<class_int>`\ ) :ref:`🔗<class_RichTextLabel_method_get_paragraph_offset>`
 
-Returns the vertical offset of the paragraph found at the provided index.
+Возвращает вертикальное смещение абзаца, находящегося по указанному индексу.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен режим :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для той части документа, которая уже загружена. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1648,7 +1648,7 @@ Returns the vertical offset of the paragraph found at the provided index.
 
 :ref:`int<class_int>` **get_rendered_font_size**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_rendered_font_size>`
 
-Returns the font size that is currently used for rendering. When :ref:`resize_font_to_fit<class_RichTextLabel_property_resize_font_to_fit>` is enabled, this returns the automatically calculated font size. Otherwise, it returns the theme font size.
+Возвращает размер шрифта, который в данный момент используется для отрисовки. Если включен параметр :ref:`resize_font_to_fit<class_RichTextLabel_property_resize_font_to_fit>`, возвращается автоматически вычисленный размер шрифта. В противном случае возвращается размер шрифта, заданный в теме оформления.
 
 .. rst-class:: classref-item-separator
 
@@ -1672,7 +1672,7 @@ Returns the font size that is currently used for rendering. When :ref:`resize_fo
 
 :ref:`int<class_int>` **get_selection_from**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_selection_from>`
 
-Returns the current selection's first character index if a selection is active, ``-1`` otherwise. Does not include BBCodes.
+Возвращает индекс первого символа текущего выделения, если оно активно; в противном случае возвращает ``-1``. BB-коды не учитываются.
 
 .. rst-class:: classref-item-separator
 
@@ -1684,7 +1684,7 @@ Returns the current selection's first character index if a selection is active, 
 
 :ref:`float<class_float>` **get_selection_line_offset**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_selection_line_offset>`
 
-Returns the current selection's vertical line offset if a selection is active, ``-1.0`` otherwise.
+Возвращает смещение текущего выделения по вертикали, если выделение активно; в противном случае возвращает ``-1.0``.
 
 .. rst-class:: classref-item-separator
 
@@ -1696,7 +1696,7 @@ Returns the current selection's vertical line offset if a selection is active, `
 
 :ref:`int<class_int>` **get_selection_to**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_selection_to>`
 
-Returns the current selection's last character index if a selection is active, ``-1`` otherwise. Does not include BBCodes.
+Возвращает индекс последнего символа текущего выделения, если оно активно; в противном случае возвращает ``-1``. BB-коды не учитываются.
 
 .. rst-class:: classref-item-separator
 
@@ -1779,11 +1779,11 @@ Returns the current selection's last character index if a selection is active, `
 
 :ref:`int<class_int>` **get_visible_line_count**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_visible_line_count>`
 
-Returns the number of visible lines.
+Возвращает количество видимых строк.
 
-\ **Note:** This method returns a correct value only after the label has been drawn.
+\ **Примечание:** Этот метод возвращает корректное значение только после того, как метка (label) была отрисована.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, этот метод возвращает значение для той части документа, которая уже загружена. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или сигнал :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1795,11 +1795,11 @@ Returns the number of visible lines.
 
 :ref:`int<class_int>` **get_visible_paragraph_count**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_get_visible_paragraph_count>`
 
-Returns the number of visible paragraphs. A paragraph is considered visible if at least one of its lines is visible.
+Возвращает количество видимых абзацев. Абзац считается видимым, если видна хотя бы одна из его строк.
 
-\ **Note:** This method returns a correct value only after the label has been drawn.
+\ **Примечание:** Этот метод возвращает корректное значение только после того, как метка (label) была отрисована.
 
-\ **Note:** If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, this method returns a value for the loaded part of the document. Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` or :ref:`finished<class_RichTextLabel_signal_finished>` to determine whether the document is fully loaded.
+\ **Примечание:** Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, метод возвращает значение для той части документа, которая уже загружена. Используйте :ref:`is_finished()<class_RichTextLabel_method_is_finished>` или сигнал :ref:`finished<class_RichTextLabel_signal_finished>`, чтобы определить, полностью ли загружен документ.
 
 .. rst-class:: classref-item-separator
 
@@ -1860,7 +1860,7 @@ Returns the number of visible paragraphs. A paragraph is considered visible if a
 
 :ref:`bool<class_bool>` **is_finished**\ (\ ) |const| :ref:`🔗<class_RichTextLabel_method_is_finished>`
 
-If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, returns ``true`` if the background thread has finished text processing, otherwise always returns ``true``.
+Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, возвращает ``true``, если фоновый поток завершил обработку текста; в противном случае всегда возвращает ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1886,7 +1886,7 @@ If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, returns ``
 
 **Устарело:** Use :ref:`is_finished()<class_RichTextLabel_method_is_finished>` instead.
 
-If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, returns ``true`` if the background thread has finished text processing, otherwise always returns ``true``.
+Если включен параметр :ref:`threaded<class_RichTextLabel_property_threaded>`, возвращает ``true``, если фоновый поток завершил обработку текста; в противном случае всегда возвращает ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -2304,11 +2304,11 @@ If :ref:`threaded<class_RichTextLabel_property_threaded>` is enabled, returns ``
 
 :ref:`bool<class_bool>` **remove_paragraph**\ (\ paragraph\: :ref:`int<class_int>`, no_invalidate\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_RichTextLabel_method_remove_paragraph>`
 
-Removes a paragraph of content from the label. Returns ``true`` if the paragraph exists.
+Удаляет абзац содержимого из метки (label). Возвращает ``true``, если такой абзац существует.
 
-The ``paragraph`` argument is the index of the paragraph to remove, it can take values in the interval ``[0, get_paragraph_count() - 1]``.
+Аргумент ``paragraph`` — это индекс удаляемого абзаца; он может принимать значения в диапазоне ``[0, get_paragraph_count() - 1]``.
 
-If ``no_invalidate`` is set to ``true``, the cache for the subsequent paragraphs is not invalidated. Use it for faster updates if the deleted paragraph is fully self-contained (has no unclosed tags), or this call is part of a complex edit operation and :ref:`invalidate_paragraph()<class_RichTextLabel_method_invalidate_paragraph>` will be called at the end of the operation.
+Если параметр ``no_invalidate`` установлен в ``true``, кэш для последующих абзацев не будет сброшен. Используйте этот параметр для ускорения обновлений, если удаляемый абзац полностью самодостаточен (не содержит незакрытых тегов) либо если данный вызов является частью сложной операции редактирования, по завершении которой будет вызван метод :ref:`invalidate_paragraph()<class_RichTextLabel_method_invalidate_paragraph>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2332,7 +2332,7 @@ If ``no_invalidate`` is set to ``true``, the cache for the subsequent paragraphs
 
 |void| **scroll_to_paragraph**\ (\ paragraph\: :ref:`int<class_int>`\ ) :ref:`🔗<class_RichTextLabel_method_scroll_to_paragraph>`
 
-Scrolls the window's top line to match the first line of the ``paragraph``.
+Прокручивает окно так, чтобы его верхняя строка совпадала с первой строкой ``paragraph``.
 
 .. rst-class:: classref-item-separator
 
@@ -2356,9 +2356,9 @@ Scrolls the window's top line to match the first line of the ``paragraph``.
 
 |void| **select_all**\ (\ ) :ref:`🔗<class_RichTextLabel_method_select_all>`
 
-Selects all the text.
+Выделяет весь текст.
 
-If :ref:`selection_enabled<class_RichTextLabel_property_selection_enabled>` is ``false``, no selection occurs.
+Если :ref:`selection_enabled<class_RichTextLabel_property_selection_enabled>` имеет значение ``false``, выделение не происходит.
 
 .. rst-class:: classref-item-separator
 
@@ -2370,7 +2370,7 @@ If :ref:`selection_enabled<class_RichTextLabel_property_selection_enabled>` is `
 
 |void| **set_cell_border_color**\ (\ color\: :ref:`Color<class_Color>`\ ) :ref:`🔗<class_RichTextLabel_method_set_cell_border_color>`
 
-Sets the color of a table cell's border.
+Задает цвет границы ячейки таблицы.
 
 .. rst-class:: classref-item-separator
 
@@ -2394,7 +2394,7 @@ Sets the color of a table cell's border.
 
 |void| **set_cell_row_background_color**\ (\ odd_row_bg\: :ref:`Color<class_Color>`, even_row_bg\: :ref:`Color<class_Color>`\ ) :ref:`🔗<class_RichTextLabel_method_set_cell_row_background_color>`
 
-Sets the color of a table cell. Separate colors for alternating rows can be specified.
+Задает цвет ячейки таблицы. Можно указать отдельные цвета для чередующихся строк.
 
 .. rst-class:: classref-item-separator
 

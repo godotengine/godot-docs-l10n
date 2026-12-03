@@ -23,7 +23,7 @@ AnimatedSprite2D
 
 - :doc:`2D 精灵动画 <../tutorials/2d/2d_sprite_animation>`
 
-- `2D Dodge The Creeps 演示 <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps 演示 <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

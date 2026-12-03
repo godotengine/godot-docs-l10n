@@ -86,9 +86,9 @@ Véase también :ref:`AudioEffectSpectrumAnalyzer<class_AudioEffectSpectrumAnaly
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
-- `Demo de Generador de Audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Demo de generador de audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

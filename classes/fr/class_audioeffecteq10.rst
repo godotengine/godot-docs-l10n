@@ -7,9 +7,9 @@ AudioEffectEQ10
 
 **Hérite de :** :ref:`AudioEffectEQ<class_AudioEffectEQ>` **<** :ref:`AudioEffect<class_AudioEffect>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Adds a 10-band equalizer audio effect to an audio bus.
+Ajoute un effet audio d'égaliseur de 10 bandes à un bus audio.
 
-Gives you control over frequencies from 31 Hz to 16000 Hz. Each frequency can be modulated between -60/+24 dB.
+Vous donne le contrôle des fréquences entre 31 Hz et 16000 Hz. Chaque fréquence peut être modulée entre -60/+24 dB.
 
 .. rst-class:: classref-introduction-group
 

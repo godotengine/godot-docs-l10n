@@ -16,9 +16,9 @@ PacketPeer
 Описание
 ----------------
 
-PacketPeer is an abstraction and base class for packet-based protocols (such as UDP). It provides an API for sending and receiving packets both as raw data or variables. This makes it easy to transfer data over a protocol, without having to encode data as low-level bytes or having to worry about network ordering.
+PacketPeer — это абстракция и базовый класс для протоколов, основанных на передаче пакетов (например, UDP). Он предоставляет API для отправки и получения пакетов — как в виде необработанных данных, так и в виде переменных. Это упрощает передачу данных по протоколу: вам не нужно кодировать информацию на уровне байтов или беспокоиться о порядке следования байтов в сети (сетевом порядке байтов).
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android обязательно включите разрешение ``INTERNET`` в настройках экспорта — до начала процесса экспорта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-reftable-group
 

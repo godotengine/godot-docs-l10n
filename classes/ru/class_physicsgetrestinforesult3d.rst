@@ -7,18 +7,18 @@ PhysicsGetRestInfoResult3D
 
 **Наследует:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the nearest collision information of a shape query.
+Сохраняет информацию о ближайшем столкновении для запроса, связанного с геометрической фигурой.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-This class contains the collision data computed by :ref:`PhysicsDirectSpaceState3D.get_rest_info_into()<class_PhysicsDirectSpaceState3D_method_get_rest_info_into>`.
+Этот класс содержит данные о столкновении, вычисленные методом :ref:`PhysicsDirectSpaceState3D.get_rest_info_into()<class_PhysicsDirectSpaceState3D_method_get_rest_info_into>`.
 
-If the shape collides with multiple objects, only the nearest collision is stored.
+Если форма сталкивается с несколькими объектами, сохраняются данные только о ближайшем столкновении.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примечание:** Для достижения оптимальной производительности рекомендуется создать этот объект заранее, сохранить его и использовать повторно для каждого последующего запроса.
 
 .. rst-class:: classref-reftable-group
 
@@ -61,7 +61,7 @@ If the shape collides with multiple objects, only the nearest collision is store
 
 - :ref:`int<class_int>` **get_collider_id**\ (\ )
 
-The colliding object's ID.
+ID идентификатор сталкивающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -77,7 +77,7 @@ The colliding object's ID.
 
 - :ref:`RID<class_RID>` **get_collider_rid**\ (\ )
 
-The intersecting object's :ref:`RID<class_RID>`.
+:ref:`RID<class_RID>` пересекающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -93,7 +93,7 @@ The intersecting object's :ref:`RID<class_RID>`.
 
 - :ref:`int<class_int>` **get_collider_shape**\ (\ )
 
-The shape index of the colliding shape.
+Индекс формы сталкивающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -109,7 +109,7 @@ The shape index of the colliding shape.
 
 - :ref:`Vector3<class_Vector3>` **get_collider_velocity**\ (\ )
 
-The colliding object's velocity :ref:`Vector3<class_Vector3>`. If the object is an :ref:`Area3D<class_Area3D>`, the result is ``(0, 0, 0)``.
+Скорость сталкивающегося объекта :ref:`Vector3<class_Vector3>`. Если объект является :ref:`Area3D<class_Area3D>`, результатом будет ``(0, 0, 0)``.
 
 .. rst-class:: classref-item-separator
 
@@ -125,7 +125,7 @@ The colliding object's velocity :ref:`Vector3<class_Vector3>`. If the object is 
 
 - :ref:`Vector3<class_Vector3>` **get_normal**\ (\ )
 
-The collision normal of the query shape at the intersection point, pointing away from the intersecting object.
+Нормаль к поверхности исследуемой фигуры в точке пересечения, направленная в сторону от пересекаемого объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -141,7 +141,7 @@ The collision normal of the query shape at the intersection point, pointing away
 
 - :ref:`Vector3<class_Vector3>` **get_point**\ (\ )
 
-The intersection point.
+Точка пересечения.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

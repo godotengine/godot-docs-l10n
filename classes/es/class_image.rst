@@ -952,7 +952,7 @@ Prioritizes highest compression over quality. For ASTC, this corresponds to usin
 
 :ref:`CompressProfile<enum_Image_CompressProfile>` **COMPRESS_PROFILE_MAX** = ``4``
 
-Represents the size of the :ref:`CompressProfile<enum_Image_CompressProfile>` enum.
+Representa el tamaño de la enumeración :ref:`CompressProfile<enum_Image_CompressProfile>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1761,9 +1761,9 @@ Multiplica los valores de color por los valores alfa. Los valores de color resul
 
 |void| **resize**\ (\ width\: :ref:`int<class_int>`, height\: :ref:`int<class_int>`, interpolation\: :ref:`Interpolation<enum_Image_Interpolation>` = 1\ ) :ref:`🔗<class_Image_method_resize>`
 
-Resizes the image to the given ``width`` and ``height``. New pixels are calculated using the ``interpolation`` mode defined via :ref:`Interpolation<enum_Image_Interpolation>` constants.
+Cambia el tamaño de la imagen a la ``width`` y ``height`` indicadas. Los nuevos píxeles se calculan utilizando el modo de ``interpolation`` definido mediante las constantes :ref:`Interpolation<enum_Image_Interpolation>`.
 
-\ **Note:** If the image's format is :ref:`FORMAT_RGBA4444<class_Image_constant_FORMAT_RGBA4444>`, :ref:`FORMAT_RGB565<class_Image_constant_FORMAT_RGB565>`, or :ref:`FORMAT_RGBE9995<class_Image_constant_FORMAT_RGBE9995>`, it will be temporarily converted to either :ref:`FORMAT_RGBA8<class_Image_constant_FORMAT_RGBA8>` or :ref:`FORMAT_RGBAH<class_Image_constant_FORMAT_RGBAH>`. This can affect the quality of the resized image.
+\ **Nota:** Si el formato de la imagen es :ref:`FORMAT_RGBA4444<class_Image_constant_FORMAT_RGBA4444>`, :ref:`FORMAT_RGB565<class_Image_constant_FORMAT_RGB565>` o :ref:`FORMAT_RGBE9995<class_Image_constant_FORMAT_RGBE9995>`, se convertirá temporalmente a :ref:`FORMAT_RGBA8<class_Image_constant_FORMAT_RGBA8>` o :ref:`FORMAT_RGBAH<class_Image_constant_FORMAT_RGBAH>`. Esto puede afectar a la calidad de la imagen redimensionada.
 
 .. rst-class:: classref-item-separator
 

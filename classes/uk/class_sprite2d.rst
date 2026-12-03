@@ -21,7 +21,7 @@ Sprite2D
 Посібники
 ------------------
 
-- `Instancing Демо <https://godotengine.org/asset-library/asset/2716>`__
+- `Instancing Демо <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

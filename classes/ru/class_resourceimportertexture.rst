@@ -158,17 +158,17 @@ BPTC и ASTC поддерживают сжатие VRAM для текстур HD
 
 :ref:`int<class_int>` **compress/high_quality_mode** = ``0`` :ref:`🔗<class_ResourceImporterTexture_property_compress/high_quality_mode>`
 
-Controls the priorities of the VRAM compression when :ref:`compress/high_quality<class_ResourceImporterTexture_property_compress/high_quality>` is enabled.
+Управляет приоритетами сжатия в видеопамяти (VRAM), когда включен параметр :ref:`compress/high_quality<class_ResourceImporterTexture_property_compress/high_quality>`.
 
-\ **Automatic:** Automatically adjusts the quality level based on the number of unique color channels present in the image. For ASTC, this corresponds to picking 8×8 when only one channel is detected (R, L), 6×6 when two channels are detected (RG, LA), and 4×4 in all other cases.
+\ **Automatic (Автоматически):** Уровень качества подбирается автоматически в зависимости от количества уникальных цветовых каналов в изображении. Для формата ASTC это означает выбор размера блока 8×8, если обнаружен только один канал (R, L); 6×6 — если обнаружено два канала (RG, LA); и 4×4 — во всех остальных случаях.
 
-\ **Max Quality:** Prioritizes highest quality over compression. For ASTC, this corresponds to using a 4×4 block size.
+\ **Max Quality (Максимальное качество):** Приоритет отдается наилучшему качеству в ущерб степени сжатия. Для ASTC это соответствует размеру блока 4×4.
 
-\ **Compressed:** Prioritizes some compression over quality. For ASTC, this corresponds to using a 6×6 block size.
+\ **Compressed (Сжатый):** Приоритет отдается сжатию, а не качеству. Для ASTC это соответствует размеру блока 6×6.
 
-\ **Max Compression:** Prioritizes highest compression over quality. For ASTC, this corresponds to using an 8×8 block size.
+\ **Max Compression (Максимальное сжатие):** Приоритет отдается максимальному сжатию в ущерб качеству. Для ASTC это соответствует размеру блока 8×8.
 
-\ **Note:** Currently, only the ASTC compressor uses this setting. Other compressors will ignore it.
+\ **Примечание:** В настоящее время этот параметр используется только компрессором ASTC. Другие компрессоры его игнорируют.
 
 .. rst-class:: classref-item-separator
 
@@ -300,7 +300,7 @@ Controls the priorities of the VRAM compression when :ref:`compress/high_quality
 
 :ref:`float<class_float>` **mipmaps/alpha_test_threshold** = ``0.5`` :ref:`🔗<class_ResourceImporterTexture_property_mipmaps/alpha_test_threshold>`
 
-The alpha threshold used when preserving alpha test coverage across mipmap levels. The coverage is measured at mipmap 0 using the setting and the lower mipmaps are adjusted to match that coverage. Higher values preserve more detail, lower values create softer edges. Note that this threshold is independent from the ``Alpha Scissor Threshold`` set on the material and they both may need to be tuned for optimal results.
+Пороговое значение альфа-канала, используемое для сохранения покрытия при альфа-тестировании на разных уровнях мип-текстур (mipmap levels). Покрытие оценивается на нулевом уровне мип-текстуры с учетом заданного параметра, после чего для остальных уровней вносятся корректировки, чтобы сохранить этот показатель покрытия. Более высокие значения позволяют сохранить больше деталей, а более низкие — делают края более мягкими. Обратите внимание, что этот порог не зависит от параметра ``Alpha Scissor Threshold`` (порог отсечения альфа-канала), заданного для материала; для достижения оптимального результата может потребоваться настройка обоих параметров.
 
 .. rst-class:: classref-item-separator
 
@@ -344,7 +344,7 @@ The alpha threshold used when preserving alpha test coverage across mipmap level
 
 :ref:`bool<class_bool>` **mipmaps/preserve_alpha_test_coverage** = ``false`` :ref:`🔗<class_ResourceImporterTexture_property_mipmaps/preserve_alpha_test_coverage>`
 
-If ``true``, automatically adjusts alpha values to maintain consistent coverage when alpha testing is used. This is especially useful for hair, foliage, or other alpha-tested materials, as it prevents fading or popping artifacts across mipmap levels (LODs). This option is intended for color textures and clamps the alpha channel in the 0.0 - 1.0 range.
+Если установлено значение ``true``, значения альфа-канала корректируются автоматически, чтобы обеспечить стабильное заполнение при использовании альфа-тестирования. Это особенно полезно для таких объектов, как волосы, листва или другие материалы с альфа-тестированием, поскольку позволяет избежать артефактов в виде исчезновения или резкого появления деталей при переходе между уровнями детализации (мип-уровнями/LOD-ами). Данная опция предназначена для текстур цвета и ограничивает значения альфа-канала диапазоном от 0.0 до 1.0.
 
 .. rst-class:: classref-item-separator
 

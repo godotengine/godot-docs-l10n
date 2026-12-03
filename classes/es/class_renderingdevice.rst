@@ -7510,21 +7510,21 @@ Devuelve ``true`` si la ``texture`` es válida, ``false`` en caso contrario.
 
 :ref:`Error<enum_@GlobalScope_Error>` **texture_resolve_multisample**\ (\ from_texture\: :ref:`RID<class_RID>`, to_texture\: :ref:`RID<class_RID>`\ ) :ref:`🔗<class_RenderingDevice_method_texture_resolve_multisample>`
 
-Resolves the ``from_texture`` texture onto ``to_texture`` with multisample antialiasing enabled. This must be used when rendering a framebuffer for MSAA to work. Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` if successful, :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` otherwise.
+Resuelve la textura ``from_texture`` en la textura ``to_texture`` con el antialiasing multimuestra habilitado. Esto debe utilizarse al renderizar un búfer de fotogramas para que MSAA funcione. Devuelve :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` si la operación se realiza correctamente o :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` en caso contrario.
 
-\ **Note:** ``from_texture`` and ``to_texture`` textures must have the same dimension, format and type (color or depth).
+\ **Nota:** Las texturas ``from_texture`` y ``to_texture`` deben tener las mismas dimensiones, el mismo formato y el mismo tipo (color o profundidad).
 
-\ **Note:** ``from_texture`` can't be copied while a draw list that uses it as part of a framebuffer is being created. Ensure the draw list is finalized (and that the color/depth texture using it is not set to :ref:`FINAL_ACTION_CONTINUE<class_RenderingDevice_constant_FINAL_ACTION_CONTINUE>`) to resolve this texture.
+\ **Nota:** No se puede copiar ``from_texture`` mientras se está creando una lista de dibujo que la utiliza como parte de un búfer de fotogramas. Asegúrate de que la lista de dibujo haya finalizado (y de que la textura de color o profundidad que la utiliza no esté establecida en :ref:`FINAL_ACTION_CONTINUE<class_RenderingDevice_constant_FINAL_ACTION_CONTINUE>`) para resolver esta textura.
 
-\ **Note:** ``from_texture`` requires the :ref:`TEXTURE_USAGE_CAN_COPY_FROM_BIT<class_RenderingDevice_constant_TEXTURE_USAGE_CAN_COPY_FROM_BIT>` to be retrieved.
+\ **Nota:** Para recuperar ``from_texture``, se requiere :ref:`TEXTURE_USAGE_CAN_COPY_FROM_BIT<class_RenderingDevice_constant_TEXTURE_USAGE_CAN_COPY_FROM_BIT>`.
 
-\ **Note:** ``from_texture`` must be multisampled and must also be 2D (or a slice of a 3D/cubemap texture).
+\ **Nota:** ``from_texture`` debe utilizar muestreo múltiple y también debe ser una textura 2D (o una capa de una textura 3D / de mapa de cubos).
 
-\ **Note:** ``to_texture`` can't be copied while a draw list that uses it as part of a framebuffer is being created. Ensure the draw list is finalized (and that the color/depth texture using it is not set to :ref:`FINAL_ACTION_CONTINUE<class_RenderingDevice_constant_FINAL_ACTION_CONTINUE>`) to resolve this texture.
+\ **Nota:** No se puede copiar ``to_texture`` mientras se está creando una lista de dibujo que la utiliza como parte de un búfer de fotogramas. Asegúrate de que la lista de dibujo haya finalizado (y de que la textura de color o profundidad que la utiliza no esté establecida en :ref:`FINAL_ACTION_CONTINUE<class_RenderingDevice_constant_FINAL_ACTION_CONTINUE>`) para resolver esta textura.
 
-\ **Note:** ``to_texture`` texture requires the :ref:`TEXTURE_USAGE_CAN_COPY_TO_BIT<class_RenderingDevice_constant_TEXTURE_USAGE_CAN_COPY_TO_BIT>` to be retrieved.
+\ **Nota:** Para recuperar ``to_texture``, se requiere :ref:`TEXTURE_USAGE_CAN_COPY_TO_BIT<class_RenderingDevice_constant_TEXTURE_USAGE_CAN_COPY_TO_BIT>`.
 
-\ **Note:** ``to_texture`` texture must **not** be multisampled and must also be 2D (or a slice of a 3D/cubemap texture).
+\ **Nota:** La textura ``to_texture`` **no** debe utilizar muestreo múltiple y también debe ser una textura 2D (o una capa de una textura 3D / de mapa de cubos).
 
 .. rst-class:: classref-item-separator
 

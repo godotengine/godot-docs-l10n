@@ -31,7 +31,7 @@ VoxelGI
 
 - :doc:`Использование Voxel global illumination <../tutorials/3d/global_illumination/using_voxel_gi>`
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

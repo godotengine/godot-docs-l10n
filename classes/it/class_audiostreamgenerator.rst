@@ -88,7 +88,7 @@ Tutorial
 
 - :doc:`Flussi audio <../tutorials/audio/audio_streams>`
 
-- `Demo di generatore audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Demo di generatore audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

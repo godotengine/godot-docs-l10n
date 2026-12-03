@@ -80,7 +80,7 @@ Descriptions des propriétés
 - |void| **set_setting_count**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_setting_count**\ (\ )
 
-Le nombre de réglages dans le modificateur.
+Le nombre de paramètres dans le modificateur.
 
 .. rst-class:: classref-section-separator
 

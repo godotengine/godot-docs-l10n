@@ -208,9 +208,9 @@ enum **State**: :ref:`🔗<enum_WebSocketPeer_State>`
 - |void| **set_handshake_headers**\ (\ value\: :ref:`PackedStringArray<class_PackedStringArray>`\ )
 - :ref:`PackedStringArray<class_PackedStringArray>` **get_handshake_headers**\ (\ )
 
-The extra HTTP headers to be sent during the WebSocket handshake.
+Додаткові заголовки HTTP, які будуть відправлені під час роботи WebSocket.
 
-\ **Note:** Not supported in Web exports due to browser restrictions.
+\ **Примітка:** Не підтримується в Інтернет-експорту через обмеження браузера.
 
 
 
@@ -326,9 +326,9 @@ The extra HTTP headers to be sent during the WebSocket handshake.
 
 :ref:`Error<enum_@GlobalScope_Error>` **accept_stream**\ (\ stream\: :ref:`StreamPeer<class_StreamPeer>`\ ) :ref:`🔗<class_WebSocketPeer_method_accept_stream>`
 
-Accepts a peer connection performing the HTTP handshake as a WebSocket server. The ``stream`` must be a valid TCP stream retrieved via :ref:`TCPServer.take_connection()<class_TCPServer_method_take_connection>`, or a TLS stream accepted via :ref:`StreamPeerTLS.accept_stream()<class_StreamPeerTLS_method_accept_stream>`.
+Приймає з'єднання, що виконує HTTP-підказку як сервер WebSocket. ``stream`` повинен бути дійсним TCP потік, отриманий через :ref:`TCPServer.take_connection()<class_TCPServer_method_take_connection>`, або потік TLS, прийнятий через :ref:`StreamPeerTLS.accept_stream()<class_StreamPeerTLS_method_accept_stream>`.
 
-\ **Note:** Not supported in Web exports due to browser restrictions.
+\ **Note:** Не підтримується в Інтернет-експортах з урахуванням обмежень браузера.
 
 .. rst-class:: classref-item-separator
 

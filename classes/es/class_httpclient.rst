@@ -1124,7 +1124,7 @@ Envía los datos del cuerpo sin procesar, como un array de bytes y no los codifi
 
 Establece el servidor proxy para las peticiones HTTP.
 
-El servidor proxy se desactiva si ``host`` está vacío o ``port`` es -1.
+El servidor proxy no está establecido si ``host`` está vacío o ``port`` es -1.
 
 .. rst-class:: classref-item-separator
 
@@ -1138,7 +1138,7 @@ El servidor proxy se desactiva si ``host`` está vacío o ``port`` es -1.
 
 Establece el servidor proxy para las peticiones HTTPS.
 
-El servidor proxy se desactiva si ``host`` está vacío o ``port`` es -1.
+El servidor proxy no está establecido si ``host`` está vacío o ``port`` es -1.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

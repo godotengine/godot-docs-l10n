@@ -33,7 +33,7 @@ El nodo **LightmapGI** se utiliza para calcular y almacenar lightmaps horneados.
 Tutoriales
 --------------------
 
-- :doc:`Usando iluminación global de Lightmap <../tutorials/3d/global_illumination/using_lightmap_gi>`
+- :doc:`Uso de la iluminación global con lightmaps <../tutorials/3d/global_illumination/using_lightmap_gi>`
 
 .. rst-class:: classref-reftable-group
 
@@ -300,7 +300,7 @@ El procesado del lightmap falló porque el lightmap no pudo caber en un atlas.
 
 :ref:`BakeError<enum_LightmapGI_BakeError>` **BAKE_ERROR_TEXTURE_EXCEEDS_DEVICE_LIMIT** = ``12``
 
-Lightmap baking failed as the baking process requires a texture larger than the maximum texture size supported by the rendering device. This can happen when :ref:`supersampling<class_LightmapGI_property_supersampling>` is enabled with a high :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>`.
+El bake del mapa de iluminación ha fallado porque el proceso requiere una textura de mayor tamaño que el tamaño máximo de textura admitido por el dispositivo de renderizado. Esto puede ocurrir cuando :ref:`supersampling<class_LightmapGI_property_supersampling>` está habilitado con un valor elevado de :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>`.
 
 .. rst-class:: classref-item-separator
 
@@ -612,9 +612,9 @@ El :ref:`LightmapGIData<class_LightmapGIData>` asociado a este nodo **LightmapGI
 - |void| **set_max_texture_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_texture_size**\ (\ )
 
-The maximum texture size for the generated texture atlas. Higher values will result in fewer slices being generated, but may not work on all hardware as a result of hardware limitations on texture sizes. Leave :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>` at its default value of ``16384`` if unsure.
+El tamaño máximo de textura para el atlas de texturas generado. Los valores más altos darán como resultado la generación de menos divisiones, pero es posible que no funcionen en todo el hardware debido a limitaciones de este en cuanto al tamaños de las textura. Si no estás seguro, deja :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>` en su valor predeterminado de ``16384``.
 
-\ **Note:** If :ref:`supersampling<class_LightmapGI_property_supersampling>` is enabled, the texture atlas used while baking may be up to :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>` times larger than :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>`, since it's downsampled before saving.
+\ **Nota:** Si :ref:`supersampling<class_LightmapGI_property_supersampling>` está habilitado, el atlas de texturas utilizado durante el bake puede ser hasta :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>` veces más grande que :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>`, ya que se reduce su resolución antes de guardarlo.
 
 .. rst-class:: classref-item-separator
 
@@ -675,9 +675,9 @@ El enmascaramiento de sombras permite a los nodos :ref:`DirectionalLight3D<class
 - |void| **set_specular_intensity**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_specular_intensity**\ (\ )
 
-The strength of the lightmap's approximated specular lobe. This helps make lightmapped scenes look closer to real-time lighting, which is particularly noticeable for lights that use the :ref:`Light3D.BAKE_STATIC<class_Light3D_constant_BAKE_STATIC>` bake mode. Only effective if :ref:`directional<class_LightmapGI_property_directional>` is ``true``.
+La intensidad del lóbulo especular aproximado del lightmap. Esto ayuda a que las escenas con lightmap se parezcan más a la iluminación en tiempo real, lo que resulta especialmente notable en las luces que usan el modo de procesado :ref:`Light3D.BAKE_STATIC<class_Light3D_constant_BAKE_STATIC>`. Solo tiene efecto si :ref:`directional<class_LightmapGI_property_directional>` es ``true``.
 
-\ **Note:** The lightmap is only able to represent one light direction per texel, which means that the specular direction may appear to be incorrect in certain cases. This can manifest as specular lobes appearing to warp around as the camera moves.
+\ **Nota:** El lightmap solo es capaz de representar una dirección de luz por téxel, lo que significa que la dirección especular puede parecer incorrecta en ciertos casos. Esto puede manifestarse como lóbulos especulares que parecen deformarse a medida que se mueve la cámara.
 
 .. rst-class:: classref-item-separator
 
@@ -694,7 +694,7 @@ The strength of the lightmap's approximated specular lobe. This helps make light
 - |void| **set_supersampling_enabled**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_supersampling_enabled**\ (\ )
 
-Si es ``true``, los lightmaps se procesan con la escala de texel multiplicada por :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>` y se submuestrean antes de guardar el lightmap (de modo que la densidad de texel efectiva es idéntica a tener el supermuestreo deshabilitado).
+Si es ``true``, los lightmaps se procesan con la escala de téxel multiplicada por :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>` y aplicando una reducción de muestreo antes de guardar el lightmap (de modo que la densidad de téxel efectiva es idéntica a tener el supermuestreo deshabilitado).
 
 El supermuestreo proporciona una mayor calidad de lightmap con menos ruido, sombras más suaves y una mejor proyección de sombras de características a pequeña escala en los objetos. Sin embargo, puede resultar en tiempos de procesado y uso de memoria significativamente mayores al procesar lightmaps. El relleno se ajusta automáticamente para evitar aumentar la fuga de luz.
 
@@ -713,7 +713,7 @@ El supermuestreo proporciona una mayor calidad de lightmap con menos ruido, somb
 - |void| **set_supersampling_factor**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_supersampling_factor**\ (\ )
 
-El factor por el cual se multiplica la densidad de texel para el supermuestreo. Para obtener mejores resultados, utiliza un valor entero. Aunque se permiten valores fraccionarios, estos pueden resultar en un aumento de la fuga de luz y un lightmap borroso.
+El factor por el cual se multiplica la densidad de téxel para el supermuestreo. Para obtener mejores resultados, utiliza un valor entero. Aunque se permiten valores fraccionarios, estos pueden resultar en un aumento de la fuga de luz y un lightmap borroso.
 
 Valores más altos pueden resultar en una mejor calidad, pero también aumentan los tiempos de baking y el uso de memoria durante el baking.
 

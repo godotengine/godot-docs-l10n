@@ -14,9 +14,9 @@ PhysicsShapeQueryParameters3D
 Описание
 ----------------
 
-By changing various properties of this object, such as the shape, you can configure the parameters for :ref:`PhysicsDirectSpaceState3D<class_PhysicsDirectSpaceState3D>`'s methods.
+Изменяя различные свойства этого объекта — например, его форму, — вы можете настроить параметры для методов :ref:`PhysicsDirectSpaceState3D<class_PhysicsDirectSpaceState3D>`.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примечание:** Для достижения оптимальной производительности рекомендуется создать этот объект заранее, сохранить его и использовать повторно для каждого последующего запроса.
 
 .. rst-class:: classref-reftable-group
 

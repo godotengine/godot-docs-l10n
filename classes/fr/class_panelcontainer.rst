@@ -25,7 +25,7 @@ Tutoriels
 
 - :doc:`Utilisation des conteneurs <../tutorials/ui/gui_containers>`
 
-- `Démo de jeu de rôle 2D (RPG) <https://godotengine.org/asset-library/asset/2729>`__
+- `Démo de jeu de rôle 2D (RPG) <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

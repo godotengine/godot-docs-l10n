@@ -23,13 +23,13 @@ MeshInstance3D è un nodo che prende una risorsa :ref:`Mesh<class_Mesh>` e la ag
 Tutorial
 ----------------
 
-- `Demo di tester di materiali 3D <https://godotengine.org/asset-library/asset/2742>`__
+- `Demo di tester di materiali 3D <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Demo di personaggio cinematico 3D <https://godotengine.org/asset-library/asset/2739>`__
+- `Demo di personaggio cinematico 3D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Demo di gioco piattaforme 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo di gioco piattaforme 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo di sparatutto in terza persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo di sparatutto in terza persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -39,7 +39,7 @@ Tutoriales
 
 - `Demo de Ciudad de Camioness en 3D <https://store.godotengine.org/asset/godot-foundation/truck-town-demo/>`__
 
-- `Demo de Pruebas de Física en 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo de Pruebas de Física en 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -740,7 +740,7 @@ The maximum number of contacts that will be recorded. Requires a value greater t
 - |void| **set_physics_material_override**\ (\ value\: :ref:`PhysicsMaterial<class_PhysicsMaterial>`\ )
 - :ref:`PhysicsMaterial<class_PhysicsMaterial>` **get_physics_material_override**\ (\ )
 
-El material de la física se sobrescribe para el cuerpo.
+El material de físicas de sobrescritura del cuerpo.
 
 Si se asigna un material a esta propiedad, se utilizará en lugar de cualquier otro material de física, como por ejemplo uno heredado.
 

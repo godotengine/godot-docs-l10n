@@ -27,7 +27,7 @@ Tutorial
 
 - :doc:`Controllo di migliaia di pesci con le particelle <../tutorials/performance/vertex_animation/controlling_thousands_of_fish>`
 
-- `Demo di sparatutto in terza persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo di sparatutto in terza persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

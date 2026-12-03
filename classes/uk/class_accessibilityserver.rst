@@ -14,9 +14,9 @@ AccessibilityServer
 Опис
 --------
 
-**AccessibilityServer** handles screen reader support.
+**AccessibilityServer** забезпечує підтримку програм читання з екрана.
 
-\ **Note:** **AccessibilityServer** is implemented on Android, Linux, macOS, and Windows.
+\ **Примітка:** **AccessibilityServer** реалізовано на Android, Linux, macOS і Windows.
 
 .. rst-class:: classref-reftable-group
 

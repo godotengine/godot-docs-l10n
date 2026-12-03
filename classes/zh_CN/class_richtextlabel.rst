@@ -33,9 +33,9 @@ A control for displaying text that can contain custom fonts, images, and basic f
 
 - :doc:`RichTextLabel 中的 BBCode <../tutorials/ui/bbcode_in_richtextlabel>`
 
-- `富文本标签 RichTextLabel 的 BBCode 演示 <https://godotengine.org/asset-library/asset/2774>`__
+- `富文本标签 RichTextLabel 的 BBCode 演示 <https://store.godotengine.org/asset/godot-foundation/rich-text-label-with-bbcode-demo/>`__
 
-- `操作系统测试演示 <https://godotengine.org/asset-library/asset/2789>`__
+- `操作系统测试演示 <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

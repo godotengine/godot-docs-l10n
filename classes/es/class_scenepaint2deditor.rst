@@ -7,18 +7,18 @@ ScenePaint2DEditor
 
 **Hereda:** :ref:`Control<class_Control>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Class for interacting with the 2D editor's Scene Paint Mode.
+Clase para interactuar con el modo Pintado de escena del editor 2D.
 
 .. rst-class:: classref-introduction-group
 
 Descripción
 ----------------------
 
-This class is available only in the editor and cannot be instantiated. Access it using :ref:`EditorInterface.get_scene_paint_2d()<class_EditorInterface_method_get_scene_paint_2d>`.
+Esta clase solo está disponible en el editor y no se puede instanciar. Se puede acceder a ella utilizando :ref:`EditorInterface.get_scene_paint_2d()<class_EditorInterface_method_get_scene_paint_2d>`.
 
-It provides methods for editor plugins to interact with the scene painting tool.
+Proporciona métodos para que los complementos del editor interactúen con la herramienta de pintado de escenas.
 
-Plugins can register custom scene providers, and set the scene to be painted.
+Los complementos pueden registrar proveedores de escenas personalizados y establecer la escena que se va a pintar.
 
 .. rst-class:: classref-reftable-group
 

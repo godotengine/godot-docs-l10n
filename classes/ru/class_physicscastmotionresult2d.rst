@@ -7,16 +7,16 @@ PhysicsCastMotionResult2D
 
 **Наследует:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the result of a shape motion cast query.
+Сохраняет результат запроса на проверку движения фигуры.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-This class contains the safe and unsafe fractions computed by :ref:`PhysicsDirectSpaceState2D.cast_motion_into()<class_PhysicsDirectSpaceState2D_method_cast_motion_into>`.
+Этот класс содержит значения «безопасных» и «небезопасных» долей (fractions), вычисленные методом :ref:`PhysicsDirectSpaceState2D.cast_motion_into()<class_PhysicsDirectSpaceState2D_method_cast_motion_into>`.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примечание:** Для достижения оптимальной производительности рекомендуется создать этот объект заранее, сохранить его и использовать повторно для каждого последующего запроса.
 
 .. rst-class:: classref-reftable-group
 
@@ -51,7 +51,7 @@ This class contains the safe and unsafe fractions computed by :ref:`PhysicsDirec
 
 - :ref:`float<class_float>` **get_safe_fraction**\ (\ )
 
-The maximum fraction of the motion that can be made without a collision.
+Максимальная доля движения, которую можно совершить без столкновения.
 
 .. rst-class:: classref-item-separator
 
@@ -67,7 +67,7 @@ The maximum fraction of the motion that can be made without a collision.
 
 - :ref:`float<class_float>` **get_unsafe_fraction**\ (\ )
 
-The minimum fraction of the distance that must be moved for a collision.
+Минимальная доля расстояния, которую необходимо преодолеть для возникновения столкновения.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

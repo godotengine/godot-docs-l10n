@@ -27,9 +27,9 @@ InputEvent
 
 - :doc:`Преобразования области просмотра и холста <../tutorials/2d/2d_transforms>`
 
-- `2D Dodge The Creeps Демо <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps Демо <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Демоверсия 3D вокселей <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -177,9 +177,9 @@ ID Идентификатор устройства, используемый д�
 
 :ref:`float<class_float>` **get_action_strength**\ (\ action\: :ref:`StringName<class_StringName>`, exact_match\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_InputEvent_method_get_action_strength>`
 
-Returns a value between ``0.0`` and ``1.0`` depending on the given action's state. Useful for getting the value of events of type :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>`.
+Возвращает значение в диапазоне от ``0.0`` до ``1.0`` в зависимости от состояния указанного действия. Полезно для получения значения событий типа :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>`.
 
-If ``exact_match`` is ``false``, it ignores additional input modifiers for :ref:`InputEventKey<class_InputEventKey>` and :ref:`InputEventMouseButton<class_InputEventMouseButton>` events, and the direction for :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>` events.
+Если параметр ``exact_match`` имеет значение ``false``, то для событий :ref:`InputEventKey<class_InputEventKey>` и :ref:`InputEventMouseButton<class_InputEventMouseButton>` игнорируются дополнительные модификаторы ввода, а для событий :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>` — направление движения.
 
 .. rst-class:: classref-item-separator
 

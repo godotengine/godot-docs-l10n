@@ -21,7 +21,7 @@ Un tipo de contenedor que organiza sus controles secundarios de una manera que p
 Tutoriales
 --------------------
 
-- :doc:`Usar Contenedores <../tutorials/ui/gui_containers>`
+- :doc:`Usar contenedores <../tutorials/ui/gui_containers>`
 
 .. rst-class:: classref-reftable-group
 

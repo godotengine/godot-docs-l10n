@@ -21,7 +21,7 @@ Sprite2D
 教程
 ----
 
-- `实例化演示 <https://godotengine.org/asset-library/asset/2716>`__
+- `实例化演示 <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

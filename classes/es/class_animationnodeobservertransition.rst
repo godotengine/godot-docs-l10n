@@ -9,7 +9,7 @@ AnimationNodeObserverTransition
 
 **Hereda:** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeTransition<class_AnimationNodeTransition>` instances.
+Observador de eventos de las instancias de :ref:`AnimationNodeTransition<class_AnimationNodeTransition>`.
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Señales
 
 **state_finished**\ (\ state\: :ref:`String<class_String>`\ ) :ref:`🔗<class_AnimationNodeObserverTransition_signal_state_finished>`
 
-Emitted when transitioning out of a state. If crossfade time is greater than zero, emits when the crossfade finishes. Otherwise, emits immediately before :ref:`state_started<class_AnimationNodeObserverTransition_signal_state_started>` emits for the new state.
+Se emite al salir de un estado. Si el tiempo de fundido cruzado (crossfade) es mayor que cero, se emite cuando finaliza la transición. De lo contrario, se emite inmediatamente antes de que se emita :ref:`state_started<class_AnimationNodeObserverTransition_signal_state_started>` para el nuevo estado.
 
 .. rst-class:: classref-item-separator
 
@@ -38,7 +38,7 @@ Emitted when transitioning out of a state. If crossfade time is greater than zer
 
 **state_started**\ (\ state\: :ref:`String<class_String>`\ ) :ref:`🔗<class_AnimationNodeObserverTransition_signal_state_started>`
 
-Emitted when a transition to a new state starts.
+Se emite cuando comienza una transición a un nuevo estado.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

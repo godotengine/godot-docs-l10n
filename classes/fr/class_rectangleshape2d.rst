@@ -23,9 +23,9 @@ Une forme de rectangle 2D, destinée à être utilisée pour la physique. Habitu
 Tutoriels
 ------------------
 
-- `Démo 2D « Pong » <https://godotengine.org/asset-library/asset/2728>`__
+- `Démo 2D « Pong » <https://store.godotengine.org/asset/godot-foundation/pong-with-gdscript-demo/>`__
 
-- `Démo de personnage cinématique en 2D <https://godotengine.org/asset-library/asset/2719>`__
+- `Démo de personnage cinématique en 2D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

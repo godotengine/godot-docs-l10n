@@ -317,9 +317,9 @@ GraphEdit
 
 **delete_nodes_request**\ (\ nodes\: :ref:`Array<class_Array>`\[:ref:`StringName<class_StringName>`\]\ ) :ref:`🔗<class_GraphEdit_signal_delete_nodes_request>`
 
-Emitted when this **GraphEdit** captures a ``ui_graph_delete`` action (:kbd:`Delete` by default, or :kbd:`Backspace`/:kbd:`Delete` on macOS).
+Сигнал испускается, когда данный **GraphEdit** перехватывает действие ``ui_graph_delete`` (по умолчанию — клавиша :kbd:`Delete`; в macOS — :kbd:`Backspace` или :kbd:`Delete`).
 
-\ ``nodes`` is an array of node names that should be removed. These usually include all selected nodes.
+Параметр ``nodes`` представляет собой массив имён узлов, которые подлежат удалению. Как правило, в него входят все выбранные узлы.
 
 .. rst-class:: classref-item-separator
 

@@ -39,7 +39,7 @@ RigidBody3D
 
 - `3D Truck Town Демо <https://store.godotengine.org/asset/godot-foundation/truck-town-demo/>`__
 
-- `Демонстрация 3D-физических тестов <https://godotengine.org/asset-library/asset/2747>`__
+- `Демонстрация 3D-физических тестов <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -958,11 +958,11 @@ enum **DampMode**: :ref:`🔗<enum_RigidBody3D_DampMode>`
 
 :ref:`Vector3<class_Vector3>` **get_velocity_at_local_position**\ (\ local_position\: :ref:`Vector3<class_Vector3>`\ ) |const| :ref:`🔗<class_RigidBody3D_method_get_velocity_at_local_position>`
 
-Returns the body's velocity at the given relative position.
+Возвращает скорость тела в заданной относительной позиции.
 
-\ ``local_position`` is the offset from the body origin in global coordinates.
+\ ``local_position`` — это смещение относительно начала координат тела в глобальных координатах.
 
-See also :ref:`get_velocity_at_position()<class_RigidBody3D_method_get_velocity_at_position>`.
+См. также :ref:`get_velocity_at_position()<class_RigidBody3D_method_get_velocity_at_position>`.
 
 .. rst-class:: classref-item-separator
 
@@ -974,11 +974,11 @@ See also :ref:`get_velocity_at_position()<class_RigidBody3D_method_get_velocity_
 
 :ref:`Vector3<class_Vector3>` **get_velocity_at_position**\ (\ global_point\: :ref:`Vector3<class_Vector3>`\ ) |const| :ref:`🔗<class_RigidBody3D_method_get_velocity_at_position>`
 
-Returns the body's velocity at the given global position.
+Возвращает скорость тела в заданной глобальной позиции.
 
-This is equivalent to ``get_velocity_at_local_position(global_point - global_position)``.
+Это эквивалентно вызову ``get_velocity_at_local_position(global_point - global_position)``.
 
-See also :ref:`get_velocity_at_local_position()<class_RigidBody3D_method_get_velocity_at_local_position>`.
+См. также :ref:`get_velocity_at_local_position()<class_RigidBody3D_method_get_velocity_at_local_position>`.
 
 .. rst-class:: classref-item-separator
 

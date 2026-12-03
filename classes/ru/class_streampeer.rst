@@ -16,9 +16,9 @@ StreamPeer
 Описание
 ----------------
 
-StreamPeer is an abstract base class mostly used for stream-based protocols (such as TCP). It provides an API for sending and receiving data through streams as raw data or strings.
+StreamPeer — это абстрактный базовый класс, который в основном используется для потоковых протоколов (например, TCP). Он предоставляет API для отправки и получения данных через потоки — как в виде «сырых» (необработанных) данных, так и в виде строк.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android обязательно включите разрешение ``INTERNET`` в настройках экспорта для Android — сделать это нужно до начала экспорта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-reftable-group
 

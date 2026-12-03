@@ -25,7 +25,7 @@ TextureLayeredRD
 Посібники
 ------------------
 
-- `Демонстрація обчислення текстури <https://godotengine.org/asset-library/asset/2764>`__
+- `Демонстрація обчислення текстури <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

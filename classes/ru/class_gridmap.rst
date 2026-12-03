@@ -34,9 +34,9 @@ GridMap содержит коллекцию ячеек. Каждая ячейк�
 
 - :doc:`Использование карт сетки <../tutorials/3d/using_gridmaps>`
 
-- `Демо-версия 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демо-версия 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрация 3D-кинематического персонажа <https://godotengine.org/asset-library/asset/2739>`__
+- `Демонстрация 3D-кинематического персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -446,7 +446,7 @@ GridMaps действуют как статические тела, то ест�
 - |void| **set_debug_octant_color**\ (\ value\: :ref:`Color<class_Color>`\ )
 - :ref:`Color<class_Color>` **get_debug_octant_color**\ (\ )
 
-The :ref:`Color<class_Color>` used for rendering octant debug visuals when :ref:`debug_show_octants<class_GridMap_property_debug_show_octants>` is enabled.
+:ref:`Color<class_Color>`, используемый для отрисовки отладочных визуальных элементов октантов, когда включён параметр :ref:`debug_show_octants<class_GridMap_property_debug_show_octants>`.
 
 .. rst-class:: classref-item-separator
 
@@ -463,7 +463,7 @@ The :ref:`Color<class_Color>` used for rendering octant debug visuals when :ref:
 - |void| **set_debug_show_octants**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_debug_show_octants**\ (\ )
 
-If ``true``, shows debug visuals for octants.
+Если ``true``, отображает визуальные элементы отладки для октантов.
 
 .. rst-class:: classref-item-separator
 
@@ -808,7 +808,7 @@ If ``true``, shows debug visuals for octants.
 
 :ref:`Vector3<class_Vector3>` **map_to_local**\ (\ map_position\: :ref:`Vector3i<class_Vector3i>`\ ) |const| :ref:`🔗<class_GridMap_method_map_to_local>`
 
-Returns the position of a grid cell in the GridMap's local coordinate space. The returned position is centered according to the values of :ref:`cell_center_x<class_GridMap_property_cell_center_x>`, :ref:`cell_center_y<class_GridMap_property_cell_center_y>`, and :ref:`cell_center_z<class_GridMap_property_cell_center_z>`. To convert the returned value into global coordinates, use :ref:`Node3D.to_global()<class_Node3D_method_to_global>`. See also :ref:`local_to_map()<class_GridMap_method_local_to_map>`.
+Возвращает позицию ячейки сетки в локальном пространстве координат GridMap. Возвращаемая позиция центрируется в соответствии со значениями :ref:`cell_center_x<class_GridMap_property_cell_center_x>`, :ref:`cell_center_y<class_GridMap_property_cell_center_y>` и :ref:`cell_center_z<class_GridMap_property_cell_center_z>`. Чтобы преобразовать полученное значение в глобальные координаты, используйте :ref:`Node3D.to_global()<class_Node3D_method_to_global>`. См. также :ref:`local_to_map()<class_GridMap_method_local_to_map>`.
 
 .. rst-class:: classref-item-separator
 

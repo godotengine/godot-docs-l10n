@@ -145,7 +145,7 @@ ScriptEditorBase
 
 **Застаріло:** This signal should only be used internally.
 
-Emitted when the editor requests to save a new history navigation point.
+Увімкніть запит користувача для пошуку тексту в файловій системі.
 
 .. rst-class:: classref-item-separator
 
@@ -159,7 +159,7 @@ Emitted when the editor requests to save a new history navigation point.
 
 **Застаріло:** This signal should only be used internally.
 
-Emitted when the editor requests an update to its navigation point.
+Випробувано, коли користувач запитує конкретну сторінку документації.
 
 .. rst-class:: classref-item-separator
 

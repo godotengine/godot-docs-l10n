@@ -27,9 +27,9 @@ InputEvent
 
 - :doc:`Перетворення вікна перегляду та полотна <../tutorials/2d/2d_transforms>`
 
-- `2D демонстрація Dodge The Creeps <https://godotengine.org/asset-library/asset/2712>`__
+- `2D демонстрація Dodge The Creeps <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Демонстрація 3D вокселів <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -177,9 +177,9 @@ InputEvent
 
 :ref:`float<class_float>` **get_action_strength**\ (\ action\: :ref:`StringName<class_StringName>`, exact_match\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_InputEvent_method_get_action_strength>`
 
-Returns a value between ``0.0`` and ``1.0`` depending on the given action's state. Useful for getting the value of events of type :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>`.
+Повертає значення в діапазоні від ``0.0`` до ``1.0`` залежно від стану заданої дії. Корисно для отримання значення подій типу :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>`.
 
-If ``exact_match`` is ``false``, it ignores additional input modifiers for :ref:`InputEventKey<class_InputEventKey>` and :ref:`InputEventMouseButton<class_InputEventMouseButton>` events, and the direction for :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>` events.
+Якщо ``exact_match`` має значення ``false``, ігноруються додаткові модифікатори введення для подій :ref:`InputEventKey<class_InputEventKey>` та :ref:`InputEventMouseButton<class_InputEventMouseButton>`, а також напрямок для подій :ref:`InputEventJoypadMotion<class_InputEventJoypadMotion>`.
 
 .. rst-class:: classref-item-separator
 

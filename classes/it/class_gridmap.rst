@@ -34,9 +34,9 @@ Tutorial
 
 - :doc:`Utilizzo delle mappe a griglia <../tutorials/3d/using_gridmaps>`
 
-- `Demo di gioco piattaforme 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo di gioco piattaforme 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo di personaggio cinematico 3D <https://godotengine.org/asset-library/asset/2739>`__
+- `Demo di personaggio cinematico 3D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

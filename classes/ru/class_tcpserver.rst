@@ -14,9 +14,9 @@ TCP-сервер.
 Описание
 ----------------
 
-A TCP server. Listens to connections on a port and returns a :ref:`StreamPeerTCP<class_StreamPeerTCP>` when it gets an incoming connection.
+TCP-сервер. Ожидает подключений на определённом порту и при поступлении входящего соединения возвращает объект :ref:`StreamPeerTCP<class_StreamPeerTCP>`.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android обязательно включите разрешение ``INTERNET`` в настройках экспорта для Android — сделать это нужно до начала экспорта или использования функции удалённого развёртывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-reftable-group
 

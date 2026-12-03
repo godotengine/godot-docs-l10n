@@ -10,16 +10,16 @@ StatusIndicator
 
 **Успадковує:** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Application status indicator (also known as notification area icon, or tray icon).
+Індикатор стану програми (також відомий як піктограма в області сповіщень або піктограма в системному лотку).
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-Displays an icon in the system tray when visible. The icon and tooltip can be customized, and the indicator also supports custom menu.
+Відображає піктограму в системному лотку, коли програма активна. Піктограму та підказку можна налаштувати, а індикатор також підтримує налаштовуване меню.
 
-\ **Note:** Status indicator is implemented on macOS and Windows.
+\ **Примітка:** Індикатор стану реалізовано в macOS та Windows.
 
 .. rst-class:: classref-reftable-group
 

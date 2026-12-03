@@ -7,16 +7,16 @@ Trail3D
 
 **Наследует:** :ref:`LineBase3D<class_LineBase3D>` **<** :ref:`GeometryInstance3D<class_GeometryInstance3D>` **<** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-A node to draw lines behind moving objects.
+Узел для отрисовки линий позади движущихся объектов.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-The **Trail3D** node draws a flat line in space, with an optional billboard mode.
+Узел **Trail3D** рисует в пространстве плоскую линию; также предусмотрен опциональный режим «билборда» (billboard).
 
-\ **Note:** This node is designed for visual effects. For solid lines, pipes, and tubes, use a :ref:`CSGPolygon3D<class_CSGPolygon3D>` node in :ref:`CSGPolygon3D.MODE_PATH<class_CSGPolygon3D_constant_MODE_PATH>` mode.
+\ **Примечание:** Этот узел предназначен для создания визуальных эффектов. Для построения сплошных линий, труб или полых цилиндрических форм используйте узел :ref:`CSGPolygon3D<class_CSGPolygon3D>` в режиме :ref:`CSGPolygon3D.MODE_PATH<class_CSGPolygon3D_constant_MODE_PATH>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -93,7 +93,7 @@ enum **LimitMode**: :ref:`🔗<enum_Trail3D_LimitMode>`
 
 :ref:`LimitMode<enum_Trail3D_LimitMode>` **LIMIT_MODE_LIFETIME** = ``0``
 
-Limit the trail length in time.
+Ограничьте продолжительность следа по времени.
 
 .. _class_Trail3D_constant_LIMIT_MODE_MAX_LENGTH:
 
@@ -101,7 +101,7 @@ Limit the trail length in time.
 
 :ref:`LimitMode<enum_Trail3D_LimitMode>` **LIMIT_MODE_MAX_LENGTH** = ``1``
 
-Limit the trail length in size.
+Ограничьте длину следа.
 
 .. _class_Trail3D_constant_LIMIT_MODE_MAX:
 
@@ -109,7 +109,7 @@ Limit the trail length in size.
 
 :ref:`LimitMode<enum_Trail3D_LimitMode>` **LIMIT_MODE_MAX** = ``2``
 
-Represents the size of the :ref:`LimitMode<enum_Trail3D_LimitMode>` enum.
+Определяет размер перечисления :ref:`LimitMode<enum_Trail3D_LimitMode>`.
 
 .. rst-class:: classref-section-separator
 
@@ -131,11 +131,11 @@ Represents the size of the :ref:`LimitMode<enum_Trail3D_LimitMode>` enum.
 - |void| **set_color**\ (\ value\: :ref:`Color<class_Color>`\ )
 - :ref:`Color<class_Color>` **get_color**\ (\ )
 
-The color of the trail.
+Цвет следа.
 
-\ **Note:** Colors with values above ``1.0`` (overbright) are not supported.
+\ **Примечание:** Цвета со значениями выше ``1.0`` (сверхъяркие) не поддерживаются.
 
-\ **Note:** To have a visible effect on a :ref:`BaseMaterial3D<class_BaseMaterial3D>`, :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` *must* be ``true``. For a :ref:`ShaderMaterial<class_ShaderMaterial>`, ``ALBEDO *= COLOR.rgb;`` must be inserted in the shader's ``fragment()`` function. Otherwise, :ref:`color<class_Trail3D_property_color>` will have no visible effect.
+\ **Примечание:** Чтобы эффект был заметен в :ref:`BaseMaterial3D<class_BaseMaterial3D>`, параметр :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` *должен* быть установлен в ``true``. В случае с :ref:`ShaderMaterial<class_ShaderMaterial>` в функцию ``fragment()`` шейдера необходимо добавить строку ``ALBEDO *= COLOR.rgb;``. В противном случае свойство :ref:`color<class_Trail3D_property_color>` не будет давать видимого эффекта.
 
 .. rst-class:: classref-item-separator
 
@@ -152,11 +152,11 @@ The color of the trail.
 - |void| **set_color_gradient**\ (\ value\: :ref:`Gradient<class_Gradient>`\ )
 - :ref:`Gradient<class_Gradient>` **get_color_gradient**\ (\ )
 
-The color gradient over the trail length.
+Цветовой градиент по всей длине следа.
 
-\ **Note:** Colors with values above ``1.0`` (overbright) are not supported.
+\ **Примечание:** Цвета со значениями выше ``1.0`` (сверхъяркие) не поддерживаются.
 
-\ **Note:** To have a visible effect on a :ref:`BaseMaterial3D<class_BaseMaterial3D>`, :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` *must* be ``true``. For a :ref:`ShaderMaterial<class_ShaderMaterial>`, ``ALBEDO *= COLOR.rgb;`` must be inserted in the shader's ``fragment()`` function. Otherwise, :ref:`color<class_Trail3D_property_color>` will have no visible effect.
+\ **Примечание:** Чтобы эффект был заметен в :ref:`BaseMaterial3D<class_BaseMaterial3D>`, параметр :ref:`BaseMaterial3D.vertex_color_use_as_albedo<class_BaseMaterial3D_property_vertex_color_use_as_albedo>` *должен* быть установлен в ``true``. В случае с :ref:`ShaderMaterial<class_ShaderMaterial>` необходимо добавить строку ``ALBEDO *= COLOR.rgb;`` в функцию ``fragment()`` шейдера. В противном случае свойство :ref:`color<class_Trail3D_property_color>` не будет давать видимого эффекта.
 
 .. rst-class:: classref-item-separator
 
@@ -173,9 +173,9 @@ The color gradient over the trail length.
 - |void| **set_emitting**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_emitting**\ (\ )
 
-If ``true``, the trail will generate new points from its head.
+Если установлено значение ``true``, след будет генерировать новые точки, начиная со своей головной части.
 
-\ **Note:** Only one active trail is supported. Setting this property to ``true`` will cause the existing trail mesh to be cleared.
+\ **Примечание:** Поддерживается только один активный след. Установка этого свойства в ``true`` приведет к очистке существующей сетки следа.
 
 .. rst-class:: classref-item-separator
 
@@ -192,7 +192,7 @@ If ``true``, the trail will generate new points from its head.
 - |void| **set_lifetime**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_lifetime**\ (\ )
 
-The lifetime of the trail when :ref:`limit_mode<class_Trail3D_property_limit_mode>` is :ref:`LIMIT_MODE_LIFETIME<class_Trail3D_constant_LIMIT_MODE_LIFETIME>`.
+Время жизни следа, когда :ref:`limit_mode<class_Trail3D_property_limit_mode>` имеет значение :ref:`LIMIT_MODE_LIFETIME<class_Trail3D_constant_LIMIT_MODE_LIFETIME>`.
 
 .. rst-class:: classref-item-separator
 
@@ -209,7 +209,7 @@ The lifetime of the trail when :ref:`limit_mode<class_Trail3D_property_limit_mod
 - |void| **set_limit_mode**\ (\ value\: :ref:`LimitMode<enum_Trail3D_LimitMode>`\ )
 - :ref:`LimitMode<enum_Trail3D_LimitMode>` **get_limit_mode**\ (\ )
 
-Whether to limit the trail by lifetime or length.
+Ограничивать ли след по времени существования или по длине.
 
 .. rst-class:: classref-item-separator
 
@@ -226,9 +226,9 @@ Whether to limit the trail by lifetime or length.
 - |void| **set_material**\ (\ value\: :ref:`ShaderMaterial<class_ShaderMaterial>`\ )
 - :ref:`ShaderMaterial<class_ShaderMaterial>` **get_material**\ (\ )
 
-The material to assign to the trail mesh when :ref:`material_mode<class_Trail3D_property_material_mode>` is :ref:`LineBase3D.MATERIAL_MODE_CUSTOM<class_LineBase3D_constant_MATERIAL_MODE_CUSTOM>`.
+Материал, который будет назначен мешу шлейфа, если :ref:`material_mode<class_Trail3D_property_material_mode>` имеет значение :ref:`LineBase3D.MATERIAL_MODE_CUSTOM<class_LineBase3D_constant_MATERIAL_MODE_CUSTOM>`.
 
-\ **Tip:** To preserve billboarding, use the following shader as a base:
+\ **Совет:** Чтобы сохранить эффект билбординга (billboarding), используйте в качестве основы следующий шейдер:
 
 ::
 
@@ -236,8 +236,8 @@ The material to assign to the trail mesh when :ref:`material_mode<class_Trail3D_
     render_mode blend_mix, depth_draw_never, unshaded, skip_vertex_transform, cull_disabled;
 
     void vertex() {
-        // Billboarding code for trails
-        // CUSTOM0 contains the tangent of the trail and the width.
+        // Код для реализации билбординга (billboarding) для шлейфов
+        // CUSTOM0 содержит касательную к траектории и ширину.
         if (dot(CUSTOM0.xyz, CUSTOM0.xyz) > 0.0) {
             vec3 p = (inverse(MODELVIEW_MATRIX) * vec4(0.0, 0.0, 0.0, 1.0)).xyz;
             p = VERTEX - p;
@@ -272,7 +272,7 @@ The material to assign to the trail mesh when :ref:`material_mode<class_Trail3D_
 - |void| **set_material_mode**\ (\ value\: :ref:`MaterialMode<enum_LineBase3D_MaterialMode>`\ )
 - :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **get_material_mode**\ (\ )
 
-The material mode for the trail.
+Режим материала для следа.
 
 .. rst-class:: classref-item-separator
 
@@ -289,7 +289,7 @@ The material mode for the trail.
 - |void| **set_max_length**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_max_length**\ (\ )
 
-The maximum length of the trail when :ref:`limit_mode<class_Trail3D_property_limit_mode>` is :ref:`LIMIT_MODE_MAX_LENGTH<class_Trail3D_constant_LIMIT_MODE_MAX_LENGTH>`.
+Максимальная длина пути, когда :ref:`limit_mode<class_Trail3D_property_limit_mode>` имеет значение :ref:`LIMIT_MODE_MAX_LENGTH<class_Trail3D_constant_LIMIT_MODE_MAX_LENGTH>`.
 
 .. rst-class:: classref-item-separator
 
@@ -306,7 +306,7 @@ The maximum length of the trail when :ref:`limit_mode<class_Trail3D_property_lim
 - |void| **set_mesh_alignment**\ (\ value\: :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>`\ )
 - :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **get_mesh_alignment**\ (\ )
 
-Alignment of the trail. Possible options are :ref:`LineBase3D.MESH_ALIGNMENT_LOCAL<class_LineBase3D_constant_MESH_ALIGNMENT_LOCAL>` for a 3D line, and :ref:`LineBase3D.MESH_ALIGNMENT_BILLBOARD<class_LineBase3D_constant_MESH_ALIGNMENT_BILLBOARD>` for a billboarded line.
+Выравнивание следа. Возможные варианты: :ref:`LineBase3D.MESH_ALIGNMENT_LOCAL<class_LineBase3D_constant_MESH_ALIGNMENT_LOCAL>` — для 3D-линии, и :ref:`LineBase3D.MESH_ALIGNMENT_BILLBOARD<class_LineBase3D_constant_MESH_ALIGNMENT_BILLBOARD>` — для линии, ориентированной как билборд (всегда обращенной к камере).
 
 .. rst-class:: classref-item-separator
 
@@ -323,7 +323,7 @@ Alignment of the trail. Possible options are :ref:`LineBase3D.MESH_ALIGNMENT_LOC
 - |void| **set_min_section_length**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_min_section_length**\ (\ )
 
-Minimum required distance before adding a new section.
+Минимально необходимое расстояние перед добавлением нового раздела.
 
 .. rst-class:: classref-item-separator
 
@@ -340,7 +340,7 @@ Minimum required distance before adding a new section.
 - |void| **set_pin_uv**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_pin_uv**\ (\ )
 
-If ``true``, pins the UVs to their positions in space.
+Если задано значение ``true``, UV-координаты фиксируются в своих пространственных положениях.
 
 .. rst-class:: classref-item-separator
 
@@ -357,7 +357,7 @@ If ``true``, pins the UVs to their positions in space.
 - |void| **set_tiling_mode**\ (\ value\: :ref:`TilingMode<enum_LineBase3D_TilingMode>`\ )
 - :ref:`TilingMode<enum_LineBase3D_TilingMode>` **get_tiling_mode**\ (\ )
 
-How to tile the UVs across the length of the trail.
+Как замостить UV-координаты вдоль всей длины следа.
 
 .. rst-class:: classref-item-separator
 
@@ -374,7 +374,7 @@ How to tile the UVs across the length of the trail.
 - |void| **set_tiling_multiplier**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_tiling_multiplier**\ (\ )
 
-UV multiplier across the length of the trail.
+Множитель UV-излучения вдоль всей протяженности следа.
 
 .. rst-class:: classref-item-separator
 
@@ -391,7 +391,7 @@ UV multiplier across the length of the trail.
 - |void| **set_width**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_width**\ (\ )
 
-Width of the trail.
+Ширина следа.
 
 .. rst-class:: classref-item-separator
 
@@ -408,7 +408,7 @@ Width of the trail.
 - |void| **set_width_curve**\ (\ value\: :ref:`Curve<class_Curve>`\ )
 - :ref:`Curve<class_Curve>` **get_width_curve**\ (\ )
 
-Width across the length of the trail.
+Ширина на протяжении всего следа.
 
 .. rst-class:: classref-section-separator
 
@@ -425,7 +425,7 @@ Width across the length of the trail.
 
 |void| **clear**\ (\ ) :ref:`🔗<class_Trail3D_method_clear>`
 
-Clears the trail.
+Очищает след.
 
 .. rst-class:: classref-item-separator
 
@@ -437,7 +437,7 @@ Clears the trail.
 
 :ref:`float<class_float>` **get_current_length**\ (\ ) |const| :ref:`🔗<class_Trail3D_method_get_current_length>`
 
-Returns the current length of the trail.
+Возвращает текущую длину следа.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

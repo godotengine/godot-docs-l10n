@@ -14,46 +14,46 @@ AnimationNodeTransition
 Описание
 ----------------
 
-Simple state machine for cases which don't require a more advanced :ref:`AnimationNodeStateMachine<class_AnimationNodeStateMachine>`. Animations can be connected to the inputs and transition times can be specified.
+Простой конечный автомат для случаев, не требующих более сложного :ref:`AnimationNodeStateMachine<class_AnimationNodeStateMachine>`. К его входам можно подключать анимации, а также задавать время переходов.
 
-After setting the request and changing the animation playback, the transition node automatically clears the request on the next process frame by setting its ``transition_request`` value to empty.
+После подачи запроса и смены воспроизводимой анимации узел перехода автоматически сбрасывает этот запрос на следующем кадре обработки, устанавливая значение ``transition_request`` в пустое состояние.
 
-\ **Note:** When using a cross-fade, ``current_state`` and ``current_index`` change to the next state immediately after the cross-fade begins.
+\ **Примечание:** При использовании перекрестного затухания (cross-fade) значения ``current_state`` и ``current_index`` переключаются на следующее состояние сразу же после начала процесса затухания.
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    # Play child animation connected to "state_2" port.
+    # Запустите дочернюю анимацию, связанную с портом «state_2».
     animation_tree.set("parameters/Transition/transition_request", "state_2")
-    # Alternative syntax (same result as above).
+    # Альтернативный синтаксис (результат тот же, что и выше).
     animation_tree["parameters/Transition/transition_request"] = "state_2"
 
-    # Get current state name (read-only).
+    # Получить название текущего состояния (только для чтения).
     animation_tree.get("parameters/Transition/current_state")
-    # Alternative syntax (same result as above).
+    # Альтернативный синтаксис (результат тот же, что и выше).
     animation_tree["parameters/Transition/current_state"]
 
-    # Get current state index (read-only).
+    # Получить индекс текущего состояния (только для чтения).
     animation_tree.get("parameters/Transition/current_index")
-    # Alternative syntax (same result as above).
+    # Альтернативный синтаксис (результат тот же, что и выше).
     animation_tree["parameters/Transition/current_index"]
 
  .. code-tab:: csharp
 
-    // Play child animation connected to "state_2" port.
+    // Запустите дочернюю анимацию, связанную с портом «state_2».
     animationTree.Set("parameters/Transition/transition_request", "state_2");
 
-    // Get current state name (read-only).
+    // Получить название текущего состояния (только для чтения).
     animationTree.Get("parameters/Transition/current_state");
 
-    // Get current state index (read-only).
+    // Получить индекс текущего состояния (только для чтения).
     animationTree.Get("parameters/Transition/current_index");
 
 
 
-Optionally, signals can be used by setting an :ref:`AnimationNodeObserverTransition<class_AnimationNodeObserverTransition>` through :ref:`AnimationTree<class_AnimationTree>`.
+При необходимости можно использовать сигналы, задав :ref:`AnimationNodeObserverTransition<class_AnimationNodeObserverTransition>` через :ref:`AnimationTree<class_AnimationTree>`.
 
 
 .. tabs::
@@ -77,9 +77,9 @@ Optionally, signals can be used by setting an :ref:`AnimationNodeObserverTransit
 
 - :doc:`Использование дерева анимации <../tutorials/animation/animation_tree>`
 
-- `Демо-версия 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демо-версия 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

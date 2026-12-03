@@ -9,7 +9,7 @@ OpenXRSpatialEntityExtension
 
 **Hérite de :** :ref:`OpenXRExtensionWrapper<class_OpenXRExtensionWrapper>` **<** :ref:`Object<class_Object>`
 
-OpenXR extension that handles spatial entities.
+Extension OpenXR qui gère les entités spatiales.
 
 .. rst-class:: classref-introduction-group
 
@@ -489,7 +489,7 @@ Returns the spatial context for this entity.
 
 :ref:`int<class_int>` **get_spatial_entity_id**\ (\ entity\: :ref:`RID<class_RID>`\ ) |const| :ref:`🔗<class_OpenXRSpatialEntityExtension_method_get_spatial_entity_id>`
 
-Returns the internal ``XrSpatialEntityIdEXT`` associated with the entity.
+Renvoie le ``XrSpatialEntityIdEXT`` interne associé avec l'entité.
 
 .. rst-class:: classref-item-separator
 

@@ -14,11 +14,11 @@ ENetPacketPeer
 Описание
 ----------------
 
-A PacketPeer implementation representing a peer of an :ref:`ENetConnection<class_ENetConnection>`.
+Реализация :ref:`PacketPeer<class_PacketPeer>`, представляющая узел (peer) в рамках :ref:`ENetConnection<class_ENetConnection>`.
 
-This class cannot be instantiated directly but can be retrieved during :ref:`ENetConnection.service()<class_ENetConnection_method_service>` or via :ref:`ENetConnection.get_peers()<class_ENetConnection_method_get_peers>`.
+Этот класс нельзя создать напрямую; его можно получить во время вызова :ref:`ENetConnection.service()<class_ENetConnection_method_service>` или с помощью метода :ref:`ENetConnection.get_peers()<class_ENetConnection_method_get_peers>`.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android убедитесь, что в настройках экспорта включено разрешение ``INTERNET`` — это необходимо сделать до экспорта проекта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-introduction-group
 

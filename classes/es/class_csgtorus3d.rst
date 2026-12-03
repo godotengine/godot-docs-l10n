@@ -7,14 +7,14 @@ CSGTorus3D
 
 **Hereda:** :ref:`CSGPrimitive3D<class_CSGPrimitive3D>` **<** :ref:`CSGShape3D<class_CSGShape3D>` **<** :ref:`GeometryInstance3D<class_GeometryInstance3D>` **<** :ref:`VisualInstance3D<class_VisualInstance3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Una forma de Toroide CSG.
+Una forma de toroide CSG.
 
 .. rst-class:: classref-introduction-group
 
 Descripción
 ----------------------
 
-Este nodo te permite crear un Toro para usar con el sistema CSG
+Este nodo te permite crear un toroide para usar con el sistema CSG
 
 \ **Nota:** Los nodos CSG están pensados para ser utilizados en el prototipado de niveles. Crear nodos CSG tiene un costo de CPU significativo en comparación con crear un :ref:`MeshInstance3D<class_MeshInstance3D>` con un :ref:`PrimitiveMesh<class_PrimitiveMesh>`. Mover un nodo CSG dentro de otro nodo CSG también tiene un costo de CPU significativo, por lo que debería evitarse durante el transcurso del juego.
 
@@ -152,7 +152,7 @@ El número de piezas de las que está construido el toroide.
 - |void| **set_smooth_faces**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_smooth_faces**\ (\ )
 
-Si es ``true``, las normales del toro se fijan para dar un efecto suave haciendo que el toro parezca redondeado. Si es ``false``, el toro tendrá un aspecto de sombra plana.
+Si es ``true``, las normales del toroide se fijan para dar un efecto suave haciendo que el toroide parezca redondeado. Si es ``false``, el toroide tendrá un aspecto de sombra plana.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

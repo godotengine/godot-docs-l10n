@@ -14,9 +14,9 @@ Awaits a specified signal.
 Description
 -----------
 
-**AwaitTweener** is used to await a specified signal, allowing asynchronous steps in :ref:`Tween<class_Tween>` animation. See :ref:`Tween.tween_await()<class_Tween_method_tween_await>` for more usage information.
+**AwaitTweener** est utilisé pour attendre un signal spécifié, permettant des étapes asynchrones dans une animation :ref:`Tween<class_Tween>`. Voir :ref:`Tween.tween await()<class_Tween_method_tween await>` pour plus d'informations sur son utilisation.
 
-The :ref:`Tweener.finished<class_Tweener_signal_finished>` signal is emitted when either the awaited signal is received, when timeout is reached, or when the target object is freed.
+Le signal :ref:`Tweener.finished<class_Tweener_signal_finished>` est émis lorsque le signal attendu est reçu, lorsque le timeout est atteint, ou lorsque l'objet cible est libéré.
 
 .. rst-class:: classref-reftable-group
 
@@ -45,7 +45,7 @@ Descriptions des méthodes
 
 :ref:`AwaitTweener<class_AwaitTweener>` **set_timeout**\ (\ timeout\: :ref:`float<class_float>`\ ) :ref:`🔗<class_AwaitTweener_method_set_timeout>`
 
-Sets the maximum time an **AwaitTweener** can wait for the signal. Can be used as a safeguard for signals that may never be emitted. If not specified, the tweener will wait indefinitely.
+Définit le temps maximal pendant lequel un **AwaitTweener** peut attendre le signal. Peut être utilisé comme protection contre des signaux qui ne peuvent ne jamais être émis. Si ce n'est pas spécifié, le tweener attendra indéfiniment.
 
 .. |virtual| replace:: :abbr:`virtual (Cette méthode doit typiquement être redéfinie par l'utilisateur pour avoir un effet.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

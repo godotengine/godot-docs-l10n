@@ -48,7 +48,7 @@ A\* 的一种实现，用于寻找疏松 2D 网格中两点之间的最短路径
 教程
 ----
 
-- `AStarGrid2D 的网格导航演示 <https://godotengine.org/asset-library/asset/2723>`__
+- `AStarGrid2D 的网格导航演示 <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

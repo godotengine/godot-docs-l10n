@@ -158,7 +158,7 @@ OpenXRPlaneTracker
 
 :ref:`PackedInt32Array<class_PackedInt32Array>` **get_indices**\ (\ ) |const| :ref:`🔗<class_OpenXRPlaneTracker_method_get_indices>`
 
-Gets the index data for the mesh.
+Отримує дані індексів для меша.
 
 .. rst-class:: classref-item-separator
 
@@ -170,7 +170,7 @@ Gets the index data for the mesh.
 
 :ref:`Mesh<class_Mesh>` **get_mesh**\ (\ ) :ref:`🔗<class_OpenXRPlaneTracker_method_get_mesh>`
 
-Gets a mesh created from either the mesh data or from our bounding size for this plane. This mesh is cached and will return the same resource when called while vertex and index data remains unchanged.
+Отримує сітку, створену або з даних сітки, або з нашого обмежувального розміру для цієї площини.
 
 .. rst-class:: classref-item-separator
 
@@ -206,7 +206,7 @@ Gets a mesh created from either the mesh data or from our bounding size for this
 
 :ref:`PackedVector2Array<class_PackedVector2Array>` **get_vertices**\ (\ ) |const| :ref:`🔗<class_OpenXRPlaneTracker_method_get_vertices>`
 
-Gets the vertex data for the mesh.
+Повертає режим шейкера.
 
 .. rst-class:: classref-item-separator
 

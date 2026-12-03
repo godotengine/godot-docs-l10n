@@ -169,7 +169,7 @@ NavigationObstacle3D
 - |void| **set_height**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_height**\ (\ )
 
-Sets the obstacle height used in 2D avoidance. 2D avoidance using agents ignore obstacles that are below or above them.
+Задает высоту препятствий, используемую при обходе препятствий в 2D. При использовании агентов для обхода препятствий в 2D игнорируются препятствия, расположенные ниже или выше самих агентов.
 
 .. rst-class:: classref-item-separator
 
@@ -203,9 +203,9 @@ Sets the obstacle height used in 2D avoidance. 2D avoidance using agents ignore 
 - |void| **set_use_3d_avoidance**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_use_3d_avoidance**\ (\ )
 
-If ``true`` the obstacle affects 3D avoidance using agents with obstacle :ref:`radius<class_NavigationObstacle3D_property_radius>`.
+Если установлено значение ``true``, препятствие влияет на 3D-обход, учитывая :ref:`radius<class_NavigationObstacle3D_property_radius>` (радиус) препятствия.
 
-If ``false`` the obstacle affects 2D avoidance using agents with both obstacle :ref:`vertices<class_NavigationObstacle3D_property_vertices>` as well as obstacle :ref:`radius<class_NavigationObstacle3D_property_radius>`.
+Если установлено значение ``false``, препятствие влияет на 2D-обход, учитывая как :ref:`vertices<class_NavigationObstacle3D_property_vertices>` (вершины), так и :ref:`radius<class_NavigationObstacle3D_property_radius>` (радиус) препятствия.
 
 .. rst-class:: classref-item-separator
 
@@ -222,9 +222,9 @@ If ``false`` the obstacle affects 2D avoidance using agents with both obstacle :
 - |void| **set_velocity**\ (\ value\: :ref:`Vector3<class_Vector3>`\ )
 - :ref:`Vector3<class_Vector3>` **get_velocity**\ (\ )
 
-The wanted velocity for the obstacle, used by other agents to better predict the obstacle if it is moved with a velocity regularly (every frame), instead of warped to a new position.
+Желаемая скорость препятствия, используемая другими агентами для более точного прогнозирования его движения — при условии, что препятствие перемещается с определённой скоростью (в каждом кадре), а не просто мгновенно перемещается («телепортируется») в новую позицию.
 
-\ **Note:** This property only affects avoidance for the obstacle's :ref:`radius<class_NavigationObstacle3D_property_radius>`. Does nothing for the obstacle's static vertices.
+\ **Примечание:** Это свойство влияет на процесс обхода препятствия только с учётом его :ref:`radius<class_NavigationObstacle3D_property_radius>` (радиуса). На статические вершины препятствия оно не оказывает никакого влияния.
 
 .. rst-class:: classref-item-separator
 
@@ -241,7 +241,7 @@ The wanted velocity for the obstacle, used by other agents to better predict the
 - |void| **set_vertices**\ (\ value\: :ref:`PackedVector3Array<class_PackedVector3Array>`\ )
 - :ref:`PackedVector3Array<class_PackedVector3Array>` **get_vertices**\ (\ )
 
-The outline vertices of the obstacle. If the vertices are winded in clockwise order, agents will be pushed in by the obstacle, otherwise they will be pushed out. Outlines cannot be crossed or overlap. If the obstacle is warped to a new position, agents cannot predict this movement and may get trapped inside the obstacle.
+Вершины контура препятствия. Если вершины упорядочены по часовой стрелке, агенты будут выталкиваться препятствием внутрь; в противном случае — наружу. Контуры не должны пересекаться или накладываться друг на друга. Если препятствие перемещается в новую позицию, агенты не могут предсказать это движение и рискуют оказаться запертыми внутри препятствия.
 
 
 

@@ -29,7 +29,7 @@ Une forme de maillage triangulaire 3D, destinée à être utilisée pour la phys
 Tutoriels
 ------------------
 
-- `Démo de tests physiques en 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Démo de tests physiques en 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

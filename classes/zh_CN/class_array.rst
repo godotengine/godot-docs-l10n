@@ -421,9 +421,9 @@ Array
 
 :ref:`bool<class_bool>` **all**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_all>`
 
-Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns ``true`` if the :ref:`Callable<class_Callable>` returns ``true`` for *all* elements in the array. If the :ref:`Callable<class_Callable>` returns ``false`` for one array element or more, this method returns ``false``.
+对数组中的每个元素调用给定的 :ref:`Callable<class_Callable>`\ ，如果 :ref:`Callable<class_Callable>` 为数组中的 *所有* 元素返回 ``true``\ ，则返回 ``true``\ 。如果 :ref:`Callable<class_Callable>` 为一个或多个数组元素返回 ``false``\ ，则此方法返回 ``false``\ 。
 
-The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and return a :ref:`bool<class_bool>`.
+该 ``callable`` 应采用一个 :ref:`Variant<class_Variant>` 参数（当前数组元素）并返回一个 :ref:`bool<class_bool>`\ 。
 
 
 .. tabs::
@@ -434,13 +434,13 @@ The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the cu
         return number > 5
 
     func _ready():
-        print([6, 10, 6].all(greater_than_5)) # Prints true (3/3 elements evaluate to true).
-        print([4, 10, 4].all(greater_than_5)) # Prints false (1/3 elements evaluate to true).
-        print([4, 4, 4].all(greater_than_5))  # Prints false (0/3 elements evaluate to true).
-        print([].all(greater_than_5))         # Prints true (0/0 elements evaluate to true).
+        print([6, 10, 6].all(greater_than_5)) # 输出 true （3/3 元素被评估为真）。
+        print([4, 10, 4].all(greater_than_5)) # 输出 false （1/3 元素被评估为真）。
+        print([4, 4, 4].all(greater_than_5))  # 输出 false （0/3 元素被评估为真）。
+        print([].all(greater_than_5))         # 输出 true （0/0 元素被评估为真）。
 
-        # Same as the first line above, but using a lambda function.
-        print([6, 10, 6].all(func(element): return element > 5)) # Prints true
+        # 与上面的第一行相同，但使用 lambda 函数。
+        print([6, 10, 6].all(func(element): return element > 5)) # 输出 true
 
  .. code-tab:: csharp
 
@@ -451,26 +451,26 @@ The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the cu
 
     public override void _Ready()
     {
-        // Prints True (3/3 elements evaluate to true).
+        // 输出 True （3/3 元素被评估为真）。
         GD.Print(new Godot.Collections.Array<int> { 6, 10, 6 }.All(GreaterThan5));
-        // Prints False (1/3 elements evaluate to true).
+        // 输出 False （1/3 元素被评估为真）。
         GD.Print(new Godot.Collections.Array<int> { 4, 10, 4 }.All(GreaterThan5));
-        // Prints False (0/3 elements evaluate to true).
+        // 输出 False （0/3 元素被评估为真）。
         GD.Print(new Godot.Collections.Array<int> { 4, 4, 4 }.All(GreaterThan5));
-        // Prints True (0/0 elements evaluate to true).
+        // 输出 True （0/0 元素被评估为真）。
         GD.Print(new Godot.Collections.Array<int> { }.All(GreaterThan5));
 
-        // Same as the first line above, but using a lambda function.
-        GD.Print(new Godot.Collections.Array<int> { 6, 10, 6 }.All(element => element > 5)); // Prints True
+        // 与上面的第一行相同，但使用 lambda 函数。
+        GD.Print(new Godot.Collections.Array<int> { 6, 10, 6 }.All(element => element > 5)); // 输出 True
     }
 
 
 
-See also :ref:`any()<class_Array_method_any>`, :ref:`filter()<class_Array_method_filter>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`.
+另请参见 :ref:`any()<class_Array_method_any>`\ 、\ :ref:`filter()<class_Array_method_filter>`\ 、\ :ref:`map()<class_Array_method_map>` 和 :ref:`reduce()<class_Array_method_reduce>`\ 。
 
-\ **Note:** Unlike relying on the size of an array returned by :ref:`filter()<class_Array_method_filter>`, this method will return as early as possible to improve performance (especially with large arrays).
+\ **注意：**\ 与依赖 :ref:`filter()<class_Array_method_filter>` 返回的数组大小不同，此方法会尽可能早地返回以提高性能（尤其是对于大型数组）。
 
-\ **Note:** For an empty array, this method `always <https://en.wikipedia.org/wiki/Vacuous_truth>`__ returns ``true``.
+\ **注意：**\ 对于空数组，此方法 `总是 <https://en.wikipedia.org/wiki/Vacuous_truth>`__ 返回 ``true``\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -482,9 +482,9 @@ See also :ref:`any()<class_Array_method_any>`, :ref:`filter()<class_Array_method
 
 :ref:`bool<class_bool>` **any**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_any>`
 
-Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns ``true`` if the :ref:`Callable<class_Callable>` returns ``true`` for *one or more* elements in the array. If the :ref:`Callable<class_Callable>` returns ``false`` for all elements in the array, this method returns ``false``.
+对数组中的每个元素调用给定的 :ref:`Callable<class_Callable>`\ ，如果 :ref:`Callable<class_Callable>` 为数组中的\ * 一个或多个*\ 元素返回 ``true``\ ，则返回 ``true``\ 。如果 :ref:`Callable<class_Callable>` 为数组中的所有元素返回 ``false``\ ，则该方法返回 ``false``\ 。
 
-The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and return a :ref:`bool<class_bool>`.
+该 ``callable`` 应接受一个 :ref:`Variant<class_Variant>` 参数（当前数组元素）并返回一个 :ref:`bool<class_bool>`\ 。
 
 ::
 
@@ -492,19 +492,19 @@ The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the cu
         return number > 5
 
     func _ready():
-        print([6, 10, 6].any(greater_than_5)) # Prints true (3 elements evaluate to true).
-        print([4, 10, 4].any(greater_than_5)) # Prints true (1 elements evaluate to true).
-        print([4, 4, 4].any(greater_than_5))  # Prints false (0 elements evaluate to true).
-        print([].any(greater_than_5))         # Prints false (0 elements evaluate to true).
+        print([6, 10, 6].any(greater_than_5)) # 输出 true （3 个元素被评估为真）。
+        print([4, 10, 4].any(greater_than_5)) #输出 true （1 个元素被评估为真）。
+        print([4, 4, 4].any(greater_than_5))  # 输出 false （0 个元素被评估为真）。
+        print([].any(greater_than_5))         # 输出 false （0 个元素被评估为真）。
 
-        # Same as the first line above, but using a lambda function.
-        print([6, 10, 6].any(func(number): return number > 5)) # Prints true
+        # 与上面的第一行相同，但使用 lambda 函数。
+        print([6, 10, 6].any(func(number): return number > 5)) # 输出 true
 
-See also :ref:`all()<class_Array_method_all>`, :ref:`filter()<class_Array_method_filter>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`.
+另见 :ref:`all()<class_Array_method_all>`\ 、\ :ref:`filter()<class_Array_method_filter>`\ 、\ :ref:`map()<class_Array_method_map>` 和 :ref:`reduce()<class_Array_method_reduce>`\ 。
 
-\ **Note:** Unlike relying on the size of an array returned by :ref:`filter()<class_Array_method_filter>`, this method will return as early as possible to improve performance (especially with large arrays).
+\ **注意：**\ 与依赖 :ref:`filter()<class_Array_method_filter>` 返回的数组大小不同，此方法会尽可能早地返回以提高性能（尤其是对于大型数组）。
 
-\ **Note:** For an empty array, this method always returns ``false``.
+\ **注意：**\ 对于一个空数组，这个方法总是返回 ``false``\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -747,9 +747,9 @@ See also :ref:`all()<class_Array_method_all>`, :ref:`filter()<class_Array_method
 
 :ref:`Array<class_Array>` **filter**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_filter>`
 
-Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns a new, filtered **Array**.
+在数组中的每个元素上调用给定的 :ref:`Callable<class_Callable>`\ ，并返回一个新的、经过过滤的 **Array**\ 。
 
-The ``callable`` receives one of the array elements as an argument, and should return ``true`` to add the element to the filtered array, or ``false`` to exclude it.
+该 ``callable`` 接收一个数组元素作为参数，并且应返回 ``true`` 以将该元素添加到过滤后的数组中，或返回 ``false`` 以将其排除。
 
 ::
 
@@ -757,12 +757,12 @@ The ``callable`` receives one of the array elements as an argument, and should r
         return number % 2 == 0
 
     func _ready():
-        print([1, 4, 5, 8].filter(is_even)) # Prints [4, 8]
+        print([1, 4, 5, 8].filter(is_even)) # 输出 [4, 8]
 
-        # Same as above, but using a lambda function.
+        # 与上面相同，但使用 lambda 函数。
         print([1, 4, 5, 8].filter(func(number): return number % 2 == 0))
 
-See also :ref:`any()<class_Array_method_any>`, :ref:`all()<class_Array_method_all>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`.
+另请参见 :ref:`any()<class_Array_method_any>`\ 、\ :ref:`all()<class_Array_method_all>`\ 、\ :ref:`map()<class_Array_method_map>` 和 :ref:`reduce()<class_Array_method_reduce>`\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -790,11 +790,11 @@ See also :ref:`any()<class_Array_method_any>`, :ref:`all()<class_Array_method_al
 
 :ref:`int<class_int>` **find_custom**\ (\ callable\: :ref:`Callable<class_Callable>`, from\: :ref:`int<class_int>` = 0\ ) |const| :ref:`🔗<class_Array_method_find_custom>`
 
-Returns the index of the **first** element in the array that causes ``callable`` to return ``true``, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the end of the array.
+返回数组中使得 ``callable`` 返回 ``true`` 的\ **第一个**\ 元素的索引，若元素不存在则返回 ``-1``\ 。搜索的起始位置可以由 ``from`` 指定，搜索将继续直至数组结束。
 
-\ ``callable`` takes an element of the array and returns a :ref:`bool<class_bool>`.
+\ ``callable`` 接收数组中的一个元素并返回一个 :ref:`bool<class_bool>`\ 。
 
-\ **Note:** If you just want to know whether the array contains *anything* that satisfies ``callable``, use :ref:`any()<class_Array_method_any>`.
+\ **注意：**\ 如果你只想知道数组中是否包含\ *任何*\ 能够满足 ``callable`` 的东西，请使用 :ref:`any()<class_Array_method_any>`\ 。
 
 
 .. tabs::
@@ -805,14 +805,14 @@ Returns the index of the **first** element in the array that causes ``callable``
         return number % 2 == 0
 
     func _ready():
-        print([1, 3, 4, 7].find_custom(is_even.bind())) # Prints 2
+        print([1, 3, 4, 7].find_custom(is_even.bind())) # 输出 2
 
-    # Another example using `bind()` to pass an additional parameter:
+    # 另一个使用 `bind()` 传递额外参数的示例：
     func is_specific_number(number, expected):
         return number == expected
 
     func _ready():
-        print([1, 3, 4, 7].find_custom(is_specific_number.bind(4))) # Prints 2
+        print([1, 3, 4, 7].find_custom(is_specific_number.bind(4))) # 输出 2
 
 
 
@@ -1033,9 +1033,9 @@ Returns the index of the **first** element in the array that causes ``callable``
 
 :ref:`Array<class_Array>` **map**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_map>`
 
-Calls the given :ref:`Callable<class_Callable>` for each element in the array and returns a new array filled with values returned by the ``callable``.
+为数组中的每个元素调用给定的 :ref:`Callable<class_Callable>` 并返回一个新数组，其中填充了该 ``callable`` 返回的值。
 
-The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and can return any :ref:`Variant<class_Variant>`.
+\ ``callable`` 应该采用一个 :ref:`Variant<class_Variant>` 参数（当前数组元素）并且可以返回任意 :ref:`Variant<class_Variant>`\ 。
 
 ::
 
@@ -1043,12 +1043,12 @@ The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the cu
         return number * 2
 
     func _ready():
-        print([1, 2, 3].map(double)) # Prints [2, 4, 6]
+        print([1, 2, 3].map(double)) # 输出 [2, 4, 6]
 
-        # Same as above, but using a lambda function.
+        # 与上面相同，但使用 lambda 函数。
         print([1, 2, 3].map(func(element): return element * 2))
 
-See also :ref:`filter()<class_Array_method_filter>`, :ref:`reduce()<class_Array_method_reduce>`, :ref:`any()<class_Array_method_any>` and :ref:`all()<class_Array_method_all>`.
+另请参见 :ref:`filter()<class_Array_method_filter>`\ 、\ :ref:`reduce()<class_Array_method_reduce>`\ 、\ :ref:`any()<class_Array_method_any>` 和 :ref:`all()<class_Array_method_all>`\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -1181,9 +1181,9 @@ See also :ref:`filter()<class_Array_method_filter>`, :ref:`reduce()<class_Array_
 
 :ref:`Variant<class_Variant>` **reduce**\ (\ callable\: :ref:`Callable<class_Callable>`, accum\: :ref:`Variant<class_Variant>` = null\ ) |const| :ref:`🔗<class_Array_method_reduce>`
 
-Calls the given :ref:`Callable<class_Callable>` for each element in array, accumulates the result in ``accum``, then returns it.
+为数组中的每个元素调用给定的 :ref:`Callable<class_Callable>`\ ，将结果累积在 ``accum`` 中，然后将其返回。
 
-The ``callable`` takes two arguments: the current value of ``accum`` and the current array element. If ``accum`` is ``null`` (as by default), the iteration will start from the second element, with the first one used as initial value of ``accum``.
+\ ``callable`` 接受两个参数：\ ``accum`` 的当前值，以及当前的数组元素。如果 ``accum`` 为 ``null``\ （默认值），则会从第二个元素开始迭代，将第一个元素作为 ``accum`` 的初始值。
 
 ::
 
@@ -1191,13 +1191,13 @@ The ``callable`` takes two arguments: the current value of ``accum`` and the cur
         return accum + number
 
     func _ready():
-        print([1, 2, 3].reduce(sum, 0))  # Prints 6
-        print([1, 2, 3].reduce(sum, 10)) # Prints 16
+        print([1, 2, 3].reduce(sum, 0))  # 输出 6
+        print([1, 2, 3].reduce(sum, 10)) # 输出 16
 
-        # Same as above, but using a lambda function.
+        # 与上面相同，但是使用 lambda 函数。
         print([1, 2, 3].reduce(func(accum, number): return accum + number, 10))
 
-If :ref:`max()<class_Array_method_max>` is not desirable, this method may also be used to implement a custom comparator:
+如果 :ref:`max()<class_Array_method_max>` 无法满足需求，也可以使用该方法来实现自定义比较器：
 
 ::
 
@@ -1205,12 +1205,12 @@ If :ref:`max()<class_Array_method_max>` is not desirable, this method may also b
         var arr = [Vector2i(5, 0), Vector2i(3, 4), Vector2i(1, 2)]
 
         var longest_vec = arr.reduce(func(max, vec): return vec if is_length_greater(vec, max) else max)
-        print(longest_vec) # Prints (3, 4)
+        print(longest_vec) # 输出 (3, 4)
 
     func is_length_greater(a, b):
         return a.length() > b.length()
 
-This method can also be used to count how many elements in an array satisfy a certain condition, similar to :ref:`count()<class_Array_method_count>`:
+该方法还可以用来计算数组中满足特定条件元素的数量，与 :ref:`count()<class_Array_method_count>` 类似：
 
 ::
 
@@ -1219,11 +1219,11 @@ This method can also be used to count how many elements in an array satisfy a ce
 
     func _ready():
         var arr = [1, 2, 3, 4, 5]
-        # If the current element is even, increment count, otherwise leave count the same.
+        # 当前元素为偶数则增加计数器，否则保持计数不变。
         var even_count = arr.reduce(func(count, next): return count + 1 if is_even(next) else count, 0)
-        print(even_count) # Prints 2
+        print(even_count) # 输出 2
 
-See also :ref:`map()<class_Array_method_map>`, :ref:`filter()<class_Array_method_filter>`, :ref:`any()<class_Array_method_any>`, and :ref:`all()<class_Array_method_all>`.
+另见 :ref:`map()<class_Array_method_map>`\ 、\ :ref:`filter()<class_Array_method_filter>`\ 、\ :ref:`any()<class_Array_method_any>`\ 、\ :ref:`all()<class_Array_method_all>`\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -1291,7 +1291,7 @@ See also :ref:`map()<class_Array_method_map>`, :ref:`filter()<class_Array_method
 
 :ref:`int<class_int>` **rfind_custom**\ (\ callable\: :ref:`Callable<class_Callable>`, from\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_Array_method_rfind_custom>`
 
-Returns the index of the **last** element of the array that causes ``callable`` to return ``true``, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the beginning of the array. This method is the reverse of :ref:`find_custom()<class_Array_method_find_custom>`.
+返回数组中能够让 ``callable`` 返回 ``true`` 的\ **最后一个**\ 元素的索引，不存在时返回 ``-1``\ 。搜索的起点可以用 ``from`` 指定，搜索的终点为数组的开头。该方法与 :ref:`find_custom()<class_Array_method_find_custom>` 相对。
 
 .. rst-class:: classref-item-separator
 

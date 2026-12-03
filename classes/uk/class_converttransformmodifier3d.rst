@@ -14,29 +14,29 @@ ConvertTransformModifier3D
 Опис
 --------
 
-Apply the copied transform of the bone set by :ref:`BoneConstraint3D.set_reference_bone()<class_BoneConstraint3D_method_set_reference_bone>` to the bone set by :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>` about the specific axis with remapping it with some options.
+Застосуйте скопійоване перетворення набору кісток за допомогою методу :ref:`BoneConstraint3D.set_reference_bone()<class_BoneConstraint3D_method_set_reference_bone>` до набору кісток за допомогою методу :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>` відносно певної осі з перепризначенням його з деякими опціями.
 
-There are 4 ways to apply the transform, depending on the combination of :ref:`set_relative()<class_ConvertTransformModifier3D_method_set_relative>` and :ref:`set_additive()<class_ConvertTransformModifier3D_method_set_additive>`.
+Існує 4 способи застосування перетворення, залежно від комбінації методів :ref:`set_relative()<class_ConvertTransformModifier3D_method_set_relative>` та :ref:`set_additive()<class_ConvertTransformModifier3D_method_set_additive>`.
 
-\ **Relative + Additive:**\ 
+\ **Відносне + Адитивне:**\ 
 
-- Extract reference pose relative to the rest and add it to the apply bone's pose.
+- Витягніть опорну позу відносно решти та додайте її до пози застосованої кістки.
 
-\ **Relative + Not Additive:**\ 
+\ **Відносне + Неадитивне:**\ 
 
-- Extract reference pose relative to the rest and add it to the apply bone's rest.
+- Витягніть опорну позу відносно решти та додайте її до решти застосованої кістки.
 
-\ **Not Relative + Additive:**\ 
+\ **Не відносне + Адитивне:**\ 
 
-- Extract reference pose absolutely and add it to the apply bone's pose.
+- Абсолютно витягніть опорну позу та додайте її до пози застосованої кістки.
 
-\ **Not Relative + Not Additive:**\ 
+\ **Не відносне + Неадитивне:**\ 
 
-- Extract reference pose absolutely and the apply bone's pose is replaced with it.
+- Абсолютно витягніть опорну позу, і поза застосованої кістки замінюється нею.
 
-\ **Note:** The relative and global options are only available when :ref:`BoneConstraint3D.get_reference_type()<class_BoneConstraint3D_method_get_reference_type>` is :ref:`BoneConstraint3D.REFERENCE_TYPE_BONE<class_BoneConstraint3D_constant_REFERENCE_TYPE_BONE>`. See also :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>`.
+ **Примітка:** Опція «Відносний» доступна лише у випадку, якщо :ref:`BoneConstraint3D.get_reference_type()<class_BoneConstraint3D_method_get_reference_type>` має значення :ref:`BoneConstraint3D.REFERENCE_TYPE_BONE<class_BoneConstraint3D_constant_REFERENCE_TYPE_BONE>`. Див. також :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>`.
 
-\ **Note:** If there is a rotation greater than ``180`` degrees with constrained axes, flipping may occur.
+\ **Примітка:** Якщо обертання перевищує ``180`` градусів з обмеженими осями, може статися перевертання.
 
 .. rst-class:: classref-reftable-group
 
@@ -288,7 +288,7 @@ enum **TransformMode**: :ref:`🔗<enum_ConvertTransformModifier3D_TransformMode
 
 :ref:`bool<class_bool>` **is_global**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_ConvertTransformModifier3D_method_is_global>`
 
-Returns ``true`` if the global option is enabled in the setting at ``index``.
+Повертає ``true``, якщо відносний параметр увімкнено в налаштуванні ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -312,11 +312,11 @@ Returns ``true`` if the global option is enabled in the setting at ``index``.
 
 |void| **set_additive**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_ConvertTransformModifier3D_method_set_additive>`
 
-Sets additive option in the setting at ``index`` to ``enabled``. This mainly affects the process of applying transform to the :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>`.
+Встановлює опцію адитивного перетворення в налаштуванні ``index`` на ``enabled``. Це головним чином впливає на процес застосування перетворення до :ref:`BoneConstraint3D.set_apply_bone()<class_BoneConstraint3D_method_set_apply_bone>`.
 
-If ``enabled`` is ``true``, the processed transform is added to the pose of the current apply bone.
+Якщо встановити ``enabled`` на ``true``, оброблене перетворення додається до пози поточної застосованої кістки.
 
-If ``enabled`` is ``false``, the pose of the current apply bone is replaced with the processed transform. However, if set :ref:`set_relative()<class_ConvertTransformModifier3D_method_set_relative>` to ``true``, the transform is relative to rest.
+Якщо встановити ``enabled`` на ``false``, поза поточної застосованої кістки замінюється обробленим перетворенням. Однак, якщо встановити :ref:`set_relative()<class_ConvertTransformModifier3D_method_set_relative>` на ``true``, перетворення здійснюється відносно до спокою.
 
 .. rst-class:: classref-item-separator
 
@@ -376,13 +376,13 @@ If ``enabled`` is ``false``, the pose of the current apply bone is replaced with
 
 |void| **set_global**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_ConvertTransformModifier3D_method_set_global>`
 
-Sets the global option in the setting at ``index`` to ``enabled``.
+Установлює глобальну опцію в параметрі з індексом ``index`` у значення ``enabled``.
 
-If ``enabled`` is ``true``, the global pose of the reference bone is used as the remapping source.
+Якщо ``enabled`` має значення ``true``, глобальна поза еталонної кістки використовується як джерело перепризначення.
 
-If ``enabled`` is ``false``, the local pose of the reference bone is used as the remapping source.
+Якщо ``enabled`` має значення ``false``, локальна поза еталонної кістки використовується як джерело перепризначення.
 
-\ **Note:** If the parent of the reference bone has a non-uniform scale, the reference bone is sheared as seen from global space. Since the local pose cannot bring in the shear, the scale may not be applied as intended.
+\ **Примітка:** Якщо батьківська кістка еталонної кістки має нерівномірний масштаб, еталонна кістка виглядає скошеною у глобальному просторі. Оскільки локальна поза не може відтворити це скошення, масштаб може застосовуватися не так, як очікується.
 
 .. rst-class:: classref-item-separator
 
@@ -442,11 +442,11 @@ If ``enabled`` is ``false``, the local pose of the reference bone is used as the
 
 |void| **set_relative**\ (\ index\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_ConvertTransformModifier3D_method_set_relative>`
 
-Sets relative option in the setting at ``index`` to ``enabled``.
+Встановлює відносний параметр у налаштуванні ``index`` на ``enabled``.
 
-If ``enabled`` is ``true``, the extracted and applying transform is relative to the rest.
+Якщо встановити ``enabled`` на ``true``, витягнуте та застосоване перетворення є відносним до решти.
 
-If ``enabled`` is ``false``, the extracted transform is absolute.
+Якщо встановити ``enabled`` на ``false``, витягнуте перетворення є абсолютним.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -53,7 +53,7 @@ OpenXRSpatialPlaneTrackingCapability
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **get_built_in_tracking_state**\ (\ ) :ref:`🔗<class_OpenXRSpatialPlaneTrackingCapability_method_get_built_in_tracking_state>`
 
-Returns the state of the built-in tracking system.
+Возвращает состояние встроенной системы отслеживания.
 
 .. rst-class:: classref-item-separator
 
@@ -77,7 +77,7 @@ Returns the state of the built-in tracking system.
 
 :ref:`bool<class_bool>` **start_built_in_tracking**\ (\ ) :ref:`🔗<class_OpenXRSpatialPlaneTrackingCapability_method_start_built_in_tracking>`
 
-Starts the built-in plane tracking logic. This will fail if built-in tracking is already enabled.
+Запускает встроенный механизм отслеживания плоскостей. Если встроенное отслеживание уже включено, выполнение этой операции завершится неудачей.
 
 .. rst-class:: classref-item-separator
 
@@ -111,7 +111,7 @@ Starts the built-in plane tracking logic. This will fail if built-in tracking is
 
 |void| **stop_built_in_tracking**\ (\ clear_trackers\: :ref:`bool<class_bool>` = true\ ) :ref:`🔗<class_OpenXRSpatialPlaneTrackingCapability_method_stop_built_in_tracking>`
 
-Stops the built-in plane tracking logic.
+Останавливает встроенный механизм отслеживания плоскостей.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

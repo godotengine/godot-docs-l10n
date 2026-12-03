@@ -25,7 +25,7 @@ glTF 節點通常存在於表示 glTF 檔案中的所有資料的 :ref:`GLTFStat
 
 - :doc:`執行時檔案載入與儲存 <../tutorials/io/runtime_file_loading_and_saving>`
 
-- `glTF 場景和節點規格 <https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_004_ScenesNodes.md">`__
+- `glTF 場景和節點規格 <https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_004_ScenesNodes.md>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -419,11 +419,11 @@ enum **TargetRayMode**: :ref:`🔗<enum_WebXRInterface_TargetRayMode>`
 - |void| **set_disable_webxr_layers**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_disable_webxr_layers**\ (\ )
 
-If ``true``, the WebXR Layers API won't be used even when the browser supports it.
+Якщо ``true``, API WebXR Layers не використовуватиметься навіть тоді, коли браузер його підтримує.
 
-Godot falls back to this mode automatically when the browser doesn't support WebXR Layers and the polyfill isn't in use.
+Godot автоматично переходить у цей режим, якщо браузер не підтримує WebXR Layers і polyfill не використовується.
 
-This doesn't have any effect on the interface when already initialized.
+Це не впливає на вже ініціалізований інтерфейс.
 
 .. rst-class:: classref-item-separator
 
@@ -439,11 +439,11 @@ This doesn't have any effect on the interface when already initialized.
 
 - :ref:`String<class_String>` **get_enabled_features**\ (\ )
 
-A comma-separated list of features that were successfully enabled by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session.
+Розділений комами список можливостей, які було успішно ввімкнено методом :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` під час налаштування сеансу WebXR.
 
-This may include features requested by setting :ref:`required_features<class_WebXRInterface_property_required_features>` and :ref:`optional_features<class_WebXRInterface_property_optional_features>`, and will only be available after :ref:`session_started<class_WebXRInterface_signal_session_started>` has been emitted.
+Він може містити можливості, запитані через :ref:`required_features<class_WebXRInterface_property_required_features>` і :ref:`optional_features<class_WebXRInterface_property_optional_features>`, і стає доступним лише після надсилання :ref:`session_started<class_WebXRInterface_signal_session_started>`.
 
-\ **Note:** This may not be supported by all web browsers, in which case it will be an empty string.
+\ **Примітка:** Деякі веббраузери можуть цього не підтримувати; у такому разі значення буде порожнім рядком.
 
 .. rst-class:: classref-item-separator
 
@@ -460,13 +460,13 @@ This may include features requested by setting :ref:`required_features<class_Web
 - |void| **set_optional_features**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_optional_features**\ (\ )
 
-A comma-separated list of optional features used by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session.
+Розділений комами список опціональних функцій, які використовуються :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` під час налаштування сеансу WebXR.
 
-If a user's browser or device doesn't support one of the given features, initialization will continue, but you won't be able to use the requested feature.
+Якщо браузер або пристрій користувача не підтримує одну з зазначених функцій, ініціалізація продовжиться, але ви не зможете використовувати запитувану функцію.
 
-This doesn't have any effect on the interface when already initialized.
+Це не впливає на інтерфейс, якщо він вже ініціалізований.
 
-See the MDN documentation on `WebXR's session features <https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features>`__ for a list of possible values.
+Перелік можливих значень див. у документації MDN про `функції сеансу WebXR <https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -501,13 +501,13 @@ See the MDN documentation on `WebXR's session features <https://developer.mozill
 - |void| **set_requested_reference_space_types**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_requested_reference_space_types**\ (\ )
 
-A comma-separated list of reference space types used by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session.
+Розділений комами список типів просторів відліку, які використовує :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` під час налаштування сеансу WebXR.
 
-The reference space types are requested in order, and the first one supported by the user's device or browser will be used. The :ref:`reference_space_type<class_WebXRInterface_property_reference_space_type>` property contains the reference space type that was ultimately selected.
+Типи просторів відліку запитуються по черзі, і буде використано перший, який підтримує пристрій або браузер користувача. Властивість :ref:`reference_space_type<class_WebXRInterface_property_reference_space_type>` містить тип простору відліку, вибраний у підсумку.
 
-This doesn't have any effect on the interface when already initialized.
+Якщо інтерфейс уже ініціалізовано, цей параметр не має ефекту.
 
-Possible values come from `WebXR's XRReferenceSpaceType <https://developer.mozilla.org/en-US/docs/Web/API/XRReferenceSpaceType>`__. If you want to use a particular reference space type, it must be listed in either :ref:`required_features<class_WebXRInterface_property_required_features>` or :ref:`optional_features<class_WebXRInterface_property_optional_features>`.
+Можливі значення походять із `XRReferenceSpaceType WebXR <https://developer.mozilla.org/en-US/docs/Web/API/XRReferenceSpaceType>`__. Якщо потрібно використати певний тип простору відліку, його треба вказати або в :ref:`required_features<class_WebXRInterface_property_required_features>`, або в :ref:`optional_features<class_WebXRInterface_property_optional_features>`.
 
 .. rst-class:: classref-item-separator
 
@@ -524,13 +524,13 @@ Possible values come from `WebXR's XRReferenceSpaceType <https://developer.mozil
 - |void| **set_required_features**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_required_features**\ (\ )
 
-A comma-separated list of required features used by :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` when setting up the WebXR session.
+Розділений комами список необхідних функцій, які використовуються :ref:`XRInterface.initialize()<class_XRInterface_method_initialize>` під час налаштування сеансу WebXR.
 
-If a user's browser or device doesn't support one of the given features, initialization will fail and :ref:`session_failed<class_WebXRInterface_signal_session_failed>` will be emitted.
+Якщо браузер або пристрій користувача не підтримує одну з зазначених функцій, ініціалізація не відбудеться і буде видано :ref:`session_failed<class_WebXRInterface_signal_session_failed>`.
 
-This doesn't have any effect on the interface when already initialized.
+Це не впливає на інтерфейс, якщо він вже ініціалізований.
 
-See the MDN documentation on `WebXR's session features <https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features>`__ for a list of possible values.
+Перелік можливих значень див. у документації MDN про `функції сеансу WebXR <https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features>`__.
 
 .. rst-class:: classref-item-separator
 

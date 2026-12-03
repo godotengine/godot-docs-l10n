@@ -127,11 +127,11 @@ flags **TransformFlag**: :ref:`🔗<enum_RetargetModifier3D_TransformFlag>`
 - |void| **set_copy_bone_skin_scale**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_copying_bone_skin_scale**\ (\ )
 
-If ``true``, copies :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` of the source skeleton's bones to the child skeletons' mapped bones.
+Если установлено значение ``true``, то значения, возвращаемые методом :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` для костей исходного скелета, копируются в соответствующие (привязанные) кости дочерних скелетов.
 
-If ``false``, the skin scale of the child skeletons' mapped bones are reset to ``Vector3(1, 1, 1)`` once and will not be overwritten after that.
+Если установлено значение ``false``, то масштаб оболочки (skin scale) для привязанных костей дочерних скелетов однократно сбрасывается до ``Vector3(1, 1, 1)`` и в дальнейшем не перезаписывается.
 
-\ **Note:** If you want to use :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` on a child skeleton's mapped bone, set this to ``false``. Even if you are not using :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` with parent skeleton, ``Vector3(1, 1, 1)`` will always be set for the child skeletons' mapped bones.
+\ **Примечание:** Если вы планируете использовать метод :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` для привязанной кости дочернего скелета, установите этот параметр в значение ``false``. Даже если вы не используете :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` для родительского скелета, для привязанных костей дочерних скелетов всегда будет установлено значение ``Vector3(1, 1, 1)``.
 
 .. rst-class:: classref-item-separator
 

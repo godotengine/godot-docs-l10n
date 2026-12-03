@@ -23,11 +23,11 @@ CollisionShape2D
 
 - :doc:`Запровадження фізики <../tutorials/physics/physics_introduction>`
 
-- `2D демонстрація Dodge The Creeps <https://godotengine.org/asset-library/asset/2712>`__
+- `2D демонстрація Dodge The Creeps <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Демонстрація 2D понгу <https://godotengine.org/asset-library/asset/2728>`__
+- `Демонстрація 2D понгу <https://store.godotengine.org/asset/godot-foundation/pong-with-gdscript-demo/>`__
 
-- `Демонстрація двовимірного кінематичного персонажа <https://godotengine.org/asset-library/asset/2719>`__
+- `Демонстрація двовимірного кінематичного персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

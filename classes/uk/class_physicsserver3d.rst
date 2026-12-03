@@ -1135,11 +1135,11 @@ enum **G6DOFJointAxisParam**: :ref:`🔗<enum_PhysicsServer3D_G6DOFJointAxisPara
 
 :ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_LINEAR_DRIVE_FORCE_LIMIT** = ``22``
 
-The maximum force the joint can apply along this linear axis.
+Максимальна сила, яку з’єднання може прикласти вздовж цієї лінійної осі.
 
-Used by both the spring drive and the linear motor; supersedes :ref:`G6DOF_JOINT_LINEAR_MOTOR_FORCE_LIMIT<class_PhysicsServer3D_constant_G6DOF_JOINT_LINEAR_MOTOR_FORCE_LIMIT>` when set.
+Використовується як пружинним приводом, так і лінійним мотором; якщо задано, має пріоритет над :ref:`G6DOF_JOINT_LINEAR_MOTOR_FORCE_LIMIT<class_PhysicsServer3D_constant_G6DOF_JOINT_LINEAR_MOTOR_FORCE_LIMIT>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примітка:** Лише для бекенду Jolt. Інші бекенди 3D-фізики можуть ігнорувати це значення.
 
 .. _class_PhysicsServer3D_constant_G6DOF_JOINT_ANGULAR_DRIVE_TORQUE_LIMIT:
 
@@ -1147,11 +1147,11 @@ Used by both the spring drive and the linear motor; supersedes :ref:`G6DOF_JOINT
 
 :ref:`G6DOFJointAxisParam<enum_PhysicsServer3D_G6DOFJointAxisParam>` **G6DOF_JOINT_ANGULAR_DRIVE_TORQUE_LIMIT** = ``23``
 
-The maximum torque the joint can apply around this angular axis.
+Максимальний крутний момент, який з’єднання може прикласти навколо цієї кутової осі.
 
-Used by both the spring drive and the angular motor; supersedes :ref:`G6DOF_JOINT_ANGULAR_MOTOR_FORCE_LIMIT<class_PhysicsServer3D_constant_G6DOF_JOINT_ANGULAR_MOTOR_FORCE_LIMIT>` when set.
+Використовується як пружинним приводом, так і кутовим мотором; якщо задано, має пріоритет над :ref:`G6DOF_JOINT_ANGULAR_MOTOR_FORCE_LIMIT<class_PhysicsServer3D_constant_G6DOF_JOINT_ANGULAR_MOTOR_FORCE_LIMIT>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примітка:** Лише для бекенду Jolt. Інші бекенди 3D-фізики можуть ігнорувати це значення.
 
 .. _class_PhysicsServer3D_constant_G6DOF_JOINT_MAX:
 
@@ -1217,7 +1217,7 @@ enum **G6DOFJointAxisFlag**: :ref:`🔗<enum_PhysicsServer3D_G6DOFJointAxisFlag>
 
 :ref:`G6DOFJointAxisFlag<enum_PhysicsServer3D_G6DOFJointAxisFlag>` **G6DOF_JOINT_FLAG_ENABLE_ANGULAR_MOTOR** = ``4``
 
-If set, there is a rotational or angular motor across these axes.
+Якщо встановити, є обертальний двигун через ці осі.
 
 .. _class_PhysicsServer3D_constant_G6DOF_JOINT_FLAG_ENABLE_MOTOR:
 
@@ -1227,7 +1227,7 @@ If set, there is a rotational or angular motor across these axes.
 
 **Застаріло:** Use :ref:`G6DOF_JOINT_FLAG_ENABLE_ANGULAR_MOTOR<class_PhysicsServer3D_constant_G6DOF_JOINT_FLAG_ENABLE_ANGULAR_MOTOR>` instead.
 
-If set, there is a rotational or angular motor across these axes.
+Якщо встановити, є обертальний двигун через ці осі.
 
 .. _class_PhysicsServer3D_constant_G6DOF_JOINT_FLAG_ENABLE_LINEAR_MOTOR:
 
@@ -1391,9 +1391,9 @@ enum **AreaParameter**: :ref:`🔗<enum_PhysicsServer3D_AreaParameter>`
 
 :ref:`AreaParameter<enum_PhysicsServer3D_AreaParameter>` **AREA_PARAM_GRAVITY_POINT_UNIT_DISTANCE** = ``4``
 
-Constant to set/get the distance at which the gravity strength is equal to the gravity controlled by :ref:`AREA_PARAM_GRAVITY<class_PhysicsServer3D_constant_AREA_PARAM_GRAVITY>`. For example, on a planet 100 meters in radius with a surface gravity of 4.0 m/s², set the gravity to 4.0 and the unit distance to 100.0. The gravity will have falloff according to the inverse square law, so in the example, at 200 meters from the center the gravity will be 1.0 m/s² (twice the distance, 1/4th the gravity), at 50 meters it will be 16.0 m/s² (half the distance, 4× the gravity), and so on.
+Постійне встановлення/витратити дистанцію, на якій сила тяжіння дорівнює тяжінням, керованій :ref:`AREA_PARAM_GRAVITY<class_PhysicsServer3D_constant_AREA_PARAM_GRAVITY>`. Наприклад, на планеті 100 метрів в радіусі з поверхневою вагою 4,0 м/с2, встановлюють тяжіння до 4.0 і відстань агрегату до 100.0. Тяжіння буде відхиляти відповідно до оберненого квадратного закону, тому в прикладі, в 200 метрах від центру тяжіння буде 1,0 м/с2 (проти дистанції, 1/4 тяжіння), в 50 метрах буде 16.0 м/с2 (половина відстані, 4х тяжіння), і так далі.
 
-The above is true only when the unit distance is a positive number. When this is set to 0.0, the gravity will be constant regardless of distance.
+Визначено лише тоді, коли відстань одиниці є позитивним числом. Коли це встановлюється до 0.0, то тяжіння буде постійною незалежно від відстані.
 
 .. _class_PhysicsServer3D_constant_AREA_PARAM_LINEAR_DAMP_OVERRIDE_MODE:
 
@@ -2460,7 +2460,7 @@ enum **BodyAxis**: :ref:`🔗<enum_PhysicsServer3D_BodyAxis>`
 
 |void| **body_attach_object_instance_id**\ (\ body\: :ref:`RID<class_RID>`, id\: :ref:`int<class_int>`\ ) :ref:`🔗<class_PhysicsServer3D_method_body_attach_object_instance_id>`
 
-Assigns the body to a descendant of :ref:`Object<class_Object>`, so it can exist in the node tree.
+Призначає область нащадку :ref:`Object<class_Object>`, щоб вона могла існувати у дереві вузлів.
 
 .. rst-class:: classref-item-separator
 
@@ -3148,9 +3148,9 @@ Assigns the body to a descendant of :ref:`Object<class_Object>`, so it can exist
 
 :ref:`Quaternion<class_Quaternion>` **generic_6dof_joint_get_angular_target_rotation**\ (\ joint\: :ref:`RID<class_RID>`\ ) |const| :ref:`🔗<class_PhysicsServer3D_method_generic_6dof_joint_get_angular_target_rotation>`
 
-Returns the target angular orientation of a generic 6DOF joint as a body-space quaternion describing the desired orientation of body B relative to body A.
+Повертає цільову кутову орієнтацію універсального з’єднання 6DOF як кватерніон у просторі тіла, що описує бажану орієнтацію тіла B відносно тіла A.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends return the identity quaternion.
+\ **Примітка:** Лише для бекенду Jolt. Інші бекенди 3D-фізики повертають одиничний кватерніон.
 
 .. rst-class:: classref-item-separator
 
@@ -3186,9 +3186,9 @@ Returns the target angular orientation of a generic 6DOF joint as a body-space q
 
 |void| **generic_6dof_joint_set_angular_target_rotation**\ (\ joint\: :ref:`RID<class_RID>`, target_rotation\: :ref:`Quaternion<class_Quaternion>`\ ) :ref:`🔗<class_PhysicsServer3D_method_generic_6dof_joint_set_angular_target_rotation>`
 
-Sets the target angular orientation of a generic 6DOF joint as a body-space quaternion describing the desired orientation of body B relative to body A.
+Установлює цільову кутову орієнтацію універсального з’єднання 6DOF як кватерніон у просторі тіла, що описує бажану орієнтацію тіла B відносно тіла A.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примітка:** Лише для бекенду Jolt. Інші бекенди 3D-фізики можуть ігнорувати це значення.
 
 .. rst-class:: classref-item-separator
 

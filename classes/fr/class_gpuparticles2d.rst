@@ -27,9 +27,9 @@ Tutoriels
 
 - :doc:`Système de particules (2D) <../tutorials/2d/particle_systems_2d>`
 
-- `Démo des particules en 2D <https://godotengine.org/asset-library/asset/2724>`__
+- `Démo des particules en 2D <https://store.godotengine.org/asset/godot-foundation/particles-2d-demo/>`__
 
-- `Démo 2D « Dodge The Creeps » (utilise GPUParticles2D pour les traces derrière le joueur) <https://godotengine.org/asset-library/asset/2712>`__
+- `Démo 2D « Dodge The Creeps » (utilise GPUParticles2D pour les traces derrière le joueur) <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -193,9 +193,9 @@ enum **Mode**: :ref:`🔗<enum_AESContext_Mode>`
 
 **Застаріло:** Extracting the IV state is no longer supported
 
-Returns an empty :ref:`PackedByteArray<class_PackedByteArray>`.
+Повертає порожній :ref:`PackedByteArray<class_PackedByteArray>`.
 
-\ **Note:** This method used to return the active IV state as modified by one or more :ref:`update()<class_AESContext_method_update>` calls. This is no longer supported.
+\ **Примітка:** Раніше цей метод повертав активний стан IV, змінений одним або кількома викликами :ref:`update()<class_AESContext_method_update>`. Це більше не підтримується.
 
 .. rst-class:: classref-item-separator
 

@@ -377,7 +377,7 @@ Gizmo для редактирования объектов :ref:`Node3D<class_No
 
 :ref:`bool<class_bool>` **is_selected**\ (\ ) |const| :ref:`🔗<class_EditorNode3DGizmo_method_is_selected>`
 
-Returns ``true`` if this gizmo is currently selected. Can be used to write custom visualization logic during :ref:`_redraw()<class_EditorNode3DGizmo_private_method__redraw>`.
+Возвращает ``true``, если этот вспомогательный элемент (gizmo) в данный момент выбран. Может использоваться для реализации пользовательской логики визуализации в методе :ref:`_redraw()<class_EditorNode3DGizmo_private_method__redraw>`.
 
 .. rst-class:: classref-item-separator
 

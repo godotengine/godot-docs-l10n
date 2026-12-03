@@ -141,7 +141,7 @@ enum **AlignmentMode**: :ref:`🔗<enum_BoxContainer_AlignmentMode>`
 - |void| **set_reverse_sort**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_reverse_sort**\ (\ )
 
-If ``true``, the **BoxContainer** will arrange its children in reverse order.
+如果为 ``true``\ ，\ **BoxContainer** 将按相反顺序排列其子项。
 
 .. rst-class:: classref-item-separator
 

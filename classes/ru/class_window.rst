@@ -392,7 +392,7 @@ Window
 
 **files_dropped**\ (\ files\: :ref:`PackedStringArray<class_PackedStringArray>`\ ) :ref:`🔗<class_Window_signal_files_dropped>`
 
-Emitted when files are dragged from the OS file manager and dropped in the game window. The argument is a list of file paths.
+Испускается, когда файлы перетаскиваются из файлового менеджера операционной системы и отпускаются в окне игры. Аргумент представляет собой список путей к файлам.
 
 ::
 
@@ -402,9 +402,9 @@ Emitted when files are dragged from the OS file manager and dropped in the game 
     func on_files_dropped(files):
         print(files)
 
-\ **Note:** This signal only works with native windows, i.e. the main window and **Window**-derived nodes when :ref:`Viewport.gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>` is disabled in the main viewport.
+\ **Примечание:** Этот сигнал работает только с нативными окнами — то есть с главным окном и узлами, производными от **Window**, при условии, что в главном окне просмотра (viewport) отключена опция :ref:`Viewport.gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>`.
 
-\ **Note:** On the web platform, the files are dropped to a temporary folder and will be removed automatically after the signal is emitted. Process them immediately, or move them to a separate possibly persistent location (e.g. ``user://``) to preserve them.
+\ **Примечание:** На веб-платформе перетаскиваемые файлы помещаются во временную папку и автоматически удаляются после того, как сигнал будет испущен. Обработайте их незамедлительно или переместите в другое место (например, в ``user://``), где они смогут сохраниться.
 
 .. rst-class:: classref-item-separator
 
@@ -719,11 +719,11 @@ enum **Flags**: :ref:`🔗<enum_Window_Flags>`
 
 :ref:`Flags<enum_Window_Flags>` **FLAG_MOUSE_PASSTHROUGH** = ``7``
 
-All mouse events are passed to the underlying window of the same application.
+Все события мыши передаются в нижележащее окно того же приложения.
 
-\ **Note:** This flag has no effect in embedded windows.
+\ **Примечание:** Этот флаг не оказывает влияния на встроенные (внедрённые) окна.
 
-\ **Note:** This flag is implemented on Linux (X11/Wayland), macOS, Windows.
+\ **Примечание:** Этот флаг реализован в Linux (X11/Wayland), macOS и Windows.
 
 .. _class_Window_constant_FLAG_SHARP_CORNERS:
 
@@ -1355,7 +1355,7 @@ enum **WindowInitialPosition**: :ref:`🔗<enum_Window_WindowInitialPosition>`
 - |void| **set_fullscreen_shortcut_enabled**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_fullscreen_shortcut_enabled**\ (\ )
 
-If ``true``, allows the user to toggle fullscreen mode by pressing the shortcut defined in :ref:`ProjectSettings.input/ui_toggle_fullscreen<class_ProjectSettings_property_input/ui_toggle_fullscreen>` (:kbd:`Alt + Enter` by default). This is enabled on the main window according to the :ref:`ProjectSettings.display/window/size/enable_toggle_fullscreen_shortcut<class_ProjectSettings_property_display/window/size/enable_toggle_fullscreen_shortcut>` project setting.
+Если установлено значение ``true``, пользователь может переключаться в полноэкранный режим с помощью сочетания клавиш, заданного в :ref:`ProjectSettings.input/ui_toggle_fullscreen<class_ProjectSettings_property_input/ui_toggle_fullscreen>` (по умолчанию — :kbd:`Alt + Enter`). Для главного окна эта возможность включается в соответствии с настройкой проекта :ref:`ProjectSettings.display/window/size/enable_toggle_fullscreen_shortcut<class_ProjectSettings_property_display/window/size/enable_toggle_fullscreen_shortcut>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1442,11 +1442,11 @@ If ``true``, allows the user to toggle fullscreen mode by pressing the shortcut 
 - |void| **set_flag**\ (\ flag\: :ref:`Flags<enum_Window_Flags>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_flag**\ (\ flag\: :ref:`Flags<enum_Window_Flags>`\ ) |const|
 
-If ``true``, the **Window**'s maximize button is disabled.
+Если установлено значение ``true``, кнопка развёртывания окна (**Window**) отключается.
 
-\ **Note:** If both minimize and maximize buttons are disabled, buttons are fully hidden, and only close button is visible.
+\ **Примечание:** Если отключены и кнопка сворачивания, и кнопка развёртывания, то обе эти кнопки полностью скрываются — остаётся видимой только кнопка закрытия.
 
-\ **Note:** This property is implemented on Linux (X11), macOS, and Windows.
+\ **Примечание:** Это свойство реализовано в Linux (X11), macOS и Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -1482,11 +1482,11 @@ If ``true``, the **Window**'s maximize button is disabled.
 - |void| **set_flag**\ (\ flag\: :ref:`Flags<enum_Window_Flags>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_flag**\ (\ flag\: :ref:`Flags<enum_Window_Flags>`\ ) |const|
 
-If ``true``, the **Window**'s minimize button is disabled.
+Если установлено значение ``true``, кнопка сворачивания окна **Window** отключается.
 
-\ **Note:** If both minimize and maximize buttons are disabled, buttons are fully hidden, and only close button is visible.
+\ **Примечание:** Если отключены и кнопка сворачивания, и кнопка разворачивания, то обе эти кнопки полностью скрываются — остается видимой только кнопка закрытия.
 
-\ **Note:** This property is implemented on Linux (X11), macOS, and Windows.
+\ **Примечание:** Это свойство реализовано для Linux (X11), macOS и Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -1545,42 +1545,42 @@ If ``true``, the **Window**'s minimize button is disabled.
 - |void| **set_mouse_passthrough_polygon**\ (\ value\: :ref:`PackedVector2Array<class_PackedVector2Array>`\ )
 - :ref:`PackedVector2Array<class_PackedVector2Array>` **get_mouse_passthrough_polygon**\ (\ )
 
-Sets a polygonal region of the window which accepts mouse events. Mouse events outside the region will be passed through.
+Задает многоугольную область окна, которая принимает события мыши. События мыши, происходящие за пределами этой области, будут пропускаться дальше (сквозь окно).
 
-Passing an empty array will disable passthrough support (all mouse events will be intercepted by the window, which is the default behavior).
+Передача пустого массива отключает возможность пропуска событий: все события мыши будут перехватываться окном (это поведение по умолчанию).
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    # Set region, using Path2D node.
+    # Задайте область, используя узел Path2D.
     $Window.mouse_passthrough_polygon = $Path2D.curve.get_baked_points()
 
-    # Set region, using Polygon2D node.
+    # Задайте область с помощью узла Polygon2D.
     $Window.mouse_passthrough_polygon = $Polygon2D.polygon
 
-    # Reset region to default.
+    # Сбросить регион к настройкам по умолчанию.
     $Window.mouse_passthrough_polygon = []
 
  .. code-tab:: csharp
 
-    // Set region, using Path2D node.
+    // Задайте область, используя узел Path2D.
     GetNode<Window>("Window").MousePassthroughPolygon = GetNode<Path2D>("Path2D").Curve.GetBakedPoints();
 
-    // Set region, using Polygon2D node.
+    // Задайте область с помощью узла Polygon2D.
     GetNode<Window>("Window").MousePassthroughPolygon = GetNode<Polygon2D>("Polygon2D").Polygon;
 
-    // Reset region to default.
+    // Сбросить регион к настройкам по умолчанию.
     GetNode<Window>("Window").MousePassthroughPolygon = [];
 
 
 
-\ **Note:** This property is ignored if :ref:`mouse_passthrough<class_Window_property_mouse_passthrough>` is set to ``true``.
+\ **Примечание:** Это свойство игнорируется, если для :ref:`mouse_passthrough<class_Window_property_mouse_passthrough>` установлено значение ``true``.
 
-\ **Note:** On Windows, the portion of a window that lies outside the region is not drawn, while on Linux (X11) and macOS it is.
+\ **Примечание:** В Windows та часть окна, которая находится за пределами указанной области, не отрисовывается, тогда как в Linux (X11) и macOS она отрисовывается.
 
-\ **Note:** This property is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примечание:** Это свойство реализовано для Linux (X11/Wayland), macOS и Windows.
 
 
 
@@ -1749,7 +1749,7 @@ Passing an empty array will disable passthrough support (all mouse events will b
 - |void| **set_title**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_title**\ (\ )
 
-The window's title. If the **Window** is native, title styles set in :ref:`Theme<class_Theme>` will have no effect. If empty, some dialogs may use a default title.
+Заголовок окна. Если **Window** является нативным, стили заголовка, заданные в :ref:`Theme<class_Theme>`, не будут применяться. Если поле пустое, в некоторых диалоговых окнах может использоваться заголовок по умолчанию.
 
 .. rst-class:: classref-item-separator
 
@@ -1975,9 +1975,9 @@ The window's title. If the **Window** is native, title styles set in :ref:`Theme
 
 |void| **add_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`, sound\: :ref:`AudioStream<class_AudioStream>`\ ) :ref:`🔗<class_Window_method_add_theme_sound_override>`
 
-Creates a local override for a theme sound with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_sound_override()<class_Window_method_remove_theme_sound_override>`.
+Создаёт локальную переопределяющую настройку для звука темы с указанным ``name``. Локальные переопределения всегда имеют приоритет при получении элементов темы для данного элемента управления. Переопределение можно удалить с помощью :ref:`remove_theme_sound_override()<class_Window_method_remove_theme_sound_override>`.
 
-See also :ref:`get_theme_sound()<class_Window_method_get_theme_sound>`.
+См. также :ref:`get_theme_sound()<class_Window_method_get_theme_sound>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2174,9 +2174,9 @@ See also :ref:`get_theme_sound()<class_Window_method_get_theme_sound>`.
 
 :ref:`Color<class_Color>` **get_theme_color**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_get_theme_color>`
 
-Returns a :ref:`Color<class_Color>` from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a color item with the specified ``name`` and ``theme_type``.
+Возвращает :ref:`Color<class_Color>` из первой найденной в дереве :ref:`Theme<class_Theme>`, если в этой :ref:`Theme<class_Theme>` имеется цветовой элемент с указанными ``name`` и ``theme_type``.
 
-See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for details.
+Подробности см. в описании метода :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2188,9 +2188,9 @@ See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for d
 
 :ref:`int<class_int>` **get_theme_constant**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_get_theme_constant>`
 
-Returns a constant from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a constant item with the specified ``name`` and ``theme_type``.
+Возвращает константу из первой подходящей :ref:`Theme<class_Theme>` в дереве, если в этой :ref:`Theme<class_Theme>` имеется константный элемент с указанными ``name`` и ``theme_type``.
 
-See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for details.
+Подробности см. в описании метода :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2286,9 +2286,9 @@ See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for d
 
 :ref:`AudioStream<class_AudioStream>` **get_theme_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_get_theme_sound>`
 
-Returns a sound from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a sound item with the specified ``name`` and ``theme_type``.
+Возвращает звук из первой найденной в дереве :ref:`Theme<class_Theme>`, если в этой :ref:`Theme<class_Theme>` есть звуковой элемент с указанными ``name`` и ``theme_type``.
 
-See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for details.
+Подробности см. в описании метода :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2406,9 +2406,9 @@ See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for d
 
 :ref:`bool<class_bool>` **has_theme_font**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_font>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a font item with the specified ``name`` and ``theme_type``.
+Возвращает ``true``, если в дереве имеется соответствующий :ref:`Theme<class_Theme>`, содержащий элемент шрифта с указанными ``name`` и ``theme_type``.
 
-See :ref:`Control.get_theme_font()<class_Control_method_get_theme_font>` for details.
+Подробнее см. :ref:`Control.get_theme_font()<class_Control_method_get_theme_font>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2434,9 +2434,9 @@ See :ref:`Control.get_theme_font()<class_Control_method_get_theme_font>` for det
 
 :ref:`bool<class_bool>` **has_theme_font_size**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_font_size>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a font size item with the specified ``name`` and ``theme_type``.
+Возвращает ``true``, если в дереве имеется соответствующий объект :ref:`Theme<class_Theme>`, содержащий элемент размера шрифта с указанными ``name`` и ``theme_type``.
 
-See :ref:`Control.get_theme_font_size()<class_Control_method_get_theme_font_size>` for details.
+Подробнее см. :ref:`Control.get_theme_font_size()<class_Control_method_get_theme_font_size>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2462,9 +2462,9 @@ See :ref:`Control.get_theme_font_size()<class_Control_method_get_theme_font_size
 
 :ref:`bool<class_bool>` **has_theme_icon**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_icon>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has an icon item with the specified ``name`` and ``theme_type``.
+Возвращает ``true``, если в дереве имеется соответствующий :ref:`Theme<class_Theme>`, содержащий элемент-значок с указанными ``name`` и ``theme_type``.
 
-See :ref:`Control.get_theme_icon()<class_Control_method_get_theme_icon>` for details.
+Подробнее см. :ref:`Control.get_theme_icon()<class_Control_method_get_theme_icon>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2490,9 +2490,9 @@ See :ref:`Control.get_theme_icon()<class_Control_method_get_theme_icon>` for det
 
 :ref:`bool<class_bool>` **has_theme_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_sound>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a sound item with the specified ``name`` and ``theme_type``.
+Возвращает ``true``, если в дереве есть соответствующий :ref:`Theme<class_Theme>`, содержащий звуковой элемент с указанными ``name`` и ``theme_type``.
 
-See :ref:`Control.get_theme_sound()<class_Control_method_get_theme_sound>` for details.
+Подробнее см. :ref:`Control.get_theme_sound()<class_Control_method_get_theme_sound>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2504,9 +2504,9 @@ See :ref:`Control.get_theme_sound()<class_Control_method_get_theme_sound>` for d
 
 :ref:`bool<class_bool>` **has_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_Window_method_has_theme_sound_override>`
 
-Returns ``true`` if there is a local override for a theme sound with the specified ``name`` in this :ref:`Control<class_Control>` node.
+Возвращает ``true``, если для данного узла :ref:`Control<class_Control>` задано локальное переопределение звука темы с указанным именем ``name``.
 
-See :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_override>`.
+См. :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_override>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2518,9 +2518,9 @@ See :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_overrid
 
 :ref:`bool<class_bool>` **has_theme_stylebox**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_stylebox>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a stylebox item with the specified ``name`` and ``theme_type``.
+Возвращает ``true``, если в дереве имеется соответствующий :ref:`Theme<class_Theme>`, содержащий элемент типа stylebox с указанными ``name`` и ``theme_type``.
 
-See :ref:`Control.get_theme_stylebox()<class_Control_method_get_theme_stylebox>` for details.
+Подробнее см. :ref:`Control.get_theme_stylebox()<class_Control_method_get_theme_stylebox>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2834,7 +2834,7 @@ See :ref:`Control.get_theme_stylebox()<class_Control_method_get_theme_stylebox>`
 
 |void| **remove_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Window_method_remove_theme_sound_override>`
 
-Removes a local override for a theme sound with the specified ``name`` previously added by :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_override>` or via the Inspector dock.
+Удаляет локальную переопределённую настройку для звука темы с указанным ``name``, которая была ранее добавлена с помощью :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_override>` или через панель «Инспектор» (Inspector).
 
 .. rst-class:: classref-item-separator
 
@@ -2918,9 +2918,9 @@ Removes a local override for a theme sound with the specified ``name`` previousl
 
 |void| **set_ime_rect**\ (\ rect\: :ref:`Rect2i<class_Rect2i>`\ ) :ref:`🔗<class_Window_method_set_ime_rect>`
 
-Sets a rectangle which should not be obstructed by the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ popup.
+Задает прямоугольную область, которая не должна перекрываться всплывающим окном редактора методов ввода (`Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__).
 
-\ **Note:** This method is implemented only on Windows.
+\ **Примечание:** Этот метод реализован только в ОС Windows.
 
 .. rst-class:: classref-item-separator
 

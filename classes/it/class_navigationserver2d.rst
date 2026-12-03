@@ -39,7 +39,7 @@ Tutorial
 
 - :doc:`Utilizzo del NavigationServer <../tutorials/navigation/navigation_using_navigationservers>`
 
-- `Demo di poligono di navigazione 2D <https://godotengine.org/asset-library/asset/2722>`__
+- `Demo di poligono di navigazione 2D <https://store.godotengine.org/asset/godot-foundation/navigation-polygon-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

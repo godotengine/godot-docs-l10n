@@ -51,13 +51,13 @@ Tutoriales
 
 - :doc:`Usar transformaciones 3D <../tutorials/3d/using_transforms>`
 
-- `Demo de Transformación de Matriz <https://godotengine.org/asset-library/asset/2787>`__
+- `Demo de transformación de matriz <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `Demo de Plataformas en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo de Plataformas en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo de Vóxeles en 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `Demo de Juego en 2.5D <https://godotengine.org/asset-library/asset/2783>`__
+- `Demo de Juego en 2.5D <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -744,9 +744,9 @@ Las filas de la matriz base se multiplican por los componentes de ``scale``. Est
 
 :ref:`Basis<class_Basis>` **scaled_local**\ (\ scale\: :ref:`Vector3<class_Vector3>`\ ) |const| :ref:`🔗<class_Basis_method_scaled_local>`
 
-Returns this basis with each axis scaled by the corresponding component in the given ``scale``.
+Devuelve esta base con cada eje escalado por el componente correspondiente de ``scale``.
 
-The basis matrix's columns are multiplied by ``scale``'s components. This operation is a local scale (relative to self).
+Las columnas de la matriz de la base se multiplican por los componentes de ``scale``. Esta operación aplica una escala local (relativa a la propia base).
 
 
 .. tabs::
@@ -760,9 +760,9 @@ The basis matrix's columns are multiplied by ``scale``'s components. This operat
     )
     my_basis = my_basis.scaled_local(Vector3(0, 2, -2))
 
-    print(my_basis.x) # Prints (0.0, 0.0, 0.0)
-    print(my_basis.y) # Prints (4.0, 4.0, 4.0)
-    print(my_basis.z) # Prints (-6.0, -6.0, -6.0)
+    print(my_basis.x) # Imprime (0.0, 0.0, 0.0)
+    print(my_basis.y) # Imprime (4.0, 4.0, 4.0)
+    print(my_basis.z) # Imprime (-6.0, -6.0, -6.0)
 
  .. code-tab:: csharp
 
@@ -773,9 +773,9 @@ The basis matrix's columns are multiplied by ``scale``'s components. This operat
     );
     myBasis = myBasis.ScaledLocal(new Vector3(0.0f, 2.0f, -2.0f));
 
-    GD.Print(myBasis.X); // Prints (0, 0, 0)
-    GD.Print(myBasis.Y); // Prints (4, 4, 4)
-    GD.Print(myBasis.Z); // Prints (-6, -6, -6)
+    GD.Print(myBasis.X); // Imprime (0, 0, 0)
+    GD.Print(myBasis.Y); // Imprime (4, 4, 4)
+    GD.Print(myBasis.Z); // Imprime (-6, -6, -6)
 
 
 

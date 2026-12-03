@@ -193,9 +193,9 @@ Cerrar este contexto AES para que pueda ser iniciado de nuevo. Véase :ref:`star
 
 **Obsoleto:** Extracting the IV state is no longer supported
 
-Returns an empty :ref:`PackedByteArray<class_PackedByteArray>`.
+Devuelve un :ref:`PackedByteArray<class_PackedByteArray>` vacío.
 
-\ **Note:** This method used to return the active IV state as modified by one or more :ref:`update()<class_AESContext_method_update>` calls. This is no longer supported.
+\ **Nota:** Este método antes devolvía el estado IV activo, modificado por una o varias llamadas al método :ref:`update()<class_AESContext_method_update>`. Esto ya no es compatible.
 
 .. rst-class:: classref-item-separator
 

@@ -29,7 +29,7 @@ AudioEffect
 
 - :doc:`音效 <../tutorials/audio/audio_effects>`
 
-- `音频麦克风录音演示 <https://godotengine.org/asset-library/asset/2760>`__
+- `音频麦克风录音演示 <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -33,7 +33,7 @@ Tutoriales
 
 - :doc:`Capas del canvas <../tutorials/2d/canvas_layers>`
 
-- `Demo de Dodge The Creeps en 2D <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo de Dodge The Creeps en 2D <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

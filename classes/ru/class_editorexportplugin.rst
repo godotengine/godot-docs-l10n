@@ -636,9 +636,9 @@ EditorExportPlugin
 
 |void| **add_apple_embedded_platform_spm_package**\ (\ url\: :ref:`String<class_String>`, version\: :ref:`String<class_String>`, products\: :ref:`PackedStringArray<class_PackedStringArray>`\ ) :ref:`🔗<class_EditorExportPlugin_method_add_apple_embedded_platform_spm_package>`
 
-Adds a Swift Package Manager package to the Apple embedded platform's Xcode project. The ``url`` is the URL of the package, ``version`` is the version requirement (e.g. "1.0.0"), and ``products`` is an array of product names to include from the package.
+Добавляет пакет Swift Package Manager в проект Xcode для встроенных платформ Apple. Параметр ``url`` — это URL-адрес пакета, ``version`` — требуемая версия (например, «1.0.0»), а ``products`` — массив названий продуктов, которые необходимо включить из этого пакета.
 
-\ **Note:** Only supported on iOS and visionOS.
+\ **Примечание:** Поддерживается только в iOS и visionOS.
 
 .. rst-class:: classref-item-separator
 

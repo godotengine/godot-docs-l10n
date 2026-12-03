@@ -48,7 +48,7 @@ Per rimuovere un punto dalla griglia di rilevamento del percorso, deve essere im
 Tutorial
 ----------------
 
-- `Demo di navigazione basata su griglia con AStarGrid2D <https://godotengine.org/asset-library/asset/2723>`__
+- `Demo di navigazione basata su griglia con AStarGrid2D <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

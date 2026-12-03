@@ -21,9 +21,9 @@ QuadMesh
 Посібники
 ------------------
 
-- `Графічний інтерфейс у 3D Viewport Demo <https://godotengine.org/asset-library/asset/2807>`__
+- `Графічний інтерфейс у 3D Viewport Demo <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `2D в 3D Viewport Demo <https://godotengine.org/asset-library/asset/2803>`__
+- `2D в 3D Viewport Demo <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

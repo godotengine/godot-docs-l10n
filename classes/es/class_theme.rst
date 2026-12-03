@@ -332,9 +332,9 @@ Utiliza :ref:`has_default_font()<class_Theme_method_has_default_font>` para comp
 - |void| **set_default_font_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_default_font_size**\ (\ )
 
-El tamaño de fuente predeterminado de este recurso de tema. Se utiliza como valor predeterminado al intentar obtener un valor de tamaño de fuente que no existe en este tema o está en estado no válido. Si el tamaño de fuente predeterminado también falta o no es válido, se utiliza el valor de reserva del motor (véase :ref:`ThemeDB.fallback_font_size<class_ThemeDB_property_fallback_font_size>`).
+El tamaño de fuente predeterminado de este recurso de tema. Se utiliza como valor predeterminado al intentar obtener un tamaño de fuente que no existe en este tema o cuyo estado no es válido. Si el tamaño de fuente predeterminado también falta o no es válido, se utiliza el valor de reserva del motor (véase :ref:`ThemeDB.fallback_font_size<class_ThemeDB_property_fallback_font_size>`).
 
-Los valores inferiores a ``1`` no son válidos y pueden utilizarse para sobrescribir la propiedad. Utiliza :ref:`has_default_font_size()<class_Theme_method_has_default_font_size>` para comprobar si este valor es válido.
+Los valores inferiores a ``1`` no son válidos y pueden utilizarse para quitar el valor establecido de la propiedad. Utiliza :ref:`has_default_font_size()<class_Theme_method_has_default_font_size>` para comprobar si este valor es válido.
 
 .. rst-class:: classref-section-separator
 

@@ -34,9 +34,9 @@ GridMap 包含一組儲存格。每個柵格儲存格引用 :ref:`MeshLibrary<cl
 
 - :doc:`使用網格地圖 <../tutorials/3d/using_gridmaps>`
 
-- `3D 平台跳躍示範 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳躍示範 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `3D 動力學角色演示 <https://godotengine.org/asset-library/asset/2739>`__
+- `3D 動力學角色演示 <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

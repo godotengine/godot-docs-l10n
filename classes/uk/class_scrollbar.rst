@@ -130,7 +130,7 @@ ScrollBar
 
 :ref:`int<class_int>` **icon_max_size** = ``0`` :ref:`🔗<class_ScrollBar_theme_constant_icon_max_size>`
 
-The maximum allowed size of the **ScrollBar**'s increment and decrement icons. The texture is scaled down so its widest axis is :ref:`icon_max_size<class_ScrollBar_theme_constant_icon_max_size>` and the other axis is scaled keeping the original ratio.
+Максимально допустимий розмір піктограм збільшення та зменшення **ScrollBar**. Текстура масштабується вниз так, щоб її найдовша вісь дорівнювала :ref:`icon_max_size<class_ScrollBar_theme_constant_icon_max_size>`, а інша вісь масштабувалася зі збереженням початкових пропорцій.
 
 .. rst-class:: classref-item-separator
 
@@ -214,7 +214,7 @@ The maximum allowed size of the **ScrollBar**'s increment and decrement icons. T
 
 :ref:`AudioStream<class_AudioStream>` **drag_ended_sound** :ref:`🔗<class_ScrollBar_theme_sound_drag_ended_sound>`
 
-Played when mouse or touch drag ends.
+Відтворюється, коли перетягування мишею або дотиком завершується.
 
 .. rst-class:: classref-item-separator
 
@@ -226,7 +226,7 @@ Played when mouse or touch drag ends.
 
 :ref:`AudioStream<class_AudioStream>` **drag_started_sound** :ref:`🔗<class_ScrollBar_theme_sound_drag_started_sound>`
 
-Played when mouse or touch drag begins.
+Використовуються, коли миша вішалка над капустом.
 
 .. rst-class:: classref-item-separator
 
@@ -238,7 +238,7 @@ Played when mouse or touch drag begins.
 
 :ref:`AudioStream<class_AudioStream>` **value_change_rejected_sound** :ref:`🔗<class_ScrollBar_theme_sound_value_change_rejected_sound>`
 
-Played when the value is attempted to be changed through keyboard or gamepad input, but the value is already at the minimum (or maximum).
+Відтворюється, коли робиться спроба змінити значення введенням із клавіатури або геймпада, але значення вже перебуває на мінімумі (або максимумі).
 
 .. rst-class:: classref-item-separator
 
@@ -250,7 +250,7 @@ Played when the value is attempted to be changed through keyboard or gamepad inp
 
 :ref:`AudioStream<class_AudioStream>` **value_changed_sound** :ref:`🔗<class_ScrollBar_theme_sound_value_changed_sound>`
 
-Played when the value is changed through keyboard or gamepad input. If the value is already at the minimum (or maximum), :ref:`value_change_rejected_sound<class_ScrollBar_theme_sound_value_change_rejected_sound>` is played instead.
+Відтворюється, коли значення змінюється введенням із клавіатури або геймпада. Якщо значення вже перебуває на мінімумі (або максимумі), натомість відтворюється :ref:`value_change_rejected_sound<class_ScrollBar_theme_sound_value_change_rejected_sound>`.
 
 .. rst-class:: classref-item-separator
 

@@ -29,9 +29,9 @@ Los **VoxelGI** se utilizan para proporcionar luz indirecta y reflejos en tiempo
 Tutoriales
 --------------------
 
-- :doc:`Usando iluminación global de Voxels <../tutorials/3d/global_illumination/using_voxel_gi>`
+- :doc:`Uso de la iluminación global de vóxeles <../tutorials/3d/global_illumination/using_voxel_gi>`
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

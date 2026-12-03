@@ -25,9 +25,9 @@ Tutoriels
 
 - :doc:`Utiliser les AnimationTree <../tutorials/animation/animation_tree>`
 
-- `Démo de jeu de plateforme en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Démo de jeu de plateforme en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. |virtual| replace:: :abbr:`virtual (Cette méthode doit typiquement être redéfinie par l'utilisateur pour avoir un effet.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

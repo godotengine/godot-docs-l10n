@@ -39,7 +39,7 @@ RigidBody3D
 
 - `3D 货车镇演示 <https://store.godotengine.org/asset/godot-foundation/truck-town-demo/>`__
 
-- `3D 物理测试演示 <https://godotengine.org/asset-library/asset/2747>`__
+- `3D 物理测试演示 <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -314,7 +314,7 @@ Curva de suavizado para un mejor control del fundido cruzado entre este estado y
 
 El tiempo para el fundido cruzado entre este estado y el siguiente.
 
-\ **Nota:** :ref:`AnimationNodeStateMachine<class_AnimationNodeStateMachine>` transiciona el estado actual inmediatamente después del inicio del fundido. El tiempo restante preciso sólo puede inferirse de la animación principal. Cuando :ref:`AnimationNodeOutput<class_AnimationNodeOutput>` se considera como el más ascendente, el :ref:`xfade_time<class_AnimationNodeStateMachineTransition_property_xfade_time>` no se escala dependiendo del delta descendente. Véase también :ref:`AnimationNodeOneShot.fadeout_time<class_AnimationNodeOneShot_property_fadeout_time>`.
+\ **Nota:** :ref:`AnimationNodeStateMachine<class_AnimationNodeStateMachine>` transiciona el estado actual inmediatamente después del inicio del fundido. El tiempo restante preciso solo puede inferirse de la animación principal. Cuando :ref:`AnimationNodeOutput<class_AnimationNodeOutput>` se considera como el más ascendente, el :ref:`xfade_time<class_AnimationNodeStateMachineTransition_property_xfade_time>` no se escala dependiendo del delta descendente. Véase también :ref:`AnimationNodeOneShot.fadeout_time<class_AnimationNodeOneShot_property_fadeout_time>`.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -21,7 +21,7 @@ Un contenedor que acepta solo dos controles hijos, luego los organiza horizontal
 Tutoriales
 --------------------
 
-- :doc:`Usar Contenedores <../tutorials/ui/gui_containers>`
+- :doc:`Usar contenedores <../tutorials/ui/gui_containers>`
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

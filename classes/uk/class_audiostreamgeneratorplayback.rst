@@ -21,7 +21,7 @@ AudioStreamGeneratorPlayback
 Посібники
 ------------------
 
-- `Демонстрація аудіогенератора <https://godotengine.org/asset-library/asset/2759>`__
+- `Демонстрація аудіогенератора <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 - `Godot 3.2 отримає нові аудіофункції <https://godotengine.org/article/godot-32-will-get-new-audio-features>`__
 

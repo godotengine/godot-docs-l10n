@@ -35,7 +35,7 @@ AnimationNodeAdd3
 
 - :doc:`使用 AnimationTree <../tutorials/animation/animation_tree>`
 
-- `第三人称射击（TPS）演示 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人称射击（TPS）演示 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. |virtual| replace:: :abbr:`virtual (本方法通常需要用户覆盖才能生效。)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

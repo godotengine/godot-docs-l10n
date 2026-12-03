@@ -51,7 +51,7 @@ Lastly, every object can also contain metadata (data about data). :ref:`set_meta
 Tutoriales
 --------------------
 
-- :doc:`Introducción a la clase de Objeto <../engine_details/architecture/object_class>`
+- :doc:`Introducción a la clase Object <../engine_details/architecture/object_class>`
 
 - :doc:`Cuándo y cómo evitar el uso de nodos para todo <../tutorials/best_practices/node_alternatives>`
 
@@ -549,9 +549,9 @@ Called when the object's script is instantiated, oftentimes after the object is 
 
 :ref:`Variant<class_Variant>` **_iter_get**\ (\ iter\: :ref:`Variant<class_Variant>`\ ) |virtual| :ref:`🔗<class_Object_private_method__iter_get>`
 
-Returns the current iterable value. ``iter`` stores the iteration state, but unlike :ref:`_iter_init()<class_Object_private_method__iter_init>` and :ref:`_iter_next()<class_Object_private_method__iter_next>` the state is supposed to be read-only, so there is no :ref:`Array<class_Array>` wrapper.
+Devuelve el valor iterable actual. ``iter`` almacena el estado de la iteración, pero, a diferencia de :ref:`_iter_init()<class_Object_private_method__iter_init>` y :ref:`_iter_next()<class_Object_private_method__iter_next>`, se supone que este estado es de solo lectura, por lo que no se utiliza ningún envoltorio :ref:`Array<class_Array>`.
 
-\ **Tip:** In GDScript, you can use a subtype of :ref:`Variant<class_Variant>` as the return type for :ref:`_iter_get()<class_Object_private_method__iter_get>`. The specified type will be used to set the type of the iterator variable in ``for`` loops, enhancing type safety.
+\ **Consejo:** En GDScript, puedes utilizar un subtipo de :ref:`Variant<class_Variant>` como tipo de retorno de :ref:`_iter_get()<class_Object_private_method__iter_get>`. El tipo especificado se utilizará para establecer el tipo de la variable iteradora en los bucles ``for``, lo que mejora la seguridad de tipos.
 
 .. rst-class:: classref-item-separator
 
@@ -563,7 +563,7 @@ Returns the current iterable value. ``iter`` stores the iteration state, but unl
 
 :ref:`bool<class_bool>` **_iter_init**\ (\ iter\: :ref:`Array<class_Array>`\ ) |virtual| :ref:`🔗<class_Object_private_method__iter_init>`
 
-Initializes the iterator. ``iter`` stores the iteration state. Since GDScript does not support passing arguments by reference, a single-element array is used as a wrapper. This array should not be resized. Returns ``true`` so long as the iterator has not reached the end.
+Inicializa el iterador. ``iter`` almacena el estado de la iteración. Como GDScript no permite pasar argumentos por referencia, se utiliza un array de un solo elemento como envoltorio. Este array no debe cambiar de tamaño. Devuelve ``true`` mientras el iterador no haya llegado al final.
 
 ::
 
@@ -592,9 +592,9 @@ Initializes the iterator. ``iter`` stores the iteration state. Since GDScript do
         for x in my_range:
             print(x) # Prints 2, 3, 4.
 
-\ **Note:** Avoid storing iterator state in a member variable, use the ``iter`` parameter instead. Otherwise, you won't be able to reuse the same iterator instance in nested loops.
+\ **Nota:** Evita almacenar el estado del iterador en una variable miembro; utiliza el parámetro ``iter`` en su lugar. De lo contrario, no podrás reutilizar la misma instancia del iterador en bucles anidados.
 
-See also `online docs <../tutorials/scripting/gdscript/gdscript_advanced.html#custom-iterators>`__.
+Consulta también la `documentación en línea <../tutorials/scripting/gdscript/gdscript_advanced.html#custom-iterators>`__.
 
 .. rst-class:: classref-item-separator
 

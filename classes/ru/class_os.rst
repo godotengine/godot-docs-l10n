@@ -23,7 +23,7 @@ OS
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация тестирования операционной системы <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрация тестирования операционной системы <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -515,13 +515,13 @@ enum **StdHandleType**: :ref:`🔗<enum_OS_StdHandleType>`
 
 :ref:`int<class_int>` **create_instance**\ (\ arguments\: :ref:`PackedStringArray<class_PackedStringArray>`\ ) :ref:`🔗<class_OS_method_create_instance>`
 
-Creates a new instance of Godot that runs independently. The ``arguments`` are used in the given order and separated by a space.
+Создает новый экземпляр Godot, который работает независимо. Аргументы ``arguments`` используются в указанном порядке и разделяются пробелом.
 
-If the process is successfully created, this method returns the new process's ID, which you can use to monitor the process (and potentially terminate it with :ref:`kill()<class_OS_method_kill>`). If the process cannot be created, this method returns ``-1``.
+Если процесс успешно создан, метод возвращает его идентификатор (ID), который можно использовать для отслеживания процесса (а также, при необходимости, для его завершения с помощью метода :ref:`kill()<class_OS_method_kill>`). Если создать процесс не удалось, метод возвращает ``-1``.
 
-See :ref:`create_process()<class_OS_method_create_process>` if you wish to run a different process.
+Если вы хотите запустить другой процесс, воспользуйтесь методом :ref:`create_process()<class_OS_method_create_process>`.
 
-\ **Note:** This method is implemented on Android, Linux, macOS, and Windows.
+\ **Примечание:** Этот метод реализован для Android, Linux, macOS и Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -993,19 +993,19 @@ See :ref:`create_process()<class_OS_method_create_process>` if you wish to run a
 
 :ref:`String<class_String>` **get_locale**\ (\ ) |const| :ref:`🔗<class_OS_method_get_locale>`
 
-Returns the host OS locale as a :ref:`String<class_String>` of the form ``language_Script_COUNTRY_VARIANT@extra``. Every substring after ``language`` is optional and may not exist.
+Возвращает локаль хостовой ОС в виде строки ``language_Script_COUNTRY_VARIANT@extra``. Все части, следующие за ``language``, являются необязательными и могут отсутствовать.
 
-- ``language`` - 2 or 3-letter `language code <https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes>`__, in lower case.
+- ``language`` — 2- или 3-буквенный `код языка <https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes>`__ в нижнем регистре.
 
-- ``Script`` - 4-letter `script code <https://en.wikipedia.org/wiki/ISO_15924>`__, in title case.
+- ``Script`` — 4-буквенный `код системы письма <https://en.wikipedia.org/wiki/ISO_15924>`__, записанный с заглавной буквы.
 
-- ``COUNTRY`` - 2 or 3-letter `country code <https://en.wikipedia.org/wiki/ISO_3166-1>`__, in upper case.
+- ``COUNTRY`` — 2- или 3-буквенный `код страны <https://en.wikipedia.org/wiki/ISO_3166-1>`__ в верхнем регистре.
 
-- ``VARIANT`` - language variant, region, and sort order. The variant can have any number of underscored keywords.
+- ``VARIANT`` — вариант языка, регион и порядок сортировки. Этот компонент может содержать произвольное количество ключевых слов, разделенных символом подчеркивания.
 
-- ``extra`` - semicolon separated list of additional key words. This may include currency, calendar, sort order, and numbering system information.
+- ``extra`` — список дополнительных ключевых слов, разделенных точкой с запятой. Сюда может входить информация о валюте, календаре, порядке сортировки и системе нумерации.
 
-If you want only the language code and not the fully specified locale from the OS, you can use :ref:`get_locale_language()<class_OS_method_get_locale_language>`.
+Если вам нужен только код языка, а не полная локаль, предоставляемая ОС, можно воспользоваться методом :ref:`get_locale_language()<class_OS_method_get_locale_language>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1228,9 +1228,9 @@ Returns an array of locales preferred by the user, in order of preference. Each 
 
 :ref:`String<class_String>` **get_processor_name**\ (\ ) |const| :ref:`🔗<class_OS_method_get_processor_name>`
 
-Returns the full name of the CPU model on the host machine (e.g. ``"Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz"``).
+Возвращает полное название модели процессора на хост-машине (например, ``"Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz"``).
 
-\ **Note:** This method is only implemented on Windows, macOS, Linux, Android (API level 31+), and iOS. On Web, :ref:`get_processor_name()<class_OS_method_get_processor_name>` returns an empty string.
+\ **Примечание:** Этот метод реализован только в Windows, macOS, Linux, Android (API уровня 31+) и iOS. В веб-среде :ref:`get_processor_name()<class_OS_method_get_processor_name>` возвращает пустую строку.
 
 .. rst-class:: classref-item-separator
 

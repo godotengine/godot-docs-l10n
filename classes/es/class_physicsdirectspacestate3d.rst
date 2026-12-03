@@ -126,13 +126,13 @@ Returned points are a list of pairs of contact points. For each pair the first o
 
 :ref:`bool<class_bool>` **collide_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_collide_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object, against the space.
+Comprueba las intersecciones de una forma, definida mediante un objeto :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, con el espacio.
 
-If intersections are found, this method returns ``true`` and writes the collision points into the :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Si se encuentran intersecciones, este método devuelve ``true`` y escribe los puntos de colisión en el objeto :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>` pasado mediante ``result``. Si no se encuentran intersecciones, devuelve ``false``.
 
-The number of returned results can be limited using :ref:`PhysicsCollideShapeResult3D.max_collisions<class_PhysicsCollideShapeResult3D_property_max_collisions>`, to reduce the processing time.
+El número de resultados devueltos se puede limitar mediante :ref:`PhysicsCollideShapeResult3D.max_collisions<class_PhysicsCollideShapeResult3D_property_max_collisions>` para reducir el tiempo de procesamiento.
 
-\ **Note:** This method does not take into account the ``motion`` property of the object.
+\ **Nota:** Este método no tiene en cuenta la propiedad ``motion`` del objeto.
 
 .. rst-class:: classref-item-separator
 
@@ -210,11 +210,11 @@ The number of intersections can be limited with the ``max_results`` parameter, t
 
 :ref:`bool<class_bool>` **intersect_point_into**\ (\ parameters\: :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`, result\: :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_intersect_point_into>`
 
-Checks whether a point is inside any solid shape. Position and other parameters are defined through :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`.
+Comprueba si un punto se encuentra dentro de alguna forma sólida. La posición y los demás parámetros se definen mediante :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`.
 
-If one or more shapes overlap the point, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Si una o más formas se superponen con el punto, este método devuelve ``true`` y escribe los datos de intersección en el objeto :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>` pasado mediante ``result``. Si no se encuentran intersecciones, devuelve ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectPointResult3D.max_intersections<class_PhysicsIntersectPointResult3D_property_max_intersections>`, to reduce the processing time.
+El número de intersecciones se puede limitar mediante :ref:`PhysicsIntersectPointResult3D.max_intersections<class_PhysicsIntersectPointResult3D_property_max_intersections>` para reducir el tiempo de procesamiento.
 
 .. rst-class:: classref-item-separator
 
@@ -294,13 +294,13 @@ The number of intersections can be limited with the ``max_results`` parameter, t
 
 :ref:`bool<class_bool>` **intersect_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_intersect_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object, against the space.
+Comprueba las intersecciones de una forma, definida mediante un objeto :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, con el espacio.
 
-If one or more shapes are found to intersect, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>` object passed in ``result``. If no shapes are found to intersect, it returns ``false``.
+Si se detecta que una o más formas se intersecan, este método devuelve ``true`` y escribe los datos de intersección en el objeto :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>` pasado mediante ``result``. Si no se detecta ninguna intersección, devuelve ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectShapeResult3D.max_intersections<class_PhysicsIntersectShapeResult3D_property_max_intersections>`, to reduce the processing time.
+El número de intersecciones se puede limitar mediante :ref:`PhysicsIntersectShapeResult3D.max_intersections<class_PhysicsIntersectShapeResult3D_property_max_intersections>` para reducir el tiempo de procesamiento.
 
-\ **Note:** This method does not take into account the ``motion`` property of the object.
+\ **Nota:** Este método no tiene en cuenta la propiedad ``motion`` del objeto.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

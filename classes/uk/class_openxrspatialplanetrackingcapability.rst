@@ -53,7 +53,7 @@ OpenXRSpatialPlaneTrackingCapability
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **get_built_in_tracking_state**\ (\ ) :ref:`🔗<class_OpenXRSpatialPlaneTrackingCapability_method_get_built_in_tracking_state>`
 
-Returns the state of the built-in tracking system.
+Повертає назву цього інтерфейсу.
 
 .. rst-class:: classref-item-separator
 
@@ -77,7 +77,7 @@ Returns the state of the built-in tracking system.
 
 :ref:`bool<class_bool>` **start_built_in_tracking**\ (\ ) :ref:`🔗<class_OpenXRSpatialPlaneTrackingCapability_method_start_built_in_tracking>`
 
-Starts the built-in plane tracking logic. This will fail if built-in tracking is already enabled.
+Типи маркерів ArUco, які налаштовано розпізнавати вбудованим відстеженням маркерів (якщо відстеження маркерів ArUco доступне та ввімкнене).
 
 .. rst-class:: classref-item-separator
 
@@ -111,7 +111,7 @@ Starts the built-in plane tracking logic. This will fail if built-in tracking is
 
 |void| **stop_built_in_tracking**\ (\ clear_trackers\: :ref:`bool<class_bool>` = true\ ) :ref:`🔗<class_OpenXRSpatialPlaneTrackingCapability_method_stop_built_in_tracking>`
 
-Stops the built-in plane tracking logic.
+Зупиняє вбудовану логіку відстеження площин.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

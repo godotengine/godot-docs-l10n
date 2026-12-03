@@ -25,7 +25,7 @@ GLTFNode
 
 - :doc:`Завантаження та збереження файлів під час виконання <../tutorials/io/runtime_file_loading_and_saving>`
 
-- `специфікації сцени та вузла glTF <https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_004_ScenesNodes.md">`__
+- `специфікації сцени та вузла glTF <https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_004_ScenesNodes.md>`__
 
 .. rst-class:: classref-reftable-group
 

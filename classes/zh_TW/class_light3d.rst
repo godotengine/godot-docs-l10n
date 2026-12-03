@@ -27,7 +27,7 @@ Light3D 是燈光節點的\ *抽象*\ 基底類別。由於無法產生實體，
 
 - :doc:`偽造全域光照 <../tutorials/3d/global_illumination/faking_global_illumination>`
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -338,11 +338,11 @@ enum **BakeMode**: :ref:`🔗<enum_Light3D_BakeMode>`
 
 :ref:`BakeMode<enum_Light3D_BakeMode>` **BAKE_STATIC** = ``1``
 
-光照會參與靜態烘焙（\ :ref:`VoxelGI<class_VoxelGI>`\ 、\ :ref:`LightmapGI<class_LightmapGI>`\ 、SDFGI（\ :ref:`Environment.sdfgi_enabled<class_Environment_property_sdfgi_enabled>`\ ））。光源可以被移動或修改，但其全域光照不會即時更新。
+Light is taken into account in static baking (:ref:`VoxelGI<class_VoxelGI>`, :ref:`LightmapGI<class_LightmapGI>`, SDFGI (:ref:`Environment.sdfgi_enabled<class_Environment_property_sdfgi_enabled>`)). The light can be moved around or modified, but its global illumination will not update in real-time.
 
-\ **注意：**\ 如果 :ref:`editor_only<class_Light3D_property_editor_only>` 為 ``true``\ ，該光源不會被烘焙到 :ref:`LightmapGI<class_LightmapGI>` 中。
+\ **Note:** The light is not baked in :ref:`LightmapGI<class_LightmapGI>` if :ref:`editor_only<class_Light3D_property_editor_only>` is ``true``.
 
-\ **注意：**\ 使用 :ref:`LightmapGI<class_LightmapGI>` 時，直接光和間接光都會被烘焙。由於直接光已被烘焙，該光源不會在靜態光照貼圖網格上顯示高光瓣。靜態光照貼圖網格上的陰影細節也會降低，但該光源投射的陰影仍可顯示在動態物體上。由於靜態光照貼圖網格跳過了即時光照計算，與 :ref:`BAKE_DYNAMIC<class_Light3D_constant_BAKE_DYNAMIC>` 和 :ref:`BAKE_DISABLED<class_Light3D_constant_BAKE_DISABLED>` 相比，此烘焙模式可提升執行時效能。
+\ **Note:** When using :ref:`LightmapGI<class_LightmapGI>`, both the direct and indirect light are baked. Since direct light is baked, the light doesn't display a specular lobe by default on static lightmapped meshes (:ref:`LightmapGI.specular_intensity<class_LightmapGI_property_specular_intensity>` can be enabled to get an approximation). The light will also not be able to cast shadows for dynamic objects onto static objects, although dynamic objects can still receive real-time shadows from other static or dynamic objects. Since real-time light computations are skipped on static lightmapped meshes, this bake mode improves runtime performance compared to :ref:`BAKE_DYNAMIC<class_Light3D_constant_BAKE_DYNAMIC>` and :ref:`BAKE_DISABLED<class_Light3D_constant_BAKE_DISABLED>`.
 
 .. _class_Light3D_constant_BAKE_DYNAMIC:
 

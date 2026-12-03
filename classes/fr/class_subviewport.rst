@@ -31,17 +31,17 @@ Tutoriels
 
 - :doc:`Transformations du canevas et de la fenêtre d'affichage <../tutorials/2d/2d_transforms>`
 
-- `Démo de GUI dans un Viewport 3D <https://godotengine.org/asset-library/asset/2807>`__
+- `Démo de GUI dans un Viewport 3D <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `Démo pour de la 3D dans un viewport 2D <https://godotengine.org/asset-library/asset/2804>`__
+- `Démo pour de la 3D dans un viewport 2D <https://store.godotengine.org/asset/godot-foundation/viewport-3d-in-2d-demo/>`__
 
-- `Démo pour de la 2D dans un viewport 3D <https://godotengine.org/asset-library/asset/2803>`__
+- `Démo pour de la 2D dans un viewport 3D <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
-- `Démo de capture d'écran <https://godotengine.org/asset-library/asset/2808>`__
+- `Démo de capture d'écran <https://store.godotengine.org/asset/godot-foundation/screen-capture-demo/>`__
 
-- `Démo de l'écran partagé dynamique <https://godotengine.org/asset-library/asset/2806>`__
+- `Démo de l'écran partagé dynamique <https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/>`__
 
-- `Démo de redimensionnement de la résolution 3D <https://godotengine.org/asset-library/asset/2805>`__
+- `Démo de redimensionnement de la résolution 3D <https://store.godotengine.org/asset/godot-foundation/viewport-3d-resolution-scaling-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

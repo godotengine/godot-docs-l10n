@@ -60,9 +60,9 @@ Button
 教程
 ----
 
-- `2D Dodge The Creeps 演示 <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps 演示 <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `操作系统测试演示 <https://godotengine.org/asset-library/asset/2789>`__
+- `操作系统测试演示 <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

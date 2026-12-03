@@ -94,11 +94,11 @@ PhysicsDirectSpaceState3D
 
 :ref:`bool<class_bool>` **cast_motion_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsCastMotionResult3D<class_PhysicsCastMotionResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_cast_motion_into>`
 
-Checks how far a :ref:`Shape3D<class_Shape3D>` can move without colliding. All the parameters for the query, including the shape and the motion, are supplied through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object.
+Проверяет, на какое расстояние может переместиться объект :ref:`Shape3D<class_Shape3D>` без возникновения столкновений. Все параметры запроса, включая саму форму и её движение, передаются через объект :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`.
 
-If the query is successful, this method returns ``true`` and writes the motion results into the :ref:`PhysicsCastMotionResult3D<class_PhysicsCastMotionResult3D>` object passed in ``result``. If no collision occurs, it returns ``false``.
+Если запрос выполнен успешно, метод возвращает ``true``, а результаты движения записываются в объект :ref:`PhysicsCastMotionResult3D<class_PhysicsCastMotionResult3D>`, переданный в параметре ``result``. Если столкновений не происходит, метод возвращает ``false``.
 
-\ **Note:** Any :ref:`Shape3D<class_Shape3D>`\ s that the shape is already colliding with e.g. inside of, will be ignored. Use :ref:`collide_shape_into()<class_PhysicsDirectSpaceState3D_method_collide_shape_into>` to determine the :ref:`Shape3D<class_Shape3D>`\ s that the shape is already colliding with.
+\ **Примечание:** Объекты :ref:`Shape3D<class_Shape3D>`, с которыми форма уже сталкивается (например, если она находится внутри них), будут проигнорированы. Чтобы определить, с какими объектами :ref:`Shape3D<class_Shape3D>` форма уже сталкивается, используйте метод :ref:`collide_shape_into()<class_PhysicsDirectSpaceState3D_method_collide_shape_into>`.
 
 .. rst-class:: classref-item-separator
 
@@ -126,13 +126,13 @@ If the query is successful, this method returns ``true`` and writes the motion r
 
 :ref:`bool<class_bool>` **collide_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_collide_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object, against the space.
+Проверяет наличие пересечений заданной фигуры (определяемой объектом :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`) с пространством.
 
-If intersections are found, this method returns ``true`` and writes the collision points into the :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Если пересечения обнаружены, метод возвращает ``true`` и записывает точки столкновения в объект :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>`, переданный в параметре ``result``. Если пересечения не найдены, метод возвращает ``false``.
 
-The number of returned results can be limited using :ref:`PhysicsCollideShapeResult3D.max_collisions<class_PhysicsCollideShapeResult3D_property_max_collisions>`, to reduce the processing time.
+Количество возвращаемых результатов можно ограничить с помощью свойства :ref:`PhysicsCollideShapeResult3D.max_collisions<class_PhysicsCollideShapeResult3D_property_max_collisions>`, чтобы сократить время обработки.
 
-\ **Note:** This method does not take into account the ``motion`` property of the object.
+\ **Примечание:** Данный метод не учитывает свойство ``motion`` объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -172,11 +172,11 @@ The number of returned results can be limited using :ref:`PhysicsCollideShapeRes
 
 :ref:`bool<class_bool>` **get_rest_info_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsGetRestInfoResult3D<class_PhysicsGetRestInfoResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_get_rest_info_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object, against the space.
+Проверяет пересечения фигуры, заданной объектом :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, с объектами в пространстве.
 
-If the shape collides with one or more shapes, this method returns ``true`` and writes the nearest collision information into the :ref:`PhysicsGetRestInfoResult3D<class_PhysicsGetRestInfoResult3D>` object passed in ``result``. If no collisions occur, it returns ``false``.
+Если фигура сталкивается с одним или несколькими объектами, метод возвращает ``true`` и записывает информацию о ближайшем столкновении в объект :ref:`PhysicsGetRestInfoResult3D<class_PhysicsGetRestInfoResult3D>`, переданный в параметре ``result``. Если столкновений нет, метод возвращает ``false``.
 
-\ **Note:** This method does not take into account the ``motion`` property of the object.
+\ **Примечание:** Этот метод не учитывает свойство ``motion`` объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -210,11 +210,11 @@ If the shape collides with one or more shapes, this method returns ``true`` and 
 
 :ref:`bool<class_bool>` **intersect_point_into**\ (\ parameters\: :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`, result\: :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_intersect_point_into>`
 
-Checks whether a point is inside any solid shape. Position and other parameters are defined through :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`.
+Проверяет, находится ли точка внутри какой-либо твердой фигуры. Положение и другие параметры задаются с помощью :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`.
 
-If one or more shapes overlap the point, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Если одна или несколько фигур перекрывают точку, метод возвращает ``true`` и записывает данные о пересечении в объект :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>`, переданный в параметре ``result``. Если пересечений не обнаружено, метод возвращает ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectPointResult3D.max_intersections<class_PhysicsIntersectPointResult3D_property_max_intersections>`, to reduce the processing time.
+Количество пересечений можно ограничить с помощью :ref:`PhysicsIntersectPointResult3D.max_intersections<class_PhysicsIntersectPointResult3D_property_max_intersections>`, чтобы сократить время обработки.
 
 .. rst-class:: classref-item-separator
 
@@ -256,9 +256,9 @@ The number of intersections can be limited using :ref:`PhysicsIntersectPointResu
 
 :ref:`bool<class_bool>` **intersect_ray_into**\ (\ parameters\: :ref:`PhysicsRayQueryParameters3D<class_PhysicsRayQueryParameters3D>`, result\: :ref:`PhysicsIntersectRayResult3D<class_PhysicsIntersectRayResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_intersect_ray_into>`
 
-Intersects a ray in a given space. Ray position and other parameters are defined through :ref:`PhysicsRayQueryParameters3D<class_PhysicsRayQueryParameters3D>`.
+Выполняет пересечение луча в заданном пространстве. Положение луча и другие параметры определяются с помощью :ref:`PhysicsRayQueryParameters3D<class_PhysicsRayQueryParameters3D>`.
 
-If the ray hits a shape, this method returns ``true`` and writes the intersection information into the :ref:`PhysicsIntersectRayResult3D<class_PhysicsIntersectRayResult3D>` object passed in ``result``. If nothing is hit, it returns ``false``.
+Если луч пересекает какую-либо фигуру, метод возвращает ``true`` и записывает информацию о пересечении в объект :ref:`PhysicsIntersectRayResult3D<class_PhysicsIntersectRayResult3D>`, переданный в параметре ``result``. Если пересечений нет, метод возвращает ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -294,13 +294,13 @@ If the ray hits a shape, this method returns ``true`` and writes the intersectio
 
 :ref:`bool<class_bool>` **intersect_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_intersect_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object, against the space.
+Проверяет пересечения фигуры, заданной через объект :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, с пространством.
 
-If one or more shapes are found to intersect, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>` object passed in ``result``. If no shapes are found to intersect, it returns ``false``.
+Если обнаружено, что одна или несколько фигур пересекаются, этот метод возвращает ``true`` и записывает данные пересечения в объект :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>`, переданный в ``result``. Если пересекающихся фигур не обнаружено, возвращается ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectShapeResult3D.max_intersections<class_PhysicsIntersectShapeResult3D_property_max_intersections>`, to reduce the processing time.
+Количество пересечений можно ограничить с помощью :ref:`PhysicsIntersectShapeResult3D.max_intersections<class_PhysicsIntersectShapeResult3D_property_max_intersections>`, чтобы сократить время обработки.
 
-\ **Note:** This method does not take into account the ``motion`` property of the object.
+\ **Примечание:** Этот метод не учитывает свойство ``motion`` объекта.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

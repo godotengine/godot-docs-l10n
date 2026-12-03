@@ -25,7 +25,7 @@ Skeleton3D
 教學
 ----
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -634,7 +634,7 @@ enum **ModifierCallbackModeProcess**: :ref:`🔗<enum_Skeleton3D_ModifierCallbac
 
 :ref:`Vector3<class_Vector3>` **get_bone_pose_position**\ (\ bone_idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_Skeleton3D_method_get_bone_pose_position>`
 
-回傳骨骼在 ``bone_idx``\ 處的姿勢位置。回傳的 :ref:`Vector3<class_Vector3>` 位於 **Skeleton3D** 節點的區域座標空間中。
+Returns the pose position of the bone at ``bone_idx``. The returned :ref:`Vector3<class_Vector3>` is in the local coordinate space of the bone's parent, or of the **Skeleton3D** node if the bone has no parent.
 
 .. rst-class:: classref-item-separator
 
@@ -964,7 +964,7 @@ Returns the skin scale of the bone at ``bone_idx``.
 
 |void| **set_bone_pose_position**\ (\ bone_idx\: :ref:`int<class_int>`, position\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_Skeleton3D_method_set_bone_pose_position>`
 
-將 ``bone_idx`` 處的骨骼姿勢位置設定為 ``position``\ 。\ ``position`` 是一個 :ref:`Vector3<class_Vector3>`\ ，描述區域於 **Skeleton3D** 節點的位置。
+Sets the pose position of the bone at ``bone_idx`` to ``position``. ``position`` is a :ref:`Vector3<class_Vector3>` describing a position in the local coordinate space of the bone's parent, or of the **Skeleton3D** node if the bone has no parent.
 
 .. rst-class:: classref-item-separator
 

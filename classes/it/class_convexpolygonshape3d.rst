@@ -27,7 +27,7 @@ Una forma di poliedro convesso 3D, progettata per l'uso in fisica. Solitamente u
 Tutorial
 ----------------
 
-- `Demo dei test di fisica 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo dei test di fisica 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

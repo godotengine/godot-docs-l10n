@@ -182,9 +182,9 @@ NavigationObstacle2D
 - |void| **set_velocity**\ (\ value\: :ref:`Vector2<class_Vector2>`\ )
 - :ref:`Vector2<class_Vector2>` **get_velocity**\ (\ )
 
-The wanted velocity for the obstacle, used by other agents to better predict the obstacle if it is moved with a velocity regularly (every frame), instead of warped to a new position.
+Желаемая скорость препятствия, используемая другими агентами для более точного прогнозирования его движения — при условии, что препятствие перемещается с определённой скоростью (в каждом кадре), а не просто мгновенно перемещается («телепортируется») в новую позицию.
 
-\ **Note:** This property only affects avoidance for the obstacle's :ref:`radius<class_NavigationObstacle2D_property_radius>`. Does nothing for the obstacle's static vertices.
+\ **Примечание:** Это свойство влияет на процесс обхода препятствия только с учётом его :ref:`radius<class_NavigationObstacle2D_property_radius>` (радиуса). На статические вершины препятствия оно не оказывает никакого влияния.
 
 .. rst-class:: classref-item-separator
 
@@ -201,7 +201,7 @@ The wanted velocity for the obstacle, used by other agents to better predict the
 - |void| **set_vertices**\ (\ value\: :ref:`PackedVector2Array<class_PackedVector2Array>`\ )
 - :ref:`PackedVector2Array<class_PackedVector2Array>` **get_vertices**\ (\ )
 
-The outline vertices of the obstacle. If the vertices are winded in clockwise order, agents will be pushed in by the obstacle, otherwise they will be pushed out. Outlines cannot be crossed or overlap. If the obstacle is warped to a new position, agents cannot predict this movement and may get trapped inside the obstacle.
+Вершины контура препятствия. Если вершины упорядочены по часовой стрелке, агенты будут выталкиваться препятствием внутрь; в противном случае — наружу. Контуры не должны пересекаться или накладываться друг на друга. Если препятствие перемещается в новую позицию, агенты не могут предсказать это движение и рискуют оказаться запертыми внутри препятствия.
 
 
 

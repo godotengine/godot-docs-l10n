@@ -25,11 +25,11 @@ Tutorial
 
 - :doc:`Flussi audio <../tutorials/audio/audio_streams>`
 
-- `Demo di generatore audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Demo di generatore audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
-- `Demo di registro audio dal microfono <https://godotengine.org/asset-library/asset/2760>`__
+- `Demo di registro audio dal microfono <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
-- `Demo di visualizzatore spettro audio <https://godotengine.org/asset-library/asset/2762>`__
+- `Demo di visualizzatore spettro audio <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

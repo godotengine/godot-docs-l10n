@@ -33,7 +33,7 @@ Thread
 
 - :doc:`Потокобезопасные API <../tutorials/performance/thread_safe_apis>`
 
-- `Демоверсия 3D вокселей <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

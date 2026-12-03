@@ -30,7 +30,7 @@ Véase también :ref:`AudioStreamPlayer<class_AudioStreamPlayer>` para reproduci
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 .. rst-class:: classref-reftable-group
 

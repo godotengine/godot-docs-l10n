@@ -14,7 +14,7 @@ LabelSettings
 Описание
 ----------------
 
-**LabelSettings** is a resource that provides common settings to customize the text in a :ref:`Label<class_Label>`. It will take priority over the properties defined in :ref:`Control.theme<class_Control_property_theme>`. The resource can be shared between multiple labels and changed on the fly, making it a convenient and flexible way to set up text style.
+**LabelSettings** — это ресурс, содержащий общие настройки для оформления текста в компоненте :ref:`Label<class_Label>`. Эти настройки имеют приоритет над свойствами, заданными в :ref:`Control.theme<class_Control_property_theme>`. Данный ресурс можно использовать для нескольких объектов :ref:`Label<class_Label>` одновременно; кроме того, его параметры можно изменять «на лету», что делает его удобным и гибким инструментом для настройки стиля текста.
 
 .. rst-class:: classref-reftable-group
 

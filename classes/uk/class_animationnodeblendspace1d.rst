@@ -14,15 +14,15 @@ AnimationNodeBlendSpace1D
 Опис
 --------
 
-A resource used by :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`.
+Ресурс, що використовується :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`.
 
-\ **AnimationNodeBlendSpace1D** represents a virtual axis on which any type of :ref:`AnimationRootNode<class_AnimationRootNode>`\ s can be added using :ref:`add_blend_point()<class_AnimationNodeBlendSpace1D_method_add_blend_point>`. Outputs the linear blend of the two :ref:`AnimationRootNode<class_AnimationRootNode>`\ s adjacent to the current value.
+\ **AnimationNodeBlendSpace1D** представляє віртуальну вісь, на яку можна додавати будь-які :ref:`AnimationRootNode<class_AnimationRootNode>` за допомогою :ref:`add_blend_point()<class_AnimationNodeBlendSpace1D_method_add_blend_point>`. На виході формується лінійне змішування двох :ref:`AnimationRootNode<class_AnimationRootNode>`, сусідніх із поточним значенням.
 
-You can set the extents of the axis with :ref:`min_space<class_AnimationNodeBlendSpace1D_property_min_space>` and :ref:`max_space<class_AnimationNodeBlendSpace1D_property_max_space>`.
+Межі осі можна задати властивостями :ref:`min_space<class_AnimationNodeBlendSpace1D_property_min_space>` і :ref:`max_space<class_AnimationNodeBlendSpace1D_property_max_space>`.
 
 
 
-Optionally, signals can be used by setting an :ref:`AnimationNodeObserverBlendSpace<class_AnimationNodeObserverBlendSpace>` through :ref:`AnimationTree<class_AnimationTree>`.
+За бажанням можна використовувати сигнали, задавши :ref:`AnimationNodeObserverBlendSpace<class_AnimationNodeObserverBlendSpace>` через :ref:`AnimationTree<class_AnimationTree>`.
 
 
 .. tabs::

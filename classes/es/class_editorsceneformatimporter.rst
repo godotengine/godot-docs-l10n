@@ -97,15 +97,15 @@ If you don't need material features that require tangents, disabling this can re
 
 :ref:`ImportFlags<enum_EditorSceneFormatImporter_ImportFlags>` **IMPORT_USE_NAMED_SKIN_BINDS** = ``16``
 
-If checked, use named :ref:`Skin<class_Skin>`\ s for animation. The :ref:`MeshInstance3D<class_MeshInstance3D>` node contains 3 properties of relevance here: a skeleton :ref:`NodePath<class_NodePath>` pointing to the :ref:`Skeleton3D<class_Skeleton3D>` node (usually ``..``), a mesh, and a skin:
+Si está activada, se utilizarán :ref:`Skin<class_Skin>` con nombres para la animación. El nodo :ref:`MeshInstance3D<class_MeshInstance3D>` contiene tres propiedades relevantes en este contexto: una ruta de acceso al esqueleto (:ref:`NodePath<class_NodePath>`) que apunta al nodo :ref:`Skeleton3D<class_Skeleton3D>` (generalmente ``..``), una malla y una skin:
 
-- The :ref:`Skeleton3D<class_Skeleton3D>` node contains a list of bones with names, their pose and rest, a name, and a parent bone.
+- El nodo :ref:`Skeleton3D<class_Skeleton3D>` contiene una lista de huesos con sus nombres, sus poses y poses de reposo, así como un nombre y un hueso padre.
 
-- The mesh is all of the raw vertex data needed to display a mesh. In terms of the mesh, it knows how vertices are weight-painted and uses some internal numbering often imported from 3D modeling software.
+- La malla contiene todos los datos de vértices sin procesar necesarios para mostrarla. También almacena cómo se asignan los pesos a los vértices y utiliza una numeración interna que suele importarse del software de modelado 3D.
 
-- The skin contains the information necessary to bind this mesh onto this Skeleton3D. For each of the internal bone IDs chosen by the 3D modeling software, it contains two things. Firstly, a matrix known as the Bind Pose Matrix, Inverse Bind Matrix, or IBM for short. Secondly, the :ref:`Skin<class_Skin>` contains each bone's name (if this flag is enabled), or the bone's index within the :ref:`Skeleton3D<class_Skeleton3D>` list (if this flag is disabled).
+- La skin contiene la información necesaria para vincular esta malla a este :ref:`Skeleton3D<class_Skeleton3D>`. Para cada uno de los identificadores internos de hueso elegidos por el software de modelado 3D, contiene dos elementos. En primer lugar, una matriz conocida como matriz de pose de enlace (Bind Pose Matrix), matriz de enlace inversa (Inverse Bind Matrix) o IBM, para abreviar. En segundo lugar, la :ref:`Skin<class_Skin>` contiene el nombre de cada hueso (si :ref:`skins/use_named_skins<class_EditorSceneFormatImporter_property_skins/use_named_skins>` es ``true``) o el índice del hueso dentro de la lista de :ref:`Skeleton3D<class_Skeleton3D>` (si :ref:`skins/use_named_skins<class_EditorSceneFormatImporter_property_skins/use_named_skins>` es ``false``).
 
-Together, this information is enough to tell Godot how to use the bone poses in the :ref:`Skeleton3D<class_Skeleton3D>` node to render the mesh from each :ref:`MeshInstance3D<class_MeshInstance3D>`. Note that each :ref:`MeshInstance3D<class_MeshInstance3D>` may share binds, as is common in models exported from Blender, or each :ref:`MeshInstance3D<class_MeshInstance3D>` may use a separate :ref:`Skin<class_Skin>` object, as is common in models exported from other tools such as Maya.
+En conjunto, esta información es suficiente para indicar a Godot cómo utilizar las poses de los huesos del nodo :ref:`Skeleton3D<class_Skeleton3D>` para renderizar la malla de cada :ref:`MeshInstance3D<class_MeshInstance3D>`. Ten en cuenta que varios nodos :ref:`MeshInstance3D<class_MeshInstance3D>` pueden compartir vinculaciones, como suele ocurrir con los modelos exportados desde Blender, o que cada nodo :ref:`MeshInstance3D<class_MeshInstance3D>` puede utilizar una skin independiente, como suele ocurrir con los modelos exportados desde otras herramientas, como Maya.
 
 .. _class_EditorSceneFormatImporter_constant_IMPORT_DISCARD_MESHES_AND_MATERIALS:
 

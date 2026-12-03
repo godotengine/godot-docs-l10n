@@ -29,7 +29,7 @@ InputEventMouseMotion
 
 - :doc:`Мышь и входные координаты <../tutorials/inputs/mouse_and_input_coordinates>`
 
-- `Демоверсия 3D вокселей <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

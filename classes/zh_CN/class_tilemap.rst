@@ -31,19 +31,19 @@ TileMap
 
 - :doc:`使用 Tilemap <../tutorials/2d/using_tilemaps>`
 
-- `2D 平台跳跃演示 <https://godotengine.org/asset-library/asset/2727>`__
+- `2D 平台跳跃演示 <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `2D 等轴演示 <https://godotengine.org/asset-library/asset/2718>`__
+- `2D 等轴演示 <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
-- `2D 六边形演示 <https://godotengine.org/asset-library/asset/2717>`__
+- `2D 六边形演示 <https://store.godotengine.org/asset/godot-foundation/hexagonal-game-demo/>`__
 
-- `AStarGrid2D 的 2D 网格导航演示 <https://godotengine.org/asset-library/asset/2723>`__
+- `AStarGrid2D 的 2D 网格导航演示 <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
-- `2D 角色扮演游戏（RPG）演示 <https://godotengine.org/asset-library/asset/2729>`__
+- `2D 角色扮演游戏（RPG）演示 <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `2D 运动学角色演示 <https://godotengine.org/asset-library/asset/2719>`__
+- `2D 运动学角色演示 <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
-- `2D 动态 TileMap 层演示 <https://godotengine.org/asset-library/asset/2713>`__
+- `2D 动态 TileMap 层演示 <https://store.godotengine.org/asset/godot-foundation/dynamic-tilemap-layers-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

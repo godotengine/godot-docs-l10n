@@ -401,7 +401,7 @@ enum **SizingMode**: :ref:`🔗<enum_TabBar_SizingMode>`
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_FIT_CONTENT** = ``0``
 
-Size tabs individually according to the size of their content.
+Визначає розмір кожної вкладки окремо відповідно до розміру її вмісту.
 
 .. _class_TabBar_constant_TAB_SIZING_UNIFORM:
 
@@ -409,7 +409,7 @@ Size tabs individually according to the size of their content.
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_UNIFORM** = ``1``
 
-Size tabs uniformly, with the widest tab determining the size of all tabs. This may trigger clipping sooner than other sizing modes due to increased tab sizes.
+Визначає однаковий розмір вкладок, де найширша вкладка задає розмір усіх вкладок. Через збільшені розміри вкладок обрізання може початися раніше, ніж в інших режимах визначення розміру.
 
 .. _class_TabBar_constant_TAB_SIZING_JUSTIFY:
 
@@ -417,7 +417,7 @@ Size tabs uniformly, with the widest tab determining the size of all tabs. This 
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_JUSTIFY** = ``2``
 
-Size tabs individually according to their content, expanding to the full width of the tab bar.
+Визначає розмір кожної вкладки окремо відповідно до її вмісту, розтягуючи їх на всю ширину панелі вкладок.
 
 .. _class_TabBar_constant_TAB_SIZING_EXPAND:
 
@@ -425,7 +425,7 @@ Size tabs individually according to their content, expanding to the full width o
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_EXPAND** = ``3``
 
-Size tabs equally, expanding to the full width of the tab bar if there is room, otherwise fall back to :ref:`TAB_SIZING_FIT_CONTENT<class_TabBar_constant_TAB_SIZING_FIT_CONTENT>`.
+Визначає однаковий розмір вкладок, розтягуючи їх на всю ширину панелі вкладок, якщо є достатньо місця; інакше використовується :ref:`TAB_SIZING_FIT_CONTENT<class_TabBar_constant_TAB_SIZING_FIT_CONTENT>`.
 
 .. _class_TabBar_constant_TAB_SIZING_MAX:
 
@@ -433,7 +433,7 @@ Size tabs equally, expanding to the full width of the tab bar if there is room, 
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_MAX** = ``4``
 
-Represents the size of the :ref:`SizingMode<enum_TabBar_SizingMode>` enum.
+Представляє розмір переліку :ref:`SizingMode<enum_TabBar_SizingMode>`.
 
 .. rst-class:: classref-item-separator
 
@@ -718,7 +718,7 @@ enum **CloseButtonDisplayPolicy**: :ref:`🔗<enum_TabBar_CloseButtonDisplayPoli
 - |void| **set_tab_sizing**\ (\ value\: :ref:`SizingMode<enum_TabBar_SizingMode>`\ )
 - :ref:`SizingMode<enum_TabBar_SizingMode>` **get_tab_sizing**\ (\ )
 
-The sizing strategy used to determine tab widths.
+Стратегія визначення розміру, яка використовується для визначення ширини вкладок.
 
 .. rst-class:: classref-item-separator
 
@@ -1479,7 +1479,7 @@ The sizing strategy used to determine tab widths.
 
 :ref:`AudioStream<class_AudioStream>` **drag_ended_sound** :ref:`🔗<class_TabBar_theme_sound_drag_ended_sound>`
 
-Played when a tab is done being dragged to rearrange it. Can only be heard if :ref:`drag_to_rearrange_enabled<class_TabBar_property_drag_to_rearrange_enabled>` is ``true``.
+Відтворюється, коли завершується перетягування вкладки з метою зміни її порядку. Звук чути лише в тому випадку, якщо значення параметра :ref:`drag_to_rearrange_enabled<class_TabBar_property_drag_to_rearrange_enabled>` дорівнює ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1491,7 +1491,7 @@ Played when a tab is done being dragged to rearrange it. Can only be heard if :r
 
 :ref:`AudioStream<class_AudioStream>` **drag_started_sound** :ref:`🔗<class_TabBar_theme_sound_drag_started_sound>`
 
-Played when a tab is beginning to be dragged to rearrange it. Can only be heard if :ref:`drag_to_rearrange_enabled<class_TabBar_property_drag_to_rearrange_enabled>` is ``true``.
+Відтворюється, коли користувач починає перетягувати вкладку для зміни її порядку. Звук чути лише в тому випадку, якщо значення параметра :ref:`drag_to_rearrange_enabled<class_TabBar_property_drag_to_rearrange_enabled>` дорівнює ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1503,7 +1503,7 @@ Played when a tab is beginning to be dragged to rearrange it. Can only be heard 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_TabBar_theme_sound_focus_sound>`
 
-Played when this **TabBar** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Відтворюється, коли цей **TabBar** отримує фокус із клавіатури або геймпада. Фокус, отриманий мишею чи дотиком, не відтворює звук фокусу.
 
 .. rst-class:: classref-item-separator
 
@@ -1515,7 +1515,7 @@ Played when this **TabBar** receives keyboard or gamepad-induced focus. Mouse or
 
 :ref:`AudioStream<class_AudioStream>` **hover_sound** :ref:`🔗<class_TabBar_theme_sound_hover_sound>`
 
-Played when a tab is hovered with the mouse.
+Увімкніть, коли вкладка передається мишкою.
 
 .. rst-class:: classref-item-separator
 
@@ -1527,7 +1527,7 @@ Played when a tab is hovered with the mouse.
 
 :ref:`AudioStream<class_AudioStream>` **pressed_disabled_sound** :ref:`🔗<class_TabBar_theme_sound_pressed_disabled_sound>`
 
-Played when the tab close button is pressed while the tab is disabled, or when pressing the previous/next tab navigation buttons when already at the beginning/end of the list.
+Відтворюється, коли кнопку закриття вкладки натиснуто для вимкненої вкладки або коли натискаються кнопки переходу до попередньої/наступної вкладки, уже перебуваючи на початку/в кінці списку.
 
 .. rst-class:: classref-item-separator
 
@@ -1539,7 +1539,7 @@ Played when the tab close button is pressed while the tab is disabled, or when p
 
 :ref:`AudioStream<class_AudioStream>` **pressed_sound** :ref:`🔗<class_TabBar_theme_sound_pressed_sound>`
 
-Played when the tab close or previous/next tab navigation buttons are pressed.
+Переглянуто при натисканні кнопки розщеплення.
 
 .. rst-class:: classref-item-separator
 

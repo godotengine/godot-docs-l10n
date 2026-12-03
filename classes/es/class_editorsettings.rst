@@ -5984,7 +5984,7 @@ Si es ``true``, copiar o cortar sin una selección se realiza en todas las líne
 
 :ref:`PackedStringArray<class_PackedStringArray>` **text_editor/behavior/general/find_in_file_extensions** :ref:`🔗<class_EditorSettings_property_text_editor/behavior/general/find_in_file_extensions>`
 
-Text-based file extensions to include in the editor's "Find in Files" feature. You can add e.g. ``tscn`` if you wish to also parse your scene files, especially if you use built-in scripts which are serialized in the scene files.
+Extensiones de archivo basadas en texto para incluir en la función «Buscar en archivos» del editor de scripts. Puedes añadir, por ejemplo, ``tscn`` si deseas analizar también los archivos de la escena, especialmente si utilizas scripts incorporados que se serializan en los archivos de la escena.
 
 
 
@@ -6014,7 +6014,7 @@ Si es ``true``, indenta automáticamente el código al presionar la tecla :kbd:`
 
 :ref:`bool<class_bool>` **text_editor/behavior/indent/indent_wrapped_lines** :ref:`🔗<class_EditorSettings_property_text_editor/behavior/indent/indent_wrapped_lines>`
 
-Si es ``true``, todas las líneas envueltas se indentan a la misma cantidad que la línea no envuelta.
+Si es ``true``, todas las líneas ajustadas mantienen la misma sangría que la línea sin ajustar.
 
 .. rst-class:: classref-item-separator
 
@@ -6352,11 +6352,11 @@ La ruta al ejecutable del editor de texto utilizado para editar archivos de text
 
 :ref:`bool<class_bool>` **text_editor/external/use_external_editor** :ref:`🔗<class_EditorSettings_property_text_editor/external/use_external_editor>`
 
-If ``true``, uses an external editor instead of the built-in Script Editor. See also :ref:`text_editor/external/exec_path<class_EditorSettings_property_text_editor/external/exec_path>` and :ref:`text_editor/external/exec_flags<class_EditorSettings_property_text_editor/external/exec_flags>`.
+Si es ``true``, utiliza un editor externo en lugar del editor de scripts integrado. Consulta también :ref:`text_editor/external/exec_path<class_EditorSettings_property_text_editor/external/exec_path>` y :ref:`text_editor/external/exec_flags<class_EditorSettings_property_text_editor/external/exec_flags>`.
 
 .. classref_note::
 
-    Even with this option disabled, it is possible to open specific files with the external editor configured in the above settings by right-clicking a file in the FileSystem dock and selecting **Open in External Program**.
+    Aunque esta opción esté desactivada, es posible abrir archivos concretos con el editor externo configurado en los ajustes anteriores haciendo clic derecho sobre un archivo en el panel Sistema de archivos y seleccionando **Abrir en programa externo**.
 
 .. rst-class:: classref-item-separator
 

@@ -401,11 +401,11 @@ enum **TabPosition**: :ref:`🔗<enum_TabContainer_TabPosition>`
 - |void| **set_current_tab**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_current_tab**\ (\ )
 
-The current tab index. When set, this index's :ref:`Control<class_Control>` node's ``visible`` property is set to ``true`` and all others are set to ``false``.
+Текущий индекс вкладки. При его установке свойство ``visible`` узла :ref:`Control<class_Control>`, соответствующего данному индексу, принимает значение ``true``, а для всех остальных узлов — ``false``.
 
-A value of ``-1`` means that no tab is selected.
+Значение ``-1`` означает, что ни одна вкладка не выбрана.
 
-\ **Note:** Setting this property before the **TabContainer** is in the scene tree will not switch the current tab, even if the index is within bounds (but the property will still be assigned). The actual switch will happen when the container enters the tree.
+\ **Примечание:** Если задать это свойство до того, как **TabContainer** будет добавлен в дерево сцены, переключение вкладки не произойдет, даже если индекс находится в допустимом диапазоне (хотя само значение свойства будет сохранено). Фактическое переключение выполнится в момент добавления контейнера в дерево.
 
 .. rst-class:: classref-item-separator
 
@@ -509,7 +509,7 @@ A value of ``-1`` means that no tab is selected.
 - |void| **set_tab_sizing**\ (\ value\: :ref:`SizingMode<enum_TabBar_SizingMode>`\ )
 - :ref:`SizingMode<enum_TabBar_SizingMode>` **get_tab_sizing**\ (\ )
 
-The sizing strategy used to determine tab widths.
+Стратегия выбора размеров, используемая для определения ширины вкладок.
 
 .. rst-class:: classref-item-separator
 
@@ -1279,7 +1279,7 @@ The sizing strategy used to determine tab widths.
 
 :ref:`AudioStream<class_AudioStream>` **drag_ended_sound** :ref:`🔗<class_TabContainer_theme_sound_drag_ended_sound>`
 
-Played when a tab is done being dragged to rearrange it. Can only be heard if :ref:`drag_to_rearrange_enabled<class_TabContainer_property_drag_to_rearrange_enabled>` is ``true``.
+Воспроизводится по завершении перетаскивания вкладки, выполняемого для изменения её положения. Звук можно услышать, только если свойство :ref:`drag_to_rearrange_enabled<class_TabContainer_property_drag_to_rearrange_enabled>` имеет значение ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1291,7 +1291,7 @@ Played when a tab is done being dragged to rearrange it. Can only be heard if :r
 
 :ref:`AudioStream<class_AudioStream>` **drag_started_sound** :ref:`🔗<class_TabContainer_theme_sound_drag_started_sound>`
 
-Played when a tab is beginning to be dragged to rearrange it. Can only be heard if :ref:`drag_to_rearrange_enabled<class_TabContainer_property_drag_to_rearrange_enabled>` is ``true``.
+Воспроизводится в момент начала перетаскивания вкладки для изменения её положения. Слышно только в том случае, если для :ref:`drag_to_rearrange_enabled<class_TabContainer_property_drag_to_rearrange_enabled>` установлено значение ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1303,7 +1303,7 @@ Played when a tab is beginning to be dragged to rearrange it. Can only be heard 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_TabContainer_theme_sound_focus_sound>`
 
-Played when this :ref:`TabBar<class_TabBar>` receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Воспроизводится, когда этот :ref:`TabBar<class_TabBar>` получает фокус, вызванный клавиатурой или геймпадом. При фокусировке с помощью мыши или касания не воспроизводится звук фокусировки.
 
 .. rst-class:: classref-item-separator
 
@@ -1315,7 +1315,7 @@ Played when this :ref:`TabBar<class_TabBar>` receives keyboard or gamepad-induce
 
 :ref:`AudioStream<class_AudioStream>` **hover_sound** :ref:`🔗<class_TabContainer_theme_sound_hover_sound>`
 
-Played when a tab is hovered with the mouse.
+Воспроизводится при наведении курсора мыши на вкладку.
 
 .. rst-class:: classref-item-separator
 
@@ -1327,7 +1327,7 @@ Played when a tab is hovered with the mouse.
 
 :ref:`AudioStream<class_AudioStream>` **pressed_disabled_sound** :ref:`🔗<class_TabContainer_theme_sound_pressed_disabled_sound>`
 
-Played when the tab close button is pressed while the tab is disabled, or when pressing the previous/next tab navigation buttons when already at the beginning/end of the list.
+Воспроизводится, если нажать кнопку закрытия вкладки, когда сама вкладка отключена, либо при попытке воспользоваться кнопками перехода к предыдущей или следующей вкладке, когда вы уже находитесь в начале или в конце списка.
 
 .. rst-class:: classref-item-separator
 
@@ -1339,7 +1339,7 @@ Played when the tab close button is pressed while the tab is disabled, or when p
 
 :ref:`AudioStream<class_AudioStream>` **pressed_sound** :ref:`🔗<class_TabContainer_theme_sound_pressed_sound>`
 
-Played when the tab close or previous/next tab navigation buttons are pressed.
+Воспроизводится при закрытии вкладки или при нажатии кнопок перехода к предыдущей/следующей вкладке.
 
 .. rst-class:: classref-item-separator
 

@@ -609,7 +609,7 @@ Sobrescritura del conjunto de características de fuentes OpenType.
 - |void| **set_oversampling**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_oversampling**\ (\ )
 
-If set to a positive value, overrides the oversampling factor of the viewport this font is used in. See :ref:`Viewport.oversampling<class_Viewport_property_oversampling>`. This value doesn't override the ``oversampling`` parameter of ``draw_*`` methods.
+Si se establece en un valor positivo, reemplaza el factor de sobremuestreo del viewport en el que se utiliza esta fuente. Consulta :ref:`Viewport.oversampling<class_Viewport_property_oversampling>`. Este valor no reemplaza el parámetro ``oversampling`` de los métodos ``draw_*``.
 
 .. rst-class:: classref-item-separator
 

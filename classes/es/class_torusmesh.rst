@@ -7,14 +7,14 @@ TorusMesh
 
 **Hereda:** :ref:`PrimitiveMesh<class_PrimitiveMesh>` **<** :ref:`Mesh<class_Mesh>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Clase que representa un toro :ref:`PrimitiveMesh<class_PrimitiveMesh>`.
+Clase que representa un toroide :ref:`PrimitiveMesh<class_PrimitiveMesh>`.
 
 .. rst-class:: classref-introduction-group
 
 Descripción
 ----------------------
 
-Clase que representa un toro :ref:`PrimitiveMesh<class_PrimitiveMesh>`.
+Clase que representa un toroide :ref:`PrimitiveMesh<class_PrimitiveMesh>`.
 
 .. rst-class:: classref-reftable-group
 

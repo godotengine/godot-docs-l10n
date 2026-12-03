@@ -7,18 +7,18 @@ ScenePaint2DEditor
 
 **Успадковує:** :ref:`Control<class_Control>` **<** :ref:`CanvasItem<class_CanvasItem>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Class for interacting with the 2D editor's Scene Paint Mode.
+Клас взаємодії з дебугером редактора.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-This class is available only in the editor and cannot be instantiated. Access it using :ref:`EditorInterface.get_scene_paint_2d()<class_EditorInterface_method_get_scene_paint_2d>`.
+Цей клас доступний лише в редакторі й не може бути створений як екземпляр. Доступ до нього отримують через :ref:`EditorInterface.get_scene_paint_2d()<class_EditorInterface_method_get_scene_paint_2d>`.
 
-It provides methods for editor plugins to interact with the scene painting tool.
+Він надає методи, за допомогою яких плагіни редактора можуть взаємодіяти з інструментом малювання сцени.
 
-Plugins can register custom scene providers, and set the scene to be painted.
+Плагіни можуть реєструвати власні постачальники сцен і задавати сцену для малювання.
 
 .. rst-class:: classref-reftable-group
 
@@ -53,9 +53,9 @@ Plugins can register custom scene providers, and set the scene to be painted.
 
 **scene_painted**\ (\ node\: :ref:`Node2D<class_Node2D>`\ ) :ref:`🔗<class_ScenePaint2DEditor_signal_scene_painted>`
 
-Emitted for each new node created during drawing.
+Випромінюється для кожного нового вузла, створеного під час малювання.
 
-\ **Example:**\ 
+\ **Приклад:**\ 
 
 
 .. tabs::
@@ -69,7 +69,7 @@ Emitted for each new node created during drawing.
         EditorInterface.get_scene_paint_2d().scene_painted.connect(_on_scene_painted)
 
     func _on_scene_painted(node: Node2D):
-        # Set random rotation when drawing nodes.
+        # Установити випадкове обертання під час малювання вузлів.
         node.rotation = randf_range(0, 360)
 
 
@@ -89,9 +89,9 @@ Emitted for each new node created during drawing.
 
 :ref:`Node2D<class_Node2D>` **get_painted_scene**\ (\ ) |const| :ref:`🔗<class_ScenePaint2DEditor_method_get_painted_scene>`
 
-Returns the painted scene, or ``null`` if none is selected. The returned scene's properties can be edited.
+Повертає намальовану сцену або ``null``, якщо жодна не вибрана. Властивості поверненої сцени можна редагувати.
 
-\ **Warning:** Removing and freeing this node will render the editor useless and may cause a crash.
+\ **Попередження:** Видалення та звільнення пам’яті цього вузла зробить редактор непрацездатним і може призвести до збою програми.
 
 .. rst-class:: classref-item-separator
 
@@ -103,11 +103,11 @@ Returns the painted scene, or ``null`` if none is selected. The returned scene's
 
 |void| **register_scene_provider**\ (\ control\: :ref:`Control<class_Control>`, callback\: :ref:`Callable<class_Callable>`\ ) :ref:`🔗<class_ScenePaint2DEditor_method_register_scene_provider>`
 
-Registers a custom scene provider.
+Реєструє власний постачальник сцен.
 
-When the scene picker tool is active and the user clicks on ``control``, the ``callback`` is invoked and must return a :ref:`Node2D<class_Node2D>`.
+Коли інструмент вибору сцени активний і користувач натискає ``control``, викликається ``callback``, який має повернути :ref:`Node2D<class_Node2D>`.
 
-The returned scene becomes the new painting sample.
+Повернена сцена стає новим зразком для малювання.
 
 .. rst-class:: classref-item-separator
 
@@ -119,7 +119,7 @@ The returned scene becomes the new painting sample.
 
 |void| **set_painted_scene**\ (\ scene\: :ref:`Node2D<class_Node2D>`\ ) :ref:`🔗<class_ScenePaint2DEditor_method_set_painted_scene>`
 
-Sets the scene sample to be painted.
+Встановлює назву центральної кістки ланцюга кісток.
 
 .. rst-class:: classref-item-separator
 
@@ -131,7 +131,7 @@ Sets the scene sample to be painted.
 
 |void| **unregister_scene_provider**\ (\ control\: :ref:`Control<class_Control>`\ ) :ref:`🔗<class_ScenePaint2DEditor_method_unregister_scene_provider>`
 
-Removes a previously registered scene provider.
+Видаліть всі раніше вказані вхідні порти.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

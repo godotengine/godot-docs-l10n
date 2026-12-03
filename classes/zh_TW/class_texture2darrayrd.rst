@@ -23,7 +23,7 @@ Texture2DArrayRD
 教學
 ----
 
-- `計算紋理演示 <https://godotengine.org/asset-library/asset/2764>`__
+- `計算紋理演示 <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. |virtual| replace:: :abbr:`virtual (本方法通常需要使用者覆寫才能生效。)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

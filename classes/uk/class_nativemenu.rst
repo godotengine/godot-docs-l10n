@@ -974,11 +974,11 @@ Dock icon right-click меню ID (на macOS це меню включає в с
 
 :ref:`bool<class_bool>` **is_item_indeterminate**\ (\ rid\: :ref:`RID<class_RID>`, idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_NativeMenu_method_is_item_indeterminate>`
 
-Returns ``true`` if the item at index ``idx`` is indeterminate.
+Повертаємо ``true``, якщо товар в індексі ``idx`` прихований.
 
-See :ref:`set_item_indeterminate()<class_NativeMenu_method_set_item_indeterminate>` for more info on how to set an item.
+Дивитися :ref:`set_item_indeterminate()<class_NativeMenu_method_set_item_indeterminate>` для подробиць про те, як приховати елемент.
 
-\ **Note:** This method is implemented only on macOS.
+\ **Примітка:** Цей метод реалізується тільки на macOS.
 
 .. rst-class:: classref-item-separator
 
@@ -1210,9 +1210,9 @@ See :ref:`set_item_indeterminate()<class_NativeMenu_method_set_item_indeterminat
 
 |void| **set_item_indeterminate**\ (\ rid\: :ref:`RID<class_RID>`, idx\: :ref:`int<class_int>`, indeterminate\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_NativeMenu_method_set_item_indeterminate>`
 
-Sets the indeterminate status of the item at index ``idx``.
+Встановлює стан контрольного стану елемента в індексі ``idx``.
 
-\ **Note:** This method is implemented only on macOS.
+\ **Примітка:** Цей метод реалізується тільки на macOS.
 
 .. rst-class:: classref-item-separator
 

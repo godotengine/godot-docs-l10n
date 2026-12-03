@@ -333,13 +333,13 @@ Descripciones de métodos
 
 |void| **_input_event**\ (\ viewport\: :ref:`Viewport<class_Viewport>`, event\: :ref:`InputEvent<class_InputEvent>`, shape_idx\: :ref:`int<class_int>`\ ) |virtual| :ref:`🔗<class_CollisionObject2D_private_method__input_event>`
 
-Detects unhandled mouse and touch :ref:`InputEvent<class_InputEvent>`\ s through ``event`` when they happen while hovering over the object. Gesture events are not detected. ``viewport`` is the :ref:`Viewport<class_Viewport>` that the event originated in (for viewports other than the main one to be detected, :ref:`Viewport.physics_object_picking<class_Viewport_property_physics_object_picking>` needs to be set to ``true``). ``shape_idx`` is the index of the detected shape from :ref:`PhysicsServer2D<class_PhysicsServer2D>`.
+Detecta los eventos :ref:`InputEvent<class_InputEvent>` de ratón y táctiles que no hayan sido gestionados, a través de ``event``, cuando se producen mientras el puntero está sobre el objeto. Los eventos de gestos no se detectan. ``viewport`` es el :ref:`Viewport<class_Viewport>` en el que se originó el evento (para detectar eventos en otros viewports distintos del principal, es necesario establecer :ref:`Viewport.physics_object_picking<class_Viewport_property_physics_object_picking>` en ``true``). ``shape_idx`` es el índice de la forma detectada en :ref:`PhysicsServer2D<class_PhysicsServer2D>`.
 
-See also :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`, :ref:`shape_find_owner()<class_CollisionObject2D_method_shape_find_owner>`, and :ref:`shape_owner_get_owner()<class_CollisionObject2D_method_shape_owner_get_owner>`.
+Véanse también :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`, :ref:`shape_find_owner()<class_CollisionObject2D_method_shape_find_owner>` y :ref:`shape_owner_get_owner()<class_CollisionObject2D_method_shape_owner_get_owner>`.
 
-\ **Note:** :ref:`InputEventScreenDrag<class_InputEventScreenDrag>` events are triggered if the drag events started while hovering the object, or when the object is in the path of the drag event.
+\ **Nota:** Los eventos :ref:`InputEventScreenDrag<class_InputEventScreenDrag>` se generan si el arrastre comienza mientras el puntero está sobre el objeto o si el objeto se encuentra en la trayectoria del arrastre.
 
-\ **Note:** :ref:`_input_event()<class_CollisionObject2D_private_method__input_event>` requires :ref:`input_pickable<class_CollisionObject2D_property_input_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>` bit to be set.
+\ **Nota:** :ref:`_input_event()<class_CollisionObject2D_private_method__input_event>` requiere que :ref:`input_pickable<class_CollisionObject2D_property_input_pickable>` esté establecido en ``true`` y que al menos un bit de :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>` esté activado.
 
 .. rst-class:: classref-item-separator
 

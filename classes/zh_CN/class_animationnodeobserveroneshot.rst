@@ -9,7 +9,7 @@ AnimationNodeObserverOneShot
 
 **继承：** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeOneShot<class_AnimationNodeOneShot>` instances.
+用于来自 :ref:`AnimationNodeOneShot<class_AnimationNodeOneShot>` 实例的事件的观察者。
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Observer for events from :ref:`AnimationNodeOneShot<class_AnimationNodeOneShot>`
 
 **fade_in_finished**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_fade_in_finished>`
 
-Emitted when the one-shot has finished fading in. Only emitted if fade-in time is greater than zero.
+当该一次性已完成淡入时发出。仅当淡入时间大于零时才会发出。
 
 .. rst-class:: classref-item-separator
 
@@ -38,7 +38,7 @@ Emitted when the one-shot has finished fading in. Only emitted if fade-in time i
 
 **fade_out_started**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_fade_out_started>`
 
-Emitted when the one-shot has started fading out. Only emitted if fade-out time is greater than zero.
+当该一次性已开始淡出时发出。仅当淡出时间大于零时才会发出。
 
 .. rst-class:: classref-item-separator
 
@@ -50,7 +50,7 @@ Emitted when the one-shot has started fading out. Only emitted if fade-out time 
 
 **finished**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_finished>`
 
-Emitted when the one-shot has finished.
+当该一次性已完成时发出。
 
 .. rst-class:: classref-item-separator
 
@@ -62,7 +62,7 @@ Emitted when the one-shot has finished.
 
 **started**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_started>`
 
-Emitted when the one-shot has started.
+当该一次性已开始时发出。
 
 .. |virtual| replace:: :abbr:`virtual (本方法通常需要用户覆盖才能生效。)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

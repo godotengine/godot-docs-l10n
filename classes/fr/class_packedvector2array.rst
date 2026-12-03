@@ -29,7 +29,7 @@ An array specifically designed to hold :ref:`Vector2<class_Vector2>`. Packs data
 Tutoriels
 ------------------
 
-- `Démo de navigation sur une grille avec AStarGrid2D <https://godotengine.org/asset-library/asset/2723>`__
+- `Démo de navigation sur une grille avec AStarGrid2D <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

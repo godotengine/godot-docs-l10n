@@ -19,23 +19,21 @@ TextEdit
 Описание
 ----------------
 
-A multiline text editor. It also has limited facilities for editing code, such as syntax highlighting support. For more advanced facilities for editing code, see :ref:`CodeEdit<class_CodeEdit>`.
+Многострочный текстовый редактор. В нём также предусмотрены базовые возможности для редактирования кода, например, подсветка синтаксиса. Более продвинутые инструменты для работы с кодом доступны в :ref:`CodeEdit<class_CodeEdit>`.
 
-While entering text, it is possible to insert special characters using Unicode, OEM or Windows alt codes:
+При вводе текста можно вставлять специальные символы, используя коды Unicode, OEM или Windows (так называемые Alt-коды):
 
-- To enter Unicode codepoints, hold :kbd:`Alt` and type the codepoint on the numpad. For example, to enter the character ``á`` (U+00E1), hold :kbd:`Alt` and type :kbd:`+E1` on the numpad (the leading zeroes can be omitted).
+- Для ввода символов Unicode: удерживайте клавишу :kbd:`Alt` и наберите код символа на цифровой клавиатуре (numpad). Например, чтобы ввести символ ``á`` (U+00E1), удерживайте :kbd:`Alt` и наберите :kbd:`+E1` на цифровой клавиатуре (ведущие нули можно опустить).
 
-- To enter OEM codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (OEM 160), hold :kbd:`Alt` and type ``160`` on the numpad.
+- Для ввода символов OEM: удерживайте клавишу :kbd:`Alt` и наберите код на цифровой клавиатуре. Например, чтобы ввести символ ``á`` (OEM 160), удерживайте :kbd:`Alt` и наберите ``160`` на цифровой клавиатуре.
 
-- To enter Windows codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (Windows 0225), hold :kbd:`Alt` and type :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` on the numpad. The leading zero here must **not** be omitted, as this is how Windows codepoints are distinguished from OEM codepoints.
+- Для ввода символов Windows: удерживайте клавишу :kbd:`Alt` и наберите код на цифровой клавиатуре. Например, чтобы ввести символ ``á`` (Windows 0225), удерживайте :kbd:`Alt` и наберите :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` на цифровой клавиатуре. Ведущий ноль здесь **обязателен** — именно по нему коды Windows отличаются от кодов OEM.
 
-\ **Note:** Most viewport, caret, and edit methods contain a ``caret_index`` argument for :ref:`caret_multiple<class_TextEdit_property_caret_multiple>` support. The argument should be one of the following: ``-1`` for all carets, ``0`` for the main caret, or greater than ``0`` for secondary carets in the order they were created.
-
-\ **Note:** When holding down :kbd:`Alt`, the vertical scroll wheel will scroll 5 times as fast as it would normally do. This also works in the Godot script editor.
+\ **Примечание:** Большинство методов, связанных с областью просмотра (viewport), курсором (caret) и редактированием, содержат аргумент ``caret_index``, необходимый для поддержки нескольких курсоров (:ref:`caret_multiple<class_TextEdit_property_caret_multiple>`). Допустимые значения этого аргумента: ``-1`` (для всех курсоров), ``0`` (для основного курсора) или число больше ``0`` (для дополнительных курсоров — в порядке их создания). **Примечание:** При удерживании клавиши :kbd:`Alt` вертикальная прокрутка колесом мыши ускоряется в 5 раз. Это также работает в редакторе скриптов Godot.
 
 .. classref_note::
 
-    Line and column numbers are *zero-based*, like elements of an array. For example, the first line of text can be retrieved by ``get_line(0)``, the second line by ``get_line(1)``, and so on.
+    Нумерация строк и столбцов начинается с *нуля*, как и индексы элементов массива. Например, первую строку текста можно получить с помощью ``get_line(0)``, вторую — с помощью ``get_line(1)`` и так далее.
 
 .. rst-class:: classref-reftable-group
 
@@ -1744,7 +1742,7 @@ enum **GutterType**: :ref:`🔗<enum_TextEdit_GutterType>`
 - |void| **set_selection_handle_enabled**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_selection_handle_enabled**\ (\ )
 
-If ``true``, enables the handles used for text selection. These handles are only visible on touchscreen and can be dragged to adjust the selected text range.
+Если задано значение ``true``, включаются маркеры, используемые для выделения текста. Эти маркеры отображаются только на сенсорных экранах; их можно перетаскивать, чтобы изменить диапазон выделенного текста.
 
 .. rst-class:: classref-item-separator
 
@@ -2198,7 +2196,7 @@ If ``true``, enables the handles used for text selection. These handles are only
 
 |void| **clear**\ (\ ) :ref:`🔗<class_TextEdit_method_clear>`
 
-Clears all text and related state. This clears the text content, selections, carets, and gutter line data. If :ref:`editable<class_TextEdit_property_editable>` is ``false``, clears the undo history, otherwise preserves it. Does **not** reset other values (such as :ref:`placeholder_text<class_TextEdit_property_placeholder_text>`, font, colors) to their defaults.
+Удаляет весь текст и связанное с ним состояние. Очищается текстовое содержимое, выделения, позиции курсоров и данные в полях (gutter). Если свойство :ref:`editable<class_TextEdit_property_editable>` имеет значение ``false``, история отмен (undo history) также очищается; в противном случае она сохраняется. Другие параметры (например, :ref:`placeholder_text<class_TextEdit_property_placeholder_text>`, шрифт, цвета) **не** сбрасываются к значениям по умолчанию.
 
 .. rst-class:: classref-item-separator
 
@@ -2252,7 +2250,7 @@ Clears all text and related state. This clears the text content, selections, car
 
 |void| **cut**\ (\ caret_index\: :ref:`int<class_int>` = -1\ ) :ref:`🔗<class_TextEdit_method_cut>`
 
-Cuts the current selection. Can be overridden with :ref:`_cut()<class_TextEdit_private_method__cut>`.
+Вырезает текущее выделение. Поведение можно переопределить с помощью метода :ref:`_cut()<class_TextEdit_private_method__cut>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3069,7 +3067,7 @@ Cuts the current selection. Can be overridden with :ref:`_cut()<class_TextEdit_p
 
 :ref:`int<class_int>` **get_tab_size**\ (\ ) |const| :ref:`🔗<class_TextEdit_method_get_tab_size>`
 
-Returns the **TextEdit**'s tab size.
+Возвращает размер табуляции в **TextEdit**.
 
 .. rst-class:: classref-item-separator
 
@@ -3153,7 +3151,7 @@ Returns the **TextEdit**'s tab size.
 
 :ref:`String<class_String>` **get_word_at_pos**\ (\ position\: :ref:`Vector2<class_Vector2>`\ ) |const| :ref:`🔗<class_TextEdit_method_get_word_at_pos>`
 
-Returns the word at ``position`` (in pixels).
+Возвращает слово, находящееся в позиции ``position`` (в пикселях).
 
 .. rst-class:: classref-item-separator
 
@@ -4321,7 +4319,7 @@ Returns the word at ``position`` (in pixels).
 
 :ref:`AudioStream<class_AudioStream>` **caret_move_rejected_sound** :ref:`🔗<class_TextEdit_theme_sound_caret_move_rejected_sound>`
 
-Played when a caret is attempted to be moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, or :kbd:`Page Down`, but none of the carets actually move since they're already at the beginning/end of the text.
+воспроизводится при попытке переместить курсор с помощью клавиш со стрелками, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up` или :kbd:`Page Down`, если при этом ни один из курсоров фактически не меняет своего положения (поскольку они уже находятся в начале или конце текста).
 
 .. rst-class:: classref-item-separator
 
@@ -4333,7 +4331,7 @@ Played when a caret is attempted to be moved using the arrow keys, :kbd:`Home`, 
 
 :ref:`AudioStream<class_AudioStream>` **caret_moved_sound** :ref:`🔗<class_TextEdit_theme_sound_caret_moved_sound>`
 
-Played when a caret is moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, :kbd:`Page Down`, or mouse clicks.
+Воспроизводится при перемещении курсора с помощью клавиш со стрелками, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, :kbd:`Page Down` или посредством щелчков мыши.
 
 .. rst-class:: classref-item-separator
 
@@ -4345,7 +4343,7 @@ Played when a caret is moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :kbd
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_TextEdit_theme_sound_focus_sound>`
 
-Played when this **TextEdit** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Воспроизводится, когда этот **TextEdit** получает фокус в результате действий с клавиатурой или геймпадом. При получении фокуса с помощью мыши или сенсорного ввода звук фокуса не воспроизводится.
 
 .. rst-class:: classref-item-separator
 
@@ -4357,7 +4355,7 @@ Played when this **TextEdit** receives keyboard or gamepad-induced focus. Mouse 
 
 :ref:`AudioStream<class_AudioStream>` **text_change_rejected_sound** :ref:`🔗<class_TextEdit_theme_sound_text_change_rejected_sound>`
 
-Played when a text change is rejected (for instance, when pressing Backspace while there is no text).
+Воспроизводится, когда изменение текста отклоняется (например, при нажатии клавиши Backspace в отсутствие текста).
 
 .. rst-class:: classref-item-separator
 
@@ -4369,7 +4367,7 @@ Played when a text change is rejected (for instance, when pressing Backspace whi
 
 :ref:`AudioStream<class_AudioStream>` **text_changed_sound** :ref:`🔗<class_TextEdit_theme_sound_text_changed_sound>`
 
-Played when text is successfully changed through keyboard input (physical or virtual). Calling methods that alter the text programmatically will also play this sound (but not setting the :ref:`text<class_TextEdit_property_text>` property or calling :ref:`clear()<class_TextEdit_method_clear>`).
+Воспроизводится, когда текст успешно изменяется посредством ввода с клавиатуры (физической или виртуальной). Вызов методов, программно изменяющих текст, также приводит к воспроизведению этого звука (однако установка свойства :ref:`text<class_TextEdit_property_text>` или вызов метода :ref:`clear()<class_TextEdit_method_clear>` — нет).
 
 .. rst-class:: classref-item-separator
 

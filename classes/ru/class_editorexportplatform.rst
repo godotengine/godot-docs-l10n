@@ -270,15 +270,15 @@ flags **DebugFlags**: :ref:`🔗<enum_EditorExportPlatform_DebugFlags>`
 
 :ref:`Error<enum_@GlobalScope_Error>` **export_project_files**\ (\ preset\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\: :ref:`bool<class_bool>`, save_cb\: :ref:`Callable<class_Callable>`, shared_cb\: :ref:`Callable<class_Callable>` = Callable()\ ) :ref:`🔗<class_EditorExportPlatform_method_export_project_files>`
 
-Exports project files for the specified preset. This method can be used to implement custom export format, other than PCK and ZIP. One of the callbacks is called for each exported file.
+Экспортирует файлы проекта для указанного пресета. Этот метод можно использовать для реализации пользовательского формата экспорта, отличного от PCK или ZIP. Для каждого экспортируемого файла вызывается один из обратных вызовов (callback-функций).
 
-\ ``save_cb`` is called for all exported files and have the following arguments: ``info: Dictionary``, ``file_data: PackedByteArray``. The ``info`` dictionary contains the following values: ``path: String``, ``source_path: String``, ``file_index: int``, ``file_count: int``.
+Параметр ``save_cb`` — функция, которая вызывается для всех экспортируемых файлов и принимает следующие аргументы: ``info: Dictionary``, ``file_data: PackedByteArray``. Словарь ``info`` содержит следующие значения: ``path: String``, ``source_path: String``, ``file_index: int``, ``file_count: int``.
 
-\ ``shared_cb`` is called for exported native shared/static libraries and have the following arguments: ``file_path: String``, ``tags: PackedStringArray``, ``target_folder: String``.
+Параметр ``shared_cb`` — функция, которая вызывается для экспортируемых нативных общих (shared) или статических (static) библиотек и принимает следующие аргументы: ``file_path: String``, ``tags: PackedStringArray``, ``target_folder: String``.
 
-\ **Note:** ``file_index`` and ``file_count`` are intended for progress tracking only and aren't necessarily unique and precise.
+\ **Примечание:** Значения ``file_index`` и ``file_count`` предназначены исключительно для отслеживания прогресса; они не обязательно являются уникальными или абсолютно точными.
 
-\ **Note:** The signature of ``save_cb`` changed in Godot 4.8. There is compatibility code to automatically handle the `previous signature <https://docs.godotengine.org/en/4.7/classes/class_editorexportplatform.html#class-editorexportplatform-method-export-project-files>`__ if the passed callable has 7 arguments.
+\ **Примечание:** Сигнатура ``save_cb`` была изменена в Godot 4.8. Предусмотрен механизм обратной совместимости: если переданный объект ``Callable`` принимает 7 аргументов, система автоматически обработает его в соответствии с `предыдущей сигнатурой <https://docs.godotengine.org/en/4.7/classes/class_editorexportplatform.html#class-editorexportplatform-method-export-project-files>`__.
 
 .. rst-class:: classref-item-separator
 

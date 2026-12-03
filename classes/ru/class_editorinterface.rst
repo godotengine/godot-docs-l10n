@@ -378,7 +378,7 @@ EditorInterface
 
 :ref:`EditorDock<class_EditorDock>` **get_dock_by_name**\ (\ name\: :ref:`String<class_String>`\ ) :ref:`🔗<class_EditorInterface_method_get_dock_by_name>`
 
-Returns an :ref:`EditorDock<class_EditorDock>` with the specified ``name``. ``name`` must match the original (untranslated) title of the tab in question exactly (e.g., ``2D``, ``Scene``, ``Audio``). Returns ``null`` if the dock was not found.
+Возвращает :ref:`EditorDock<class_EditorDock>` с указанным ``name``. Параметр ``name`` должен в точности соответствовать исходному (непереведенному) названию соответствующей вкладки (например, ``2D``, ``Scene``, ``Audio``). Если панель не найдена, возвращает ``null``.
 
 .. rst-class:: classref-item-separator
 
@@ -416,7 +416,7 @@ Returns an :ref:`EditorDock<class_EditorDock>` with the specified ``name``. ``na
 
 **Устарело:** This method no longer returns the main screen. Only used for legacy main screen plugins.
 
-Returns the editor control responsible for legacy main screen plugins and tools.
+Возвращает элемент управления редактора, отвечающий за устаревшие плагины и инструменты главного экрана.
 
 .. rst-class:: classref-item-separator
 
@@ -652,9 +652,9 @@ Returns the editor control responsible for legacy main screen plugins and tools.
 
 :ref:`ScenePaint2DEditor<class_ScenePaint2DEditor>` **get_scene_paint_2d**\ (\ ) |const| :ref:`🔗<class_EditorInterface_method_get_scene_paint_2d>`
 
-Returns the editor's :ref:`ScenePaint2DEditor<class_ScenePaint2DEditor>` instance.
+Возвращает экземпляр :ref:`ScenePaint2DEditor<class_ScenePaint2DEditor>` редактора.
 
-\ **Warning:** Removing and freeing this node will render a part of the editor useless and may cause a crash.
+\ **Предупреждение:** Удаление и освобождение этого узла приведет к неработоспособности части редактора и может вызвать аварийное завершение программы.
 
 .. rst-class:: classref-item-separator
 
@@ -728,7 +728,7 @@ Returns the editor's :ref:`ScenePaint2DEditor<class_ScenePaint2DEditor>` instanc
 
 :ref:`bool<class_bool>` **is_exiting**\ (\ ) |const| :ref:`🔗<class_EditorInterface_method_is_exiting>`
 
-Returns ``true`` if the editor is currently exiting.
+Возвращает ``true``, если редактор в данный момент завершает работу.
 
 .. rst-class:: classref-item-separator
 

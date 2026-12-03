@@ -34,9 +34,9 @@ Tutoriels
 
 - :doc:`Utiliser les gridmaps <../tutorials/3d/using_gridmaps>`
 
-- `Démo de jeu de plateforme en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Démo de jeu de plateforme en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Démo de personnage cinématique en 3D <https://godotengine.org/asset-library/asset/2739>`__
+- `Démo de personnage cinématique en 3D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

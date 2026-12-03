@@ -35,11 +35,11 @@ Transform3D
 
 - :doc:`Использование 3D-преобразований <../tutorials/3d/using_transforms>`
 
-- `Демонстрация матричных преобразований <https://godotengine.org/asset-library/asset/2787>`__
+- `Демонстрация матричных преобразований <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `Демо-версия 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демо-версия 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрация игры 2.5D <https://godotengine.org/asset-library/asset/2783>`__
+- `Демонстрация игры 2.5D <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

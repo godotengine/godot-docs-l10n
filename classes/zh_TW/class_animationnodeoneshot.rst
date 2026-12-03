@@ -91,7 +91,7 @@ Optionally, signals can be used by setting an :ref:`AnimationNodeObserverOneShot
 
 - :doc:`使用 AnimationTree <../tutorials/animation/animation_tree>`
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

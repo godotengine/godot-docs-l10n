@@ -23,7 +23,7 @@ OS
 Посібники
 ------------------
 
-- `Демонстрація тестування операційної системи <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрація тестування операційної системи <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -515,13 +515,13 @@ Crashes двигун (або редактор, якщо називається �
 
 :ref:`int<class_int>` **create_instance**\ (\ arguments\: :ref:`PackedStringArray<class_PackedStringArray>`\ ) :ref:`🔗<class_OS_method_create_instance>`
 
-Creates a new instance of Godot that runs independently. The ``arguments`` are used in the given order and separated by a space.
+Створює новий екземпляр Godot, який працює самостійно. ``arguments`` використовуються в даній послідовності і відокремлюють простір.
 
-If the process is successfully created, this method returns the new process's ID, which you can use to monitor the process (and potentially terminate it with :ref:`kill()<class_OS_method_kill>`). If the process cannot be created, this method returns ``-1``.
+Якщо процес успішно створений, цей метод повертає ідентифікатор нового процесу, який можна використовувати для моніторингу процесу (і потенційно припинити його за допомогою :ref:`kill()<class_OS_method_kill>`). Якщо процес не може бути створений, цей метод повертає ``-1``.
 
-See :ref:`create_process()<class_OS_method_create_process>` if you wish to run a different process.
+Дивись :ref:`create_process()<class_OS_method_create_process>`, якщо ви хочете запустити інший процес.
 
-\ **Note:** This method is implemented on Android, Linux, macOS, and Windows.
+\ **Примітка:** Цей метод реалізується на Android, Linux, macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -993,19 +993,19 @@ See :ref:`create_process()<class_OS_method_create_process>` if you wish to run a
 
 :ref:`String<class_String>` **get_locale**\ (\ ) |const| :ref:`🔗<class_OS_method_get_locale>`
 
-Returns the host OS locale as a :ref:`String<class_String>` of the form ``language_Script_COUNTRY_VARIANT@extra``. Every substring after ``language`` is optional and may not exist.
+Повертаємо вашу увагу на те, як :ref:`String<class_String>` форми ``language_Script_COUNTRY_VARIANT@extra``. Кожна підрядка після ``language`` необов'язково і не може існувати.
 
-- ``language`` - 2 or 3-letter `language code <https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes>`__, in lower case.
+- ``language`` - 2 або 3-letter `language code <https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes>`__, в нижньому випадку.
 
-- ``Script`` - 4-letter `script code <https://en.wikipedia.org/wiki/ISO_15924>`__, in title case.
+- ``Script`` - 4-letter `script code <https://en.wikipedia.org/wiki/ISO_15924>`__, у назвному випадку.
 
-- ``COUNTRY`` - 2 or 3-letter `country code <https://en.wikipedia.org/wiki/ISO_3166-1>`__, in upper case.
+- ``COUNTRY`` - 2 або 3-леттер ` Код облікового запису <https://en.wikipedia.org/wiki/ISO_3166-1>`__, у верхньому корпусі.
 
-- ``VARIANT`` - language variant, region, and sort order. The variant can have any number of underscored keywords.
+- ``VARIANT`` - варіант мови, регіон і сорт замовлення. Варіант може мати будь-яку кількість зашифрованих слів.
 
-- ``extra`` - semicolon separated list of additional key words. This may include currency, calendar, sort order, and numbering system information.
+- ``extra`` - напівколон відокремлений список додаткових ключових слів. Це може включати валюту, календар, порядок сортування та інформацію про систему.
 
-If you want only the language code and not the fully specified locale from the OS, you can use :ref:`get_locale_language()<class_OS_method_get_locale_language>`.
+Якщо ви хочете тільки код мови і не повністю вказаний локальний з ОС, ви можете використовувати :ref:`get_locale_language()<class_OS_method_get_locale_language>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1160,19 +1160,19 @@ If you want only the language code and not the fully specified locale from the O
 
 :ref:`PackedStringArray<class_PackedStringArray>` **get_preferred_locales**\ (\ ) |const| :ref:`🔗<class_OS_method_get_preferred_locales>`
 
-Returns an array of locales preferred by the user, in order of preference. Each locale is as a :ref:`String<class_String>` on the form ``language_Script_COUNTRY_VARIANT@extra``. Every substring after ``language`` is optional and may not exist.
+Повертає масив локалей, яким надає перевагу користувач, у порядку пріоритету. Кожна локаль є :ref:`String<class_String>` у формі ``language_Script_COUNTRY_VARIANT@extra``. Усі підрядки після ``language`` необов'язкові й можуть бути відсутні.
 
-- ``language`` - 2 or 3-letter `language code <https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes>`__, in lower case.
+- ``language`` — 2- або 3-літерний `код мови <https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes>`__ у нижньому регістрі.
 
-- ``Script`` - 4-letter `script code <https://en.wikipedia.org/wiki/ISO_15924>`__, in title case.
+- ``Script`` — 4-літерний `код писемності <https://en.wikipedia.org/wiki/ISO_15924>`__ з великою першою літерою.
 
-- ``COUNTRY`` - 2 or 3-letter `country code <https://en.wikipedia.org/wiki/ISO_3166-1>`__, in upper case.
+- ``COUNTRY`` — 2- або 3-літерний `код країни <https://en.wikipedia.org/wiki/ISO_3166-1>`__ у верхньому регістрі.
 
-- ``VARIANT`` - language variant, region, and sort order. The variant can have any number of underscored keywords.
+- ``VARIANT`` — варіант мови, регіон і порядок сортування. Варіант може містити будь-яку кількість ключових слів, розділених підкресленнями.
 
-- ``extra`` - semicolon separated list of additional key words. This may include currency, calendar, sort order, and numbering system information.
+- ``extra`` — розділений крапками з комою список додаткових ключових слів. Він може містити відомості про валюту, календар, порядок сортування та систему числення.
 
-\ **Note:** This method is implemented on macOS, iOS, and Windows.
+\ **Примітка:** Цей метод реалізовано в macOS, iOS і Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -1228,9 +1228,9 @@ Returns an array of locales preferred by the user, in order of preference. Each 
 
 :ref:`String<class_String>` **get_processor_name**\ (\ ) |const| :ref:`🔗<class_OS_method_get_processor_name>`
 
-Returns the full name of the CPU model on the host machine (e.g. ``"Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz"``).
+Повертає повне ім'я моделі процесора на хост-машину (наприклад, ``"Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz"``).
 
-\ **Note:** This method is only implemented on Windows, macOS, Linux, Android (API level 31+), and iOS. On Web, :ref:`get_processor_name()<class_OS_method_get_processor_name>` returns an empty string.
+\ **Примітка:** Цей метод реалізується тільки на Windows, macOS, Linux та iOS. На Android і Web :ref:`get_processor_name()<class_OS_method_get_processor_name>` повертає порожній рядок.
 
 .. rst-class:: classref-item-separator
 

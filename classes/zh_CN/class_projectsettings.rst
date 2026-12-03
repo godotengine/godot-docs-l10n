@@ -29,11 +29,11 @@ When naming a Project Settings property, use the full path to the setting includ
 
 - :doc:`项目设置 <../tutorials/editor/project_settings>`
 
-- `3D 物理测试演示 <https://godotengine.org/asset-library/asset/2747>`__
+- `3D 物理测试演示 <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `3D 平台跳跃演示 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳跃演示 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `操作系统测试演示 <https://godotengine.org/asset-library/asset/2789>`__
+- `操作系统测试演示 <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

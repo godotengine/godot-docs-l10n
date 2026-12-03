@@ -16,13 +16,13 @@ IterateIK3D
 Опис
 --------
 
-Base class of :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` to approach the goal by repeating small rotations.
+Базовий клас :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` для наближення до цілі шляхом повторення малих обертань.
 
-Each bone chain (setting) has one effector, which is processed in order of the setting list. You can set some limitations for each joint.
+Кожен ланцюг кісток (налаштування) має один ефектор, а ланцюги обробляються в порядку списку налаштувань. Для кожного суглоба можна встановити певні обмеження.
 
-\ **Note:** All the methods in this class take an ``index`` parameter. This parameter specifies which setting list entry to return if the IK has multiple entries (e.g. ``settings/<index>/target_node``).
+\ **Примітка:** Усі методи цього класу приймають параметр ``index``. Він визначає, який елемент списку налаштувань потрібно повернути, якщо IK має кілька записів (наприклад, ``settings/<index>/target_node``).
 
-\ **Note:** When :ref:`set_joint_rotation_axis()<class_IterateIK3D_method_set_joint_rotation_axis>` or :ref:`set_joint_limitation()<class_IterateIK3D_method_set_joint_limitation>` is set, the IK tip may not reach the target. This occurs because IK calculates the path through iterations, and in some cases, it may hit a limit during the process and fail to resolve. In some cases, this can be resolved by splitting the IK into several :ref:`SkeletonModifier3D<class_SkeletonModifier3D>`\ s and setting the iteration order manually.
+\ **Примітка:** Якщо встановлено :ref:`set_joint_rotation_axis()<class_IterateIK3D_method_set_joint_rotation_axis>` або :ref:`set_joint_limitation()<class_IterateIK3D_method_set_joint_limitation>`, кінчик IK може не досягти цілі. Це трапляється тому, що IK обчислює шлях ітераціями й іноді під час процесу може впертися в обмеження та не знайти розв'язок. У деяких випадках це можна виправити, розділивши IK на кілька :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` і вручну задавши порядок ітерацій.
 
 .. rst-class:: classref-reftable-group
 
@@ -233,15 +233,15 @@ Each bone chain (setting) has one effector, which is processed in order of the s
 
 :ref:`Quaternion<class_Quaternion>` **get_joint_limitation_rotation_offset**\ (\ index\: :ref:`int<class_int>`, joint\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_IterateIK3D_method_get_joint_limitation_rotation_offset>`
 
-Returns the joint limitation rotation offset at ``joint`` in the bone chain's joint list.
+Повертає зміщення обертання обмеження суглоба ``joint`` у списку суглобів ланцюга кісток.
 
-Rotation is done in the local space which is constructed by the bone direction (in general parent to child) as the +Y axis and :ref:`get_joint_limitation_right_axis_vector()<class_IterateIK3D_method_get_joint_limitation_right_axis_vector>` as the +X axis.
+Обертання виконується в локальному просторі, побудованому так, що напрямок кістки (зазвичай від батьківської до дочірньої) є віссю +Y, а :ref:`get_joint_limitation_right_axis_vector()<class_IterateIK3D_method_get_joint_limitation_right_axis_vector>` — віссю +X.
 
-If the +X and +Y axes are not orthogonal, the +X axis is implicitly modified to make it orthogonal.
+Якщо осі +X і +Y не ортогональні, вісь +X неявно змінюється, щоб зробити її ортогональною.
 
-Also, if the length of :ref:`get_joint_limitation_right_axis_vector()<class_IterateIK3D_method_get_joint_limitation_right_axis_vector>` is zero, the space is created by rotating the reference pose using the shortest arc that rotates the +Y axis of the reference pose to match the bone direction.
+Також, якщо довжина :ref:`get_joint_limitation_right_axis_vector()<class_IterateIK3D_method_get_joint_limitation_right_axis_vector>` дорівнює нулю, простір створюється обертанням еталонної пози найкоротшою дугою, що суміщає вісь +Y еталонної пози з напрямком кістки.
 
-In here, the reference pose is the bone rest or bone pose immediately before processing IK depending on the :ref:`is_joint_using_rest_for_limitation()<class_IterateIK3D_method_is_joint_using_rest_for_limitation>`.
+Еталонною позою тут є rest-поза кістки або поза кістки безпосередньо перед обробкою IK залежно від :ref:`is_joint_using_rest_for_limitation()<class_IterateIK3D_method_is_joint_using_rest_for_limitation>`.
 
 .. rst-class:: classref-item-separator
 
@@ -291,7 +291,7 @@ In here, the reference pose is the bone rest or bone pose immediately before pro
 
 :ref:`bool<class_bool>` **is_joint_using_rest_for_limitation**\ (\ index\: :ref:`int<class_int>`, joint\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_IterateIK3D_method_is_joint_using_rest_for_limitation>`
 
-Returns whether the limitation at ``joint`` in the bone chain's joint list is applied based on the :ref:`Skeleton3D.get_bone_rest()<class_Skeleton3D_method_get_bone_rest>`.
+Повертає, чи застосовується обмеження суглоба ``joint`` у списку суглобів ланцюга кісток на основі :ref:`Skeleton3D.get_bone_rest()<class_Skeleton3D_method_get_bone_rest>`.
 
 .. rst-class:: classref-item-separator
 
@@ -359,15 +359,15 @@ Returns whether the limitation at ``joint`` in the bone chain's joint list is ap
 
 |void| **set_joint_rotation_axis**\ (\ index\: :ref:`int<class_int>`, joint\: :ref:`int<class_int>`, axis\: :ref:`RotationAxis<enum_SkeletonModifier3D_RotationAxis>`\ ) :ref:`🔗<class_IterateIK3D_method_set_joint_rotation_axis>`
 
-Sets the rotation axis at ``joint`` in the bone chain's joint list.
+Встановлює вісь обертання для ``joint`` у списку суглобів ланцюга кісток.
 
-The axes are based on the reference pose's space, if ``axis`` is :ref:`SkeletonModifier3D.ROTATION_AXIS_CUSTOM<class_SkeletonModifier3D_constant_ROTATION_AXIS_CUSTOM>`, you can specify any axis.
+Осі ґрунтуються на просторі еталонної пози; якщо ``axis`` дорівнює :ref:`SkeletonModifier3D.ROTATION_AXIS_CUSTOM<class_SkeletonModifier3D_constant_ROTATION_AXIS_CUSTOM>`, можна вказати довільну вісь.
 
-In here, the reference pose is the bone pose immediately before processing IK.
+Еталонною позою тут є поза кістки безпосередньо перед обробкою IK.
 
-\ **Note:** The rotation axis and the forward vector shouldn't be colinear to avoid unintended rotation since :ref:`ChainIK3D<class_ChainIK3D>` does not factor in twisting forces.
+\ **Примітка:** Вісь обертання та вектор уперед не повинні бути колінеарними, щоб уникнути небажаного обертання, оскільки :ref:`ChainIK3D<class_ChainIK3D>` не враховує сили скручування.
 
-\ **Note:** Since **IterateIK3D** never modifies the twist, the twist is not fixed by :ref:`set_joint_rotation_axis()<class_IterateIK3D_method_set_joint_rotation_axis>` even if :ref:`is_joint_using_rest_for_limitation()<class_IterateIK3D_method_is_joint_using_rest_for_limitation>` is ``true``.
+\ **Примітка:** Оскільки **IterateIK3D** ніколи не змінює скручування, воно не виправляється методом :ref:`set_joint_rotation_axis()<class_IterateIK3D_method_set_joint_rotation_axis>`, навіть якщо :ref:`is_joint_using_rest_for_limitation()<class_IterateIK3D_method_is_joint_using_rest_for_limitation>` має значення ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -395,11 +395,11 @@ In here, the reference pose is the bone pose immediately before processing IK.
 
 |void| **set_joint_use_rest_for_limitation**\ (\ index\: :ref:`int<class_int>`, joint\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_IterateIK3D_method_set_joint_use_rest_for_limitation>`
 
-Sets whether the limitation and the rotation axis at ``joint`` in the bone chain's joint list are applied based on the :ref:`Skeleton3D.get_bone_rest()<class_Skeleton3D_method_get_bone_rest>`. See also :ref:`set_joint_rotation_axis()<class_IterateIK3D_method_set_joint_rotation_axis>`.
+Установлює, чи застосовуються обмеження й вісь обертання у ``joint`` зі списку з’єднань ланцюга кісток відносно :ref:`Skeleton3D.get_bone_rest()<class_Skeleton3D_method_get_bone_rest>`. Дивіться також :ref:`set_joint_rotation_axis()<class_IterateIK3D_method_set_joint_rotation_axis>`.
 
-\ **Note:** The limitation is applied to the rotation computed by this modifier. If the reference pose is rotated around the same axis, the limitation behaves as if it also limits the rotation of the reference pose. A rotation that this modifier does not change, such as the twist, is not limited.
+\ **Примітка:** Обмеження застосовується до обертання, обчисленого цим модифікатором. Якщо еталонна поза обертається навколо тієї самої осі, обмеження поводиться так, ніби воно також обмежує обертання еталонної пози. Обертання, яке цей модифікатор не змінює, наприклад скручування, не обмежується.
 
-\ **Note:** The rendered gizmo's limitation shape will only respect the reference pose when this option is ``false`` and the modifier is active.
+\ **Примітка:** Форма обмеження, показана гізмо, враховуватиме еталонну позу лише тоді, коли ця опція має значення ``false`` і модифікатор активний.
 
 .. rst-class:: classref-item-separator
 

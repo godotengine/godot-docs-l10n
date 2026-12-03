@@ -23,7 +23,7 @@ Può riprodurre, ripetere, mettere in pausa uno scorrimento attraverso l'audio. 
 Tutorial
 ----------------
 
-- `Demo di generatore audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Demo di generatore audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

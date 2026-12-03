@@ -91,7 +91,7 @@ Si es ``true``, el propio **SubViewportContainer** se considerará como un objet
 - |void| **set_stretch**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_stretch_enabled**\ (\ )
 
-Si es ``true``, el sub-viewport se redimensionará automáticamente al tamaño del control.
+Si es ``true``, el subviewport se redimensionará automáticamente al tamaño del control.
 
 \ **Nota:** Si es ``true``, esto prohibirá cambiar :ref:`SubViewport.size<class_SubViewport_property_size>` de sus hijos manualmente.
 
@@ -110,11 +110,11 @@ Si es ``true``, el sub-viewport se redimensionará automáticamente al tamaño d
 - |void| **set_stretch_shrink**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_stretch_shrink**\ (\ )
 
-Divides the sub-viewport's effective resolution by this value while preserving its scale. This can be used to speed up rendering.
+Divide la resolución efectiva del subviewport por este valor, manteniendo su escala. Esto puede utilizarse para acelerar el renderizado.
 
-For example, a 1280×720 sub-viewport with :ref:`stretch_shrink<class_SubViewportContainer_property_stretch_shrink>` set to ``2`` will be rendered at 640×360 while occupying the same size in the container.
+Por ejemplo, un subportal de 1280 × 720 con :ref:`stretch_shrink<class_SubViewportContainer_property_stretch_shrink>` establecido a ``2`` se renderizará a 640 × 360 mientras ocupe el mismo tamaño en el contenedor.
 
-\ **Note:** :ref:`stretch<class_SubViewportContainer_property_stretch>` must be ``true`` for this property to work.
+\ **Nota:** :ref:`stretch<class_SubViewportContainer_property_stretch>` debe estar establecido en ``true`` para que esta propiedad funcione.
 
 .. rst-class:: classref-section-separator
 

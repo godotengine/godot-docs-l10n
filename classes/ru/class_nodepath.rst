@@ -63,7 +63,7 @@ NodePath
 Обучающие материалы
 --------------------------------------
 
-- `Демо 2D ролевой игры (РПГ) <https://godotengine.org/asset-library/asset/2729>`__
+- `Демо 2D ролевой игры (РПГ) <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

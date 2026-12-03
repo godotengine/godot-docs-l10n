@@ -31,11 +31,11 @@ Tutoriales
 
 - :doc:`Solución de problemas de física <../tutorials/physics/troubleshooting_physics_issues>`
 
-- `Demo de Pruebas de Física en 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo de Pruebas de Física en 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
-- `Demo de Vóxeles en 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -107,7 +107,7 @@ La velocidad lineal constante del cuerpo. Esto no mueve el cuerpo, pero afecta a
 - |void| **set_physics_material_override**\ (\ value\: :ref:`PhysicsMaterial<class_PhysicsMaterial>`\ )
 - :ref:`PhysicsMaterial<class_PhysicsMaterial>` **get_physics_material_override**\ (\ )
 
-El material de la física se sobrescribe para el cuerpo.
+El material de físicas de sobrescritura del cuerpo.
 
 Si se asigna un material a esta propiedad, se utilizará en lugar de cualquier otro material de física, como por ejemplo uno heredado.
 

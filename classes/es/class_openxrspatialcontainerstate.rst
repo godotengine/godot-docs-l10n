@@ -14,7 +14,7 @@ An object representing the state of an OpenXR spatial container.
 Descripción
 ----------------------
 
-The **OpenXRSpatialContainerState** object holds information about the current state of a spatial container, including its visibility, interactability, and bounds mode.
+El objeto **OpenXRSpatialContainerState** contiene información sobre el estado actual de un contenedor espacial, incluida su visibilidad, capacidad de interacción y modo de límites.
 
 .. rst-class:: classref-reftable-group
 
@@ -53,7 +53,7 @@ enum **BoundsMode**: :ref:`🔗<enum_OpenXRSpatialContainerState_BoundsMode>`
 
 :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>` **BOUNDS_MODE_BOUNDED** = ``0``
 
-The spatial container is in bounded mode.
+El contenedor espacial está en modo Bounded.
 
 .. _class_OpenXRSpatialContainerState_constant_BOUNDS_MODE_IMMERSIVE:
 
@@ -78,7 +78,7 @@ Descripciones de métodos
 
 :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>` **get_bounds_mode**\ (\ ) |const| :ref:`🔗<class_OpenXRSpatialContainerState_method_get_bounds_mode>`
 
-Returns the current bounds mode of the spatial container.
+Devuelve el modo de límites actual del contenedor espacial.
 
 .. rst-class:: classref-item-separator
 

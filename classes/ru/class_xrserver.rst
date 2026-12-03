@@ -193,7 +193,7 @@ enum **TrackerType**: :ref:`🔗<enum_XRServer_TrackerType>`
 
 :ref:`TrackerType<enum_XRServer_TrackerType>` **TRACKER_CAMERA** = ``1``
 
-The tracker tracks the position of an XR camera (HMD, external camera, phone camera for phone based AR).
+Трекер отслеживает положение XR-камеры (гарнитуры виртуальной/дополненной реальности, внешней камеры или камеры смартфона — в случае дополненной реальности на базе мобильных устройств).
 
 .. _class_XRServer_constant_TRACKER_CONTROLLER:
 
@@ -473,9 +473,9 @@ enum **RotationMode**: :ref:`🔗<enum_XRServer_RotationMode>`
 
 :ref:`Array<class_Array>`\[:ref:`Transform3D<class_Transform3D>`\] **get_camera_offsets**\ (\ tracker_name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_XRServer_method_get_camera_offsets>`
 
-Gets an array of offset transforms for each view for tracker ``tracker_name``. ``tracker_name`` must refer to an :ref:`XRPositionalTracker<class_XRPositionalTracker>` used as a camera.
+Возвращает массив преобразований смещения для каждого представления, относящегося к трекеру ``tracker_name``. Параметр ``tracker_name`` должен указывать на :ref:`XRPositionalTracker<class_XRPositionalTracker>`, используемый в качестве камеры.
 
-Will check our primary interface first, then check each active interface. Returns empty if no interfaces manage this tracker.
+Сначала выполняется проверка основного интерфейса, затем — каждого из активных интерфейсов. Если ни один из интерфейсов не управляет данным трекером, возвращается пустой массив.
 
 .. rst-class:: classref-item-separator
 
@@ -487,9 +487,9 @@ Will check our primary interface first, then check each active interface. Return
 
 :ref:`Array<class_Array>`\[:ref:`Projection<class_Projection>`\] **get_camera_projections**\ (\ tracker_name\: :ref:`StringName<class_StringName>`, aspect\: :ref:`float<class_float>`, near\: :ref:`float<class_float>`, far\: :ref:`float<class_float>`\ ) :ref:`🔗<class_XRServer_method_get_camera_projections>`
 
-Gets an array of projection matrices for each view for tracker ``tracker_name``. ``tracker_name`` must refer to an :ref:`XRPositionalTracker<class_XRPositionalTracker>` used as a camera.
+Возвращает массив матриц проекции для каждого вида, относящихся к трекеру ``tracker_name``. Параметр ``tracker_name`` должен указывать на :ref:`XRPositionalTracker<class_XRPositionalTracker>`, используемый в качестве камеры.
 
-Will check our primary interface first, then check each active interface. Returns empty if no interfaces manage this tracker.
+Сначала выполняется проверка основного интерфейса, затем — каждого из активных интерфейсов. Если ни один из интерфейсов не управляет данным трекером, возвращается пустой массив.
 
 .. rst-class:: classref-item-separator
 

@@ -401,11 +401,11 @@ enum **TabPosition**: :ref:`🔗<enum_TabContainer_TabPosition>`
 - |void| **set_current_tab**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_current_tab**\ (\ )
 
-The current tab index. When set, this index's :ref:`Control<class_Control>` node's ``visible`` property is set to ``true`` and all others are set to ``false``.
+Індекс поточної вкладки. Після встановлення властивість ``visible`` вузла :ref:`Control<class_Control>` з цим індексом стає ``true``, а всіх інших — ``false``.
 
-A value of ``-1`` means that no tab is selected.
+Значення ``-1`` означає, що жодної вкладки не вибрано.
 
-\ **Note:** Setting this property before the **TabContainer** is in the scene tree will not switch the current tab, even if the index is within bounds (but the property will still be assigned). The actual switch will happen when the container enters the tree.
+\ **Примітка:** Встановлення цієї властивості до додавання **TabContainer** у дерево сцени не перемкне поточну вкладку, навіть якщо індекс допустимий (але властивість усе одно буде призначена). Фактичне перемикання відбудеться, коли контейнер увійде в дерево.
 
 .. rst-class:: classref-item-separator
 
@@ -509,7 +509,7 @@ A value of ``-1`` means that no tab is selected.
 - |void| **set_tab_sizing**\ (\ value\: :ref:`SizingMode<enum_TabBar_SizingMode>`\ )
 - :ref:`SizingMode<enum_TabBar_SizingMode>` **get_tab_sizing**\ (\ )
 
-The sizing strategy used to determine tab widths.
+Стратегія визначення розміру, яка використовується для визначення ширини вкладок.
 
 .. rst-class:: classref-item-separator
 
@@ -1279,7 +1279,7 @@ The sizing strategy used to determine tab widths.
 
 :ref:`AudioStream<class_AudioStream>` **drag_ended_sound** :ref:`🔗<class_TabContainer_theme_sound_drag_ended_sound>`
 
-Played when a tab is done being dragged to rearrange it. Can only be heard if :ref:`drag_to_rearrange_enabled<class_TabContainer_property_drag_to_rearrange_enabled>` is ``true``.
+Відтворюється, коли завершується перетягування вкладки з метою зміни її порядку. Звук чути лише в тому випадку, якщо значення параметра :ref:`drag_to_rearrange_enabled<class_TabContainer_property_drag_to_rearrange_enabled>` дорівнює ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1291,7 +1291,7 @@ Played when a tab is done being dragged to rearrange it. Can only be heard if :r
 
 :ref:`AudioStream<class_AudioStream>` **drag_started_sound** :ref:`🔗<class_TabContainer_theme_sound_drag_started_sound>`
 
-Played when a tab is beginning to be dragged to rearrange it. Can only be heard if :ref:`drag_to_rearrange_enabled<class_TabContainer_property_drag_to_rearrange_enabled>` is ``true``.
+Відтворюється, коли користувач починає перетягувати вкладку для зміни її порядку. Звук чути лише в тому випадку, якщо значення параметра :ref:`drag_to_rearrange_enabled<class_TabContainer_property_drag_to_rearrange_enabled>` дорівнює ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1303,7 +1303,7 @@ Played when a tab is beginning to be dragged to rearrange it. Can only be heard 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_TabContainer_theme_sound_focus_sound>`
 
-Played when this :ref:`TabBar<class_TabBar>` receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Відтворюється, коли цей :ref:`TabBar<class_TabBar>` отримує фокус із клавіатури або геймпада. Фокус, отриманий мишею чи дотиком, не відтворює звук фокусу.
 
 .. rst-class:: classref-item-separator
 
@@ -1315,7 +1315,7 @@ Played when this :ref:`TabBar<class_TabBar>` receives keyboard or gamepad-induce
 
 :ref:`AudioStream<class_AudioStream>` **hover_sound** :ref:`🔗<class_TabContainer_theme_sound_hover_sound>`
 
-Played when a tab is hovered with the mouse.
+Увімкніть, коли вкладка передається мишкою.
 
 .. rst-class:: classref-item-separator
 
@@ -1327,7 +1327,7 @@ Played when a tab is hovered with the mouse.
 
 :ref:`AudioStream<class_AudioStream>` **pressed_disabled_sound** :ref:`🔗<class_TabContainer_theme_sound_pressed_disabled_sound>`
 
-Played when the tab close button is pressed while the tab is disabled, or when pressing the previous/next tab navigation buttons when already at the beginning/end of the list.
+Відтворюється, коли кнопку закриття вкладки натиснуто для вимкненої вкладки або коли натискаються кнопки переходу до попередньої/наступної вкладки, уже перебуваючи на початку/в кінці списку.
 
 .. rst-class:: classref-item-separator
 
@@ -1339,7 +1339,7 @@ Played when the tab close button is pressed while the tab is disabled, or when p
 
 :ref:`AudioStream<class_AudioStream>` **pressed_sound** :ref:`🔗<class_TabContainer_theme_sound_pressed_sound>`
 
-Played when the tab close or previous/next tab navigation buttons are pressed.
+Переглянуто при натисканні кнопки розщеплення.
 
 .. rst-class:: classref-item-separator
 

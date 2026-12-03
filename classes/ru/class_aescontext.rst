@@ -193,9 +193,9 @@ AES режим дешифрования электронной кодовой к
 
 **Устарело:** Extracting the IV state is no longer supported
 
-Returns an empty :ref:`PackedByteArray<class_PackedByteArray>`.
+Возвращает пустой :ref:`PackedByteArray<class_PackedByteArray>`.
 
-\ **Note:** This method used to return the active IV state as modified by one or more :ref:`update()<class_AESContext_method_update>` calls. This is no longer supported.
+\ **Примечание:** Ранее этот метод возвращал текущее состояние вектора инициализации (IV), изменённое в результате одного или нескольких вызовов :ref:`update()<class_AESContext_method_update>`. В настоящее время это не поддерживается.
 
 .. rst-class:: classref-item-separator
 

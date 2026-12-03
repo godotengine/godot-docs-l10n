@@ -29,7 +29,7 @@ Tutoriales
 
 - :doc:`Grabando con micrófono <../tutorials/audio/recording_with_microphone>`
 
-- `Demo de Grabación de Audio con Micrófono <https://godotengine.org/asset-library/asset/2760>`__
+- `Demo de grabación de audio con micrófono <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

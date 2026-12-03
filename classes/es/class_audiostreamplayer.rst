@@ -28,17 +28,17 @@ Si necesitas reproducir audio en una posición específica, utiliza :ref:`AudioS
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
-- `Demo de Dodge The Creeps en 2D <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo de Dodge The Creeps en 2D <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Demo del Cambiador de Dispositivos de Audio <https://godotengine.org/asset-library/asset/2758>`__
+- `Demo de cambio de dispositivos de audio <https://store.godotengine.org/asset/godot-foundation/audio-device-changer-demo/>`__
 
-- `Demo de Generador de Audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Demo de generador de audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
-- `Demo de Grabación de Audio con Micrófono <https://godotengine.org/asset-library/asset/2760>`__
+- `Demo de grabación de audio con micrófono <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
-- `Demo de Visualizador de Espectro de Audio <https://godotengine.org/asset-library/asset/2762>`__
+- `Demo de visualizador de espectro de audio <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

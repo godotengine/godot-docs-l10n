@@ -27,7 +27,7 @@ A 3D convex polyhedron shape, intended for use in physics. Usually used to provi
 Tutoriales
 --------------------
 
-- `Demo de Pruebas de Física en 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo de Pruebas de Física en 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

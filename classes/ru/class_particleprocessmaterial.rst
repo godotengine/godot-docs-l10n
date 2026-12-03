@@ -498,7 +498,7 @@ enum **ParticleFlags**: :ref:`🔗<enum_ParticleProcessMaterial_ParticleFlags>`
 
 :ref:`ParticleFlags<enum_ParticleProcessMaterial_ParticleFlags>` **PARTICLE_FLAG_DAMPING_AS_FRICTION** = ``3``
 
-Use with :ref:`set_particle_flag()<class_ParticleProcessMaterial_method_set_particle_flag>` to set :ref:`particle_flag_damping_as_friction<class_ParticleProcessMaterial_property_particle_flag_damping_as_friction>`.
+Используйте вместе с :ref:`set_particle_flag()<class_ParticleProcessMaterial_method_set_particle_flag>` для установки :ref:`particle_flag_damping_as_friction<class_ParticleProcessMaterial_property_particle_flag_damping_as_friction>`.
 
 .. _class_ParticleProcessMaterial_constant_PARTICLE_FLAG_INHERIT_EMITTER_SCALE:
 
@@ -506,7 +506,7 @@ Use with :ref:`set_particle_flag()<class_ParticleProcessMaterial_method_set_part
 
 :ref:`ParticleFlags<enum_ParticleProcessMaterial_ParticleFlags>` **PARTICLE_FLAG_INHERIT_EMITTER_SCALE** = ``4``
 
-Use with :ref:`set_particle_flag()<class_ParticleProcessMaterial_method_set_particle_flag>` to set :ref:`particle_flag_inherit_emitter_scale<class_ParticleProcessMaterial_property_particle_flag_inherit_emitter_scale>`.
+Используйте вместе с :ref:`set_particle_flag()<class_ParticleProcessMaterial_method_set_particle_flag>`, чтобы задать :ref:`particle_flag_inherit_emitter_scale<class_ParticleProcessMaterial_property_particle_flag_inherit_emitter_scale>`.
 
 .. _class_ParticleProcessMaterial_constant_PARTICLE_FLAG_PRESERVE_COLOR:
 
@@ -514,7 +514,7 @@ Use with :ref:`set_particle_flag()<class_ParticleProcessMaterial_method_set_part
 
 :ref:`ParticleFlags<enum_ParticleProcessMaterial_ParticleFlags>` **PARTICLE_FLAG_PRESERVE_COLOR** = ``5``
 
-Use with :ref:`set_particle_flag()<class_ParticleProcessMaterial_method_set_particle_flag>` to set :ref:`particle_flag_preserve_color<class_ParticleProcessMaterial_property_particle_flag_preserve_color>`.
+Используйте вместе с :ref:`set_particle_flag()<class_ParticleProcessMaterial_method_set_particle_flag>`, чтобы задать :ref:`particle_flag_preserve_color<class_ParticleProcessMaterial_property_particle_flag_preserve_color>`.
 
 .. _class_ParticleProcessMaterial_constant_PARTICLE_FLAG_MAX:
 
@@ -1814,7 +1814,7 @@ enum **CollisionMode**: :ref:`🔗<enum_ParticleProcessMaterial_CollisionMode>`
 - |void| **set_particle_flag**\ (\ particle_flag\: :ref:`ParticleFlags<enum_ParticleProcessMaterial_ParticleFlags>`, enable\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_particle_flag**\ (\ particle_flag\: :ref:`ParticleFlags<enum_ParticleProcessMaterial_ParticleFlags>`\ ) |const|
 
-If ``true``, preserves the color given by manual emission. To use when using :ref:`GPUParticles3D.emit_particle()<class_GPUParticles3D_method_emit_particle>` or when working with subemitters.
+Если задано значение ``true``, сохраняется цвет, установленный при ручной эмиссии. Используется при вызове :ref:`GPUParticles3D.emit_particle()<class_GPUParticles3D_method_emit_particle>` или при работе с субамиттерами (subemitters).
 
 .. rst-class:: classref-item-separator
 

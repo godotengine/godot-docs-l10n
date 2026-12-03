@@ -344,7 +344,7 @@ Constructs a **PackedColorArray** як копія даної **PackedColorArray*
 
 |void| **remove_at**\ (\ index\: :ref:`int<class_int>`\ ) :ref:`🔗<class_PackedColorArray_method_remove_at>`
 
-Removes an element from the array by index. If ``index`` is out-of-bounds or negative, this method fails.
+Видаляє елемент із масиву за індексом. Якщо ``index`` виходить за межі масиву або є від’ємним, метод завершується невдачею.
 
 .. rst-class:: classref-item-separator
 

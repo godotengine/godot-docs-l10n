@@ -9,7 +9,7 @@ AnimationNodeObserverOneShot
 
 **Hereda:** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeOneShot<class_AnimationNodeOneShot>` instances.
+Observador de eventos de las instancias de :ref:`AnimationNodeOneShot<class_AnimationNodeOneShot>`.
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Señales
 
 **fade_in_finished**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_fade_in_finished>`
 
-Emitted when the one-shot has finished fading in. Only emitted if fade-in time is greater than zero.
+Se emite cuando finaliza la transición de entrada gradual (fade-in) de la animación de un solo uso. Solo se emite si el tiempo de entrada gradual es mayor que cero.
 
 .. rst-class:: classref-item-separator
 
@@ -38,7 +38,7 @@ Emitted when the one-shot has finished fading in. Only emitted if fade-in time i
 
 **fade_out_started**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_fade_out_started>`
 
-Emitted when the one-shot has started fading out. Only emitted if fade-out time is greater than zero.
+Se emite cuando comienza la transición de salida gradual (fade-out) de la animación de un solo uso. Solo se emite si el tiempo de salida gradual es mayor que cero.
 
 .. rst-class:: classref-item-separator
 
@@ -50,7 +50,7 @@ Emitted when the one-shot has started fading out. Only emitted if fade-out time 
 
 **finished**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_finished>`
 
-Emitted when the one-shot has finished.
+Se emite cuando finaliza la animación de un solo uso.
 
 .. rst-class:: classref-item-separator
 
@@ -62,7 +62,7 @@ Emitted when the one-shot has finished.
 
 **started**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_started>`
 
-Emitted when the one-shot has started.
+Se emite cuando comienza la animación de un solo uso.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

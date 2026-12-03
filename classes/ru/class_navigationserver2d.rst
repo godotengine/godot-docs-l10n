@@ -16,21 +16,21 @@ NavigationServer2D
 Описание
 ----------------
 
-NavigationServer2D is the server that handles navigation maps, regions, and agents. It does not handle A\* navigation from :ref:`AStar2D<class_AStar2D>` or :ref:`AStarGrid2D<class_AStarGrid2D>`.
+NavigationServer2D — это сервер, который управляет навигационными картами, областями (регионами) и агентами. Он не отвечает за навигацию по алгоритму A\* (реализованную в :ref:`AStar2D<class_AStar2D>` или :ref:`AStarGrid2D<class_AStarGrid2D>`).
 
-Maps are divided into regions, which are composed of navigation polygons. Together, they define the traversable areas in the 2D world.
+Карты разделены на области, состоящие из навигационных многоугольников. В совокупности они определяют проходимые зоны в 2D-мире.
 
-\ **Note:** Most **NavigationServer2D** changes take effect after the next physics frame and not immediately. This includes all changes made to maps, regions, or agents by navigation-related nodes in the scene tree or made through scripts.
+\ **Примечание:** Большинство изменений в **NavigationServer2D** вступают в силу не сразу, а со следующего физического кадра. Это касается любых изменений карт, областей или агентов — как тех, что вносятся узлами навигации в дереве сцены, так и тех, что выполняются через скрипты.
 
-For two regions to be connected to each other, they must share a similar edge. An edge is considered connected to another if both of its two vertices are at a distance less than ``edge_connection_margin`` to the respective other edge's vertex.
+Чтобы две области были соединены друг с другом, у них должно быть общее ребро. Ребро считается соединенным с другим ребром, если обе его вершины находятся на расстоянии менее ``edge_connection_margin`` от соответствующих вершин другого ребра.
 
-You may assign navigation layers to regions with :ref:`region_set_navigation_layers()<class_NavigationServer2D_method_region_set_navigation_layers>`, which then can be checked upon when requesting a path with :ref:`map_get_path()<class_NavigationServer2D_method_map_get_path>`. This can be used to allow or deny certain areas for some objects.
+Областям можно назначить навигационные слои с помощью метода :ref:`region_set_navigation_layers()<class_NavigationServer2D_method_region_set_navigation_layers>`. Эти слои учитываются при запросе пути через :ref:`map_get_path()<class_NavigationServer2D_method_map_get_path>`, что позволяет разрешать или запрещать доступ к определенным зонам для конкретных объектов.
 
-To use the collision avoidance system, you may use agents. You can set an agent's target velocity, then the servers will emit a callback with a modified velocity.
+Для использования системы предотвращения столкновений можно задействовать агентов. Вы задаете целевую скорость агента, а сервер возвращает (через обратный вызов) скорректированное значение скорости.
 
-\ **Note:** The collision avoidance system ignores regions. Using the modified velocity directly may move an agent outside of the traversable area. This is a limitation of the collision avoidance system, any more complex situation may require the use of the physics engine.
+\ **Примечание:** Система предотвращения столкновений не учитывает границы областей. Использование скорректированной скорости может привести к тому, что агент выйдет за пределы проходимой зоны. Это ограничение данной системы; для решения более сложных задач может потребоваться использование физического движка.
 
-This server keeps tracks of any call and executes them during the sync phase. This means that you can request any change to the map, using any thread, without worrying.
+Сервер отслеживает все вызовы и выполняет их на этапе синхронизации. Это означает, что вы можете запрашивать любые изменения карты из любого потока, не опасаясь возникновения проблем.
 
 .. rst-class:: classref-introduction-group
 
@@ -39,7 +39,7 @@ This server keeps tracks of any call and executes them during the sync phase. Th
 
 - :doc:`Использование NavigationServer <../tutorials/navigation/navigation_using_navigationservers>`
 
-- `Навигационный полигон 2D Демо <https://godotengine.org/asset-library/asset/2722>`__
+- `Навигационный полигон 2D Демо <https://store.godotengine.org/asset/godot-foundation/navigation-polygon-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -828,7 +828,7 @@ enum **ProcessInfo**: :ref:`🔗<enum_NavigationServer2D_ProcessInfo>`
 
 |void| **agent_set_time_horizon_agents**\ (\ agent\: :ref:`RID<class_RID>`, time_horizon\: :ref:`float<class_float>`\ ) :ref:`🔗<class_NavigationServer2D_method_agent_set_time_horizon_agents>`
 
-The minimal amount of time for which the agent's velocities that are computed by the simulation are safe with respect to other agents. The larger this number, the sooner this agent will respond to the presence of other agents, but the less freedom this agent has in choosing its velocities. A too high value will slow down agent movement considerably. Must be positive.
+Минимальный промежуток времени, в течение которого скорости агента, рассчитанные в ходе симуляции, остаются безопасными по отношению к другим агентам. Чем больше это значение, тем раньше агент начнет реагировать на присутствие других агентов, однако при этом у него останется меньше свободы в выборе скорости. Слишком большое значение приведет к значительному замедлению движения агента. Должно быть положительным числом.
 
 .. rst-class:: classref-item-separator
 
@@ -840,7 +840,7 @@ The minimal amount of time for which the agent's velocities that are computed by
 
 |void| **agent_set_time_horizon_obstacles**\ (\ agent\: :ref:`RID<class_RID>`, time_horizon\: :ref:`float<class_float>`\ ) :ref:`🔗<class_NavigationServer2D_method_agent_set_time_horizon_obstacles>`
 
-The minimal amount of time for which the agent's velocities that are computed by the simulation are safe with respect to static avoidance obstacles. The larger this number, the sooner this agent will respond to the presence of static avoidance obstacles, but the less freedom this agent has in choosing its velocities. A too high value will slow down agent movement considerably. Must be positive.
+Минимальный промежуток времени, в течение которого скорости агента, рассчитанные в ходе симуляции, остаются безопасными с точки зрения обхода статических препятствий. Чем больше это значение, тем раньше агент начнет реагировать на статические препятствия, однако при этом у него останется меньше свободы в выборе скорости. Слишком большое значение приведет к значительному замедлению движения агента. Должно быть положительным числом.
 
 .. rst-class:: classref-item-separator
 
@@ -852,7 +852,7 @@ The minimal amount of time for which the agent's velocities that are computed by
 
 |void| **agent_set_velocity**\ (\ agent\: :ref:`RID<class_RID>`, velocity\: :ref:`Vector2<class_Vector2>`\ ) :ref:`🔗<class_NavigationServer2D_method_agent_set_velocity>`
 
-Sets ``velocity`` as the new wanted velocity for the specified ``agent``. The avoidance simulation will try to achieve this velocity if possible, but will adjust it to avoid colliding with other agents and obstacles. When an agent is teleported to a new position far away, use :ref:`agent_set_velocity_forced()<class_NavigationServer2D_method_agent_set_velocity_forced>` instead to reset the internal velocity state.
+Устанавливает ``velocity`` в качестве новой желаемой скорости для указанного ``agent``. Система моделирования обхода препятствий постарается обеспечить эту скорость, однако при необходимости скорректирует её, чтобы избежать столкновений с другими агентами или препятствиями. Если агент перемещается (телепортируется) в новую, значительно удалённую позицию, используйте вместо этого метод :ref:`agent_set_velocity_forced()<class_NavigationServer2D_method_agent_set_velocity_forced>`, чтобы сбросить внутреннее состояние скорости.
 
 .. rst-class:: classref-item-separator
 
@@ -1154,7 +1154,7 @@ Sets ``velocity`` as the new wanted velocity for the specified ``agent``. The av
 
 |void| **link_set_navigation_layers**\ (\ link\: :ref:`RID<class_RID>`, navigation_layers\: :ref:`int<class_int>`\ ) :ref:`🔗<class_NavigationServer2D_method_link_set_navigation_layers>`
 
-Sets the given ``link``'s navigation layers to ``navigation_layers``. This allows selecting links from a path request (when using :ref:`map_get_path()<class_NavigationServer2D_method_map_get_path>`).
+Устанавливает для указанного ``link`` навигационные слои ``navigation_layers``. Это позволяет выбирать связи при запросе пути (при использовании :ref:`map_get_path()<class_NavigationServer2D_method_map_get_path>`).
 
 .. rst-class:: classref-item-separator
 
@@ -1216,13 +1216,13 @@ Sets the given ``link``'s navigation layers to ``navigation_layers``. This allow
 
 **Устарело:** This method is no longer supported, as it is incompatible with asynchronous updates. It can only be used in a single-threaded context, at your own risk.
 
-This function immediately forces synchronization of the specified navigation ``map`` :ref:`RID<class_RID>`. By default navigation maps are only synchronized at the end of each physics frame. This function can be used to immediately (re)calculate all the navigation meshes and region connections of the navigation map. This makes it possible to query a navigation path for a changed map immediately and in the same frame (multiple times if needed).
+Эта функция принудительно и немедленно выполняет синхронизацию указанной навигационной карты ``map`` через её :ref:`RID<class_RID>`. По умолчанию синхронизация навигационных карт происходит только в конце каждого физического кадра. Данную функцию можно использовать для мгновенного (пере)расчёта всех навигационных сеток (navigation meshes) и соединений между областями (regions) навигационной карты. Это позволяет запрашивать навигационный путь для изменённой карты сразу же, в рамках того же самого кадра (при необходимости — даже несколько раз).
 
-Due to technical restrictions the current NavigationServer command queue will be flushed. This means all already queued update commands for this physics frame will be executed, even those intended for other maps, regions, and agents not part of the specified map. The expensive computation of the navigation meshes and region connections of a map will only be done for the specified map. Other maps will receive the normal synchronization at the end of the physics frame. Should the specified map receive changes after the forced update it will update again as well when the other maps receive their update.
+Из-за технических ограничений текущая очередь команд ``NavigationServer`` будет принудительно обработана (очищена). Это означает, что все уже поставленные в очередь команды обновления для текущего физического кадра будут выполнены — включая те, что относятся к другим картам, областям или агентам, не входящим в состав указанной карты. При этом ресурсоёмкие вычисления навигационных сеток и соединений выполняются только для той карты, которая была указана. Для остальных карт синхронизация пройдёт в обычном режиме — в конце физического кадра. Если после такого принудительного обновления в указанную карту будут внесены новые изменения, она обновится повторно — вместе с остальными картами.
 
-Avoidance processing and dispatch of the ``safe_velocity`` signals is unaffected by this function and continues to happen for all maps and agents at the end of the physics frame.
+Обработка механизмов обхода препятствий (avoidance) и отправка сигналов ``safe_velocity`` данной функцией не затрагиваются; они, как и прежде, будут выполняться для всех карт и агентов в конце физического кадра.
 
-\ **Note:** With great power comes great responsibility. This function should only be used by users that really know what they are doing and have a good reason for it. Forcing an immediate update of a navigation map requires locking the NavigationServer and flushing the entire NavigationServer command queue. Not only can this severely impact the performance of a game but it can also introduce bugs if used inappropriately without much foresight.
+\ **Примечание:** Большая сила — это большая ответственность. Эту функцию следует использовать только тем, кто точно понимает, что делает, и имеет для этого веские основания. Принудительное обновление навигационной карты требует блокировки NavigationServer и полной очистки его очереди команд. Это может не только существенно снизить производительность игры, но и привести к возникновению ошибок, если использовать функцию необдуманно.
 
 .. rst-class:: classref-item-separator
 
@@ -1234,7 +1234,7 @@ Avoidance processing and dispatch of the ``safe_velocity`` signals is unaffected
 
 :ref:`Array<class_Array>`\[:ref:`RID<class_RID>`\] **map_get_agents**\ (\ map\: :ref:`RID<class_RID>`\ ) |const| :ref:`🔗<class_NavigationServer2D_method_map_get_agents>`
 
-Returns all navigation agent :ref:`RID<class_RID>`\ s that are currently assigned to the requested navigation ``map``.
+Возвращает все :ref:`RID<class_RID>` навигационных агентов, которые в данный момент назначены на указанную навигационную ``map``.
 
 .. rst-class:: classref-item-separator
 
@@ -1332,7 +1332,7 @@ Returns all navigation agent :ref:`RID<class_RID>`\ s that are currently assigne
 
 :ref:`float<class_float>` **map_get_merge_rasterizer_cell_scale**\ (\ map\: :ref:`RID<class_RID>`\ ) |const| :ref:`🔗<class_NavigationServer2D_method_map_get_merge_rasterizer_cell_scale>`
 
-Returns the map's internal merge rasterizer cell scale.
+Возвращает масштаб ячейки внутреннего растризатора слияния для карты.
 
 .. rst-class:: classref-item-separator
 
@@ -1384,7 +1384,7 @@ Returns the map's internal merge rasterizer cell scale.
 
 :ref:`Array<class_Array>`\[:ref:`RID<class_RID>`\] **map_get_regions**\ (\ map\: :ref:`RID<class_RID>`\ ) |const| :ref:`🔗<class_NavigationServer2D_method_map_get_regions>`
 
-Returns all navigation region :ref:`RID<class_RID>`\ s that are currently assigned to the requested navigation ``map``.
+Возвращает все идентификаторы :ref:`RID<class_RID>` регионов навигации, которые в данный момент назначены запрашиваемой навигационной карте ``map``.
 
 .. rst-class:: classref-item-separator
 
@@ -1636,7 +1636,7 @@ Returns all navigation region :ref:`RID<class_RID>`\ s that are currently assign
 
 |void| **obstacle_set_avoidance_layers**\ (\ obstacle\: :ref:`RID<class_RID>`, layers\: :ref:`int<class_int>`\ ) :ref:`🔗<class_NavigationServer2D_method_obstacle_set_avoidance_layers>`
 
-Sets the given ``obstacle``'s avoidance layers to ``layers``.
+Устанавливает для указанного ``obstacle`` слои обхода препятствий, равные ``layers``.
 
 .. rst-class:: classref-item-separator
 
@@ -2118,9 +2118,9 @@ Sets the given ``obstacle``'s avoidance layers to ``layers``.
 
 :ref:`PackedVector2Array<class_PackedVector2Array>` **simplify_path**\ (\ path\: :ref:`PackedVector2Array<class_PackedVector2Array>`, epsilon\: :ref:`float<class_float>`\ ) :ref:`🔗<class_NavigationServer2D_method_simplify_path>`
 
-Returns a simplified version of ``path`` with less critical path points removed. The simplification amount is in world units and controlled by ``epsilon``. The simplification uses a variant of Ramer-Douglas-Peucker algorithm for curve point decimation.
+Возвращает упрощенную версию ``path``, из которой удалены менее значимые точки пути. Степень упрощения задается в мировых единицах измерения и регулируется параметром ``epsilon``. Для прореживания точек кривой используется вариация алгоритма Рамера — Дугласа — Пекера.
 
-Path simplification can be helpful to mitigate various path following issues that can arise with certain agent types and script behaviors. E.g. "steering" agents or avoidance in "open fields".
+Упрощение пути может помочь в решении различных проблем, возникающих при следовании по маршруту — например, в случаях использования определенных типов агентов или специфических сценариев их поведения (в частности, при управлении движением агентов или при обходе препятствий на открытых пространствах).
 
 .. rst-class:: classref-item-separator
 

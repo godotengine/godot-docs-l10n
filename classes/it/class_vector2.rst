@@ -33,7 +33,7 @@ Tutorial
 
 - `3Blue1Brown Essence of Linear Algebra <https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab>`__
 
-- `Demo di trasformazione di matrice <https://godotengine.org/asset-library/asset/2787>`__
+- `Demo di trasformazione di matrice <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
 - `Tutte le demo 2D <https://github.com/godotengine/godot-demo-projects/tree/master/2d>`__
 

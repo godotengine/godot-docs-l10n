@@ -719,7 +719,7 @@ NavigationAgent3D
 - |void| **set_simplify_epsilon**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_simplify_epsilon**\ (\ )
 
-The path simplification amount in world units.
+Степень упрощения пути в мировых единицах.
 
 .. rst-class:: classref-item-separator
 
@@ -793,7 +793,7 @@ The path simplification amount in world units.
 - |void| **set_time_horizon_agents**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_time_horizon_agents**\ (\ )
 
-The minimal amount of time for which this agent's velocities, that are computed with the collision avoidance algorithm, are safe with respect to other agents. The larger the number, the sooner the agent will respond to other agents, but less freedom in choosing its velocities. A too high value will slow down agent movement considerably. Must be positive.
+Минимальный промежуток времени, в течение которого скорости этого агента, рассчитанные с помощью алгоритма предотвращения столкновений, безопасны по отношению к другим агентам. Чем больше число, тем быстрее агент будет реагировать на действия других агентов, но меньше свободы в выборе скорости. Слишком высокое значение значительно замедлит движение агента. Должно быть позитивным.
 
 .. rst-class:: classref-item-separator
 
@@ -810,7 +810,7 @@ The minimal amount of time for which this agent's velocities, that are computed 
 - |void| **set_time_horizon_obstacles**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_time_horizon_obstacles**\ (\ )
 
-The minimal amount of time for which this agent's velocities, that are computed with the collision avoidance algorithm, are safe with respect to static avoidance obstacles. The larger the number, the sooner the agent will respond to static avoidance obstacles, but less freedom in choosing its velocities. A too high value will slow down agent movement considerably. Must be positive.
+Минимальный промежуток времени, в течение которого скорости агента, рассчитанные с помощью алгоритма предотвращения столкновений, остаются безопасными относительно статических препятствий. Чем больше это значение, тем раньше агент начнет реагировать на статические препятствия, однако при этом у него останется меньше свободы в выборе скорости. Слишком высокое значение приведет к значительному замедлению движения агента. Должно быть положительным числом.
 
 .. rst-class:: classref-item-separator
 
@@ -899,7 +899,7 @@ The minimal amount of time for which this agent's velocities, that are computed 
 
 :ref:`PackedVector3Array<class_PackedVector3Array>` **get_current_navigation_path**\ (\ ) |const| :ref:`🔗<class_NavigationAgent3D_method_get_current_navigation_path>`
 
-Returns this agent's current path from start to finish in global coordinates. The path only updates when the target position is changed or the agent requires a repath. The path array is not intended to be used in direct path movement as the agent has its own internal path logic that would get corrupted by changing the path array manually. Use the intended :ref:`get_next_path_position()<class_NavigationAgent3D_method_get_next_path_position>` once every physics frame to receive the next path point for the agent's movement as this function also updates the internal path logic.
+Возвращает текущий путь агента от начала до конца в глобальных координатах. Путь обновляется только при изменении целевой позиции или в том случае, если агенту требуется перестроение пути. Массив, содержащий путь, не предназначен для прямого использования при перемещении агента: у агента имеется собственная внутренняя логика обработки пути, которая может быть нарушена при внесении ручных изменений в этот массив. Для получения следующей точки пути, по которой должен двигаться агент, используйте метод :ref:`get_next_path_position()<class_NavigationAgent3D_method_get_next_path_position>` (вызывая его один раз за каждый физический кадр) — это также обеспечит корректное обновление внутренней логики пути.
 
 .. rst-class:: classref-item-separator
 

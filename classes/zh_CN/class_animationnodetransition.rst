@@ -14,46 +14,46 @@ AnimationNodeTransition
 描述
 ----
 
-Simple state machine for cases which don't require a more advanced :ref:`AnimationNodeStateMachine<class_AnimationNodeStateMachine>`. Animations can be connected to the inputs and transition times can be specified.
+适用于不需要更高级 :ref:`AnimationNodeStateMachine<class_AnimationNodeStateMachine>` 的情况的简单状态机。可以将动画连接到输入，还可以指定过渡时间。
 
-After setting the request and changing the animation playback, the transition node automatically clears the request on the next process frame by setting its ``transition_request`` value to empty.
+设置请求并更改动画播放后，过渡节点会在下一个处理帧中通过将其 ``transition_request`` 值设置为空，来自动清除请求。
 
-\ **Note:** When using a cross-fade, ``current_state`` and ``current_index`` change to the next state immediately after the cross-fade begins.
+\ **注意：**\ 使用交叉淡入淡出时，\ ``current_state`` 和 ``current_index`` 在交叉淡入淡出开始后立即更改为下一个状态。
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    # Play child animation connected to "state_2" port.
+    # 播放连接到 “state_2” 端口的子动画。
     animation_tree.set("parameters/Transition/transition_request", "state_2")
-    # Alternative syntax (same result as above).
+    # 替代语法（与上述结果相同）。
     animation_tree["parameters/Transition/transition_request"] = "state_2"
 
-    # Get current state name (read-only).
+    # 获取当前状态名称（只读）。
     animation_tree.get("parameters/Transition/current_state")
-    # Alternative syntax (same result as above).
+    # 替代语法（与上述结果相同）。
     animation_tree["parameters/Transition/current_state"]
 
-    # Get current state index (read-only).
-    animation_tree.get("parameters/Transition/current_index")
-    # Alternative syntax (same result as above).
+    # 获取当前状态索引（只读）。
+    animation_tree.get("parameters/Transition/current_index"))
+    # 替代语法（与上述结果相同）。
     animation_tree["parameters/Transition/current_index"]
 
  .. code-tab:: csharp
 
-    // Play child animation connected to "state_2" port.
+    // 播放连接到 “state_2” 端口的子动画。
     animationTree.Set("parameters/Transition/transition_request", "state_2");
 
-    // Get current state name (read-only).
+    // 获取当前状态名称（只读）。
     animationTree.Get("parameters/Transition/current_state");
 
-    // Get current state index (read-only).
+    // 获取当前状态索引（只读）。
     animationTree.Get("parameters/Transition/current_index");
 
 
 
-Optionally, signals can be used by setting an :ref:`AnimationNodeObserverTransition<class_AnimationNodeObserverTransition>` through :ref:`AnimationTree<class_AnimationTree>`.
+可选地，信号可以通过 :ref:`AnimationTree<class_AnimationTree>` 设置 :ref:`AnimationNodeObserverTransition<class_AnimationNodeObserverTransition>` 来使用。
 
 
 .. tabs::
@@ -77,9 +77,9 @@ Optionally, signals can be used by setting an :ref:`AnimationNodeObserverTransit
 
 - :doc:`使用 AnimationTree <../tutorials/animation/animation_tree>`
 
-- `3D 平台跳跃演示 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳跃演示 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `第三人称射击（TPS）演示 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人称射击（TPS）演示 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

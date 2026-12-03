@@ -368,7 +368,7 @@ enum **ScriptExportMode**: :ref:`🔗<enum_EditorExportPreset_ScriptExportMode>`
 
 :ref:`String<class_String>` **get_encryption_key**\ (\ ) |const| :ref:`🔗<class_EditorExportPreset_method_get_encryption_key>`
 
-Returns PCK encryption key. This will only return the value set in the export preset and not the value of the ``GODOT_SCRIPT_ENCRYPTION_KEY`` environment variable. See also :ref:`resolve_encryption_key()<class_EditorExportPreset_method_resolve_encryption_key>`.
+Возвращает ключ шифрования PCK. Метод возвращает только значение, заданное в пресете экспорта; значение переменной окружения ``GODOT_SCRIPT_ENCRYPTION_KEY`` при этом не учитывается. См. также :ref:`resolve_encryption_key()<class_EditorExportPreset_method_resolve_encryption_key>`.
 
 .. rst-class:: classref-item-separator
 
@@ -574,7 +574,7 @@ Returns PCK encryption key. This will only return the value set in the export pr
 
 :ref:`PackedByteArray<class_PackedByteArray>` **resolve_encryption_key**\ (\ ) :ref:`🔗<class_EditorExportPreset_method_resolve_encryption_key>`
 
-Returns PCK encryption key as a :ref:`PackedByteArray<class_PackedByteArray>`. If the ``GODOT_SCRIPT_ENCRYPTION_KEY`` environment variable is set, this will return that key instead of the key set in the export preset. See also :ref:`get_encryption_key()<class_EditorExportPreset_method_get_encryption_key>`.
+Возвращает ключ шифрования PCK в виде :ref:`PackedByteArray<class_PackedByteArray>`. Если задана переменная окружения ``GODOT_SCRIPT_ENCRYPTION_KEY``, то будет возвращён именно этот ключ, а не тот, что указан в пресете экспорта. См. также :ref:`get_encryption_key()<class_EditorExportPreset_method_get_encryption_key>`.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

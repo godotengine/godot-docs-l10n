@@ -151,11 +151,11 @@ AreaLight3D
 - |void| **set_area_texture**\ (\ value\: :ref:`Texture2D<class_Texture2D>`\ )
 - :ref:`Texture2D<class_Texture2D>` **get_area_texture**\ (\ )
 
-An optional texture to use as a light source. Changing the texture at runtime might impact performance, as it needs to be drawn to the area light atlas with filtered mipmaps.
+Дополнительная текстура, используемая в качестве источника света. Смена текстуры во время выполнения (runtime) может негативно повлиять на производительность, поскольку её необходимо отрисовать в атлас источников света (area light atlas) с применением фильтрованных мип-карт (mipmaps).
 
-If no texture is assigned, the area light emits uniform light across its surface.
+Если текстура не назначена, источник света излучает равномерный свет по всей своей поверхности.
 
-\ **Note:** Area light textures are only supported in the Forward+ and Mobile rendering methods, not Compatibility. To reduce the performance impact of switching textures at runtime, make sure each dimension of an area texture is either a multiple of 128 pixels, or a power of two. This removes the need for a scaling pass, which slows down texture changes. The textures don't necessarily have to be square to be optimal. Examples of optimal texture sizes include 32×64, 128×128, and 256×384.
+\ **Примечание:** Текстуры для источников света этого типа поддерживаются только в методах рендеринга Forward+ и Mobile; в режиме Compatibility они не работают. Чтобы снизить влияние смены текстур на производительность, убедитесь, что каждый из размеров текстуры кратен 128 пикселям или является степенью двойки. Это позволяет избежать этапа масштабирования, который замедляет процесс смены текстур. Для достижения оптимальной производительности текстуры не обязательно должны быть квадратными. Примеры оптимальных размеров: 32×64, 128×128, 256×384.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

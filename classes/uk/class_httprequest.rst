@@ -14,15 +14,15 @@ HTTPRequest
 Опис
 --------
 
-A node with the ability to send HTTP requests. Uses :ref:`HTTPClient<class_HTTPClient>` internally.
+Вузол із можливістю надсилання HTTP-запитів. Внутрішньо використовує :ref:`HTTPClient<class_HTTPClient>`.
 
-Can be used to make HTTP requests, i.e. download or upload files or web content via HTTP.
+Може використовуватися для надсилання HTTP-запитів, тобто для завантаження або вивантаження файлів чи веб-вмісту через HTTP.
 
-\ **Warning:** See the notes and warnings on :ref:`HTTPClient<class_HTTPClient>` for limitations, especially regarding TLS security.
+\ **Попередження:** Ознайомтеся з примітками та попередженнями щодо :ref:`HTTPClient<class_HTTPClient>`, щоб дізнатися про обмеження, особливо стосовно безпеки TLS.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примітка:** Під час експортування на Android переконайтеся, що у налаштуваннях експорту для Android увімкнено дозвіл ``INTERNET`` перед експортуванням проєкту або використанням розгортання одним кліком. Інакше будь-яка мережева комунікація буде заблокована Android.
 
-\ **Example:** Contact a REST API and print one of its returned fields:
+\ **Приклад:** Зверніться до REST API та виведіть одне з повернутих полів:
 
 
 .. tabs::
@@ -100,7 +100,7 @@ Can be used to make HTTP requests, i.e. download or upload files or web content 
 
 
 
-\ **Example:** Load an image using **HTTPRequest** and display it:
+\ **Приклад:** Завантажте зображення за допомогою **HTTPRequest** і відобразіть його:
 
 
 .. tabs::
@@ -176,7 +176,7 @@ Can be used to make HTTP requests, i.e. download or upload files or web content 
 
 
 
-\ **Note:** **HTTPRequest** nodes will automatically handle decompression of response bodies. An ``Accept-Encoding`` header will be automatically added to each of your requests, unless one is already specified. Any response with a ``Content-Encoding: gzip`` header will automatically be decompressed and delivered to you as uncompressed bytes.
+\ **Примітка:** Вузли **HTTPRequest** автоматично розпаковують тіло відповіді. Заголовок ``Accept-Encoding`` автоматично додаватиметься до кожного вашого запиту, якщо він ще не вказаний. Будь-яка відповідь із заголовком ``Content-Encoding: gzip`` автоматично розпаковуватиметься та надсилатиметься вам у вигляді нестиснених байтів.
 
 .. rst-class:: classref-introduction-group
 
@@ -430,9 +430,9 @@ HTTPRequest не може писати на файл завантаження.
 - |void| **set_append_to_download_file**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_appending_to_download_file**\ (\ )
 
-If ``true`` and the server responds with HTTP status code ``206 Partial Content``, the response body will be appended to the existing :ref:`download_file<class_HTTPRequest_property_download_file>` instead of overwriting it. If the server responds with ``200 OK`` (e.g. if it does not support range requests), the file will be overwritten as usual.
+Якщо ``true`` і сервер відповідає кодом стану HTTP ``206 Partial Content``, тіло відповіді буде дописано до наявного :ref:`download_file<class_HTTPRequest_property_download_file>` замість його перезапису. Якщо сервер відповідає ``200 OK`` (наприклад, якщо він не підтримує запити діапазону), файл буде перезаписано як звичайно.
 
-This is useful for resuming interrupted downloads when used together with an HTTP ``Range`` header in the request. See also :ref:`keep_partial_download<class_HTTPRequest_property_keep_partial_download>`.
+Це корисно для відновлення перерваних завантажень разом із HTTP-заголовком ``Range`` у запиті. Дивіться також :ref:`keep_partial_download<class_HTTPRequest_property_keep_partial_download>`.
 
 .. rst-class:: classref-item-separator
 
@@ -502,9 +502,9 @@ This is useful for resuming interrupted downloads when used together with an HTT
 - |void| **set_keep_partial_download**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_keeping_partial_download**\ (\ )
 
-If ``true``, the partially downloaded file set via :ref:`download_file<class_HTTPRequest_property_download_file>` will not be deleted when the request fails or is canceled. This allows resuming an interrupted download later by sending a new request with an HTTP ``Range`` header and :ref:`append_to_download_file<class_HTTPRequest_property_append_to_download_file>` set to ``true``.
+Якщо ``true``, частково завантажений файл, заданий через :ref:`download_file<class_HTTPRequest_property_download_file>`, не видалятиметься, коли запит завершується помилкою або скасовується. Це дає змогу пізніше продовжити перерване завантаження, надіславши новий запит із HTTP-заголовком ``Range`` і встановивши :ref:`append_to_download_file<class_HTTPRequest_property_append_to_download_file>` у ``true``.
 
-If ``false`` (the default), incomplete download files are automatically deleted on failure or cancellation.
+Якщо ``false`` (типове значення), незавершені файли завантаження автоматично видаляються у разі помилки або скасування.
 
 .. rst-class:: classref-item-separator
 

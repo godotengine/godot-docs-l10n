@@ -81,9 +81,9 @@ enum **DrawableFormat**: :ref:`🔗<enum_DrawableTexture2D_DrawableFormat>`
 
 :ref:`DrawableFormat<enum_DrawableTexture2D_DrawableFormat>` **DRAWABLE_FORMAT_RGBA8_SRGB** = ``1``
 
-OpenGL texture format RGBA with four components, each with a bitdepth of 8.
+Формат текстуры OpenGL — RGBA, состоящий из четырех компонентов, каждый из которых имеет разрядность 8 бит.
 
-When drawn to, a linear to sRGB color encoding conversion is performed.
+При записи данных в такую текстуру выполняется преобразование цветового кодирования из линейного пространства в sRGB.
 
 .. _class_DrawableTexture2D_constant_DRAWABLE_FORMAT_RGBAH:
 

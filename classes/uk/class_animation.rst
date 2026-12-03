@@ -357,9 +357,9 @@ enum **InterpolationType**: :ref:`🔗<enum_Animation_InterpolationType>`
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_CUBIC** = ``2``
 
-Cubic interpolation. This looks smoother than linear interpolation, but is more expensive to interpolate. Stick to :ref:`INTERPOLATION_LINEAR<class_Animation_constant_INTERPOLATION_LINEAR>` for complex 3D animations imported from external software, even if it requires using a higher animation framerate in return.
+Кубічна інтерполяція. Вона виглядає плавніше за лінійну, але потребує більше обчислень. Для складних 3D-анімацій, імпортованих із зовнішніх програм, варто використовувати :ref:`INTERPOLATION_LINEAR<class_Animation_constant_INTERPOLATION_LINEAR>`, навіть якщо натомість доведеться застосувати вищу частоту кадрів анімації.
 
-\ **Note:** If the last and first keys have different values and are close to the ends of the track, a huge overshoot in interpolation may occur if :ref:`track_set_interpolation_loop_wrap()<class_Animation_method_track_set_interpolation_loop_wrap>` is set to ``true``.
+\ **Примітка:** Якщо останній і перший ключі мають різні значення та розташовані близько до кінців доріжки, під час інтерполяції може виникнути значний викид, якщо :ref:`track_set_interpolation_loop_wrap()<class_Animation_method_track_set_interpolation_loop_wrap>` має значення ``true``.
 
 .. _class_Animation_constant_INTERPOLATION_LINEAR_ANGLE:
 
@@ -387,7 +387,7 @@ Cubic interpolation. This looks smoother than linear interpolation, but is more 
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_MAKIMA** = ``5``
 
-Modified Akima interpolation. Like :ref:`INTERPOLATION_CUBIC<class_Animation_constant_INTERPOLATION_CUBIC>`, this produces a smooth curve through the keys, but it overshoots less and stays flat where three or more adjacent keys have the same value. It uses two keys on each side of the current segment, so it is slightly more expensive than cubic interpolation.
+Модифікована інтерполяція Акіми. Як і :ref:`INTERPOLATION_CUBIC<class_Animation_constant_INTERPOLATION_CUBIC>`, вона створює плавну криву через ключі, але менше виходить за межі значень і залишається пласкою там, де три або більше сусідніх ключів мають однакове значення. Вона використовує по два ключі з кожного боку поточного сегмента, тому трохи дорожча за кубічну інтерполяцію.
 
 .. _class_Animation_constant_INTERPOLATION_MAKIMA_ANGLE:
 
@@ -395,9 +395,9 @@ Modified Akima interpolation. Like :ref:`INTERPOLATION_CUBIC<class_Animation_con
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_MAKIMA_ANGLE** = ``6``
 
-Modified Akima interpolation with shortest path rotation.
+Лінійна інтерполяція з обертанням по найкоротшому шляху.
 
-\ **Note:** The result value is always normalized and may not match the key value.
+\ **Примітка:** Значення результату завжди нормалізоване і може не збігатися зі значенням ключа.
 
 .. rst-class:: classref-item-separator
 
@@ -908,9 +908,9 @@ enum **FindMode**: :ref:`🔗<enum_Animation_FindMode>`
 
 :ref:`float<class_float>` **blend_shape_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_blend_shape_track_interpolate>`
 
-Returns the interpolated blend shape value at the given time (in seconds). The ``track_idx`` must be the index of a blend shape track.
+Повертає інтерпольоване значення форми змішування в заданий момент часу (у секундах). ``track_idx`` має бути індексом доріжки форми змішування.
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **Примітка:** Якщо ``backward`` має значення ``true``, ключі отримуються на зворотній часовій шкалі. Див. також :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1116,9 +1116,9 @@ Returns the interpolated blend shape value at the given time (in seconds). The `
 
 :ref:`Vector3<class_Vector3>` **position_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_position_track_interpolate>`
 
-Returns the interpolated position value at the given time (in seconds). The ``track_idx`` must be the index of a 3D position track.
+Повертає інтерпольоване значення позиції в заданий момент часу (у секундах). ``track_idx`` має бути індексом доріжки 3D-позиції.
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **Примітка:** Якщо ``backward`` має значення ``true``, ключі отримуються на зворотній часовій шкалі. Див. також :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1166,9 +1166,9 @@ Returns the interpolated position value at the given time (in seconds). The ``tr
 
 :ref:`Quaternion<class_Quaternion>` **rotation_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_rotation_track_interpolate>`
 
-Returns the interpolated rotation value at the given time (in seconds). The ``track_idx`` must be the index of a 3D rotation track.
+Повертає інтерпольоване значення обертання в заданий момент часу (у секундах). ``track_idx`` має бути індексом доріжки 3D-обертання.
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **Примітка:** Якщо ``backward`` має значення ``true``, ключі отримуються на зворотній часовій шкалі. Див. також :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1192,9 +1192,9 @@ Returns the interpolated rotation value at the given time (in seconds). The ``tr
 
 :ref:`Vector3<class_Vector3>` **scale_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_scale_track_interpolate>`
 
-Returns the interpolated scale value at the given time (in seconds). The ``track_idx`` must be the index of a 3D scale track.
+Повертає інтерпольоване значення масштабу в заданий момент часу (у секундах). ``track_idx`` має бути індексом доріжки 3D-масштабу.
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **Примітка:** Якщо ``backward`` має значення ``true``, ключі отримуються на зворотній часовій шкалі. Див. також :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1464,9 +1464,9 @@ Returns the interpolated scale value at the given time (in seconds). The ``track
 
 |void| **track_set_interpolation_loop_wrap**\ (\ track_idx\: :ref:`int<class_int>`, interpolation\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_Animation_method_track_set_interpolation_loop_wrap>`
 
-If ``true``, the track at ``track_idx`` wraps the interpolation loop.
+Якщо ``true``, доріжка з індексом ``track_idx`` зациклює інтерполяцію.
 
-\ **Note:** If ``interpolation`` is ``true``, the animation interpolates between the last and first key of the track. If the last key is placed exactly at the end of the animation, it is ignored as being placed outside the looped animation range.
+\ **Примітка:** Якщо ``interpolation`` має значення ``true``, анімація інтерполюється між останнім і першим ключем доріжки. Якщо останній ключ розміщено точно в кінці анімації, його буде проігноровано як такий, що лежить поза діапазоном зацикленої анімації.
 
 .. rst-class:: classref-item-separator
 
@@ -1564,11 +1564,11 @@ If ``true``, the track at ``track_idx`` wraps the interpolation loop.
 
 :ref:`Variant<class_Variant>` **value_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_value_track_interpolate>`
 
-Returns the interpolated value at the given time (in seconds). The ``track_idx`` must be the index of a value track.
+Повертає інтерпольоване значення у вказаний момент часу (у секундах). ``track_idx`` має бути індексом доріжки значень.
 
-If ``backward`` is ``true``, the keys are retrieved on the reversed timeline, so the base key is the key after ``time_sec``. This changes the result only for :ref:`UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` and :ref:`INTERPOLATION_NEAREST<class_Animation_constant_INTERPOLATION_NEAREST>`; the other interpolation types give the same result as forward.
+Якщо ``backward`` має значення ``true``, ключі отримуються на зворотній часовій шкалі, тому базовим ключем є ключ після ``time_sec``. Це змінює результат лише для :ref:`UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` і :ref:`INTERPOLATION_NEAREST<class_Animation_constant_INTERPOLATION_NEAREST>`; інші типи інтерполяції дають такий самий результат, як і при прямому відтворенні.
 
-\ **Note:** :ref:`AnimationMixer<class_AnimationMixer>` always passes ``false`` for continuous tracks with playback API.
+\ **Примітка:** :ref:`AnimationMixer<class_AnimationMixer>` завжди передає ``false`` для безперервних доріжок через API відтворення.
 
 .. rst-class:: classref-item-separator
 

@@ -27,7 +27,7 @@ Light3D — это *абстрактный* базовый класс для с�
 
 - :doc:`Поддельное глобальное освещение <../tutorials/3d/global_illumination/faking_global_illumination>`
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -302,7 +302,7 @@ enum **Param**: :ref:`🔗<enum_Light3D_Param>`
 
 :ref:`Param<enum_Light3D_Param>` **PARAM_CONTACT_SHADOW_BLUR** = ``21``
 
-Constant for accessing :ref:`shadow_contact_shadows_blur<class_Light3D_property_shadow_contact_shadows_blur>`.
+Константа для доступа к члену :ref:`shadow_contact_shadows_blur<class_Light3D_property_shadow_contact_shadows_blur>`.
 
 .. _class_Light3D_constant_PARAM_MAX:
 
@@ -338,11 +338,11 @@ enum **BakeMode**: :ref:`🔗<enum_Light3D_BakeMode>`
 
 :ref:`BakeMode<enum_Light3D_BakeMode>` **BAKE_STATIC** = ``1``
 
-Освещение учитывается при статическом запекании (:ref:`VoxelGI<class_VoxelGI>`, :ref:`LightmapGI<class_LightmapGI>`, SDFGI (:ref:`Environment.sdfgi_enabled<class_Environment_property_sdfgi_enabled>`)). Источник света можно перемещать или изменять, но его глобальное освещение не будет обновляться в реальном времени.
+Light is taken into account in static baking (:ref:`VoxelGI<class_VoxelGI>`, :ref:`LightmapGI<class_LightmapGI>`, SDFGI (:ref:`Environment.sdfgi_enabled<class_Environment_property_sdfgi_enabled>`)). The light can be moved around or modified, but its global illumination will not update in real-time.
 
-\ **Примечание:** Освещение не запекается в :ref:`LightmapGI<class_LightmapGI>`, если :ref:`editor_only<class_Light3D_property_editor_only>` имеет значение ``true``.
+\ **Note:** The light is not baked in :ref:`LightmapGI<class_LightmapGI>` if :ref:`editor_only<class_Light3D_property_editor_only>` is ``true``.
 
-\ **Примечание:** При использовании :ref:`LightmapGI<class_LightmapGI>` запекаются как прямой, так и непрямой свет. Поскольку запекается прямой свет, он не отображает блик на статических сетках с картами освещения. Тени на статических сетках с картами освещения также будут выглядеть менее детализированными, но свет все равно отбрасывает тени, которые могут отображаться на динамических объектах. Поскольку вычисления освещения в реальном времени пропускаются для статических сеток с отображением освещения, этот режим запекания повышает производительность по сравнению с режимами :ref:`BAKE_DYNAMIC<class_Light3D_constant_BAKE_DYNAMIC>` и :ref:`BAKE_DISABLED<class_Light3D_constant_BAKE_DISABLED>`.
+\ **Note:** When using :ref:`LightmapGI<class_LightmapGI>`, both the direct and indirect light are baked. Since direct light is baked, the light doesn't display a specular lobe by default on static lightmapped meshes (:ref:`LightmapGI.specular_intensity<class_LightmapGI_property_specular_intensity>` can be enabled to get an approximation). The light will also not be able to cast shadows for dynamic objects onto static objects, although dynamic objects can still receive real-time shadows from other static or dynamic objects. Since real-time light computations are skipped on static lightmapped meshes, this bake mode improves runtime performance compared to :ref:`BAKE_DYNAMIC<class_Light3D_constant_BAKE_DYNAMIC>` and :ref:`BAKE_DISABLED<class_Light3D_constant_BAKE_DISABLED>`.
 
 .. _class_Light3D_constant_BAKE_DYNAMIC:
 
@@ -784,7 +784,7 @@ enum **BakeMode**: :ref:`🔗<enum_Light3D_BakeMode>`
 - |void| **set_allow_contact_shadows**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_allow_contact_shadows**\ (\ )
 
-Enables screen-space contact shadows for this light. Only used when :ref:`ProjectSettings.rendering/lights_and_shadows/contact_shadow/enabled<class_ProjectSettings_property_rendering/lights_and_shadows/contact_shadow/enabled>` is enabled.
+Включает для этого источника света контактные тени в экранном пространстве. Используется только в том случае, если включен параметр :ref:`ProjectSettings.rendering/lights_and_shadows/contact_shadow/enabled<class_ProjectSettings_property_rendering/lights_and_shadows/contact_shadow/enabled>`.
 
 .. rst-class:: classref-item-separator
 
@@ -801,7 +801,7 @@ Enables screen-space contact shadows for this light. Only used when :ref:`Projec
 - |void| **set_param**\ (\ param\: :ref:`Param<enum_Light3D_Param>`, value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_param**\ (\ param\: :ref:`Param<enum_Light3D_Param>`\ ) |const|
 
-Blurs the edges of the contact shadow. ``0.0`` produces sharp shadows; higher values increase the noise magnitude. Only used when :ref:`shadow_contact_shadows_allow<class_Light3D_property_shadow_contact_shadows_allow>` is enabled.
+Размывает края контактной тени. Значение ``0.0`` дает четкие тени; более высокие значения увеличивают интенсивность шума. Используется только при включенном параметре :ref:`shadow_contact_shadows_allow<class_Light3D_property_shadow_contact_shadows_allow>`.
 
 .. rst-class:: classref-item-separator
 

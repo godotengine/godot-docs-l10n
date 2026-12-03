@@ -31,17 +31,17 @@ SubViewport
 
 - :doc:`Перетворення вікна перегляду та полотна <../tutorials/2d/2d_transforms>`
 
-- `Графічний інтерфейс у 3D Viewport Demo <https://godotengine.org/asset-library/asset/2807>`__
+- `Графічний інтерфейс у 3D Viewport Demo <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `3D в 2D Viewport Демо <https://godotengine.org/asset-library/asset/2804>`__
+- `3D в 2D Viewport Демо <https://store.godotengine.org/asset/godot-foundation/viewport-3d-in-2d-demo/>`__
 
-- `2D в 3D Viewport Demo <https://godotengine.org/asset-library/asset/2803>`__
+- `2D в 3D Viewport Demo <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
-- `Екран Capture Demo <https://godotengine.org/asset-library/asset/2808>`__
+- `Екран Capture Demo <https://store.godotengine.org/asset/godot-foundation/screen-capture-demo/>`__
 
-- `Динамічний дисплей екрану <https://godotengine.org/asset-library/asset/2806>`__
+- `Динамічний дисплей екрану <https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/>`__
 
-- `3D дозвіл Scaling демо <https://godotengine.org/asset-library/asset/2805>`__
+- `3D дозвіл Scaling демо <https://store.godotengine.org/asset/godot-foundation/viewport-3d-resolution-scaling-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

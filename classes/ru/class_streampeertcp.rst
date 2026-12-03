@@ -14,9 +14,9 @@ StreamPeerTCP
 Описание
 ----------------
 
-A stream peer that handles TCP connections. This object can be used to connect to TCP servers, or also is returned by a TCP server.
+Потоковый объект (stream peer), предназначенный для работы с TCP-соединениями. Этот объект можно использовать для подключения к TCP-серверам; также он возвращается TCP-сервером при установлении соединения.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта под Android обязательно включите разрешение ``INTERNET`` в настройках экспорта для Android — сделать это нужно до начала экспорта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-reftable-group
 

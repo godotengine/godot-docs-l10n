@@ -16,9 +16,9 @@ FileDialog
 Опис
 --------
 
-**FileDialog** is a preset dialog used to choose files and directories in the filesystem. It supports filter masks. **FileDialog** automatically sets its window title according to the :ref:`file_mode<class_FileDialog_property_file_mode>`, if :ref:`Window.title<class_Window_property_title>` is empty.
+**FileDialog** — це готове діалогове вікно, яке використовується для вибору файлів і каталогів у файловій системі. Воно підтримує маски фільтрації. **FileDialog** автоматично встановлює заголовок вікна відповідно до параметра :ref:`file_mode<class_FileDialog_property_file_mode>`, якщо :ref:`Window.title<class_Window_property_title>` має порожнє значення.
 
-\ **Note:** **FileDialog** is invisible by default. To make it visible, call one of the ``popup_*`` methods from :ref:`Window<class_Window>` on the node, such as :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
+\ **Примітка:** **FileDialog** за замовчуванням є невидимим. Щоб зробити його видимим, викличте один із методів ``popup_*`` з :ref:`Window<class_Window>` на вузлі, наприклад :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -396,9 +396,9 @@ enum **Customization**: :ref:`🔗<enum_FileDialog_Customization>`
 
 :ref:`Customization<enum_FileDialog_Customization>` **CUSTOMIZATION_HIDDEN_FILES** = ``0``
 
-If enabled, shows the toggle hidden files button.
+Якщо ввімкнено, відображається кнопка перемикання фільтра файлів.
 
-Equivalent to :ref:`hidden_files_toggle_enabled<class_FileDialog_property_hidden_files_toggle_enabled>`.
+Еквівалентно :ref:`hidden_files_toggle_enabled<class_FileDialog_property_hidden_files_toggle_enabled>`.
 
 .. _class_FileDialog_constant_CUSTOMIZATION_CREATE_FOLDER:
 
@@ -486,9 +486,9 @@ Equivalent to :ref:`hidden_files_toggle_enabled<class_FileDialog_property_hidden
 
 :ref:`Customization<enum_FileDialog_Customization>` **CUSTOMIZATION_NAVIGATION_BUTTONS** = ``9``
 
-If enabled, shows the go back/forward buttons on the toolbar.
+Якщо ввімкнено, відображається кнопка перемикання розкладки (список/мініатюри).
 
-Equivalent to :ref:`navigation_buttons_enabled<class_FileDialog_property_navigation_buttons_enabled>`.
+Еквівалентно :ref:`navigation_buttons_enabled<class_FileDialog_property_navigation_buttons_enabled>`.
 
 .. _class_FileDialog_constant_CUSTOMIZATION_DRIVE_SELECTOR:
 
@@ -496,9 +496,9 @@ Equivalent to :ref:`navigation_buttons_enabled<class_FileDialog_property_navigat
 
 :ref:`Customization<enum_FileDialog_Customization>` **CUSTOMIZATION_DRIVE_SELECTOR** = ``10``
 
-If enabled, shows the drive select dropdown next to the current path.
+Якщо ввімкнено, відображається кнопка параметрів сортування файлів.
 
-Equivalent to :ref:`drive_selector_enabled<class_FileDialog_property_drive_selector_enabled>`.
+Еквівалентно :ref:`drive_selector_enabled<class_FileDialog_property_drive_selector_enabled>`.
 
 .. _class_FileDialog_constant_CUSTOMIZATION_FILTERS:
 
@@ -506,9 +506,9 @@ Equivalent to :ref:`drive_selector_enabled<class_FileDialog_property_drive_selec
 
 :ref:`Customization<enum_FileDialog_Customization>` **CUSTOMIZATION_FILTERS** = ``11``
 
-If enabled, shows the file extension filter dropdown next to the file name.
+Якщо ввімкнено, відображається кнопка параметрів сортування файлів.
 
-Equivalent to :ref:`filters_enabled<class_FileDialog_property_filters_enabled>`.
+Еквівалентно :ref:`filters_enabled<class_FileDialog_property_filters_enabled>`.
 
 .. rst-class:: classref-section-separator
 
@@ -636,7 +636,7 @@ Equivalent to :ref:`filters_enabled<class_FileDialog_property_filters_enabled>`.
 - |void| **set_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`\ ) |const|
 
-If ``true``, shows the drive select dropdown next to the current path.
+Якщо ``true``, відображається кнопка параметрів сортування файлів.
 
 .. rst-class:: classref-item-separator
 
@@ -765,7 +765,7 @@ If ``true``, shows the drive select dropdown next to the current path.
 - |void| **set_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`\ ) |const|
 
-If ``true``, shows the file extension filter dropdown next to the file name.
+Якщо ``true``, відображається кнопка параметрів сортування файлів.
 
 .. rst-class:: classref-item-separator
 
@@ -835,7 +835,7 @@ If ``true``, shows the file extension filter dropdown next to the file name.
 
 **Застаріло:** The title is automatically overridden when :ref:`Window.title<class_Window_property_title>` is empty.
 
-Has no effect and always equals to ``true``.
+Цей метод нічого і завжди повертає ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -852,7 +852,7 @@ Has no effect and always equals to ``true``.
 - |void| **set_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`\ ) |const|
 
-If ``true``, shows the go back/forward buttons on the toolbar.
+Якщо ``true``, відображається кнопка параметрів сортування файлів.
 
 .. rst-class:: classref-item-separator
 
@@ -1006,19 +1006,19 @@ If ``true``, shows the go back/forward buttons on the toolbar.
 - |void| **set_use_native_dialog**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_use_native_dialog**\ (\ )
 
-If ``true``, and if supported by the current :ref:`DisplayServer<class_DisplayServer>`, OS native dialog will be used instead of custom one.
+Якщо ``true`` і це підтримується поточним :ref:`DisplayServer<class_DisplayServer>`, замість власного діалогового вікна буде використано нативне діалогове вікно ОС.
 
-\ **Note:** Native dialogs can emit the following signals: :ref:`dir_selected<class_FileDialog_signal_dir_selected>`, :ref:`file_selected<class_FileDialog_signal_file_selected>`, :ref:`files_selected<class_FileDialog_signal_files_selected>`, and :ref:`AcceptDialog.canceled<class_AcceptDialog_signal_canceled>`.
+\ **Примітка:** Нативні діалогові вікна можуть надсилати такі сигнали: :ref:`dir_selected<class_FileDialog_signal_dir_selected>`, :ref:`file_selected<class_FileDialog_signal_file_selected>`, :ref:`files_selected<class_FileDialog_signal_files_selected>` і :ref:`AcceptDialog.canceled<class_AcceptDialog_signal_canceled>`.
 
-\ **Note:** On Android, it is only supported when using :ref:`ACCESS_FILESYSTEM<class_FileDialog_constant_ACCESS_FILESYSTEM>`. For access mode :ref:`ACCESS_RESOURCES<class_FileDialog_constant_ACCESS_RESOURCES>` and :ref:`ACCESS_USERDATA<class_FileDialog_constant_ACCESS_USERDATA>`, the system will fall back to custom FileDialog.
+\ **Примітка:** На Android це підтримується лише під час використання :ref:`ACCESS_FILESYSTEM<class_FileDialog_constant_ACCESS_FILESYSTEM>`. Для режимів доступу :ref:`ACCESS_RESOURCES<class_FileDialog_constant_ACCESS_RESOURCES>` і :ref:`ACCESS_USERDATA<class_FileDialog_constant_ACCESS_USERDATA>` система повернеться до власного FileDialog.
 
-\ **Note:** On Linux and macOS, sandboxed apps always use native dialogs to access the host file system.
+\ **Примітка:** У Linux і macOS застосунки в пісочниці завжди використовують нативні діалогові вікна для доступу до файлової системи хоста.
 
-\ **Note:** On macOS, sandboxed apps will save security-scoped bookmarks to retain access to the opened folders across multiple sessions. Use :ref:`OS.get_granted_permissions()<class_OS_method_get_granted_permissions>` to get a list of saved bookmarks.
+\ **Примітка:** У macOS застосунки в пісочниці зберігають security-scoped bookmarks, щоб зберігати доступ до відкритих папок між сеансами. Використовуйте :ref:`OS.get_granted_permissions()<class_OS_method_get_granted_permissions>`, щоб отримати список збережених закладок.
 
-\ **Note:** Native dialogs are isolated from the base process, file dialog properties can't be modified once the dialog is shown.
+\ **Примітка:** Нативні діалогові вікна ізольовані від основного процесу, тому властивості діалогового вікна файлів не можна змінювати після його показу.
 
-\ **Note:** This property is ignored in :ref:`EditorFileDialog<class_EditorFileDialog>`.
+\ **Примітка:** Ця властивість ігнорується в :ref:`EditorFileDialog<class_EditorFileDialog>`.
 
 .. rst-class:: classref-section-separator
 

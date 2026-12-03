@@ -30,15 +30,15 @@ AudioStreamPlayer
 
 - :doc:`Аудиопотоки <../tutorials/audio/audio_streams>`
 
-- `2D Dodge The Creeps Демо <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps Демо <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Демонстрация Audio Device Changer <https://godotengine.org/asset-library/asset/2758>`__
+- `Демонстрация Audio Device Changer <https://store.godotengine.org/asset/godot-foundation/audio-device-changer-demo/>`__
 
-- `Демонстрация звукового генератора <https://godotengine.org/asset-library/asset/2759>`__
+- `Демонстрация звукового генератора <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
-- `Демонстрация записи аудио с микрофона <https://godotengine.org/asset-library/asset/2760>`__
+- `Демонстрация записи аудио с микрофона <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
-- `Демонстрация визуализатора аудиоспектра <https://godotengine.org/asset-library/asset/2762>`__
+- `Демонстрация визуализатора аудиоспектра <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -39,7 +39,7 @@ Tutoriales
 
 - :doc:`Usar NavigationServer <../tutorials/navigation/navigation_using_navigationservers>`
 
-- `Demo de Polígono de Navegación en 2D <https://godotengine.org/asset-library/asset/2722>`__
+- `Demo de Polígono de Navegación en 2D <https://store.godotengine.org/asset/godot-foundation/navigation-polygon-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

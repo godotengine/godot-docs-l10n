@@ -23,11 +23,11 @@ Una forma a scatola 3D, progettata per l'uso in fisica. Solitamente utilizzata p
 Tutorial
 ----------------
 
-- `Demo dei test di fisica 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo dei test di fisica 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Demo di personaggio cinematico 3D <https://godotengine.org/asset-library/asset/2739>`__
+- `Demo di personaggio cinematico 3D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Demo di gioco piattaforme 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo di gioco piattaforme 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

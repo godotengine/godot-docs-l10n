@@ -25,9 +25,9 @@ Es importante destacar que puedes heredar de **Material** para crear tu propio t
 Tutoriales
 --------------------
 
-- `Demo de Prueba de Materiales en 3D <https://godotengine.org/asset-library/asset/2742>`__
+- `Demo de Prueba de Materiales en 3D <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

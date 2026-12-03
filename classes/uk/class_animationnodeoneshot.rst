@@ -14,9 +14,9 @@ AnimationNodeOneShot
 Опис
 --------
 
-A resource to add to an :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`. This animation node will execute a sub-animation and return once it finishes. Blend times for fading in and out can be customized, as well as filters.
+Ресурс для додавання до :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`. Цей вузол анімації виконує дочірню анімацію та повертається після її завершення. Можна налаштовувати часи плавного появлення/зникнення й фільтри.
 
-After setting the request and changing the animation playback, the one-shot node automatically clears the request on the next process frame by setting its ``request`` value to :ref:`ONE_SHOT_REQUEST_NONE<class_AnimationNodeOneShot_constant_ONE_SHOT_REQUEST_NONE>`.
+Після встановлення запиту та зміни відтворення анімації вузол one-shot автоматично очищає запит у наступному кадрі обробки, встановлюючи ``request`` у :ref:`ONE_SHOT_REQUEST_NONE<class_AnimationNodeOneShot_constant_ONE_SHOT_REQUEST_NONE>`.
 
 
 .. tabs::
@@ -67,7 +67,7 @@ After setting the request and changing the animation playback, the one-shot node
 
 
 
-Optionally, signals can be used by setting an :ref:`AnimationNodeObserverOneShot<class_AnimationNodeObserverOneShot>` through :ref:`AnimationTree<class_AnimationTree>`.
+За бажанням можна використовувати сигнали, задавши :ref:`AnimationNodeObserverOneShot<class_AnimationNodeObserverOneShot>` через :ref:`AnimationTree<class_AnimationTree>`.
 
 
 .. tabs::
@@ -91,7 +91,7 @@ Optionally, signals can be used by setting an :ref:`AnimationNodeObserverOneShot
 
 - :doc:`Використання Дерева анімації <../tutorials/animation/animation_tree>`
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

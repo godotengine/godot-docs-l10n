@@ -9,7 +9,7 @@ AnimationNodeObserverTransition
 
 **Успадковує:** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeTransition<class_AnimationNodeTransition>` instances.
+Спостерігач за подіями екземплярів :ref:`AnimationNodeTransition<class_AnimationNodeTransition>`.
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Observer for events from :ref:`AnimationNodeTransition<class_AnimationNodeTransi
 
 **state_finished**\ (\ state\: :ref:`String<class_String>`\ ) :ref:`🔗<class_AnimationNodeObserverTransition_signal_state_finished>`
 
-Emitted when transitioning out of a state. If crossfade time is greater than zero, emits when the crossfade finishes. Otherwise, emits immediately before :ref:`state_started<class_AnimationNodeObserverTransition_signal_state_started>` emits for the new state.
+Випромінюється під час виходу зі стану. Якщо час перехресного переходу більший за нуль, сигнал випромінюється після завершення переходу. Інакше він випромінюється безпосередньо перед тим, як для нового стану випроміниться :ref:`state_started<class_AnimationNodeObserverTransition_signal_state_started>`.
 
 .. rst-class:: classref-item-separator
 
@@ -38,7 +38,7 @@ Emitted when transitioning out of a state. If crossfade time is greater than zer
 
 **state_started**\ (\ state\: :ref:`String<class_String>`\ ) :ref:`🔗<class_AnimationNodeObserverTransition_signal_state_started>`
 
-Emitted when a transition to a new state starts.
+Випробувано при переході на іншу вкладку.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -127,11 +127,11 @@ flags **TransformFlag**: :ref:`🔗<enum_RetargetModifier3D_TransformFlag>`
 - |void| **set_copy_bone_skin_scale**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_copying_bone_skin_scale**\ (\ )
 
-If ``true``, copies :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` of the source skeleton's bones to the child skeletons' mapped bones.
+Якщо ``true``, копіює :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` кісток вихідного скелета до зіставлених кісток дочірніх скелетів.
 
-If ``false``, the skin scale of the child skeletons' mapped bones are reset to ``Vector3(1, 1, 1)`` once and will not be overwritten after that.
+Якщо ``false``, масштаб шкіри зіставлених кісток дочірніх скелетів один раз скидається до ``Vector3(1, 1, 1)`` і надалі не перезаписується.
 
-\ **Note:** If you want to use :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` on a child skeleton's mapped bone, set this to ``false``. Even if you are not using :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` with parent skeleton, ``Vector3(1, 1, 1)`` will always be set for the child skeletons' mapped bones.
+\ **Примітка:** Якщо потрібно використовувати :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` для зіставленої кістки дочірнього скелета, установіть це в ``false``. Навіть якщо :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` не використовується для батьківського скелета, для зіставлених кісток дочірніх скелетів завжди встановлюватиметься ``Vector3(1, 1, 1)``.
 
 .. rst-class:: classref-item-separator
 

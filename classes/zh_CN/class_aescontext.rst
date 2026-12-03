@@ -193,9 +193,9 @@ AES 密码块链接解密模式。
 
 **已弃用：** Extracting the IV state is no longer supported
 
-Returns an empty :ref:`PackedByteArray<class_PackedByteArray>`.
+返回一个空的 :ref:`PackedByteArray<class_PackedByteArray>`\ 。
 
-\ **Note:** This method used to return the active IV state as modified by one or more :ref:`update()<class_AESContext_method_update>` calls. This is no longer supported.
+\ **注意：**\ 该方法过去会返回经一次或多次 :ref:`update()<class_AESContext_method_update>` 调用修改后的活动 IV 状态。现已不再支持。
 
 .. rst-class:: classref-item-separator
 

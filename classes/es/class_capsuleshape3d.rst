@@ -23,7 +23,7 @@ Una forma de cápsula 3D, para ser usada en física. Normalmente usada para prov
 Tutoriales
 --------------------
 
-- `Demo de Pruebas de Física en 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo de Pruebas de Física en 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

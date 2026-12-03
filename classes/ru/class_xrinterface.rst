@@ -373,7 +373,7 @@ enum **VRSTextureFormat**: :ref:`🔗<enum_XRInterface_VRSTextureFormat>`
 
 :ref:`VRSTextureFormat<enum_XRInterface_VRSTextureFormat>` **XR_VRS_TEXTURE_FORMAT_RASTERIZATION_RATE_MAP** = ``3``
 
-The texture contains a Metal ``rasterizationRateMap``, used for foveated rendering on Apple platforms. It's not a real texture, but instead an opaque wrapper for an ``MTLRasterizationRateMap`` object.
+Эта текстура содержит Metal-объект ``rasterizationRateMap``, используемый для фовеального рендеринга на платформах Apple. По сути, это не полноценная текстура, а непрозрачная «обертка» для объекта ``MTLRasterizationRateMap``.
 
 .. rst-class:: classref-section-separator
 
@@ -475,7 +475,7 @@ The texture contains a Metal ``rasterizationRateMap``, used for foveated renderi
 
 :ref:`Array<class_Array>`\[:ref:`Transform3D<class_Transform3D>`\] **get_camera_offsets**\ (\ tracker_name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_XRInterface_method_get_camera_offsets>`
 
-Gets an array of offset transforms for each view for tracker ``tracker_name``. ``tracker_name`` must refer to an :ref:`XRPositionalTracker<class_XRPositionalTracker>` used as a camera. Returns an empty array if this interface is not responsible for this tracker.
+Возвращает массив смещений (трансформаций) для каждого представления, относящегося к трекеру ``tracker_name``. Параметр ``tracker_name`` должен указывать на :ref:`XRPositionalTracker<class_XRPositionalTracker>`, используемый в качестве камеры. Если данный интерфейс не отвечает за указанный трекер, возвращается пустой массив.
 
 .. rst-class:: classref-item-separator
 
@@ -487,7 +487,7 @@ Gets an array of offset transforms for each view for tracker ``tracker_name``. `
 
 :ref:`Array<class_Array>`\[:ref:`Projection<class_Projection>`\] **get_camera_projections**\ (\ tracker_name\: :ref:`StringName<class_StringName>`, aspect\: :ref:`float<class_float>`, near\: :ref:`float<class_float>`, far\: :ref:`float<class_float>`\ ) :ref:`🔗<class_XRInterface_method_get_camera_projections>`
 
-Gets an array of projection matrices for each view for tracker ``tracker_name``. ``tracker_name`` must refer to an :ref:`XRPositionalTracker<class_XRPositionalTracker>` used as a camera. Returns an empty array if this interface is not responsible for this tracker.
+Возвращает массив матриц проекции для каждого вида, соответствующих трекеру ``tracker_name``. Параметр ``tracker_name`` должен указывать на :ref:`XRPositionalTracker<class_XRPositionalTracker>`, используемый в качестве камеры. Если данный интерфейс не отвечает за указанный трекер, возвращается пустой массив.
 
 .. rst-class:: classref-item-separator
 

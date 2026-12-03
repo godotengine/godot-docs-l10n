@@ -21,9 +21,9 @@ Classe che rappresenta un :ref:`PrimitiveMesh<class_PrimitiveMesh>` quadrato. Qu
 Tutorial
 ----------------
 
-- `Demo di GUI in Viewport 3D <https://godotengine.org/asset-library/asset/2807>`__
+- `Demo di GUI in Viewport 3D <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `Demo di viewport 2D in 3D <https://godotengine.org/asset-library/asset/2803>`__
+- `Demo di viewport 2D in 3D <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

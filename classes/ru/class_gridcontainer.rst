@@ -25,7 +25,7 @@ GridContainer
 
 - :doc:`Использование контейнеров <../tutorials/ui/gui_containers>`
 
-- `Демонстрация тестирования операционной системы <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрация тестирования операционной системы <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

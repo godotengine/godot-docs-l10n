@@ -37,9 +37,9 @@ Tutoriels
 
 - :doc:`Dépanner des problèmes de physique <../tutorials/physics/troubleshooting_physics_issues>`
 
-- `Démo d'un jeu de plate-formes avec de la physique 2D <https://godotengine.org/asset-library/asset/2725>`__
+- `Démo d'un jeu de plate-formes avec de la physique 2D <https://store.godotengine.org/asset/godot-foundation/physics-platformer-2d-demo/>`__
 
-- `Démo des instanciations <https://godotengine.org/asset-library/asset/2716>`__
+- `Démo des instanciations <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -2222,7 +2222,7 @@ Touche Z.
 
 :ref:`Key<enum_@GlobalScope_Key>` **KEY_BRACKETLEFT** = ``91``
 
-Left bracket (\ ``[``) key.
+Touche crochet gauche (\ ``[``).
 
 .. _class_@GlobalScope_constant_KEY_BACKSLASH:
 
@@ -2238,7 +2238,7 @@ Touche antislash (\ ``\``).
 
 :ref:`Key<enum_@GlobalScope_Key>` **KEY_BRACKETRIGHT** = ``93``
 
-Right bracket (\ ``]``) key.
+Touche crochet droit (\ ``]``).
 
 .. _class_@GlobalScope_constant_KEY_ASCIICIRCUM:
 
@@ -3978,7 +3978,7 @@ Comme :ref:`PROPERTY_HINT_FILE<class_@GlobalScope_constant_PROPERTY_HINT_FILE>`,
 
 :ref:`PropertyHint<enum_@GlobalScope_PropertyHint>` **PROPERTY_HINT_AUDIO_BUS** = ``45``
 
-Hints that a :ref:`String<class_String>` or :ref:`StringName<class_StringName>` property is the name of an audio bus. This allows the selection of predefined bus names registered with the audio server.
+Indique qu'une propriété :ref:`String<class_String>` ou :ref:`StringName<class_StringName>` est le nom d'un bus audio. Cela permet la sélection de noms de bus prédéfinis enregistrés avec le serveur audio.
 
 .. _class_@GlobalScope_constant_PROPERTY_HINT_MAX:
 
@@ -5458,7 +5458,7 @@ Le singleton :ref:`TextServerManager<class_TextServerManager>`.
 
 :ref:`TextureStreaming<class_TextureStreaming>` **TextureStreaming** :ref:`🔗<class_@GlobalScope_property_TextureStreaming>`
 
-The :ref:`TextureStreaming<class_TextureStreaming>` singleton.
+Le singleton :ref:`TextureStreaming<class_TextureStreaming>`.
 
 .. rst-class:: classref-item-separator
 
@@ -5968,9 +5968,9 @@ Réalise une interpolation cubique entre deux valeurs de rotation par le chemin 
 
 :ref:`float<class_float>` **cubic_interpolate_angle_in_time**\ (\ from\: :ref:`float<class_float>`, to\: :ref:`float<class_float>`, pre\: :ref:`float<class_float>`, post\: :ref:`float<class_float>`, weight\: :ref:`float<class_float>`, to_t\: :ref:`float<class_float>`, pre_t\: :ref:`float<class_float>`, post_t\: :ref:`float<class_float>`\ ) :ref:`🔗<class_@GlobalScope_method_cubic_interpolate_angle_in_time>`
 
-Cubic interpolates between two rotation values with shortest path by the factor defined in ``weight`` with ``pre`` and ``post`` values. See also :ref:`lerp_angle()<class_@GlobalScope_method_lerp_angle>`.
+Réalise une interpolation cubique entre deux valeurs de rotation par le chemin le plus court par le facteur défini dans ``weight`` avec les valeurs ``pre`` et ``post``. Voir aussi :ref:`lerp_angle()<class_@GlobalScope_method_lerp_angle>`.
 
-It can perform smoother interpolation than :ref:`cubic_interpolate_angle()<class_@GlobalScope_method_cubic_interpolate_angle>` by the time values.
+Elle peut effectuer une interpolation plus lisse que :ref:`cubic_interpolate()<class_@GlobalScope_method_cubic_interpolate>` par les valeurs de temps.
 
 .. rst-class:: classref-item-separator
 
@@ -6757,30 +6757,30 @@ Convertit un ou plusieurs arguments de n'importe quel type en chaîne de caract�
 
 |void| **print_rich**\ (\ ...\ ) |vararg| :ref:`🔗<class_@GlobalScope_method_print_rich>`
 
-Converts one or more arguments of any type to string in the best way possible and prints them to the console.
+Convertit un ou plusieurs arguments de n'importe quel type en chaîne de caractères de la meilleure façon possible et les affiche dans la console.
 
-The following BBCode tags are supported: ``b``, ``i``, ``u``, ``s``, ``indent``, ``code``, ``url``, ``center``, ``right``, ``color``, ``bgcolor``, ``fgcolor``.
+Les balises BBCode suivantes sont prises en charge : ``b``, ``i``, ``u``, ``s``, ``indent``, ``code``, ``url``, ``center``, ``right``, ``color``, ``bgcolor``, ``fgcolor``.
 
-URL tags support both URLs wrapped by a URL tag and URLs with a different title (\ ``[url=address]text[/url]``). Support for URLs with a different title varies across terminal emulators. Most modern terminal emulators support them, but Terminal.app and conhost (the legacy Windows console) do not.
+Les balises URL ne prennent en charge que les URL entourées par une balise URL et les URLs avec un titre différent (\ ``[url=addresse]texte[/url]``). Le support pour les URLs avec un titre différent varie selon les émulateurs de terminal. La plupart des émulateurs de terminal les supportent, mais pas Terminal.app et conhost (la console Windows legacy).
 
-When printing to standard output, the supported subset of BBCode is converted to ANSI escape codes for the terminal emulator to display. Support for ANSI escape codes varies across terminal emulators, especially for italic and strikethrough. In standard output, ``code`` is represented with faint text but without any font change. Unsupported tags are left as-is in standard output.
+Lors de l'impression vers la sortie standard, le sous-ensemble BBCode pris en charge est converti en codes d'échappement ANSI pour que l'émulateur de terminal puisse les afficher. La prise en charge des codes d'échappement ANSI varie selon les émulateurs de terminal, en particulier pour l'italique et le barré. Dans la sortie standard, ``code`` est représenté par un texte pâle mais sans aucun changement de police. Les balises non prises en charge sont laissées telles quelles dans la sortie standard.
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    print_rich("[color=green][b]Hello world![/b][/color]") # Prints "Hello world!", in green with a bold font.
+    print_rich("[color=green][b]Bonjour le monde ![/b][/color]") # Affiche "Bonjour le monde !" en vert avec une police en gras
 
  .. code-tab:: csharp
 
-    GD.PrintRich("[color=green][b]Hello world![/b][/color]"); // Prints "Hello world!", in green with a bold font.
+    GD.PrintRich("[color=green][b]Bonjour le monde ![/b][/color]"); // Affiche "Bonjour le monde !" en vert avec une police en gras
 
 
 
-\ **Note:** Consider using :ref:`push_error()<class_@GlobalScope_method_push_error>` and :ref:`push_warning()<class_@GlobalScope_method_push_warning>` to print error and warning messages instead of :ref:`print()<class_@GlobalScope_method_print>` or :ref:`print_rich()<class_@GlobalScope_method_print_rich>`. This distinguishes them from print messages used for debugging purposes, while also displaying a stack trace when an error or warning is printed.
+\ **Note :** Envisagez d'utiliser :ref:`push_error()<class_@GlobalScope_method_push_error>` et :ref:`push_warning()<class_@GlobalScope_method_push_warning>` pour imprimer les messages d'erreur et d'avertissement au lieu de :ref:`print()<class_@GlobalScope_method_print>` ou :ref:`print_rich()<class_@GlobalScope_method_print_rich>`. Cela les distingue des messages affichés utilisés à des fins de débogage, tout en affichant également une trace de pile lorsqu'une erreur ou un avertissement est affiché.
 
-\ **Note:** Output displayed in the editor supports clickable ``[url=address]text[/url]`` tags. The ``[url]`` tag's ``address`` value is handled by :ref:`OS.shell_open()<class_OS_method_shell_open>` when clicked.
+\ **Note :** La sortie affichée dans l'éditeur prend en charge les balises ``[url=addresse]texte[/url]`` cliquables. La valeur ``addresse`` de la balise ``[url]`` est gérée par :ref:`OS.shell_open()<class_OS_method_shell_open>` lorsqu'elle est cliquée.
 
 .. rst-class:: classref-item-separator
 

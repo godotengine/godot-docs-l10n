@@ -16,11 +16,11 @@ ConfirmationDialog
 Опис
 --------
 
-A dialog used for confirmation of actions. This window is similar to :ref:`AcceptDialog<class_AcceptDialog>`, but pressing its Cancel button can have a different outcome from pressing the OK button. The order of the two buttons varies depending on the host OS.
+Діалогове вікно для підтвердження дій. Це вікно подібне до :ref:`AcceptDialog<class_AcceptDialog>`, але натискання кнопки «Скасувати» може мати інший результат, ніж натискання кнопки «OK». Порядок двох кнопок залежить від операційної системи.
 
-\ **Note:** The dialog controls the size of its buttons, any manual size changes will be overridden. Use the :ref:`AcceptDialog.buttons_min_width<class_AcceptDialog_theme_constant_buttons_min_width>` and :ref:`AcceptDialog.buttons_min_height<class_AcceptDialog_theme_constant_buttons_min_height>` theme constants instead.
+\ **Примітка:** Діалогове вікно саме керує розміром своїх кнопок, тому будь-які зміни розміру вручну буде перевизначено. Натомість використовуйте константи теми :ref:`AcceptDialog.buttons_min_width<class_AcceptDialog_theme_constant_buttons_min_width>` і :ref:`AcceptDialog.buttons_min_height<class_AcceptDialog_theme_constant_buttons_min_height>`.
 
-To get cancel action, you can use:
+Щоб обробити дію скасування, можна використати:
 
 
 .. tabs::
@@ -35,7 +35,7 @@ To get cancel action, you can use:
 
 
 
-\ **Note:** :ref:`AcceptDialog<class_AcceptDialog>` is invisible by default. To make it visible, call one of the ``popup_*`` methods from :ref:`Window<class_Window>` on the node, such as :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
+\ **Примітка:** :ref:`AcceptDialog<class_AcceptDialog>` за замовчуванням невидимий. Щоб зробити його видимим, викличте для вузла один із методів ``popup_*`` класу :ref:`Window<class_Window>`, наприклад :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
 
 .. rst-class:: classref-reftable-group
 

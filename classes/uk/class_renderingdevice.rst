@@ -3016,7 +3016,7 @@ enum **TextureSliceType**: :ref:`🔗<enum_RenderingDevice_TextureSliceType>`
 
 :ref:`TextureSliceType<enum_RenderingDevice_TextureSliceType>` **TEXTURE_SLICE_2D_ARRAY** = ``3``
 
-2-dimensional texture array slice.
+2-вимірний текстурний розріз.
 
 .. rst-class:: classref-item-separator
 
@@ -3289,7 +3289,7 @@ flags **BufferCreationBits**: :ref:`🔗<enum_RenderingDevice_BufferCreationBits
 
 **Експериментальний:** Ця константа може бути змінена або усунута у наступних версіях.
 
-Allows usage of this buffer as input data for an acceleration structure build operation. You must first check that the GPU supports it:
+Дозволяє використовувати цей буфер як вхідні дані для операції побудови структури прискорення. Спочатку необхідно перевірити, чи підтримує це графічний процесор:
 
 
 .. tabs::
@@ -4851,7 +4851,7 @@ enum **Features**: :ref:`🔗<enum_RenderingDevice_Features>`
 
 :ref:`Features<enum_RenderingDevice_Features>` **SUPPORTS_RASTERIZATION_RATE_MAP** = ``14``
 
-Support for rasterization rate maps. The current implementation targets Metal on Apple platforms. This allows for foveated rendering, which is used by the visionOS XR module.
+Підтримка карт швидкості растеризації. Поточна реалізація орієнтована на Metal на платформах Apple. Це дає змогу використовувати фовеальний рендеринг, який застосовує XR-модуль visionOS.
 
 .. rst-class:: classref-item-separator
 
@@ -6363,7 +6363,7 @@ flags **DrawFlags**: :ref:`🔗<enum_RenderingDevice_DrawFlags>`
 
 :ref:`int<class_int>` **get_captured_timestamp_gpu_time**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_RenderingDevice_method_get_captured_timestamp_gpu_time>`
 
-Returns the timestamp in GPU time for the rendering step specified by ``index`` (in nanoseconds since the engine started). See also :ref:`get_captured_timestamp_cpu_time()<class_RenderingDevice_method_get_captured_timestamp_cpu_time>` and :ref:`capture_timestamp()<class_RenderingDevice_method_capture_timestamp>`.
+Повертає часовий запас у часі GPU для рендерингу, визначеного індексом ``index`` (в мікросекундах з моменту запуску двигуна). Дивись також :ref:`get_captured_timestamp_cpu_time()<class_RenderingDevice_method_get_captured_timestamp_cpu_time>` і :ref:`capture_timestamp()<class_RenderingDevice_method_capture_timestamp>`.
 
 .. rst-class:: classref-item-separator
 
@@ -7363,11 +7363,11 @@ Returns the timestamp in GPU time for the rendering step specified by ``index`` 
 
 :ref:`RID<class_RID>` **texture_create_shared_from_slice**\ (\ view\: :ref:`RDTextureView<class_RDTextureView>`, with_texture\: :ref:`RID<class_RID>`, layer\: :ref:`int<class_int>`, mipmap\: :ref:`int<class_int>`, mipmaps\: :ref:`int<class_int>` = 1, slice_type\: :ref:`TextureSliceType<enum_RenderingDevice_TextureSliceType>` = 0, layers\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_RenderingDevice_method_texture_create_shared_from_slice>`
 
-Creates a shared texture using the specified ``view`` and the texture information from ``with_texture``'s ``layer`` and ``mipmap``. The number of included mipmaps from the original texture can be controlled using the ``mipmaps`` parameter. The ``layers`` parameter controls the number of included layers from the original texture for 2D texture arrays, and must be ``0`` for all other texture types. If ``layers`` is ``0`` for a 2D texture array, ``layer`` must also be ``0``, and all available layers will be included. Only relevant for textures with multiple layers, such as 3D textures, texture arrays and cubemaps. For single-layer textures, use :ref:`texture_create_shared()<class_RenderingDevice_method_texture_create_shared>`.
+Створює спільну текстуру з указаним ``view`` та інформацією про текстуру з ``layer`` і ``mipmap`` текстури ``with_texture``. Кількість mipmap-рівнів, включених з оригінальної текстури, задається параметром ``mipmaps``. Параметр ``layers`` визначає кількість шарів, включених з оригінальної текстури для масивів 2D-текстур, і для всіх інших типів текстур має дорівнювати ``0``. Якщо ``layers`` дорівнює ``0`` для масиву 2D-текстур, ``layer`` також має бути ``0``, і буде включено всі доступні шари. Це стосується лише текстур із кількома шарами, таких як 3D-текстури, масиви текстур і кубічні карти. Для одношарових текстур використовуйте :ref:`texture_create_shared()<class_RenderingDevice_method_texture_create_shared>`.
 
-For 2D textures (which only have one layer), ``layer`` must be ``0``.
+Для 2D-текстур, які мають лише один шар, ``layer`` має дорівнювати ``0``.
 
-This will be freed automatically when the ``with_texture`` is freed.
+Ресурс буде автоматично звільнено, коли звільниться ``with_texture``.
 
 .. rst-class:: classref-item-separator
 
@@ -7450,7 +7450,7 @@ This will be freed automatically when the ``with_texture`` is freed.
 
 :ref:`TextureSamples<enum_RenderingDevice_TextureSamples>` **texture_get_nearest_supported_samples**\ (\ format\: :ref:`RDTextureFormat<class_RDTextureFormat>`\ ) :ref:`🔗<class_RenderingDevice_method_texture_get_nearest_supported_samples>`
 
-Returns the sample count that :ref:`texture_create()<class_RenderingDevice_method_texture_create>` will use for ``format``. This is :ref:`RDTextureFormat.samples<class_RDTextureFormat_property_samples>` if the driver supports that sample count for the format and usage, otherwise the nearest lower supported sample count. Use this to know the actual sample count in advance, for example when choosing a matching sample count for shaders or pipelines.
+Повертає кількість вибірок, яку :ref:`texture_create()<class_RenderingDevice_method_texture_create>` використовуватиме для ``format``. Це :ref:`RDTextureFormat.samples<class_RDTextureFormat_property_samples>`, якщо драйвер підтримує таку кількість вибірок для формату й способу використання; інакше — найближча менша підтримувана кількість. Використовуйте це, щоб заздалегідь знати фактичну кількість вибірок, наприклад під час вибору відповідної кількості для шейдерів або конвеєрів.
 
 .. rst-class:: classref-item-separator
 

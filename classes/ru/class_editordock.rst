@@ -130,7 +130,7 @@ EditorDock — это узел :ref:`Container<class_Container>`, который
 
 **closed**\ (\ ) :ref:`🔗<class_EditorDock_signal_closed>`
 
-Emitted when the dock is closed, before it's removed from its parent. The dock can be closed using Close button in the dock popup, using :ref:`close()<class_EditorDock_method_close>`, or as a result of a layout change.
+Сигнал испускается при закрытии панели (dock), перед её удалением из родительского элемента. Панель можно закрыть с помощью кнопки «Закрыть» во всплывающем окне панели, посредством вызова метода :ref:`close()<class_EditorDock_method_close>` или в результате изменения компоновки.
 
 .. rst-class:: classref-item-separator
 
@@ -189,7 +189,7 @@ flags **DockLayout**: :ref:`🔗<enum_EditorDock_DockLayout>`
 
 :ref:`DockLayout<enum_EditorDock_DockLayout>` **DOCK_LAYOUT_MAIN_SCREEN** = ``8``
 
-Allows using the dock as main screen.
+Позволяет использовать док-станцию в качестве основного экрана.
 
 .. _class_EditorDock_constant_DOCK_LAYOUT_ALL:
 
@@ -197,7 +197,7 @@ Allows using the dock as main screen.
 
 :ref:`DockLayout<enum_EditorDock_DockLayout>` **DOCK_LAYOUT_ALL** = ``7``
 
-Allows placing the dock in all available slots, except in main screen.
+Позволяет размещать панель Dock в любых доступных слотах, за исключением главного экрана.
 
 .. rst-class:: classref-item-separator
 
@@ -311,7 +311,7 @@ enum **DockSlot**: :ref:`🔗<enum_EditorDock_DockSlot>`
 
 :ref:`DockSlot<enum_EditorDock_DockSlot>` **DOCK_SLOT_MAIN_SCREEN** = ``11``
 
-The editor's main screen.
+Главный экран редактора.
 
 .. _class_EditorDock_constant_DOCK_SLOT_MAX:
 
@@ -341,7 +341,7 @@ The editor's main screen.
 - |void| **set_allow_switch_screen**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_allow_switch_screen**\ (\ )
 
-If ``true`` and this dock is docked in the main screen, selecting a node in the scene tree can switch away from this dock. The selected node needs to be handled by another main screen dock (2D, 3D) for the switch to happen.
+Если установлено значение ``true``, а данная панель размещена в основной рабочей области, то при выборе узла в дереве сцены фокус может переключиться с этой панели на другую. Чтобы такое переключение произошло, выбранный узел должен обслуживаться другой панелью основной рабочей области (например, 2D или 3D).
 
 .. rst-class:: classref-item-separator
 
@@ -607,7 +607,7 @@ If ``true`` and this dock is docked in the main screen, selecting a node in the 
 
 |void| **_update_layout_and_slot**\ (\ layout\: :ref:`int<class_int>`, slot\: :ref:`int<class_int>`\ ) |virtual| :ref:`🔗<class_EditorDock_private_method__update_layout_and_slot>`
 
-Implement this method to handle the layout/slot switching for this dock. ``layout`` is one of the :ref:`DockLayout<enum_EditorDock_DockLayout>` constants, and ``slot`` is one of the :ref:`DockSlot<enum_EditorDock_DockSlot>` ones.
+Реализуйте этот метод для управления переключением макета/слота для данной панели (dock). Параметр ``layout`` представляет собой одну из констант :ref:`DockLayout<enum_EditorDock_DockLayout>`, а параметр ``slot`` — одну из констант :ref:`DockSlot<enum_EditorDock_DockSlot>`.
 
 ::
 

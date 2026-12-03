@@ -34,9 +34,9 @@ GridMap містить набір клітинок. Кожна клітинка 
 
 - :doc:`Використання карт сітки <../tutorials/3d/using_gridmaps>`
 
-- `Демонстрація 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демонстрація 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрація тривимірного кінематичного персонажа <https://godotengine.org/asset-library/asset/2739>`__
+- `Демонстрація тривимірного кінематичного персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -446,7 +446,7 @@ GridMaps діють як статичні тіла, тобто на них не 
 - |void| **set_debug_octant_color**\ (\ value\: :ref:`Color<class_Color>`\ )
 - :ref:`Color<class_Color>` **get_debug_octant_color**\ (\ )
 
-The :ref:`Color<class_Color>` used for rendering octant debug visuals when :ref:`debug_show_octants<class_GridMap_property_debug_show_octants>` is enabled.
+:ref:`Color<class_Color>`, який використовується для відображення налагоджувальної візуалізації октантів, коли ввімкнено :ref:`debug_show_octants<class_GridMap_property_debug_show_octants>`.
 
 .. rst-class:: classref-item-separator
 
@@ -463,7 +463,7 @@ The :ref:`Color<class_Color>` used for rendering octant debug visuals when :ref:
 - |void| **set_debug_show_octants**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_debug_show_octants**\ (\ )
 
-If ``true``, shows debug visuals for octants.
+Якщо ``true`` показує візуальні ефекти для цього агента.
 
 .. rst-class:: classref-item-separator
 
@@ -808,7 +808,7 @@ If ``true``, shows debug visuals for octants.
 
 :ref:`Vector3<class_Vector3>` **map_to_local**\ (\ map_position\: :ref:`Vector3i<class_Vector3i>`\ ) |const| :ref:`🔗<class_GridMap_method_map_to_local>`
 
-Returns the position of a grid cell in the GridMap's local coordinate space. The returned position is centered according to the values of :ref:`cell_center_x<class_GridMap_property_cell_center_x>`, :ref:`cell_center_y<class_GridMap_property_cell_center_y>`, and :ref:`cell_center_z<class_GridMap_property_cell_center_z>`. To convert the returned value into global coordinates, use :ref:`Node3D.to_global()<class_Node3D_method_to_global>`. See also :ref:`local_to_map()<class_GridMap_method_local_to_map>`.
+Повертає позицію комірки сітки в локальному просторі координат GridMap. Повернута позиція центрується відповідно до значень :ref:`cell_center_x<class_GridMap_property_cell_center_x>`, :ref:`cell_center_y<class_GridMap_property_cell_center_y>` і :ref:`cell_center_z<class_GridMap_property_cell_center_z>`. Щоб перетворити повернуте значення на глобальні координати, використовуйте :ref:`Node3D.to_global()<class_Node3D_method_to_global>`. Див. також :ref:`local_to_map()<class_GridMap_method_local_to_map>`.
 
 .. rst-class:: classref-item-separator
 

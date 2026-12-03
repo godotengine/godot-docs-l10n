@@ -350,7 +350,7 @@ enum **GroupCallFlags**: :ref:`🔗<enum_SceneTree_GroupCallFlags>`
 - |void| **set_debug_collisions_hint**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_debugging_collisions_hint**\ (\ )
 
-If ``true``, collision shapes will be visible when running the game from the editor for debugging purposes.
+Если задано значение ``true``, то при запуске игры из редактора, формы столкновений будут видны — это может быть полезно для отладки.
 
 .. rst-class:: classref-item-separator
 

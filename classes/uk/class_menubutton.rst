@@ -138,11 +138,11 @@ MenuButton
 
 :ref:`bool<class_bool>` **popup/item_{index}/checked** = ``false`` :ref:`🔗<class_MenuButton_property_popup/item_{index}/checked>`
 
-If ``true``, the item at ``index`` is checked.
+Якщо ``true``, елемент з індексом ``index`` позначено.
 
-\ **Note:** ``index`` is a value in the ``0 .. item_count - 1`` range.
+\ **Примітка:** ``index`` — значення в діапазоні ``0 .. item_count - 1``.
 
-\ **Note:** An item cannot be both in a checked and indeterminate state, so if ``checked`` is set to ``true``, :ref:`popup/item_{index}/indeterminate<class_MenuButton_property_popup/item_{index}/indeterminate>` will be set to ``false``.
+\ **Примітка:** Елемент не може одночасно перебувати в позначеному й невизначеному стані, тому якщо ``checked`` встановлено в ``true``, :ref:`popup/item_{index}/indeterminate<class_MenuButton_property_popup/item_{index}/indeterminate>` буде встановлено в ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -196,11 +196,11 @@ If ``true``, the item at ``index`` is checked.
 
 :ref:`bool<class_bool>` **popup/item_{index}/indeterminate** = ``false`` :ref:`🔗<class_MenuButton_property_popup/item_{index}/indeterminate>`
 
-If ``true``, the item at ``index`` is in an indeterminate state.
+Якщо ``true``, елемент з індексом ``index`` перебуває в невизначеному стані.
 
-\ **Note:** ``index`` is a value in the ``0 .. item_count - 1`` range.
+\ **Примітка:** ``index`` — значення в діапазоні ``0 .. item_count - 1``.
 
-\ **Note:** An item cannot be both in a checked and indeterminate state, so if ``indeterminate`` is set to ``true``, :ref:`popup/item_{index}/checked<class_MenuButton_property_popup/item_{index}/checked>` will be set to ``false``.
+\ **Примітка:** Елемент не може одночасно перебувати в позначеному й невизначеному стані, тому якщо ``indeterminate`` встановлено в ``true``, :ref:`popup/item_{index}/checked<class_MenuButton_property_popup/item_{index}/checked>` буде встановлено в ``false``.
 
 .. rst-class:: classref-item-separator
 

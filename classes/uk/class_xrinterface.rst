@@ -373,7 +373,7 @@ enum **VRSTextureFormat**: :ref:`🔗<enum_XRInterface_VRSTextureFormat>`
 
 :ref:`VRSTextureFormat<enum_XRInterface_VRSTextureFormat>` **XR_VRS_TEXTURE_FORMAT_RASTERIZATION_RATE_MAP** = ``3``
 
-The texture contains a Metal ``rasterizationRateMap``, used for foveated rendering on Apple platforms. It's not a real texture, but instead an opaque wrapper for an ``MTLRasterizationRateMap`` object.
+Текстура містить Metal ``rasterizationRateMap``, який використовується для фовеального рендерингу на платформах Apple. Це не справжня текстура, а непрозора обгортка для об’єкта ``MTLRasterizationRateMap``.
 
 .. rst-class:: classref-section-separator
 
@@ -475,7 +475,7 @@ The texture contains a Metal ``rasterizationRateMap``, used for foveated renderi
 
 :ref:`Array<class_Array>`\[:ref:`Transform3D<class_Transform3D>`\] **get_camera_offsets**\ (\ tracker_name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_XRInterface_method_get_camera_offsets>`
 
-Gets an array of offset transforms for each view for tracker ``tracker_name``. ``tracker_name`` must refer to an :ref:`XRPositionalTracker<class_XRPositionalTracker>` used as a camera. Returns an empty array if this interface is not responsible for this tracker.
+Отримує масив перетворень зміщення для кожного виду трекера ``tracker_name``. ``tracker_name`` має посилатися на :ref:`XRPositionalTracker<class_XRPositionalTracker>`, що використовується як камера. Повертає порожній масив, якщо цей інтерфейс не відповідає за цей трекер.
 
 .. rst-class:: classref-item-separator
 
@@ -487,7 +487,7 @@ Gets an array of offset transforms for each view for tracker ``tracker_name``. `
 
 :ref:`Array<class_Array>`\[:ref:`Projection<class_Projection>`\] **get_camera_projections**\ (\ tracker_name\: :ref:`StringName<class_StringName>`, aspect\: :ref:`float<class_float>`, near\: :ref:`float<class_float>`, far\: :ref:`float<class_float>`\ ) :ref:`🔗<class_XRInterface_method_get_camera_projections>`
 
-Gets an array of projection matrices for each view for tracker ``tracker_name``. ``tracker_name`` must refer to an :ref:`XRPositionalTracker<class_XRPositionalTracker>` used as a camera. Returns an empty array if this interface is not responsible for this tracker.
+Отримує масив матриць проєкції для кожного виду трекера ``tracker_name``. ``tracker_name`` має посилатися на :ref:`XRPositionalTracker<class_XRPositionalTracker>`, що використовується як камера. Повертає порожній масив, якщо цей інтерфейс не відповідає за цей трекер.
 
 .. rst-class:: classref-item-separator
 

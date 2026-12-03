@@ -1132,9 +1132,9 @@ EditorSettings
 
 :ref:`bool<class_bool>` **asset_store/show_incompatible_assets** :ref:`🔗<class_EditorSettings_property_asset_store/show_incompatible_assets>`
 
-If ``true``, the Asset Store will show asset releases that are not compatible with the current engine version.
+Если установлено значение ``true``, в Asset Store будут отображаться выпуски ассетов, несовместимые с текущей версией движка.
 
-\ **Warning:** Using such assets may result in errors and crashes.
+\ **Предупреждение:** Использование таких ассетов может привести к ошибкам и сбоям.
 
 .. rst-class:: classref-item-separator
 
@@ -3953,7 +3953,7 @@ If this setting is empty, Blender's default paths will be detected and used auto
 
 :ref:`int<class_int>` **interface/editor/appearance/max_sticky_tree_items** :ref:`🔗<class_EditorSettings_property_interface/editor/appearance/max_sticky_tree_items>`
 
-The maximum number of tree items allowed to stick to the top while its children are in view. A value of ``0`` disables sticking.
+Максимальное количество элементов дерева, которые могут оставаться закрепленными в верхней части, пока их дочерние элементы находятся в поле зрения. Значение ``0`` отключает закрепление.
 
 .. rst-class:: classref-item-separator
 
@@ -4193,7 +4193,7 @@ The maximum number of tree items allowed to stick to the top while its children 
 
 :ref:`int<class_int>` **interface/editor/docks/main_screen_dock_tab_style** :ref:`🔗<class_EditorSettings_property_interface/editor/docks/main_screen_dock_tab_style>`
 
-Tab style of editor docks located at the editor's main screen.
+Вкладочный стиль панелей редактора, расположенных на главном экране редактора.
 
 .. rst-class:: classref-item-separator
 
@@ -4419,9 +4419,9 @@ Tab style of editor docks located at the editor's main screen.
 
 :ref:`String<class_String>` **interface/editor/localization/editor_language** :ref:`🔗<class_EditorSettings_property_interface/editor/localization/editor_language>`
 
-The language to use for the editor interface. If set to **Auto**, the language is automatically determined based on the system locale. See also :ref:`EditorInterface.get_editor_language()<class_EditorInterface_method_get_editor_language>`.
+Язык интерфейса редактора. Если выбрано значение **Auto**, язык определяется автоматически на основе системных региональных настроек. См. также :ref:`EditorInterface.get_editor_language()<class_EditorInterface_method_get_editor_language>`.
 
-Translations are provided by the community. If you spot a mistake, `contribute to editor translations on Weblate! <https://contributing.godotengine.org/en/latest/development/translations.html>`__
+Переводы подготовлены сообществом. Если вы обнаружили ошибку, `примите участие в переводе редактора на платформе Weblate! <https://contributing.godotengine.org/en/latest/development/translations.html>`__
 
 .. rst-class:: classref-item-separator
 
@@ -5834,7 +5834,7 @@ Translations are provided by the community. If you spot a mistake, `contribute t
 
 :ref:`bool<class_bool>` **text_editor/behavior/diagnostics/enable_tooltips** :ref:`🔗<class_EditorSettings_property_text_editor/behavior/diagnostics/enable_tooltips>`
 
-If ``true``, warning and error messages will appear in tooltips when hovering over code.
+Если задано значение ``true``, то при наведении курсора на код во всплывающих подсказках будут отображаться предупреждения и сообщения об ошибках.
 
 .. rst-class:: classref-item-separator
 
@@ -5984,7 +5984,7 @@ If ``true``, warning and error messages will appear in tooltips when hovering ov
 
 :ref:`PackedStringArray<class_PackedStringArray>` **text_editor/behavior/general/find_in_file_extensions** :ref:`🔗<class_EditorSettings_property_text_editor/behavior/general/find_in_file_extensions>`
 
-Text-based file extensions to include in the editor's "Find in Files" feature. You can add e.g. ``tscn`` if you wish to also parse your scene files, especially if you use built-in scripts which are serialized in the scene files.
+Расширения текстовых файлов, которые следует включить в функцию редактора «Поиск в файлах» (Find in Files). Например, можно добавить ``tscn``, если вы хотите, чтобы поиск затрагивал и файлы сцен — особенно в тех случаях, когда вы используете встроенные скрипты, сериализованные внутри этих файлов.
 
 
 
@@ -6150,7 +6150,7 @@ Text-based file extensions to include in the editor's "Find in Files" feature. Y
 
 :ref:`bool<class_bool>` **text_editor/behavior/navigation/use_default_word_separators** :ref:`🔗<class_EditorSettings_property_text_editor/behavior/navigation/use_default_word_separators>`
 
-If ``true``, uses the characters in ``!"#$%&'()*+,-./:;<=>?@[\]^`{|}~``, the Unicode General Punctuation table, and the Unicode CJK Punctuation table as word separators for word navigation and operations. If ``false``, a subset of these characters are used and does not include the characters ``<>$~^=+|``. This is in addition to custom characters if :ref:`text_editor/behavior/navigation/use_custom_word_separators<class_EditorSettings_property_text_editor/behavior/navigation/use_custom_word_separators>` is also enabled. These characters are used to determine where a word stops. Word navigation and operations include double-clicking on a word or holding :kbd:`Ctrl` (:kbd:`Cmd` on macOS) while pressing :kbd:`left`, :kbd:`right`, :kbd:`backspace`, or :kbd:`delete`.
+Если установлено значение ``true``, то в качестве разделителей слов при навигации и выполнении операций со словами используются символы из набора ``!"#$%&'()*+,-./:;<=>?@[\]^`{|}~``, а также символы из таблиц Unicode «Общая пунктуация» (General Punctuation) и «Пунктуация CJK» (CJK Punctuation). Если установлено значение ``false``, используется подмножество этих символов, исключающее знаки ``<>$~^=+|``. Кроме того, если включена опция :ref:`text_editor/behavior/navigation/use_custom_word_separators<class_EditorSettings_property_text_editor/behavior/navigation/use_custom_word_separators>`, учитываются также пользовательские разделители. Эти символы определяют границы слов. Навигация и операции со словами включают такие действия, как двойной щелчок по слову или нажатие клавиш :kbd:`left`, :kbd:`right`, :kbd:`backspace` либо :kbd:`delete` при удерживании клавиши :kbd:`Ctrl` (на macOS — :kbd:`Cmd`).
 
 .. rst-class:: classref-item-separator
 
@@ -6352,11 +6352,11 @@ If ``true``, uses the characters in ``!"#$%&'()*+,-./:;<=>?@[\]^`{|}~``, the Uni
 
 :ref:`bool<class_bool>` **text_editor/external/use_external_editor** :ref:`🔗<class_EditorSettings_property_text_editor/external/use_external_editor>`
 
-If ``true``, uses an external editor instead of the built-in Script Editor. See also :ref:`text_editor/external/exec_path<class_EditorSettings_property_text_editor/external/exec_path>` and :ref:`text_editor/external/exec_flags<class_EditorSettings_property_text_editor/external/exec_flags>`.
+Если установлено значение ``true``, для редактирования будет использоваться внешний редактор вместо встроенного редактора скриптов (Script Editor). См. также :ref:`text_editor/external/exec_path<class_EditorSettings_property_text_editor/external/exec_path>` и :ref:`text_editor/external/exec_flags<class_EditorSettings_property_text_editor/external/exec_flags>`.
 
 .. classref_note::
 
-    Even with this option disabled, it is possible to open specific files with the external editor configured in the above settings by right-clicking a file in the FileSystem dock and selecting **Open in External Program**.
+    Даже если эта опция отключена, можно открыть отдельные файлы во внешнем редакторе (настроенном согласно указанным выше параметрам), щелкнув правой кнопкой мыши по файлу на панели «Файловая система» (FileSystem) и выбрав пункт **Открыть во внешней программе** (**Open in External Program**).
 
 .. rst-class:: classref-item-separator
 
@@ -6428,7 +6428,7 @@ If ``true``, uses an external editor instead of the built-in Script Editor. See 
 
 :ref:`bool<class_bool>` **text_editor/help/show_property_setters_and_getters** :ref:`🔗<class_EditorSettings_property_text_editor/help/show_property_setters_and_getters>`
 
-If ``true``, shows property setters and getters from the editor help.
+Если задано значение ``true``, в справке редактора отображаются методы установки (сеттеры) и получения (геттеры) свойств.
 
 .. rst-class:: classref-item-separator
 
@@ -6876,7 +6876,7 @@ If ``true``, shows property setters and getters from the editor help.
 
 :ref:`Color<class_Color>` **text_editor/theme/highlighting/error_underline_color** :ref:`🔗<class_EditorSettings_property_text_editor/theme/highlighting/error_underline_color>`
 
-The script editor's color for the squiggly lines shown under code producing errors.
+Цвет волнистых линий в редакторе скриптов, отображаемых под фрагментами кода, в которых возникли ошибки.
 
 .. rst-class:: classref-item-separator
 
@@ -7208,7 +7208,7 @@ The script editor's color for the squiggly lines shown under code producing erro
 
 :ref:`Color<class_Color>` **text_editor/theme/highlighting/warning_underline_color** :ref:`🔗<class_EditorSettings_property_text_editor/theme/highlighting/warning_underline_color>`
 
-The script editor's color for the squiggly lines shown under code producing warnings.
+Цвет волнистых линий в редакторе скриптов, отображаемых под фрагментами кода, которые вызывают предупреждения.
 
 .. rst-class:: classref-item-separator
 

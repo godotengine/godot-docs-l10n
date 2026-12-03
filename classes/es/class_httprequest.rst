@@ -658,7 +658,7 @@ Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` if request is suc
 
 Establece el servidor proxy para las peticiones HTTP.
 
-El servidor proxy se desactiva si ``host`` está vacío o ``port`` es -1.
+El servidor proxy no está establecido si ``host`` está vacío o ``port`` es -1.
 
 .. rst-class:: classref-item-separator
 
@@ -672,7 +672,7 @@ El servidor proxy se desactiva si ``host`` está vacío o ``port`` es -1.
 
 Establece el servidor proxy para las peticiones HTTPS.
 
-El servidor proxy se desactiva si ``host`` está vacío o ``port`` es -1.
+El servidor proxy no está establecido si ``host`` está vacío o ``port`` es -1.
 
 .. rst-class:: classref-item-separator
 

@@ -21,7 +21,7 @@ Un nodo che visualizza una texture 2D. La texture visualizzata può essere una r
 Tutorial
 ----------------
 
-- `Demo di istanziazioni <https://godotengine.org/asset-library/asset/2716>`__
+- `Demo di istanziazioni <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

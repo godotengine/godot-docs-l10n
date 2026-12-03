@@ -27,9 +27,9 @@ Camera2D
 教學
 ----
 
-- `2D 平台範例 <https://godotengine.org/asset-library/asset/2727>`__
+- `2D 平台範例 <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `2D 等軸演示 <https://godotengine.org/asset-library/asset/2718>`__
+- `2D 等軸演示 <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -35,17 +35,17 @@ Viewports также могут быть выбраны в качестве ау
 
 - :doc:`Преобразования области просмотра и холста <../tutorials/2d/2d_transforms>`
 
-- `Демонстрация графического интерфейса пользователя в 3D-окне просмотра <https://godotengine.org/asset-library/asset/2807>`__
+- `Демонстрация графического интерфейса пользователя в 3D-окне просмотра <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `Демонстрация 3D в 2D-виде <https://godotengine.org/asset-library/asset/2804>`__
+- `Демонстрация 3D в 2D-виде <https://store.godotengine.org/asset/godot-foundation/viewport-3d-in-2d-demo/>`__
 
-- `Демонстрация 2D в 3D-виде <https://godotengine.org/asset-library/asset/2803>`__
+- `Демонстрация 2D в 3D-виде <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
-- `Демо-версия захвата экрана <https://godotengine.org/asset-library/asset/2808>`__
+- `Демо-версия захвата экрана <https://store.godotengine.org/asset/godot-foundation/screen-capture-demo/>`__
 
-- `Демонстрация динамического разделения экрана <https://godotengine.org/asset-library/asset/2806>`__
+- `Демонстрация динамического разделения экрана <https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/>`__
 
-- `Демонстрация масштабирования 3D-разрешения <https://godotengine.org/asset-library/asset/2805>`__
+- `Демонстрация масштабирования 3D-разрешения <https://store.godotengine.org/asset/godot-foundation/viewport-3d-resolution-scaling-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -1679,9 +1679,9 @@ enum **VRSUpdateMode**: :ref:`🔗<enum_Viewport_VRSUpdateMode>`
 - |void| **set_physics_object_picking**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_physics_object_picking**\ (\ )
 
-If ``true``, the objects rendered by viewport become subjects of mouse picking process.
+Если установлено значение ``true``, объекты, отображаемые в окне просмотра (viewport), становятся доступными для выбора с помощью мыши (mouse picking).
 
-\ **Note:** The number of :ref:`CanvasItem<class_CanvasItem>`\ s pickable by a single input is limited to 64 and they are selected in a non-deterministic order. The number of pickable 3D objects is not limited.
+\ **Примечание:** Количество объектов :ref:`CanvasItem<class_CanvasItem>`, которые могут быть выбраны за одно действие ввода, ограничено 64; порядок их выбора является недетерминированным. Количество 3D-объектов, доступных для выбора, не ограничено.
 
 .. rst-class:: classref-item-separator
 
@@ -1698,11 +1698,11 @@ If ``true``, the objects rendered by viewport become subjects of mouse picking p
 - |void| **set_physics_object_picking_first_only**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_physics_object_picking_first_only**\ (\ )
 
-If ``true``, the input_event signal will only be sent to one physics object in the mouse picking process. If you want to get the top object only, you must also enable :ref:`physics_object_picking_sort<class_Viewport_property_physics_object_picking_sort>`.
+Если установлено значение ``true``, сигнал input_event в процессе выбора объектов с помощью мыши будет отправлен только одному физическому объекту. Если вы хотите получить только самый верхний объект, необходимо также включить :ref:`physics_object_picking_sort<class_Viewport_property_physics_object_picking_sort>`.
 
-If ``false``, an input_event signal will be sent to all physics objects in the mouse picking process.
+Если установлено значение ``false``, сигнал input_event будет отправлен всем физическим объектам, участвующим в процессе выбора с помощью мыши.
 
-This applies to :ref:`CanvasItem<class_CanvasItem>` picking only.
+Это применимо только к выбору объектов типа :ref:`CanvasItem<class_CanvasItem>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1719,11 +1719,11 @@ This applies to :ref:`CanvasItem<class_CanvasItem>` picking only.
 - |void| **set_physics_object_picking_sort**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_physics_object_picking_sort**\ (\ )
 
-If ``true``, objects receive mouse picking events sorted primarily by their :ref:`CanvasItem.z_index<class_CanvasItem_property_z_index>` and secondarily by their position in the scene tree. If ``false``, the order is non-deterministic.
+Если установлено значение ``true``, объекты получают события выбора мышью (mouse picking events), отсортированные в первую очередь по их :ref:`CanvasItem.z_index<class_CanvasItem_property_z_index>`, а во вторую — по их положению в дереве сцены. Если установлено значение ``false``, порядок является недетерминированным.
 
-\ **Note:** This setting is disabled by default because of its potential expensive computational cost.
+\ **Примечание:** По умолчанию эта настройка отключена, так как её использование может потребовать значительных вычислительных затрат.
 
-\ **Note:** Sorting happens after selecting the pickable objects. If surpassing the maximum of 64 :ref:`CanvasItem<class_CanvasItem>`\ s pickable by a single input, it is not guaranteed that the object with the highest :ref:`CanvasItem.z_index<class_CanvasItem_property_z_index>` receives the picking event.
+\ **Примечание:** Сортировка выполняется после выбора объектов, доступных для взаимодействия (pickable objects). Если количество объектов :ref:`CanvasItem<class_CanvasItem>`, попадающих под действие одного события ввода, превышает максимально допустимое значение (64), нет гарантии, что событие получит именно тот объект, у которого :ref:`CanvasItem.z_index<class_CanvasItem_property_z_index>` является наибольшим.
 
 .. rst-class:: classref-item-separator
 
@@ -1825,9 +1825,9 @@ If ``true``, objects receive mouse picking events sorted primarily by their :ref
 - |void| **set_positional_shadow_atlas_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_positional_shadow_atlas_size**\ (\ )
 
-The shadow atlas's resolution (used for omni and spot lights). The final value is rounded up to the nearest power of 2.
+Разрешение атласа теней (используется для всенаправленных источников света (Omni) и прожекторов (Spot)). Итоговое значение округляется в большую сторону до ближайшей степени двойки.
 
-\ **Note:** If this is set to ``0``, no positional shadows will be visible at all. This can improve performance significantly on low-end systems by reducing both the CPU and GPU load (as fewer draw calls are needed to draw the scene without shadows).
+\ **Примечание:** Если установлено значение ``0``, тени от источников света в пространстве отображаться не будут. Это может значительно повысить производительность на слабых системах за счёт снижения нагрузки как на центральный (CPU), так и на графический (GPU) процессор (поскольку для отрисовки сцены без теней требуется меньше вызовов отрисовки).
 
 .. rst-class:: classref-item-separator
 
@@ -2404,9 +2404,9 @@ The shadow atlas's resolution (used for omni and spot lights). The final value i
 
 :ref:`ViewportTexture<class_ViewportTexture>` **get_texture**\ (\ ) |const| :ref:`🔗<class_Viewport_method_get_texture>`
 
-Returns the viewport's texture.
+Возвращает текстуру области просмотра (viewport).
 
-\ **Note:** When trying to store the current texture (e.g. in a file), it might be completely black or outdated if used too early, especially when used in e.g. :ref:`Node._ready()<class_Node_private_method__ready>`. To make sure the texture you get is correct, you can await :ref:`RenderingServer.frame_post_draw<class_RenderingServer_signal_frame_post_draw>` signal.
+\ **Примечание:** При попытке сохранить текущую текстуру (например, в файл) она может оказаться полностью чёрной или устаревшей, если обращение к ней происходит слишком рано — в частности, внутри метода :ref:`Node._ready()<class_Node_private_method__ready>`. Чтобы гарантированно получить корректную текстуру, можно дождаться сигнала :ref:`RenderingServer.frame_post_draw<class_RenderingServer_signal_frame_post_draw>`.
 
 
 .. tabs::
@@ -2428,7 +2428,7 @@ Returns the viewport's texture.
 
 
 
-\ **Note:** When :ref:`use_hdr_2d<class_Viewport_property_use_hdr_2d>` is ``true`` the returned texture will be an HDR image using linear encoding.
+\ **Примечание:** Если :ref:`use_hdr_2d<class_Viewport_property_use_hdr_2d>` имеет значение ``true``, то возвращаемая текстура будет представлять собой HDR-изображение с линейным кодированием.
 
 .. rst-class:: classref-item-separator
 

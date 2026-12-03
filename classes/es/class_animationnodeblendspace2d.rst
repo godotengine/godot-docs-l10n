@@ -14,15 +14,15 @@ Un conjunto de :ref:`AnimationRootNode<class_AnimationRootNode>`\ s colocados en
 Descripción
 ----------------------
 
-A resource used by :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`.
+Un recurso utilizado por :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`.
 
-\ **AnimationNodeBlendSpace2D** represents a virtual 2D space on which :ref:`AnimationRootNode<class_AnimationRootNode>`\ s are placed. Outputs the linear blend of the three adjacent animations using a :ref:`Vector2<class_Vector2>` weight. Adjacent in this context means the three :ref:`AnimationRootNode<class_AnimationRootNode>`\ s making up the triangle that contains the current value.
+\ **AnimationNodeBlendSpace2D** representa un espacio virtual 2D en el que se colocan :ref:`AnimationRootNode<class_AnimationRootNode>`. Genera una mezcla lineal de las tres animaciones adyacentes mediante un peso :ref:`Vector2<class_Vector2>`. En este contexto, «adyacente» se refiere a los tres :ref:`AnimationRootNode<class_AnimationRootNode>` que forman el triángulo que contiene el valor actual.
 
-You can add vertices to the blend space with :ref:`add_blend_point()<class_AnimationNodeBlendSpace2D_method_add_blend_point>` and automatically triangulate it by setting :ref:`auto_triangles<class_AnimationNodeBlendSpace2D_property_auto_triangles>` to ``true``. Otherwise, use :ref:`add_triangle()<class_AnimationNodeBlendSpace2D_method_add_triangle>` and :ref:`remove_triangle()<class_AnimationNodeBlendSpace2D_method_remove_triangle>` to triangulate the blend space by hand.
+Puedes añadir vértices al espacio de mezcla mediante :ref:`add_blend_point()<class_AnimationNodeBlendSpace2D_method_add_blend_point>` y triangularlo automáticamente estableciendo :ref:`auto_triangles<class_AnimationNodeBlendSpace2D_property_auto_triangles>` en ``true``. De lo contrario, utiliza :ref:`add_triangle()<class_AnimationNodeBlendSpace2D_method_add_triangle>` y :ref:`remove_triangle()<class_AnimationNodeBlendSpace2D_method_remove_triangle>` para triangular el espacio de mezcla manualmente.
 
 
 
-Optionally, signals can be used by setting an :ref:`AnimationNodeObserverBlendSpace<class_AnimationNodeObserverBlendSpace>` through :ref:`AnimationTree<class_AnimationTree>`.
+Opcionalmente, se pueden utilizar señales configurando un :ref:`AnimationNodeObserverBlendSpace<class_AnimationNodeObserverBlendSpace>` mediante :ref:`AnimationTree<class_AnimationTree>`.
 
 
 .. tabs::
@@ -46,7 +46,7 @@ Tutoriales
 
 - :doc:`Usando AnimationTree <../tutorials/animation/animation_tree>`
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

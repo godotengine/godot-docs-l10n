@@ -27,11 +27,11 @@ AnimatableBody3D
 
 - :doc:`排查物理问题 <../tutorials/physics/troubleshooting_physics_issues>`
 
-- `3D 物理测试演示 <https://godotengine.org/asset-library/asset/2747>`__
+- `3D 物理测试演示 <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `第三人称射击（TPS）演示 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人称射击（TPS）演示 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
-- `3D 体素演示 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

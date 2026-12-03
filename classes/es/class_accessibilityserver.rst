@@ -14,9 +14,9 @@ Una interfaz de servidor para soporte de los lectores de pantalla.
 Descripción
 ----------------------
 
-**AccessibilityServer** handles screen reader support.
+**AccessibilityServer** gestiona la compatibilidad con lectores de pantalla.
 
-\ **Note:** **AccessibilityServer** is implemented on Android, Linux, macOS, and Windows.
+\ **Nota:** **AccessibilityServer** está implementado en Android, Linux, macOS y Windows.
 
 .. rst-class:: classref-reftable-group
 

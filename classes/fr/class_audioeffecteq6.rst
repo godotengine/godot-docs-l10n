@@ -7,9 +7,9 @@ AudioEffectEQ6
 
 **Hérite de :** :ref:`AudioEffectEQ<class_AudioEffectEQ>` **<** :ref:`AudioEffect<class_AudioEffect>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Adds a 6-band equalizer audio effect to an audio bus.
+Ajoute un effet audio d'égaliseur de 6 bandes à un bus audio.
 
-Gives you control over frequencies from 32 Hz to 10000 Hz. Each frequency can be modulated between -60/+24 dB.
+Vous donne le contrôle des fréquences entre 32 Hz et 10000 Hz. Chaque fréquence peut être modulée entre -60/+24 dB.
 
 .. rst-class:: classref-introduction-group
 

@@ -14,9 +14,9 @@ PhysicsRayQueryParameters2D
 Опис
 --------
 
-By changing various properties of this object, such as the ray position, you can configure the parameters for :ref:`PhysicsDirectSpaceState2D.intersect_ray()<class_PhysicsDirectSpaceState2D_method_intersect_ray>`.
+Змінюючи різні властивості цього об’єкта, наприклад положення променя, ви можете налаштувати параметри для :ref:`PhysicsDirectSpaceState2D.intersect_ray()<class_PhysicsDirectSpaceState2D_method_intersect_ray>`.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примітка:** Для досягнення оптимальної продуктивності рекомендується заздалегідь створити цей об’єкт, зберегти його та використовувати повторно для кожного наступного запиту.
 
 .. rst-class:: classref-reftable-group
 

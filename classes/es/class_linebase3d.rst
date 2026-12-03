@@ -50,7 +50,7 @@ See also :ref:`SpriteBase3D.billboard<class_SpriteBase3D_property_billboard>` an
 
 :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **MESH_ALIGNMENT_MAX** = ``2``
 
-Represents the size of the :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` enum.
+Representa el tamaño de la enumeración :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>`.
 
 .. rst-class:: classref-item-separator
 
@@ -84,7 +84,7 @@ Assign UVs from ``0`` to current length, across the length of the line.
 
 :ref:`TilingMode<enum_LineBase3D_TilingMode>` **TILING_MAX** = ``2``
 
-Represents the size of the :ref:`TilingMode<enum_LineBase3D_TilingMode>` enum.
+Representa el tamaño de la enumeración :ref:`TilingMode<enum_LineBase3D_TilingMode>`.
 
 .. rst-class:: classref-item-separator
 
@@ -126,7 +126,7 @@ Assign a custom material to the line.
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_MAX** = ``3``
 
-Represents the size of the :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` enum.
+Representa el tamaño de la enumeración :ref:`MaterialMode<enum_LineBase3D_MaterialMode>`.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -14,9 +14,9 @@ XRCamera3D
 Опис
 --------
 
-A camera node which automatically positions itself based on XR tracking data.
+Вузол камери, який автоматично позиціонується на основі даних XR-відстеження.
 
-\ **Note:** Due to the nature of headsets, camera positioning needs to update every frame even when your game is paused. :ref:`Node.process_mode<class_Node_property_process_mode>` must be set to :ref:`Node.PROCESS_MODE_ALWAYS<class_Node_constant_PROCESS_MODE_ALWAYS>`.
+\ **Примітка:** Через природу гарнітур позицію камери потрібно оновлювати кожен кадр навіть тоді, коли гру призупинено. :ref:`Node.process_mode<class_Node_property_process_mode>` має бути встановлено в :ref:`Node.PROCESS_MODE_ALWAYS<class_Node_constant_PROCESS_MODE_ALWAYS>`.
 
 .. rst-class:: classref-introduction-group
 
@@ -61,9 +61,9 @@ A camera node which automatically positions itself based on XR tracking data.
 - |void| **set_tracker**\ (\ value\: :ref:`StringName<class_StringName>`\ )
 - :ref:`StringName<class_StringName>` **get_tracker**\ (\ )
 
-The name of the camera tracker we're bound to. Which trackers are available is not known during design time.
+Назва трекера камери, до якого ми прив’язані. Які трекери доступні, під час проєктування невідомо.
 
-The default tracker refers to the HMD position of the main player. Consult the documentation of the :ref:`XRInterface<class_XRInterface>` for any additional trackers. There may be additional tracked headsets for multiplayer systems or a tracker may be available for a physical camera in a mixed reality scenario.
+Типовий трекер відповідає позиції HMD головного гравця. Відомості про додаткові трекери дивіться в документації :ref:`XRInterface<class_XRInterface>`. У багатокористувацьких системах можуть бути додаткові відстежувані гарнітури, або в сценарії змішаної реальності може бути доступний трекер фізичної камери.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -186,7 +186,7 @@ enum **LightmapScale**: :ref:`🔗<enum_GeometryInstance3D_LightmapScale>`
 
 **Obsoleto:** Use :ref:`gi_lightmap_texel_scale<class_GeometryInstance3D_property_gi_lightmap_texel_scale>` instead.
 
-La densidad de texel estándar para el lightmapping con :ref:`LightmapGI<class_LightmapGI>`.
+La densidad de téxel estándar para el lightmapping con :ref:`LightmapGI<class_LightmapGI>`.
 
 .. _class_GeometryInstance3D_constant_LIGHTMAP_SCALE_2X:
 
@@ -196,7 +196,7 @@ La densidad de texel estándar para el lightmapping con :ref:`LightmapGI<class_L
 
 **Obsoleto:** Use :ref:`gi_lightmap_texel_scale<class_GeometryInstance3D_property_gi_lightmap_texel_scale>` instead.
 
-Multiplica la densidad de texel por 2× para el lightmapping con :ref:`LightmapGI<class_LightmapGI>`. Para garantizar la consistencia en la densidad de texel, utiliza esto al escalar una malla por un factor entre 1.5 y 3.0.
+Multiplica la densidad de téxel por 2× para el lightmapping con :ref:`LightmapGI<class_LightmapGI>`. Para garantizar la consistencia en la densidad de téxel, utiliza esto al escalar una malla por un factor entre 1.5 y 3.0.
 
 .. _class_GeometryInstance3D_constant_LIGHTMAP_SCALE_4X:
 
@@ -206,7 +206,7 @@ Multiplica la densidad de texel por 2× para el lightmapping con :ref:`LightmapG
 
 **Obsoleto:** Use :ref:`gi_lightmap_texel_scale<class_GeometryInstance3D_property_gi_lightmap_texel_scale>` instead.
 
-Multiplica la densidad de texel por 4× para el lightmapping con :ref:`LightmapGI<class_LightmapGI>`. Para garantizar la consistencia en la densidad de texel, utiliza esto al escalar una malla por un factor entre 3.0 y 6.0.
+Multiplica la densidad de téxel por 4× para el lightmapping con :ref:`LightmapGI<class_LightmapGI>`. Para garantizar la consistencia en la densidad de téxel, utiliza esto al escalar una malla por un factor entre 3.0 y 6.0.
 
 .. _class_GeometryInstance3D_constant_LIGHTMAP_SCALE_8X:
 
@@ -216,7 +216,7 @@ Multiplica la densidad de texel por 4× para el lightmapping con :ref:`LightmapG
 
 **Obsoleto:** Use :ref:`gi_lightmap_texel_scale<class_GeometryInstance3D_property_gi_lightmap_texel_scale>` instead.
 
-Multiplica la densidad de texel por 8× para el lightmapping con :ref:`LightmapGI<class_LightmapGI>`. Para garantizar la consistencia en la densidad de texel, utiliza esto al escalar una malla por un factor mayor que 6.0.
+Multiplica la densidad de téxel por 8× para el lightmapping con :ref:`LightmapGI<class_LightmapGI>`. Para garantizar la consistencia en la densidad de téxel, utiliza esto al escalar una malla por un factor mayor que 6.0.
 
 .. _class_GeometryInstance3D_constant_LIGHTMAP_SCALE_MAX:
 
@@ -339,7 +339,7 @@ The extra distance added to the GeometryInstance3D's bounding box (:ref:`AABB<cl
 
 **Obsoleto:** Use :ref:`gi_lightmap_texel_scale<class_GeometryInstance3D_property_gi_lightmap_texel_scale>` instead.
 
-The texel density to use for lightmapping in :ref:`LightmapGI<class_LightmapGI>`.
+La densidad de téxel que se utilizará para el lightmap en :ref:`LightmapGI<class_LightmapGI>`.
 
 .. rst-class:: classref-item-separator
 
@@ -356,9 +356,9 @@ The texel density to use for lightmapping in :ref:`LightmapGI<class_LightmapGI>`
 - |void| **set_lightmap_texel_scale**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_lightmap_texel_scale**\ (\ )
 
-The texel density to use for lightmapping in :ref:`LightmapGI<class_LightmapGI>`. Greater scale values provide higher resolution in the lightmap, which can result in sharper shadows for lights that have both direct and indirect light baked. However, greater scale values will also increase the space taken by the mesh in the lightmap texture, which increases the memory, storage, and bake time requirements. When using a single mesh at different scales, consider adjusting this value to keep the lightmap texel density consistent across meshes.
+La densidad de téxel que se utilizará para el lightmap en :ref:`LightmapGI<class_LightmapGI>`. Valores de escala mayores proporcionan una mayor resolución en el lightmap, lo que puede dar como resultado sombras más nítidas para las luces que tienen procesada tanto la luz directa como la indirecta. Sin embargo, valores de escala mayores también aumentarán el espacio que ocupa la malla en la textura del lightmap, lo que incrementa los requisitos de memoria, almacenamiento y tiempo de procesado. Si usas una misma malla a diferentes escalas, considera ajustar este valor para mantener la densidad de téxel del lightmap consistente entre las mallas.
 
-For example, doubling :ref:`gi_lightmap_texel_scale<class_GeometryInstance3D_property_gi_lightmap_texel_scale>` doubles the lightmap texture resolution for this object *on each axis*, so it will *quadruple* the texel count.
+Por ejemplo, duplicar :ref:`gi_lightmap_texel_scale<class_GeometryInstance3D_property_gi_lightmap_texel_scale>` duplica la resolución de la textura del lightmap para este objeto *en cada eje*, por lo que *cuadruplicará* la cantidad de téxeles.
 
 .. rst-class:: classref-item-separator
 
@@ -432,9 +432,9 @@ Useful for testing level of detail transitions in the editor.
 - |void| **set_material_overlay**\ (\ value\: :ref:`Material<class_Material>`\ )
 - :ref:`Material<class_Material>` **get_material_overlay**\ (\ )
 
-The material overlay for the whole geometry.
+La superposición de material para toda la geometría.
 
-If a material is assigned to this property, it will be rendered on top of any other active material for all the surfaces.
+Si se asigna un material a esta propiedad, se renderizará por encima de cualquier otro material activo en todas las superficies.
 
 .. rst-class:: classref-item-separator
 

@@ -39,7 +39,7 @@ Tutoriels
 
 - `Utiliser les transformations 3D <../tutorials/3d/using_transforms.html#interpolating-with-quaternions>`__
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 - `Visualisation avancée de quaternions <https://iwatake2222.github.io/rotation_master/rotation_master.html>`__
 

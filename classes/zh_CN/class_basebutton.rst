@@ -478,9 +478,9 @@ enum **ActionMode**: :ref:`🔗<enum_BaseButton_ActionMode>`
 
 |void| **press**\ (\ ) :ref:`🔗<class_BaseButton_method_press>`
 
-Presses the button. This causes the corresponding virtual method to be called and the corresponding signal to be emitted, depending on :ref:`toggle_mode<class_BaseButton_property_toggle_mode>`. If :ref:`disabled<class_BaseButton_property_disabled>` is ``true``, nothing happens.
+按下按钮。这会根据 :ref:`toggle_mode<class_BaseButton_property_toggle_mode>` 调用相应的虚方法并发出相应的信号。如果 :ref:`disabled<class_BaseButton_property_disabled>` 为 ``true``\ ，则不会发生任何事。
 
-\ **Note:** This method does not change the visual state of the button and does not grab focus to the button.
+\ **注意：**\ 该方法不会改变按钮的视觉状态，也不会让按钮获取焦点。
 
 .. rst-class:: classref-item-separator
 
@@ -511,7 +511,7 @@ Presses the button. This causes the corresponding virtual method to be called an
 
 :ref:`int<class_int>` **click_margin** = ``0`` :ref:`🔗<class_BaseButton_theme_constant_click_margin>`
 
-Defines the margin around the button's area that still counts as a valid click. This is useful to make it easier to click small buttons.
+定义按钮区域周围的边距，该范围内的点击仍被视为有效点击。这有助于更轻松地点击较小的按钮。
 
 .. rst-class:: classref-item-separator
 
@@ -523,7 +523,7 @@ Defines the margin around the button's area that still counts as a valid click. 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_BaseButton_theme_sound_focus_sound>`
 
-Played when this **BaseButton** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+当该 **BaseButton** 通过键盘或游戏手柄获得焦点时播放。通过鼠标或触摸操作获得的焦点不会触发焦点音效。
 
 .. rst-class:: classref-item-separator
 
@@ -535,7 +535,7 @@ Played when this **BaseButton** receives keyboard or gamepad-induced focus. Mous
 
 :ref:`AudioStream<class_AudioStream>` **hover_sound** :ref:`🔗<class_BaseButton_theme_sound_hover_sound>`
 
-Played when the button is hovered with the mouse.
+当鼠标悬停在按钮上时播放。
 
 .. rst-class:: classref-item-separator
 
@@ -547,7 +547,7 @@ Played when the button is hovered with the mouse.
 
 :ref:`AudioStream<class_AudioStream>` **pressed_disabled_sound** :ref:`🔗<class_BaseButton_theme_sound_pressed_disabled_sound>`
 
-Played when the button is pressed with any input method, but has :ref:`disabled<class_BaseButton_property_disabled>` set to ``true``.
+当按钮通过任意输入方式被按下，但 :ref:`disabled<class_BaseButton_property_disabled>` 被设置为 ``true`` 时播放。
 
 .. rst-class:: classref-item-separator
 
@@ -559,7 +559,7 @@ Played when the button is pressed with any input method, but has :ref:`disabled<
 
 :ref:`AudioStream<class_AudioStream>` **pressed_sound** :ref:`🔗<class_BaseButton_theme_sound_pressed_sound>`
 
-Played when the button is pressed with any input method.
+当按钮通过任意输入方式被按下时播放。
 
 .. |virtual| replace:: :abbr:`virtual (本方法通常需要用户覆盖才能生效。)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

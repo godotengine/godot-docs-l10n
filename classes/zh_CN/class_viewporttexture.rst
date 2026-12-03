@@ -31,13 +31,13 @@ To get a **ViewportTexture** in code, use the :ref:`Viewport.get_texture()<class
 教程
 ----
 
-- `3D 视口中的 GUI 演示 <https://godotengine.org/asset-library/asset/2807>`__
+- `3D 视口中的 GUI 演示 <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `2D 视口中的 3D 演示 <https://godotengine.org/asset-library/asset/2804>`__
+- `2D 视口中的 3D 演示 <https://store.godotengine.org/asset/godot-foundation/viewport-3d-in-2d-demo/>`__
 
-- `3D 视口中的 2D 演示 <https://godotengine.org/asset-library/asset/2803>`__
+- `3D 视口中的 2D 演示 <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
-- `3D 分辨率缩放演示 <https://godotengine.org/asset-library/asset/2805>`__
+- `3D 分辨率缩放演示 <https://store.godotengine.org/asset/godot-foundation/viewport-3d-resolution-scaling-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

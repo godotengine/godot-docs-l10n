@@ -194,7 +194,7 @@ bool
 
 :ref:`bool<class_bool>` **operator <=**\ (\ right\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_bool_operator_lte_bool>`
 
-Returns ``true`` if the left **bool** is ``false``, or if both **bool**\ s are ``true``.
+如果左侧 **bool** 为 ``false``\ ，或者两个 **bool** 均为 ``true``\ ，则返回 ``true``\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -230,7 +230,7 @@ Returns ``true`` if the left **bool** is ``false``, or if both **bool**\ s are `
 
 :ref:`bool<class_bool>` **operator >=**\ (\ right\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_bool_operator_gte_bool>`
 
-Returns ``true`` if the left **bool** is ``true``, or if both **bool**\ s are ``false``.
+如果左侧 **bool** 为 ``true``\ ，或者两个 **bool** 均为 ``false``\ ，则返回 ``true``\ 。
 
 .. |virtual| replace:: :abbr:`virtual (本方法通常需要用户覆盖才能生效。)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -25,9 +25,9 @@ A 2D полілін, який може бути фактурним.
 Посібники
 ------------------
 
-- `Демонстраційне перетворення матриці <https://godotengine.org/asset-library/asset/2787>`__
+- `Демонстраційне перетворення матриці <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `Демонстрація гри 2.5D <https://godotengine.org/asset-library/asset/2783>`__
+- `Демонстрація гри 2.5D <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -9,18 +9,18 @@ ResourceImporterStreamedTexture
 
 **Наследует:** :ref:`ResourceImporter<class_ResourceImporter>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Imports an image as a streaming-capable texture for dynamic mipmap loading.
+Импортирует изображение в качестве текстуры, поддерживающей потоковую передачу для динамической загрузки мип-уровней.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-This importer creates :ref:`StreamedTexture2D<class_StreamedTexture2D>` resources that support dynamic mipmap streaming. When texture streaming is enabled in the Project Settings (:ref:`ProjectSettings.rendering/textures/streaming/enabled<class_ProjectSettings_property_rendering/textures/streaming/enabled>`), these textures can have their mipmap levels dynamically loaded and unloaded based on usage, significantly reducing VRAM consumption for projects with many large textures.
+Этот импортер создает ресурсы :ref:`StreamedTexture2D<class_StreamedTexture2D>`, поддерживающие динамическую потоковую передачу мип-уровней (mipmap streaming). Если в настройках проекта (:ref:`ProjectSettings.rendering/textures/streaming/enabled<class_ProjectSettings_property_rendering/textures/streaming/enabled>`) включена потоковая передача текстур, то мип-уровни таких текстур могут динамически загружаться и выгружаться в зависимости от их использования. Это позволяет существенно сократить потребление видеопамяти (VRAM) в проектах, содержащих большое количество текстур высокого разрешения.
 
-The streaming system monitors which textures are visible in each frame and loads appropriate mipmap levels accordingly. Textures that are far from the camera or not currently visible have their higher-resolution mipmap levels unloaded, while textures being displayed up close are loaded at higher resolutions.
+Система потоковой передачи отслеживает, какие текстуры видны в каждом кадре, и соответствующим образом загружает необходимые мип-уровни. Для текстур, находящихся далеко от камеры или невидимых в данный момент, мип-уровни высокого разрешения выгружаются, тогда как для текстур, отображаемых крупным планом, загружаются уровни с более высоким разрешением.
 
-For textures that don't need streaming support, use :ref:`ResourceImporterTexture<class_ResourceImporterTexture>` instead.
+Для текстур, которым не требуется поддержка потоковой передачи, используйте :ref:`ResourceImporterTexture<class_ResourceImporterTexture>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -115,7 +115,7 @@ BPTC и ASTC поддерживают сжатие VRAM для текстур HD
 
 :ref:`int<class_int>` **compress/normal_map** = ``0`` :ref:`🔗<class_ResourceImporterStreamedTexture_property_compress/normal_map>`
 
-When using a texture as normal map, only the red and green channels are required. Given regular texture compression algorithms produce artifacts that don't look that nice in normal maps, the RGTC compression format is the best fit for this data. Forcing this option to Enable will make Godot import the image as RGTC compressed. By default, it's set to Detect. This means that if the texture is ever detected to be used as a normal map, it will be changed to Enable and reimported automatically.
+При использовании текстуры в качестве карты нормалей требуются только красный и зеленый каналы. Поскольку стандартные алгоритмы сжатия текстур создают артефакты, которые негативно сказываются на качестве карт нормалей, для таких данных лучше всего подходит формат сжатия RGTC. Если принудительно выбрать вариант «Включено» (Enable), Godot импортирует изображение с использованием сжатия RGTC. По умолчанию установлен режим «Определять» (Detect): это означает, что если система обнаружит использование текстуры в качестве карты нормалей, настройка автоматически изменится на «Включено», а текстура будет импортирована заново.
 
 .. rst-class:: classref-item-separator
 
@@ -127,7 +127,7 @@ When using a texture as normal map, only the red and green channels are required
 
 :ref:`int<class_int>` **roughness/mode** = ``0`` :ref:`🔗<class_ResourceImporterStreamedTexture_property_roughness/mode>`
 
-The color channel to consider as a roughness map in this texture. Only effective if Roughness > Src Normal is not empty.
+Цветовой канал, который в данной текстуре следует использовать в качестве карты шероховатости. Параметр действует только в том случае, если поле «Roughness > Src Normal» не пустое.
 
 .. rst-class:: classref-item-separator
 
@@ -139,7 +139,7 @@ The color channel to consider as a roughness map in this texture. Only effective
 
 :ref:`String<class_String>` **roughness/src_normal** = ``""`` :ref:`🔗<class_ResourceImporterStreamedTexture_property_roughness/src_normal>`
 
-The path to the texture to consider as a normal map for roughness filtering on import. Specifying this can help decrease specular aliasing slightly in 3D.
+Путь к текстуре, которая будет рассматриваться как карта нормалей при фильтрации шероховатости (roughness) во время импорта. Указание этого параметра может помочь немного уменьшить зеркальный алиасинг (ступенчатость бликов) в 3D.
 
 .. rst-class:: classref-item-separator
 
@@ -151,7 +151,7 @@ The path to the texture to consider as a normal map for roughness filtering on i
 
 :ref:`int<class_int>` **streaming/max_lod_override** = ``0`` :ref:`🔗<class_ResourceImporterStreamedTexture_property_streaming/max_lod_override>`
 
-The maximum LOD (mipmap level) that can be loaded for this texture. Lower values allow higher resolution. A value of ``0`` uses the global setting from :ref:`ProjectSettings.rendering/textures/streaming/max_lod<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`. Values ``1`` to ``14`` correspond to LOD levels ``0`` to ``13``.
+Максимальный уровень детализации (LOD, или уровень мип-карты), который может быть загружен для данной текстуры. Более низкие значения позволяют использовать более высокое разрешение. Значение ``0`` означает использование глобальной настройки из :ref:`ProjectSettings.rendering/textures/streaming/max_lod<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`. Значения от ``1`` до ``14`` соответствуют уровням детализации (LOD) от ``0`` до ``13``.
 
 .. rst-class:: classref-item-separator
 
@@ -163,7 +163,7 @@ The maximum LOD (mipmap level) that can be loaded for this texture. Lower values
 
 :ref:`int<class_int>` **streaming/min_lod_override** = ``0`` :ref:`🔗<class_ResourceImporterStreamedTexture_property_streaming/min_lod_override>`
 
-The minimum LOD (mipmap level) the texture starts at when loaded. Higher values result in lower initial resolution. A value of ``0`` uses the global setting from :ref:`ProjectSettings.rendering/textures/streaming/min_lod<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`. Values ``1`` to ``14`` correspond to LOD levels ``0`` to ``13``.
+Минимальный уровень детализации (LOD/mipmap), с которого текстура начинает загружаться. Более высокие значения приводят к более низкому начальному разрешению. Значение ``0`` соответствует глобальной настройке из :ref:`ProjectSettings.rendering/textures/streaming/min_lod<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`. Значения от ``1`` до ``14`` соответствуют уровням детализации (LOD) от ``0`` до ``13``.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

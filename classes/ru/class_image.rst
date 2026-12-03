@@ -644,7 +644,7 @@ enum **Format**: :ref:`🔗<enum_Image_Format>`
 
 :ref:`Format<enum_Image_Format>` **FORMAT_ASTC_6x6** = ``47``
 
-`Adaptive Scalable Texture Compression <https://en.wikipedia.org/wiki/Adaptive_scalable_texture_compression>`__. This implements the 6×6 (medium quality) mode.
+`Adaptive Scalable Texture Compression <https://en.wikipedia.org/wiki/Adaptive_scalable_texture_compression>`__ (адаптивное масштабируемое сжатие текстур). Здесь реализован режим 6×6 (среднее качество).
 
 .. _class_Image_constant_FORMAT_ASTC_6x6_HDR:
 
@@ -652,7 +652,7 @@ enum **Format**: :ref:`🔗<enum_Image_Format>`
 
 :ref:`Format<enum_Image_Format>` **FORMAT_ASTC_6x6_HDR** = ``48``
 
-Same format as :ref:`FORMAT_ASTC_6x6<class_Image_constant_FORMAT_ASTC_6x6>`, but with the hint to let the GPU know it is used for HDR.
+Тот же формат, что и :ref:`FORMAT_ASTC_6x6<class_Image_constant_FORMAT_ASTC_6x6>`, но с указанием для графического процессора (GPU), что он используется для HDR.
 
 .. _class_Image_constant_FORMAT_MAX:
 
@@ -702,15 +702,15 @@ enum **Interpolation**: :ref:`🔗<enum_Image_Interpolation>`
 
 :ref:`Interpolation<enum_Image_Interpolation>` **INTERPOLATE_TRILINEAR** = ``3``
 
-Performs bilinear separately on the two most-suited mipmap levels, then linearly interpolates between them.
+Выполняет билинейную интерполяцию отдельно для двух наиболее подходящих уровней мип-текстур (mipmap levels), а затем проводит линейную интерполяцию между ними.
 
-It's slower than :ref:`INTERPOLATE_BILINEAR<class_Image_constant_INTERPOLATE_BILINEAR>`, but produces higher-quality results with far fewer aliasing artifacts.
+Этот метод работает медленнее, чем :ref:`INTERPOLATE_BILINEAR<class_Image_constant_INTERPOLATE_BILINEAR>`, но обеспечивает более высокое качество изображения с гораздо меньшим количеством артефактов, вызванных алиасингом (ступенчатостью).
 
-If the image does not have mipmaps, they will be generated and used internally, but no mipmaps will be generated on the resulting image.
+Если у исходного изображения нет мип-текстур, они будут созданы и использованы в процессе обработки, однако в итоговом изображении мип-текстуры созданы не будут.
 
-\ **Note:** If you intend to scale multiple copies of the original image, it's better to call :ref:`generate_mipmaps()<class_Image_method_generate_mipmaps>` on it in advance, to avoid wasting processing power in generating them again and again.
+\ **Примечание:** Если вы планируете масштабировать несколько копий одного и того же исходного изображения, рекомендуется заранее вызвать для него метод :ref:`generate_mipmaps()<class_Image_method_generate_mipmaps>`. Это позволит избежать излишних затрат вычислительных ресурсов на повторную генерацию мип-текстур.
 
-On the other hand, if the image already has mipmaps, they will be used, and a new set will be generated for the resulting image.
+С другой стороны, если у изображения уже есть мип-текстуры, они будут использованы, а для результирующего изображения будет создан новый набор мип-текстур.
 
 .. _class_Image_constant_INTERPOLATE_LANCZOS:
 
@@ -920,7 +920,7 @@ enum **CompressProfile**: :ref:`🔗<enum_Image_CompressProfile>`
 
 :ref:`CompressProfile<enum_Image_CompressProfile>` **COMPRESS_PROFILE_AUTOMATIC** = ``0``
 
-Automatically adjusts the quality level based on the number of unique color channels present in the image. For ASTC, this corresponds to picking 8×8 when only one channel is detected (R, L), 6×6 when two channels are detected (RG, LA), and 4×4 in all other cases.
+Уровень качества регулируется автоматически в зависимости от количества уникальных цветовых каналов, присутствующих в изображении. В случае с ASTC это означает выбор размера блока 8×8, если обнаружен только один канал (R, L); 6×6 — если обнаружено два канала (RG, LA); и 4×4 — во всех остальных случаях.
 
 .. _class_Image_constant_COMPRESS_PROFILE_MAX_QUALITY:
 
@@ -928,7 +928,7 @@ Automatically adjusts the quality level based on the number of unique color chan
 
 :ref:`CompressProfile<enum_Image_CompressProfile>` **COMPRESS_PROFILE_MAX_QUALITY** = ``1``
 
-Prioritizes highest quality over compression. For ASTC, this corresponds to using a 4×4 block size.
+Отдает приоритет высочайшему качеству в ущерб степени сжатия. В случае с ASTC это соответствует использованию размера блока 4×4.
 
 .. _class_Image_constant_COMPRESS_PROFILE_COMPRESSED:
 
@@ -936,7 +936,7 @@ Prioritizes highest quality over compression. For ASTC, this corresponds to usin
 
 :ref:`CompressProfile<enum_Image_CompressProfile>` **COMPRESS_PROFILE_COMPRESSED** = ``2``
 
-Prioritizes some compression over quality. For ASTC, this corresponds to using a 6×6 block size.
+Отдает приоритет сжатию в ущерб качеству. В случае с ASTC это соответствует использованию размера блока 6×6.
 
 .. _class_Image_constant_COMPRESS_PROFILE_MAX_COMPRESSION:
 
@@ -944,7 +944,7 @@ Prioritizes some compression over quality. For ASTC, this corresponds to using a
 
 :ref:`CompressProfile<enum_Image_CompressProfile>` **COMPRESS_PROFILE_MAX_COMPRESSION** = ``3``
 
-Prioritizes highest compression over quality. For ASTC, this corresponds to using an 8×8 block size.
+Отдает приоритет максимальному сжатию в ущерб качеству. В случае с ASTC это соответствует использованию размера блока 8×8.
 
 .. _class_Image_constant_COMPRESS_PROFILE_MAX:
 
@@ -952,7 +952,7 @@ Prioritizes highest compression over quality. For ASTC, this corresponds to usin
 
 :ref:`CompressProfile<enum_Image_CompressProfile>` **COMPRESS_PROFILE_MAX** = ``4``
 
-Represents the size of the :ref:`CompressProfile<enum_Image_CompressProfile>` enum.
+Определяет размер перечисления :ref:`CompressProfile<enum_Image_CompressProfile>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1049,9 +1049,9 @@ enum **ASTCFormat**: :ref:`🔗<enum_Image_ASTCFormat>`
 
 |void| **blend_rect**\ (\ src\: :ref:`Image<class_Image>`, src_rect\: :ref:`Rect2i<class_Rect2i>`, dst\: :ref:`Vector2i<class_Vector2i>`\ ) :ref:`🔗<class_Image_method_blend_rect>`
 
-Alpha-blends ``src_rect`` from ``src`` image to this image at coordinates ``dst``, clipped accordingly to both image bounds. This image and ``src`` image **must** have the same format. ``src_rect`` with non-positive size is treated as empty.
+Выполняет альфа-смешивание области ``src_rect`` из изображения ``src`` с данным изображением, начиная с координат ``dst``; при этом область обрезается в соответствии с границами обоих изображений. Данное изображение и изображение ``src`` **обязательно** должны быть в одном формате. Если размеры ``src_rect`` неположительны, область считается пустой.
 
-\ **Note:** Simultaneously reading and writing to the same image reference may lead to unexpected results.
+\ **Примечание:** Одновременное чтение и запись в один и тот же объект изображения может привести к неожиданным результатам.
 
 .. rst-class:: classref-item-separator
 
@@ -1125,13 +1125,13 @@ Alpha-blends ``src_rect`` from ``src`` image to this image at coordinates ``dst`
 
 :ref:`Error<enum_@GlobalScope_Error>` **compress**\ (\ mode\: :ref:`CompressMode<enum_Image_CompressMode>`, source\: :ref:`CompressSource<enum_Image_CompressSource>` = 0, profile\: :ref:`CompressProfile<enum_Image_CompressProfile>` = 0\ ) :ref:`🔗<class_Image_method_compress>`
 
-Compresses the image with a VRAM-compressed format to use less memory. Can not directly access pixel data while the image is compressed. Returns error if the chosen compression mode is not available.
+Выполняет сжатие изображения в формате, поддерживаемом видеопамятью (VRAM), для уменьшения объема занимаемой памяти. В сжатом состоянии прямой доступ к данным пикселей невозможен. Если выбранный режим сжатия недоступен, метод возвращает ошибку.
 
-The ``source`` parameter helps to pick the best compression method for DXT and ETC2 formats. It is ignored for ASTC compression.
+Параметр ``source`` помогает подобрать оптимальный метод сжатия для форматов DXT и ETC2. При использовании формата ASTC этот параметр игнорируется.
 
-The ``profile`` lets the user pick whether the compression should prioritize quality or a smaller size. Only ASTC compression uses this currently.
+Параметр ``profile`` позволяет выбрать приоритет сжатия: качество или меньший размер файла. В настоящее время этот параметр учитывается только при сжатии в формате ASTC.
 
-\ **Note:** :ref:`compress()<class_Image_method_compress>` is only supported in editor builds. When run in an exported project, this method always returns :ref:`@GlobalScope.ERR_UNAVAILABLE<class_@GlobalScope_constant_ERR_UNAVAILABLE>`.
+\ **Примечание:** Метод :ref:`compress()<class_Image_method_compress>` поддерживается только в версиях редактора. При запуске в экспортированном проекте этот метод всегда возвращает :ref:`@GlobalScope.ERR_UNAVAILABLE<class_@GlobalScope_constant_ERR_UNAVAILABLE>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1143,13 +1143,13 @@ The ``profile`` lets the user pick whether the compression should prioritize qua
 
 :ref:`Error<enum_@GlobalScope_Error>` **compress_from_channels**\ (\ mode\: :ref:`CompressMode<enum_Image_CompressMode>`, channels\: :ref:`UsedChannels<enum_Image_UsedChannels>`, profile\: :ref:`CompressProfile<enum_Image_CompressProfile>` = 0\ ) :ref:`🔗<class_Image_method_compress_from_channels>`
 
-Compresses the image with a VRAM-compressed format to use less memory. Can not directly access pixel data while the image is compressed. Returns error if the chosen compression mode is not available.
+Выполняет сжатие изображения в формат, оптимизированный для видеопамяти (VRAM), что позволяет сократить потребление памяти. В сжатом состоянии прямой доступ к данным пикселей невозможен. Если выбранный режим сжатия недоступен, метод возвращает ошибку.
 
-This is an alternative to :ref:`compress()<class_Image_method_compress>` that lets the user supply the channels used in order for the compressor to pick the best DXT, ETC2, and ASTC formats. For other formats (non DXT, ETC2, or ASTC), this argument is ignored.
+Этот метод является альтернативой :ref:`compress()<class_Image_method_compress>` и позволяет указать используемые каналы, чтобы алгоритм мог подобрать оптимальный формат сжатия (DXT, ETC2 или ASTC). Для других форматов (отличных от DXT, ETC2 или ASTC) данный аргумент игнорируется.
 
-The ``profile`` lets the user pick whether the compression should prioritize quality or a smaller size. Only ASTC compression uses this currently.
+Параметр ``profile`` позволяет выбрать приоритет сжатия: качество или уменьшение размера файла. В настоящее время этот параметр учитывается только при использовании формата ASTC.
 
-\ **Note:** :ref:`compress_from_channels()<class_Image_method_compress_from_channels>` is only supported in editor builds. When run in an exported project, this method always returns :ref:`@GlobalScope.ERR_UNAVAILABLE<class_@GlobalScope_constant_ERR_UNAVAILABLE>`.
+\ **Примечание:** Метод :ref:`compress_from_channels()<class_Image_method_compress_from_channels>` поддерживается только в версиях редактора. При запуске в экспортированном проекте этот метод всегда возвращает :ref:`@GlobalScope.ERR_UNAVAILABLE<class_@GlobalScope_constant_ERR_UNAVAILABLE>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1345,13 +1345,13 @@ The ``profile`` lets the user pick whether the compression should prioritize qua
 
 :ref:`Error<enum_@GlobalScope_Error>` **generate_mipmaps**\ (\ renormalize\: :ref:`bool<class_bool>` = false, preserve_alpha_test_coverage\: :ref:`bool<class_bool>` = false, alpha_test_threshold\: :ref:`float<class_float>` = 0.5\ ) :ref:`🔗<class_Image_method_generate_mipmaps>`
 
-Generates mipmaps for the image. Mipmaps are precalculated lower-resolution copies of the image that are automatically used if the image needs to be scaled down when rendered. They help improve image quality and performance when rendering. This method returns an error if the image is compressed, in a custom format, or if the image's width/height is ``0``. Enabling ``renormalize`` when generating mipmaps for normal map textures will make sure all resulting vector values are normalized.
+Создает мип-уровни (mipmaps) для изображения. Мип-уровни — это предварительно вычисленные копии изображения с более низким разрешением, которые автоматически используются при уменьшении масштаба изображения во время рендеринга. Они способствуют улучшению качества изображения и повышению производительности при отрисовке. Метод возвращает ошибку, если изображение сжато, представлено в нестандартном формате или если его ширина или высота равны ``0``. Включение параметра ``renormalize`` при генерации мип-уровней для карт нормалей (normal maps) гарантирует, что все результирующие векторные значения будут нормализованы.
 
-It is possible to check if the image has mipmaps by calling :ref:`has_mipmaps()<class_Image_method_has_mipmaps>` or :ref:`get_mipmap_count()<class_Image_method_get_mipmap_count>`. Calling :ref:`generate_mipmaps()<class_Image_method_generate_mipmaps>` on an image that already has mipmaps will replace existing mipmaps in the image.
+Проверить наличие мип-уровней у изображения можно с помощью методов :ref:`has_mipmaps()<class_Image_method_has_mipmaps>` или :ref:`get_mipmap_count()<class_Image_method_get_mipmap_count>`. Вызов :ref:`generate_mipmaps()<class_Image_method_generate_mipmaps>` для изображения, которое уже содержит мип-уровни, приведет к их замене новыми.
 
-If ``preserve_alpha_test_coverage`` is ``true`` it automatically adjusts alpha values to maintain consistent coverage when alpha testing is used. This is especially useful for hair, foliage, or other alpha-tested materials, as it prevents fading or popping artifacts across mipmap levels (LODs). This option is intended for color textures and clamps the alpha channel in the 0.0 - 1.0 range.
+Если параметр ``preserve_alpha_test_coverage`` установлен в ``true``, значения альфа-канала будут автоматически скорректированы для сохранения постоянного уровня покрытия (coverage) при использовании альфа-тестирования. Это особенно полезно для таких объектов, как волосы, листва или другие материалы с альфа-тестированием, поскольку позволяет избежать артефактов в виде исчезновения деталей или резкого их появления при переходе между мип-уровнями (LOD). Данная опция предназначена для цветных текстур и ограничивает значения альфа-канала диапазоном от 0.0 до 1.0.
 
-The ``alpha_test_threshold`` parameter is the alpha threshold used when preserving alpha test coverage across mipmap levels. The coverage is measured at mipmap 0 using the setting and the lower mipmaps are adjusted to match that coverage. Higher values preserve more detail, lower values create softer edges. Note that this threshold is independent from the ``Alpha Scissor Threshold`` set on the material and they both may need to be tuned for optimal results.
+Параметр ``alpha_test_threshold`` задает пороговое значение альфа-канала, используемое для сохранения покрытия при генерации мип-уровней. Уровень покрытия оценивается на нулевом мип-уровне (исходном изображении), а последующие мип-уровни корректируются так, чтобы соответствовать этому значению. Более высокие значения позволяют сохранить больше деталей, а более низкие — делают края более мягкими. Следует учитывать, что этот порог не зависит от параметра ``Alpha Scissor Threshold``, заданного в материале; для достижения оптимального результата может потребоваться настройка обоих параметров.
 
 .. rst-class:: classref-item-separator
 
@@ -1559,7 +1559,7 @@ The ``alpha_test_threshold`` parameter is the alpha threshold used when preservi
 
 |void| **linear_to_srgb**\ (\ ) :ref:`🔗<class_Image_method_linear_to_srgb>`
 
-Converts the entire image from linear encoding to nonlinear sRGB encoding. Only works on images with :ref:`FORMAT_RGB8<class_Image_constant_FORMAT_RGB8>`, :ref:`FORMAT_RGBA8<class_Image_constant_FORMAT_RGBA8>`, :ref:`FORMAT_RGBH<class_Image_constant_FORMAT_RGBH>`, or :ref:`FORMAT_RGBAH<class_Image_constant_FORMAT_RGBAH>` format.
+Преобразует всё изображение из линейного кодирования в нелинейное кодирование sRGB. Работает только с изображениями, имеющими формат :ref:`FORMAT_RGB8<class_Image_constant_FORMAT_RGB8>`, :ref:`FORMAT_RGBA8<class_Image_constant_FORMAT_RGBA8>`, :ref:`FORMAT_RGBH<class_Image_constant_FORMAT_RGBH>` или :ref:`FORMAT_RGBAH<class_Image_constant_FORMAT_RGBAH>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2061,9 +2061,9 @@ Converts the entire image from linear encoding to nonlinear sRGB encoding. Only 
 
 |void| **srgb_to_linear**\ (\ ) :ref:`🔗<class_Image_method_srgb_to_linear>`
 
-Converts the raw data from nonlinear sRGB encoding to linear encoding. Only works on images with :ref:`FORMAT_RGB8<class_Image_constant_FORMAT_RGB8>`, :ref:`FORMAT_RGBA8<class_Image_constant_FORMAT_RGBA8>`, :ref:`FORMAT_RGBH<class_Image_constant_FORMAT_RGBH>`, or :ref:`FORMAT_RGBAH<class_Image_constant_FORMAT_RGBAH>` format.
+Преобразует исходные данные из нелинейной кодировки sRGB в линейную. Работает только с изображениями, имеющими формат :ref:`FORMAT_RGB8<class_Image_constant_FORMAT_RGB8>`, :ref:`FORMAT_RGBA8<class_Image_constant_FORMAT_RGBA8>`, :ref:`FORMAT_RGBH<class_Image_constant_FORMAT_RGBH>` или :ref:`FORMAT_RGBAH<class_Image_constant_FORMAT_RGBAH>`.
 
-\ **Note:** The 8-bit formats are not suitable for storing linearly encoded values; a significant amount of color information will be lost in darker values. Use this function on images that use a floating point format instead.
+\ **Примечание:** 8-битные форматы не подходят для хранения значений в линейной кодировке, так как в темных участках изображения будет потеряно значительное количество цветовой информации. Для таких целей используйте изображения с форматом, поддерживающим числа с плавающей запятой.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

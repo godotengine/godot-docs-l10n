@@ -68,7 +68,7 @@ FileAccess
 
 - :doc:`API двоичной сериализации <../tutorials/io/binary_serialization_api>`
 
-- `Демоверсия 3D вокселей <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

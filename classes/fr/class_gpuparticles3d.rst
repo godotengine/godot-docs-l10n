@@ -27,7 +27,7 @@ Tutoriels
 
 - :doc:`Contrôler des milliers de poissons en utilisant les Particles <../tutorials/performance/vertex_animation/controlling_thousands_of_fish>`
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

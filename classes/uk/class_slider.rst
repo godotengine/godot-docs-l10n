@@ -279,7 +279,7 @@ enum **TickPosition**: :ref:`🔗<enum_Slider_TickPosition>`
 
 :ref:`int<class_int>` **grabber_max_size** = ``0`` :ref:`🔗<class_Slider_theme_constant_grabber_max_size>`
 
-The maximum allowed size of the **Slider**'s grabber icon. The grabber texture is scaled down so its widest axis is :ref:`grabber_max_size<class_Slider_theme_constant_grabber_max_size>` and the other axis is scaled keeping the original ratio.
+Максимально допустимий розмір піктограми повзунка **Slider**. Текстура повзунка масштабується вниз так, щоб її найдовша вісь дорівнювала :ref:`grabber_max_size<class_Slider_theme_constant_grabber_max_size>`, а інша вісь масштабувалася зі збереженням початкових пропорцій.
 
 .. rst-class:: classref-item-separator
 
@@ -303,7 +303,7 @@ The maximum allowed size of the **Slider**'s grabber icon. The grabber texture i
 
 :ref:`int<class_int>` **tick_max_size** = ``0`` :ref:`🔗<class_Slider_theme_constant_tick_max_size>`
 
-The maximum allowed size of the **Slider**'s tick icons. The tick texture is scaled down so its widest axis is :ref:`tick_max_size<class_Slider_theme_constant_tick_max_size>` and the other axis is scaled keeping the original ratio.
+Максимально допустимий розмір піктограм поділок **Slider**. Текстура поділки масштабується вниз так, щоб її найдовша вісь дорівнювала :ref:`tick_max_size<class_Slider_theme_constant_tick_max_size>`, а інша вісь масштабувалася зі збереженням початкових пропорцій.
 
 .. rst-class:: classref-item-separator
 
@@ -375,7 +375,7 @@ The maximum allowed size of the **Slider**'s tick icons. The tick texture is sca
 
 :ref:`AudioStream<class_AudioStream>` **drag_ended_sound** :ref:`🔗<class_Slider_theme_sound_drag_ended_sound>`
 
-Played when mouse or touch drag ends. This is also used by :ref:`SpinBox<class_SpinBox>` when dragging over its arrows, or :ref:`ColorPicker<class_ColorPicker>` when dragging over its color wheel/rectangle.
+Відтворюється, коли перетягування мишею або дотиком завершується. Також використовується :ref:`SpinBox<class_SpinBox>` під час перетягування над його стрілками або :ref:`ColorPicker<class_ColorPicker>` під час перетягування по колірному колу/прямокутнику.
 
 .. rst-class:: classref-item-separator
 
@@ -387,7 +387,7 @@ Played when mouse or touch drag ends. This is also used by :ref:`SpinBox<class_S
 
 :ref:`AudioStream<class_AudioStream>` **drag_started_sound** :ref:`🔗<class_Slider_theme_sound_drag_started_sound>`
 
-Played when mouse or touch drag begins. This is also used by :ref:`SpinBox<class_SpinBox>` when dragging over its arrows, or :ref:`ColorPicker<class_ColorPicker>` when dragging over its color wheel/rectangle.
+Відтворюється, коли перетягування мишею або дотиком починається. Також використовується :ref:`SpinBox<class_SpinBox>` під час перетягування над його стрілками або :ref:`ColorPicker<class_ColorPicker>` під час перетягування по колірному колу/прямокутнику.
 
 .. rst-class:: classref-item-separator
 
@@ -399,7 +399,7 @@ Played when mouse or touch drag begins. This is also used by :ref:`SpinBox<class
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_Slider_theme_sound_focus_sound>`
 
-Played when this **Slider** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Відтворюється, коли цей **Slider** отримує фокус із клавіатури або геймпада. Фокус, отриманий мишею чи дотиком, не відтворює звук фокусу.
 
 .. rst-class:: classref-item-separator
 
@@ -411,7 +411,7 @@ Played when this **Slider** receives keyboard or gamepad-induced focus. Mouse or
 
 :ref:`AudioStream<class_AudioStream>` **value_change_rejected_sound** :ref:`🔗<class_Slider_theme_sound_value_change_rejected_sound>`
 
-Played when the value is attempted to be changed through keyboard or gamepad input, but the value is already at the minimum (or maximum).
+Відтворюється, коли робиться спроба змінити значення введенням із клавіатури або геймпада, але значення вже перебуває на мінімумі (або максимумі).
 
 .. rst-class:: classref-item-separator
 
@@ -423,7 +423,7 @@ Played when the value is attempted to be changed through keyboard or gamepad inp
 
 :ref:`AudioStream<class_AudioStream>` **value_changed_sound** :ref:`🔗<class_Slider_theme_sound_value_changed_sound>`
 
-Played when the value is changed through keyboard or gamepad input. If the value is already at the minimum (or maximum), :ref:`value_change_rejected_sound<class_Slider_theme_sound_value_change_rejected_sound>` is played instead.
+Відтворюється, коли значення змінюється введенням із клавіатури або геймпада. Якщо значення вже перебуває на мінімумі (або максимумі), натомість відтворюється :ref:`value_change_rejected_sound<class_Slider_theme_sound_value_change_rejected_sound>`.
 
 .. rst-class:: classref-item-separator
 

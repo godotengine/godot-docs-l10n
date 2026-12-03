@@ -145,7 +145,7 @@ ScriptEditorBase
 
 **Устарело:** This signal should only be used internally.
 
-Emitted when the editor requests to save a new history navigation point.
+Испускается, когда редактор запрашивает сохранение новой точки навигации по истории.
 
 .. rst-class:: classref-item-separator
 
@@ -159,7 +159,7 @@ Emitted when the editor requests to save a new history navigation point.
 
 **Устарело:** This signal should only be used internally.
 
-Emitted when the editor requests an update to its navigation point.
+Испускается, когда редактор запрашивает обновление своей точки навигации.
 
 .. rst-class:: classref-item-separator
 

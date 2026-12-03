@@ -23,7 +23,7 @@ Descripción
 Tutoriales
 --------------------
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -194,7 +194,7 @@ enum **DopplerTracking**: :ref:`🔗<enum_Camera3D_DopplerTracking>`
 
 :ref:`DopplerTracking<enum_Camera3D_DopplerTracking>` **DOPPLER_TRACKING_DISABLED** = ``0``
 
-Desactiva la simulación del `efecto Doppler <https://en.wikipedia.org/wiki/Doppler_effect>`__ (por defecto).
+Desactiva la simulación del `efecto Doppler <https://es.wikipedia.org/wiki/Efecto_Doppler>`__ (por defecto).
 
 .. _class_Camera3D_constant_DOPPLER_TRACKING_IDLE_STEP:
 
@@ -202,7 +202,7 @@ Desactiva la simulación del `efecto Doppler <https://en.wikipedia.org/wiki/Dopp
 
 :ref:`DopplerTracking<enum_Camera3D_DopplerTracking>` **DOPPLER_TRACKING_IDLE_STEP** = ``1``
 
-Simula el `efecto Doppler <https://es.wikipedia.org/wiki/Efecto_Doppler>`__ rastreando las posiciones de los objetos que cambian en ``_process``. Los cambios en la velocidad relativa de esta cámara en comparación con esos objetos afectan a cómo se percibe el audio (cambiando el :ref:`AudioStreamPlayer3D.pitch_scale<class_AudioStreamPlayer3D_property_pitch_scale>` del audio).
+Simula el `efecto Doppler <https://es.wikipedia.org/wiki/Efecto_Doppler>`__ mediante el seguimiento de las posiciones de los objetos que cambian en ``_process``. Los cambios en la velocidad relativa de esta cámara en comparación con esos objetos afectan a cómo se percibe el audio (cambiando el :ref:`AudioStreamPlayer3D.pitch_scale<class_AudioStreamPlayer3D_property_pitch_scale>` del audio).
 
 .. _class_Camera3D_constant_DOPPLER_TRACKING_PHYSICS_STEP:
 
@@ -210,7 +210,7 @@ Simula el `efecto Doppler <https://es.wikipedia.org/wiki/Efecto_Doppler>`__ rast
 
 :ref:`DopplerTracking<enum_Camera3D_DopplerTracking>` **DOPPLER_TRACKING_PHYSICS_STEP** = ``2``
 
-Simular el `efecto Doppler <https://es.wikipedia.org/wiki/Efecto_Doppler>`__ rastreando las posiciones de los objetos que cambian en ``_physics_process``. Los cambios en la velocidad relativa de esta cámara en comparación con esos objetos afectan a cómo se percibe el audio (cambiando el :ref:`AudioStreamPlayer3D.pitch_scale<class_AudioStreamPlayer3D_property_pitch_scale>` del audio).
+Simular el `efecto Doppler <https://es.wikipedia.org/wiki/Efecto_Doppler>`__ mediante el seguimiento de las posiciones de los objetos que cambian en ``_physics_process``. Los cambios en la velocidad relativa de esta cámara en comparación con esos objetos afectan a cómo se percibe el audio (cambiando el :ref:`AudioStreamPlayer3D.pitch_scale<class_AudioStreamPlayer3D_property_pitch_scale>` del audio).
 
 .. rst-class:: classref-section-separator
 

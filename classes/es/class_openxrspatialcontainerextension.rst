@@ -67,7 +67,7 @@ Emitted when the bounds of the spatial container specified by ``spatial_containe
 
 **spatial_container_bounds_mode_request_denied**\ (\ spatial_container_rid\: :ref:`RID<class_RID>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_mode_request_denied>`
 
-Emitted when a request to update the bounds mode of the spatial container specified by ``spatial_container_rid`` is denied by the runtime.
+Se emite cuando el tiempo de ejecución rechaza una solicitud para actualizar el modo de límites del contenedor espacial especificado mediante ``spatial_container_rid``.
 
 .. rst-class:: classref-item-separator
 
@@ -156,7 +156,7 @@ Retrieves the :ref:`OpenXRSpatialContainerState<class_OpenXRSpatialContainerStat
 
 :ref:`Array<class_Array>` **get_supported_bounds_modes**\ (\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_method_get_supported_bounds_modes>`
 
-Returns an array of supported spatial container bounds mode, see :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>`.
+Devuelve un array de los modos de límites del contenedor espacial compatibles. Véase :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>`.
 
 .. rst-class:: classref-item-separator
 
@@ -192,11 +192,11 @@ Returns ``true`` if the main spatial container is active.
 
 :ref:`bool<class_bool>` **request_spatial_container_bounds_mode**\ (\ bounds_mode\: :ref:`BoundsMode<enum_OpenXRSpatialContainerState_BoundsMode>`\ ) :ref:`🔗<class_OpenXRSpatialContainerExtension_method_request_spatial_container_bounds_mode>`
 
-Sends a request to the runtime to update the bounds mode of the main spatial container.
+Envía una solicitud al tiempo de ejecución para actualizar el modo de límites del contenedor espacial principal.
 
-If the request is accepted, :ref:`spatial_container_bounds_changed<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_changed>` will be emitted with the updated bounds mode.
+Si se acepta la solicitud, se emitirá :ref:`spatial_container_bounds_changed<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_changed>` con el modo de límites actualizado.
 
-Otherwise, :ref:`spatial_container_bounds_mode_request_denied<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_mode_request_denied>` will be emitted.
+De lo contrario, se emitirá :ref:`spatial_container_bounds_mode_request_denied<class_OpenXRSpatialContainerExtension_signal_spatial_container_bounds_mode_request_denied>`.
 
 .. rst-class:: classref-item-separator
 

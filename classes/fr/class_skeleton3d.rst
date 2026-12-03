@@ -25,7 +25,7 @@ Notez que « pose globale » ci-dessous se réfère à la transformation globale
 Tutoriels
 ------------------
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -634,7 +634,7 @@ Renvoie la transformation de la pose de l'os spécifié.
 
 :ref:`Vector3<class_Vector3>` **get_bone_pose_position**\ (\ bone_idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_Skeleton3D_method_get_bone_pose_position>`
 
-Renvoie la position de pose de l'os à l'index ``bone_idx``. Le :ref:`Vector3<class_Vector3>` renvoyé est dans l'espace de coordonnées local du nœud **Skeleton3D**.
+Returns the pose position of the bone at ``bone_idx``. The returned :ref:`Vector3<class_Vector3>` is in the local coordinate space of the bone's parent, or of the **Skeleton3D** node if the bone has no parent.
 
 .. rst-class:: classref-item-separator
 
@@ -964,7 +964,7 @@ Définit la transformation de pose, ``pose``, pour l'os à l'index ``bone_idx``.
 
 |void| **set_bone_pose_position**\ (\ bone_idx\: :ref:`int<class_int>`, position\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_Skeleton3D_method_set_bone_pose_position>`
 
-Définit la position de pose de l'os à l'index ``bone_idx`` à ``position``. ``position`` est un :ref:`Vector3<class_Vector3>` décrivant une position locale par rapport au nœud **Skeleton3D**.
+Sets the pose position of the bone at ``bone_idx`` to ``position``. ``position`` is a :ref:`Vector3<class_Vector3>` describing a position in the local coordinate space of the bone's parent, or of the **Skeleton3D** node if the bone has no parent.
 
 .. rst-class:: classref-item-separator
 

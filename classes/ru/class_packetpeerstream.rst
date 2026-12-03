@@ -14,9 +14,9 @@ PacketPeerStream
 Описание
 ----------------
 
-PacketStreamPeer provides a wrapper for working using packets over a stream. This allows for using packet based code with StreamPeers. PacketPeerStream implements a custom protocol over the StreamPeer, so the user should not read or write to the wrapped StreamPeer directly.
+PacketStreamPeer предоставляет оболочку для работы с пакетами поверх потока (stream). Это позволяет использовать код, рассчитанный на пакетную передачу данных, совместно с объектами StreamPeer. Поскольку PacketPeerStream реализует собственный протокол поверх StreamPeer, не следует выполнять операции чтения или записи непосредственно в обёрнутый объект StreamPeer.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android обязательно включите разрешение ``INTERNET`` в настройках экспорта для Android — сделать это нужно до начала экспорта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-reftable-group
 

@@ -68,7 +68,7 @@ FileAccess
 
 - :doc:`二进制序列化 API <../tutorials/io/binary_serialization_api>`
 
-- `3D 体素演示 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

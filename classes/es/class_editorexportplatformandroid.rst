@@ -2911,7 +2911,7 @@ If ``true``, shaders will be compiled and embedded in the application. This opti
 
 :ref:`Color<class_Color>` **splash_screen/background_color** :ref:`🔗<class_EditorExportPlatformAndroid_property_splash_screen/background_color>`
 
-Color de fondo utilizado para la pantalla de inicio del sistema.
+Color de fondo utilizado para la pantalla de presentación del sistema.
 
 Si no se especifica, se utilizará el color predeterminado :ref:`launcher_icons/adaptive_background_432x432<class_EditorExportPlatformAndroid_property_launcher_icons/adaptive_background_432x432>`.
 
@@ -2927,9 +2927,9 @@ Si no se especifica, se utilizará el color predeterminado :ref:`launcher_icons/
 
 :ref:`String<class_String>` **splash_screen/branding_image** :ref:`🔗<class_EditorExportPlatformAndroid_property_splash_screen/branding_image>`
 
-System splash screen branding image file. If left empty, no branding image will be used. See `splash-screen dimensions <https://developer.android.com/develop/ui/views/launch/splash-screen#dimensions>`__.
+Archivo de imagen de marca de la pantalla de presentación del sistema. Si se deja vacío, no se utilizará ninguna imagen de marca. Consulta las `dimensiones de la pantalla de presentación <https://developer.android.com/develop/ui/views/launch/splash-screen#dimensions>`__.
 
-\ **Note:** Can be used to set an image to be shown at the bottom of the splash screen.
+\ **Nota:** Permite establecer una imagen que se mostrará en la parte inferior de la pantalla de presentación.
 
 .. rst-class:: classref-item-separator
 
@@ -2941,7 +2941,7 @@ System splash screen branding image file. If left empty, no branding image will 
 
 :ref:`bool<class_bool>` **splash_screen/disable_godot_boot_splash** :ref:`🔗<class_EditorExportPlatformAndroid_property_splash_screen/disable_godot_boot_splash>`
 
-If ``true``, Godot's boot splash will not be shown, and the system boot splash will remain visible for a longer time, until the mainloop starts.
+Si es ``true``, no se mostrará la pantalla de presentación de Godot y la pantalla de presentación del sistema permanecerá visible durante más tiempo, hasta que se inicie el bucle principal.
 
 .. rst-class:: classref-item-separator
 
@@ -2953,9 +2953,9 @@ If ``true``, Godot's boot splash will not be shown, and the system boot splash w
 
 :ref:`String<class_String>` **splash_screen/icon** :ref:`🔗<class_EditorExportPlatformAndroid_property_splash_screen/icon>`
 
-System splash screen icon file. If left empty, it will fall back to :ref:`launcher_icons/adaptive_foreground_432x432<class_EditorExportPlatformAndroid_property_launcher_icons/adaptive_foreground_432x432>`. See `splash-screen dimensions <https://developer.android.com/develop/ui/views/launch/splash-screen#dimensions>`__.
+Archivo del icono de la pantalla de presentación del sistema. Si se deja vacío, se utilizará como alternativa :ref:`launcher_icons/adaptive_foreground_432x432<class_EditorExportPlatformAndroid_property_launcher_icons/adaptive_foreground_432x432>`. Consulta las `dimensiones de la pantalla de presentación <https://developer.android.com/develop/ui/views/launch/splash-screen#dimensions>`__.
 
-\ **Note:** You can provide an `AnimatedVectorDrawable (AVD) <https://developer.android.com/reference/android/graphics/drawable/AnimatedVectorDrawable>`__ XML. However, the XML file will only be used if :ref:`gradle_build/use_gradle_build<class_EditorExportPlatformAndroid_property_gradle_build/use_gradle_build>` is enabled. If not, it will fall back to :ref:`launcher_icons/adaptive_background_432x432<class_EditorExportPlatformAndroid_property_launcher_icons/adaptive_background_432x432>`.
+\ **Nota:** Puedes proporcionar un archivo XML de `AnimatedVectorDrawable (AVD) <https://developer.android.com/reference/android/graphics/drawable/AnimatedVectorDrawable>`__. Sin embargo, el archivo XML solo se utilizará si :ref:`gradle_build/use_gradle_build<class_EditorExportPlatformAndroid_property_gradle_build/use_gradle_build>` está habilitado. De lo contrario, se utilizará como alternativa :ref:`launcher_icons/adaptive_background_432x432<class_EditorExportPlatformAndroid_property_launcher_icons/adaptive_background_432x432>`.
 
 .. rst-class:: classref-item-separator
 

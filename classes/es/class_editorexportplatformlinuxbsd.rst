@@ -14,7 +14,7 @@ Exportador para Linux/BSD.
 Tutoriales
 --------------------
 
-- :doc:`Exportando a Linux <../tutorials/export/exporting_for_linux>`
+- :doc:`Exportar a Linux <../tutorials/export/exporting_for_linux>`
 
 .. rst-class:: classref-reftable-group
 

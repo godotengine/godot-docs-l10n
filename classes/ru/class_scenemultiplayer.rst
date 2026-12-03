@@ -14,15 +14,15 @@ SceneMultiplayer
 Описание
 ----------------
 
-This class is the default implementation of :ref:`MultiplayerAPI<class_MultiplayerAPI>`, used to provide multiplayer functionalities in Godot Engine.
+Этот класс представляет собой реализацию :ref:`MultiplayerAPI<class_MultiplayerAPI>` по умолчанию, предназначенную для обеспечения многопользовательских функций в движке Godot.
 
-This implementation supports RPCs via :ref:`Node.rpc()<class_Node_method_rpc>` and :ref:`Node.rpc_id()<class_Node_method_rpc_id>` and requires :ref:`MultiplayerAPI.rpc()<class_MultiplayerAPI_method_rpc>` to be passed a :ref:`Node<class_Node>` (it will fail for other object types).
+Данная реализация поддерживает вызовы удаленных процедур (RPC) через :ref:`Node.rpc()<class_Node_method_rpc>` и :ref:`Node.rpc_id()<class_Node_method_rpc_id>`; при этом в :ref:`MultiplayerAPI.rpc()<class_MultiplayerAPI_method_rpc>` необходимо передавать объект типа :ref:`Node<class_Node>` (для объектов других типов вызов завершится ошибкой).
 
-This implementation additionally provide :ref:`SceneTree<class_SceneTree>` replication via the :ref:`MultiplayerSpawner<class_MultiplayerSpawner>` and :ref:`MultiplayerSynchronizer<class_MultiplayerSynchronizer>` nodes, and the :ref:`SceneReplicationConfig<class_SceneReplicationConfig>` resource.
+Кроме того, эта реализация обеспечивает репликацию в рамках :ref:`SceneTree<class_SceneTree>` с помощью узлов :ref:`MultiplayerSpawner<class_MultiplayerSpawner>` и :ref:`MultiplayerSynchronizer<class_MultiplayerSynchronizer>`, а также ресурса :ref:`SceneReplicationConfig<class_SceneReplicationConfig>`.
 
-\ **Note:** The high-level multiplayer API protocol is an implementation detail and isn't meant to be used by non-Godot servers. It may change without notice.
+\ **Примечание:** Протокол высокоуровневого API для многопользовательских игр является внутренней деталью реализации и не предназначен для использования серверами, созданными вне Godot. Он может быть изменен без предварительного уведомления.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта под Android убедитесь, что в настройках экспорта включено разрешение ``INTERNET`` — это необходимо сделать до экспорта проекта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-reftable-group
 

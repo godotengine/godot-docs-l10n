@@ -21,7 +21,7 @@ Un nœud qui affiche une texture 2D. La texture affichée peut être une région
 Tutoriels
 ------------------
 
-- `Démo des instanciations <https://godotengine.org/asset-library/asset/2716>`__
+- `Démo des instanciations <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -231,7 +231,7 @@ enum **Mode**: :ref:`🔗<enum_Shader_Mode>`
 
 |void| **set_include_path**\ (\ path\: :ref:`String<class_String>`\ ) :ref:`🔗<class_Shader_method_set_include_path>`
 
-Sets the include path for this shader. Used only if the shader does not have a resource path set, for example when created by code.
+Установлює шлях включення для цього шейдера. Використовується лише тоді, коли шейдер не має заданого шляху ресурсу, наприклад коли його створено кодом.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

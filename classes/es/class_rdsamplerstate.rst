@@ -163,7 +163,7 @@ El sesgo de LOD de mipmap a utilizar. Los valores positivos harán que el sample
 - |void| **set_mag_filter**\ (\ value\: :ref:`SamplerFilter<enum_RenderingDevice_SamplerFilter>`\ )
 - :ref:`SamplerFilter<enum_RenderingDevice_SamplerFilter>` **get_mag_filter**\ (\ )
 
-El filtro de magnificación del muestreador. Es el método de filtrado utilizado al muestrear texeles que aparecen más grandes que los píxeles en pantalla.
+El filtro de magnificación del muestreador. Es el método de filtrado utilizado al muestrear téxeles que aparecen más grandes que los píxeles en pantalla.
 
 .. rst-class:: classref-item-separator
 
@@ -197,7 +197,7 @@ El sesgo LOD de mipmap máximo a mostrar (la resolución más baja). Solo es efe
 - |void| **set_min_filter**\ (\ value\: :ref:`SamplerFilter<enum_RenderingDevice_SamplerFilter>`\ )
 - :ref:`SamplerFilter<enum_RenderingDevice_SamplerFilter>` **get_min_filter**\ (\ )
 
-El filtro de minificación del muestreador. Es el método de filtrado utilizado al muestrear texeles que aparecen más pequeños que los píxeles en pantalla.
+El filtro de minificación del muestreador. Es el método de filtrado utilizado al muestrear téxeles que aparecen más pequeños que los píxeles en pantalla.
 
 .. rst-class:: classref-item-separator
 

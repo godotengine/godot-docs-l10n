@@ -130,7 +130,7 @@ EditorDock — це вузол :ref:`Container<class_Container>`, який мо�
 
 **closed**\ (\ ) :ref:`🔗<class_EditorDock_signal_closed>`
 
-Emitted when the dock is closed, before it's removed from its parent. The dock can be closed using Close button in the dock popup, using :ref:`close()<class_EditorDock_method_close>`, or as a result of a layout change.
+Випромінюється, коли панель закривається, перед її видаленням із батьківського вузла. Панель можна закрити кнопкою «Закрити» у спливному вікні панелі, за допомогою :ref:`close()<class_EditorDock_method_close>` або внаслідок зміни компонування.
 
 .. rst-class:: classref-item-separator
 
@@ -189,7 +189,7 @@ flags **DockLayout**: :ref:`🔗<enum_EditorDock_DockLayout>`
 
 :ref:`DockLayout<enum_EditorDock_DockLayout>` **DOCK_LAYOUT_MAIN_SCREEN** = ``8``
 
-Allows using the dock as main screen.
+Дозволяє розмістити док-станцію у всіх доступних слотах.
 
 .. _class_EditorDock_constant_DOCK_LAYOUT_ALL:
 
@@ -197,7 +197,7 @@ Allows using the dock as main screen.
 
 :ref:`DockLayout<enum_EditorDock_DockLayout>` **DOCK_LAYOUT_ALL** = ``7``
 
-Allows placing the dock in all available slots, except in main screen.
+Дозволяє розмістити док-станцію у всіх доступних слотах.
 
 .. rst-class:: classref-item-separator
 
@@ -311,7 +311,7 @@ enum **DockSlot**: :ref:`🔗<enum_EditorDock_DockSlot>`
 
 :ref:`DockSlot<enum_EditorDock_DockSlot>` **DOCK_SLOT_MAIN_SCREEN** = ``11``
 
-The editor's main screen.
+Текст відображення на екрані.
 
 .. _class_EditorDock_constant_DOCK_SLOT_MAX:
 
@@ -341,7 +341,7 @@ The editor's main screen.
 - |void| **set_allow_switch_screen**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_allow_switch_screen**\ (\ )
 
-If ``true`` and this dock is docked in the main screen, selecting a node in the scene tree can switch away from this dock. The selected node needs to be handled by another main screen dock (2D, 3D) for the switch to happen.
+Якщо ``true`` і ця панель закріплена на головному екрані, вибір вузла в дереві сцени може перемкнути з цієї панелі на іншу. Щоб перемикання відбулося, вибраний вузол має оброблятися іншою панеллю головного екрана (2D, 3D).
 
 .. rst-class:: classref-item-separator
 
@@ -607,7 +607,7 @@ If ``true`` and this dock is docked in the main screen, selecting a node in the 
 
 |void| **_update_layout_and_slot**\ (\ layout\: :ref:`int<class_int>`, slot\: :ref:`int<class_int>`\ ) |virtual| :ref:`🔗<class_EditorDock_private_method__update_layout_and_slot>`
 
-Implement this method to handle the layout/slot switching for this dock. ``layout`` is one of the :ref:`DockLayout<enum_EditorDock_DockLayout>` constants, and ``slot`` is one of the :ref:`DockSlot<enum_EditorDock_DockSlot>` ones.
+Реалізуйте цей метод для обробки перемикання макета/слота цього доку. ``layout`` є однією з констант :ref:`DockLayout<enum_EditorDock_DockLayout>`, а ``slot`` — однією з констант :ref:`DockSlot<enum_EditorDock_DockSlot>`.
 
 ::
 

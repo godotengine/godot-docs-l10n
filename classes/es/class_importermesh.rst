@@ -109,7 +109,7 @@ Crea una nueva superficie. :ref:`Mesh.get_surface_count()<class_Mesh_method_get_
 
 Las superficies se crean para ser renderizadas usando un ``primitive``, que puede ser cualquiera de los valores definidos en :ref:`PrimitiveType<enum_Mesh_PrimitiveType>`.
 
-El argumento ``arrays`` es un array de arrays. Cada uno de los :ref:`Mesh.ARRAY_MAX<class_Mesh_constant_ARRAY_MAX>` elementos contiene un array con parte de los datos de la malla para esta superficie, según se describe en el miembro correspondiente de :ref:`ArrayType<enum_Mesh_ArrayType>`, o ``null`` si no se utiliza en la superficie. Por ejemplo, ``arrays[0]`` es el array de vértices. Este primer sub-array de vértices siempre es obligatorio; los demás son opcionales. Añadir un array de índices coloca esta superficie en "modo índice", donde los arrays de vértices y otros se usan como fuentes de datos y el array de índices define el orden de los vértices. Todos los sub-arrays deben tener la misma longitud que el array de vértices (o ser un múltiplo exacto de la longitud del array de vértices, cuando múltiples elementos de un sub-array corresponden a un solo vértice) o estar vacíos, excepto :ref:`Mesh.ARRAY_INDEX<class_Mesh_constant_ARRAY_INDEX>` si se utiliza.
+El argumento ``arrays`` es un array de arrays. Cada uno de los :ref:`Mesh.ARRAY_MAX<class_Mesh_constant_ARRAY_MAX>` elementos contiene un array con parte de los datos de la malla para esta superficie, según se describe en el miembro correspondiente de :ref:`ArrayType<enum_Mesh_ArrayType>`, o ``null`` si no se utiliza en la superficie. Por ejemplo, ``arrays[0]`` es el array de vértices. Este primer subarray de vértices siempre es obligatorio; los demás son opcionales. Añadir un array de índices coloca esta superficie en "modo índice", donde los arrays de vértices y otros se usan como fuentes de datos y el array de índices define el orden de los vértices. Todos los subarrays deben tener la misma longitud que el array de vértices (o ser un múltiplo exacto de la longitud del array de vértices, cuando múltiples elementos de un subarray corresponden a un solo vértice) o estar vacíos, excepto :ref:`Mesh.ARRAY_INDEX<class_Mesh_constant_ARRAY_INDEX>` si se utiliza.
 
 El argumento ``blend_shapes`` es un array de datos de vértices para cada blend shape. Cada elemento es un array con la misma estructura que ``arrays``, pero :ref:`Mesh.ARRAY_VERTEX<class_Mesh_constant_ARRAY_VERTEX>`, :ref:`Mesh.ARRAY_NORMAL<class_Mesh_constant_ARRAY_NORMAL>` y :ref:`Mesh.ARRAY_TANGENT<class_Mesh_constant_ARRAY_TANGENT>` se establecen si y solo si están establecidos en ``arrays`` y todas las demás entradas son ``null``.
 
@@ -209,7 +209,7 @@ Devuelve el nombre de la forma de mezcla de este índice.
 
 :ref:`Vector2i<class_Vector2i>` **get_lightmap_size_hint**\ (\ ) |const| :ref:`🔗<class_ImporterMesh_method_get_lightmap_size_hint>`
 
-Devuelve la sugerencia de tamaño de esta malla para el desempaquetado de lightmap en el espacio UV.
+Devuelve la sugerencia de tamaño de esta malla para el deplegado de lightmap en el espacio UV.
 
 .. rst-class:: classref-item-separator
 
@@ -385,7 +385,7 @@ Establece el modo de blend shape.
 
 |void| **set_lightmap_size_hint**\ (\ size\: :ref:`Vector2i<class_Vector2i>`\ ) :ref:`🔗<class_ImporterMesh_method_set_lightmap_size_hint>`
 
-Establece la sugerencia de tamaño de esta malla para el desempaquetado de lightmap en el espacio UV.
+Establece la sugerencia de tamaño de esta malla para el desplegado de lightmap en el espacio UV.
 
 .. rst-class:: classref-item-separator
 

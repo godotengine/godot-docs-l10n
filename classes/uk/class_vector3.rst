@@ -33,7 +33,7 @@ Vector3
 
 - `3Blue1Brown Сутність лінійної алгебри <https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab>`__
 
-- `Демонстраційне перетворення матриці <https://godotengine.org/asset-library/asset/2787>`__
+- `Демонстраційне перетворення матриці <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
 - `Всі 3D демо <https://github.com/godotengine/godot-demo-projects/tree/master/3d>`__
 
@@ -610,7 +610,7 @@ enum **Axis**: :ref:`🔗<enum_Vector3_Axis>`
 
 :ref:`Vector3<class_Vector3>` **cubic_interpolate**\ (\ b\: :ref:`Vector3<class_Vector3>`, pre_a\: :ref:`Vector3<class_Vector3>`, post_b\: :ref:`Vector3<class_Vector3>`, weight\: :ref:`float<class_float>`\ ) |const| :ref:`🔗<class_Vector3_method_cubic_interpolate>`
 
-Performs a cubic interpolation between this vector and ``b`` using ``pre_a`` and ``post_b`` as handles, and returns the result at position ``weight``. ``weight`` is on the range of ``0.0`` to ``1.0``, representing the amount of interpolation.
+Виконує кубічну інтерполяцію між цим вектором та ``b``, використовуючи ``pre_a`` та ``post_b`` як орієнтири, і повертає результат у позиції ``weight``. Значення ``weight`` знаходиться в діапазоні від ``0.0`` до ``1.0`` і визначає ступінь інтерполяції.
 
 .. rst-class:: classref-item-separator
 
@@ -622,9 +622,9 @@ Performs a cubic interpolation between this vector and ``b`` using ``pre_a`` and
 
 :ref:`Vector3<class_Vector3>` **cubic_interpolate_in_time**\ (\ b\: :ref:`Vector3<class_Vector3>`, pre_a\: :ref:`Vector3<class_Vector3>`, post_b\: :ref:`Vector3<class_Vector3>`, weight\: :ref:`float<class_float>`, b_t\: :ref:`float<class_float>`, pre_a_t\: :ref:`float<class_float>`, post_b_t\: :ref:`float<class_float>`\ ) |const| :ref:`🔗<class_Vector3_method_cubic_interpolate_in_time>`
 
-Performs a cubic interpolation between this vector and ``b`` using ``pre_a`` and ``post_b`` as handles, and returns the result at position ``weight``. ``weight`` is on the range of ``0.0`` to ``1.0``, representing the amount of interpolation.
+Виконує кубічну інтерполяцію між цим вектором та ``b``, використовуючи ``pre_a`` та ``post_b`` як орієнтири, і повертає результат у позиції ``weight``. Значення ``weight`` знаходиться в діапазоні від ``0.0`` до ``1.0`` і визначає ступінь інтерполяції.
 
-It can perform smoother interpolation than :ref:`cubic_interpolate()<class_Vector3_method_cubic_interpolate>` by the time values.
+Завдяки значенням часу ця функція може виконувати більш плавну інтерполяцію, ніж :ref:`cubic_interpolate()<class_Vector3_method_cubic_interpolate>`.
 
 .. rst-class:: classref-item-separator
 

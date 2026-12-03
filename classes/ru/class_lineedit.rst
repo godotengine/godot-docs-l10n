@@ -17,77 +17,75 @@ LineEdit
 Описание
 ----------------
 
-**LineEdit** provides an input field for editing a single line of text.
+**LineEdit** предоставляет поле ввода для редактирования одной строки текста.
 
-- When the **LineEdit** control is focused using the keyboard arrow keys, it will only gain focus and not enter edit mode.
+- Если элемент управления **LineEdit** получает фокус при навигации с помощью клавиш со стрелками на клавиатуре, он просто становится активным (получает фокус), но не переходит в режим редактирования.
 
-- To enter edit mode, click on the control with the mouse, see also :ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`.
+- Чтобы перейти в режим редактирования, щелкните по элементу управления мышью; см. также :ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`.
 
-- To exit edit mode, press ``ui_text_submit`` or ``ui_cancel`` (by default :kbd:`Escape`) actions.
+- Чтобы выйти из режима редактирования, выполните действия, привязанные к ``ui_text_submit`` или ``ui_cancel`` (по умолчанию — клавиша :kbd:`Escape`).
 
-- Check :ref:`edit()<class_LineEdit_method_edit>`, :ref:`unedit()<class_LineEdit_method_unedit>`, :ref:`is_editing()<class_LineEdit_method_is_editing>`, and :ref:`editing_toggled<class_LineEdit_signal_editing_toggled>` for more information.
+- Дополнительную информацию можно найти в описании методов :ref:`edit()<class_LineEdit_method_edit>`, :ref:`unedit()<class_LineEdit_method_unedit>`, :ref:`is_editing()<class_LineEdit_method_is_editing>` и сигнала :ref:`editing_toggled<class_LineEdit_signal_editing_toggled>`.
 
-While entering text, it is possible to insert special characters using Unicode, OEM or Windows alt codes:
+При вводе текста можно использовать специальные символы, применяя коды Unicode, OEM или Windows (так называемые Alt-коды):
 
-- To enter Unicode codepoints, hold :kbd:`Alt` and type the codepoint on the numpad. For example, to enter the character ``á`` (U+00E1), hold :kbd:`Alt` and type :kbd:`+E1` on the numpad (the leading zeroes can be omitted).
+- Для ввода символов Unicode удерживайте клавишу :kbd:`Alt` и наберите код на цифровой клавиатуре (numpad). Например, чтобы ввести символ ``á`` (U+00E1), удерживайте :kbd:`Alt` и наберите :kbd:`+E1` на цифровой клавиатуре (ведущие нули можно опустить).
 
-- To enter OEM codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (OEM 160), hold :kbd:`Alt` and type ``160`` on the numpad.
+- Для ввода символов OEM удерживайте клавишу :kbd:`Alt` и наберите код на цифровой клавиатуре. Например, чтобы ввести символ ``á`` (OEM 160), удерживайте :kbd:`Alt` и наберите ``160`` на цифровой клавиатуре.
 
-- To enter Windows codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (Windows 0225), hold :kbd:`Alt` and type :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` on the numpad. The leading zero here must **not** be omitted, as this is how Windows codepoints are distinguished from OEM codepoints.
+- Для ввода символов Windows удерживайте клавишу :kbd:`Alt` и наберите код на цифровой клавиатуре. Например, чтобы ввести символ ``á`` (Windows 0225), удерживайте :kbd:`Alt` и наберите :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` на цифровой клавиатуре. Ведущий ноль здесь **обязателен** — именно по нему система отличает коды Windows от кодов OEM.
 
-\ **Important:**\ 
+\ **Важно:**\ 
 
-- Focusing the **LineEdit** with ``ui_focus_next`` (by default :kbd:`Tab`) or ``ui_focus_prev`` (by default :kbd:`Shift + Tab`) or :ref:`Control.grab_focus()<class_Control_method_grab_focus>` still enters edit mode (for compatibility).
+- Перевод фокуса на **LineEdit** с помощью ``ui_focus_next`` (по умолчанию :kbd:`Tab`), ``ui_focus_prev`` (по умолчанию :kbd:`Shift + Tab`) или метода :ref:`Control.grab_focus()<class_Control_method_grab_focus>` по-прежнему активирует режим редактирования (для обеспечения совместимости).
 
-\ **LineEdit** features many built-in shortcuts that are always available (:kbd:`Ctrl` here maps to :kbd:`Cmd` on macOS):
+В **LineEdit** предусмотрено множество встроенных сочетаний клавиш, доступных в любой момент (здесь :kbd:`Ctrl` соответствует :kbd:`Cmd` в macOS):
 
-- :kbd:`Ctrl + C`: Copy
+- :kbd:`Ctrl + C`: Копировать
 
-- :kbd:`Ctrl + X`: Cut
+- :kbd:`Ctrl + X`: Вырезать
 
-- :kbd:`Ctrl + V` or :kbd:`Ctrl + Y`: Paste/"yank"
+- :kbd:`Ctrl + V` или :kbd:`Ctrl + Y`: Вставить
 
-- :kbd:`Ctrl + Z`: Undo
+- :kbd:`Ctrl + Z`: Отменить действие
 
-- :kbd:`Ctrl + ~`: Swap input direction.
+- :kbd:`Ctrl + ~`: Переключить направление ввода. - :kbd:`Ctrl + Shift + Z`: Повторить действие (Redo)
 
-- :kbd:`Ctrl + Shift + Z`: Redo
+- :kbd:`Ctrl + U`: Удалить текст от позиции курсора до начала строки
 
-- :kbd:`Ctrl + U`: Delete text from the caret position to the beginning of the line
+- :kbd:`Ctrl + K`: Удалить текст от позиции курсора до конца строки
 
-- :kbd:`Ctrl + K`: Delete text from the caret position to the end of the line
+- :kbd:`Ctrl + A`: Выделить весь текст
 
-- :kbd:`Ctrl + A`: Select all text
+- :kbd:`Стрелка вверх`/:kbd:`Стрелка вниз`: Переместить курсор в начало/конец строки
 
-- :kbd:`Up Arrow`/:kbd:`Down Arrow`: Move the caret to the beginning/end of the line
+В macOS доступны дополнительные сочетания клавиш:
 
-On macOS, some extra keyboard shortcuts are available:
+- :kbd:`Cmd + F`: Аналогично :kbd:`Стрелке вправо` — переместить курсор на один символ вправо
 
-- :kbd:`Cmd + F`: Same as :kbd:`Right Arrow`, move the caret one character right
+- :kbd:`Cmd + B`: Аналогично :kbd:`Стрелке влево` — переместить курсор на один символ влево
 
-- :kbd:`Cmd + B`: Same as :kbd:`Left Arrow`, move the caret one character left
+- :kbd:`Cmd + P`: Аналогично :kbd:`Стрелке вверх` — переместить курсор на предыдущую строку
 
-- :kbd:`Cmd + P`: Same as :kbd:`Up Arrow`, move the caret to the previous line
+- :kbd:`Cmd + N`: Аналогично :kbd:`Стрелке вниз` — переместить курсор на следующую строку
 
-- :kbd:`Cmd + N`: Same as :kbd:`Down Arrow`, move the caret to the next line
+- :kbd:`Cmd + D`: Аналогично клавише :kbd:`Delete` — удалить символ справа от курсора
 
-- :kbd:`Cmd + D`: Same as :kbd:`Delete`, delete the character on the right side of caret
+- :kbd:`Cmd + H`: Аналогично клавише :kbd:`Backspace` — удалить символ слева от курсора
 
-- :kbd:`Cmd + H`: Same as :kbd:`Backspace`, delete the character on the left side of the caret
+- :kbd:`Cmd + A`: Аналогично клавише :kbd:`Home` — переместить курсор в начало строки
 
-- :kbd:`Cmd + A`: Same as :kbd:`Home`, move the caret to the beginning of the line
+- :kbd:`Cmd + E`: Аналогично клавише :kbd:`End` — переместить курсор в конец строки
 
-- :kbd:`Cmd + E`: Same as :kbd:`End`, move the caret to the end of the line
+- :kbd:`Cmd + Стрелка влево`: Аналогично клавише :kbd:`Home` — переместить курсор в начало строки
 
-- :kbd:`Cmd + Left Arrow`: Same as :kbd:`Home`, move the caret to the beginning of the line
+- :kbd:`Cmd + Стрелка вправо`: Аналогично клавише :kbd:`End` — переместить курсор в конец строки
 
-- :kbd:`Cmd + Right Arrow`: Same as :kbd:`End`, move the caret to the end of the line
-
-\ **Note:** Caret movement shortcuts listed above are not affected by :ref:`shortcut_keys_enabled<class_LineEdit_property_shortcut_keys_enabled>`.
+\ **Примечание:** На перечисленные выше сочетания клавиш для перемещения курсора настройка :ref:`shortcut_keys_enabled<class_LineEdit_property_shortcut_keys_enabled>` не влияет.
 
 .. classref_note::
 
-    Column numbers are *zero-based*, like elements of an array. For example, :ref:`caret_column<class_LineEdit_property_caret_column>` being ``0`` indicates the caret is on the first column (i.e., before the first character).
+    Нумерация столбцов начинается с *нуля*, подобно индексам элементов массива. Например, если :ref:`caret_column<class_LineEdit_property_caret_column>` равно ``0``, это означает, что курсор находится в первом столбце (то есть перед первым символом).
 
 .. rst-class:: classref-reftable-group
 
@@ -1023,7 +1021,7 @@ enum **ExpandMode**: :ref:`🔗<enum_LineEdit_ExpandMode>`
 - |void| **set_icon_expand_mode**\ (\ value\: :ref:`ExpandMode<enum_LineEdit_ExpandMode>`\ )
 - :ref:`ExpandMode<enum_LineEdit_ExpandMode>` **get_icon_expand_mode**\ (\ )
 
-Define the scaling behavior of the :ref:`right_icon<class_LineEdit_property_right_icon>` and the :ref:`clear<class_LineEdit_theme_icon_clear>` button.
+Определите поведение масштабирования для :ref:`right_icon<class_LineEdit_property_right_icon>` и кнопки :ref:`clear<class_LineEdit_theme_icon_clear>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1893,7 +1891,7 @@ Define the scaling behavior of the :ref:`right_icon<class_LineEdit_property_righ
 
 :ref:`int<class_int>` **minimum_character_width** = ``4`` :ref:`🔗<class_LineEdit_theme_constant_minimum_character_width>`
 
-Minimum horizontal space for the text (not counting the clear button and content margins). This value is measured in count of 'W' characters (i.e. this number of 'W' characters can be displayed without scrolling).
+Минимальное горизонтальное пространство для текста (без учета кнопки очистки и отступов содержимого). Это значение измеряется в количестве символов «W» (то есть именно такое количество символов «W» может отобразиться без прокрутки).
 
 .. rst-class:: classref-item-separator
 
@@ -1955,7 +1953,7 @@ Minimum horizontal space for the text (not counting the clear button and content
 
 :ref:`AudioStream<class_AudioStream>` **caret_move_rejected_sound** :ref:`🔗<class_LineEdit_theme_sound_caret_move_rejected_sound>`
 
-Played when the caret is attempted to be moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, or :kbd:`Page Down`, but the caret doesn't actually move since it's already at the beginning/end of the text.
+Срабатывает при попытке переместить курсор с помощью клавиш со стрелками, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up` или :kbd:`Page Down`, если при этом курсор фактически не перемещается, поскольку он уже находится в начале или конце текста.
 
 .. rst-class:: classref-item-separator
 
@@ -1967,7 +1965,7 @@ Played when the caret is attempted to be moved using the arrow keys, :kbd:`Home`
 
 :ref:`AudioStream<class_AudioStream>` **caret_moved_sound** :ref:`🔗<class_LineEdit_theme_sound_caret_moved_sound>`
 
-Played when the caret is moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, :kbd:`Page Down`, or mouse clicks.
+Срабатывает при перемещении курсора с помощью клавиш со стрелками, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, :kbd:`Page Down` или при щелчках мышью.
 
 .. rst-class:: classref-item-separator
 
@@ -1979,7 +1977,7 @@ Played when the caret is moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :k
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_LineEdit_theme_sound_focus_sound>`
 
-Played when this **LineEdit** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Воспроизводится, когда этот **LineEdit** получает фокус с помощью клавиатуры или геймпада. При получении фокуса с помощью мыши или сенсорного ввода звук фокуса не воспроизводится.
 
 .. rst-class:: classref-item-separator
 
@@ -1991,7 +1989,7 @@ Played when this **LineEdit** receives keyboard or gamepad-induced focus. Mouse 
 
 :ref:`AudioStream<class_AudioStream>` **text_change_rejected_sound** :ref:`🔗<class_LineEdit_theme_sound_text_change_rejected_sound>`
 
-Played when a text change is rejected (for instance, when pressing Backspace while there is no text or when :ref:`max_length<class_LineEdit_property_max_length>` is exceeded).
+Воспроизводится, когда изменение текста отклоняется (например, при нажатии клавиши Backspace, когда текста нет, или при превышении :ref:`max_length<class_LineEdit_property_max_length>`).
 
 .. rst-class:: classref-item-separator
 
@@ -2003,7 +2001,7 @@ Played when a text change is rejected (for instance, when pressing Backspace whi
 
 :ref:`AudioStream<class_AudioStream>` **text_changed_sound** :ref:`🔗<class_LineEdit_theme_sound_text_changed_sound>`
 
-Played when text is successfully changed through keyboard input (physical or virtual).
+Срабатывает, когда текст успешно изменяется посредством ввода с клавиатуры (физической или виртуальной).
 
 .. rst-class:: classref-item-separator
 
@@ -2015,7 +2013,7 @@ Played when text is successfully changed through keyboard input (physical or vir
 
 :ref:`AudioStream<class_AudioStream>` **text_submitted_sound** :ref:`🔗<class_LineEdit_theme_sound_text_submitted_sound>`
 
-Played when text is submitted using the ``ui_text_submit`` action.
+Срабатывает при отправке текста с помощью действия ``ui_text_submit``.
 
 .. rst-class:: classref-item-separator
 

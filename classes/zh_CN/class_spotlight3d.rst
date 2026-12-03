@@ -31,7 +31,7 @@ SpotLight3D
 
 - :doc:`伪造全局光照 <../tutorials/3d/global_illumination/faking_global_illumination>`
 
-- `第三人称射击（TPS）演示 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人称射击（TPS）演示 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

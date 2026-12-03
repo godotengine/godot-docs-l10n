@@ -1844,7 +1844,7 @@ Si es ``true``, se activa la oclusión ambiental. La oclusión ambiental oscurec
 - |void| **set_ao_light_affect**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_ao_light_affect**\ (\ )
 
-La cantidad que la oclusión ambiental afecta a la iluminación de las luces. Si ``0``, la oclusión ambiental sólo afecta a la luz ambiental. Si ``1``, la oclusión ambiental afecta a las luces tanto como a la luz ambiental. Esto puede utilizarse para influir en la intensidad del efecto de la oclusión ambiental, pero normalmente tiene un aspecto poco realista.
+La cantidad que la oclusión ambiental afecta a la iluminación de las luces. Si ``0``, la oclusión ambiental solo afecta a la luz ambiental. Si ``1``, la oclusión ambiental afecta a las luces tanto como a la luz ambiental. Esto puede utilizarse para influir en la intensidad del efecto de la oclusión ambiental, pero normalmente tiene un aspecto poco realista.
 
 .. rst-class:: classref-item-separator
 

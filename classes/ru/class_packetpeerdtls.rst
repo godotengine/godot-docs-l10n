@@ -14,11 +14,11 @@ PacketPeerDTLS
 Описание
 ----------------
 
-This class represents a DTLS peer connection. It can be used to connect to a DTLS server, and is returned by :ref:`DTLSServer.take_connection()<class_DTLSServer_method_take_connection>`.
+Этот класс представляет собой DTLS-соединение с узлом (peer). Он может использоваться для подключения к DTLS-серверу; объекты этого класса возвращаются методом :ref:`DTLSServer.take_connection()<class_DTLSServer_method_take_connection>`.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android убедитесь, что в настройках экспорта включено разрешение ``INTERNET`` — это необходимо сделать до экспорта проекта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
-\ **Warning:** TLS certificate revocation and certificate pinning are currently not supported. Revoked certificates are accepted as long as they are otherwise valid. If this is a concern, you may want to use automatically managed certificates with a short validity period.
+\ **Предупреждение:** На данный момент отзыв TLS-сертификатов и привязка сертификатов (certificate pinning) не поддерживаются. Отозванные сертификаты будут приниматься системой, если в остальном они являются действительными. Если это вызывает опасения, рекомендуется использовать автоматически управляемые сертификаты с коротким сроком действия.
 
 .. rst-class:: classref-reftable-group
 

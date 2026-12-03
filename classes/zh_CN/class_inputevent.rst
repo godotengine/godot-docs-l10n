@@ -27,9 +27,9 @@ InputEvent
 
 - :doc:`Viewport 和画布变换 <../tutorials/2d/2d_transforms>`
 
-- `2D Dodge The Creeps 演示 <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps 演示 <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `3D 体素演示 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

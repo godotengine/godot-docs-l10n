@@ -26,7 +26,7 @@ Label
 Посібники
 ------------------
 
-- `2D демонстрація Dodge The Creeps <https://godotengine.org/asset-library/asset/2712>`__
+- `2D демонстрація Dodge The Creeps <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -342,7 +342,7 @@ Label
 - |void| **set_maximum_font_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_maximum_font_size**\ (\ )
 
-The maximum font size used when :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` is enabled. If :ref:`minimum_font_size<class_Label_property_minimum_font_size>` is greater than :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, the minimum font size takes precedence.
+Максимальний розмір шрифту, який використовується, коли :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` увімкнено. Якщо :ref:`minimum_font_size<class_Label_property_minimum_font_size>` більший за :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, пріоритет має мінімальний розмір шрифту.
 
 .. rst-class:: classref-item-separator
 
@@ -359,7 +359,7 @@ The maximum font size used when :ref:`resize_font_to_fit<class_Label_property_re
 - |void| **set_minimum_font_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_minimum_font_size**\ (\ )
 
-The minimum font size used when :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` is enabled. Also determines the minimum vertical size of this **Label**, potentially used by a parent :ref:`Container<class_Container>`. If :ref:`minimum_font_size<class_Label_property_minimum_font_size>` is greater than :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, the minimum font size takes precedence.
+Мінімальний розмір шрифту, який використовується, коли :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` увімкнено. Також визначає мінімальний вертикальний розмір цього **Label**, який потенційно може використовувати батьківський :ref:`Container<class_Container>`. Якщо :ref:`minimum_font_size<class_Label_property_minimum_font_size>` більший за :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, пріоритет має мінімальний розмір шрифту.
 
 .. rst-class:: classref-item-separator
 
@@ -393,7 +393,7 @@ The minimum font size used when :ref:`resize_font_to_fit<class_Label_property_re
 - |void| **set_resize_font_to_fit**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_resize_font_to_fit_enabled**\ (\ )
 
-If ``true``, the text size will automatically shrink or grow to fit within the node's bounding rectangle. It will pick the largest font size between :ref:`minimum_font_size<class_Label_property_minimum_font_size>` and :ref:`maximum_font_size<class_Label_property_maximum_font_size>` that doesn't cause the text to be truncated.
+Якщо ``true``, розмір тексту автоматично зменшуватиметься або збільшуватиметься, щоб уміститися в обмежувальному прямокутнику вузла. Буде вибрано найбільший розмір шрифту між :ref:`minimum_font_size<class_Label_property_minimum_font_size>` і :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, за якого текст не обрізається.
 
 .. rst-class:: classref-item-separator
 
@@ -649,7 +649,7 @@ If ``true``, the text size will automatically shrink or grow to fit within the n
 
 :ref:`int<class_int>` **get_rendered_font_size**\ (\ ) |const| :ref:`🔗<class_Label_method_get_rendered_font_size>`
 
-Returns the font size that is currently used for rendering. When :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` is enabled, this returns the automatically calculated font size. Otherwise, it returns the theme font size.
+Повертає розмір шрифту, який зараз використовується для рендерингу. Коли :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` увімкнено, повертається автоматично обчислений розмір шрифту. Інакше повертається розмір шрифту з теми.
 
 .. rst-class:: classref-item-separator
 

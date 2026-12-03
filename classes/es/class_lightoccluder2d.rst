@@ -76,7 +76,7 @@ El :ref:`OccluderPolygon2D<class_OccluderPolygon2D>` utilizado para calcular la 
 - |void| **set_occluder_light_mask**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_occluder_light_mask**\ (\ )
 
-La máscara de luz del oclusor de LightOccluder2D. El LightOccluder2D proyectará sombras solo de Light2D(s) que tengan la(s) misma(s) máscara(s) de luz.
+La máscara de luz del oclusor de LightOccluder2D. El LightOccluder2D proyectará sombras solo de Light2D que tengan las mismas máscaras de luz.
 
 .. rst-class:: classref-item-separator
 

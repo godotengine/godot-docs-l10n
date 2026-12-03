@@ -16,9 +16,9 @@ FileDialog
 Описание
 ----------------
 
-**FileDialog** is a preset dialog used to choose files and directories in the filesystem. It supports filter masks. **FileDialog** automatically sets its window title according to the :ref:`file_mode<class_FileDialog_property_file_mode>`, if :ref:`Window.title<class_Window_property_title>` is empty.
+**FileDialog** — это готовый диалоговый компонент, предназначенный для выбора файлов и директорий в файловой системе. Он поддерживает использование масок фильтрации. Если свойство :ref:`Window.title<class_Window_property_title>` не задано, **FileDialog** автоматически устанавливает заголовок окна в зависимости от значения :ref:`file_mode<class_FileDialog_property_file_mode>`.
 
-\ **Note:** **FileDialog** is invisible by default. To make it visible, call one of the ``popup_*`` methods from :ref:`Window<class_Window>` on the node, such as :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
+\ **Примечание:** По умолчанию **FileDialog** скрыт. Чтобы сделать его видимым, вызовите у этого узла один из методов ``popup_*`` (унаследованных от :ref:`Window<class_Window>`), например :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -396,9 +396,9 @@ enum **Customization**: :ref:`🔗<enum_FileDialog_Customization>`
 
 :ref:`Customization<enum_FileDialog_Customization>` **CUSTOMIZATION_HIDDEN_FILES** = ``0``
 
-If enabled, shows the toggle hidden files button.
+Если этот параметр включен, отображается кнопка переключения скрытых файлов.
 
-Equivalent to :ref:`hidden_files_toggle_enabled<class_FileDialog_property_hidden_files_toggle_enabled>`.
+Эквивалент :ref:`hidden_files_toggle_enabled<class_FileDialog_property_hidden_files_toggle_enabled>`.
 
 .. _class_FileDialog_constant_CUSTOMIZATION_CREATE_FOLDER:
 
@@ -486,9 +486,9 @@ Equivalent to :ref:`hidden_files_toggle_enabled<class_FileDialog_property_hidden
 
 :ref:`Customization<enum_FileDialog_Customization>` **CUSTOMIZATION_NAVIGATION_BUTTONS** = ``9``
 
-If enabled, shows the go back/forward buttons on the toolbar.
+Если включено, на панели инструментов отображаются кнопки «назад»/«вперед».
 
-Equivalent to :ref:`navigation_buttons_enabled<class_FileDialog_property_navigation_buttons_enabled>`.
+Эквивалентно :ref:`navigation_buttons_enabled<class_FileDialog_property_navigation_buttons_enabled>`.
 
 .. _class_FileDialog_constant_CUSTOMIZATION_DRIVE_SELECTOR:
 
@@ -496,9 +496,9 @@ Equivalent to :ref:`navigation_buttons_enabled<class_FileDialog_property_navigat
 
 :ref:`Customization<enum_FileDialog_Customization>` **CUSTOMIZATION_DRIVE_SELECTOR** = ``10``
 
-If enabled, shows the drive select dropdown next to the current path.
+Если включено, рядом с текущим путём отображается выпадающий список для выбора диска.
 
-Equivalent to :ref:`drive_selector_enabled<class_FileDialog_property_drive_selector_enabled>`.
+Эквивалентно :ref:`drive_selector_enabled<class_FileDialog_property_drive_selector_enabled>`.
 
 .. _class_FileDialog_constant_CUSTOMIZATION_FILTERS:
 
@@ -506,9 +506,9 @@ Equivalent to :ref:`drive_selector_enabled<class_FileDialog_property_drive_selec
 
 :ref:`Customization<enum_FileDialog_Customization>` **CUSTOMIZATION_FILTERS** = ``11``
 
-If enabled, shows the file extension filter dropdown next to the file name.
+Если включено, рядом с именем файла отображается выпадающий список для фильтрации по расширению файла.
 
-Equivalent to :ref:`filters_enabled<class_FileDialog_property_filters_enabled>`.
+Эквивалентно :ref:`filters_enabled<class_FileDialog_property_filters_enabled>`.
 
 .. rst-class:: classref-section-separator
 
@@ -636,7 +636,7 @@ Equivalent to :ref:`filters_enabled<class_FileDialog_property_filters_enabled>`.
 - |void| **set_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`\ ) |const|
 
-If ``true``, shows the drive select dropdown next to the current path.
+Если задано значение ``true``, рядом с текущим путём отображается выпадающий список для выбора диска.
 
 .. rst-class:: classref-item-separator
 
@@ -765,7 +765,7 @@ If ``true``, shows the drive select dropdown next to the current path.
 - |void| **set_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`\ ) |const|
 
-If ``true``, shows the file extension filter dropdown next to the file name.
+Если задано значение ``true``, рядом с именем файла отображается выпадающий список для фильтрации по расширению файла.
 
 .. rst-class:: classref-item-separator
 
@@ -835,7 +835,7 @@ If ``true``, shows the file extension filter dropdown next to the file name.
 
 **Устарело:** The title is automatically overridden when :ref:`Window.title<class_Window_property_title>` is empty.
 
-Has no effect and always equals to ``true``.
+Не оказывает никакого влияния и всегда равно ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -852,7 +852,7 @@ Has no effect and always equals to ``true``.
 - |void| **set_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_customization_flag_enabled**\ (\ flag\: :ref:`Customization<enum_FileDialog_Customization>`\ ) |const|
 
-If ``true``, shows the go back/forward buttons on the toolbar.
+Если задано значение ``true``, на панели инструментов отображаются кнопки «назад»/«вперед».
 
 .. rst-class:: classref-item-separator
 
@@ -1006,19 +1006,19 @@ If ``true``, shows the go back/forward buttons on the toolbar.
 - |void| **set_use_native_dialog**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_use_native_dialog**\ (\ )
 
-If ``true``, and if supported by the current :ref:`DisplayServer<class_DisplayServer>`, OS native dialog will be used instead of custom one.
+Если установлено значение ``true`` (и если это поддерживается текущим :ref:`DisplayServer<class_DisplayServer>`), вместо пользовательского диалогового окна будет использоваться системное диалоговое окно операционной системы.
 
-\ **Note:** Native dialogs can emit the following signals: :ref:`dir_selected<class_FileDialog_signal_dir_selected>`, :ref:`file_selected<class_FileDialog_signal_file_selected>`, :ref:`files_selected<class_FileDialog_signal_files_selected>`, and :ref:`AcceptDialog.canceled<class_AcceptDialog_signal_canceled>`.
+\ **Примечание:** Системные диалоговые окна могут генерировать следующие сигналы: :ref:`dir_selected<class_FileDialog_signal_dir_selected>`, :ref:`file_selected<class_FileDialog_signal_file_selected>`, :ref:`files_selected<class_FileDialog_signal_files_selected>` и :ref:`AcceptDialog.canceled<class_AcceptDialog_signal_canceled>`.
 
-\ **Note:** On Android, it is only supported when using :ref:`ACCESS_FILESYSTEM<class_FileDialog_constant_ACCESS_FILESYSTEM>`. For access mode :ref:`ACCESS_RESOURCES<class_FileDialog_constant_ACCESS_RESOURCES>` and :ref:`ACCESS_USERDATA<class_FileDialog_constant_ACCESS_USERDATA>`, the system will fall back to custom FileDialog.
+\ **Примечание:** На платформе Android эта возможность поддерживается только при использовании режима :ref:`ACCESS_FILESYSTEM<class_FileDialog_constant_ACCESS_FILESYSTEM>`. В режимах :ref:`ACCESS_RESOURCES<class_FileDialog_constant_ACCESS_RESOURCES>` и :ref:`ACCESS_USERDATA<class_FileDialog_constant_ACCESS_USERDATA>` система автоматически переключится на использование пользовательского диалогового окна (**FileDialog**).
 
-\ **Note:** On Linux and macOS, sandboxed apps always use native dialogs to access the host file system.
+\ **Примечание:** В операционных системах Linux и macOS приложения, работающие в «песочнице» (sandbox), для доступа к файловой системе хоста всегда используют системные диалоговые окна.
 
-\ **Note:** On macOS, sandboxed apps will save security-scoped bookmarks to retain access to the opened folders across multiple sessions. Use :ref:`OS.get_granted_permissions()<class_OS_method_get_granted_permissions>` to get a list of saved bookmarks.
+\ **Примечание:** В macOS приложения в «песочнице» сохраняют специальные маркеры доступа (security-scoped bookmarks), что позволяет сохранять доступ к открытым папкам между различными сеансами работы. Для получения списка сохраненных маркеров используйте метод :ref:`OS.get_granted_permissions()<class_OS_method_get_granted_permissions>`.
 
-\ **Note:** Native dialogs are isolated from the base process, file dialog properties can't be modified once the dialog is shown.
+\ **Примечание:** Системные диалоговые окна изолированы от основного процесса, поэтому их свойства нельзя изменить после того, как окно было отображено.
 
-\ **Note:** This property is ignored in :ref:`EditorFileDialog<class_EditorFileDialog>`.
+\ **Примечание:** Данное свойство игнорируется в :ref:`EditorFileDialog<class_EditorFileDialog>`.
 
 .. rst-class:: classref-section-separator
 

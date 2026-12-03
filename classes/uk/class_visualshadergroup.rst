@@ -7,18 +7,18 @@ VisualShaderGroup
 
 **Успадковує:** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-A reusable group of :ref:`VisualShaderNode<class_VisualShaderNode>`\ s similar to a function in programming.
+Повторно використовувана група :ref:`VisualShaderNode<class_VisualShaderNode>`, подібна до функції в програмуванні.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-A **VisualShaderGroup** encapsulates a graph of :ref:`VisualShaderNode<class_VisualShaderNode>`\ s into a reusable component. It defines its own input and output ports, which become the interface when the group is used as a :ref:`VisualShaderNodeGroup<class_VisualShaderNodeGroup>` node inside a :ref:`VisualShader<class_VisualShader>` or another **VisualShaderGroup**.
+**VisualShaderGroup** інкапсулює граф :ref:`VisualShaderNode<class_VisualShaderNode>` у повторно використовуваний компонент. Вона визначає власні вхідні й вихідні порти, які стають інтерфейсом, коли група використовується як вузол :ref:`VisualShaderNodeGroup<class_VisualShaderNodeGroup>` усередині :ref:`VisualShader<class_VisualShader>` або іншої **VisualShaderGroup**.
 
-Since an actual shader function is created for each **VisualShaderGroup**, you can only use global built-in variables. Parameter and Varying related nodes are not allowed.
+Оскільки для кожної **VisualShaderGroup** створюється фактична шейдерна функція, можна використовувати лише глобальні вбудовані змінні. Вузли, пов’язані з Parameter і Varying, не дозволені.
 
-If the group contains nodes that are incompatible with the shader context it is used in (e.g. particle nodes in a spatial shader), the group's outputs will silently fall back to default values.
+Якщо група містить вузли, несумісні з контекстом шейдера, у якому вона використовується (наприклад, вузли частинок у просторовому шейдері), виходи групи без повідомлення використовуватимуть типові значення.
 
 .. rst-class:: classref-reftable-group
 
@@ -134,7 +134,7 @@ If the group contains nodes that are incompatible with the shader context it is 
 - |void| **set_group_name**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_group_name**\ (\ )
 
-The display name of this group. This name is shown as the caption of the :ref:`VisualShaderNodeGroup<class_VisualShaderNodeGroup>` node in the editor.
+Відображувана назва цієї групи. Ця назва показується як заголовок вузла :ref:`VisualShaderNodeGroup<class_VisualShaderNodeGroup>` у редакторі.
 
 .. rst-class:: classref-item-separator
 
@@ -151,7 +151,7 @@ The display name of this group. This name is shown as the caption of the :ref:`V
 - |void| **set_input_port_count**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_input_port_count**\ (\ )
 
-The number of input ports defined for this group. Shrinking the array removes the trailing ports along with any connections made to them.
+Кількість вхідних портів, визначених для цієї групи. Зменшення масиву видаляє кінцеві порти разом із усіма створеними для них з’єднаннями.
 
 .. rst-class:: classref-item-separator
 
@@ -163,7 +163,7 @@ The number of input ports defined for this group. Shrinking the array removes th
 
 :ref:`String<class_String>` **input_port_{index}/name** = ``""`` :ref:`🔗<class_VisualShaderGroup_property_input_port_{index}/name>`
 
-The name of the input port at ``index``. It's used as a parameter name in the generated shader function, so it's converted into a valid identifier and made unique within the group.
+Назва вхідного порту з індексом ``index``. Вона використовується як назва параметра у створеній шейдерній функції, тому перетворюється на коректний ідентифікатор і робиться унікальною в межах групи.
 
 .. rst-class:: classref-item-separator
 
@@ -175,7 +175,7 @@ The name of the input port at ``index``. It's used as a parameter name in the ge
 
 :ref:`int<class_int>` **input_port_{index}/type** = ``0`` :ref:`🔗<class_VisualShaderGroup_property_input_port_{index}/type>`
 
-The :ref:`PortType<enum_VisualShaderNode_PortType>` of the input port at ``index``.
+:ref:`PortType<enum_VisualShaderNode_PortType>` вхідного порту з індексом ``index``.
 
 .. rst-class:: classref-item-separator
 
@@ -192,7 +192,7 @@ The :ref:`PortType<enum_VisualShaderNode_PortType>` of the input port at ``index
 - |void| **set_output_port_count**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_output_port_count**\ (\ )
 
-The number of output ports defined for this group. Shrinking the array removes the trailing ports along with any connections made to them.
+Кількість вихідних портів, визначених для цієї групи. Зменшення масиву видаляє кінцеві порти разом із усіма створеними для них з’єднаннями.
 
 .. rst-class:: classref-item-separator
 
@@ -204,7 +204,7 @@ The number of output ports defined for this group. Shrinking the array removes t
 
 :ref:`String<class_String>` **output_port_{index}/name** = ``""`` :ref:`🔗<class_VisualShaderGroup_property_output_port_{index}/name>`
 
-The name of the output port at ``index``. It's used as a parameter name in the generated shader function, so it's converted into a valid identifier and made unique within the group.
+Назва вихідного порту з індексом ``index``. Вона використовується як назва параметра у створеній шейдерній функції, тому перетворюється на коректний ідентифікатор і робиться унікальною в межах групи.
 
 .. rst-class:: classref-item-separator
 
@@ -216,7 +216,7 @@ The name of the output port at ``index``. It's used as a parameter name in the g
 
 :ref:`int<class_int>` **output_port_{index}/type** = ``0`` :ref:`🔗<class_VisualShaderGroup_property_output_port_{index}/type>`
 
-The :ref:`PortType<enum_VisualShaderNode_PortType>` of the output port at ``index``.
+:ref:`PortType<enum_VisualShaderNode_PortType>` вихідного порту з індексом ``index``.
 
 .. rst-class:: classref-section-separator
 
@@ -233,7 +233,7 @@ The :ref:`PortType<enum_VisualShaderNode_PortType>` of the output port at ``inde
 
 |void| **add_node**\ (\ node\: :ref:`VisualShaderNode<class_VisualShaderNode>`, position\: :ref:`Vector2<class_Vector2>`, id\: :ref:`int<class_int>`\ ) :ref:`🔗<class_VisualShaderGroup_method_add_node>`
 
-Adds the specified ``node`` to the group.
+Додає вказаний ``node`` до шейдера.
 
 .. rst-class:: classref-item-separator
 
@@ -257,7 +257,7 @@ Adds the specified ``node`` to the group.
 
 :ref:`bool<class_bool>` **can_connect_nodes**\ (\ from_node\: :ref:`int<class_int>`, from_port\: :ref:`int<class_int>`, to_node\: :ref:`int<class_int>`, to_port\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_can_connect_nodes>`
 
-Returns ``true`` if the specified nodes and ports can be connected.
+Повертаємо ``true``, якщо вказані вершини та порти можуть бути підключені разом.
 
 .. rst-class:: classref-item-separator
 
@@ -281,7 +281,7 @@ Returns ``true`` if the specified nodes and ports can be connected.
 
 |void| **connect_nodes_forced**\ (\ from_node\: :ref:`int<class_int>`, from_port\: :ref:`int<class_int>`, to_node\: :ref:`int<class_int>`, to_port\: :ref:`int<class_int>`\ ) :ref:`🔗<class_VisualShaderGroup_method_connect_nodes_forced>`
 
-Connects the specified nodes and ports, even if they can't be connected.
+З'єднує вказані вершини і порти, навіть якщо вони не можуть бути підключені. Таке з'єднання недійсне і не буде функціонувати належним чином.
 
 .. rst-class:: classref-item-separator
 
@@ -305,7 +305,7 @@ Connects the specified nodes and ports, even if they can't be connected.
 
 |void| **disconnect_nodes**\ (\ from_node\: :ref:`int<class_int>`, from_port\: :ref:`int<class_int>`, to_node\: :ref:`int<class_int>`, to_port\: :ref:`int<class_int>`\ ) :ref:`🔗<class_VisualShaderGroup_method_disconnect_nodes>`
 
-Disconnects the specified nodes and ports.
+З'єднує вказані вузли та порти.
 
 .. rst-class:: classref-item-separator
 
@@ -317,7 +317,7 @@ Disconnects the specified nodes and ports.
 
 :ref:`String<class_String>` **get_input_port_name**\ (\ id\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_get_input_port_name>`
 
-Returns the name of the input port at the given ``id``.
+Повертає тип вхідного порту з заданим ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -329,7 +329,7 @@ Returns the name of the input port at the given ``id``.
 
 :ref:`PortType<enum_VisualShaderNode_PortType>` **get_input_port_type**\ (\ id\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_get_input_port_type>`
 
-Returns the type of the input port at the given ``id``.
+Повертає тип вхідного порту з заданим ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -341,7 +341,7 @@ Returns the type of the input port at the given ``id``.
 
 :ref:`VisualShaderNode<class_VisualShaderNode>` **get_node**\ (\ id\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_get_node>`
 
-Returns the shader node instance with the specified ``id``.
+Повертає екземпляр вузла шейдера з указаним ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -353,7 +353,7 @@ Returns the shader node instance with the specified ``id``.
 
 :ref:`Array<class_Array>`\[:ref:`Dictionary<class_Dictionary>`\] **get_node_connections**\ (\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_get_node_connections>`
 
-Returns the list of connected nodes.
+Повертає список вибраних вузлів.
 
 .. rst-class:: classref-item-separator
 
@@ -365,7 +365,7 @@ Returns the list of connected nodes.
 
 :ref:`PackedInt32Array<class_PackedInt32Array>` **get_node_list**\ (\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_get_node_list>`
 
-Returns the list of all nodes in the group.
+Повертає список ключів у словнику.
 
 .. rst-class:: classref-item-separator
 
@@ -389,7 +389,7 @@ Returns the list of all nodes in the group.
 
 :ref:`String<class_String>` **get_output_port_name**\ (\ id\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_get_output_port_name>`
 
-Returns the name of the output port at the given ``id``.
+Повертає тип вихідного порту з заданим ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -401,7 +401,7 @@ Returns the name of the output port at the given ``id``.
 
 :ref:`PortType<enum_VisualShaderNode_PortType>` **get_output_port_type**\ (\ id\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_get_output_port_type>`
 
-Returns the type of the output port at the given ``id``.
+Повертає тип вихідного порту з заданим ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -413,7 +413,7 @@ Returns the type of the output port at the given ``id``.
 
 :ref:`int<class_int>` **get_valid_node_id**\ (\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_get_valid_node_id>`
 
-Returns the next valid node ID that can be added to the shader graph.
+Повертає наступний ідентифікатор вузла, який може бути доданий до графа шейра.
 
 .. rst-class:: classref-item-separator
 
@@ -425,9 +425,9 @@ Returns the next valid node ID that can be added to the shader graph.
 
 :ref:`String<class_String>` **insert_input_port**\ (\ id\: :ref:`int<class_int>`, type\: :ref:`PortType<enum_VisualShaderNode_PortType>`, name\: :ref:`String<class_String>`\ ) :ref:`🔗<class_VisualShaderGroup_method_insert_input_port>`
 
-Inserts an input port at the given ``id`` with the specified ``type`` and ``name``.
+Вставляє вхідний порт із заданим ``id``, указаними ``type`` і ``name``.
 
-Returns the validated port name, which may differ from ``name`` if a port with the same name already exists. Port names must be unique across both input and output ports.
+Повертає перевірену назву порту, яка може відрізнятися від ``name``, якщо порт із такою назвою вже існує. Назви портів мають бути унікальними серед усіх вхідних і вихідних портів.
 
 .. rst-class:: classref-item-separator
 
@@ -439,9 +439,9 @@ Returns the validated port name, which may differ from ``name`` if a port with t
 
 :ref:`String<class_String>` **insert_output_port**\ (\ id\: :ref:`int<class_int>`, type\: :ref:`PortType<enum_VisualShaderNode_PortType>`, name\: :ref:`String<class_String>`\ ) :ref:`🔗<class_VisualShaderGroup_method_insert_output_port>`
 
-Inserts an output port at the given ``id`` with the specified ``type`` and ``name``.
+Вставляє вихідний порт із заданим ``id``, указаними ``type`` і ``name``.
 
-Returns the validated port name, which may differ from ``name`` if a port with the same name already exists. Port names must be unique across both input and output ports.
+Повертає перевірену назву порту, яка може відрізнятися від ``name``, якщо порт із такою назвою вже існує. Назви портів мають бути унікальними серед усіх вхідних і вихідних портів.
 
 .. rst-class:: classref-item-separator
 
@@ -453,7 +453,7 @@ Returns the validated port name, which may differ from ``name`` if a port with t
 
 :ref:`bool<class_bool>` **is_node_connection**\ (\ from_node\: :ref:`int<class_int>`, from_port\: :ref:`int<class_int>`, to_node\: :ref:`int<class_int>`, to_port\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_VisualShaderGroup_method_is_node_connection>`
 
-Returns ``true`` if the specified node and port connection exists.
+Повертає ``true``, якщо вказаний вузол і підключення порту існують.
 
 .. rst-class:: classref-item-separator
 
@@ -465,7 +465,7 @@ Returns ``true`` if the specified node and port connection exists.
 
 |void| **move_input_port**\ (\ from\: :ref:`int<class_int>`, to\: :ref:`int<class_int>`\ ) :ref:`🔗<class_VisualShaderGroup_method_move_input_port>`
 
-Moves the input port at index ``from`` to index ``to``. Connections from input nodes inside the group will be updated accordingly.
+Переміщує вхідний порт з індексу ``from`` на індекс ``to``. З’єднання від вхідних вузлів усередині групи буде відповідно оновлено.
 
 .. rst-class:: classref-item-separator
 
@@ -477,7 +477,7 @@ Moves the input port at index ``from`` to index ``to``. Connections from input n
 
 |void| **move_output_port**\ (\ from\: :ref:`int<class_int>`, to\: :ref:`int<class_int>`\ ) :ref:`🔗<class_VisualShaderGroup_method_move_output_port>`
 
-Moves the output port at index ``from`` to index ``to``. Connections to output nodes inside the group will be updated accordingly.
+Переміщує вихідний порт з індексу ``from`` на індекс ``to``. З’єднання з вихідними вузлами всередині групи буде відповідно оновлено.
 
 .. rst-class:: classref-item-separator
 
@@ -489,7 +489,7 @@ Moves the output port at index ``from`` to index ``to``. Connections to output n
 
 |void| **remove_input_port**\ (\ id\: :ref:`int<class_int>`\ ) :ref:`🔗<class_VisualShaderGroup_method_remove_input_port>`
 
-Removes the input port at the given ``id``.
+Видаліть пункт в індексі ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -501,7 +501,7 @@ Removes the input port at the given ``id``.
 
 |void| **remove_node**\ (\ id\: :ref:`int<class_int>`\ ) :ref:`🔗<class_VisualShaderGroup_method_remove_node>`
 
-Removes the specified node from the group.
+Видаліть зазначений вузол з тіні.
 
 .. rst-class:: classref-item-separator
 
@@ -513,7 +513,7 @@ Removes the specified node from the group.
 
 |void| **remove_output_port**\ (\ id\: :ref:`int<class_int>`\ ) :ref:`🔗<class_VisualShaderGroup_method_remove_output_port>`
 
-Removes the output port at the given ``id``.
+Видаляє вихідний порт із заданим ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -525,7 +525,7 @@ Removes the output port at the given ``id``.
 
 |void| **replace_node**\ (\ id\: :ref:`int<class_int>`, new_class\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_VisualShaderGroup_method_replace_node>`
 
-Replaces the specified node with a node of the new class type.
+Замінює зазначений вузол з вершиною нового типу класу.
 
 .. rst-class:: classref-item-separator
 
@@ -537,7 +537,7 @@ Replaces the specified node with a node of the new class type.
 
 |void| **set_input_port_name**\ (\ id\: :ref:`int<class_int>`, name\: :ref:`String<class_String>`\ ) :ref:`🔗<class_VisualShaderGroup_method_set_input_port_name>`
 
-Sets the name of the input port at the given ``id``.
+Повертає тип вхідного порту з заданим ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -549,7 +549,7 @@ Sets the name of the input port at the given ``id``.
 
 |void| **set_input_port_type**\ (\ id\: :ref:`int<class_int>`, type\: :ref:`PortType<enum_VisualShaderNode_PortType>`\ ) :ref:`🔗<class_VisualShaderGroup_method_set_input_port_type>`
 
-Sets the type of the input port at the given ``id``.
+Повертає тип вхідного порту з заданим ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -573,7 +573,7 @@ Sets the type of the input port at the given ``id``.
 
 |void| **set_output_port_name**\ (\ id\: :ref:`int<class_int>`, name\: :ref:`String<class_String>`\ ) :ref:`🔗<class_VisualShaderGroup_method_set_output_port_name>`
 
-Sets the name of the output port at the given ``id``.
+Повертає тип вихідного порту з заданим ``id``.
 
 .. rst-class:: classref-item-separator
 
@@ -585,7 +585,7 @@ Sets the name of the output port at the given ``id``.
 
 |void| **set_output_port_type**\ (\ id\: :ref:`int<class_int>`, type\: :ref:`PortType<enum_VisualShaderNode_PortType>`\ ) :ref:`🔗<class_VisualShaderGroup_method_set_output_port_type>`
 
-Sets the type of the output port at the given ``id``.
+Повертає тип вихідного порту з заданим ``id``.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

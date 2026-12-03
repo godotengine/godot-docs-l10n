@@ -27,9 +27,9 @@ Utiliza las muchas clases :ref:`ResourceFormatLoader<class_ResourceFormatLoader>
 Tutoriales
 --------------------
 
-- `Threaded Loading Demo <https://godotengine.org/asset-library/asset/2778>`__
+- `Threaded Loading Demo <https://store.godotengine.org/asset/godot-foundation/threaded-loading-demo/>`__
 
-- `Demo de Prueba de Sistema Operativo <https://godotengine.org/asset-library/asset/2789>`__
+- `Demo de prueba de sistema operativo <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

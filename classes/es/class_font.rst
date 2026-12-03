@@ -149,9 +149,9 @@ Descripciones de métodos
 
 :ref:`float<class_float>` **draw_char**\ (\ canvas_item\: :ref:`RID<class_RID>`, pos\: :ref:`Vector2<class_Vector2>`, char\: :ref:`int<class_int>`, font_size\: :ref:`int<class_int>`, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_Font_method_draw_char>`
 
-Draw a single Unicode character ``char`` into a canvas item using the font, at a given position, with ``modulate`` color. ``pos`` specifies the baseline, not the top. To draw from the top, *ascent* must be added to the Y axis. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Dibuja un único carácter Unicode ``char`` en un elemento canvas utilizando la fuente, en una posición determinada y con el color ``modulate``. ``pos`` especifica la línea base, no la parte superior. Para dibujar desde la parte superior, se debe sumar *ascent* al eje Y. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo del viewport.
 
-\ **Note:** Do not use this function to draw strings character by character, use :ref:`draw_string()<class_Font_method_draw_string>` or :ref:`TextLine<class_TextLine>` instead.
+\ **Nota:** No utilices esta función para dibujar cadenas carácter por carácter; utiliza :ref:`draw_string()<class_Font_method_draw_string>` o :ref:`TextLine<class_TextLine>` en su lugar.
 
 .. rst-class:: classref-item-separator
 
@@ -163,9 +163,9 @@ Draw a single Unicode character ``char`` into a canvas item using the font, at a
 
 :ref:`float<class_float>` **draw_char_outline**\ (\ canvas_item\: :ref:`RID<class_RID>`, pos\: :ref:`Vector2<class_Vector2>`, char\: :ref:`int<class_int>`, font_size\: :ref:`int<class_int>`, size\: :ref:`int<class_int>` = -1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_Font_method_draw_char_outline>`
 
-Draw a single Unicode character ``char`` outline into a canvas item using the font, at a given position, with ``modulate`` color and ``size`` outline size. ``pos`` specifies the baseline, not the top. To draw from the top, *ascent* must be added to the Y axis. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Dibuja el contorno de un único carácter Unicode ``char`` en un elemento canvas utilizando la fuente, en una posición determinada, con el color ``modulate`` y el tamaño de contorno ``size``. ``pos`` especifica la línea base, no la parte superior. Para dibujar desde la parte superior, se debe sumar *ascent* al eje Y. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo del viewport.
 
-\ **Note:** Do not use this function to draw strings character by character, use :ref:`draw_string()<class_Font_method_draw_string>` or :ref:`TextLine<class_TextLine>` instead.
+\ **Nota:** No utilices esta función para dibujar cadenas carácter por carácter; utiliza :ref:`draw_string()<class_Font_method_draw_string>` o :ref:`TextLine<class_TextLine>` en su lugar.
 
 .. rst-class:: classref-item-separator
 
@@ -177,9 +177,9 @@ Draw a single Unicode character ``char`` outline into a canvas item using the fo
 
 |void| **draw_multiline_string**\ (\ canvas_item\: :ref:`RID<class_RID>`, pos\: :ref:`Vector2<class_Vector2>`, text\: :ref:`String<class_String>`, alignment\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\: :ref:`float<class_float>` = -1, font_size\: :ref:`int<class_int>` = 16, max_lines\: :ref:`int<class_int>` = -1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\: |bitfield|\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\] = 3, justification_flags\: |bitfield|\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\] = 3, direction\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_Font_method_draw_multiline_string>`
 
-Breaks ``text`` into lines using rules specified by ``brk_flags`` and draws it into a canvas item using the font, at a given position, with ``modulate`` color, optionally clipping the width and aligning horizontally. ``pos`` specifies the baseline of the first line, not the top. To draw from the top, *ascent* must be added to the Y axis. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Divide ``text`` en líneas siguiendo las reglas especificadas por ``brk_flags`` y lo dibuja en un elemento canvas utilizando la fuente, en una posición determinada y con el color ``modulate``. También permite recortar el ancho y alinear el texto horizontalmente. ``pos`` especifica la línea base de la primera línea, no la parte superior. Para dibujar desde la parte superior, se debe sumar *ascent* al eje Y. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo del viewport.
 
-See also :ref:`CanvasItem.draw_multiline_string()<class_CanvasItem_method_draw_multiline_string>`.
+Véase también :ref:`CanvasItem.draw_multiline_string()<class_CanvasItem_method_draw_multiline_string>`.
 
 .. rst-class:: classref-item-separator
 
@@ -191,9 +191,9 @@ See also :ref:`CanvasItem.draw_multiline_string()<class_CanvasItem_method_draw_m
 
 |void| **draw_multiline_string_outline**\ (\ canvas_item\: :ref:`RID<class_RID>`, pos\: :ref:`Vector2<class_Vector2>`, text\: :ref:`String<class_String>`, alignment\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\: :ref:`float<class_float>` = -1, font_size\: :ref:`int<class_int>` = 16, max_lines\: :ref:`int<class_int>` = -1, size\: :ref:`int<class_int>` = 1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\: |bitfield|\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\] = 3, justification_flags\: |bitfield|\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\] = 3, direction\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_Font_method_draw_multiline_string_outline>`
 
-Breaks ``text`` to the lines using rules specified by ``brk_flags`` and draws text outline into a canvas item using the font, at a given position, with ``modulate`` color and ``size`` outline size, optionally clipping the width and aligning horizontally. ``pos`` specifies the baseline of the first line, not the top. To draw from the top, *ascent* must be added to the Y axis. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Divide ``text`` en líneas siguiendo las reglas especificadas por ``brk_flags`` y dibuja el contorno del texto en un elemento canvas utilizando la fuente, en una posición determinada y con el color ``modulate`` y el tamaño de contorno ``size``. También permite recortar el ancho y alinear el texto horizontalmente. ``pos`` especifica la línea base de la primera línea, no la parte superior. Para dibujar desde la parte superior, se debe sumar *ascent* al eje Y. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo del viewport.
 
-See also :ref:`CanvasItem.draw_multiline_string_outline()<class_CanvasItem_method_draw_multiline_string_outline>`.
+Véase también :ref:`CanvasItem.draw_multiline_string_outline()<class_CanvasItem_method_draw_multiline_string_outline>`.
 
 .. rst-class:: classref-item-separator
 
@@ -205,9 +205,9 @@ See also :ref:`CanvasItem.draw_multiline_string_outline()<class_CanvasItem_metho
 
 |void| **draw_string**\ (\ canvas_item\: :ref:`RID<class_RID>`, pos\: :ref:`Vector2<class_Vector2>`, text\: :ref:`String<class_String>`, alignment\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\: :ref:`float<class_float>` = -1, font_size\: :ref:`int<class_int>` = 16, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), justification_flags\: |bitfield|\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\] = 3, direction\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_Font_method_draw_string>`
 
-Draw ``text`` into a canvas item using the font, at a given position, with ``modulate`` color, optionally clipping the width and aligning horizontally. ``pos`` specifies the baseline, not the top. To draw from the top, *ascent* must be added to the Y axis. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Dibuja ``text`` en un elemento canvas utilizando la fuente, en una posición determinada y con el color ``modulate``. También permite recortar el ancho y alinear el texto horizontalmente. ``pos`` especifica la línea base, no la parte superior. Para dibujar desde la parte superior, se debe sumar *ascent* al eje Y. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo del viewport.
 
-See also :ref:`CanvasItem.draw_string()<class_CanvasItem_method_draw_string>`.
+Véase también :ref:`CanvasItem.draw_string()<class_CanvasItem_method_draw_string>`.
 
 .. rst-class:: classref-item-separator
 
@@ -219,9 +219,9 @@ See also :ref:`CanvasItem.draw_string()<class_CanvasItem_method_draw_string>`.
 
 |void| **draw_string_outline**\ (\ canvas_item\: :ref:`RID<class_RID>`, pos\: :ref:`Vector2<class_Vector2>`, text\: :ref:`String<class_String>`, alignment\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\: :ref:`float<class_float>` = -1, font_size\: :ref:`int<class_int>` = 16, size\: :ref:`int<class_int>` = 1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), justification_flags\: |bitfield|\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\] = 3, direction\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_Font_method_draw_string_outline>`
 
-Draw ``text`` outline into a canvas item using the font, at a given position, with ``modulate`` color and ``size`` outline size, optionally clipping the width and aligning horizontally. ``pos`` specifies the baseline, not the top. To draw from the top, *ascent* must be added to the Y axis. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Dibuja el contorno de ``text`` en un elemento canvas utilizando la fuente, en una posición determinada y con el color ``modulate`` y el tamaño de contorno ``size``. También permite recortar el ancho y alinear el texto horizontalmente. ``pos`` especifica la línea base, no la parte superior. Para dibujar desde la parte superior, se debe sumar *ascent* al eje Y. Si ``oversampling`` es mayor que cero, se utiliza como factor de sobremuestreo de la fuente; de lo contrario, se utilizan los ajustes de sobremuestreo del viewport.
 
-See also :ref:`CanvasItem.draw_string_outline()<class_CanvasItem_method_draw_string_outline>`.
+Véase también :ref:`CanvasItem.draw_string_outline()<class_CanvasItem_method_draw_string_outline>`.
 
 .. rst-class:: classref-item-separator
 

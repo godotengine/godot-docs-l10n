@@ -23,7 +23,7 @@ AudioStreamPlayback
 教學
 ----
 
-- `音訊產生器範例 <https://godotengine.org/asset-library/asset/2759>`__
+- `音訊產生器範例 <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

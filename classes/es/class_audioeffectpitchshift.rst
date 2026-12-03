@@ -143,7 +143,7 @@ The size of the `Fast Fourier transform <https://en.wikipedia.org/wiki/Fast_Four
 - |void| **set_oversampling**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_oversampling**\ (\ )
 
-El factor de sobre muestreo a usar. Altos valores permiten obtener mejor calidad, pero aumenta la demanda de CPU y puede provocar fallas en el audio si el CPU no puede mantenerlo.
+El factor de sobremuestreo a usar. Altos valores permiten obtener mejor calidad, pero aumenta la demanda de CPU y puede provocar fallas en el audio si la CPU no puede mantenerlo.
 
 .. rst-class:: classref-item-separator
 

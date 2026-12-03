@@ -124,17 +124,17 @@ BPTC і ASTC підтримка VRAM стиснення для текстур HD
 
 :ref:`int<class_int>` **compress/high_quality_mode** = ``0`` :ref:`🔗<class_ResourceImporterLayeredTexture_property_compress/high_quality_mode>`
 
-Controls the priorities of the VRAM compression when :ref:`compress/high_quality<class_ResourceImporterLayeredTexture_property_compress/high_quality>` is enabled.
+Керує пріоритетами стиснення VRAM, коли :ref:`compress/high_quality<class_ResourceImporterLayeredTexture_property_compress/high_quality>` увімкнено.
 
-\ **Automatic:** Automatically adjusts the quality level based on the number of unique color channels present in the image. For ASTC, this corresponds to picking 8×8 when only one channel is detected (R, L), 6×6 when two channels are detected (RG, LA), and 4×4 in all other cases.
+\ **Автоматично:** Автоматично коригує рівень якості залежно від кількості унікальних колірних каналів у зображенні. Для ASTC це відповідає вибору 8×8, коли виявлено лише один канал (R, L), 6×6 — коли виявлено два канали (RG, LA), і 4×4 — в усіх інших випадках.
 
-\ **Max Quality:** Prioritizes highest quality over compression. For ASTC, this corresponds to using a 4×4 block size.
+\ **Максимальна якість:** Надає найвищий пріоритет якості, а не стисненню. Для ASTC це відповідає використанню розміру блока 4×4.
 
-\ **Compressed:** Prioritizes some compression over quality. For ASTC, this corresponds to using a 6×6 block size.
+\ **Стиснуто:** Надає певний пріоритет стисненню над якістю. Для ASTC це відповідає використанню розміру блока 6×6.
 
-\ **Max Compression:** Prioritizes highest compression over quality. For ASTC, this corresponds to using an 8×8 block size.
+\ **Максимальне стиснення:** Надає найвищий пріоритет стисненню, а не якості. Для ASTC це відповідає використанню розміру блока 8×8.
 
-\ **Note:** Currently, only the ASTC compressor uses this setting. Other compressors will ignore it.
+\ **Примітка:** Наразі цей параметр використовує лише компресор ASTC. Інші компресори його ігнорують.
 
 .. rst-class:: classref-item-separator
 

@@ -39,7 +39,7 @@ Quaternion
 
 - `使用 3D 變換 <../tutorials/3d/using_transforms.html#interpolating-with-quaternions>`__
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 - `進階四元數視覺化 <https://iwatake2222.github.io/rotation_master/rotation_master.html>`__
 

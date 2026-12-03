@@ -363,7 +363,7 @@ enum **OpenXRAlphaBlendModeSupport**: :ref:`🔗<enum_OpenXRAPIExtension_OpenXRA
 
 :ref:`int<class_int>` **get_primary_view_count**\ (\ ) |const| :ref:`🔗<class_OpenXRAPIExtension_method_get_primary_view_count>`
 
-Returns the view count for the primary viewport.
+Возвращает количество видов (view) для основного окна просмотра.
 
 .. rst-class:: classref-item-separator
 

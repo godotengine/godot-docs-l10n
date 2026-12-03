@@ -23,7 +23,7 @@ Camera3D
 Посібники
 ------------------
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -361,17 +361,17 @@ enum **DopplerTracking**: :ref:`🔗<enum_Camera3D_DopplerTracking>`
 - |void| **set_fov**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_fov**\ (\ )
 
-The camera's field of view (also known as FOV), as an angle in degrees. Only applicable in perspective mode. Since :ref:`keep_aspect<class_Camera3D_property_keep_aspect>` locks one axis, this property sets the field of view on the other axis.
+Поле зору камери (також відоме як FOV) у вигляді кута в градусах. Застосовується лише в режимі перспективи. Оскільки :ref:`keep_aspect<class_Camera3D_property_keep_aspect>` фіксує одну вісь, ця властивість задає поле зору на іншій осі.
 
-For reference, the default angle for the vertical FOV (\ ``75.0``) is equivalent to a horizontal FOV of:
+Для довідки, типовий кут вертикального FOV (\ ``75.0``) еквівалентний такому горизонтальному FOV:
 
-- ~91.31 degrees in a 4:3 viewport
+- ~91,31 градуса у вікні перегляду 4:3
 
-- ~101.67 degrees in a 16:10 viewport
+- ~101,67 градуса у вікні перегляду 16:10
 
-- ~107.51 degrees in a 16:9 viewport
+- ~107,51 градуса у вікні перегляду 16:9
 
-- ~121.63 degrees in a 21:9 viewport
+- ~121,63 градуса у вікні перегляду 21:9
 
 .. rst-class:: classref-item-separator
 

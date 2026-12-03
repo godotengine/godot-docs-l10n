@@ -7,9 +7,9 @@ AudioEffectChorus
 
 **Hérite de :** :ref:`AudioEffect<class_AudioEffect>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Adds a chorus audio effect to an audio bus.
+Ajoute un effet audio de chœur à un bus audio.
 
-Gives the impression of multiple audio sources.
+Donne l'impression de plusieurs sources audio.
 
 .. rst-class:: classref-introduction-group
 
@@ -610,7 +610,7 @@ Descriptions des méthodes
 
 :ref:`float<class_float>` **get_voice_cutoff_hz**\ (\ voice_idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_AudioEffectChorus_method_get_voice_cutoff_hz>`
 
-Returns the frequency threshold of a given ``voice_idx``'s low-pass filter in Hz. Frequencies above this value are removed from the voice.
+Renvoie le seuil de fréquence d'un index de voix ``voice_idx`` donné du filtre passe-bas en Hz. Les fréquences supérieures à cette valeur sont retirées de la voix.
 
 .. rst-class:: classref-item-separator
 
@@ -622,7 +622,7 @@ Returns the frequency threshold of a given ``voice_idx``'s low-pass filter in Hz
 
 :ref:`float<class_float>` **get_voice_delay_ms**\ (\ voice_idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_AudioEffectChorus_method_get_voice_delay_ms>`
 
-Returns the delay of a given ``voice_idx`` in milliseconds, compared to the original audio.
+Renvoie le délai d'un index de voix ``voice_idx`` donné en millisecondes, comparé à l'audio original.
 
 .. rst-class:: classref-item-separator
 

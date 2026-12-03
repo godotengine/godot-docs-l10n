@@ -23,7 +23,7 @@ Clase base para todos los contenedores de GUI. Un **Container** organiza automá
 Tutoriales
 --------------------
 
-- :doc:`Usar Contenedores <../tutorials/ui/gui_containers>`
+- :doc:`Usar contenedores <../tutorials/ui/gui_containers>`
 
 .. rst-class:: classref-reftable-group
 

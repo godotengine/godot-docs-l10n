@@ -623,9 +623,9 @@ DisplayServer
 
 **orientation_changed**\ (\ orientation\: :ref:`SensorOrientation<enum_DisplayServer_SensorOrientation>`\ ) :ref:`🔗<class_DisplayServer_signal_orientation_changed>`
 
-Emitted when the screen orientation changes. ``orientation`` is the new orientation.
+Викликається при зміні орієнтації екрана. ``orientation`` — це нова орієнтація.
 
-\ **Note:** This method is implemented on Android and iOS.
+\ **Примітка:** Цей метод реалізовано на Android та iOS.
 
 .. rst-class:: classref-section-separator
 
@@ -940,7 +940,7 @@ enum **Feature**: :ref:`🔗<enum_DisplayServer_Feature>`
 
 :ref:`Feature<enum_DisplayServer_Feature>` **FEATURE_EMBEDDED** = ``37``
 
-Display server is embedding windows to another process. **macOS**
+Сервер відображення підтримує вбудовування вікна з іншого процесу. **Windows, Linux (X11), macOS**
 
 .. rst-class:: classref-item-separator
 
@@ -2014,11 +2014,11 @@ enum **MouseMode**: :ref:`🔗<enum_DisplayServer_MouseMode>`
 
 :ref:`MouseMode<enum_DisplayServer_MouseMode>` **MOUSE_MODE_CAPTURED** = ``2``
 
-Captures the mouse. The mouse will be hidden and its position locked at the center of the window manager's window.
+Захоплює мишу. Курсор миші буде приховано, а його позицію зафіксовано в центрі вікна менеджера вікон.
 
-\ **Note:** If you want to process the mouse's movement in this mode, you need to use :ref:`InputEventMouseMotion.relative<class_InputEventMouseMotion_property_relative>` or :ref:`InputEventMouseMotion.screen_relative<class_InputEventMouseMotion_property_screen_relative>`.
+\ **Примітка:** Щоб обробляти рух миші в цьому режимі, потрібно використовувати :ref:`InputEventMouseMotion.relative<class_InputEventMouseMotion_property_relative>` або :ref:`InputEventMouseMotion.screen_relative<class_InputEventMouseMotion_property_screen_relative>`.
 
-\ **Note:** Even when captured, the mouse cursor is still able to press buttons if they overlap with the center of the window.
+\ **Примітка:** Навіть у захопленому стані курсор миші все одно може натискати кнопки, якщо вони перекривають центр вікна.
 
 .. _class_DisplayServer_constant_MOUSE_MODE_CONFINED:
 
@@ -2126,7 +2126,7 @@ enum **SensorOrientation**: :ref:`🔗<enum_DisplayServer_SensorOrientation>`
 
 :ref:`SensorOrientation<enum_DisplayServer_SensorOrientation>` **SENSOR_ORIENTATION_UNDEFINED** = ``0``
 
-Unspecified screen sensor orientation.
+Невизначена позиція.
 
 .. _class_DisplayServer_constant_SENSOR_ORIENTATION_PORTRAIT:
 
@@ -2134,7 +2134,7 @@ Unspecified screen sensor orientation.
 
 :ref:`SensorOrientation<enum_DisplayServer_SensorOrientation>` **SENSOR_ORIENTATION_PORTRAIT** = ``1``
 
-Portrait orientation (either standard portrait or reverse portrait).
+Портретна орієнтація (звичайна або перевернута портретна).
 
 .. _class_DisplayServer_constant_SENSOR_ORIENTATION_LANDSCAPE:
 
@@ -2142,7 +2142,7 @@ Portrait orientation (either standard portrait or reverse portrait).
 
 :ref:`SensorOrientation<enum_DisplayServer_SensorOrientation>` **SENSOR_ORIENTATION_LANDSCAPE** = ``2``
 
-Landscape orientation (either standard landscape or reverse landscape).
+Альбомна орієнтація (звичайна або перевернута альбомна).
 
 .. rst-class:: classref-item-separator
 
@@ -2648,9 +2648,9 @@ enum **WindowFlags**: :ref:`🔗<enum_DisplayServer_WindowFlags>`
 
 :ref:`WindowFlags<enum_DisplayServer_WindowFlags>` **WINDOW_FLAG_MOUSE_PASSTHROUGH** = ``7``
 
-All mouse events are passed to the underlying window of the same application.
+Усі події миші передаються до базового вікна тієї самої програми.
 
-\ **Note:** This flag is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка:** Цей прапор реалізовано в системах Linux (X11), macOS та Windows.
 
 .. _class_DisplayServer_constant_WINDOW_FLAG_SHARP_CORNERS:
 
@@ -2910,7 +2910,7 @@ enum **NotificationStatus**: :ref:`🔗<enum_DisplayServer_NotificationStatus>`
 
 :ref:`NotificationStatus<enum_DisplayServer_NotificationStatus>` **NOTIFICATION_ACTIVATED** = ``0``
 
-User activates a toast notification through a click or touch.
+Надсилає сповіщення в редакторі для відображення.
 
 .. _class_DisplayServer_constant_NOTIFICATION_DISMISSED:
 
@@ -2918,7 +2918,7 @@ User activates a toast notification through a click or touch.
 
 :ref:`NotificationStatus<enum_DisplayServer_NotificationStatus>` **NOTIFICATION_DISMISSED** = ``1``
 
-A toast notification expires or is explicitly dismissed by the user.
+Toast-сповіщення завершило термін дії або було явно закрито користувачем.
 
 .. _class_DisplayServer_constant_NOTIFICATION_FAILED:
 
@@ -2926,7 +2926,7 @@ A toast notification expires or is explicitly dismissed by the user.
 
 :ref:`NotificationStatus<enum_DisplayServer_NotificationStatus>` **NOTIFICATION_FAILED** = ``2``
 
-Attempts to raise a toast notification failed.
+Спроба показати toast-сповіщення завершилася невдачею.
 
 .. rst-class:: classref-item-separator
 
@@ -2944,11 +2944,11 @@ enum **VSyncMode**: :ref:`🔗<enum_DisplayServer_VSyncMode>`
 
 :ref:`VSyncMode<enum_DisplayServer_VSyncMode>` **VSYNC_DISABLED** = ``0``
 
-No vertical synchronization, which means the engine will display frames as fast as possible (tearing may be visible). Framerate is unlimited (regardless of :ref:`Engine.max_fps<class_Engine_property_max_fps>`).
+Без вертикальної синхронізації: рушій відображатиме кадри якомога швидше (може бути помітний розрив зображення). Частота кадрів не обмежується (незалежно від :ref:`Engine.max_fps<class_Engine_property_max_fps>`).
 
 .. classref_note::
 
-    Since the framerate may reach very high values, this can lead to audible coil whine depending on the hardware. To avoid this, cap the framerate with :ref:`Engine.max_fps<class_Engine_property_max_fps>` (lower values result in less coil whine).
+    Оскільки частота кадрів може досягати дуже високих значень, залежно від обладнання це може спричинити чутний писк котушок. Щоб уникнути цього, обмежте частоту кадрів за допомогою :ref:`Engine.max_fps<class_Engine_property_max_fps>` (нижчі значення зменшують писк котушок).
 
 .. _class_DisplayServer_constant_VSYNC_ENABLED:
 
@@ -2972,13 +2972,13 @@ No vertical synchronization, which means the engine will display frames as fast 
 
 :ref:`VSyncMode<enum_DisplayServer_VSyncMode>` **VSYNC_MAILBOX** = ``3``
 
-Displays the most recent image in the queue on vertical blanking intervals, while rendering to the other images (no tearing is visible). Framerate is unlimited (regardless of :ref:`Engine.max_fps<class_Engine_property_max_fps>`).
+Відображає найновіше зображення в черзі під час інтервалів вертикального гасіння, водночас рендерячи в інші зображення (розрив зображення не видно). Частота кадрів не обмежується (незалежно від :ref:`Engine.max_fps<class_Engine_property_max_fps>`).
 
-Although not guaranteed, the images can be rendered as fast as possible, which may reduce input lag (also called "Fast" V-Sync mode). :ref:`VSYNC_MAILBOX<class_DisplayServer_constant_VSYNC_MAILBOX>` works best when at least twice as many frames as the display refresh rate are rendered. Behaves like :ref:`VSYNC_ENABLED<class_DisplayServer_constant_VSYNC_ENABLED>` when using the Compatibility rendering method.
+Хоча це не гарантується, зображення можуть рендеритися якомога швидше, що може зменшити затримку введення (також називається «швидким» режимом V-Sync). :ref:`VSYNC_MAILBOX<class_DisplayServer_constant_VSYNC_MAILBOX>` найкраще працює, коли рендериться щонайменше вдвічі більше кадрів за частоту оновлення дисплея. Під час використання методу рендерингу Compatibility поводиться як :ref:`VSYNC_ENABLED<class_DisplayServer_constant_VSYNC_ENABLED>`.
 
 .. classref_note::
 
-    Since the framerate may reach very high values, this can lead to audible coil whine depending on the hardware. To avoid this, cap the framerate with :ref:`Engine.max_fps<class_Engine_property_max_fps>` (lower values result in less coil whine).
+    Оскільки частота кадрів може досягати дуже високих значень, залежно від обладнання це може спричинити чутний писк котушок. Щоб уникнути цього, обмежте частоту кадрів за допомогою :ref:`Engine.max_fps<class_Engine_property_max_fps>` (нижчі значення зменшують писк котушок).
 
 .. rst-class:: classref-item-separator
 
@@ -3229,7 +3229,7 @@ enum **TTSUtteranceEvent**: :ref:`🔗<enum_DisplayServer_TTSUtteranceEvent>`
 
 **INVALID_NOTIFICATION_ID** = ``-1`` :ref:`🔗<class_DisplayServer_constant_INVALID_NOTIFICATION_ID>`
 
-The ID that refers to a nonexistent toast notification.
+Ідентифікатор, який відноситься до індикатора неіснуючого стану програми.
 
 .. rst-class:: classref-section-separator
 
@@ -3362,11 +3362,11 @@ The ID that refers to a nonexistent toast notification.
 
 :ref:`int<class_int>` **accessibility_screen_reader_active**\ (\ ) |const| :ref:`🔗<class_DisplayServer_method_accessibility_screen_reader_active>`
 
-Returns ``1`` if a screen reader, Braille display or other assistive app is active, ``0`` otherwise. Returns ``-1`` if status is unknown.
+Повертає ``1``, якщо активний зчитувач з екрана, дисплей Брайля або інший допоміжний додаток, в іншому випадку ``0``. Повертає ``-1``, якщо статус невідомий.
 
-\ **Note:** This method is implemented on Android, Linux, macOS, and Windows.
+\ **Примітка:** Цей метод реалізовано в Linux, macOS та Windows.
 
-\ **Note:** Accessibility debugging tools, such as Accessibility Insights for Windows, Accessibility Inspector (macOS), or AT-SPI Browser (Linux/BSD), do not count as assistive apps and will not affect this value. To test your project with these tools, set :ref:`ProjectSettings.accessibility/general/accessibility_support<class_ProjectSettings_property_accessibility/general/accessibility_support>` to ``1``.
+\ **Примітка:** Інструменти налагодження доступності, такі як Accessibility Insights for Windows, Accessibility Inspector (macOS) або AT-SPI Browser (Linux/BSD), не враховуються як допоміжні програми та не впливатимуть на це значення. Щоб протестувати свій проект за допомогою цих інструментів, встановіть для :ref:`ProjectSettings.accessibility/general/accessibility_support<class_ProjectSettings_property_accessibility/general/accessibility_support>` значення ``1``.
 
 .. rst-class:: classref-item-separator
 
@@ -3414,9 +3414,9 @@ Returns ``1`` if a screen reader, Braille display or other assistive app is acti
 
 :ref:`int<class_int>` **accessibility_should_increase_contrast**\ (\ ) |const| :ref:`🔗<class_DisplayServer_method_accessibility_should_increase_contrast>`
 
-Returns ``1`` if a high-contrast user interface theme should be used, ``0`` otherwise. Returns ``-1`` if status is unknown.
+Повертає ``1``, якщо слід використовувати тему інтерфейсу користувача з високою контрастністю, в іншому випадку ``0``. Повертає ``-1``, якщо статус невідомий.
 
-\ **Note:** This method is implemented on Android, Linux (X11/Wayland, GNOME), macOS, and Windows.
+\ **Примітка:** Цей метод реалізовано в Linux (X11/Wayland, GNOME), macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -3428,9 +3428,9 @@ Returns ``1`` if a high-contrast user interface theme should be used, ``0`` othe
 
 :ref:`int<class_int>` **accessibility_should_reduce_animation**\ (\ ) |const| :ref:`🔗<class_DisplayServer_method_accessibility_should_reduce_animation>`
 
-Returns ``1`` if flashing, blinking, and other moving content that can cause seizures in users with photosensitive epilepsy should be disabled, ``0`` otherwise. Returns ``-1`` if status is unknown.
+Повертає ``1``, якщо слід вимкнути миготливий, мерехтливий та інший рухомий контент, який може спричинити судоми у користувачів із фоточутливою епілепсією, інакше ``0``. Повертає ``-1``, якщо статус невідомий.
 
-\ **Note:** This method is implemented on Android, macOS, and Windows.
+\ **Примітка:** Цей метод реалізовано на macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -4686,13 +4686,13 @@ Returns ``1`` if flashing, blinking, and other moving content that can cause sei
 
 :ref:`Array<class_Array>`\[:ref:`Rect2<class_Rect2>`\] **get_display_cutouts**\ (\ screen\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_DisplayServer_method_get_display_cutouts>`
 
-Returns an :ref:`Array<class_Array>` of :ref:`Rect2<class_Rect2>`, each of which is the bounding rectangle for a display cutout or notch. These are non-functional areas on edge-to-edge screens used by cameras and sensors. Returns an empty array if the device does not have cutouts. See also :ref:`get_display_safe_area()<class_DisplayServer_method_get_display_safe_area>`.
+Повертає :ref:`Array<class_Array>` об'єктів :ref:`Rect2<class_Rect2>`, кожен із яких є обмежувальним прямокутником вирізу або виїмки дисплея. Це нефункціональні ділянки на безрамкових екранах, які використовують камери та датчики. Якщо пристрій не має вирізів, повертається порожній масив. Див. також :ref:`get_display_safe_area()<class_DisplayServer_method_get_display_safe_area>`.
 
-\ **Note:** The returned rectangles are relative to the physical screen and not the virtual desktop.
+\ **Примітка:** Повернуті прямокутники задаються відносно фізичного екрана, а не віртуального робочого столу.
 
-\ **Note:** One of the following constants can be used as ``screen``: :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`, :ref:`SCREEN_PRIMARY<class_DisplayServer_constant_SCREEN_PRIMARY>`, :ref:`SCREEN_WITH_MOUSE_FOCUS<class_DisplayServer_constant_SCREEN_WITH_MOUSE_FOCUS>`, or :ref:`SCREEN_WITH_KEYBOARD_FOCUS<class_DisplayServer_constant_SCREEN_WITH_KEYBOARD_FOCUS>`.
+\ **Примітка:** Як ``screen`` можна використати одну з таких констант: :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`, :ref:`SCREEN_PRIMARY<class_DisplayServer_constant_SCREEN_PRIMARY>`, :ref:`SCREEN_WITH_MOUSE_FOCUS<class_DisplayServer_constant_SCREEN_WITH_MOUSE_FOCUS>` або :ref:`SCREEN_WITH_KEYBOARD_FOCUS<class_DisplayServer_constant_SCREEN_WITH_KEYBOARD_FOCUS>`.
 
-\ **Note:** Currently only implemented on Android and macOS. Other platforms will return an empty array even if they do have display cutouts or notches.
+\ **Примітка:** Наразі реалізовано лише на Android і macOS. Інші платформи повертають порожній масив, навіть якщо мають вирізи чи виїмки дисплея.
 
 .. rst-class:: classref-item-separator
 
@@ -4704,13 +4704,13 @@ Returns an :ref:`Array<class_Array>` of :ref:`Rect2<class_Rect2>`, each of which
 
 :ref:`Rect2i<class_Rect2i>` **get_display_safe_area**\ (\ screen\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_DisplayServer_method_get_display_safe_area>`
 
-Returns the unobscured area of the display where interactive controls should be rendered. See also :ref:`get_display_cutouts()<class_DisplayServer_method_get_display_cutouts>`.
+Повертає незатінену область дисплея, у якій слід розміщувати інтерактивні елементи керування. Див. також :ref:`get_display_cutouts()<class_DisplayServer_method_get_display_cutouts>`.
 
-\ **Note:** The returned rectangle is relative to the physical screen and not the virtual desktop.
+\ **Примітка:** Повернутий прямокутник задається відносно фізичного екрана, а не віртуального робочого столу.
 
-\ **Note:** One of the following constants can be used as ``screen``: :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`, :ref:`SCREEN_PRIMARY<class_DisplayServer_constant_SCREEN_PRIMARY>`, :ref:`SCREEN_WITH_MOUSE_FOCUS<class_DisplayServer_constant_SCREEN_WITH_MOUSE_FOCUS>`, or :ref:`SCREEN_WITH_KEYBOARD_FOCUS<class_DisplayServer_constant_SCREEN_WITH_KEYBOARD_FOCUS>`.
+\ **Примітка:** Як ``screen`` можна використати одну з таких констант: :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`, :ref:`SCREEN_PRIMARY<class_DisplayServer_constant_SCREEN_PRIMARY>`, :ref:`SCREEN_WITH_MOUSE_FOCUS<class_DisplayServer_constant_SCREEN_WITH_MOUSE_FOCUS>` або :ref:`SCREEN_WITH_KEYBOARD_FOCUS<class_DisplayServer_constant_SCREEN_WITH_KEYBOARD_FOCUS>`.
 
-\ **Note:** Currently only implemented on Android, iOS, and macOS. On other platforms, ``screen_get_usable_rect(SCREEN_OF_MAIN_WINDOW)`` will be returned as a fallback. See also :ref:`screen_get_usable_rect()<class_DisplayServer_method_screen_get_usable_rect>`.
+\ **Примітка:** Наразі реалізовано лише на Android, iOS і macOS. На інших платформах як резервне значення повертається ``screen_get_usable_rect(SCREEN_OF_MAIN_WINDOW)``. Див. також :ref:`screen_get_usable_rect()<class_DisplayServer_method_screen_get_usable_rect>`.
 
 .. rst-class:: classref-item-separator
 
@@ -4804,16 +4804,16 @@ Returns the unobscured area of the display where interactive controls should be 
 
 :ref:`int<class_int>` **get_window_at_screen_position**\ (\ position\: :ref:`Vector2i<class_Vector2i>`\ ) |const| :ref:`🔗<class_DisplayServer_method_get_window_at_screen_position>`
 
-Returns the ID of the window at the specified screen ``position`` (in pixels). On multi-monitor setups, the screen position is relative to the virtual desktop area. On multi-monitor setups with different screen resolutions or orientations, the origin may be located outside any display like this:
+Повертає ідентифікатор вікна на вказаному екрані ``position`` (у пікселях). У налаштуваннях із кількома моніторами положення екрана залежить від області віртуального робочого столу. У налаштуваннях із кількома моніторами з різною роздільною здатністю або орієнтацією екрана джерело може розташовуватися за межами будь-якого дисплея, як це: 
 
 .. code:: text
-
-    * (0, 0)        ┌───────┐
-                    │       │
-    ┌─────────────┐ │       │
-    │             │ │       │
-    │             │ │       │
-    └─────────────┘ └───────┘
+ 
+    * (0, 0) +-------+ 
+                    |       | 
+    +-------------+ |       | 
+    |             | |       | 
+    |             | |       | 
+    +-------------+ +-------+ 
 
 .. rst-class:: classref-item-separator
 
@@ -5849,9 +5849,9 @@ Returns the ID of the window at the specified screen ``position`` (in pixels). O
 
 |void| **hide_toast_notification**\ (\ id\: :ref:`int<class_int>`\ ) :ref:`🔗<class_DisplayServer_method_hide_toast_notification>`
 
-Hides the toast notification with ``id`` returned by :ref:`send_toast_notification()<class_DisplayServer_method_send_toast_notification>`.
+Приховує сповіщення toast з ідентифікатором ``id``, повернутим методом :ref:`send_toast_notification()<class_DisplayServer_method_send_toast_notification>`.
 
-\ **Note:** This method is only implemented on Windows.
+\ **Примітка:** Цей метод реалізовано лише у Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -5971,9 +5971,9 @@ Hides the toast notification with ``id`` returned by :ref:`send_toast_notificati
 
 :ref:`Key<enum_@GlobalScope_Key>` **keyboard_get_keycode_from_physical**\ (\ keycode\: :ref:`Key<enum_@GlobalScope_Key>`\ ) |const| :ref:`🔗<class_DisplayServer_method_keyboard_get_keycode_from_physical>`
 
-Converts a physical (US QWERTY) ``keycode`` to one in the active keyboard layout.
+Перетворює фізичний (US QWERTY) ``keycode`` на відповідний код в активній розкладці клавіатури.
 
-\ **Note:** This method is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка:** Цей метод реалізовано в Linux (X11/Wayland), macOS і Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -5985,9 +5985,9 @@ Converts a physical (US QWERTY) ``keycode`` to one in the active keyboard layout
 
 :ref:`Key<enum_@GlobalScope_Key>` **keyboard_get_label_from_physical**\ (\ keycode\: :ref:`Key<enum_@GlobalScope_Key>`\ ) |const| :ref:`🔗<class_DisplayServer_method_keyboard_get_label_from_physical>`
 
-Converts a physical (US QWERTY) ``keycode`` to localized label printed on the key in the active keyboard layout.
+Перетворює фізичний (US QWERTY) ``keycode`` на локалізовану позначку, надруковану на клавіші в активній розкладці клавіатури.
 
-\ **Note:** This method is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка:** Цей метод реалізовано в Linux (X11/Wayland), macOS і Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -5999,9 +5999,9 @@ Converts a physical (US QWERTY) ``keycode`` to localized label printed on the ke
 
 :ref:`int<class_int>` **keyboard_get_layout_count**\ (\ ) |const| :ref:`🔗<class_DisplayServer_method_keyboard_get_layout_count>`
 
-Returns the number of keyboard layouts.
+Повертає кількість макетів клавіатури.
 
-\ **Note:** This method is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка:** Цей метод реалізується на Linux (X11/Wayland), macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -6013,9 +6013,9 @@ Returns the number of keyboard layouts.
 
 :ref:`String<class_String>` **keyboard_get_layout_language**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_DisplayServer_method_keyboard_get_layout_language>`
 
-Returns the ISO-639/BCP-47 language code of the keyboard layout at position ``index``.
+Повертає код мови ISO-639/BCP-47 на позиції ``index``.
 
-\ **Note:** This method is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка:** Цей метод реалізується на Linux (X11/Wayland), macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -6027,9 +6027,9 @@ Returns the ISO-639/BCP-47 language code of the keyboard layout at position ``in
 
 :ref:`String<class_String>` **keyboard_get_layout_name**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_DisplayServer_method_keyboard_get_layout_name>`
 
-Returns the localized name of the keyboard layout at position ``index``.
+Повертає локалізоване ім’я розкладу клавіатури на позиції ``index``.
 
-\ **Note:** This method is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка:** Цей метод реалізується на Linux (X11/Wayland), macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -6041,9 +6041,9 @@ Returns the localized name of the keyboard layout at position ``index``.
 
 |void| **keyboard_set_current_layout**\ (\ index\: :ref:`int<class_int>`\ ) :ref:`🔗<class_DisplayServer_method_keyboard_set_current_layout>`
 
-Sets the active keyboard layout.
+Налаштовує активний макет клавіатури.
 
-\ **Note:** This method is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка:** Цей метод реалізується на Linux (X11/Wayland), macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -6280,20 +6280,20 @@ Sets the active keyboard layout.
 
 :ref:`Vector2i<class_Vector2i>` **screen_get_position**\ (\ screen\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_DisplayServer_method_screen_get_position>`
 
-Returns the screen's top-left corner position in pixels. Returns :ref:`Vector2i.ZERO<class_Vector2i_constant_ZERO>` if ``screen`` is invalid. On multi-monitor setups, the screen position is relative to the virtual desktop area. On multi-monitor setups with different screen resolutions or orientations, the origin might be located outside any display like this:
+Повертає положення верхнього лівого кута екрана в пікселях. Повертає :ref:`Vector2i.ZERO<class_Vector2i_constant_ZERO>`, якщо ``screen`` недійсний. У багатомоніторних конфігураціях положення екрана визначається відносно області віртуального робочого столу. У багатомоніторних конфігураціях з різною роздільною здатністю або орієнтацією екрана початок координат може бути розташований поза будь-яким дисплеєм, ось так:
 
 .. code:: text
 
-    * (0, 0)        ┌───────┐
-                    │       │
-    ┌─────────────┐ │       │
-    │             │ │       │
-    │             │ │       │
-    └─────────────┘ └───────┘
+    * (0, 0) +--------+
+    | |
+    +--------------+ | |
+    | | |
+    | | |
+    +-------------+ +--------+
 
-See also :ref:`screen_get_size()<class_DisplayServer_method_screen_get_size>`.
+Див. також :ref:`screen_get_size()<class_DisplayServer_method_screen_get_size>`.
 
-\ **Note:** One of the following constants can be used as ``screen``: :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`, :ref:`SCREEN_PRIMARY<class_DisplayServer_constant_SCREEN_PRIMARY>`, :ref:`SCREEN_WITH_MOUSE_FOCUS<class_DisplayServer_constant_SCREEN_WITH_MOUSE_FOCUS>`, or :ref:`SCREEN_WITH_KEYBOARD_FOCUS<class_DisplayServer_constant_SCREEN_WITH_KEYBOARD_FOCUS>`.
+\ **Примітка:** Як ``screen`` можна використовувати одну з наступних констант: :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`, :ref:`SCREEN_PRIMARY<class_DisplayServer_constant_SCREEN_PRIMARY>`, :ref:`SCREEN_WITH_MOUSE_FOCUS<class_DisplayServer_constant_SCREEN_WITH_MOUSE_FOCUS>` або :ref:`SCREEN_WITH_KEYBOARD_FOCUS<class_DisplayServer_constant_SCREEN_WITH_KEYBOARD_FOCUS>`.
 
 .. rst-class:: classref-item-separator
 
@@ -6329,15 +6329,15 @@ See also :ref:`screen_get_size()<class_DisplayServer_method_screen_get_size>`.
 
 :ref:`float<class_float>` **screen_get_scale**\ (\ screen\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_DisplayServer_method_screen_get_scale>`
 
-Returns the scale factor of the specified screen by index. Returns ``1.0`` if ``screen`` is invalid. See also :ref:`screen_get_max_scale()<class_DisplayServer_method_screen_get_max_scale>`.
+Повертає коефіцієнт масштабування вказаного екрана за індексом. Повертає ``1.0``, якщо ``screen`` є недійсним. Див. також :ref:`screen_get_max_scale()<class_DisplayServer_method_screen_get_max_scale>`.
 
-\ **Note:** One of the following constants can be used as ``screen``: :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`, :ref:`SCREEN_PRIMARY<class_DisplayServer_constant_SCREEN_PRIMARY>`, :ref:`SCREEN_WITH_MOUSE_FOCUS<class_DisplayServer_constant_SCREEN_WITH_MOUSE_FOCUS>`, or :ref:`SCREEN_WITH_KEYBOARD_FOCUS<class_DisplayServer_constant_SCREEN_WITH_KEYBOARD_FOCUS>`.
+\ **Примітка:** В якості ``screen`` можна використовувати одну з таких констант: :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`, :ref:`SCREEN_PRIMARY<class_DisplayServer_constant_SCREEN_PRIMARY>`, :ref:`SCREEN_WITH_MOUSE_FOCUS<class_DisplayServer_constant_SCREEN_WITH_MOUSE_FOCUS>` або :ref:`SCREEN_WITH_KEYBOARD_FOCUS<class_DisplayServer_constant_SCREEN_WITH_KEYBOARD_FOCUS>`.
 
-\ **Note:** On macOS, the returned value is ``2.0`` for hiDPI (Retina) screens, and ``1.0`` for all other cases.
+\ **Примітка:** У macOS повертається значення ``2.0`` для екранів hiDPI (Retina) та ``1.0`` у всіх інших випадках.
 
-\ **Note:** On Linux (Wayland), the returned value is accurate only when ``screen`` is :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`. Due to API limitations, passing a direct index will return a rounded-up integer, if the screen has a fractional scale (e.g. ``1.25`` would get rounded up to ``2.0``).
+\ **Примітка:** У Linux (Wayland) повертається точне значення лише тоді, коли ``screen`` дорівнює :ref:`SCREEN_OF_MAIN_WINDOW<class_DisplayServer_constant_SCREEN_OF_MAIN_WINDOW>`. Через обмеження API передача прямого індексу поверне ціле число, округлене в більшу сторону, якщо екран має дробове масштабування (наприклад, ``1.25`` буде округлено до ``2.0``).
 
-\ **Note:** This method is implemented on Android, iOS, Web, macOS, Linux, and Windows. On other platforms, this method always returns ``1.0``.
+\ **Примітка:** Цей метод реалізовано на Android, iOS, у веб-версії, на macOS та Linux (Wayland). На інших платформах цей метод завжди повертає ``1.0``.
 
 .. rst-class:: classref-item-separator
 
@@ -6421,9 +6421,9 @@ Returns the scale factor of the specified screen by index. Returns ``1.0`` if ``
 
 :ref:`int<class_int>` **send_toast_notification**\ (\ title\: :ref:`String<class_String>`, text\: :ref:`String<class_String>`, image\: :ref:`Texture2D<class_Texture2D>`, callback\: :ref:`Callable<class_Callable>`\ ) :ref:`🔗<class_DisplayServer_method_send_toast_notification>`
 
-Displays a toast notification with ``title``, ``text``, and optionally ``image``. ``image`` should be square, have a maximum edge length of 512 pixels, and should not exceed 4 MB when encoded as PNG. ``callback`` should accept two arguments: :ref:`int<class_int>` (notification ID) and :ref:`NotificationStatus<enum_DisplayServer_NotificationStatus>`. Returns the notification ID or :ref:`INVALID_NOTIFICATION_ID<class_DisplayServer_constant_INVALID_NOTIFICATION_ID>` if it failed.
+Показує спливне toast-сповіщення із ``title``, ``text`` і, необов’язково, ``image``. ``image`` має бути квадратним, із максимальною довжиною сторони 512 пікселів, і не перевищувати 4 МБ після кодування у PNG. ``callback`` має приймати два аргументи: :ref:`int<class_int>` (ідентифікатор сповіщення) та :ref:`NotificationStatus<enum_DisplayServer_NotificationStatus>`. Повертає ідентифікатор сповіщення або :ref:`INVALID_NOTIFICATION_ID<class_DisplayServer_constant_INVALID_NOTIFICATION_ID>`, якщо операція не вдалася.
 
-\ **Note:** This method is only implemented on Windows.
+\ **Примітка:** Цей метод реалізовано лише у Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -7309,13 +7309,13 @@ Displays a toast notification with ``title``, ``text``, and optionally ``image``
 
 |void| **window_set_drop_files_callback**\ (\ callback\: :ref:`Callable<class_Callable>`, window_id\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_DisplayServer_method_window_set_drop_files_callback>`
 
-Sets the ``callback`` that should be called when files are dropped from the operating system's file manager to the window specified by ``window_id``. ``callback`` should take one :ref:`PackedStringArray<class_PackedStringArray>` argument, which is the list of dropped files.
+Встановлює ``callback``, який має викликатися, коли файли перетягуються з файлового менеджера операційної системи у вікно, вказане параметром ``window_id``. ``callback`` повинен приймати один аргумент типу :ref:`PackedStringArray<class_PackedStringArray>`, який є списком перетягнутих файлів.
 
-\ **Warning:** Advanced users only! Adding such a callback to a :ref:`Window<class_Window>` node will override its default implementation, which can introduce bugs.
+\ **Попередження:** Тільки для досвідчених користувачів! Додавання такого зворотного виклику до вузла :ref:`Window<class_Window>` замінить його реалізацію за замовчуванням, що може призвести до появи помилок.
 
-\ **Note:** This method is implemented on Windows, macOS, Linux (X11/Wayland), and Web.
+\ **Примітка:** Цей метод реалізовано в Windows, macOS, Linux (X11/Wayland) та у веб-середовищі.
 
-\ **Note:** On the web platform, the files are dropped to a temporary folder and will be removed automatically after the callback.
+\ **Примітка:** У веб-середовищі файли перетягуються до тимчасової папки та автоматично видаляються після виконання зворотного виклику.
 
 .. rst-class:: classref-item-separator
 
@@ -7423,9 +7423,9 @@ Sets the ``callback`` that should be called when files are dropped from the oper
 
 |void| **window_set_ime_rect**\ (\ rect\: :ref:`Rect2i<class_Rect2i>`, window_id\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_DisplayServer_method_window_set_ime_rect>`
 
-Sets a rectangle which should not be obstructed by the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ popup for the specified ``window_id``. Only effective if :ref:`window_set_ime_active()<class_DisplayServer_method_window_set_ime_active>` was set to ``true`` for the specified ``window_id``.
+Задає прямокутник, який не має перекриватися спливним вікном `редактора методу введення <https://en.wikipedia.org/wiki/Input_method>`__ для вказаного ``window_id``. Діє лише тоді, коли :ref:`window_set_ime_active()<class_DisplayServer_method_window_set_ime_active>` було встановлено в ``true`` для цього ``window_id``.
 
-\ **Note:** This method is implemented only on Windows.
+\ **Примітка:** Цей метод реалізовано лише у Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -7515,40 +7515,40 @@ Sets a rectangle which should not be obstructed by the `Input Method Editor <htt
 
 |void| **window_set_mouse_passthrough**\ (\ region\: :ref:`PackedVector2Array<class_PackedVector2Array>`, window_id\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_DisplayServer_method_window_set_mouse_passthrough>`
 
-Sets a polygonal region of the window which accepts mouse events. Mouse events outside the region will be passed through.
+Встановлює багатокутну область вікна, яка приймає події миші. Події миші за межами регіону будуть проходити. 
 
-Passing an empty array will disable passthrough support (all mouse events will be intercepted by the window, which is the default behavior).
+Передача порожнього масиву вимкне підтримку проходження (усі події миші перехоплюватимуться вікном, що є типовою поведінкою). 
 
 
-.. tabs::
+.. tabs:: 
 
  .. code-tab:: gdscript
+ 
+    # Встановити регіон, використовуючи вузол Path2D. 
+    DisplayServer.window_set_mouse_passthrough($Path2D.curve.get_baked_points()) 
 
-    # Set region, using Path2D node.
-    DisplayServer.window_set_mouse_passthrough($Path2D.curve.get_baked_points())
+    # Встановити область, використовуючи вузол Polygon2D. 
+    DisplayServer.window_set_mouse_passthrough($Polygon2D.polygon) 
 
-    # Set region, using Polygon2D node.
-    DisplayServer.window_set_mouse_passthrough($Polygon2D.polygon)
-
-    # Reset region to default.
-    DisplayServer.window_set_mouse_passthrough([])
+    # Скинути регіон до стандартних. 
+    DisplayServer.window_set_mouse_passthrough([])  
 
  .. code-tab:: csharp
+ 
+    // Встановити регіон, використовуючи вузол Path2D. 
+    DisplayServer.WindowSetMousePassthrough(GetNode<Path2D>("Path2D").Curve.GetBakedPoints()); 
 
-    // Set region, using Path2D node.
-    DisplayServer.WindowSetMousePassthrough(GetNode<Path2D>("Path2D").Curve.GetBakedPoints());
+    // Встановити область, використовуючи вузол Polygon2D. 
+    DisplayServer.WindowSetMousePassthrough(GetNode<Polygon2D>("Polygon2D").Polygon); 
 
-    // Set region, using Polygon2D node.
-    DisplayServer.WindowSetMousePassthrough(GetNode<Polygon2D>("Polygon2D").Polygon);
+    // Скидання регіону до типового. 
+    DisplayServer.WindowSetMousePassthrough([]);  
 
-    // Reset region to default.
-    DisplayServer.WindowSetMousePassthrough([]);
+ 
 
+\ **Примітка.** У Windows частина вікна, яка лежить за межами області, не малюється, тоді як у Linux (X11) і macOS це так. 
 
-
-\ **Note:** On Windows, the portion of a window that lies outside the region is not drawn, while on Linux (X11) and macOS it is.
-
-\ **Note:** This method is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка.** Цей метод реалізовано в Linux (X11), macOS і Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -7572,22 +7572,22 @@ Passing an empty array will disable passthrough support (all mouse events will b
 
 |void| **window_set_position**\ (\ position\: :ref:`Vector2i<class_Vector2i>`, window_id\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_DisplayServer_method_window_set_position>`
 
-Sets the position of the given window to ``position``. On multi-monitor setups, the screen position is relative to the virtual desktop area. On multi-monitor setups with different screen resolutions or orientations, the origin may be located outside any display like this:
+Встановлює позицію даного вікна на ``position``. У налаштуваннях із кількома моніторами положення екрана залежить від області віртуального робочого столу. У налаштуваннях із кількома моніторами з різною роздільною здатністю або орієнтацією екрана джерело може розташовуватися за межами будь-якого дисплея, як це: 
 
 .. code:: text
+ 
+    * (0, 0) +-------+ 
+                    |       | 
+    +-------------+ |       | 
+    |             | |       | 
+    |             | |       | 
+    +-------------+ +-------+  
 
-    * (0, 0)        ┌───────┐
-                    │       │
-    ┌─────────────┐ │       │
-    │             │ │       │
-    │             │ │       │
-    └─────────────┘ └───────┘
+Дивіться також :ref:`window_get_position()<class_DisplayServer_method_window_get_position>` і :ref:`window_set_size()<class_DisplayServer_method_window_set_size>`. 
 
-See also :ref:`window_get_position()<class_DisplayServer_method_window_get_position>` and :ref:`window_set_size()<class_DisplayServer_method_window_set_size>`.
+\ **Примітка:** Рекомендується змінити це значення за допомогою :ref:`Window.position<class_Window_property_position>`. 
 
-\ **Note:** It's recommended to change this value using :ref:`Window.position<class_Window_property_position>` instead.
-
-\ **Note:** On Linux (Wayland): this method is a no-op.
+\ **Примітка.** У Linux (Wayland): цей метод є безопераційним.
 
 .. rst-class:: classref-item-separator
 

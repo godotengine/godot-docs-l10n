@@ -101,7 +101,7 @@ La velocidad lineal constante del cuerpo. Esto no mueve el cuerpo, pero afecta a
 - |void| **set_physics_material_override**\ (\ value\: :ref:`PhysicsMaterial<class_PhysicsMaterial>`\ )
 - :ref:`PhysicsMaterial<class_PhysicsMaterial>` **get_physics_material_override**\ (\ )
 
-El material de la física se sobrescribe para el cuerpo.
+El material de físicas de sobrescritura del cuerpo.
 
 Si se asigna un material a esta propiedad, se utilizará en lugar de cualquier otro material de física, como por ejemplo uno heredado.
 

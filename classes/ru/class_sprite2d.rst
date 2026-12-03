@@ -21,7 +21,7 @@ Sprite2D
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация экземпляра <https://godotengine.org/asset-library/asset/2716>`__
+- `Демонстрация экземпляра <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

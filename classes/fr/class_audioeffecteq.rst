@@ -9,9 +9,9 @@ AudioEffectEQ
 
 **Hérité par :** :ref:`AudioEffectEQ10<class_AudioEffectEQ10>`, :ref:`AudioEffectEQ21<class_AudioEffectEQ21>`, :ref:`AudioEffectEQ6<class_AudioEffectEQ6>`
 
-Base class for audio equalizers (EQ). Gives you control over frequencies.
+Classe de base pour les égaliseurs audio (EQ). Ils vous donnent le contrôle des fréquences.
 
-Use it to create a custom equalizer if :ref:`AudioEffectEQ6<class_AudioEffectEQ6>`, :ref:`AudioEffectEQ10<class_AudioEffectEQ10>`, or :ref:`AudioEffectEQ21<class_AudioEffectEQ21>` don't fit your needs.
+Utilisez-la pour créer un égaliseur personnalisé si :ref:`AudioEffectEQ6<class_AudioEffectEQ6>`, :ref:`AudioEffectEQ10<class_AudioEffectEQ10>` ou :ref:`AudioEffectEQ21<class_AudioEffectEQ21>` ne satisfont pas vos besoins.
 
 .. rst-class:: classref-introduction-group
 

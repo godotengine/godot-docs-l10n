@@ -512,9 +512,9 @@ Devuelve si ``class`` (o sus clases ancestras si ``no_inheritance`` es ``false``
 
 :ref:`bool<class_bool>` **is_class_exposed**\ (\ class\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_ClassDB_method_is_class_exposed>`
 
-Returns whether this ``class`` is exposed or not.
+Devuelve si ``class`` está expuesta o no.
 
-Godot uses internal and platform specific classes at run time. **ClassDB** is able to work with those and lists them like any other class. This method can be used to filter them out if your use-case requires it.
+Godot utiliza clases internas y específicas de cada plataforma durante la ejecución. **ClassDB** puede trabajar con ellas y las enumera como cualquier otra clase. Este método permite filtrarlas si tu caso de uso lo requiere.
 
 .. rst-class:: classref-item-separator
 

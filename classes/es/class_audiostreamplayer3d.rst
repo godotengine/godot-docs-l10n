@@ -30,7 +30,7 @@ Véase también :ref:`AudioStreamPlayer<class_AudioStreamPlayer>` para reproduci
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 .. rst-class:: classref-reftable-group
 
@@ -188,7 +188,7 @@ enum **DopplerTracking**: :ref:`🔗<enum_AudioStreamPlayer3D_DopplerTracking>`
 
 :ref:`DopplerTracking<enum_AudioStreamPlayer3D_DopplerTracking>` **DOPPLER_TRACKING_DISABLED** = ``0``
 
-Desactiva el rastreo doppler.
+Desactiva el seguimiento Doppler.
 
 .. _class_AudioStreamPlayer3D_constant_DOPPLER_TRACKING_IDLE_STEP:
 
@@ -332,7 +332,7 @@ El bus en el que se está reproduciendo este audio.
 
 Decide en qué paso se debe calcular el efecto Doppler.
 
-\ **Nota:** Si :ref:`doppler_tracking<class_AudioStreamPlayer3D_property_doppler_tracking>` no es :ref:`DOPPLER_TRACKING_DISABLED<class_AudioStreamPlayer3D_constant_DOPPLER_TRACKING_DISABLED>` pero el :ref:`Camera3D<class_Camera3D>`/:ref:`AudioListener3D<class_AudioListener3D>` actual tiene el seguimiento Doppler deshabilitado, el efecto Doppler se escuchará pero no tendrá en cuenta el movimiento del oyente actual. Si se desea un efecto Doppler preciso, el seguimiento Doppler debe estar habilitado tanto en el **AudioStreamPlayer3D** como en el :ref:`Camera3D<class_Camera3D>`/:ref:`AudioListener3D<class_AudioListener3D>` actual.
+\ **Nota:** Si :ref:`doppler_tracking<class_AudioStreamPlayer3D_property_doppler_tracking>` no es :ref:`DOPPLER_TRACKING_DISABLED<class_AudioStreamPlayer3D_constant_DOPPLER_TRACKING_DISABLED>`, pero el :ref:`Camera3D<class_Camera3D>`/:ref:`AudioListener3D<class_AudioListener3D>` actual tiene el seguimiento Doppler deshabilitado, el efecto Doppler se escuchará, pero no tendrá en cuenta el movimiento del oyente actual. Si se desea un efecto Doppler preciso, el seguimiento Doppler debe estar habilitado tanto en el **AudioStreamPlayer3D** como en el :ref:`Camera3D<class_Camera3D>`/:ref:`AudioListener3D<class_AudioListener3D>` actual.
 
 .. rst-class:: classref-item-separator
 

@@ -392,19 +392,19 @@ Window
 
 **files_dropped**\ (\ files\: :ref:`PackedStringArray<class_PackedStringArray>`\ ) :ref:`🔗<class_Window_signal_files_dropped>`
 
-Emitted when files are dragged from the OS file manager and dropped in the game window. The argument is a list of file paths.
+Викликається, коли файли перетягуються з файлового менеджера ОС і скидаються у вікно гри. Аргументом є список шляхів до файлів.
 
 ::
 
     func _ready():
-        get_window().files_dropped.connect(on_files_dropped)
+     get_window().files_dropped.connect(on_files_dropped)
 
     func on_files_dropped(files):
-        print(files)
+     print(files)
 
-\ **Note:** This signal only works with native windows, i.e. the main window and **Window**-derived nodes when :ref:`Viewport.gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>` is disabled in the main viewport.
+\ **Примітка:** Цей сигнал працює лише з нативними вікнами, тобто з головним вікном та вузлами, похідними від **Window**, коли у головному вікні перегляду вимкнено :ref:`Viewport.gui_embed_subwindows<class_Viewport_property_gui_embed_subwindows>`.
 
-\ **Note:** On the web platform, the files are dropped to a temporary folder and will be removed automatically after the signal is emitted. Process them immediately, or move them to a separate possibly persistent location (e.g. ``user://``) to preserve them.
+\ **Примітка:** На веб-платформі файли переміщуються до тимчасової папки й автоматично видаляються після генерації сигналу. Обробіть їх негайно або перемістіть до окремого, можливо постійного, місця (наприклад, ``user://``), щоб зберегти їх.
 
 .. rst-class:: classref-item-separator
 
@@ -719,11 +719,11 @@ enum **Flags**: :ref:`🔗<enum_Window_Flags>`
 
 :ref:`Flags<enum_Window_Flags>` **FLAG_MOUSE_PASSTHROUGH** = ``7``
 
-All mouse events are passed to the underlying window of the same application.
+Усі події миші передаються до базового вікна тієї самої програми.
 
-\ **Note:** This flag has no effect in embedded windows.
+\ **Примітка:** Цей прапор не діє у вбудованих вікнах.
 
-\ **Note:** This flag is implemented on Linux (X11/Wayland), macOS, Windows.
+\ **Примітка:** Цей прапор реалізовано в системах Linux (X11), macOS та Windows.
 
 .. _class_Window_constant_FLAG_SHARP_CORNERS:
 
@@ -1355,7 +1355,7 @@ enum **WindowInitialPosition**: :ref:`🔗<enum_Window_WindowInitialPosition>`
 - |void| **set_fullscreen_shortcut_enabled**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_fullscreen_shortcut_enabled**\ (\ )
 
-If ``true``, allows the user to toggle fullscreen mode by pressing the shortcut defined in :ref:`ProjectSettings.input/ui_toggle_fullscreen<class_ProjectSettings_property_input/ui_toggle_fullscreen>` (:kbd:`Alt + Enter` by default). This is enabled on the main window according to the :ref:`ProjectSettings.display/window/size/enable_toggle_fullscreen_shortcut<class_ProjectSettings_property_display/window/size/enable_toggle_fullscreen_shortcut>` project setting.
+Якщо ``true``, користувач може перемикати повноекранний режим, натискаючи скорочення, визначене в :ref:`ProjectSettings.input/ui_toggle_fullscreen<class_ProjectSettings_property_input/ui_toggle_fullscreen>` (типово :kbd:`Alt + Enter`). Для головного вікна це вмикається відповідно до параметра проєкту :ref:`ProjectSettings.display/window/size/enable_toggle_fullscreen_shortcut<class_ProjectSettings_property_display/window/size/enable_toggle_fullscreen_shortcut>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1442,11 +1442,11 @@ If ``true``, allows the user to toggle fullscreen mode by pressing the shortcut 
 - |void| **set_flag**\ (\ flag\: :ref:`Flags<enum_Window_Flags>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_flag**\ (\ flag\: :ref:`Flags<enum_Window_Flags>`\ ) |const|
 
-If ``true``, the **Window**'s maximize button is disabled.
+Якщо ``true``, кнопка розгортання **Window** вимкнена.
 
-\ **Note:** If both minimize and maximize buttons are disabled, buttons are fully hidden, and only close button is visible.
+\ **Примітка:** Якщо обидві кнопки, як згортання, так і розгортання, вимкнені, кнопки повністю приховані, і видно лише кнопку закриття.
 
-\ **Note:** This property is implemented on Linux (X11), macOS, and Windows.
+\ **Примітка:** Ця властивість реалізована лише в macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -1482,11 +1482,11 @@ If ``true``, the **Window**'s maximize button is disabled.
 - |void| **set_flag**\ (\ flag\: :ref:`Flags<enum_Window_Flags>`, enabled\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_flag**\ (\ flag\: :ref:`Flags<enum_Window_Flags>`\ ) |const|
 
-If ``true``, the **Window**'s minimize button is disabled.
+Якщо ``true``, кнопка згортання вікна **Window** вимкнена.
 
-\ **Note:** If both minimize and maximize buttons are disabled, buttons are fully hidden, and only close button is visible.
+\ **Примітка:** Якщо обидві кнопки згортання та розгортання вимкнені, кнопки повністю приховані, і видно лише кнопку закриття.
 
-\ **Note:** This property is implemented on Linux (X11), macOS, and Windows.
+\ **Примітка:** Ця властивість реалізована лише в macOS та Windows.
 
 .. rst-class:: classref-item-separator
 
@@ -1545,42 +1545,42 @@ If ``true``, the **Window**'s minimize button is disabled.
 - |void| **set_mouse_passthrough_polygon**\ (\ value\: :ref:`PackedVector2Array<class_PackedVector2Array>`\ )
 - :ref:`PackedVector2Array<class_PackedVector2Array>` **get_mouse_passthrough_polygon**\ (\ )
 
-Sets a polygonal region of the window which accepts mouse events. Mouse events outside the region will be passed through.
+Встановлює багатокутну область вікна, яка приймає події миші. Події миші за межами регіону будуть проходити. 
 
-Passing an empty array will disable passthrough support (all mouse events will be intercepted by the window, which is the default behavior).
+Передача порожнього масиву вимкне підтримку проходження (усі події миші перехоплюватимуться вікном, що є типовою поведінкою). 
 
 
-.. tabs::
+.. tabs:: 
 
  .. code-tab:: gdscript
+ 
+    # Встановити регіон, використовуючи вузол Path2D. 
+    $Window.mouse_passthrough_polygon = $Path2D.curve.get_baked_points() 
 
-    # Set region, using Path2D node.
-    $Window.mouse_passthrough_polygon = $Path2D.curve.get_baked_points()
+    # Встановити область, використовуючи вузол Polygon2D. 
+    $Window.mouse_passthrough_polygon = $Polygon2D.polygon 
 
-    # Set region, using Polygon2D node.
-    $Window.mouse_passthrough_polygon = $Polygon2D.polygon
-
-    # Reset region to default.
-    $Window.mouse_passthrough_polygon = []
+    # Скинути регіон до стандартних. 
+    $Window.mouse_passthrough_polygon = []  
 
  .. code-tab:: csharp
+ 
+    // Встановити регіон, використовуючи вузол Path2D. 
+    GetNode<Window>("Вікно").MousePassthroughPolygon = GetNode<Path2D>("Path2D").Curve.GetBakedPoints(); 
 
-    // Set region, using Path2D node.
-    GetNode<Window>("Window").MousePassthroughPolygon = GetNode<Path2D>("Path2D").Curve.GetBakedPoints();
+    // Встановити область, використовуючи вузол Polygon2D. 
+    GetNode<Window>("Вікно").MousePassthroughPolygon = GetNode<Polygon2D>("Polygon2D").Polygon; 
 
-    // Set region, using Polygon2D node.
-    GetNode<Window>("Window").MousePassthroughPolygon = GetNode<Polygon2D>("Polygon2D").Polygon;
+    // Скидання регіону до типового. 
+    GetNode<Window>("Window").MousePassthroughPolygon = [];  
 
-    // Reset region to default.
-    GetNode<Window>("Window").MousePassthroughPolygon = [];
+ 
 
+\ **Примітка:** Ця властивість ігнорується, якщо :ref:`mouse_passthrough<class_Window_property_mouse_passthrough>` має значення ``true``. 
 
+\ **Примітка.** У Windows частина вікна, яка лежить за межами області, не малюється, тоді як у Linux (X11) і macOS це так. 
 
-\ **Note:** This property is ignored if :ref:`mouse_passthrough<class_Window_property_mouse_passthrough>` is set to ``true``.
-
-\ **Note:** On Windows, the portion of a window that lies outside the region is not drawn, while on Linux (X11) and macOS it is.
-
-\ **Note:** This property is implemented on Linux (X11/Wayland), macOS, and Windows.
+\ **Примітка.** Ця властивість реалізована в Linux (X11), macOS і Windows.
 
 
 
@@ -1749,7 +1749,7 @@ Passing an empty array will disable passthrough support (all mouse events will b
 - |void| **set_title**\ (\ value\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_title**\ (\ )
 
-The window's title. If the **Window** is native, title styles set in :ref:`Theme<class_Theme>` will have no effect. If empty, some dialogs may use a default title.
+Назва вікна. Якщо **Window** є рідним, заголовок, викладеним в :ref:`Theme<class_Theme>`, не буде ефектно.
 
 .. rst-class:: classref-item-separator
 
@@ -1975,9 +1975,9 @@ The window's title. If the **Window** is native, title styles set in :ref:`Theme
 
 |void| **add_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`, sound\: :ref:`AudioStream<class_AudioStream>`\ ) :ref:`🔗<class_Window_method_add_theme_sound_override>`
 
-Creates a local override for a theme sound with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_sound_override()<class_Window_method_remove_theme_sound_override>`.
+Створює локальне перевизначення для іконки теми із зазначеним ``name``. Локальні перевизначення завжди мають пріоритет при отриманні елементів теми для елемента керування. Перевизначення можна вилучити за допомогою :ref:`remove_theme_sound_override()<class_Window_method_remove_theme_sound_override>`.
 
-See also :ref:`get_theme_sound()<class_Window_method_get_theme_sound>`.
+Дивіться також :ref:`get_theme_sound()<class_Window_method_get_theme_sound>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2174,9 +2174,9 @@ See also :ref:`get_theme_sound()<class_Window_method_get_theme_sound>`.
 
 :ref:`Color<class_Color>` **get_theme_color**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_get_theme_color>`
 
-Returns a :ref:`Color<class_Color>` from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a color item with the specified ``name`` and ``theme_type``.
+Повертаємо :ref:`Color<class_Color>` з першого узгодження :ref:`Theme<class_Theme>` в дерево, якщо це :ref:`Theme<class_Theme>` має кольоровий елемент з вказаною ``name`` і ``theme_type``.
 
-See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for details.
+Детальніше :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2188,9 +2188,9 @@ See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for d
 
 :ref:`int<class_int>` **get_theme_constant**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_get_theme_constant>`
 
-Returns a constant from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a constant item with the specified ``name`` and ``theme_type``.
+Повертає постійне місце з першого матчу :ref:`Theme<class_Theme>` в дереві, якщо :ref:`Theme<class_Theme>` має постійний елемент з вказаною ``name`` і ``theme_type``.
 
-See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for details.
+Детальніше :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2286,9 +2286,9 @@ See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for d
 
 :ref:`AudioStream<class_AudioStream>` **get_theme_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_get_theme_sound>`
 
-Returns a sound from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a sound item with the specified ``name`` and ``theme_type``.
+Повертає звук із першої відповідної :ref:`Theme<class_Theme>` у дереві, якщо ця :ref:`Theme<class_Theme>` має звуковий елемент із указаними ``name`` і ``theme_type``.
 
-See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for details.
+Докладніше див. :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2406,9 +2406,9 @@ See :ref:`Control.get_theme_color()<class_Control_method_get_theme_color>` for d
 
 :ref:`bool<class_bool>` **has_theme_font**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_font>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a font item with the specified ``name`` and ``theme_type``.
+Повертає ``true``, якщо є відповідні :ref:`Theme<class_Theme>` в дереві, який має шрифтовий елемент з вказаною ``name`` і ``theme_type``.
 
-See :ref:`Control.get_theme_font()<class_Control_method_get_theme_font>` for details.
+Див. :ref:`Control.get_theme_font()<class_Control_method_get_theme_font>` для деталей.
 
 .. rst-class:: classref-item-separator
 
@@ -2434,9 +2434,9 @@ See :ref:`Control.get_theme_font()<class_Control_method_get_theme_font>` for det
 
 :ref:`bool<class_bool>` **has_theme_font_size**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_font_size>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a font size item with the specified ``name`` and ``theme_type``.
+Повертає ``true``, якщо є відповідні :ref:`Theme<class_Theme>` в дереві, який має пункт розмірів шрифту з вказаною ``name`` і ``theme_type``.
 
-See :ref:`Control.get_theme_font_size()<class_Control_method_get_theme_font_size>` for details.
+Див. :ref:`Control.get_theme_font_size()<class_Control_method_get_theme_font_size>` для деталей.
 
 .. rst-class:: classref-item-separator
 
@@ -2462,9 +2462,9 @@ See :ref:`Control.get_theme_font_size()<class_Control_method_get_theme_font_size
 
 :ref:`bool<class_bool>` **has_theme_icon**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_icon>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has an icon item with the specified ``name`` and ``theme_type``.
+Повертає ``true``, якщо є відповідні :ref:`Theme<class_Theme>` в дереві, який має іконку елемент з вказаною ``name`` і ``theme_type``.
 
-See :ref:`Control.get_theme_icon()<class_Control_method_get_theme_icon>` for details.
+Див. :ref:`Control.get_theme_icon()<class_Control_method_get_theme_icon>` для деталей.
 
 .. rst-class:: classref-item-separator
 
@@ -2490,9 +2490,9 @@ See :ref:`Control.get_theme_icon()<class_Control_method_get_theme_icon>` for det
 
 :ref:`bool<class_bool>` **has_theme_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_sound>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a sound item with the specified ``name`` and ``theme_type``.
+Повертає ``true``, якщо є відповідні :ref:`Theme<class_Theme>` в дереві, який має шрифтовий елемент з вказаною ``name`` і ``theme_type``.
 
-See :ref:`Control.get_theme_sound()<class_Control_method_get_theme_sound>` for details.
+Див. :ref:`Control.get_theme_sound()<class_Control_method_get_theme_sound>` для деталей.
 
 .. rst-class:: classref-item-separator
 
@@ -2504,9 +2504,9 @@ See :ref:`Control.get_theme_sound()<class_Control_method_get_theme_sound>` for d
 
 :ref:`bool<class_bool>` **has_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_Window_method_has_theme_sound_override>`
 
-Returns ``true`` if there is a local override for a theme sound with the specified ``name`` in this :ref:`Control<class_Control>` node.
+Повертає ``true``, якщо існує локальне перевизначення для значка теми з вказаним ``name`` у цьому вузлі :ref:`Control<class_Control>`.
 
-See :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_override>`.
+Див. :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_override>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2518,9 +2518,9 @@ See :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_overrid
 
 :ref:`bool<class_bool>` **has_theme_stylebox**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Window_method_has_theme_stylebox>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a stylebox item with the specified ``name`` and ``theme_type``.
+Повертає ``true``, якщо є відповідні :ref:`Theme<class_Theme>` в дереві, який має стильний елемент з вказаною ``name`` і ``theme_type``.
 
-See :ref:`Control.get_theme_stylebox()<class_Control_method_get_theme_stylebox>` for details.
+Див. :ref:`Control.get_theme_stylebox()<class_Control_method_get_theme_stylebox>` для деталей.
 
 .. rst-class:: classref-item-separator
 
@@ -2834,7 +2834,7 @@ See :ref:`Control.get_theme_stylebox()<class_Control_method_get_theme_stylebox>`
 
 |void| **remove_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Window_method_remove_theme_sound_override>`
 
-Removes a local override for a theme sound with the specified ``name`` previously added by :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_override>` or via the Inspector dock.
+Видаліть локальну наречену на значок теми з вказаною ``name``, попередньо доданий :ref:`add_theme_sound_override()<class_Window_method_add_theme_sound_override>` або через Inspector dock.
 
 .. rst-class:: classref-item-separator
 
@@ -2918,9 +2918,9 @@ Removes a local override for a theme sound with the specified ``name`` previousl
 
 |void| **set_ime_rect**\ (\ rect\: :ref:`Rect2i<class_Rect2i>`\ ) :ref:`🔗<class_Window_method_set_ime_rect>`
 
-Sets a rectangle which should not be obstructed by the `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__ popup.
+Встановлює прямокутник, який не повинен перекриватися спливаючим вікном `Input Method Editor <https://en.wikipedia.org/wiki/Input_method>`__.
 
-\ **Note:** This method is implemented only on Windows.
+\ **Примітка:** Цей метод реалізовано лише в системі Windows.
 
 .. rst-class:: classref-item-separator
 

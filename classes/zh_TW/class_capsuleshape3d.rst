@@ -23,7 +23,7 @@ CapsuleShape3D
 教學
 ----
 
-- `3D 物理測試示範 <https://godotengine.org/asset-library/asset/2747>`__
+- `3D 物理測試示範 <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

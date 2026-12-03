@@ -21,9 +21,9 @@ MeshLibrary
 Посібники
 ------------------
 
-- `Демонстрація тривимірного кінематичного персонажа <https://godotengine.org/asset-library/asset/2739>`__
+- `Демонстрація тривимірного кінематичного персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Демонстрація 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демонстрація 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -134,7 +134,7 @@ MeshLibrary
 
 :ref:`String<class_String>` **item/{index}/category** = ``&""`` :ref:`🔗<class_MeshLibrary_property_item/{index}/category>`
 
-The item's category. Used to organize meshes in the :ref:`GridMap<class_GridMap>` editor. A category can include ``/`` as a delimiter to create subcategories.
+Категорія елемента. Використовується для впорядкування мешів у редакторі :ref:`GridMap<class_GridMap>`. Категорія може містити ``/`` як роздільник для створення підкатегорій.
 
 .. rst-class:: classref-item-separator
 
@@ -146,7 +146,7 @@ The item's category. Used to organize meshes in the :ref:`GridMap<class_GridMap>
 
 :ref:`Mesh<class_Mesh>` **item/{index}/mesh** :ref:`🔗<class_MeshLibrary_property_item/{index}/mesh>`
 
-The item's mesh. Used by other parts of the engine (e.g. :ref:`GridMap<class_GridMap>`, which displays them in a 3D tile).
+Меш елемента. Використовується іншими частинами рушія (наприклад, :ref:`GridMap<class_GridMap>`, який відображає їх як 3D-плитки).
 
 .. rst-class:: classref-item-separator
 
@@ -158,7 +158,7 @@ The item's mesh. Used by other parts of the engine (e.g. :ref:`GridMap<class_Gri
 
 :ref:`int<class_int>` **item/{index}/mesh_cast_shadow** = ``1`` :ref:`🔗<class_MeshLibrary_property_item/{index}/mesh_cast_shadow>`
 
-The shadow casting mode used by the item's mesh. See :ref:`ShadowCastingSetting<enum_RenderingServer_ShadowCastingSetting>`.
+Режим відкидання тіні, який використовується мешем елемента. Дивіться :ref:`ShadowCastingSetting<enum_RenderingServer_ShadowCastingSetting>`.
 
 .. rst-class:: classref-item-separator
 
@@ -170,7 +170,7 @@ The shadow casting mode used by the item's mesh. See :ref:`ShadowCastingSetting<
 
 :ref:`Transform3D<class_Transform3D>` **item/{index}/mesh_transform** = ``Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)`` :ref:`🔗<class_MeshLibrary_property_item/{index}/mesh_transform>`
 
-The transform to apply to the item's mesh.
+Встановлює трансформацію до сітки виробу.
 
 .. rst-class:: classref-item-separator
 
@@ -182,7 +182,7 @@ The transform to apply to the item's mesh.
 
 :ref:`String<class_String>` **item/{index}/name** = ``""`` :ref:`🔗<class_MeshLibrary_property_item/{index}/name>`
 
-The item's name, shown in the editor. It can also be used to look up the item later using :ref:`find_item_by_name()<class_MeshLibrary_method_find_item_by_name>`.
+Назва елемента, що відображається в редакторі. Її також можна використовувати для подальшого пошуку елемента за допомогою :ref:`find_item_by_name()<class_MeshLibrary_method_find_item_by_name>`.
 
 .. rst-class:: classref-item-separator
 
@@ -194,7 +194,7 @@ The item's name, shown in the editor. It can also be used to look up the item la
 
 :ref:`int<class_int>` **item/{index}/navigation_layers** = ``1`` :ref:`🔗<class_MeshLibrary_property_item/{index}/navigation_layers>`
 
-The item's navigation layers bitmask.
+Встановлює навігаційні шари виробу бітмаска.
 
 .. rst-class:: classref-item-separator
 
@@ -206,7 +206,7 @@ The item's navigation layers bitmask.
 
 :ref:`NavigationMesh<class_NavigationMesh>` **item/{index}/navigation_mesh** :ref:`🔗<class_MeshLibrary_property_item/{index}/navigation_mesh>`
 
-The item's navigation mesh.
+Налаштувати навігацію виробу.
 
 .. rst-class:: classref-item-separator
 
@@ -218,7 +218,7 @@ The item's navigation mesh.
 
 :ref:`Transform3D<class_Transform3D>` **item/{index}/navigation_mesh_transform** = ``Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)`` :ref:`🔗<class_MeshLibrary_property_item/{index}/navigation_mesh_transform>`
 
-The transform to apply to the item's navigation mesh.
+Встановлює трансформацію до навігаційної сітки елемента.
 
 .. rst-class:: classref-item-separator
 
@@ -230,7 +230,7 @@ The transform to apply to the item's navigation mesh.
 
 :ref:`Texture2D<class_Texture2D>` **item/{index}/preview** :ref:`🔗<class_MeshLibrary_property_item/{index}/preview>`
 
-The texture to use as the item's preview icon in the editor.
+Встановлює фактуру для використання як іконки попереднього перегляду елемента в редакторі.
 
 .. rst-class:: classref-item-separator
 
@@ -242,7 +242,7 @@ The texture to use as the item's preview icon in the editor.
 
 :ref:`Array<class_Array>` **item/{index}/shapes** = ``[]`` :ref:`🔗<class_MeshLibrary_property_item/{index}/shapes>`
 
-The item's collision shapes. The array should consist of :ref:`Shape3D<class_Shape3D>` objects, each followed by a :ref:`Transform3D<class_Transform3D>` that will be applied to it. For shapes that should not have a transform, use :ref:`Transform3D.IDENTITY<class_Transform3D_constant_IDENTITY>`.
+Фігури зіткнення об’єкта. Масив повинен складатися з об’єктів типу :ref:`Shape3D<class_Shape3D>`, після кожного з яких має йти об’єкт типу :ref:`Transform3D<class_Transform3D>`, що буде до нього застосовано. Для фігур, які не повинні мати трансформації, використовуйте :ref:`Transform3D.IDENTITY<class_Transform3D_constant_IDENTITY>`.
 
 .. rst-class:: classref-section-separator
 
@@ -297,7 +297,7 @@ The item's collision shapes. The array should consist of :ref:`Shape3D<class_Sha
 
 :ref:`StringName<class_StringName>` **get_item_category**\ (\ id\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_MeshLibrary_method_get_item_category>`
 
-Returns the category for a specific item ``id``. See also :ref:`set_item_category()<class_MeshLibrary_method_set_item_category>`.
+Повертає категорію для певного елемента ``id``. Див. також :ref:`set_item_category()<class_MeshLibrary_method_set_item_category>`.
 
 .. rst-class:: classref-item-separator
 
@@ -467,7 +467,7 @@ Returns the category for a specific item ``id``. See also :ref:`set_item_categor
 
 |void| **set_item_category**\ (\ id\: :ref:`int<class_int>`, category\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_MeshLibrary_method_set_item_category>`
 
-Sets the ``category`` for a specific item ``id`` for organization in the :ref:`GridMap<class_GridMap>` editor. A category can include ``/`` as a delimiter to create subcategories.
+Установлює ``category`` для певного елемента ``id`` для впорядкування в редакторі :ref:`GridMap<class_GridMap>`. Категорія може містити ``/`` як роздільник для створення підкатегорій.
 
 .. rst-class:: classref-item-separator
 

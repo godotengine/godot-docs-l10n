@@ -25,11 +25,11 @@ CylinderShape3D
 Посібники
 ------------------
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
-- `Демонстрація тестів з 3D-фізики <https://godotengine.org/asset-library/asset/2747>`__
+- `Демонстрація тестів з 3D-фізики <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Демонстрація 3D вокселів <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

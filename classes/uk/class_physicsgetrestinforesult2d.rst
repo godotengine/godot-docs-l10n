@@ -7,18 +7,18 @@ PhysicsGetRestInfoResult2D
 
 **Успадковує:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the nearest collision information of a shape query.
+Зберігає загальну інформацію про події мишки.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-This class contains the collision data computed by :ref:`PhysicsDirectSpaceState2D.get_rest_info_into()<class_PhysicsDirectSpaceState2D_method_get_rest_info_into>`.
+Цей клас містить дані зіткнення, обчислені методом :ref:`PhysicsDirectSpaceState2D.get_rest_info_into()<class_PhysicsDirectSpaceState2D_method_get_rest_info_into>`.
 
-If the shape collides with multiple objects, only the nearest collision is stored.
+Якщо форма стикається з кількома об’єктами, зберігається лише найближче зіткнення.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примітка:** Для найкращої продуктивності рекомендується створити цей об’єкт заздалегідь, зберігати його й повторно використовувати для кожного наступного запиту.
 
 .. rst-class:: classref-reftable-group
 
@@ -61,7 +61,7 @@ If the shape collides with multiple objects, only the nearest collision is store
 
 - :ref:`int<class_int>` **get_collider_id**\ (\ )
 
-The colliding object's ID.
+Режим культування для використання.
 
 .. rst-class:: classref-item-separator
 
@@ -77,7 +77,7 @@ The colliding object's ID.
 
 - :ref:`RID<class_RID>` **get_collider_rid**\ (\ )
 
-The intersecting object's :ref:`RID<class_RID>`.
+Повернення об'єкта :ref:`RID<class_RID>`.
 
 .. rst-class:: classref-item-separator
 
@@ -93,7 +93,7 @@ The intersecting object's :ref:`RID<class_RID>`.
 
 - :ref:`int<class_int>` **get_collider_shape**\ (\ )
 
-The shape index of the colliding shape.
+Актуальна форма, яка належить цій формі зіткнення.
 
 .. rst-class:: classref-item-separator
 
@@ -109,7 +109,7 @@ The shape index of the colliding shape.
 
 - :ref:`Vector2<class_Vector2>` **get_collider_velocity**\ (\ )
 
-The colliding object's velocity :ref:`Vector2<class_Vector2>`. If the object is an :ref:`Area2D<class_Area2D>`, the result is ``(0, 0)``.
+Швидкість :ref:`Vector2<class_Vector2>` об’єкта, з яким сталося зіткнення. Якщо об’єкт є :ref:`Area2D<class_Area2D>`, результатом буде ``(0, 0)``.
 
 .. rst-class:: classref-item-separator
 
@@ -125,7 +125,7 @@ The colliding object's velocity :ref:`Vector2<class_Vector2>`. If the object is 
 
 - :ref:`Vector2<class_Vector2>` **get_normal**\ (\ )
 
-The collision normal of the query shape at the intersection point, pointing away from the intersecting object.
+Нормаль зіткнення форми запиту в точці перетину, спрямована від об’єкта, з яким відбувся перетин.
 
 .. rst-class:: classref-item-separator
 
@@ -141,7 +141,7 @@ The collision normal of the query shape at the intersection point, pointing away
 
 - :ref:`Vector2<class_Vector2>` **get_point**\ (\ )
 
-The intersection point.
+Приклад – це відбиття.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

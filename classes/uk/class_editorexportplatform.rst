@@ -270,15 +270,15 @@ flags **DebugFlags**: :ref:`🔗<enum_EditorExportPlatform_DebugFlags>`
 
 :ref:`Error<enum_@GlobalScope_Error>` **export_project_files**\ (\ preset\: :ref:`EditorExportPreset<class_EditorExportPreset>`, debug\: :ref:`bool<class_bool>`, save_cb\: :ref:`Callable<class_Callable>`, shared_cb\: :ref:`Callable<class_Callable>` = Callable()\ ) :ref:`🔗<class_EditorExportPlatform_method_export_project_files>`
 
-Exports project files for the specified preset. This method can be used to implement custom export format, other than PCK and ZIP. One of the callbacks is called for each exported file.
+Експортує файли проєкту для вказаного профілю. Цей метод можна використати для реалізації власного формату експорту, відмінного від PCK і ZIP. Для кожного експортованого файла викликається один зі зворотних викликів.
 
-\ ``save_cb`` is called for all exported files and have the following arguments: ``info: Dictionary``, ``file_data: PackedByteArray``. The ``info`` dictionary contains the following values: ``path: String``, ``source_path: String``, ``file_index: int``, ``file_count: int``.
+\ ``save_cb`` викликається для всіх експортованих файлів і має такі аргументи: ``info: Dictionary``, ``file_data: PackedByteArray``. Словник ``info`` містить такі значення: ``path: String``, ``source_path: String``, ``file_index: int``, ``file_count: int``.
 
-\ ``shared_cb`` is called for exported native shared/static libraries and have the following arguments: ``file_path: String``, ``tags: PackedStringArray``, ``target_folder: String``.
+\ ``shared_cb`` викликається для експортованих нативних спільних/статичних бібліотек і має такі аргументи: ``file_path: String``, ``tags: PackedStringArray``, ``target_folder: String``.
 
-\ **Note:** ``file_index`` and ``file_count`` are intended for progress tracking only and aren't necessarily unique and precise.
+\ **Примітка:** ``file_index`` і ``file_count`` призначені лише для відстеження прогресу та не обов'язково є унікальними й точними.
 
-\ **Note:** The signature of ``save_cb`` changed in Godot 4.8. There is compatibility code to automatically handle the `previous signature <https://docs.godotengine.org/en/4.7/classes/class_editorexportplatform.html#class-editorexportplatform-method-export-project-files>`__ if the passed callable has 7 arguments.
+\ **Примітка:** Сигнатура ``save_cb`` змінилася в Godot 4.8. Для сумісності передбачено код, який автоматично обробляє `попередню сигнатуру <https://docs.godotengine.org/en/4.7/classes/class_editorexportplatform.html#class-editorexportplatform-method-export-project-files>`__, якщо переданий Callable має 7 аргументів.
 
 .. rst-class:: classref-item-separator
 

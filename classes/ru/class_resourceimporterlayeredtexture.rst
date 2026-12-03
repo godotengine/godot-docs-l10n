@@ -124,17 +124,17 @@ BPTC и ASTC поддерживают сжатие VRAM для текстур HD
 
 :ref:`int<class_int>` **compress/high_quality_mode** = ``0`` :ref:`🔗<class_ResourceImporterLayeredTexture_property_compress/high_quality_mode>`
 
-Controls the priorities of the VRAM compression when :ref:`compress/high_quality<class_ResourceImporterLayeredTexture_property_compress/high_quality>` is enabled.
+Управляет приоритетами сжатия в видеопамяти (VRAM), когда включен параметр :ref:`compress/high_quality<class_ResourceImporterLayeredTexture_property_compress/high_quality>`.
 
-\ **Automatic:** Automatically adjusts the quality level based on the number of unique color channels present in the image. For ASTC, this corresponds to picking 8×8 when only one channel is detected (R, L), 6×6 when two channels are detected (RG, LA), and 4×4 in all other cases.
+\ **Automatic (Автоматически):** Уровень качества подбирается автоматически в зависимости от количества уникальных цветовых каналов в изображении. Для формата ASTC это означает выбор размера блока 8×8, если обнаружен только один канал (R, L); 6×6 — если обнаружено два канала (RG, LA); и 4×4 — во всех остальных случаях.
 
-\ **Max Quality:** Prioritizes highest quality over compression. For ASTC, this corresponds to using a 4×4 block size.
+\ **Max Quality (Максимальное качество):** Приоритет отдается наилучшему качеству в ущерб степени сжатия. Для ASTC это соответствует размеру блока 4×4.
 
-\ **Compressed:** Prioritizes some compression over quality. For ASTC, this corresponds to using a 6×6 block size.
+\ **Compressed (Сжатый):** Приоритет отдается сжатию, а не качеству. Для ASTC это соответствует размеру блока 6×6.
 
-\ **Max Compression:** Prioritizes highest compression over quality. For ASTC, this corresponds to using an 8×8 block size.
+\ **Max Compression (Максимальное сжатие):** Приоритет отдается максимальному сжатию в ущерб качеству. Для ASTC это соответствует размеру блока 8×8.
 
-\ **Note:** Currently, only the ASTC compressor uses this setting. Other compressors will ignore it.
+\ **Примечание:** В настоящее время этот параметр используется только компрессором ASTC. Другие компрессоры его игнорируют.
 
 .. rst-class:: classref-item-separator
 

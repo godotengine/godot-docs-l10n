@@ -27,7 +27,7 @@ Tutoriels
 
 - :doc:`Effets audio <../tutorials/audio/audio_effects>`
 
-- `Démo de visualiseur de spectre audio <https://godotengine.org/asset-library/asset/2762>`__
+- `Démo de visualiseur de spectre audio <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

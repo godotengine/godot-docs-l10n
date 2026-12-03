@@ -23,13 +23,13 @@ Mesh — это тип :ref:`Resource<class_Resource>`, который соде�
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация 3D-испытателей материалов <https://godotengine.org/asset-library/asset/2742>`__
+- `Демонстрация 3D-испытателей материалов <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Демонстрация 3D-кинематического персонажа <https://godotengine.org/asset-library/asset/2739>`__
+- `Демонстрация 3D-кинематического персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Демо-версия 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демо-версия 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -600,7 +600,7 @@ flags **ArrayFormat**: :ref:`🔗<enum_Mesh_ArrayFormat>`
 
 :ref:`ArrayFormat<enum_Mesh_ArrayFormat>` **ARRAY_FLAG_USE_STORAGE_BUFFER** = ``1073741824``
 
-Flag used to mark that the surface's vertex, attribute, skin, and index buffers must be created with the storage-buffer usage bit so they can be bound as storage buffers in compute shaders. This is required to write into them from a compute pipeline through the :ref:`RID<class_RID>`\ s returned by :ref:`RenderingServer.mesh_surface_get_vertex_buffer_rd_rid()<class_RenderingServer_method_mesh_surface_get_vertex_buffer_rd_rid>` and the matching methods for the attribute, skin, and index buffers. Has no effect on the OpenGL backend, which does not expose :ref:`RenderingDevice<class_RenderingDevice>` :ref:`RID<class_RID>`\ s.
+Флаг, указывающий на то, что буферы вершин, атрибутов, скининга и индексов поверхности должны быть созданы с установленным битом использования «storage buffer» (буфер хранения). Это позволяет привязывать их в качестве буферов хранения (storage buffers) в вычислительных шейдерах (compute shaders). Данный флаг необходим для записи данных в эти буферы из вычислительного конвейера (compute pipeline) с использованием идентификаторов :ref:`RID<class_RID>`, возвращаемых методом :ref:`RenderingServer.mesh_surface_get_vertex_buffer_rd_rid()<class_RenderingServer_method_mesh_surface_get_vertex_buffer_rd_rid>` (а также аналогичными методами для буферов атрибутов, скининга и индексов). Флаг не оказывает влияния при использовании бэкенда OpenGL, который не предоставляет доступ к :ref:`RID<class_RID>` объекта :ref:`RenderingDevice<class_RenderingDevice>`.
 
 .. rst-class:: classref-item-separator
 

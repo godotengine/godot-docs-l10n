@@ -162,7 +162,7 @@ XRInterfaceExtension
 
 :ref:`Array<class_Array>`\[:ref:`Transform3D<class_Transform3D>`\] **_get_camera_offsets**\ (\ tracker_name\: :ref:`StringName<class_StringName>`\ ) |virtual| :ref:`🔗<class_XRInterfaceExtension_private_method__get_camera_offsets>`
 
-Gets an array of offset transforms for each view for tracker ``tracker_name``. ``tracker_name`` must refer to an :ref:`XRPositionalTracker<class_XRPositionalTracker>` used as a camera. Returns an empty array if this interface is not responsible for this tracker.
+Отримує масив перетворень зміщення для кожного виду трекера ``tracker_name``. ``tracker_name`` має посилатися на :ref:`XRPositionalTracker<class_XRPositionalTracker>`, що використовується як камера. Повертає порожній масив, якщо цей інтерфейс не відповідає за цей трекер.
 
 .. rst-class:: classref-item-separator
 
@@ -174,7 +174,7 @@ Gets an array of offset transforms for each view for tracker ``tracker_name``. `
 
 :ref:`Array<class_Array>`\[:ref:`Projection<class_Projection>`\] **_get_camera_projections**\ (\ tracker_name\: :ref:`StringName<class_StringName>`, aspect\: :ref:`float<class_float>`, z_near\: :ref:`float<class_float>`, z_far\: :ref:`float<class_float>`\ ) |virtual| :ref:`🔗<class_XRInterfaceExtension_private_method__get_camera_projections>`
 
-Gets an array of projection matrices for each view for tracker ``tracker_name``. ``tracker_name`` must refer to an :ref:`XRPositionalTracker<class_XRPositionalTracker>` used as a camera. Returns an empty array if this interface is not responsible for this tracker.
+Отримує масив матриць проєкції для кожного виду трекера ``tracker_name``. ``tracker_name`` має посилатися на :ref:`XRPositionalTracker<class_XRPositionalTracker>`, що використовується як камера. Повертає порожній масив, якщо цей інтерфейс не відповідає за цей трекер.
 
 .. rst-class:: classref-item-separator
 

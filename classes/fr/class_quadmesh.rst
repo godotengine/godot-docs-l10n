@@ -21,9 +21,9 @@ Classe représentant un :ref:`PrimitiveMesh<class_PrimitiveMesh>` carré. Ce mai
 Tutoriels
 ------------------
 
-- `Démo de GUI dans un Viewport 3D <https://godotengine.org/asset-library/asset/2807>`__
+- `Démo de GUI dans un Viewport 3D <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `Démo pour de la 2D dans un viewport 3D <https://godotengine.org/asset-library/asset/2803>`__
+- `Démo pour de la 2D dans un viewport 3D <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

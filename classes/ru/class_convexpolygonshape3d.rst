@@ -27,7 +27,7 @@ ConvexPolygonShape3D
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация 3D-физических тестов <https://godotengine.org/asset-library/asset/2747>`__
+- `Демонстрация 3D-физических тестов <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

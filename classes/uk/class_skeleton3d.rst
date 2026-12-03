@@ -25,7 +25,7 @@ Skeleton3D
 Посібники
 ------------------
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -634,7 +634,7 @@ enum **ModifierCallbackModeProcess**: :ref:`🔗<enum_Skeleton3D_ModifierCallbac
 
 :ref:`Vector3<class_Vector3>` **get_bone_pose_position**\ (\ bone_idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_Skeleton3D_method_get_bone_pose_position>`
 
-Повертає положення кістки в точці ``bone_idx``. Повернений :ref:`Vector3<class_Vector3>` знаходиться в локальному координатному просторі вузла **Skeleton3D**.
+Returns the pose position of the bone at ``bone_idx``. The returned :ref:`Vector3<class_Vector3>` is in the local coordinate space of the bone's parent, or of the **Skeleton3D** node if the bone has no parent.
 
 .. rst-class:: classref-item-separator
 
@@ -682,7 +682,7 @@ enum **ModifierCallbackModeProcess**: :ref:`🔗<enum_Skeleton3D_ModifierCallbac
 
 :ref:`Vector3<class_Vector3>` **get_bone_skin_scale**\ (\ bone_idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_Skeleton3D_method_get_bone_skin_scale>`
 
-Returns the skin scale of the bone at ``bone_idx``.
+Повертає масштаб шкіри кістки з індексом ``bone_idx``.
 
 .. rst-class:: classref-item-separator
 
@@ -964,7 +964,7 @@ Returns the skin scale of the bone at ``bone_idx``.
 
 |void| **set_bone_pose_position**\ (\ bone_idx\: :ref:`int<class_int>`, position\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_Skeleton3D_method_set_bone_pose_position>`
 
-Встановлює позицію кістки в ``bone_idx`` на ``position``. ``position`` – це :ref:`Vector3<class_Vector3>`, що описує позицію, локальну для вузла **Skeleton3D**.
+Sets the pose position of the bone at ``bone_idx`` to ``position``. ``position`` is a :ref:`Vector3<class_Vector3>` describing a position in the local coordinate space of the bone's parent, or of the **Skeleton3D** node if the bone has no parent.
 
 .. rst-class:: classref-item-separator
 
@@ -1012,11 +1012,11 @@ Returns the skin scale of the bone at ``bone_idx``.
 
 |void| **set_bone_skin_scale**\ (\ bone_idx\: :ref:`int<class_int>`, skin_scale\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_Skeleton3D_method_set_bone_skin_scale>`
 
-Sets the skin scale of the bone at ``bone_idx`` to ``skin_scale``. This scale does not affect bone children. This is useful for modifying the visual thickness of a skin.
+Установлює масштаб шкіри кістки з індексом ``bone_idx`` у ``skin_scale``. Цей масштаб не впливає на дочірні кістки. Це корисно для зміни візуальної товщини шкіри.
 
-Even if the skin is visually deformed, neither scaling nor repositioning of the bones occurs. This means that you may need to adjust the origin of the child bone to synchronize its joint position with the scaling by using :ref:`BoneSpaceAdjuster3D<class_BoneSpaceAdjuster3D>`.
+Навіть якщо шкіра візуально деформується, масштабування або перепозиціювання самих кісток не відбувається. Це означає, що може знадобитися скоригувати початок дочірньої кістки, щоб синхронізувати позицію її з’єднання з масштабуванням за допомогою :ref:`BoneSpaceAdjuster3D<class_BoneSpaceAdjuster3D>`.
 
-\ **Note:** The skin scaling may corrupt the appearance of the gizmo for some SkeletonModifier classes, such as SpringBoneSimulator and IKModifier3D, which rely on bone lengths for skinning.
+\ **Примітка:** Масштабування шкіри може спотворити вигляд гізмо для деяких класів SkeletonModifier, наприклад SpringBoneSimulator та IKModifier3D, які покладаються на довжини кісток під час скінінгу.
 
 .. rst-class:: classref-item-separator
 

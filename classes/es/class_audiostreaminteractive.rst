@@ -23,7 +23,7 @@ Para ello, se completan varios clips y luego se configura la tabla de transicion
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 .. rst-class:: classref-reftable-group
 

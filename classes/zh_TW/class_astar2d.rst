@@ -23,7 +23,7 @@ A\* 演算法的實作，用於在 2D 空間連通圖上尋找兩頂點之間的
 教學
 ----
 
-- `使用 AStarGrid2D 的網格導航範例 <https://godotengine.org/asset-library/asset/2723>`__
+- `使用 AStarGrid2D 的網格導航範例 <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

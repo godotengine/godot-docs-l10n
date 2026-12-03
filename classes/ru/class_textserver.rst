@@ -3417,7 +3417,7 @@ enum **FixedSizeScaleMode**: :ref:`🔗<enum_TextServer_FixedSizeScaleMode>`
 
 :ref:`String<class_String>` **get_short_name**\ (\ ) |const| :ref:`🔗<class_TextServer_method_get_short_name>`
 
-Returns the short name of the server interface. This short name can be used as a value for the ``--text-driver`` :doc:`command line argument <../tutorials/editor/command_line_tutorial>` (the full name is also supported for compatibility, but it must be quoted if it contains spaces).
+Возвращает краткое название серверного интерфейса. Это краткое название можно использовать в качестве значения для :doc:`аргумента командной строки <../tutorials/editor/command_line_tutorial>` ``--text-driver`` (полное название также поддерживается для совместимости, но если оно содержит пробелы, его необходимо заключить в кавычки).
 
 .. rst-class:: classref-item-separator
 

@@ -25,11 +25,11 @@ Une forme de cylindre 3D, destinée à être utilisée pour la physique. Habitue
 Tutoriels
 ------------------
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
-- `Démo de tests physiques en 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Démo de tests physiques en 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Démo voxel 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

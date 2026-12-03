@@ -31,7 +31,7 @@ SpotLight3D
 
 - :doc:`Поддельное глобальное освещение <../tutorials/3d/global_illumination/faking_global_illumination>`
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

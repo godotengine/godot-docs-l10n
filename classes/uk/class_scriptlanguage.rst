@@ -34,7 +34,7 @@ enum **ScriptNameCasing**: :ref:`🔗<enum_ScriptLanguage_ScriptNameCasing>`
 
 :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>` **SCRIPT_NAME_CASING_AUTO** = ``0``
 
-Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>` to set the default script name casing to the script language's preferred casing.
+Використовується :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>`, щоб установити типове оформлення регістру назви скрипта відповідно до бажаного стилю мови скриптів.
 
 .. _class_ScriptLanguage_constant_SCRIPT_NAME_CASING_PASCAL_CASE:
 
@@ -42,7 +42,7 @@ Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSett
 
 :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>` **SCRIPT_NAME_CASING_PASCAL_CASE** = ``1``
 
-Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>` to set the default script name casing to ``PascalCase``.
+Використовується :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>`, щоб установити типовий регістр назви скрипта на ``PascalCase``.
 
 .. _class_ScriptLanguage_constant_SCRIPT_NAME_CASING_SNAKE_CASE:
 
@@ -50,7 +50,7 @@ Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSett
 
 :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>` **SCRIPT_NAME_CASING_SNAKE_CASE** = ``2``
 
-Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>` to set the default script name casing to ``snake_case``.
+Використовується :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>`, щоб установити типовий регістр назви скрипта на ``snake_case``.
 
 .. _class_ScriptLanguage_constant_SCRIPT_NAME_CASING_KEBAB_CASE:
 
@@ -58,7 +58,7 @@ Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSett
 
 :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>` **SCRIPT_NAME_CASING_KEBAB_CASE** = ``3``
 
-Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>` to set the default script name casing to ``kebab-case``.
+Використовується :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>`, щоб установити типовий регістр назви скрипта на ``kebab-case``.
 
 .. _class_ScriptLanguage_constant_SCRIPT_NAME_CASING_CAMEL_CASE:
 
@@ -66,7 +66,7 @@ Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSett
 
 :ref:`ScriptNameCasing<enum_ScriptLanguage_ScriptNameCasing>` **SCRIPT_NAME_CASING_CAMEL_CASE** = ``4``
 
-Used by :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>` to set the default script name casing to ``camelCase``.
+Використовується :ref:`ProjectSettings.editor/naming/script_name_casing<class_ProjectSettings_property_editor/naming/script_name_casing>`, щоб установити типовий регістр назви скрипта на ``camelCase``.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

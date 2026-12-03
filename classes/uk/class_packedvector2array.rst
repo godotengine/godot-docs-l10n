@@ -29,7 +29,7 @@ PackedVector2Array
 Посібники
 ------------------
 
-- `Навігація на основі сітки з AStarGrid2D Демонстрація <https://godotengine.org/asset-library/asset/2723>`__
+- `Навігація на основі сітки з AStarGrid2D Демонстрація <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -363,7 +363,7 @@ Constructs a **PackedVector2Array** як копія даної **PackedVector2Ar
 
 |void| **remove_at**\ (\ index\: :ref:`int<class_int>`\ ) :ref:`🔗<class_PackedVector2Array_method_remove_at>`
 
-Removes an element from the array by index. If ``index`` is out-of-bounds or negative, this method fails.
+Видаляє елемент із масиву за індексом. Якщо ``index`` виходить за межі масиву або є від’ємним, метод завершується невдачею.
 
 .. rst-class:: classref-item-separator
 

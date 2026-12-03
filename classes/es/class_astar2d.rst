@@ -23,7 +23,7 @@ Véase :ref:`AStar3D<class_AStar3D>` para obtener una explicación más detallad
 Tutoriales
 --------------------
 
-- `Demo de Navegación basada en cuadrícula con AStarGrid2D <https://godotengine.org/asset-library/asset/2723>`__
+- `Demo de Navegación basada en cuadrícula con AStarGrid2D <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

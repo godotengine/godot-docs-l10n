@@ -23,7 +23,7 @@ Questa classe di array di texture consente di utilizzare una texture di array 2D
 Tutorial
 ----------------
 
-- `Demo di texture di calcolo <https://godotengine.org/asset-library/asset/2764>`__
+- `Demo di texture di calcolo <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. |virtual| replace:: :abbr:`virtual (Questo metodo dovrebbe solitamente essere sovrascritto dall'utente per aver un effetto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

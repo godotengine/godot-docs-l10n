@@ -3121,7 +3121,7 @@ enum **ViewportScaling3DMode**: :ref:`🔗<enum_RenderingServer_ViewportScaling3
 
 :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>` **VIEWPORT_SCALING_3D_MODE_BILINEAR** = ``0``
 
-Utiliza el escalado bilineal para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` darán como resultado un submuestreo, mientras que los valores mayores que ``1.0`` darán como resultado un sobremuestreo. Un valor de ``1.0`` desactiva el escalado.
+Utiliza el escalado bilineal para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` darán como resultado un submuestreo, mientras que los valores mayores que ``1.0`` darán como resultado un supermuestreo. Un valor de ``1.0`` desactiva el escalado.
 
 .. _class_RenderingServer_constant_VIEWPORT_SCALING_3D_MODE_FSR:
 
@@ -3129,7 +3129,7 @@ Utiliza el escalado bilineal para el búfer 3D del viewport. La cantidad de esca
 
 :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>` **VIEWPORT_SCALING_3D_MODE_FSR** = ``1``
 
-Utiliza el upscaling AMD FidelityFX Super Resolution 1.0 para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando FSR. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará el submuestreo bilineal. Un valor de ``1.0`` desactiva el escalado.
+Utiliza el upscaling AMD FidelityFX Super Resolution 1.0 para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando FSR. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` desactiva el escalado.
 
 .. _class_RenderingServer_constant_VIEWPORT_SCALING_3D_MODE_FSR2:
 
@@ -3137,7 +3137,7 @@ Utiliza el upscaling AMD FidelityFX Super Resolution 1.0 para el búfer 3D del v
 
 :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>` **VIEWPORT_SCALING_3D_MODE_FSR2** = ``2``
 
-Utiliza el upscaling AMD FidelityFX Super Resolution 2.2 para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando FSR2. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará el submuestreo bilineal. Un valor de ``1.0`` utilizará FSR2 a resolución nativa como una solución TAA.
+Utiliza el upscaling AMD FidelityFX Super Resolution 2.2 para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando FSR2. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` utilizará FSR2 a resolución nativa como una solución TAA.
 
 .. _class_RenderingServer_constant_VIEWPORT_SCALING_3D_MODE_METALFX_SPATIAL:
 
@@ -3145,7 +3145,7 @@ Utiliza el upscaling AMD FidelityFX Super Resolution 2.2 para el búfer 3D del v
 
 :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>` **VIEWPORT_SCALING_3D_MODE_METALFX_SPATIAL** = ``3``
 
-Utiliza el upscaling espacial MetalFX para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando MetalFX. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará el submuestreo bilineal. Un valor de ``1.0`` desactiva el escalado.
+Utiliza el upscaling espacial MetalFX para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando MetalFX. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` desactiva el escalado.
 
 \ **Nota:** Solo se admite cuando se utiliza el controlador de renderizado Metal, lo que limita este modo de escalado a macOS e iOS.
 
@@ -3155,7 +3155,7 @@ Utiliza el upscaling espacial MetalFX para el búfer 3D del viewport. La cantida
 
 :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>` **VIEWPORT_SCALING_3D_MODE_METALFX_TEMPORAL** = ``4``
 
-Utiliza el upscaling temporal MetalFX para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando MetalFX. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará el submuestreo bilineal. Un valor de ``1.0`` utilizará MetalFX a resolución nativa como una solución TAA.
+Utiliza el upscaling temporal MetalFX para el búfer 3D del viewport. La cantidad de escalado se puede establecer utilizando :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores menores que ``1.0`` harán que el viewport se escale utilizando MetalFX. Los valores mayores que ``1.0`` no son compatibles y, en su lugar, se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` utilizará MetalFX a resolución nativa como una solución TAA.
 
 \ **Nota:** Solo se admite cuando se utiliza el controlador de renderizado Metal, lo que limita este modo de escalado a macOS e iOS.
 
@@ -3165,9 +3165,9 @@ Utiliza el upscaling temporal MetalFX para el búfer 3D del viewport. La cantida
 
 :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>` **VIEWPORT_SCALING_3D_MODE_NEAREST** = ``5``
 
-Use nearest-neighbor filtering for the viewport's 3D buffer. This looks crisper than :ref:`VIEWPORT_SCALING_3D_MODE_BILINEAR<class_RenderingServer_constant_VIEWPORT_SCALING_3D_MODE_BILINEAR>` and has no additional rendering cost. The amount of scaling can be set using :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Values greater than ``1.0`` are not supported and bilinear downsampling will be used instead. A value of ``1.0`` disables scaling.
+Utiliza el filtrado por vecino más cercano para el búfer 3D del viewport. Esto ofrece una imagen más nítida que :ref:`VIEWPORT_SCALING_3D_MODE_BILINEAR<class_RenderingServer_constant_VIEWPORT_SCALING_3D_MODE_BILINEAR>` y no supone ningún coste adicional de renderizado. La cantidad de escalado se puede establecer mediante :ref:`Viewport.scaling_3d_scale<class_Viewport_property_scaling_3d_scale>`. Los valores superiores a ``1.0`` no son compatibles y, en su lugar, se utilizará una reducción de muestreo bilineal. Un valor de ``1.0`` desactiva el escalado.
 
-\ **Note:** When using the **Nearest** scaling mode, to avoid uneven pixel scaling, it's highly recommended to use a value equal to an integer divisor with a dividend of ``1``. For example, it's best to use a scale of ``0.5`` (1/2), ``0.3333`` (1/3), ``0.25`` (1/4), ``0.2`` (1/5), and so on.
+\ **Nota:** Al utilizar el modo de escalado **Nearest**, para evitar un escalado desigual de los píxeles, se recomienda encarecidamente utilizar un valor que sea el resultado de dividir ``1`` entre un número entero. Por ejemplo, es preferible utilizar una escala de ``0.5`` (1/2), ``0.3333`` (1/3), ``0.25`` (1/4), ``0.2`` (1/5), etc.
 
 .. _class_RenderingServer_constant_VIEWPORT_SCALING_3D_MODE_MAX:
 
@@ -3411,7 +3411,7 @@ enum **ViewportMSAA**: :ref:`🔗<enum_RenderingServer_ViewportMSAA>`
 
 :ref:`ViewportMSAA<enum_RenderingServer_ViewportMSAA>` **VIEWPORT_MSAA_DISABLED** = ``0``
 
-Multisample antialiasing for 3D is disabled. This is the default value, and also the fastest setting.
+El antialiasing multimuestra para 3D está desactivado. Este es el valor predeterminado, y también la configuración más rápida.
 
 .. _class_RenderingServer_constant_VIEWPORT_MSAA_2X:
 
@@ -11665,7 +11665,7 @@ Sets a boot image. The ``color`` defines the background color. The value of ``sc
 
 |void| **set_boot_image_with_stretch**\ (\ image\: :ref:`Image<class_Image>`, color\: :ref:`Color<class_Color>`, stretch_mode\: :ref:`SplashStretchMode<enum_RenderingServer_SplashStretchMode>`, use_filter\: :ref:`bool<class_bool>` = true\ ) :ref:`🔗<class_RenderingServer_method_set_boot_image_with_stretch>`
 
-Sets a boot image. The ``color`` defines the background color. The value of ``stretch_mode`` indicates how the image will be stretched (see :ref:`SplashStretchMode<enum_RenderingServer_SplashStretchMode>` for possible values). If ``use_filter`` is ``true``, the image will be scaled with linear interpolation. If ``use_filter`` is ``false``, the image will be scaled with nearest-neighbor interpolation.
+Establece una imagen de arranque. El parámetro ``color`` define el color de fondo. El valor de ``stretch_mode`` indica cómo se ajustará la imagen (consulta :ref:`SplashStretchMode<enum_RenderingServer_SplashStretchMode>` para ver los valores posibles). Si ``use_filter`` es ``true``, la imagen se escalará mediante interpolación lineal. Si ``use_filter`` es ``false``, la imagen se escalará mediante interpolación por vecino más cercano.
 
 .. rst-class:: classref-item-separator
 
@@ -12760,7 +12760,7 @@ Establece la medición para el ``viewport`` RID dado (obtenido usando :ref:`View
 
 |void| **viewport_set_msaa_2d**\ (\ viewport\: :ref:`RID<class_RID>`, msaa\: :ref:`ViewportMSAA<enum_RenderingServer_ViewportMSAA>`\ ) :ref:`🔗<class_RenderingServer_method_viewport_set_msaa_2d>`
 
-Establece el modo de antialiasing multisample para 2D/Canvas en el ``viewport`` RID especificado. Equivalente a :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_2d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_2d>` o :ref:`Viewport.msaa_2d<class_Viewport_property_msaa_2d>`.
+Establece el modo de antialiasing multimuestra para 2D/Canvas en el ``viewport`` RID especificado. Equivalente a :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_2d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_2d>` o :ref:`Viewport.msaa_2d<class_Viewport_property_msaa_2d>`.
 
 .. rst-class:: classref-item-separator
 
@@ -12772,7 +12772,7 @@ Establece el modo de antialiasing multisample para 2D/Canvas en el ``viewport`` 
 
 |void| **viewport_set_msaa_3d**\ (\ viewport\: :ref:`RID<class_RID>`, msaa\: :ref:`ViewportMSAA<enum_RenderingServer_ViewportMSAA>`\ ) :ref:`🔗<class_RenderingServer_method_viewport_set_msaa_3d>`
 
-Establece el modo de antialiasing multisample para 3D en el ``viewport`` RID especificado. Equivalente a :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` o :ref:`Viewport.msaa_3d<class_Viewport_property_msaa_3d>`.
+Establece el modo de antialiasing multimuestra para 3D en el ``viewport`` RID especificado. Equivalente a :ref:`ProjectSettings.rendering/anti_aliasing/quality/msaa_3d<class_ProjectSettings_property_rendering/anti_aliasing/quality/msaa_3d>` o :ref:`Viewport.msaa_3d<class_Viewport_property_msaa_3d>`.
 
 .. rst-class:: classref-item-separator
 
@@ -12858,7 +12858,7 @@ Si es ``true``, renderiza el contenido del viewport directamente en la pantalla.
 
 |void| **viewport_set_scaling_3d_mode**\ (\ viewport\: :ref:`RID<class_RID>`, scaling_3d_mode\: :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>`\ ) :ref:`🔗<class_RenderingServer_method_viewport_set_scaling_3d_mode>`
 
-Sets the 3D resolution scaling mode. Bilinear scaling renders at different resolution to either undersample or supersample the viewport. FidelityFX Super Resolution 1.0, abbreviated to FSR, is an upscaling technology that produces high quality images at fast framerates by using a spatially aware upscaling algorithm. FSR is slightly more expensive than bilinear, but it produces significantly higher image quality. FSR should be used where possible.
+Establece el modo de escalado de la resolución 3D. El escalado bilineal renderiza a una resolución diferente para submuestrear o supermuestrear el viewport. FidelityFX Super Resolution 1.0, abreviado como FSR, es una tecnología de reescalado que genera imágenes de alta calidad con una alta tasa de fotogramas mediante el uso de un algoritmo de reescalado que tiene en cuenta la información espacial. FSR tiene un coste de rendimiento ligeramente superior al del escalado bilineal, pero ofrece una calidad de imagen significativamente mejor. Se recomienda utilizar FSR siempre que sea posible.
 
 .. rst-class:: classref-item-separator
 
@@ -12870,9 +12870,9 @@ Sets the 3D resolution scaling mode. Bilinear scaling renders at different resol
 
 |void| **viewport_set_scaling_3d_scale**\ (\ viewport\: :ref:`RID<class_RID>`, scale\: :ref:`float<class_float>`\ ) :ref:`🔗<class_RenderingServer_method_viewport_set_scaling_3d_scale>`
 
-Scales the 3D render buffer based on the viewport size uses an image filter specified in :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>` to scale the output image to the full viewport size. Values lower than ``1.0`` can be used to speed up 3D rendering at the cost of quality (undersampling). Values greater than ``1.0`` are only valid for bilinear mode and can be used to improve 3D rendering quality at a high performance cost (supersampling). See also :ref:`ViewportMSAA<enum_RenderingServer_ViewportMSAA>` for multi-sample antialiasing, which is significantly cheaper but only smoothens the edges of polygons.
+Escala el búfer de renderizado 3D en función del tamaño del viewport y utiliza un filtro de imagen especificado en :ref:`ViewportScaling3DMode<enum_RenderingServer_ViewportScaling3DMode>` para ajustar la imagen de salida al tamaño completo del viewport. Los valores inferiores a ``1.0`` pueden utilizarse para acelerar el renderizado 3D a costa de la calidad (submuestreo). Los valores superiores a ``1.0`` solo son válidos en el modo bilineal y pueden utilizarse para mejorar la calidad del renderizado 3D a costa de un mayor rendimiento (supermuestreo). Consulta también :ref:`ViewportMSAA<enum_RenderingServer_ViewportMSAA>` para obtener información sobre el antialiasing multimuestra, que tiene un coste de rendimiento significativamente menor, pero solo suaviza los bordes de los polígonos.
 
-When using FSR upscaling, AMD recommends exposing the following values as preset options to users "Ultra Quality: 0.77", "Quality: 0.67", "Balanced: 0.59", "Performance: 0.5" instead of exposing the entire scale.
+Al utilizar el reescalado FSR, AMD recomienda ofrecer a los usuarios los siguientes valores como opciones preestablecidas, en lugar de permitirles ajustar libremente toda la escala: «Calidad Ultra: 0.77», «Calidad: 0.67», «Balanceado: 0.59», «Rendimiento: 0.5».
 
 .. rst-class:: classref-item-separator
 

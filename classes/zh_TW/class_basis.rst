@@ -51,13 +51,13 @@ Basis
 
 - :doc:`使用 3D 變換 <../tutorials/3d/using_transforms>`
 
-- `矩陣變換示範 <https://godotengine.org/asset-library/asset/2787>`__
+- `矩陣變換示範 <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `3D 平台跳躍示範 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳躍示範 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `3D 體素示範 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `2.5D 遊戲示範 <https://godotengine.org/asset-library/asset/2783>`__
+- `2.5D 遊戲示範 <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

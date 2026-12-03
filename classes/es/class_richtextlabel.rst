@@ -33,9 +33,9 @@ Tutoriales
 
 - :doc:`BBCode en RichTextLabel <../tutorials/ui/bbcode_in_richtextlabel>`
 
-- `Demostración de etiqueta de texto enriquecido con BBCode <https://godotengine.org/asset-library/asset/2774>`__
+- `Demostración de etiqueta de texto enriquecido con BBCode <https://store.godotengine.org/asset/godot-foundation/rich-text-label-with-bbcode-demo/>`__
 
-- `Demo de Prueba de Sistema Operativo <https://godotengine.org/asset-library/asset/2789>`__
+- `Demo de prueba de sistema operativo <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -26,7 +26,7 @@ Label
 Обучающие материалы
 --------------------------------------
 
-- `2D Dodge The Creeps Демо <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps Демо <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -342,7 +342,7 @@ Label
 - |void| **set_maximum_font_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_maximum_font_size**\ (\ )
 
-The maximum font size used when :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` is enabled. If :ref:`minimum_font_size<class_Label_property_minimum_font_size>` is greater than :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, the minimum font size takes precedence.
+Максимальный размер шрифта, используемый при включённом параметре :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>`. Если :ref:`minimum_font_size<class_Label_property_minimum_font_size>` больше, чем :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, приоритет имеет минимальный размер шрифта.
 
 .. rst-class:: classref-item-separator
 
@@ -359,7 +359,7 @@ The maximum font size used when :ref:`resize_font_to_fit<class_Label_property_re
 - |void| **set_minimum_font_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_minimum_font_size**\ (\ )
 
-The minimum font size used when :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` is enabled. Also determines the minimum vertical size of this **Label**, potentially used by a parent :ref:`Container<class_Container>`. If :ref:`minimum_font_size<class_Label_property_minimum_font_size>` is greater than :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, the minimum font size takes precedence.
+Минимальный размер шрифта, используемый при включённом параметре :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>`. Также определяет минимальный вертикальный размер данного **Label**, который может учитываться родительским :ref:`Container<class_Container>`. Если значение :ref:`minimum_font_size<class_Label_property_minimum_font_size>` превышает :ref:`maximum_font_size<class_Label_property_maximum_font_size>`, приоритет отдаётся минимальному размеру шрифта.
 
 .. rst-class:: classref-item-separator
 
@@ -393,7 +393,7 @@ The minimum font size used when :ref:`resize_font_to_fit<class_Label_property_re
 - |void| **set_resize_font_to_fit**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_resize_font_to_fit_enabled**\ (\ )
 
-If ``true``, the text size will automatically shrink or grow to fit within the node's bounding rectangle. It will pick the largest font size between :ref:`minimum_font_size<class_Label_property_minimum_font_size>` and :ref:`maximum_font_size<class_Label_property_maximum_font_size>` that doesn't cause the text to be truncated.
+Если установлено значение ``true``, размер текста будет автоматически уменьшаться или увеличиваться так, чтобы текст помещался в ограничивающий прямоугольник узла. Будет выбран максимально возможный размер шрифта (в диапазоне между :ref:`minimum_font_size<class_Label_property_minimum_font_size>` и :ref:`maximum_font_size<class_Label_property_maximum_font_size>`), при котором текст не будет обрезаться.
 
 .. rst-class:: classref-item-separator
 
@@ -649,7 +649,7 @@ If ``true``, the text size will automatically shrink or grow to fit within the n
 
 :ref:`int<class_int>` **get_rendered_font_size**\ (\ ) |const| :ref:`🔗<class_Label_method_get_rendered_font_size>`
 
-Returns the font size that is currently used for rendering. When :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>` is enabled, this returns the automatically calculated font size. Otherwise, it returns the theme font size.
+Возвращает размер шрифта, который в данный момент используется для отрисовки. Если включен параметр :ref:`resize_font_to_fit<class_Label_property_resize_font_to_fit>`, возвращается автоматически вычисленный размер шрифта. В противном случае возвращается размер шрифта, заданный в теме оформления.
 
 .. rst-class:: classref-item-separator
 

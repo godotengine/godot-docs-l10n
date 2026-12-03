@@ -19,11 +19,11 @@ MultiplayerPeer
 Описание
 ----------------
 
-Manages the connection with one or more remote peers acting as server or client and assigning unique IDs to each of them. See also :ref:`MultiplayerAPI<class_MultiplayerAPI>`.
+Управляет соединением с одним или несколькими удаленными узлами (пирами), выступая в роли сервера или клиента, и присваивает каждому из них уникальный идентификатор. См. также :ref:`MultiplayerAPI<class_MultiplayerAPI>`.
 
-\ **Note:** The :ref:`MultiplayerAPI<class_MultiplayerAPI>` protocol is an implementation detail and isn't meant to be used by non-Godot servers. It may change without notice.
+\ **Примечание:** Протокол :ref:`MultiplayerAPI<class_MultiplayerAPI>` является деталью реализации и не предназначен для использования серверами, созданными вне Godot. Он может быть изменен без предварительного уведомления.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта для Android убедитесь, что в настройках экспорта включено разрешение ``INTERNET`` — это необходимо сделать до экспорта проекта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-introduction-group
 

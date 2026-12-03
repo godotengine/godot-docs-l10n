@@ -27,7 +27,7 @@ AudioEffectSpectrumAnalyzerInstance
 
 - :doc:`Аудіоефекти <../tutorials/audio/audio_effects>`
 
-- `Демонстрація візуалізатора аудіоспектру <https://godotengine.org/asset-library/asset/2762>`__
+- `Демонстрація візуалізатора аудіоспектру <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

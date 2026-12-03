@@ -38,7 +38,7 @@ Tutoriales
 
 - :doc:`Optimización mediante MultiMeshes <../tutorials/performance/using_multimesh>`
 
-- :doc:`Animating thousands of fish with MultiMeshInstance <../tutorials/performance/vertex_animation/animating_thousands_of_fish>`
+- :doc:`Animar de miles de peces con MultiMeshInstance <../tutorials/performance/vertex_animation/animating_thousands_of_fish>`
 
 .. rst-class:: classref-reftable-group
 

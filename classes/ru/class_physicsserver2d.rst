@@ -497,9 +497,9 @@ enum **AreaParameter**: :ref:`🔗<enum_PhysicsServer2D_AreaParameter>`
 
 :ref:`AreaParameter<enum_PhysicsServer2D_AreaParameter>` **AREA_PARAM_GRAVITY_POINT_UNIT_DISTANCE** = ``4``
 
-Constant to set/get the distance at which the gravity strength is equal to the gravity controlled by :ref:`AREA_PARAM_GRAVITY<class_PhysicsServer2D_constant_AREA_PARAM_GRAVITY>`. For example, on a planet 100 pixels in radius with a surface gravity of 4.0 px/s², set the gravity to 4.0 and the unit distance to 100.0. The gravity will have falloff according to the inverse square law, so in the example, at 200 pixels from the center the gravity will be 1.0 px/s² (twice the distance, 1/4th the gravity), at 50 pixels it will be 16.0 px/s² (half the distance, 4× the gravity), and so on.
+Константа, позволяющая задать или получить расстояние, на котором сила гравитации равна значению, определяемому параметром :ref:`AREA_PARAM_GRAVITY<class_PhysicsServer2D_constant_AREA_PARAM_GRAVITY>`. Например, если у вас есть планета радиусом 100 пикселей, на поверхности которой гравитация составляет 4,0 пикс/с², установите значение гравитации равным 4,0, а эталонное расстояние — 100,0. Сила гравитации будет убывать согласно закону обратных квадратов: в данном примере на расстоянии 200 пикселей от центра она составит 1,0 пикс/с² (расстояние увеличилось вдвое — гравитация уменьшилась в 4 раза), а на расстоянии 50 пикселей — 16,0 пикс/с² (расстояние уменьшилось вдвое — гравитация увеличилась в 4 раза) и так далее.
 
-The above is true only when the unit distance is a positive number. When the unit distance is set to 0.0, the gravity will be constant regardless of distance. The default value of this parameter is ``0.0``.
+Это правило действует только в том случае, если эталонное расстояние — положительное число. Если же установить его равным 0,0, гравитация будет оставаться постоянной независимо от расстояния. По умолчанию этот параметр равен ``0.0``.
 
 .. _class_PhysicsServer2D_constant_AREA_PARAM_LINEAR_DAMP_OVERRIDE_MODE:
 

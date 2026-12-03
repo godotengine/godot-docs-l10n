@@ -29,7 +29,7 @@ Raycast представляє промінь від його початку д�
 
 - :doc:`Рей-розміщення <../tutorials/physics/ray-casting>`
 
-- `Демонстрація 3D вокселів <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

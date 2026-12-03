@@ -14,60 +14,60 @@ AnimationNodeOneShot
 Описание
 ----------------
 
-A resource to add to an :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`. This animation node will execute a sub-animation and return once it finishes. Blend times for fading in and out can be customized, as well as filters.
+Ресурс, который можно добавить в :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`. Этот узел анимации выполняет вложенную анимацию и завершает работу по её окончании. Можно настроить время плавного появления и исчезновения (fading in/out), а также применить фильтры.
 
-After setting the request and changing the animation playback, the one-shot node automatically clears the request on the next process frame by setting its ``request`` value to :ref:`ONE_SHOT_REQUEST_NONE<class_AnimationNodeOneShot_constant_ONE_SHOT_REQUEST_NONE>`.
+После подачи запроса и запуска воспроизведения анимации узел «однократного выполнения» (one-shot node) автоматически сбрасывает запрос на следующем кадре обработки, устанавливая значение ``request`` в :ref:`ONE_SHOT_REQUEST_NONE<class_AnimationNodeOneShot_constant_ONE_SHOT_REQUEST_NONE>`.
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    # Play child animation connected to "shot" port.
+    # Запустите дочернюю анимацию, подключенную к порту «shot».
     animation_tree.set("parameters/OneShot/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE)
-    # Alternative syntax (same result as above).
+    # Альтернативный синтаксис (результат тот же, что и выше).
     animation_tree["parameters/OneShot/request"] = AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE
 
-    # Abort child animation connected to "shot" port.
+    # Прервать дочернюю анимацию, связанную с портом «shot».
     animation_tree.set("parameters/OneShot/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_ABORT)
-    # Alternative syntax (same result as above).
+    # Альтернативный синтаксис (результат тот же, что и выше).
     animation_tree["parameters/OneShot/request"] = AnimationNodeOneShot.ONE_SHOT_REQUEST_ABORT
 
-    # Abort child animation with fading out connected to "shot" port.
+    # Прервать дочернюю анимацию с эффектом постепенного исчезновения, связанную с портом «shot».
     animation_tree.set("parameters/OneShot/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_FADE_OUT)
-    # Alternative syntax (same result as above).
+    # Альтернативный синтаксис (результат тот же, что и выше).
     animation_tree["parameters/OneShot/request"] = AnimationNodeOneShot.ONE_SHOT_REQUEST_FADE_OUT
 
-    # Get current state (read-only).
+    # Получить текущее состояние (только для чтения).
     animation_tree.get("parameters/OneShot/active")
-    # Alternative syntax (same result as above).
+    # Альтернативный синтаксис (результат тот же, что и выше).
     animation_tree["parameters/OneShot/active"]
 
-    # Get current internal state (read-only).
+    # Получить текущее внутреннее состояние (только для чтения).
     animation_tree.get("parameters/OneShot/internal_active")
-    # Alternative syntax (same result as above).
+    # Альтернативный синтаксис (результат тот же, что и выше).
     animation_tree["parameters/OneShot/internal_active"]
 
  .. code-tab:: csharp
 
-    // Play child animation connected to "shot" port.
+    // Запустите дочернюю анимацию, подключенную к порту «shot».
     animationTree.Set("parameters/OneShot/request", (int)AnimationNodeOneShot.OneShotRequest.Fire);
 
-    // Abort child animation connected to "shot" port.
+    // Прервать дочернюю анимацию, связанную с портом «shot».
     animationTree.Set("parameters/OneShot/request", (int)AnimationNodeOneShot.OneShotRequest.Abort);
 
-    // Abort child animation with fading out connected to "shot" port.
+    // Прервать дочернюю анимацию с эффектом постепенного исчезновения, связанную с портом «shot».
     animationTree.Set("parameters/OneShot/request", (int)AnimationNodeOneShot.OneShotRequest.FadeOut);
 
-    // Get current state (read-only).
+    // Получить текущее состояние (только для чтения).
     animationTree.Get("parameters/OneShot/active");
 
-    // Get current internal state (read-only).
+    // Получить текущее внутреннее состояние (только для чтения).
     animationTree.Get("parameters/OneShot/internal_active");
 
 
 
-Optionally, signals can be used by setting an :ref:`AnimationNodeObserverOneShot<class_AnimationNodeObserverOneShot>` through :ref:`AnimationTree<class_AnimationTree>`.
+При необходимости можно использовать сигналы, задав :ref:`AnimationNodeObserverOneShot<class_AnimationNodeObserverOneShot>` через :ref:`AnimationTree<class_AnimationTree>`.
 
 
 .. tabs::
@@ -91,7 +91,7 @@ Optionally, signals can be used by setting an :ref:`AnimationNodeObserverOneShot
 
 - :doc:`Использование дерева анимации <../tutorials/animation/animation_tree>`
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

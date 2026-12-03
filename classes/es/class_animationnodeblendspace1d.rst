@@ -14,15 +14,15 @@ Un conjunto de :ref:`AnimationRootNode<class_AnimationRootNode>`\ s colocados en
 Descripción
 ----------------------
 
-A resource used by :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`.
+Un recurso utilizado por :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`.
 
-\ **AnimationNodeBlendSpace1D** represents a virtual axis on which any type of :ref:`AnimationRootNode<class_AnimationRootNode>`\ s can be added using :ref:`add_blend_point()<class_AnimationNodeBlendSpace1D_method_add_blend_point>`. Outputs the linear blend of the two :ref:`AnimationRootNode<class_AnimationRootNode>`\ s adjacent to the current value.
+\ **AnimationNodeBlendSpace1D** representa un eje virtual al que se pueden añadir :ref:`AnimationRootNode<class_AnimationRootNode>` de cualquier tipo mediante :ref:`add_blend_point()<class_AnimationNodeBlendSpace1D_method_add_blend_point>`. Genera una mezcla lineal de los dos :ref:`AnimationRootNode<class_AnimationRootNode>` adyacentes al valor actual.
 
-You can set the extents of the axis with :ref:`min_space<class_AnimationNodeBlendSpace1D_property_min_space>` and :ref:`max_space<class_AnimationNodeBlendSpace1D_property_max_space>`.
+Puede establecer los límites del eje mediante :ref:`min_space<class_AnimationNodeBlendSpace1D_property_min_space>` y :ref:`max_space<class_AnimationNodeBlendSpace1D_property_max_space>`.
 
 
 
-Optionally, signals can be used by setting an :ref:`AnimationNodeObserverBlendSpace<class_AnimationNodeObserverBlendSpace>` through :ref:`AnimationTree<class_AnimationTree>`.
+Opcionalmente, se pueden utilizar señales estableciendo un :ref:`AnimationNodeObserverBlendSpace<class_AnimationNodeObserverBlendSpace>` mediante :ref:`AnimationTree<class_AnimationTree>`.
 
 
 .. tabs::

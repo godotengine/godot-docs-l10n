@@ -27,9 +27,9 @@ Camera2D
 Посібники
 ------------------
 
-- `Демонстрація 2D-платформера <https://godotengine.org/asset-library/asset/2727>`__
+- `Демонстрація 2D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `2D ізометрична демонстрація <https://godotengine.org/asset-library/asset/2718>`__
+- `2D ізометрична демонстрація <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

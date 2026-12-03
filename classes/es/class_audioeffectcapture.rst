@@ -114,9 +114,9 @@ Devuelve ``true`` si al menos ``frames`` muestras están disponibles para leer e
 
 |void| **clear_buffer**\ (\ ) :ref:`🔗<class_AudioEffectCapture_method_clear_buffer>`
 
-Borra el búfer circular interno.
+Vacía el búfer circular interno.
 
-\ **Nota:** Llamar a esto durante una captura puede causar la pérdida de muestras, lo que provocaría chasquidos en la reproducción.
+\ **Nota:** Llamar a esto durante una captura puede causar la pérdida de muestras, lo que provoca chasquidos en la reproducción.
 
 .. rst-class:: classref-item-separator
 

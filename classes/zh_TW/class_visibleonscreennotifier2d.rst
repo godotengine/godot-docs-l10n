@@ -27,7 +27,7 @@ VisibleOnScreenNotifier2D
 教學
 ----
 
-- `2D Dodge The Creeps 範例 <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps 範例 <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

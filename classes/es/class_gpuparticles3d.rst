@@ -25,9 +25,9 @@ Tutoriales
 
 - :doc:`Sistemas de partículas (3D) <../tutorials/3d/particles/index>`
 
-- :doc:`Controlar miles de peces con Partículas <../tutorials/performance/vertex_animation/controlling_thousands_of_fish>`
+- :doc:`Controlar miles de peces con partículas <../tutorials/performance/vertex_animation/controlling_thousands_of_fish>`
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

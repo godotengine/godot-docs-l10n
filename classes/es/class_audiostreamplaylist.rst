@@ -14,14 +14,14 @@ AudioStreamPlaylist
 Descripción
 ----------------------
 
-Un flujo de audio que pueda reproducir sub-streams en secuencia. Las retransmisiones pueden añadirse a la lista de reproducción con :ref:`set_list_stream()<class_AudioStreamPlaylist_method_set_list_stream>`, y barajar con :ref:`shuffle<class_AudioStreamPlaylist_property_shuffle>`.
+Un flujo de audio que pueda reproducir subflujos en secuencia. Las retransmisiones pueden añadirse a la lista de reproducción con :ref:`set_list_stream()<class_AudioStreamPlaylist_method_set_list_stream>`, y barajar con :ref:`shuffle<class_AudioStreamPlaylist_property_shuffle>`.
 
 .. rst-class:: classref-introduction-group
 
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 .. rst-class:: classref-reftable-group
 

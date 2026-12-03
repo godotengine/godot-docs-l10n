@@ -35,9 +35,9 @@ Transform2D
 
 - :doc:`Матрицы и преобразования <../tutorials/math/matrices_and_transforms>`
 
-- `Демонстрация матричных преобразований <https://godotengine.org/asset-library/asset/2787>`__
+- `Демонстрация матричных преобразований <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `Демонстрация игры 2.5D <https://godotengine.org/asset-library/asset/2783>`__
+- `Демонстрация игры 2.5D <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

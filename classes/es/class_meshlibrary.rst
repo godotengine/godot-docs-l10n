@@ -21,9 +21,9 @@ Una biblioteca de mallas. Contiene una lista de recursos de :ref:`Mesh<class_Mes
 Tutoriales
 --------------------
 
-- `Demo de Personaje Cinemático en 3D <https://godotengine.org/asset-library/asset/2739>`__
+- `Demo de Personaje Cinemático en 3D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Demo de Plataformas en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo de Plataformas en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

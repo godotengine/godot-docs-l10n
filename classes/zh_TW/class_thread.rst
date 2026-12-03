@@ -33,7 +33,7 @@ Thread
 
 - :doc:`執行緒安全的 API <../tutorials/performance/thread_safe_apis>`
 
-- `3D 體素示範 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

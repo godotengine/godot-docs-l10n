@@ -282,34 +282,34 @@ Voir aussi :ref:`@GlobalScope.PROPERTY_HINT_DIR<class_@GlobalScope_constant_PROP
 
 **@export_enum**\ (\ names\: :ref:`String<class_String>`, ...\ ) |vararg| :ref:`🔗<class_@GDScript_annotation_@export_enum>`
 
-Export an :ref:`int<class_int>`, :ref:`String<class_String>`, :ref:`StringName<class_StringName>`, :ref:`Array<class_Array>`\ \[:ref:`int<class_int>`\ \], :ref:`Array<class_Array>`\ \[:ref:`String<class_String>`\ \], :ref:`Array<class_Array>`\ \[:ref:`StringName<class_StringName>`\ \], :ref:`PackedByteArray<class_PackedByteArray>`, :ref:`PackedInt32Array<class_PackedInt32Array>`, :ref:`PackedInt64Array<class_PackedInt64Array>`, or :ref:`PackedStringArray<class_PackedStringArray>` property as an enumerated list of options (or an array of options). If the property is an :ref:`int<class_int>`, then the index of the value is stored, in the same order the values are provided. You can add explicit values using a colon. If the property is a :ref:`String<class_String>`, then the value is stored.
+Exportez une propriété :ref:`int<class_int>`, :ref:`String<class_String>`, :ref:`Array<class_Array>`\ \[:ref:`int<class_int>`\ \], :ref:`Array<class_Array>`\ \[:ref:`String<class_String>`\ \], :ref:`Array<class_Array>`\ \[:ref:`StringName<class_StringName>`\ \], :ref:`PackedByteArray<class_PackedByteArray>`, :ref:`PackedInt32Array<class_PackedInt32Array>`, :ref:`PackedInt64Array<class_PackedInt64Array>` ou :ref:`PackedStringArray<class_PackedStringArray>` sous forme de liste énumérée d'options (ou de tableau d'options). Si la propriété est un :ref:`int<class_int>`, l'index de la valeur est stocké, dans le même ordre que les valeurs fournies. Vous pouvez ajouter des valeurs explicites à l'aide de deux points. Si la propriété est un :ref:`String<class_String>`, la valeur est stockée.
 
-See also :ref:`@GlobalScope.PROPERTY_HINT_ENUM<class_@GlobalScope_constant_PROPERTY_HINT_ENUM>`.
-
-::
-
-    @export_enum("Warrior", "Magician", "Thief") var character_class: int
-    @export_enum("Slow:30", "Average:60", "Very Fast:200") var character_speed: int
-    @export_enum("Rebecca", "Mary", "Leah") var character_name: String
-
-    @export_enum("Sword", "Spear", "Mace") var character_items: Array[int]
-    @export_enum("double_jump", "climb", "dash") var character_skills: Array[String]
-
-If you want to set an initial value, you must specify it explicitly:
+Voir également :ref:`@GlobalScope.PROPERTY_HINT_ENUM<class_@GlobalScope_constant_PROPERTY_HINT_ENUM>`.
 
 ::
 
-    @export_enum("Rebecca", "Mary", "Leah") var character_name: String = "Rebecca"
+    @export_enum("Guerrier", "Magicien", "Voleur") var classe_personnage: int
+    @export_enum("Lent:30", "Moyen:60", "Très rapide:200") var vitesse_personnage: int
+    @export_enum("Rebecca", "Marie", "Léa") var nom_personnage: String
 
-If you want to use named GDScript enums, then use :ref:`@export<class_@GDScript_annotation_@export>` instead:
+    @export_enum("Épée", "Lance", "Masse") var objets_personnage: Array[int]
+    @export_enum("double_saut", "escalader", "dasher") var competences_personnage: Array[String]
+
+Si vous souhaitez définir une valeur initiale, vous devez la spécifier explicitement :
 
 ::
 
-    enum CharacterName {REBECCA, MARY, LEAH}
-    @export var character_name: CharacterName
+    @export_enum("Rebecca", "Marie", "Léa") var nom_personnage: String = "Rebecca"
 
-    enum CharacterItem {SWORD, SPEAR, MACE}
-    @export var character_items: Array[CharacterItem]
+Si vous souhaitez utiliser des énumérations GDScript nommées, alors utilisez :ref:`@export<class_@GDScript_annotation_@export>` à la place :
+
+::
+
+    enum NomPersonnage {REBECCA, MARIE, LEA}
+    @export var nom_personnage: NomPersonnage 
+
+    enum ObjetPersonnage {EPEE, LANCE, MASSE}
+    @export var objets_personnage: Array[ObjetPersonnage]
 
 .. rst-class:: classref-item-separator
 

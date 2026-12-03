@@ -23,7 +23,7 @@ Un contenedor utilizado para proporcionar a un control hijo barras de desplazami
 Tutoriales
 --------------------
 
-- :doc:`Usar Contenedores <../tutorials/ui/gui_containers>`
+- :doc:`Usar contenedores <../tutorials/ui/gui_containers>`
 
 .. rst-class:: classref-reftable-group
 

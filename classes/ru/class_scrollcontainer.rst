@@ -265,7 +265,7 @@ enum **ScrollHintMode**: :ref:`🔗<enum_ScrollContainer_ScrollHintMode>`
 
 :ref:`ScrollHintMode<enum_ScrollContainer_ScrollHintMode>` **SCROLL_HINT_MODE_LEFT_AND_RIGHT** = ``5``
 
-Scroll hints will be shown on the left and right.
+Слева и справа будут отображаться подсказки для прокрутки.
 
 .. _class_ScrollContainer_constant_SCROLL_HINT_MODE_TOP:
 
@@ -273,7 +273,7 @@ Scroll hints will be shown on the left and right.
 
 :ref:`ScrollHintMode<enum_ScrollContainer_ScrollHintMode>` **SCROLL_HINT_MODE_TOP** = ``6``
 
-Scroll hint will be shown at the top.
+В верхней части будет отображаться подсказка о прокрутке.
 
 .. _class_ScrollContainer_constant_SCROLL_HINT_MODE_BOTTOM:
 
@@ -281,7 +281,7 @@ Scroll hint will be shown at the top.
 
 :ref:`ScrollHintMode<enum_ScrollContainer_ScrollHintMode>` **SCROLL_HINT_MODE_BOTTOM** = ``7``
 
-Scroll hint will be shown at the bottom.
+В нижней части будет отображаться подсказка о прокрутке.
 
 .. _class_ScrollContainer_constant_SCROLL_HINT_MODE_LEFT:
 
@@ -289,7 +289,7 @@ Scroll hint will be shown at the bottom.
 
 :ref:`ScrollHintMode<enum_ScrollContainer_ScrollHintMode>` **SCROLL_HINT_MODE_LEFT** = ``8``
 
-Scroll hint will be shown on the left.
+Подсказка о прокрутке будет отображаться слева.
 
 .. _class_ScrollContainer_constant_SCROLL_HINT_MODE_RIGHT:
 
@@ -297,7 +297,7 @@ Scroll hint will be shown on the left.
 
 :ref:`ScrollHintMode<enum_ScrollContainer_ScrollHintMode>` **SCROLL_HINT_MODE_RIGHT** = ``9``
 
-Scroll hint will be shown on the right.
+Справа будет отображаться подсказка о прокрутке.
 
 .. rst-class:: classref-section-separator
 
@@ -387,9 +387,9 @@ Scroll hint will be shown on the right.
 - |void| **set_scroll_hint_mode**\ (\ value\: :ref:`ScrollHintMode<enum_ScrollContainer_ScrollHintMode>`\ )
 - :ref:`ScrollHintMode<enum_ScrollContainer_ScrollHintMode>` **get_scroll_hint_mode**\ (\ )
 
-The way which scroll hints (indicators that show that the content can still be scrolled in a certain direction) will be shown.
+Способ отображения подсказок прокрутки (индикаторов, указывающих на то, что содержимое можно прокрутить в определенном направлении).
 
-\ **Note:** Modes with perpendicular hints won't be shown if the content can be scrolled both vertically and horizontally.
+\ **Примечание:** Режимы с перпендикулярными подсказками не будут отображаться, если содержимое можно прокручивать как по вертикали, так и по горизонтали.
 
 .. rst-class:: classref-item-separator
 
@@ -630,7 +630,7 @@ The way which scroll hints (indicators that show that the content can still be s
 
 :ref:`int<class_int>` **scrollbar_margin_bottom** = ``-1`` :ref:`🔗<class_ScrollContainer_theme_constant_scrollbar_margin_bottom>`
 
-The bottom margin of the horizontal scrollbar. When negative, uses :ref:`panel<class_ScrollContainer_theme_style_panel>`'s bottom margin.
+Нижний отступ горизонтальной полосы прокрутки. Если значение отрицательное, используется нижний отступ из :ref:`panel<class_ScrollContainer_theme_style_panel>`.
 
 .. rst-class:: classref-item-separator
 
@@ -642,7 +642,7 @@ The bottom margin of the horizontal scrollbar. When negative, uses :ref:`panel<c
 
 :ref:`int<class_int>` **scrollbar_margin_left** = ``-1`` :ref:`🔗<class_ScrollContainer_theme_constant_scrollbar_margin_left>`
 
-The left margin of the horizontal scrollbar. When negative, uses :ref:`panel<class_ScrollContainer_theme_style_panel>`'s left margin.
+Левый отступ горизонтальной полосы прокрутки. Если значение отрицательное, используется левый отступ из :ref:`panel<class_ScrollContainer_theme_style_panel>`.
 
 .. rst-class:: classref-item-separator
 
@@ -654,7 +654,7 @@ The left margin of the horizontal scrollbar. When negative, uses :ref:`panel<cla
 
 :ref:`int<class_int>` **scrollbar_margin_right** = ``-1`` :ref:`🔗<class_ScrollContainer_theme_constant_scrollbar_margin_right>`
 
-The right margin of the horizontal scrollbar. When negative, uses :ref:`panel<class_ScrollContainer_theme_style_panel>`'s right margin.
+Правый отступ горизонтальной полосы прокрутки. Если значение отрицательное, используется правый отступ из :ref:`panel<class_ScrollContainer_theme_style_panel>`.
 
 .. rst-class:: classref-item-separator
 
@@ -666,7 +666,7 @@ The right margin of the horizontal scrollbar. When negative, uses :ref:`panel<cl
 
 :ref:`int<class_int>` **scrollbar_margin_top** = ``-1`` :ref:`🔗<class_ScrollContainer_theme_constant_scrollbar_margin_top>`
 
-The top margin of the horizontal scrollbar. When negative, uses :ref:`panel<class_ScrollContainer_theme_style_panel>`'s top margin.
+Верхний отступ горизонтальной полосы прокрутки. Если значение отрицательное, используется верхний отступ из :ref:`panel<class_ScrollContainer_theme_style_panel>`.
 
 .. rst-class:: classref-item-separator
 

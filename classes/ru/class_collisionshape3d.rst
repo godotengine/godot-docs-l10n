@@ -25,11 +25,11 @@ CollisionShape3D
 
 - :doc:`Введение в физику <../tutorials/physics/physics_introduction>`
 
-- `Демонстрация 3D-кинематического персонажа <https://godotengine.org/asset-library/asset/2739>`__
+- `Демонстрация 3D-кинематического персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Демо-версия 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демо-версия 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрация шутера от третьего лица (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демонстрация шутера от третьего лица (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

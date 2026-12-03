@@ -14,13 +14,13 @@ WebRTCMultiplayerPeer
 Опис
 --------
 
-This class constructs a full mesh of :ref:`WebRTCPeerConnection<class_WebRTCPeerConnection>` (one connection for each peer) that can be used as a :ref:`MultiplayerAPI.multiplayer_peer<class_MultiplayerAPI_property_multiplayer_peer>`.
+Цей клас створює повну сітку :ref:`WebRTCPeerConnection<class_WebRTCPeerConnection>` (по одному з'єднанню для кожного вузла), яку можна використовувати як :ref:`MultiplayerAPI.multiplayer_peer<class_MultiplayerAPI_property_multiplayer_peer>`.
 
-You can add each :ref:`WebRTCPeerConnection<class_WebRTCPeerConnection>` via :ref:`add_peer()<class_WebRTCMultiplayerPeer_method_add_peer>` or remove them via :ref:`remove_peer()<class_WebRTCMultiplayerPeer_method_remove_peer>`. Peers must be added in :ref:`WebRTCPeerConnection.STATE_NEW<class_WebRTCPeerConnection_constant_STATE_NEW>` state to allow it to create the appropriate channels. This class will not create offers nor set descriptions, it will only poll them, and notify connections and disconnections.
+Кожен :ref:`WebRTCPeerConnection<class_WebRTCPeerConnection>` можна додати через :ref:`add_peer()<class_WebRTCMultiplayerPeer_method_add_peer>` або видалити через :ref:`remove_peer()<class_WebRTCMultiplayerPeer_method_remove_peer>`. Вузли потрібно додавати у стані :ref:`WebRTCPeerConnection.STATE_NEW<class_WebRTCPeerConnection_constant_STATE_NEW>`, щоб клас міг створити відповідні канали. Цей клас не створює пропозицій і не встановлює описи; він лише опитує їх і повідомляє про з'єднання та від'єднання.
 
-When creating the peer via :ref:`create_client()<class_WebRTCMultiplayerPeer_method_create_client>` or :ref:`create_server()<class_WebRTCMultiplayerPeer_method_create_server>` the :ref:`MultiplayerPeer.is_server_relay_supported()<class_MultiplayerPeer_method_is_server_relay_supported>` method will return ``true`` enabling peer exchange and packet relaying when supported by the :ref:`MultiplayerAPI<class_MultiplayerAPI>` implementation.
+Під час створення вузла через :ref:`create_client()<class_WebRTCMultiplayerPeer_method_create_client>` або :ref:`create_server()<class_WebRTCMultiplayerPeer_method_create_server>` метод :ref:`MultiplayerPeer.is_server_relay_supported()<class_MultiplayerPeer_method_is_server_relay_supported>` повертає ``true``, що вмикає обмін вузлами та ретрансляцію пакетів, якщо це підтримується реалізацією :ref:`MultiplayerAPI<class_MultiplayerAPI>`.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примітка:** Під час експорту на Android обов'язково ввімкніть дозвіл ``INTERNET`` у профілі експорту Android перед експортом проєкту або віддаленим розгортанням. Інакше Android заблокує будь-яке мережеве з'єднання.
 
 .. rst-class:: classref-reftable-group
 
@@ -63,9 +63,9 @@ When creating the peer via :ref:`create_client()<class_WebRTCMultiplayerPeer_met
 
 :ref:`Error<enum_@GlobalScope_Error>` **add_peer**\ (\ peer\: :ref:`WebRTCPeerConnection<class_WebRTCPeerConnection>`, peer_id\: :ref:`int<class_int>`, unreliable_lifetime\: :ref:`int<class_int>` = 1\ ) :ref:`🔗<class_WebRTCMultiplayerPeer_method_add_peer>`
 
-Add a new peer to the mesh with the given ``peer_id``. The :ref:`WebRTCPeerConnection<class_WebRTCPeerConnection>` must be in state :ref:`WebRTCPeerConnection.STATE_NEW<class_WebRTCPeerConnection_constant_STATE_NEW>`.
+Додайте нового піра до мережі з заданим параметром ``peer_id``. :ref:`WebRTCPeerConnection<class_WebRTCPeerConnection>` має бути у стані :ref:`WebRTCPeerConnection.STATE_NEW<class_WebRTCPeerConnection_constant_STATE_NEW>`.
 
-Three channels will be created for reliable, unreliable, and ordered transport. The value of ``unreliable_lifetime`` will be passed to the ``"maxPacketLifeTime"`` option when creating unreliable and ordered channels (see :ref:`WebRTCPeerConnection.create_data_channel()<class_WebRTCPeerConnection_method_create_data_channel>`).
+Буде створено три канали для надійного, ненадійного та впорядкованого транспортування. Значення ``unreliable_lifetime`` буде передано до опції ``"maxPacketLifetime"`` під час створення ненадійних та впорядкованих каналів (див. :ref:`WebRTCPeerConnection.create_data_channel()<class_WebRTCPeerConnection_method_create_data_channel>`).
 
 .. rst-class:: classref-item-separator
 

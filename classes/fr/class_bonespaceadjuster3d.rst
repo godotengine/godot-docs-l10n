@@ -83,7 +83,7 @@ Descriptions des propriétés
 - |void| **set_setting_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_setting_size**\ (\ )
 
-Le nombre de réglages dans le modificateur.
+Le nombre de paramètres dans le modificateur.
 
 .. rst-class:: classref-item-separator
 
@@ -155,7 +155,7 @@ Returns the scaled bone name of the setting at ``index``.
 
 :ref:`Vector3<class_Vector3>` **get_bone_scale**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneSpaceAdjuster3D_method_get_bone_scale>`
 
-Returns the scale of the setting at ``index``.
+Renvoie l'échelle du paramètre à l'index ``index``.
 
 .. rst-class:: classref-item-separator
 

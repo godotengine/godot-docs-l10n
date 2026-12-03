@@ -30,15 +30,15 @@ AudioStreamPlayer
 
 - :doc:`音訊流 <../tutorials/audio/audio_streams>`
 
-- `2D Dodge The Creeps 範例 <https://godotengine.org/asset-library/asset/2712>`__
+- `2D Dodge The Creeps 範例 <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `音訊裝置切換範例 <https://godotengine.org/asset-library/asset/2758>`__
+- `音訊裝置切換範例 <https://store.godotengine.org/asset/godot-foundation/audio-device-changer-demo/>`__
 
-- `音訊產生器範例 <https://godotengine.org/asset-library/asset/2759>`__
+- `音訊產生器範例 <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
-- `音訊麥克風錄音示範 <https://godotengine.org/asset-library/asset/2760>`__
+- `音訊麥克風錄音示範 <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
-- `音訊頻譜視覺化範例 <https://godotengine.org/asset-library/asset/2762>`__
+- `音訊頻譜視覺化範例 <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

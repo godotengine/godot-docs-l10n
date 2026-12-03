@@ -29,11 +29,11 @@ Tutorial
 
 - :doc:`Impostazioni del progetto <../tutorials/editor/project_settings>`
 
-- `Demo dei test di fisica 3D <https://godotengine.org/asset-library/asset/2747>`__
+- `Demo dei test di fisica 3D <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Demo di gioco piattaforme 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Demo di gioco piattaforme 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Demo di test di sistema operativo <https://godotengine.org/asset-library/asset/2789>`__
+- `Demo di test di sistema operativo <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

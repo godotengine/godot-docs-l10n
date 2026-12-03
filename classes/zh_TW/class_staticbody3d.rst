@@ -31,11 +31,11 @@ StaticBody3D
 
 - :doc:`排查物理問題 <../tutorials/physics/troubleshooting_physics_issues>`
 
-- `3D 物理測試示範 <https://godotengine.org/asset-library/asset/2747>`__
+- `3D 物理測試示範 <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
-- `3D 體素示範 <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

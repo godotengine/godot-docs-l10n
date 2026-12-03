@@ -33,17 +33,17 @@ TileSet можно настроить так, чтобы его тайлы пр�
 
 - :doc:`Использование тайловых карт <../tutorials/2d/using_tilemaps>`
 
-- `Демоверсия 2D-платформера <https://godotengine.org/asset-library/asset/2727>`__
+- `Демоверсия 2D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `Изометрическая 2D-демо <https://godotengine.org/asset-library/asset/2718>`__
+- `Изометрическая 2D-демо <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
-- `2D демонстрация шестиугольных форм <https://godotengine.org/asset-library/asset/2717>`__
+- `2D демонстрация шестиугольных форм <https://store.godotengine.org/asset/godot-foundation/hexagonal-game-demo/>`__
 
-- `Демонстрация навигации на основе 2D-сетки с помощью AStarGrid2D <https://godotengine.org/asset-library/asset/2723>`__
+- `Демонстрация навигации на основе 2D-сетки с помощью AStarGrid2D <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
-- `Демо 2D ролевой игры (РПГ) <https://godotengine.org/asset-library/asset/2729>`__
+- `Демо 2D ролевой игры (РПГ) <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `2D Kinematic Character Дэмо <https://godotengine.org/asset-library/asset/2719>`__
+- `2D Kinematic Character Дэмо <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -789,9 +789,9 @@ enum **TerrainMode**: :ref:`🔗<enum_TileSet_TerrainMode>`
 
 :ref:`Array<class_Array>` **get_alternative_level_tile_proxy**\ (\ source_from\: :ref:`int<class_int>`, coords_from\: :ref:`Vector2i<class_Vector2i>`, alternative_from\: :ref:`int<class_int>`\ ) :ref:`🔗<class_TileSet_method_get_alternative_level_tile_proxy>`
 
-Returns the alternative-level proxy for the given identifiers. The returned array contains the three proxies' target identifiers (source ID, atlas coordinate ID, and alternative tile ID).
+Возвращает прокси альтернативного уровня для указанных идентификаторов. Возвращаемый массив содержит целевые идентификаторы трех прокси (идентификатор источника, идентификатор координаты в атласе и идентификатор альтернативного тайла).
 
-If the TileSet has no proxy for the given identifiers, returns an empty Array.
+Если в TileSet отсутствуют прокси для заданных идентификаторов, возвращается пустой массив.
 
 .. rst-class:: classref-item-separator
 

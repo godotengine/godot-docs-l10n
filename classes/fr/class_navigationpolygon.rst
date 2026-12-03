@@ -73,7 +73,7 @@ Tutoriels
 
 - :doc:`Utiliser les NavigationMesh <../tutorials/navigation/navigation_using_navigationmeshes>`
 
-- `Démo de polygone de navigation 2D <https://godotengine.org/asset-library/asset/2722>`__
+- `Démo de polygone de navigation 2D <https://store.godotengine.org/asset/godot-foundation/navigation-polygon-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

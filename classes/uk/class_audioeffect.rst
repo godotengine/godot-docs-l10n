@@ -29,7 +29,7 @@ AudioEffect
 
 - :doc:`Аудіоефекти <../tutorials/audio/audio_effects>`
 
-- `Демонстраційний запис аудіо з мікрофона <https://godotengine.org/asset-library/asset/2760>`__
+- `Демонстраційний запис аудіо з мікрофона <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

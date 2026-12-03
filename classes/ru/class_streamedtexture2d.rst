@@ -9,18 +9,18 @@ StreamedTexture2D
 
 **Наследует:** :ref:`Texture2D<class_Texture2D>` **<** :ref:`Texture<class_Texture>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-A texture that supports dynamic mipmap streaming for optimized VRAM usage.
+Текстура, поддерживающая динамическую потоковую передачу мип-уровней (mipmap streaming) для оптимизации использования видеопамяти (VRAM).
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-StreamedTexture2D is a texture type that supports dynamic mipmap streaming. When texture streaming is enabled in the Project Settings (:ref:`ProjectSettings.rendering/textures/streaming/enabled<class_ProjectSettings_property_rendering/textures/streaming/enabled>`), these textures can have their mipmap levels dynamically loaded and unloaded based on usage.
+StreamedTexture2D — это тип текстур, поддерживающий динамическую потоковую передачу (стриминг) мип-уровней. Если в настройках проекта (Project Settings) включена функция потоковой передачи текстур (:ref:`ProjectSettings.rendering/textures/streaming/enabled<class_ProjectSettings_property_rendering/textures/streaming/enabled>`), то мип-уровни таких текстур могут динамически загружаться в память и выгружаться из неё в зависимости от того, используются ли они в данный момент.
 
-The texture streaming system monitors which textures are visible in each frame and at what resolution they're being displayed. Textures that are far from the camera or not currently visible have their higher-resolution mipmap levels unloaded to save VRAM, while textures being displayed up close are loaded at higher resolutions.
+Система потоковой передачи текстур отслеживает, какие текстуры видны в каждом кадре и с каким разрешением они отображаются. Для текстур, находящихся далеко от камеры или вовсе не попадающих в поле зрения, мип-уровни высокого разрешения выгружаются из видеопамяти (VRAM) для экономии ресурсов, тогда как для текстур, отображаемых крупным планом, загружаются версии с более высоким разрешением.
 
-This texture type is automatically created when importing images with the streaming-compatible importer.
+Этот тип текстур создаётся автоматически при импорте изображений с помощью специального импортёра, поддерживающего потоковую передачу.
 
 .. rst-class:: classref-reftable-group
 
@@ -72,7 +72,7 @@ This texture type is automatically created when importing images with the stream
 - :ref:`Error<enum_@GlobalScope_Error>` **load**\ (\ path\: :ref:`String<class_String>`\ )
 - :ref:`String<class_String>` **get_load_path**\ (\ )
 
-The **StreamedTexture2D**'s file path to a ``.stex`` file.
+Путь к файлу ``.stex`` для **StreamedTexture2D**.
 
 .. rst-class:: classref-item-separator
 
@@ -89,7 +89,7 @@ The **StreamedTexture2D**'s file path to a ``.stex`` file.
 - |void| **set_max_lod_override**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_lod_override**\ (\ )
 
-Overrides the maximum LOD (mipmap level) that can be loaded for this specific texture. Lower values allow higher resolution. A value of ``0`` uses the global setting from :ref:`ProjectSettings.rendering/textures/streaming/max_lod<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`. Values ``1`` to ``14`` correspond to LOD levels ``0`` to ``13``.
+Переопределяет максимальный уровень детализации (LOD, или уровень мип-карты), который может быть загружен для данной конкретной текстуры. Более низкие значения позволяют использовать более высокое разрешение. Значение ``0`` означает использование глобальной настройки из :ref:`ProjectSettings.rendering/textures/streaming/max_lod<class_ProjectSettings_property_rendering/textures/streaming/max_lod>`. Значения от ``1`` до ``14`` соответствуют уровням детализации (LOD) от ``0`` до ``13``.
 
 .. rst-class:: classref-item-separator
 
@@ -106,7 +106,7 @@ Overrides the maximum LOD (mipmap level) that can be loaded for this specific te
 - |void| **set_min_lod_override**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_min_lod_override**\ (\ )
 
-Overrides the minimum LOD (mipmap level) this texture starts at when loaded. Higher values result in lower initial resolution. A value of ``0`` uses the global setting from :ref:`ProjectSettings.rendering/textures/streaming/min_lod<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`. Values ``1`` to ``14`` correspond to LOD levels ``0`` to ``13``.
+Переопределяет минимальный уровень детализации (LOD, или уровень мип-карты), с которого начинается загрузка данной текстуры. Более высокие значения приводят к более низкому начальному разрешению. Значение ``0`` соответствует глобальной настройке из :ref:`ProjectSettings.rendering/textures/streaming/min_lod<class_ProjectSettings_property_rendering/textures/streaming/min_lod>`. Значения от ``1`` до ``14`` соответствуют уровням детализации (LOD) от ``0`` до ``13``.
 
 .. rst-class:: classref-section-separator
 

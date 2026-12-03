@@ -29,7 +29,7 @@ Tutorial
 
 - :doc:`Effetti audio <../tutorials/audio/audio_effects>`
 
-- `Demo di registro audio dal microfono <https://godotengine.org/asset-library/asset/2760>`__
+- `Demo di registro audio dal microfono <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

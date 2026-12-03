@@ -67,7 +67,7 @@ flags **MarkerTypeFlags**: :ref:`🔗<enum_OpenXRSpatialMarkerTrackingCapability
 
 :ref:`MarkerTypeFlags<enum_OpenXRSpatialMarkerTrackingCapability_MarkerTypeFlags>` **MARKER_QR_CODE** = ``1``
 
-QR Code.
+QR-код.
 
 .. _class_OpenXRSpatialMarkerTrackingCapability_constant_MARKER_MICRO_QR_CODE:
 
@@ -75,7 +75,7 @@ QR Code.
 
 :ref:`MarkerTypeFlags<enum_OpenXRSpatialMarkerTrackingCapability_MarkerTypeFlags>` **MARKER_MICRO_QR_CODE** = ``2``
 
-Micro QR Code.
+Мікро QR-код.
 
 .. _class_OpenXRSpatialMarkerTrackingCapability_constant_MARKER_ARUCO:
 
@@ -83,7 +83,7 @@ Micro QR Code.
 
 :ref:`MarkerTypeFlags<enum_OpenXRSpatialMarkerTrackingCapability_MarkerTypeFlags>` **MARKER_ARUCO** = ``4``
 
-ArUco marker.
+Маркер ArUco.
 
 .. _class_OpenXRSpatialMarkerTrackingCapability_constant_MARKER_APRIL_TAG:
 
@@ -91,7 +91,7 @@ ArUco marker.
 
 :ref:`MarkerTypeFlags<enum_OpenXRSpatialMarkerTrackingCapability_MarkerTypeFlags>` **MARKER_APRIL_TAG** = ``8``
 
-April tag.
+Мітка AprilTag.
 
 .. rst-class:: classref-section-separator
 
@@ -126,7 +126,7 @@ April tag.
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **get_built_in_tracking_state**\ (\ ) :ref:`🔗<class_OpenXRSpatialMarkerTrackingCapability_method_get_built_in_tracking_state>`
 
-Returns the state of the built-in tracking system.
+Повертає назву цього інтерфейсу.
 
 .. rst-class:: classref-item-separator
 
@@ -150,7 +150,7 @@ Returns the state of the built-in tracking system.
 
 :ref:`bool<class_bool>` **is_aruco_supported**\ (\ ) :ref:`🔗<class_OpenXRSpatialMarkerTrackingCapability_method_is_aruco_supported>`
 
-Returns ``true`` if ArUco marker tracking is supported by the current device.
+Повертає ``true``, якщо поточний пристрій підтримує відстеження маркерів Aruco.
 
 .. rst-class:: classref-item-separator
 
@@ -186,7 +186,7 @@ Returns ``true`` if ArUco marker tracking is supported by the current device.
 
 :ref:`bool<class_bool>` **start_built_in_tracking**\ (\ marker_types\: |bitfield|\[:ref:`MarkerTypeFlags<enum_OpenXRSpatialMarkerTrackingCapability_MarkerTypeFlags>`\]\ ) :ref:`🔗<class_OpenXRSpatialMarkerTrackingCapability_method_start_built_in_tracking>`
 
-Starts the built-in marker tracking logic for the specified marker types. This will fail if built-in tracking is already enabled.
+Типи маркерів ArUco, які налаштовано розпізнавати вбудованим відстеженням маркерів (якщо відстеження маркерів ArUco доступне та ввімкнене).
 
 .. rst-class:: classref-item-separator
 
@@ -220,7 +220,7 @@ Starts the built-in marker tracking logic for the specified marker types. This w
 
 |void| **stop_built_in_tracking**\ (\ clear_trackers\: :ref:`bool<class_bool>` = true\ ) :ref:`🔗<class_OpenXRSpatialMarkerTrackingCapability_method_stop_built_in_tracking>`
 
-Stops the built-in marker tracking logic.
+Встановлює заданий колір маркера.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

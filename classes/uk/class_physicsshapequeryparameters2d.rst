@@ -14,9 +14,9 @@ PhysicsShapeQueryParameters2D
 Опис
 --------
 
-By changing various properties of this object, such as the shape, you can configure the parameters for :ref:`PhysicsDirectSpaceState2D<class_PhysicsDirectSpaceState2D>`'s methods.
+Змінюючи різні властивості цього об’єкта, наприклад форму, ви можете налаштувати параметри :ref:`PhysicsDirectSpaceState2D()<class_PhysicsShapeQueryParameters2D_method_PhysicsDirectSpaceState2D>`.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примітка:** Для досягнення оптимальної продуктивності рекомендується заздалегідь створити цей об’єкт, зберегти його та використовувати повторно для кожного наступного запиту.
 
 .. rst-class:: classref-reftable-group
 

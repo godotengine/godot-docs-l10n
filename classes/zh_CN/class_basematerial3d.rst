@@ -620,7 +620,7 @@ enum **Transparency**: :ref:`🔗<enum_BaseMaterial3D_Transparency>`
 
 :ref:`Transparency<enum_BaseMaterial3D_Transparency>` **TRANSPARENCY_ALPHA_SCISSOR** = ``2``
 
-The material will cut off all values below a threshold, the rest will remain opaque. The opaque portions will be rendered in the depth prepass. This is faster to render than alpha blending, but slower than opaque rendering. This also supports casting shadows. For textures using this mode see the ``Preserve Alpha Test Coverage`` option in the texture import settings to improve distant rendering and popping.
+该材质会将所有低于阈值的值截断，其余部分将保持不透明。不透明部分将在深度预通道中渲染。这比 Alpha 混合的渲染速度更快，但比不透明渲染慢。支持投射阴影。对于使用此模式的纹理，请参阅纹理导入设置中的\ ``保留 Alpha 测试覆盖范围``\ 选项，以改善远距离渲染和跳变问题。
 
 .. _class_BaseMaterial3D_constant_TRANSPARENCY_ALPHA_HASH:
 
@@ -808,7 +808,7 @@ enum **Feature**: :ref:`🔗<enum_BaseMaterial3D_Feature>`
 
 :ref:`Feature<enum_BaseMaterial3D_Feature>` **FEATURE_PARTICLES_ANIMATION** = ``13``
 
-Constant for setting :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>`.
+用于设置 :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` 的常量。
 
 .. _class_BaseMaterial3D_constant_FEATURE_MAX:
 
@@ -1338,11 +1338,11 @@ enum **BillboardMode**: :ref:`🔗<enum_BaseMaterial3D_BillboardMode>`
 
 :ref:`BillboardMode<enum_BaseMaterial3D_BillboardMode>` **BILLBOARD_PARTICLES** = ``3``
 
-Used for particle systems when assigned to :ref:`GPUParticles3D<class_GPUParticles3D>` and :ref:`CPUParticles3D<class_CPUParticles3D>` nodes (flipbook animation). Enables ``particles_anim_*`` properties.
+分配给 :ref:`GPUParticles3D<class_GPUParticles3D>` 和 :ref:`CPUParticles3D<class_CPUParticles3D>` 节点时被用于粒子系统（翻页动画）。启用 ``particles_anim_*`` 属性。
 
-The :ref:`ParticleProcessMaterial.anim_speed_min<class_ParticleProcessMaterial_property_anim_speed_min>` or :ref:`CPUParticles3D.anim_speed_min<class_CPUParticles3D_property_anim_speed_min>` should also be set to a value bigger than zero for the animation to play.
+\ :ref:`ParticleProcessMaterial.anim_speed_min<class_ParticleProcessMaterial_property_anim_speed_min>` 或 :ref:`CPUParticles3D.anim_speed_min<class_CPUParticles3D_property_anim_speed_min>` 也应设置为大于零的值，以便播放动画。
 
-For animations without bilboarding, see :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>`.
+对于不使用公告板的动画，请参阅 :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>`\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -2982,9 +2982,9 @@ Alpha 剪刀将丢弃值的阈值。较高的值将导致更多像素被丢弃�
 - |void| **set_feature**\ (\ feature\: :ref:`Feature<enum_BaseMaterial3D_Feature>`, enable\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_feature**\ (\ feature\: :ref:`Feature<enum_BaseMaterial3D_Feature>`\ ) |const|
 
-If ``true``, enables ``particles_anim_*`` properties. The :ref:`ParticleProcessMaterial.anim_speed_min<class_ParticleProcessMaterial_property_anim_speed_min>` or :ref:`CPUParticles3D.anim_speed_min<class_CPUParticles3D_property_anim_speed_min>` should also be set to a value bigger than zero for the animation to play.
+如果为 ``true``\ ，则启用 ``particles_anim_*`` 属性。还需将 :ref:`ParticleProcessMaterial.anim_speed_min<class_ParticleProcessMaterial_property_anim_speed_min>` 或 :ref:`CPUParticles3D.anim_speed_min<class_CPUParticles3D_property_anim_speed_min>` 设置为大于零的值，动画才会播放。
 
-\ **Note:** For compatibility reasons, this property is ignored and always enabled when :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` is set to :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
+\ **注意：**\ 出于兼容性原因，当 :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` 设置为 :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>` 时，该属性会被忽略并始终启用。
 
 .. rst-class:: classref-item-separator
 
@@ -3001,9 +3001,9 @@ If ``true``, enables ``particles_anim_*`` properties. The :ref:`ParticleProcessM
 - |void| **set_particles_anim_h_frames**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_particles_anim_h_frames**\ (\ )
 
-The number of horizontal frames in the particle sprite sheet.
+粒子精灵表中的水平帧数。
 
-Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` is ``true`` or :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` is set to :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
+仅当 :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` 为 ``true`` 或 :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` 设置为 :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>` 时启用。
 
 .. rst-class:: classref-item-separator
 
@@ -3020,9 +3020,9 @@ Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_par
 - |void| **set_particles_anim_loop**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_particles_anim_loop**\ (\ )
 
-If ``true``, particle animations are looped.
+如果为 ``true``\ ，则循环粒子动画。
 
-Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` is ``true`` or :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` is set to :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
+仅当 :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` 为 ``true`` 或 :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` 设置为 :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>` 时启用。
 
 .. rst-class:: classref-item-separator
 
@@ -3039,9 +3039,9 @@ Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_par
 - |void| **set_particles_anim_v_frames**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_particles_anim_v_frames**\ (\ )
 
-The number of vertical frames in the particle sprite sheet.
+粒子精灵表中的垂直帧数。
 
-Only enabled when :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` is ``true`` or :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` is set to :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>`.
+仅当 :ref:`particles_anim_enabled<class_BaseMaterial3D_property_particles_anim_enabled>` 为 ``true`` 或 :ref:`billboard_mode<class_BaseMaterial3D_property_billboard_mode>` 设置为 :ref:`BILLBOARD_PARTICLES<class_BaseMaterial3D_constant_BILLBOARD_PARTICLES>` 时启用。
 
 .. rst-class:: classref-item-separator
 

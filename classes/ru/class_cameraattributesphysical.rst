@@ -14,15 +14,15 @@ CameraAttributesPhysical
 Описание
 ----------------
 
-**CameraAttributesPhysical** is used to set rendering settings based on a physically-based camera's settings. It is responsible for exposure, auto-exposure, and depth of field.
+**CameraAttributesPhysical** используется для настройки параметров рендеринга на основе характеристик физически корректной камеры. Этот ресурс отвечает за экспозицию, автоматическую экспозицию и глубину резкости.
 
-When used in a :ref:`WorldEnvironment<class_WorldEnvironment>`, it provides default settings for exposure, auto-exposure, and depth of field that will be used by all cameras without their own :ref:`CameraAttributes<class_CameraAttributes>`, including the editor camera. When used in a :ref:`Camera3D<class_Camera3D>`, it will override any :ref:`CameraAttributes<class_CameraAttributes>` set in the :ref:`WorldEnvironment<class_WorldEnvironment>` and will override the :ref:`Camera3D<class_Camera3D>`'s :ref:`Camera3D.far<class_Camera3D_property_far>`, :ref:`Camera3D.near<class_Camera3D_property_near>`, :ref:`Camera3D.fov<class_Camera3D_property_fov>`, and :ref:`Camera3D.keep_aspect<class_Camera3D_property_keep_aspect>` properties. When used in :ref:`VoxelGI<class_VoxelGI>` or :ref:`LightmapGI<class_LightmapGI>`, only the exposure settings will be used.
+При использовании в :ref:`WorldEnvironment<class_WorldEnvironment>` он задает значения по умолчанию для экспозиции, автоматической экспозиции и глубины резкости, которые будут применяться ко всем камерам, не имеющим собственных :ref:`CameraAttributes<class_CameraAttributes>` (включая камеру редактора). При использовании в :ref:`Camera3D<class_Camera3D>` он переопределяет настройки :ref:`CameraAttributes<class_CameraAttributes>`, заданные в :ref:`WorldEnvironment<class_WorldEnvironment>`, а также свойства :ref:`Camera3D.far<class_Camera3D_property_far>`, :ref:`Camera3D.near<class_Camera3D_property_near>`, :ref:`Camera3D.fov<class_Camera3D_property_fov>` и :ref:`Camera3D.keep_aspect<class_Camera3D_property_keep_aspect>` самой камеры :ref:`Camera3D<class_Camera3D>`. В случае использования с :ref:`VoxelGI<class_VoxelGI>` или :ref:`LightmapGI<class_LightmapGI>` учитываются только параметры экспозиции.
 
-The default values are intended for use in an outdoor environment; tips for values to use in an indoor environment can be found in each setting's documentation.
+Значения по умолчанию рассчитаны на использование в условиях открытого пространства; рекомендации по настройкам для помещений можно найти в описании соответствующих параметров.
 
-\ **Note:** Depth of field blur is only supported in the Forward+ and Mobile rendering methods, not Compatibility.
+\ **Примечание:** Размытие глубины резкости поддерживается только в методах рендеринга Forward+ и Mobile; в режиме Compatibility оно недоступно.
 
-\ **Note:** Auto-exposure is only supported in the Forward+ rendering method, not Mobile or Compatibility.
+\ **Примечание:** Автоматическая экспозиция поддерживается только в методе рендеринга Forward+; в режимах Mobile и Compatibility она недоступна.
 
 .. rst-class:: classref-introduction-group
 

@@ -35,9 +35,9 @@ Tutoriales
 
 - :doc:`Iluminación de alto rango dinámico <../tutorials/3d/high_dynamic_range>`
 
-- `Demo de Prueba de Materiales en 3D <https://godotengine.org/asset-library/asset/2742>`__
+- `Demo de Prueba de Materiales en 3D <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

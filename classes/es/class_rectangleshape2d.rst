@@ -23,9 +23,9 @@ Una forma de rectángulo 2D, destinada a su uso en física. Normalmente se usa p
 Tutoriales
 --------------------
 
-- `Demo de Pong en 2D <https://godotengine.org/asset-library/asset/2728>`__
+- `Demo de Pong en 2D <https://store.godotengine.org/asset/godot-foundation/pong-with-gdscript-demo/>`__
 
-- `Demo de Personaje Cinemático en 2D <https://godotengine.org/asset-library/asset/2719>`__
+- `Demo de Personaje Cinemático en 2D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

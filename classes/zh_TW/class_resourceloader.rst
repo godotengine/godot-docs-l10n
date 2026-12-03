@@ -27,9 +27,9 @@ ResourceLoader
 教學
 ----
 
-- `多執行緒載入演示 <https://godotengine.org/asset-library/asset/2778>`__
+- `多執行緒載入演示 <https://store.godotengine.org/asset/godot-foundation/threaded-loading-demo/>`__
 
-- `作業系統測試演示 <https://godotengine.org/asset-library/asset/2789>`__
+- `作業系統測試演示 <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

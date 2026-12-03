@@ -29,7 +29,7 @@ AudioEffectRecord
 
 - :doc:`Запись с микрофона <../tutorials/audio/recording_with_microphone>`
 
-- `Демонстрация записи аудио с микрофона <https://godotengine.org/asset-library/asset/2760>`__
+- `Демонстрация записи аудио с микрофона <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

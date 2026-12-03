@@ -569,9 +569,9 @@ PopupMenu
 
 :ref:`bool<class_bool>` **item_{index}/indeterminate** = ``false`` :ref:`🔗<class_PopupMenu_property_item_{index}/indeterminate>`
 
-If ``true``, the item at ``index`` is in an indeterminate state.
+Якщо ``true``, елемент під ``index`` вимкнено.
 
-\ **Note:** ``index`` is a value in the ``0 .. item_count - 1`` range.
+\ **Примітка:** ``index`` — це значення в діапазоні ``0 .. item_count - 1``.
 
 .. rst-class:: classref-item-separator
 
@@ -1337,11 +1337,11 @@ If ``true``, the item at ``index`` is in an indeterminate state.
 
 :ref:`bool<class_bool>` **is_item_indeterminate**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PopupMenu_method_is_item_indeterminate>`
 
-Returns ``true`` if the item at the given ``index`` is in an indeterminate state. This only applies to checkable items and is represented visually by a horizontal line instead of a checkmark or radio button.
+Повертає ``true``, якщо елемент із заданим ``index`` перебуває в невизначеному стані. Це застосовується лише до елементів із прапорцем і візуально позначається горизонтальною лінією замість галочки або перемикача.
 
-See :ref:`set_item_indeterminate()<class_PopupMenu_method_set_item_indeterminate>` for more info on how to set an item as indeterminate.
+Докладніше про встановлення невизначеного стану див. :ref:`set_item_indeterminate()<class_PopupMenu_method_set_item_indeterminate>`.
 
-\ **Note:** Indeterminate items just display a horizontal line, but don't have any built-in behavior and must be set as indeterminate manually.
+\ **Примітка:** Невизначені елементи лише відображають горизонтальну лінію, але не мають вбудованої поведінки; невизначений стан потрібно задавати вручну.
 
 .. rst-class:: classref-item-separator
 
@@ -1605,9 +1605,9 @@ See :ref:`set_item_indeterminate()<class_PopupMenu_method_set_item_indeterminate
 
 |void| **set_item_indeterminate**\ (\ index\: :ref:`int<class_int>`, indeterminate\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_PopupMenu_method_set_item_indeterminate>`
 
-Sets the indeterminate status of the item at the given ``index``. This only applies to checkable items and is represented visually by a horizontal line instead of a checkmark or radio button.
+Встановлює статус «невизначений» для елемента за вказаним ``index``. Це стосується лише елементів, які можна позначити галочкою, і візуально відображається у вигляді горизонтальної лінії замість галочки або перемикача.
 
-\ **Note:** Indeterminate items just display a horizontal line, but don't have any built-in behavior and must be set as indeterminate manually.
+\ **Примітка:** Елементи зі статусом «невизначений» відображають лише горизонтальну лінію, але не мають жодної вбудованої поведінки, тому їх потрібно встановлювати як «невизначені» вручну.
 
 .. rst-class:: classref-item-separator
 
@@ -2074,7 +2074,7 @@ Sets the indeterminate status of the item at the given ``index``. This only appl
 
 :ref:`Texture2D<class_Texture2D>` **indeterminate** :ref:`🔗<class_PopupMenu_theme_icon_indeterminate>`
 
-:ref:`Texture2D<class_Texture2D>` icon for the indeterminate checkbox items.
+:ref:`Texture2D<class_Texture2D>` іконка для штампованих елементів прапорця.
 
 .. rst-class:: classref-item-separator
 
@@ -2086,7 +2086,7 @@ Sets the indeterminate status of the item at the given ``index``. This only appl
 
 :ref:`Texture2D<class_Texture2D>` **indeterminate_disabled** :ref:`🔗<class_PopupMenu_theme_icon_indeterminate_disabled>`
 
-:ref:`Texture2D<class_Texture2D>` icon for the indeterminate checkbox items when they are disabled.
+:ref:`Texture2D<class_Texture2D>` іконка для оглянутих елементів прапорця, коли вони вимкнені.
 
 .. rst-class:: classref-item-separator
 
@@ -2206,7 +2206,7 @@ Sets the indeterminate status of the item at the given ``index``. This only appl
 
 :ref:`AudioStream<class_AudioStream>` **item_activated_disabled_sound** :ref:`🔗<class_PopupMenu_theme_sound_item_activated_disabled_sound>`
 
-Played when activating a disabled item is attempted.
+Відтворюється під час спроби активувати вимкнений елемент.
 
 .. rst-class:: classref-item-separator
 
@@ -2218,7 +2218,7 @@ Played when activating a disabled item is attempted.
 
 :ref:`AudioStream<class_AudioStream>` **item_activated_sound** :ref:`🔗<class_PopupMenu_theme_sound_item_activated_sound>`
 
-Played when an item is activated.
+Випромінюється при редагуванні товару.
 
 .. rst-class:: classref-item-separator
 
@@ -2230,7 +2230,7 @@ Played when an item is activated.
 
 :ref:`AudioStream<class_AudioStream>` **item_hovered_sound** :ref:`🔗<class_PopupMenu_theme_sound_item_hovered_sound>`
 
-Played when an item is hovered. Disabled items do not play a hover sound.
+Відтворюється, коли на елемент наведено курсор. Вимкнені елементи не відтворюють звук наведення.
 
 .. rst-class:: classref-item-separator
 

@@ -476,11 +476,11 @@ URL сервера отметок времени. Если оставить пу
 
 :ref:`int<class_int>` **debug/export_debug_symbols** :ref:`🔗<class_EditorExportPlatformWindows_property_debug/export_debug_symbols>`
 
-If ``true``, a debug symbol file (\ ``.debugsymbols``) is exported alongside the main executable.
+Если установлено значение ``true``, то вместе с основным исполняемым файлом экспортируется файл отладочных символов (\ ``.debugsymbols``).
 
-\ **Note:** This requires a separate debug symbols file. This file must have the same name as the export template binary and an additional ``.debugsymbols`` extension, and must be present in the same directory as the export template binary, or in a ZIP archive with a ``.debugsymbols.zip`` extension.
+\ **Примечание:** Для этого требуется отдельный файл отладочных символов. Он должен иметь то же имя, что и бинарный файл шаблона экспорта, дополненное расширением ``.debugsymbols``. Файл должен находиться в той же директории, что и бинарный файл шаблона экспорта, либо в ZIP-архиве с расширением ``.debugsymbols.zip``.
 
-\ **Note:** If debug symbols are embedded in the export template binary, they will remain embedded in the exported project binary regardless of this option, so it should be disabled in that case.
+\ **Примечание:** Если отладочные символы уже встроены в бинарный файл шаблона экспорта, они останутся в составе экспортированного проекта независимо от настройки этого параметра; в таком случае данную опцию следует отключить.
 
 .. rst-class:: classref-item-separator
 

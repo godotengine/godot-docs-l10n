@@ -14,7 +14,7 @@ Marcador de posición para la raíz :ref:`Node<class_Node>` de una :ref:`PackedS
 Descripción
 ----------------------
 
-Activar la opción **Carga como marcador de posición** para una escena instanciada en el editor hace que se sustituya por un **InstancePlaceholder** al ejecutar el juego. Esto no reemplazará el nodo en el editor. Esto hace posible retrasar la carga real de la escena hasta que se llame a :ref:`create_instance()<class_InstancePlaceholder_method_create_instance>`. Esto es útil para evitar cargar grandes escenas de una sola vez, cargando partes de ellas de forma selectiva.
+Activar la opción **Cargar como marcador de posición** para una escena instanciada en el editor hace que se sustituya por un **InstancePlaceholder** al ejecutar el juego. Esto no reemplazará el nodo en el editor. Esto hace posible retrasar la carga real de la escena hasta que se llame a :ref:`create_instance()<class_InstancePlaceholder_method_create_instance>`. Esto es útil para evitar cargar grandes escenas de una sola vez, cargando partes de ellas de forma selectiva.
 
 \ **Nota:** Al igual que :ref:`Node<class_Node>`, **InstancePlaceholder** no tiene una transformación. Esto hace que cualquier nodo hijo se posicione de forma relativa al origen del :ref:`Viewport<class_Viewport>`, en lugar de su padre como se muestra en el editor. Reemplazar el marcador de posición por una escena con una transformación transformará a los hijos de forma relativa a su padre de nuevo.
 

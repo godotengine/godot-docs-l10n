@@ -85,7 +85,7 @@ enum **ReferenceType**: :ref:`🔗<enum_BoneConstraint3D_ReferenceType>`
 
 :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>` **REFERENCE_TYPE_BONE** = ``0``
 
-The reference target is a bone. In this case, the reference target space is local space.
+Эталонным объектом является кость. В данном случае пространством эталонного объекта служит локальное пространство.
 
 .. _class_BoneConstraint3D_constant_REFERENCE_TYPE_NODE:
 
@@ -93,9 +93,9 @@ The reference target is a bone. In this case, the reference target space is loca
 
 :ref:`ReferenceType<enum_BoneConstraint3D_ReferenceType>` **REFERENCE_TYPE_NODE** = ``1``
 
-The reference target is a :ref:`Node3D<class_Node3D>`. In this case, the reference target space is model space.
+Целевым объектом (reference target) является :ref:`Node3D<class_Node3D>`. В данном случае пространство целевого объекта — это пространство модели (model space).
 
-In other words, the reference target's coordinates are treated as if it was placed directly under the :ref:`Skeleton3D<class_Skeleton3D>` parent of the **BoneConstraint3D**.
+Иными словами, координаты целевого объекта интерпретируются так, будто он расположен непосредственно в иерархии под узлом :ref:`Skeleton3D<class_Skeleton3D>`, который является родительским для **BoneConstraint3D**.
 
 .. rst-class:: classref-section-separator
 
@@ -188,9 +188,9 @@ In other words, the reference target's coordinates are treated as if it was plac
 
 :ref:`NodePath<class_NodePath>` **get_reference_node**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_BoneConstraint3D_method_get_reference_node>`
 
-Returns the reference node path of the setting at ``index``.
+Возвращает путь к узлу-ссылке для настройки по индексу ``index``.
 
-This node will only be referenced and not modified by this modifier.
+Данный узел будет использоваться лишь в качестве ссылки; модификатор не вносит в него никаких изменений.
 
 .. rst-class:: classref-item-separator
 
@@ -262,9 +262,9 @@ This node will only be referenced and not modified by this modifier.
 
 |void| **set_reference_bone**\ (\ index\: :ref:`int<class_int>`, bone\: :ref:`int<class_int>`\ ) :ref:`🔗<class_BoneConstraint3D_method_set_reference_bone>`
 
-Sets the reference bone of the setting at ``index`` to ``bone``.
+Устанавливает ссылку на кость настройки в ``index`` на ``bone``.
 
-This bone will only be referenced and not modified by this modifier.
+Эта кость будет только ссылаться на нее, но не будет изменена этим модификатором.
 
 .. rst-class:: classref-item-separator
 
@@ -276,9 +276,9 @@ This bone will only be referenced and not modified by this modifier.
 
 |void| **set_reference_bone_name**\ (\ index\: :ref:`int<class_int>`, bone_name\: :ref:`String<class_String>`\ ) :ref:`🔗<class_BoneConstraint3D_method_set_reference_bone_name>`
 
-Sets the reference bone of the setting at ``index`` to ``bone_name``.
+Устанавливает ссылку на кость в настройке по индексу ``index`` на ``bone_name``.
 
-This bone will only be referenced and not modified by this modifier.
+Данный модификатор будет только ссылаться на эту кость, не внося в неё никаких изменений.
 
 .. rst-class:: classref-item-separator
 
@@ -290,9 +290,9 @@ This bone will only be referenced and not modified by this modifier.
 
 |void| **set_reference_node**\ (\ index\: :ref:`int<class_int>`, node\: :ref:`NodePath<class_NodePath>`\ ) :ref:`🔗<class_BoneConstraint3D_method_set_reference_node>`
 
-Sets the reference node path of the setting at ``index`` to ``node``.
+Устанавливает путь к ссылке-узлу для настройки по индексу ``index``, указывая на узел ``node``.
 
-This node will only be referenced and not modified by this modifier.
+Данный модификатор будет лишь ссылаться на этот узел, не внося в него никаких изменений.
 
 .. rst-class:: classref-item-separator
 

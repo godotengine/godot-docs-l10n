@@ -27,7 +27,7 @@ GPUParticles3D
 
 - :doc:`Контроль тисяч риб з періодичністю <../tutorials/performance/vertex_animation/controlling_thousands_of_fish>`
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -493,9 +493,9 @@ enum **TransformAlign**: :ref:`🔗<enum_GPUParticles3D_TransformAlign>`
 - |void| **set_skin**\ (\ value\: :ref:`Skin<class_Skin>`\ )
 - :ref:`Skin<class_Skin>` **get_skin**\ (\ )
 
-Defines a skin to use with particle trails when :ref:`trail_enabled<class_GPUParticles3D_property_trail_enabled>` is enabled. It will apply this skin to a skinned mesh assigned as a draw pass. This should be left empty if using :ref:`RibbonTrailMesh<class_RibbonTrailMesh>` or :ref:`TubeTrailMesh<class_TubeTrailMesh>`.
+Визначає скін, який буде використовуватися для слідів частинок, коли параметр :ref:`trail_enabled<class_GPUParticles3D_property_trail_enabled>` увімкнено. Цей скін буде застосовано до скінованої сітки, призначеної як прохід малювання. Це поле слід залишити порожнім, якщо використовуються :ref:`RibbonTrailMesh<class_RibbonTrailMesh>` або :ref:`TubeTrailMesh<class_TubeTrailMesh>`.
 
-\ **Note:** Bones will be positioned in the trail in order based on the ID of the bone, no matter their position in the skeleton. Bone ``0``, followed by Bone ``1``, followed by Bone ``2``, etc. When making a skinned mesh for this purpose, care should be taken that the bones are evenly spaced and facing away from the following bone, or the result will look incorrect. This means that if each parent bone points toward its child, that is 180 degrees off from what it should be, and could result in a trail that looks "inside-out."
+\ **Примітка:** Кістки будуть розміщуватися у сліді в порядку, що відповідає їхнім ідентифікаторам, незалежно від їхнього положення у скелеті. Кістка ``0``, за нею — кістка ``1``, потім — кістка ``2`` тощо. Під час створення скінованої сітки для цієї мети слід подбати про те, щоб кістки були рівномірно розташовані та звернені у бік, протилежний наступній кістці, інакше результат виглядатиме неправильно. Це означає, що якщо кожна батьківська кістка спрямована у бік своєї дочірньої, це на 180 градусів відхиляється від того, як має бути, і може призвести до того, що слід виглядатиме «вивернутим навиворіт.»
 
 .. rst-class:: classref-item-separator
 
@@ -777,11 +777,11 @@ Defines a skin to use with particle trails when :ref:`trail_enabled<class_GPUPar
 - |void| **set_trail_enabled**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_trail_enabled**\ (\ )
 
-If ``true``, enables particle trails using a mesh skinning system. Designed to work with :ref:`RibbonTrailMesh<class_RibbonTrailMesh>` and :ref:`TubeTrailMesh<class_TubeTrailMesh>` or with a custom skinned mesh if :ref:`draw_skin<class_GPUParticles3D_property_draw_skin>` is set.
+Якщо ``true``, увімкне сліди частинок із використанням системи скінінгу сітки. Призначено для роботи з :ref:`RibbonTrailMesh<class_RibbonTrailMesh>` та :ref:`TubeTrailMesh<class_TubeTrailMesh>` або з користувацькою сіткою зі скінінгом, якщо встановлено :ref:`draw_skin<class_GPUParticles3D_property_draw_skin>`.
 
-\ **Note:** :ref:`BaseMaterial3D.use_particle_trails<class_BaseMaterial3D_property_use_particle_trails>` must also be enabled on the particle mesh's material. Otherwise, setting :ref:`trail_enabled<class_GPUParticles3D_property_trail_enabled>` to ``true`` will have no effect.
+\ **Примітка:** Параметр :ref:`BaseMaterial3D.use_particle_trails<class_BaseMaterial3D_property_use_particle_trails>` також має бути увімкнений у матеріалі сітки частинок. Інакше встановлення значення :ref:`trail_enabled<class_GPUParticles3D_property_trail_enabled>` на ``true`` не матиме ефекту.
 
-\ **Note:** Unlike :ref:`GPUParticles2D<class_GPUParticles2D>`, the number of trail sections and subdivisions is set in the :ref:`RibbonTrailMesh<class_RibbonTrailMesh>` or the :ref:`TubeTrailMesh<class_TubeTrailMesh>`'s properties. If :ref:`draw_skin<class_GPUParticles3D_property_draw_skin>` is set, the number of trail sections will be based on the number of bones in the skin.
+\ **Примітка:** На відміну від :ref:`GPUParticles2D<class_GPUParticles2D>`, кількість секцій сліду та їх поділ встановлюються у властивостях :ref:`RibbonTrailMesh<class_RibbonTrailMesh>` або :ref:`TubeTrailMesh<class_TubeTrailMesh>`. Якщо встановлено параметр :ref:`draw_skin<class_GPUParticles3D_property_draw_skin>`, кількість секцій сліду буде залежати від кількості кісток у скіні.
 
 .. rst-class:: classref-item-separator
 
@@ -928,13 +928,13 @@ If ``true``, enables particle trails using a mesh skinning system. Designed to w
 
 |void| **emit_particle**\ (\ xform\: :ref:`Transform3D<class_Transform3D>`, velocity\: :ref:`Vector3<class_Vector3>`, color\: :ref:`Color<class_Color>`, custom\: :ref:`Color<class_Color>`, flags\: :ref:`int<class_int>`\ ) :ref:`🔗<class_GPUParticles3D_method_emit_particle>`
 
-Emits a single particle. Whether ``xform``, ``velocity``, ``color`` and ``custom`` are applied depends on the value of ``flags``. See :ref:`EmitFlags<enum_GPUParticles3D_EmitFlags>`.
+Випускає одну частинку. Застосування параметрів ``xform``, ``velocity``, ``color`` та ``custom`` залежить від значення ``flags``. Див. :ref:`EmitFlags<enum_GPUParticles3D_EmitFlags>`.
 
-The default ParticleProcessMaterial needs to have :ref:`ParticleProcessMaterial.particle_flag_preserve_color<class_ParticleProcessMaterial_property_particle_flag_preserve_color>` set to ``true`` to correctly use the color given from this function.
+Щоб правильно використовувати колір, заданий цією функцією, у ParticleProcessMaterial за замовчуванням потрібно встановити для :ref:`ParticleProcessMaterial.particle_flag_preserve_color<class_ParticleProcessMaterial_property_particle_flag_preserve_color>` значення ``true``.
 
-Additionally, it will use the contents of ``custom`` as ``(rotation, lifetime, animation, lifetime randomness)``.
+Крім того, він використовуватиме вміст ``custom`` як ``(обертання, час існування, анімацію, випадковість часу існування)``.
 
-\ **Note:** :ref:`emit_particle()<class_GPUParticles3D_method_emit_particle>` is only supported on the Forward+ and Mobile rendering methods, not Compatibility.
+\ **Примітка:** :ref:`emit_particle()<class_GPUParticles3D_method_emit_particle>` підтримується лише у методах рендерингу Forward+ та Mobile, але не у методі Compatibility.
 
 .. rst-class:: classref-item-separator
 

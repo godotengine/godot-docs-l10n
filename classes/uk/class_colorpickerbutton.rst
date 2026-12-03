@@ -25,9 +25,9 @@ ColorPickerButton
 Посібники
 ------------------
 
-- `2D GD Демонстрація фарби <https://godotengine.org/asset-library/asset/2768>`__
+- `2D GD Демонстрація фарби <https://store.godotengine.org/asset/godot-foundation/gd-paint-demo/>`__
 
-- `КОМПЛЕКС Драготи і падіння демо <https://godotengine.org/asset-library/asset/2767>`__
+- `КОМПЛЕКС Драготи і падіння демо <https://store.godotengine.org/asset/godot-foundation/drag-and-drop-gui-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

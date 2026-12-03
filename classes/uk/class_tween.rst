@@ -752,9 +752,9 @@ enum **EaseType**: :ref:`🔗<enum_Tween_EaseType>`
 
 :ref:`Tween<class_Tween>` **set_parallel**\ (\ parallel\: :ref:`bool<class_bool>` = true\ ) :ref:`🔗<class_Tween_method_set_parallel>`
 
-If ``parallel`` is ``true``, the :ref:`Tweener<class_Tweener>`\ s appended after this method will by default run simultaneously, as opposed to sequentially.
+Якщо ``parallel`` має значення ``true``, то :ref:`Tweener<class_Tweener>`, додані після цього методу, за замовчуванням будуть виконуватися одночасно, а не послідовно.
 
-\ **Note:** Just like with :ref:`parallel()<class_Tween_method_parallel>`, the tweener added right before this method will also be part of the parallel step.
+\ **Примітка:** Так само, як і у випадку з :ref:`parallel()<class_Tween_method_parallel>`, твінер, доданий безпосередньо перед цим методом, також буде частиною паралельного кроку.
 
 
 .. tabs::
@@ -763,13 +763,13 @@ If ``parallel`` is ``true``, the :ref:`Tweener<class_Tweener>`\ s appended after
 
     tween.tween_property(self, "position", Vector2(300, 0), 0.5)
     tween.set_parallel()
-    tween.tween_property(self, "modulate", Color.GREEN, 0.5) # Runs together with the position tweener.
+    tween.tween_property(self, "modulate", Color.GREEN, 0.5) # Виконується разом із твінером позиції.
 
  .. code-tab:: csharp
 
     tween.TweenProperty(this, "position", new Vector2(300, 0), 0.5f);
     tween.SetParallel();
-    tween.TweenProperty(this, "modulate", Colors.Green, 0.5f); // Runs together with the position tweener.
+    tween.TweenProperty(this, "modulate", Colors.Green, 0.5f); // Працює разом із твінером положення.
 
 
 
@@ -823,9 +823,9 @@ If ``parallel`` is ``true``, the :ref:`Tweener<class_Tweener>`\ s appended after
 
 :ref:`Tween<class_Tween>` **set_trans**\ (\ trans\: :ref:`TransitionType<enum_Tween_TransitionType>`\ ) :ref:`🔗<class_Tween_method_set_trans>`
 
-Sets the default transition type for :ref:`PropertyTweener<class_PropertyTweener>`\ s and :ref:`MethodTweener<class_MethodTweener>`\ s appended after this method.
+Встановлює тип плавності за замовчуванням для :ref:`PropertyTweener<class_PropertyTweener>` та :ref:`MethodTweener<class_MethodTweener>`, доданих після цього методу.
 
-Before this method is called, the default transition type is :ref:`TRANS_LINEAR<class_Tween_constant_TRANS_LINEAR>`.
+До виклику цього методу типом плавності за замовчуванням є :ref:`TRANS_LINEAR<class_Tween_constant_TRANS_LINEAR>`.
 
 
 .. tabs::
@@ -833,16 +833,16 @@ Before this method is called, the default transition type is :ref:`TRANS_LINEAR<
  .. code-tab:: gdscript
 
     var tween = create_tween()
-    tween.tween_property(self, "position", Vector2(300, 0), 0.5) # Uses TRANS_LINEAR.
-    tween.set_trans(Tween.TRANS_SINE)
-    tween.tween_property(self, "rotation_degrees", 45.0, 0.5) # Uses TRANS_SINE.
+    tween.tween_property(self, "position", Vector2(300, 0), 0.5) # Використовує EASE_IN_OUT.
+    tween.set_ease(Tween.EASE_IN)
+    tween.tween_property(self, "rotation_degrees", 45.0, 0.5) # Використовує EASE_IN.
 
  .. code-tab:: csharp
 
     Tween tween = CreateTween();
-    tween.TweenProperty(this, "position", new Vector2(300, 0), 0.5f); // Uses TransitionType.Linear.
-    tween.SetTrans(Tween.TransitionType.Sine);
-    tween.TweenProperty(this, "rotation_degrees", 45.0f, 0.5f); // Uses TransitionType.Sine.
+    tween.TweenProperty(this, "position", new Vector2(300, 0), 0.5); // Використовує EaseType.InOut.
+    tween.SetEase(Tween.EaseType.In);
+    tween.TweenProperty(this, "rotation_degrees", 45.0, 0.5); // Використовує EaseType.In.
 
 
 
@@ -856,9 +856,9 @@ Before this method is called, the default transition type is :ref:`TRANS_LINEAR<
 
 |void| **stop**\ (\ ) :ref:`🔗<class_Tween_method_stop>`
 
-Stops the tweening and resets the **Tween** to its initial state. This will not remove any appended :ref:`Tweener<class_Tweener>`\ s.
+Припиняє твінінг і скидає **Tween** до початкового стану. Це не призведе до видалення доданих :ref:`Tweener<class_Tweener>`\ ів.
 
-\ **Note:** This does *not* reset targets of :ref:`PropertyTweener<class_PropertyTweener>`\ s to their values when the **Tween** first started.
+\ **Примітка:** Це *не* скидає значення цільових параметрів :ref:`PropertyTweener<class_PropertyTweener>`\ ів до тих значень, які були на момент першого запуску **Tween**.
 
 
 .. tabs::
@@ -867,15 +867,15 @@ Stops the tweening and resets the **Tween** to its initial state. This will not 
 
     var tween = create_tween()
 
-    # Will move from 0 to 500 over 1 second.
+    # Переміститься від 0 до 500 протягом 1 секунди.
     position.x = 0.0
     tween.tween_property(self, "position:x", 500, 1.0)
 
-    # Will be at (about) 250 when the timer finishes.
+    # Буде знаходитися на позначці (приблизно) 250, коли таймер закінчиться.
     await get_tree().create_timer(0.5).timeout
 
-    # Will now move from (about) 250 to 500 over 1 second,
-    # thus at half the speed as before.
+    # Тепер переміститься від (приблизно) 250 до 500 протягом 1 секунди,
+    # тобто з половинною швидкістю порівняно з попередньою.
     tween.stop()
     tween.play()
 
@@ -883,21 +883,21 @@ Stops the tweening and resets the **Tween** to its initial state. This will not 
 
     Tween tween = CreateTween();
 
-    // Will move from 0 to 500 over 1 second.
+    // Переміститься від 0 до 500 протягом 1 секунди.
     Position = Position with { X = 0.0f };
     tween.TweenProperty(this, "position:x", 500.0f, 1.0f);
 
-    // Will be at (about) 250 when the timer finishes.
+    // Буде знаходитися на позначці (приблизно) 250, коли таймер закінчиться.
     await ToSignal(GetTree().CreateTimer(0.5f), Timer.SignalName.Timeout);
 
-    // Will now move from (about) 250 to 500 over 1 second,
-    // thus at half the speed as before.
+    // Тепер переміститься від (приблизно) 250 до 500 протягом 1 секунди,
+    // тобто з половиною швидкості, що була раніше.
     tween.Stop();
     tween.Play();
 
 
 
-\ **Note:** If a Tween is stopped and not bound to any node, it will exist indefinitely until manually started or invalidated. If you lose a reference to such Tween, you can retrieve it using :ref:`SceneTree.get_processed_tweens()<class_SceneTree_method_get_processed_tweens>`.
+\ **Примітка:** Якщо Tween зупинено і не прив’язано до жодного вузла, воно існуватиме необмежений час, доки його не запустять вручну або не скасують. Якщо ви втратите посилання на такий Tween, ви можете відновити його за допомогою :ref:`SceneTree.get_processed_tweens()<class_SceneTree_method_get_processed_tweens>`.
 
 .. rst-class:: classref-item-separator
 
@@ -909,13 +909,13 @@ Stops the tweening and resets the **Tween** to its initial state. This will not 
 
 :ref:`AwaitTweener<class_AwaitTweener>` **tween_await**\ (\ signal\: :ref:`Signal<class_Signal>`\ ) :ref:`🔗<class_Tween_method_tween_await>`
 
-Creates and appends an :ref:`AwaitTweener<class_AwaitTweener>`. This method can be used to await a signal to be emitted and create asynchronous animations or cutscenes.
+Створює та додає :ref:`AwaitTweener<class_AwaitTweener>`. Цей метод дає змогу очікувати надсилання сигналу та створювати асинхронні анімації або катсцени.
 
-The animation will not progress to the next step until the awaited signal is emitted or the connection becomes invalid (e.g. as a result of freeing the target object). If you know that the emission may not happen, use :ref:`AwaitTweener.set_timeout()<class_AwaitTweener_method_set_timeout>`.
+Анімація не перейде до наступного кроку, доки очікуваний сигнал не буде надіслано або з'єднання не стане недійсним (наприклад, через звільнення цільового об'єкта). Якщо відомо, що сигнал може не надійти, використовуйте :ref:`AwaitTweener.set_timeout()<class_AwaitTweener_method_set_timeout>`.
 
-\ **Note:** The awaited signal should be emitted during the step when :ref:`AwaitTweener<class_AwaitTweener>` is active.
+\ **Примітка:** Очікуваний сигнал має бути надіслано під час кроку, коли :ref:`AwaitTweener<class_AwaitTweener>` активний.
 
-\ **Example:** An object launches itself and explodes upon collision or after 4 seconds.
+\ **Приклад:** Об'єкт запускає себе й вибухає після зіткнення або через 4 секунди.
 
 
 .. tabs::
@@ -936,7 +936,7 @@ The animation will not progress to the next step until the awaited signal is emi
 
 
 
-\ **Example:** A character walks to a specific point, says some lines and walks back when the player closes the message box.
+\ **Приклад:** Персонаж іде до певної точки, промовляє кілька реплік і повертається назад, коли гравець закриває вікно повідомлення.
 
 
 .. tabs::
@@ -961,7 +961,7 @@ The animation will not progress to the next step until the awaited signal is emi
 
 
 
-\ **Note:** If you are awaiting a signal from a callback called in the same **Tween**, make sure the signal is emitted *after* the await starts. If it can't be reasonably guaranteed, you can await and emit in the same step:
+\ **Примітка:** Якщо ви очікуєте сигнал зі зворотного виклику, який викликається в тому самому **Tween**, переконайтеся, що сигнал надсилається *після* початку очікування. Якщо це неможливо надійно гарантувати, можна очікувати й надсилати сигнал на одному кроці:
 
 
 .. tabs::
@@ -1209,32 +1209,32 @@ The animation will not progress to the next step until the awaited signal is emi
 
 :ref:`SubtweenTweener<class_SubtweenTweener>` **tween_subtween**\ (\ subtween\: :ref:`Tween<class_Tween>`\ ) :ref:`🔗<class_Tween_method_tween_subtween>`
 
-Creates and appends a :ref:`SubtweenTweener<class_SubtweenTweener>`. This method can be used to nest ``subtween`` within this **Tween**, allowing for the creation of more complex and composable sequences.
+Створює та додає об’єкт :ref:`SubtweenTweener<class_SubtweenTweener>`. Цей метод можна використовувати для вкладання ``subtween`` у цей **Tween**, що дозволяє створювати більш складні та комбіновані послідовності.
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    # Subtween will rotate the object.
+    # Subtween обертатиме об’єкт.
     var subtween = create_tween()
     subtween.tween_property(self, "rotation_degrees", 45.0, 1.0)
     subtween.tween_property(self, "rotation_degrees", 0.0, 1.0)
 
-    # Parent tween will execute the subtween as one of its steps.
-    var tween = create_tween()
+    # Батьківський твін виконає субтвін як один зі своїх кроків.
+    var tween = create_tween ()
     tween.tween_property(self, "position:x", 500, 3.0)
     tween.tween_subtween(subtween)
     tween.tween_property(self, "position:x", 300, 2.0)
 
  .. code-tab:: csharp
 
-    // Subtween will rotate the object.
+    // Субтвін обертатиме об’єкт.
     Tween subtween = CreateTween();
     subtween.TweenProperty(this, "rotation_degrees", 45.0f, 1.0f);
     subtween.TweenProperty(this, "rotation_degrees", 0.0f, 1.0f);
 
-    // Parent tween will execute the subtween as one of its steps.
+    // Базовий твін виконає субтвін як один зі своїх кроків.
     Tween tween = CreateTween();
     tween.TweenProperty(this, "position:x", 500.0f, 3.0f);
     tween.TweenSubtween(subtween);
@@ -1242,9 +1242,9 @@ Creates and appends a :ref:`SubtweenTweener<class_SubtweenTweener>`. This method
 
 
 
-\ **Note:** The methods :ref:`pause()<class_Tween_method_pause>`, :ref:`stop()<class_Tween_method_stop>`, and :ref:`set_loops()<class_Tween_method_set_loops>` can cause the parent **Tween** to get stuck on the subtween step; see the documentation for those methods for more information.
+\ **Примітка:** Методи :ref:`pause()<class_Tween_method_pause>`, :ref:`stop()<class_Tween_method_stop>` та :ref:`set_loops()<class_Tween_method_set_loops>` можуть призвести до того, що батьківський **Tween** застрягне на кроці субтвіну; детальнішу інформацію див. у документації до цих методів.
 
-\ **Note:** The pause and process modes set by :ref:`set_pause_mode()<class_Tween_method_set_pause_mode>` and :ref:`set_process_mode()<class_Tween_method_set_process_mode>` on ``subtween`` will be overridden by the parent **Tween**'s settings.
+\ **Примітка:** Режими паузи та обробки, встановлені методами :ref:`set_pause_mode()<class_Tween_method_set_pause_mode>` та :ref:`set_process_mode()<class_Tween_method_set_process_mode>` для ``subtween``, будуть замінені налаштуваннями батьківського об’єкта **Tween**.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

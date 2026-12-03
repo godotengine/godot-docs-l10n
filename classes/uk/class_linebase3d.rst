@@ -9,7 +9,7 @@ LineBase3D
 
 **Успадковано від:** :ref:`Trail3D<class_Trail3D>`
 
-A base class to draw a 3D line in space.
+Абстрактний базовий клас для всього у 2D-просторі.
 
 .. rst-class:: classref-section-separator
 
@@ -32,7 +32,7 @@ enum **MeshAlignment**: :ref:`🔗<enum_LineBase3D_MeshAlignment>`
 
 :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **MESH_ALIGNMENT_LOCAL** = ``0``
 
-Align the line normal to the local Y axis of the line node.
+Вирівнює нормаль лінії за локальною віссю Y вузла лінії.
 
 .. _class_LineBase3D_constant_MESH_ALIGNMENT_BILLBOARD:
 
@@ -40,9 +40,9 @@ Align the line normal to the local Y axis of the line node.
 
 :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **MESH_ALIGNMENT_BILLBOARD** = ``1``
 
-Align the normal of each section of the LineBase3D to face the camera.
+Вирівнює нормаль кожної секції LineBase3D так, щоб вона була повернута до камери.
 
-See also :ref:`SpriteBase3D.billboard<class_SpriteBase3D_property_billboard>` and :ref:`BillboardMode<enum_BaseMaterial3D_BillboardMode>`
+Дивіться також :ref:`SpriteBase3D.billboard<class_SpriteBase3D_property_billboard>` і :ref:`BillboardMode<enum_BaseMaterial3D_BillboardMode>`
 
 .. _class_LineBase3D_constant_MESH_ALIGNMENT_MAX:
 
@@ -50,7 +50,7 @@ See also :ref:`SpriteBase3D.billboard<class_SpriteBase3D_property_billboard>` an
 
 :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **MESH_ALIGNMENT_MAX** = ``2``
 
-Represents the size of the :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` enum.
+Представляє розмір переліку :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>`.
 
 .. rst-class:: classref-item-separator
 
@@ -68,7 +68,7 @@ enum **TilingMode**: :ref:`🔗<enum_LineBase3D_TilingMode>`
 
 :ref:`TilingMode<enum_LineBase3D_TilingMode>` **TILING_MODE_STRETCH** = ``0``
 
-Assign UVs from ``0`` to ``1`` across the length of the line.
+Призначає UV від ``0`` до ``1`` уздовж довжини лінії.
 
 .. _class_LineBase3D_constant_TILING_MODE_TILE:
 
@@ -76,7 +76,7 @@ Assign UVs from ``0`` to ``1`` across the length of the line.
 
 :ref:`TilingMode<enum_LineBase3D_TilingMode>` **TILING_MODE_TILE** = ``1``
 
-Assign UVs from ``0`` to current length, across the length of the line.
+Якщо ``true``, дозволяє прокручувати файл після кінця.
 
 .. _class_LineBase3D_constant_TILING_MAX:
 
@@ -84,7 +84,7 @@ Assign UVs from ``0`` to current length, across the length of the line.
 
 :ref:`TilingMode<enum_LineBase3D_TilingMode>` **TILING_MAX** = ``2``
 
-Represents the size of the :ref:`TilingMode<enum_LineBase3D_TilingMode>` enum.
+Представляємо розмір занурення :ref:`TilingMode<enum_LineBase3D_TilingMode>`.
 
 .. rst-class:: classref-item-separator
 
@@ -102,7 +102,7 @@ enum **MaterialMode**: :ref:`🔗<enum_LineBase3D_MaterialMode>`
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_MIX** = ``0``
 
-Assign a built-in mix material to the line.
+Призначає лінії вбудований матеріал змішування.
 
 .. _class_LineBase3D_constant_MATERIAL_MODE_ADD:
 
@@ -110,7 +110,7 @@ Assign a built-in mix material to the line.
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_ADD** = ``1``
 
-Assign a built-in additive material to the line.
+Призначає лінії вбудований адитивний матеріал.
 
 .. _class_LineBase3D_constant_MATERIAL_MODE_CUSTOM:
 
@@ -118,7 +118,7 @@ Assign a built-in additive material to the line.
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_CUSTOM** = ``2``
 
-Assign a custom material to the line.
+Призначає простір до площі.
 
 .. _class_LineBase3D_constant_MATERIAL_MODE_MAX:
 
@@ -126,7 +126,7 @@ Assign a custom material to the line.
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_MAX** = ``3``
 
-Represents the size of the :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` enum.
+Представляє розмір :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` enum.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

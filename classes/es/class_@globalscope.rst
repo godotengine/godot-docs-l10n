@@ -2222,7 +2222,7 @@ Tecla Z.
 
 :ref:`Key<enum_@GlobalScope_Key>` **KEY_BRACKETLEFT** = ``91``
 
-Left bracket (\ ``[``) key.
+Tecla de corchete izquierdo (\ ``[``).
 
 .. _class_@GlobalScope_constant_KEY_BACKSLASH:
 
@@ -2238,7 +2238,7 @@ Tecla de diagonal invertida (\ ``\``).
 
 :ref:`Key<enum_@GlobalScope_Key>` **KEY_BRACKETRIGHT** = ``93``
 
-Right bracket (\ ``]``) key.
+Tecla de corchete derecho (\ ``]``).
 
 .. _class_@GlobalScope_constant_KEY_ASCIICIRCUM:
 
@@ -2506,7 +2506,7 @@ Desplazamiento hacia abajo de la rueda del ratón.
 
 :ref:`MouseButton<enum_@GlobalScope_MouseButton>` **MOUSE_BUTTON_WHEEL_LEFT** = ``6``
 
-Botón izquierdo de la rueda del ratón (sólo presente en algunos ratones).
+Botón izquierdo de la rueda del ratón (solo presente en algunos ratones).
 
 .. _class_@GlobalScope_constant_MOUSE_BUTTON_WHEEL_RIGHT:
 
@@ -2514,7 +2514,7 @@ Botón izquierdo de la rueda del ratón (sólo presente en algunos ratones).
 
 :ref:`MouseButton<enum_@GlobalScope_MouseButton>` **MOUSE_BUTTON_WHEEL_RIGHT** = ``7``
 
-Botón derecho de la rueda del ratón (sólo presente en algunos ratones).
+Botón derecho de la rueda del ratón (solo presente en algunos ratones).
 
 .. _class_@GlobalScope_constant_MOUSE_BUTTON_XBUTTON1:
 
@@ -3978,7 +3978,7 @@ Similar a :ref:`PROPERTY_HINT_FILE<class_@GlobalScope_constant_PROPERTY_HINT_FIL
 
 :ref:`PropertyHint<enum_@GlobalScope_PropertyHint>` **PROPERTY_HINT_AUDIO_BUS** = ``45``
 
-Hints that a :ref:`String<class_String>` or :ref:`StringName<class_StringName>` property is the name of an audio bus. This allows the selection of predefined bus names registered with the audio server.
+Indica que una propiedad de tipo :ref:`String<class_String>` o :ref:`StringName<class_StringName>` representa el nombre de un bus de audio. Esto permite seleccionar nombres de bus predefinidos registrados en el servidor de audio.
 
 .. _class_@GlobalScope_constant_PROPERTY_HINT_MAX:
 
@@ -5458,7 +5458,7 @@ El singleton :ref:`TextServerManager<class_TextServerManager>`.
 
 :ref:`TextureStreaming<class_TextureStreaming>` **TextureStreaming** :ref:`🔗<class_@GlobalScope_property_TextureStreaming>`
 
-The :ref:`TextureStreaming<class_TextureStreaming>` singleton.
+El singleton :ref:`TextureStreaming<class_TextureStreaming>`.
 
 .. rst-class:: classref-item-separator
 
@@ -5944,7 +5944,7 @@ Devuelve el coseno hiperbólico de ``x`` en radianes.
 
 :ref:`float<class_float>` **cubic_interpolate**\ (\ from\: :ref:`float<class_float>`, to\: :ref:`float<class_float>`, pre\: :ref:`float<class_float>`, post\: :ref:`float<class_float>`, weight\: :ref:`float<class_float>`\ ) :ref:`🔗<class_@GlobalScope_method_cubic_interpolate>`
 
-Realiza una interpolación cúbica entre dos valores en base al factor definido en ``weight`` con los valores de ``pre`` y ``post``.
+Interpola cúbicamente entre dos valores en base al factor definido en ``weight`` con los valores de ``pre`` y ``post``.
 
 .. rst-class:: classref-item-separator
 
@@ -5956,7 +5956,7 @@ Realiza una interpolación cúbica entre dos valores en base al factor definido 
 
 :ref:`float<class_float>` **cubic_interpolate_angle**\ (\ from\: :ref:`float<class_float>`, to\: :ref:`float<class_float>`, pre\: :ref:`float<class_float>`, post\: :ref:`float<class_float>`, weight\: :ref:`float<class_float>`\ ) :ref:`🔗<class_@GlobalScope_method_cubic_interpolate_angle>`
 
-Realiza una interpolación cúbica entre dos valores de rotación con la ruta más corta por el factor definido en ``weight`` con los valores de ``pre`` y ``post``. Véase también :ref:`lerp_angle()<class_@GlobalScope_method_lerp_angle>`.
+Interpola cúbicamente entre dos valores rotacionales siguiendo el camino más corto, en función del factor definido en ``weight`` con los valores ``pre`` y ``post``. Véase también :ref:`lerp_angle()<class_@GlobalScope_method_lerp_angle>`.
 
 .. rst-class:: classref-item-separator
 
@@ -5968,9 +5968,9 @@ Realiza una interpolación cúbica entre dos valores de rotación con la ruta m�
 
 :ref:`float<class_float>` **cubic_interpolate_angle_in_time**\ (\ from\: :ref:`float<class_float>`, to\: :ref:`float<class_float>`, pre\: :ref:`float<class_float>`, post\: :ref:`float<class_float>`, weight\: :ref:`float<class_float>`, to_t\: :ref:`float<class_float>`, pre_t\: :ref:`float<class_float>`, post_t\: :ref:`float<class_float>`\ ) :ref:`🔗<class_@GlobalScope_method_cubic_interpolate_angle_in_time>`
 
-Cubic interpolates between two rotation values with shortest path by the factor defined in ``weight`` with ``pre`` and ``post`` values. See also :ref:`lerp_angle()<class_@GlobalScope_method_lerp_angle>`.
+Interpola cúbicamente entre dos valores rotacionales siguiendo el camino más corto, en función del factor definido en ``weight`` con los valores ``pre`` y ``post``. Véase también :ref:`lerp_angle()<class_@GlobalScope_method_lerp_angle>`.
 
-It can perform smoother interpolation than :ref:`cubic_interpolate_angle()<class_@GlobalScope_method_cubic_interpolate_angle>` by the time values.
+Puede realizar una interpolación más suave que :ref:`cubic_interpolate_angle()<class_@GlobalScope_method_cubic_interpolate_angle>` gracias a los valores de tiempo.
 
 .. rst-class:: classref-item-separator
 
@@ -5982,9 +5982,9 @@ It can perform smoother interpolation than :ref:`cubic_interpolate_angle()<class
 
 :ref:`float<class_float>` **cubic_interpolate_in_time**\ (\ from\: :ref:`float<class_float>`, to\: :ref:`float<class_float>`, pre\: :ref:`float<class_float>`, post\: :ref:`float<class_float>`, weight\: :ref:`float<class_float>`, to_t\: :ref:`float<class_float>`, pre_t\: :ref:`float<class_float>`, post_t\: :ref:`float<class_float>`\ ) :ref:`🔗<class_@GlobalScope_method_cubic_interpolate_in_time>`
 
-Realiza una interpolación cúbica entre dos valores según el factor definido en ``weight`` con los valores de ``pre`` y ``post``.
+Interpola cúbicamente entre dos valores según el factor definido en ``weight`` con los valores ``pre`` y ``post``.
 
-Puede realizar una interpolación más suave que :ref:`cubic_interpolate()<class_@GlobalScope_method_cubic_interpolate>` por valores de tiempo.
+Puede realizar una interpolación más suave que :ref:`cubic_interpolate()<class_@GlobalScope_method_cubic_interpolate>` gracias a los valores de tiempo.
 
 .. rst-class:: classref-item-separator
 
@@ -6343,7 +6343,7 @@ Devuelve ``true`` si ``instance`` es un Objeto válido (p. ej. si no ha sido bor
 
 :ref:`bool<class_bool>` **is_nan**\ (\ x\: :ref:`float<class_float>`\ ) :ref:`🔗<class_@GlobalScope_method_is_nan>`
 
-Devuelve ``true`` si ``x`` es un valor NaN ("Not a Number" o inválido). Este método es necesario porque :ref:`@GDScript.NAN<class_@GDScript_constant_NAN>` no se considera equivalente a sí mismo, por lo que ``x == NAN`` no sirve para comprobar si un valor es NaN.
+Devuelve ``true`` si ``x`` es un valor NaN («No es un número» o inválido). Este método es necesario porque :ref:`@GDScript.NAN<class_@GDScript_constant_NAN>` no se considera equivalente a sí mismo, por lo que ``x == NAN`` no sirve para comprobar si un valor es NaN.
 
 .. rst-class:: classref-item-separator
 
@@ -6401,7 +6401,7 @@ Este método es más rápido que usar :ref:`is_equal_approx()<class_@GlobalScope
 
 :ref:`Variant<class_Variant>` **lerp**\ (\ from\: :ref:`Variant<class_Variant>`, to\: :ref:`Variant<class_Variant>`, weight\: :ref:`Variant<class_Variant>`\ ) :ref:`🔗<class_@GlobalScope_method_lerp>`
 
-Interpola linealmente entre dos valores por un valor definido por ``weight``. Para hacer la interpolación ``weight`` debe estar en el rango de los valores ``0.0`` y ``1.0`` (inclusivo). No obstante, valores fuera de este rango también están permitidos y pueden usarse para hacer una *extrapolación*. Si este no es el comportamiento deseado, usa :ref:`clampf()<class_@GlobalScope_method_clampf>` para limitar a ``weight``.
+Interpola linealmente entre dos valores por el factor definido en ``weight``. Para hacer la interpolación ``weight`` debe estar en el rango de los valores ``0.0`` y ``1.0`` (inclusivo). No obstante, valores fuera de este rango también están permitidos y pueden usarse para hacer una *extrapolación*. Si este no es el comportamiento deseado, usa :ref:`clampf()<class_@GlobalScope_method_clampf>` para limitar a ``weight``.
 
 Tanto ``from`` como ``to`` deben de ser del mismo tipo. Tipos soportados: :ref:`int<class_int>`, :ref:`float<class_float>`, :ref:`Vector2<class_Vector2>`, :ref:`Vector3<class_Vector3>`, :ref:`Vector4<class_Vector4>`, :ref:`Color<class_Color>`, :ref:`Quaternion<class_Quaternion>`, :ref:`Basis<class_Basis>`, :ref:`Transform2D<class_Transform2D>`, :ref:`Transform3D<class_Transform3D>`.
 
@@ -6757,30 +6757,30 @@ Convierte uno o más argumentos de cualquier tipo a string de la mejor manera po
 
 |void| **print_rich**\ (\ ...\ ) |vararg| :ref:`🔗<class_@GlobalScope_method_print_rich>`
 
-Converts one or more arguments of any type to string in the best way possible and prints them to the console.
+Convierte uno o más argumentos de cualquier tipo en un string de la mejor manera posible y los imprime en la consola.
 
-The following BBCode tags are supported: ``b``, ``i``, ``u``, ``s``, ``indent``, ``code``, ``url``, ``center``, ``right``, ``color``, ``bgcolor``, ``fgcolor``.
+Se admiten las siguientes etiquetas BBCode: ``b``, ``i``, ``u``, ``s``, ``indent``, ``code``, ``url``, ``center``, ``right``, ``color``, ``bgcolor``, ``fgcolor``.
 
-URL tags support both URLs wrapped by a URL tag and URLs with a different title (\ ``[url=address]text[/url]``). Support for URLs with a different title varies across terminal emulators. Most modern terminal emulators support them, but Terminal.app and conhost (the legacy Windows console) do not.
+Las etiquetas URL admiten tanto URL envueltas en una etiqueta URL como URL con un título diferente (\ ``[url=address]text[/url]``). La compatibilidad con URL con un título diferente varía según el emulador de terminal. La mayoría de los emuladores de terminal modernos las admiten, pero Terminal.app y conhost (la consola heredada de Windows) no.
 
-When printing to standard output, the supported subset of BBCode is converted to ANSI escape codes for the terminal emulator to display. Support for ANSI escape codes varies across terminal emulators, especially for italic and strikethrough. In standard output, ``code`` is represented with faint text but without any font change. Unsupported tags are left as-is in standard output.
+Al imprimir en la salida estándar, el subconjunto de etiquetas BBCode compatible se convierte en códigos de escape ANSI para que el emulador de terminal los muestre. La compatibilidad con los códigos de escape ANSI varía según el emulador de terminal, especialmente en el caso de la cursiva y el tachado. En la salida estándar, ``code`` se representa con texto tenue pero sin ningún cambio de fuente. Las etiquetas no compatibles se dejan tal como están en la salida estándar.
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    print_rich("[color=green][b]Hello world![/b][/color]") # Prints "Hello world!", in green with a bold font.
+    print_rich("[color=green][b]¡Hola mundo![/b][/color]") # Imprime «¡Hola mundo!» en verde y en negrita.
 
  .. code-tab:: csharp
 
-    GD.PrintRich("[color=green][b]Hello world![/b][/color]"); // Prints "Hello world!", in green with a bold font.
+    GD.PrintRich("[color=green][b]¡Hola mundo![/b][/color]"); // Imprime «¡Hola mundo!» en verde y en negrita.
 
 
 
-\ **Note:** Consider using :ref:`push_error()<class_@GlobalScope_method_push_error>` and :ref:`push_warning()<class_@GlobalScope_method_push_warning>` to print error and warning messages instead of :ref:`print()<class_@GlobalScope_method_print>` or :ref:`print_rich()<class_@GlobalScope_method_print_rich>`. This distinguishes them from print messages used for debugging purposes, while also displaying a stack trace when an error or warning is printed.
+\ **Nota:** Considera usar :ref:`push_error()<class_@GlobalScope_method_push_error>` y :ref:`push_warning()<class_@GlobalScope_method_push_warning>` para imprimir mensajes de error y advertencia en lugar de :ref:`print()<class_@GlobalScope_method_print>` o :ref:`print_rich()<class_@GlobalScope_method_print_rich>`. Esto permite distinguirlos de los mensajes de impresión utilizados para tareas de depuración y, además, muestra una traza de pila cuando se imprime un error o una advertencia.
 
-\ **Note:** Output displayed in the editor supports clickable ``[url=address]text[/url]`` tags. The ``[url]`` tag's ``address`` value is handled by :ref:`OS.shell_open()<class_OS_method_shell_open>` when clicked.
+\ **Nota:** La salida que se muestra en el editor admite etiquetas ``[url=address]texto[/url]`` en las que se puede hacer clic. El valor ``address`` de la etiqueta ``[url]`` se procesa mediante :ref:`OS.shell_open()<class_OS_method_shell_open>` al hacer clic en ella.
 
 .. rst-class:: classref-item-separator
 
@@ -7484,7 +7484,7 @@ Devuelve la raíz cuadrada de ``x``, donde ``x`` es un número no negativo.
     sqrt(10.24) # Devuelve 3.2
     sqrt(-1)    # Devuelve NaN
 
-\ **Nota:** Los valores negativos de ``x`` devuelven NaN ("Not a Number", No es un número). En C#, si necesitas entradas negativas, usa ``System.Numerics.Complex``.
+\ **Nota:** Los valores negativos de ``x`` devuelven NaN («No es un número»). En C#, si necesitas entradas negativas, usa ``System.Numerics.Complex``.
 
 .. rst-class:: classref-item-separator
 
@@ -7770,7 +7770,7 @@ Los tipos de :ref:`Variant<class_Variant>` compatibles son :ref:`int<class_int>`
 
 :ref:`float<class_float>` **wrapf**\ (\ value\: :ref:`float<class_float>`, min\: :ref:`float<class_float>`, max\: :ref:`float<class_float>`\ ) :ref:`🔗<class_@GlobalScope_method_wrapf>`
 
-Ajusta el valor flotante ``value`` entre ``min`` y ``max``. ``min`` es *inclusivo* mientras que ``max`` es *exclusivo*. Esto puede ser usado para crear un comportamiento similar a un bucle o superficies infinitas.
+Envuelve el valor flotante ``value`` entre ``min`` y ``max``. ``min`` es *inclusivo* mientras que ``max`` es *exclusivo*. Esto puede ser usado para crear un comportamiento similar a un bucle o superficies infinitas.
 
 ::
 
@@ -7799,7 +7799,7 @@ Ajusta el valor flotante ``value`` entre ``min`` y ``max``. ``min`` es *inclusiv
 
 :ref:`int<class_int>` **wrapi**\ (\ value\: :ref:`int<class_int>`, min\: :ref:`int<class_int>`, max\: :ref:`int<class_int>`\ ) :ref:`🔗<class_@GlobalScope_method_wrapi>`
 
-Ajusta el entero ``value`` entre ``min`` y ``max``. ``min`` es *inclusivo* mientras que ``max`` es *exclusivo*. Esto puede usarse para crear un comportamiento similar a un bucle o superficies infinitas.
+Envuelve el entero ``value`` entre ``min`` y ``max``. ``min`` es *inclusivo* mientras que ``max`` es *exclusivo*. Esto puede usarse para crear un comportamiento similar a un bucle o superficies infinitas.
 
 ::
 

@@ -556,13 +556,13 @@ Devuelve un nuevo **PackedByteArray** con los datos descomprimidos. Establece ``
 
 :ref:`PackedByteArray<class_PackedByteArray>` **decompress_dynamic**\ (\ max_output_size\: :ref:`int<class_int>`, compression_mode\: :ref:`int<class_int>` = 0\ ) |const| :ref:`🔗<class_PackedByteArray_method_decompress_dynamic>`
 
-Returns a new **PackedByteArray** with the data decompressed. Set the compression mode using one of :ref:`CompressionMode<enum_FileAccess_CompressionMode>`'s constants. **This method only accepts brotli, gzip, and deflate compression modes.**\ 
+Devuelve un nuevo **PackedByteArray** con los datos descomprimidos. Establece el modo de compresión mediante una de las constantes de :ref:`CompressionMode<enum_FileAccess_CompressionMode>`. **Este método solo acepta los modos de compresión Brotli, Gzip y Deflate.**\ 
 
-This method is potentially slower than :ref:`decompress()<class_PackedByteArray_method_decompress>`, as it may have to re-allocate its output buffer multiple times while decompressing, whereas :ref:`decompress()<class_PackedByteArray_method_decompress>` knows the size of its output buffer from the beginning.
+Este método puede ser más lento que :ref:`decompress()<class_PackedByteArray_method_decompress>`, ya que puede tener que volver a asignar su búfer de salida varias veces durante la descompresión, mientras que :ref:`decompress()<class_PackedByteArray_method_decompress>` conoce el tamaño de su búfer de salida desde el principio.
 
-GZIP has a maximal compression ratio of 1032:1, meaning it's very possible for a small compressed payload to decompress to a potentially very large output. To guard against this, you may provide a maximum size this function is allowed to allocate in bytes via ``max_output_size``. Passing -1 will allow for unbounded output. If any positive value is passed, and the decompression exceeds that amount in bytes, then an error will be returned.
+GZIP tiene una relación de compresión máxima de 1032:1, lo que significa que es perfectamente posible que un pequeño bloque de datos comprimidos se descomprima y genere una salida potencialmente muy grande. Para evitarlo, puedes proporcionar un tamaño máximo, en bytes, que esta función puede asignar mediante ``max_output_size``. Si se pasa -1, se permitirá una salida sin límites. Si se pasa cualquier valor positivo y la descompresión supera ese tamaño en bytes, se devolverá un error.
 
-\ **Note:** Decompression is not guaranteed to work with data not compressed by Godot, for example if data compressed with the deflate compression mode lacks a checksum or header.
+\ **Nota:** No se garantiza que la descompresión funcione con datos que no hayan sido comprimidos por Godot. Por ejemplo, esto puede ocurrir si los datos comprimidos con el modo de compresión Deflate carecen de una suma de comprobación o de una cabecera.
 
 .. rst-class:: classref-item-separator
 

@@ -7,9 +7,9 @@ AudioEffectEQ21
 
 **Hérite de :** :ref:`AudioEffectEQ<class_AudioEffectEQ>` **<** :ref:`AudioEffect<class_AudioEffect>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Adds a 21-band equalizer audio effect to an audio bus.
+Ajoute un effet audio d'égaliseur de 21 bandes à un bus audio.
 
-Gives you control over frequencies from 22 Hz to 22000 Hz. Each frequency can be modulated between -60/+24 dB.
+Vous donne le contrôle des fréquences entre 22 Hz et 22000 Hz. Chaque fréquence peut être modulée entre -60/+24 dB.
 
 .. rst-class:: classref-introduction-group
 

@@ -264,7 +264,7 @@ enum **DataType**: :ref:`🔗<enum_Theme_DataType>`
 
 :ref:`DataType<enum_Theme_DataType>` **DATA_TYPE_SOUND** = ``6``
 
-Theme's :ref:`AudioStream<class_AudioStream>` item type.
+Тип елемента :ref:`AudioStream<class_AudioStream>` теми.
 
 .. _class_Theme_constant_DATA_TYPE_MAX:
 
@@ -447,9 +447,9 @@ Theme's :ref:`AudioStream<class_AudioStream>` item type.
 
 |void| **clear_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Theme_method_clear_sound>`
 
-Removes the sound property defined by ``name`` and ``theme_type``, if it exists.
+Видаляє властивість icon, визначену за допомогою ``name`` та ``theme_type``, якщо вона існує.
 
-Fails if it doesn't exist. Use :ref:`has_sound()<class_Theme_method_has_sound>` to check for existence.
+Не вдається виконати перевірку, якщо вона не існує. Використовуйте :ref:`has_sound()<class_Theme_method_has_sound>` для перевірки її існування.
 
 .. rst-class:: classref-item-separator
 
@@ -697,9 +697,9 @@ Fails if it doesn't exist. Use :ref:`has_sound()<class_Theme_method_has_sound>` 
 
 :ref:`AudioStream<class_AudioStream>` **get_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_Theme_method_get_sound>`
 
-Returns the sound property defined by ``name`` and ``theme_type``, if it exists.
+Повертає властивість значка, визначену параметрами ``name`` та ``theme_type``, якщо вона існує.
 
-Returns the engine fallback sound value if the property doesn't exist (see :ref:`ThemeDB.fallback_sound<class_ThemeDB_property_fallback_sound>`). Use :ref:`has_sound()<class_Theme_method_has_sound>` to check for existence.
+Повертає значення значка резервного скрипта, якщо властивість не існує (див. :ref:`ThemeDB.fallback_sound<class_ThemeDB_property_fallback_sound>`). Використовуйте метод :ref:`has_sound()<class_Theme_method_has_sound>` для перевірки наявності.
 
 .. rst-class:: classref-item-separator
 
@@ -711,7 +711,7 @@ Returns the engine fallback sound value if the property doesn't exist (see :ref:
 
 :ref:`PackedStringArray<class_PackedStringArray>` **get_sound_list**\ (\ theme_type\: :ref:`String<class_String>`\ ) |const| :ref:`🔗<class_Theme_method_get_sound_list>`
 
-Returns a list of names for sound properties defined with ``theme_type``. Use :ref:`get_sound_type_list()<class_Theme_method_get_sound_type_list>` to get a list of possible theme type names.
+Повертає список імен для іконових властивостей, визначених ``theme_type``. Використовуйте :ref:`get_sound_type_list()<class_Theme_method_get_sound_type_list>`, щоб отримати список можливих назв типу теми.
 
 .. rst-class:: classref-item-separator
 
@@ -723,7 +723,7 @@ Returns a list of names for sound properties defined with ``theme_type``. Use :r
 
 :ref:`PackedStringArray<class_PackedStringArray>` **get_sound_type_list**\ (\ ) |const| :ref:`🔗<class_Theme_method_get_sound_type_list>`
 
-Returns a list of all unique theme type names for sound properties. Use :ref:`get_type_list()<class_Theme_method_get_type_list>` to get a list of all unique theme types.
+Повертає список всіх унікальних темних імен для іконних властивостей. Використовуйте :ref:`get_type_list()<class_Theme_method_get_type_list>`, щоб отримати список всіх унікальних типів тем.
 
 .. rst-class:: classref-item-separator
 
@@ -965,9 +965,9 @@ Returns a list of all unique theme type names for sound properties. Use :ref:`ge
 
 :ref:`bool<class_bool>` **has_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_Theme_method_has_sound>`
 
-Returns ``true`` if the sound property defined by ``name`` and ``theme_type`` exists.
+Повертає ``true``, якщо існує властивість піктограми, визначена ``name`` і ``theme_type``.
 
-Returns ``false`` if it doesn't exist. Use :ref:`set_sound()<class_Theme_method_set_sound>` to define it.
+ Повертає ``false``, якщо його не існує. Використовуйте :ref:`set_sound()<class_Theme_method_set_sound>`, щоб визначити його.
 
 .. rst-class:: classref-item-separator
 
@@ -1117,9 +1117,9 @@ Returns ``false`` if it doesn't exist. Use :ref:`set_sound()<class_Theme_method_
 
 |void| **rename_sound**\ (\ old_name\: :ref:`StringName<class_StringName>`, name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Theme_method_rename_sound>`
 
-Renames the sound property defined by ``old_name`` and ``theme_type`` to ``name``, if it exists.
+Перейменування ікони, визначеного ``old_name`` і ``theme_type`` до ``name``, якщо він існує.
 
-Fails if it doesn't exist, or if a similar property with the new name already exists. Use :ref:`has_sound()<class_Theme_method_has_sound>` to check for existence, and :ref:`clear_sound()<class_Theme_method_clear_sound>` to remove the existing property.
+Якщо це не існує, або якщо вже існує схожа власність з новою назвою. Використовуйте :ref:`has_sound()<class_Theme_method_has_sound>`, щоб перевірити наявність, і :ref:`clear_sound()<class_Theme_method_clear_sound>` для видалення існуючого майна.
 
 .. rst-class:: classref-item-separator
 
@@ -1235,7 +1235,7 @@ Fails if it doesn't exist, or if a similar property with the new name already ex
 
 |void| **set_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>`, sound\: :ref:`AudioStream<class_AudioStream>`\ ) :ref:`🔗<class_Theme_method_set_sound>`
 
-Creates or changes the value of the sound property defined by ``name`` and ``theme_type``. Use :ref:`clear_sound()<class_Theme_method_clear_sound>` to remove the property.
+Створює або змінює значення властивості icon, визначеної параметрами ``name`` та ``theme_type``. Використовуйте метод :ref:`clear_sound()<class_Theme_method_clear_sound>` для видалення властивості.
 
 .. rst-class:: classref-item-separator
 
@@ -1275,11 +1275,11 @@ Creates or changes the value of the sound property defined by ``name`` and ``the
 
 |void| **set_type_variation**\ (\ theme_type\: :ref:`StringName<class_StringName>`, base_type\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Theme_method_set_type_variation>`
 
-Marks ``theme_type`` as a variation of ``base_type``.
+Позначає ``theme_type`` як варіацію ``base_type``.
 
-This adds ``theme_type`` as a suggested option for :ref:`Control.theme_type_variation<class_Control_property_theme_type_variation>` on a :ref:`Control<class_Control>` that is of the ``base_type`` class.
+Це додає ``theme_type`` як запропонований варіант для :ref:`Control.theme_type_variation<class_Control_property_theme_type_variation>` у :ref:`Control<class_Control>`, що належить до класу ``base_type``.
 
-Variations can also be nested, i.e. ``base_type`` can be another variation. If a chain of variations ends with a ``base_type`` matching the class of the :ref:`Control<class_Control>`, the whole chain is going to be suggested as options.
+Варіанти також можуть бути вкладеними, тобто ``base_type`` може бути іншим варіантом. Якщо ланцюжок варіантів закінчується ``base_type``, що відповідає класу :ref:`Control<class_Control>`, весь ланцюжок буде запропоновано як варіанти.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -23,7 +23,7 @@ TextureCubemapArrayRD
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация вычисления текстур <https://godotengine.org/asset-library/asset/2764>`__
+- `Демонстрация вычисления текстур <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

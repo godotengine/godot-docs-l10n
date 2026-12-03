@@ -21,9 +21,9 @@ QuadMesh
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация графического интерфейса пользователя в 3D-окне просмотра <https://godotengine.org/asset-library/asset/2807>`__
+- `Демонстрация графического интерфейса пользователя в 3D-окне просмотра <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `Демонстрация 2D в 3D-виде <https://godotengine.org/asset-library/asset/2803>`__
+- `Демонстрация 2D в 3D-виде <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

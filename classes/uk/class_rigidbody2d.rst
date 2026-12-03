@@ -37,9 +37,9 @@ RigidBody2D
 
 - :doc:`Вирішення проблем з фізики <../tutorials/physics/troubleshooting_physics_issues>`
 
-- `2D фізики Платформа Демо <https://godotengine.org/asset-library/asset/2725>`__
+- `2D фізики Платформа Демо <https://store.godotengine.org/asset/godot-foundation/physics-platformer-2d-demo/>`__
 
-- `Instancing Демо <https://godotengine.org/asset-library/asset/2716>`__
+- `Instancing Демо <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -978,11 +978,11 @@ enum **CCDMode**: :ref:`🔗<enum_RigidBody2D_CCDMode>`
 
 :ref:`Vector2<class_Vector2>` **get_velocity_at_local_position**\ (\ local_position\: :ref:`Vector2<class_Vector2>`\ ) |const| :ref:`🔗<class_RigidBody2D_method_get_velocity_at_local_position>`
 
-Returns the body's velocity at the given relative position.
+Повертає швидкість тіла у вказаній відносній позиції.
 
-\ ``local_position`` is the offset from the body origin in global coordinates.
+\ ``local_position`` — це зміщення від початку координат тіла в глобальних координатах.
 
-See also :ref:`get_velocity_at_position()<class_RigidBody2D_method_get_velocity_at_position>`.
+Див. також :ref:`get_velocity_at_position()<class_RigidBody2D_method_get_velocity_at_position>`.
 
 .. rst-class:: classref-item-separator
 
@@ -994,11 +994,11 @@ See also :ref:`get_velocity_at_position()<class_RigidBody2D_method_get_velocity_
 
 :ref:`Vector2<class_Vector2>` **get_velocity_at_position**\ (\ global_point\: :ref:`Vector2<class_Vector2>`\ ) |const| :ref:`🔗<class_RigidBody2D_method_get_velocity_at_position>`
 
-Returns the body's velocity at the given global position.
+Повертає швидкість тіла в заданій глобальній позиції.
 
-This is equivalent to ``get_velocity_at_local_position(global_point - global_position)``.
+Це еквівалентно ``get_velocity_at_local_position(global_point - global_position)``.
 
-See also :ref:`get_velocity_at_local_position()<class_RigidBody2D_method_get_velocity_at_local_position>`.
+Дивіться також :ref:`get_velocity_at_local_position()<class_RigidBody2D_method_get_velocity_at_local_position>`.
 
 .. rst-class:: classref-item-separator
 

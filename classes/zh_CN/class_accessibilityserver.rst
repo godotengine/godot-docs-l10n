@@ -14,9 +14,9 @@ AccessibilityServer
 描述
 ----
 
-**AccessibilityServer** handles screen reader support.
+**AccessibilityServer** 负责处理屏幕阅读器支持。
 
-\ **Note:** **AccessibilityServer** is implemented on Android, Linux, macOS, and Windows.
+\ **注意：**\ **AccessibilityServer** 已在 Android、Linux、macOS 和 Windows 上实现。
 
 .. rst-class:: classref-reftable-group
 

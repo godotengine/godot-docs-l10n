@@ -35,13 +35,13 @@ Tutoriales
 
 - `Vídeo de 3Blue1Brown sobre Cuaterniones <https://www.youtube.com/watch?v=d4EgbgTm0Bg>`__
 
-- `Visualización de Cuaterniones en Línea <https://quaternions.online/>`__
+- `Visualización de cuaterniones en línea <https://quaternions.online/>`__
 
 - `Usar transformaciones 3D <../tutorials/3d/using_transforms.html#interpolating-with-quaternions>`__
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
-- `Visualización Avanzada de Cuaterniones <https://iwatake2222.github.io/rotation_master/rotation_master.html>`__
+- `Visualización avanzada de cuaterniones <https://iwatake2222.github.io/rotation_master/rotation_master.html>`__
 
 .. rst-class:: classref-reftable-group
 

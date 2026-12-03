@@ -1502,7 +1502,7 @@ Si es ``true``, se resalta la línea que contiene el cursor.
 - |void| **set_indent_wrapped_lines**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_indent_wrapped_lines**\ (\ )
 
-Si es ``true``, todas las líneas envueltas se indentan a la misma cantidad que la línea no envuelta.
+Si es ``true``, todas las líneas ajustadas mantienen la misma sangría que la línea sin ajustar.
 
 .. rst-class:: classref-item-separator
 

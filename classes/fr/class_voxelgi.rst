@@ -31,7 +31,7 @@ Tutoriels
 
 - :doc:`Utiliser l'illumination globale Voxel <../tutorials/3d/global_illumination/using_voxel_gi>`
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -23,11 +23,11 @@ Tutoriels
 
 - :doc:`Bus audio <../tutorials/audio/audio_buses>`
 
-- `Démo de changement de périphérique audio <https://godotengine.org/asset-library/asset/2758>`__
+- `Démo de changement de périphérique audio <https://store.godotengine.org/asset/godot-foundation/audio-device-changer-demo/>`__
 
-- `Démo d'enregistrement de l'audio du microphone <https://godotengine.org/asset-library/asset/2760>`__
+- `Démo d'enregistrement de l'audio du microphone <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
-- `Démo de visualiseur de spectre audio <https://godotengine.org/asset-library/asset/2762>`__
+- `Démo de visualiseur de spectre audio <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

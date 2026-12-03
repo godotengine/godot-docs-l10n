@@ -23,7 +23,7 @@ Un contenedor que organiza controles hijo horizontal o verticalmente y crea agar
 Tutoriales
 --------------------
 
-- :doc:`Usar Contenedores <../tutorials/ui/gui_containers>`
+- :doc:`Usar contenedores <../tutorials/ui/gui_containers>`
 
 .. rst-class:: classref-reftable-group
 
@@ -302,7 +302,7 @@ Desplaza el área de arrastre en el eje del contenedor para evitar que el área 
 - |void| **set_drag_nested_intersections**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_dragging_nested_intersections**\ (\ )
 
-Adds extra draggers at the intersection of the draggers of two SplitContainers to allow dragging both at once. This must be set to ``true`` for both SplitContainers, and one needs to be a descendant of the other. They also must be orthogonal (their :ref:`vertical<class_SplitContainer_property_vertical>` are different) and the descendant must be next to at least one of the ancestor's draggers (within :ref:`minimum_grab_thickness<class_SplitContainer_theme_constant_minimum_grab_thickness>`).
+Añade arrastradores adicionales en la intersección de los arrastradores de dos **SplitContainer** para permitir arrastrarlos a ambos a la vez. Esta propiedad debe establecerse en ``true`` en ambos **SplitContainer**, y uno debe ser descendiente del otro. Además, deben ser ortogonales (sus valores de :ref:`vertical<class_SplitContainer_property_vertical>` deben ser distintos) y el descendiente debe estar junto a al menos uno de los arrastradores del antecesor (a menos de :ref:`minimum_grab_thickness<class_SplitContainer_theme_constant_minimum_grab_thickness>`).
 
 .. rst-class:: classref-item-separator
 

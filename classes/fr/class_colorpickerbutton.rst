@@ -25,9 +25,9 @@ Voir aussi :ref:`BaseButton<class_BaseButton>` qui contient des propriétés et 
 Tutoriels
 ------------------
 
-- `Démo 2D « GD Paint » <https://godotengine.org/asset-library/asset/2768>`__
+- `Démo 2D « GD Paint » <https://store.godotengine.org/asset/godot-foundation/gd-paint-demo/>`__
 
-- `Démo de glisser-déplacer dans une interface graphique <https://godotengine.org/asset-library/asset/2767>`__
+- `Démo de glisser-déplacer dans une interface graphique <https://store.godotengine.org/asset/godot-foundation/drag-and-drop-gui-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

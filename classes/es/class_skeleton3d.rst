@@ -14,18 +14,18 @@ Un nodo que contiene una jerarquía de huesos, usado para crear una animación e
 Descripción
 ----------------------
 
-**Skeleton3D** provides an interface for managing a hierarchy of bones, including pose, rest and animation (see :ref:`Animation<class_Animation>`). It can also use ragdoll physics.
+**Skeleton3D** proporciona una interfaz para gestionar una jerarquía para el manejo de los huesos, incluyendo sus poses, poses de reposo y animaciones (consulta :ref:`Animation<class_Animation>`). También puede utilizar la física de los muñecos de trapo.
 
-The overall transform of a bone with respect to the skeleton is determined by bone pose. Bone rest defines the initial transform of the bone pose.
+La transformación global de un hueso con respecto al esqueleto está determinada por su pose. La pose de reposo define la transformación inicial de la pose del hueso.
 
-Note that "global pose" below refers to the overall transform of the bone with respect to skeleton, so it is not the actual global/world transform of the bone.
+Ten en cuenta que la «pose global» se refiere a la transformación global del hueso con respecto al esqueleto, por lo que no es la transformación global o mundial real del hueso.
 
 .. rst-class:: classref-introduction-group
 
 Tutoriales
 --------------------
 
-- `Demo de Shooter en Tercera Persona (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Demo de Shooter en Tercera Persona (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -634,7 +634,7 @@ Returns the pose transform of the specified bone.
 
 :ref:`Vector3<class_Vector3>` **get_bone_pose_position**\ (\ bone_idx\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_Skeleton3D_method_get_bone_pose_position>`
 
-Returns the pose position of the bone at ``bone_idx``. The returned :ref:`Vector3<class_Vector3>` is in the local coordinate space of the **Skeleton3D** node.
+Returns the pose position of the bone at ``bone_idx``. The returned :ref:`Vector3<class_Vector3>` is in the local coordinate space of the bone's parent, or of the **Skeleton3D** node if the bone has no parent.
 
 .. rst-class:: classref-item-separator
 
@@ -964,7 +964,7 @@ Establece la transformación de pose, ``pose``, para el hueso en el índice ``bo
 
 |void| **set_bone_pose_position**\ (\ bone_idx\: :ref:`int<class_int>`, position\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_Skeleton3D_method_set_bone_pose_position>`
 
-Establece la posición de la pose del hueso en el índice ``bone_idx`` a ``position``. ``position`` es un :ref:`Vector3<class_Vector3>` que describe una posición local al nodo **Skeleton3D**.
+Sets the pose position of the bone at ``bone_idx`` to ``position``. ``position`` is a :ref:`Vector3<class_Vector3>` describing a position in the local coordinate space of the bone's parent, or of the **Skeleton3D** node if the bone has no parent.
 
 .. rst-class:: classref-item-separator
 
@@ -1012,11 +1012,11 @@ Establece la transformación de reposo para el hueso en el índice ``bone_idx``.
 
 |void| **set_bone_skin_scale**\ (\ bone_idx\: :ref:`int<class_int>`, skin_scale\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_Skeleton3D_method_set_bone_skin_scale>`
 
-Sets the skin scale of the bone at ``bone_idx`` to ``skin_scale``. This scale does not affect bone children. This is useful for modifying the visual thickness of a skin.
+Establece la escala de la skin del hueso en ``bone_idx`` a ``skin_scale``. Esta escala no afecta a los huesos secundarios. Esto resulta útil para modificar el grosor visual de una skin.
 
-Even if the skin is visually deformed, neither scaling nor repositioning of the bones occurs. This means that you may need to adjust the origin of the child bone to synchronize its joint position with the scaling by using :ref:`BoneSpaceAdjuster3D<class_BoneSpaceAdjuster3D>`.
+Aunque la skin se deforme visualmente, los huesos no se escalan ni se reposicionan. Esto significa que puede que tengas que ajustar el origen del hueso secundario para sincronizar la posición de su articulación con el escalado mediante :ref:`BoneSpaceAdjuster3D<class_BoneSpaceAdjuster3D>`.
 
-\ **Note:** The skin scaling may corrupt the appearance of the gizmo for some SkeletonModifier classes, such as SpringBoneSimulator and IKModifier3D, which rely on bone lengths for skinning.
+\ **Nota:** El escalado de la skin puede alterar la apariencia del gizmo de algunas clases ``SkeletonModifier``, como ``SpringBoneSimulator`` e :ref:`IKModifier3D<class_IKModifier3D>`, que dependen de la longitud de los huesos para el skinning.
 
 .. rst-class:: classref-item-separator
 

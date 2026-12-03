@@ -9,14 +9,14 @@ FuzzySearch
 
 **Успадковує:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Provides fuzzy string searching and matching capabilities.
+Надає можливості нечіткого пошуку та зіставлення рядків.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-The fuzzy search algorithm is designed to find target strings which mostly match a query string while allowing for breaks, typos, and out of order matches.
+Алгоритм нечіткого пошуку призначений для знаходження цільових рядків, які переважно відповідають рядку запиту, допускаючи розриви, друкарські помилки та збіги в іншому порядку.
 
 
 .. tabs::
@@ -27,7 +27,7 @@ The fuzzy search algorithm is designed to find target strings which mostly match
     var fuzzy := FuzzySearch.new()
 
     for result in fuzzy.search_all("health potion", items):
-        # Prints "Greater Health Potion", "Potion of Healing"
+        # Виводить "Greater Health Potion", "Potion of Healing"
         print(result.target)
 
  .. code-tab:: csharp
@@ -37,7 +37,7 @@ The fuzzy search algorithm is designed to find target strings which mostly match
 
     foreach (var result in fuzzy.SearchAll("health potion", items))
     {
-        // Prints "Greater Health Potion", "Potion of Healing"
+        // Виводить "Greater Health Potion", "Potion of Healing"
         GD.Print(result.Target);
     }
 
@@ -103,7 +103,7 @@ The fuzzy search algorithm is designed to find target strings which mostly match
 - |void| **set_case_sensitive**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_case_sensitive**\ (\ )
 
-Whether the query character casing should be matched exactly or not.
+Чи має регістр символів запиту збігатися точно.
 
 .. rst-class:: classref-item-separator
 
@@ -120,7 +120,7 @@ Whether the query character casing should be matched exactly or not.
 - |void| **set_filter_cutoff**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_filter_cutoff**\ (\ )
 
-Minimum score for filtering results returned by :ref:`search_all()<class_FuzzySearch_method_search_all>`.
+Мінімальна оцінка для фільтрування результатів, які повертає :ref:`search_all()<class_FuzzySearch_method_search_all>`.
 
 .. rst-class:: classref-item-separator
 
@@ -137,7 +137,7 @@ Minimum score for filtering results returned by :ref:`search_all()<class_FuzzySe
 - |void| **set_filter_factor**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_filter_factor**\ (\ )
 
-Biases the filtering cutoff score between the average score and max score. Value should be between ``0`` and ``1``.
+Повертає максимальну частку руху, що може відбуватися без зіткнення, між ``0`` і ``1``.
 
 .. rst-class:: classref-item-separator
 
@@ -154,7 +154,7 @@ Biases the filtering cutoff score between the average score and max score. Value
 - |void| **set_filter_low_scores**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_filter_low_scores**\ (\ )
 
-If ``true``, lower quality matches are not returned by :ref:`search_all()<class_FuzzySearch_method_search_all>`. The default filtering behavior is tuned to keep exact matches and reject significantly broken up matches. Setting this to ``false`` can potentially improve results when searching a small number of items.
+Якщо ``true``, збіги нижчої якості не повертаються методом :ref:`search_all()<class_FuzzySearch_method_search_all>`. Типову поведінку фільтра налаштовано так, щоб зберігати точні збіги й відкидати збіги зі значними розривами. Установлення ``false`` потенційно може покращити результати під час пошуку серед невеликої кількості елементів.
 
 .. rst-class:: classref-item-separator
 
@@ -171,7 +171,7 @@ If ``true``, lower quality matches are not returned by :ref:`search_all()<class_
 - |void| **set_max_misses**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_misses**\ (\ )
 
-Maximum number of non-matched characters in the query before skipping a target as non-matching. This option is ignored if :ref:`use_exact_tokens<class_FuzzySearch_property_use_exact_tokens>` is ``true``.
+Максимальна кількість незбіглих символів у запиті, після якої ціль пропускається як така, що не збігається. Цей параметр ігнорується, якщо :ref:`use_exact_tokens<class_FuzzySearch_property_use_exact_tokens>` має значення ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -188,7 +188,7 @@ Maximum number of non-matched characters in the query before skipping a target a
 - |void| **set_max_results**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_results**\ (\ )
 
-Maximum number of results which can be returned by :ref:`search_all()<class_FuzzySearch_method_search_all>`.
+Максимальна кількість результатів, які може повернути :ref:`search_all()<class_FuzzySearch_method_search_all>`.
 
 .. rst-class:: classref-item-separator
 
@@ -205,7 +205,7 @@ Maximum number of results which can be returned by :ref:`search_all()<class_Fuzz
 - |void| **set_start_offset**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_start_offset**\ (\ )
 
-Number of leading characters to omit from matching. For example, this can be used to skip a common prefix such as ``res://``.
+Кількість початкових символів, які слід пропустити під час зіставлення. Наприклад, це можна використати для пропуску спільного префікса на кшталт ``res://``.
 
 .. rst-class:: classref-item-separator
 
@@ -222,7 +222,7 @@ Number of leading characters to omit from matching. For example, this can be use
 - |void| **set_use_exact_tokens**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_use_exact_tokens**\ (\ )
 
-If ``true``, only targets which contain each token as a non-overlapping substring are returned. Gaps and missed characters are not considered valid matches, but :ref:`case_sensitive<class_FuzzySearch_property_case_sensitive>` is still used.
+Якщо ``true``, повертаються лише цілі, що містять кожен токен як підрядок без перекриття. Пропуски й пропущені символи не вважаються дійсними збігами, але :ref:`case_sensitive<class_FuzzySearch_property_case_sensitive>` усе ще враховується.
 
 .. rst-class:: classref-section-separator
 
@@ -239,7 +239,7 @@ If ``true``, only targets which contain each token as a non-overlapping substrin
 
 :ref:`FuzzySearchMatch<class_FuzzySearchMatch>` **search**\ (\ query\: :ref:`String<class_String>`, target\: :ref:`String<class_String>`\ ) |const| :ref:`🔗<class_FuzzySearch_method_search>`
 
-Searches the ``target`` for ``query``, returning a :ref:`FuzzySearchMatch<class_FuzzySearchMatch>` instance on success or ``null`` otherwise.
+Шукає ``query`` у ``target``, повертаючи екземпляр :ref:`FuzzySearchMatch<class_FuzzySearchMatch>` у разі успіху або ``null`` в іншому випадку.
 
 .. rst-class:: classref-item-separator
 
@@ -251,7 +251,7 @@ Searches the ``target`` for ``query``, returning a :ref:`FuzzySearchMatch<class_
 
 :ref:`Array<class_Array>`\[:ref:`FuzzySearchMatch<class_FuzzySearchMatch>`\] **search_all**\ (\ query\: :ref:`String<class_String>`, targets\: :ref:`PackedStringArray<class_PackedStringArray>`\ ) |const| :ref:`🔗<class_FuzzySearch_method_search_all>`
 
-Searches all of ``targets`` for ``query`` and returns up to the top :ref:`max_results<class_FuzzySearch_property_max_results>` scoring values. The results are sorted by score in descending order. Low quality results are removed if :ref:`filter_low_scores<class_FuzzySearch_property_filter_low_scores>` is ``true``.
+Шукає ``query`` в усіх ``targets`` і повертає до :ref:`max_results<class_FuzzySearch_property_max_results>` значень із найвищими оцінками. Результати сортуються за оцінкою у спадному порядку. Результати низької якості вилучаються, якщо :ref:`filter_low_scores<class_FuzzySearch_property_filter_low_scores>` має значення ``true``.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

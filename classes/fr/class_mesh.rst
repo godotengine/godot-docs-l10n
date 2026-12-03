@@ -23,13 +23,13 @@ Mesh (litt. "Maillage") est un type de :ref:`Resource<class_Resource>` qui conti
 Tutoriels
 ------------------
 
-- `Démo de test des matériaux 3D <https://godotengine.org/asset-library/asset/2742>`__
+- `Démo de test des matériaux 3D <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Démo de personnage cinématique en 3D <https://godotengine.org/asset-library/asset/2739>`__
+- `Démo de personnage cinématique en 3D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Démo de jeu de plateforme en 3D <https://godotengine.org/asset-library/asset/2748>`__
+- `Démo de jeu de plateforme en 3D <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

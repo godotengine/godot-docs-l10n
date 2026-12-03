@@ -338,7 +338,7 @@ PackedInt32Array
 
 |void| **remove_at**\ (\ index\: :ref:`int<class_int>`\ ) :ref:`🔗<class_PackedInt32Array_method_remove_at>`
 
-Removes an element from the array by index. If ``index`` is out-of-bounds or negative, this method fails.
+Удаляет элемент из массива по индексу. Если ``index`` выходит за границы массива или является отрицательным, метод завершается неудачей.
 
 .. rst-class:: classref-item-separator
 

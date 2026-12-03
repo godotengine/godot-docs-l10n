@@ -154,7 +154,7 @@ enum **GenerateProbes**: :ref:`🔗<enum_LightmapGI_GenerateProbes>`
 
 :ref:`GenerateProbes<enum_LightmapGI_GenerateProbes>` **GENERATE_PROBES_DISABLED** = ``0``
 
-Don't generate additional lightmap probes for lighting dynamic objects. Probes will still be generated on each corner of the LightmapGI's bounds (8 probes total), so that interpolation works correctly when using additional :ref:`LightmapProbe<class_LightmapProbe>` nodes.
+Не створювати додаткові проби карти освітлення для освітлення динамічних об’єктів. Проби все одно створюватимуться в кожному куті меж LightmapGI (усього 8 проб), щоб інтерполяція правильно працювала під час використання додаткових вузлів :ref:`LightmapProbe<class_LightmapProbe>`.
 
 .. _class_LightmapGI_constant_GENERATE_PROBES_SUBDIV_4:
 
@@ -300,7 +300,7 @@ Lightmap випічка не в змозі вписати в атлас.
 
 :ref:`BakeError<enum_LightmapGI_BakeError>` **BAKE_ERROR_TEXTURE_EXCEEDS_DEVICE_LIMIT** = ``12``
 
-Lightmap baking failed as the baking process requires a texture larger than the maximum texture size supported by the rendering device. This can happen when :ref:`supersampling<class_LightmapGI_property_supersampling>` is enabled with a high :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>`.
+Запікання карти освітлення не вдалося, оскільки процес потребує текстури, більшої за максимальний розмір текстури, підтримуваний пристроєм рендерингу. Це може статися, коли :ref:`supersampling<class_LightmapGI_property_supersampling>` увімкнено з високим значенням :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>`.
 
 .. rst-class:: classref-item-separator
 
@@ -612,9 +612,9 @@ enum **EnvironmentMode**: :ref:`🔗<enum_LightmapGI_EnvironmentMode>`
 - |void| **set_max_texture_size**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_texture_size**\ (\ )
 
-The maximum texture size for the generated texture atlas. Higher values will result in fewer slices being generated, but may not work on all hardware as a result of hardware limitations on texture sizes. Leave :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>` at its default value of ``16384`` if unsure.
+Максимальний розмір текстури для створеного атласу текстур. Більші значення зменшують кількість створюваних фрагментів, але через апаратні обмеження розміру текстур можуть працювати не на всьому обладнанні. Якщо не впевнені, залиште :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>` зі типовим значенням ``16384``.
 
-\ **Note:** If :ref:`supersampling<class_LightmapGI_property_supersampling>` is enabled, the texture atlas used while baking may be up to :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>` times larger than :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>`, since it's downsampled before saving.
+\ **Примітка:** Якщо :ref:`supersampling<class_LightmapGI_property_supersampling>` увімкнено, атлас текстур, який використовується під час запікання, може бути до :ref:`supersampling_factor<class_LightmapGI_property_supersampling_factor>` разів більшим за :ref:`max_texture_size<class_LightmapGI_property_max_texture_size>`, оскільки перед збереженням його розмір зменшується.
 
 .. rst-class:: classref-item-separator
 
@@ -675,9 +675,9 @@ Shadowmasking дозволяє вузлам :ref:`DirectionalLight3D<class_Direc
 - |void| **set_specular_intensity**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_specular_intensity**\ (\ )
 
-The strength of the lightmap's approximated specular lobe. This helps make lightmapped scenes look closer to real-time lighting, which is particularly noticeable for lights that use the :ref:`Light3D.BAKE_STATIC<class_Light3D_constant_BAKE_STATIC>` bake mode. Only effective if :ref:`directional<class_LightmapGI_property_directional>` is ``true``.
+Сила апроксимованої дзеркальної пелюстки карти освітлення. Це допомагає зробити сцени з картою освітлення схожішими на освітлення в реальному часі, що особливо помітно для джерел світла, які використовують режим запікання :ref:`Light3D.BAKE_STATIC<class_Light3D_constant_BAKE_STATIC>`. Діє лише якщо :ref:`directional<class_LightmapGI_property_directional>` має значення ``true``.
 
-\ **Note:** The lightmap is only able to represent one light direction per texel, which means that the specular direction may appear to be incorrect in certain cases. This can manifest as specular lobes appearing to warp around as the camera moves.
+\ **Примітка:** Карта освітлення здатна представляти лише один напрямок світла на тексель, тому в деяких випадках напрямок дзеркального відбиття може виглядати неправильним. Це може проявлятися як викривлення дзеркальних відблисків під час руху камери.
 
 .. rst-class:: classref-item-separator
 

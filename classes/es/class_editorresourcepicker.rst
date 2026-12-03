@@ -16,9 +16,9 @@ Control del editor de Godot para seleccionar propiedades de tipo :ref:`Resource<
 Descripción
 ----------------------
 
-This :ref:`Control<class_Control>` node is used in the editor's Inspector dock to allow editing of :ref:`Resource<class_Resource>` type properties. It provides options for creating, loading, saving and converting resources. Can be used with :ref:`EditorInspectorPlugin<class_EditorInspectorPlugin>` to recreate the same behavior.
+Este nodo :ref:`Control<class_Control>` se utiliza en el panel del Inspector del editor para permitir la edición de propiedades de tipo :ref:`Resource<class_Resource>`. Proporciona opciones para crear, cargar, guardar y convertir recursos. Se puede utilizar con :ref:`EditorInspectorPlugin<class_EditorInspectorPlugin>` para recrear el mismo comportamiento.
 
-\ **Note:** This :ref:`Control<class_Control>` does not include any editor for the resource, as editing is controlled by the Inspector dock itself or sub-Inspectors.
+\ **Nota:** Este :ref:`Control<class_Control>` no incluye ningún editor para el recurso, ya que la edición es controlada por el propio panel del Inspector o desde los subinspectores.
 
 .. rst-class:: classref-reftable-group
 

@@ -124,11 +124,11 @@ Returned points are a list of pairs of contact points. For each pair the first o
 
 :ref:`bool<class_bool>` **collide_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_collide_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object, against the space.
+Comprueba las intersecciones de una forma, dadas a través de un objeto ``PhysicsShapeQueryParameters``, con el espacio.
 
-If intersections are found, this method returns ``true`` and writes the collision points into the :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Si se encuentran intersecciones, este método devuelve ``true`` y escribe los puntos de colisión en el objeto :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>` pasado mediante ``result``. Si no se encuentran intersecciones, devuelve ``false``.
 
-The number of returned results can be limited using :ref:`PhysicsCollideShapeResult2D.max_collisions<class_PhysicsCollideShapeResult2D_property_max_collisions>`, to reduce the processing time.
+El número de resultados devueltos se puede limitar mediante :ref:`PhysicsCollideShapeResult2D.max_collisions<class_PhysicsCollideShapeResult2D_property_max_collisions>` para reducir el tiempo de procesamiento.
 
 .. rst-class:: classref-item-separator
 
@@ -180,19 +180,19 @@ If the shape collides with one or more shapes, this method returns ``true`` and 
 
 :ref:`Array<class_Array>`\[:ref:`Dictionary<class_Dictionary>`\] **intersect_point**\ (\ parameters\: :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`, max_results\: :ref:`int<class_int>` = 32\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_point>`
 
-Checks whether a point is inside any solid shape. Position and other parameters are defined through :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`. The shapes the point is inside of are returned in an array containing dictionaries with the following fields:
+Comprueba si un punto se encuentra dentro de alguna forma sólida. La posición y los demás parámetros se definen mediante :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`. Las formas que contienen el punto se devuelven en un array que contiene diccionarios con los siguientes campos:
 
-\ ``collider``: The colliding object.
+\ ``collider``: El objeto con el que se produce la colisión.
 
-\ ``collider_id``: The colliding object's ID.
+\ ``collider_id``: El ID del objeto con el que se produce la colisión.
 
-\ ``rid``: The intersecting object's :ref:`RID<class_RID>`.
+\ ``rid``: El :ref:`RID<class_RID>` del objeto que presenta la intersección.
 
-\ ``shape``: The shape index of the colliding shape.
+\ ``shape``: El índice de la forma con la que se produce la colisión.
 
-The number of intersections can be limited with the ``max_results`` parameter, to reduce the processing time.
+El número de intersecciones se puede limitar mediante el parámetro ``max_results`` para reducir el tiempo de procesamiento.
 
-\ **Note:** :ref:`ConcavePolygonShape2D<class_ConcavePolygonShape2D>`\ s and :ref:`CollisionPolygon2D<class_CollisionPolygon2D>`\ s in ``Segments`` build mode are not solid shapes. Therefore, they will not be detected.
+\ **Nota:** Las formas :ref:`ConcavePolygonShape2D<class_ConcavePolygonShape2D>` y los objetos :ref:`CollisionPolygon2D<class_CollisionPolygon2D>` en el modo de construcción ``Segments`` no son formas sólidas. Por lo tanto, no se detectarán.
 
 .. rst-class:: classref-item-separator
 
@@ -204,13 +204,13 @@ The number of intersections can be limited with the ``max_results`` parameter, t
 
 :ref:`bool<class_bool>` **intersect_point_into**\ (\ parameters\: :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`, result\: :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_point_into>`
 
-Checks whether a point is inside any solid shape. Position and other parameters are defined through :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`.
+Comprueba si un punto se encuentra dentro de alguna forma sólida. La posición y los demás parámetros se definen mediante :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`.
 
-If one or more shapes overlap the point, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Si una o varias formas se superponen al punto, este método devuelve ``true`` y escribe los datos de intersección en el objeto :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>` pasado mediante ``result``. Si no se encuentran intersecciones, devuelve ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectPointResult2D.max_intersections<class_PhysicsIntersectPointResult2D_property_max_intersections>`, to reduce the processing time.
+El número de intersecciones se puede limitar mediante :ref:`PhysicsIntersectPointResult2D.max_intersections<class_PhysicsIntersectPointResult2D_property_max_intersections>` para reducir el tiempo de procesamiento.
 
-\ **Note:** :ref:`ConcavePolygonShape2D<class_ConcavePolygonShape2D>`\ s and :ref:`CollisionPolygon2D<class_CollisionPolygon2D>`\ s in ``Segments`` build mode are not solid shapes. Therefore, they will not be detected.
+\ **Nota:** Las formas :ref:`ConcavePolygonShape2D<class_ConcavePolygonShape2D>` y los objetos :ref:`CollisionPolygon2D<class_CollisionPolygon2D>` en el modo de construcción ``Segments`` no son formas sólidas. Por lo tanto, no se detectarán.
 
 .. rst-class:: classref-item-separator
 
@@ -284,11 +284,11 @@ The number of intersections can be limited with the ``max_results`` parameter, t
 
 :ref:`bool<class_bool>` **intersect_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object, against the space.
+Comprueba las intersecciones de una forma, definida mediante un objeto :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, con el espacio.
 
-If one or more shapes are found to intersect, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>` object passed in ``result``. If no shapes are found to intersect, it returns ``false``.
+Si se detecta que una o más formas se intersecan, este método devuelve ``true`` y escribe los datos de intersección en el objeto :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>` pasado mediante ``result``. Si no se detecta ninguna intersección, devuelve ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectShapeResult2D.max_intersections<class_PhysicsIntersectShapeResult2D_property_max_intersections>`, to reduce the processing time.
+El número de intersecciones se puede limitar mediante :ref:`PhysicsIntersectShapeResult2D.max_intersections<class_PhysicsIntersectShapeResult2D_property_max_intersections>` para reducir el tiempo de procesamiento.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

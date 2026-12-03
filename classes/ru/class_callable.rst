@@ -432,15 +432,15 @@ Callable
 
 :ref:`bool<class_bool>` **is_custom**\ (\ ) |const| :ref:`🔗<class_Callable_method_is_custom>`
 
-Returns ``true`` if this **Callable** is a custom callable. Custom callables are used:
+Возвращает ``true``, если данный **Callable** является пользовательским вызываемым объектом (custom callable). Пользовательские вызываемые объекты используются:
 
-- for binding/unbinding arguments (see :ref:`bind()<class_Callable_method_bind>` and :ref:`unbind()<class_Callable_method_unbind>`);
+- для привязки/отвязки аргументов (см. :ref:`bind()<class_Callable_method_bind>` и :ref:`unbind()<class_Callable_method_unbind>`);
 
-- for representing methods of built-in :ref:`Variant<class_Variant>` types (see :ref:`create()<class_Callable_method_create>`);
+- для представления методов встроенных типов :ref:`Variant<class_Variant>` (см. :ref:`create()<class_Callable_method_create>`);
 
-- for representing global and lambda functions in GDScript;
+- для представления глобальных функций и лямбда-функций в GDScript;
 
-- for other purposes in the core, GDExtension, and C#.
+- для других целей в ядре движка, GDExtension и C#.
 
 .. rst-class:: classref-item-separator
 

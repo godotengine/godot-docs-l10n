@@ -27,9 +27,9 @@ Ten en cuenta que la :ref:`Node2D.global_position<class_Node2D_property_global_p
 Tutoriales
 --------------------
 
-- `Demo de Plataformas en 2D <https://godotengine.org/asset-library/asset/2727>`__
+- `Demo de Plataformas en 2D <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `Demo Isométrica en 2D <https://godotengine.org/asset-library/asset/2718>`__
+- `Demo Isométrica en 2D <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

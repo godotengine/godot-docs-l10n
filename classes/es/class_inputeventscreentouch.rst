@@ -116,9 +116,9 @@ El índice táctil en el caso de un evento multitáctil. Un índice = un dedo.
 - |void| **set_long_press**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_long_press**\ (\ )
 
-If ``true``, the touch's state is a long press.
+Si es ``true``, el estado del toque corresponde a una pulsación larga.
 
-\ **Note:** This is only supported on Android and iOS.
+\ **Nota:** Esto solo es compatible con Android e iOS.
 
 .. rst-class:: classref-item-separator
 

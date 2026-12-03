@@ -27,9 +27,9 @@ Tutorial
 
 - :doc:`Viewport e trasformazioni di canvas <../tutorials/2d/2d_transforms>`
 
-- `Demo 2D "Dodge The Creeps" <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo 2D "Dodge The Creeps" <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Demo di voxel 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

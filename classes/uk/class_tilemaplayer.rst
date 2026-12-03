@@ -32,19 +32,19 @@ Node для 2D кахельних карт.
 
 - :doc:`Використання TileMaps (Карти Плиток) <../tutorials/2d/using_tilemaps>`
 
-- `Демонстрація 2D-платформера <https://godotengine.org/asset-library/asset/2727>`__
+- `Демонстрація 2D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `2D ізометрична демонстрація <https://godotengine.org/asset-library/asset/2718>`__
+- `2D ізометрична демонстрація <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
-- `2D Hexagonal Демо <https://godotengine.org/asset-library/asset/2717>`__
+- `2D Hexagonal Демо <https://store.godotengine.org/asset/godot-foundation/hexagonal-game-demo/>`__
 
-- `2D Grid-навігація з AStarGrid2D Демонстрація <https://godotengine.org/asset-library/asset/2723>`__
+- `2D Grid-навігація з AStarGrid2D Демонстрація <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
-- `2Д Рольова гра (RPG) Демо <https://godotengine.org/asset-library/asset/2729>`__
+- `2Д Рольова гра (RPG) Демо <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `Демонстрація двовимірного кінематичного персонажа <https://godotengine.org/asset-library/asset/2719>`__
+- `Демонстрація двовимірного кінематичного персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
-- `Демонстрація двовимірних динамічних шарів TileMap <https://godotengine.org/asset-library/asset/2713>`__
+- `Демонстрація двовимірних динамічних шарів TileMap <https://store.godotengine.org/asset/godot-foundation/dynamic-tilemap-layers-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -171,9 +171,9 @@ Node для 2D кахельних карт.
 
 **changed**\ (\ ) :ref:`🔗<class_TileMapLayer_signal_changed>`
 
-Emitted when this **TileMapLayer**'s properties changes, including changes to its assigned :ref:`TileSet<class_TileSet>`.
+Випробувано, коли це зміни властивостей **TileMapLayer**. Це включає в себе модифіковані клітини, властивості, або зміни, внесені до його призначення :ref:`TileSet<class_TileSet>`.
 
-\ **Note:** This signal may be emitted very often when batch-modifying a **TileMapLayer**. Avoid executing complex processing in a connected function, and consider delaying it to the end of the frame instead (i.e. calling :ref:`Object.call_deferred()<class_Object_method_call_deferred>`).
+\ **Примітка:** Цей сигнал може бути вказаний дуже часто, коли пакетне моделювання **TileMapLayer**. Уникайте виконання комплексної обробки в підключеній функції і розглянемо затримку його до кінця кадру замість (тобто виклику :ref:`Object.call_deferred()<class_Object_method_call_deferred>`).
 
 .. rst-class:: classref-section-separator
 

@@ -32,9 +32,9 @@ Area3D
 
 - :doc:`Использование Area2D <../tutorials/physics/using_area_2d>`
 
-- `Демо-версия 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демо-версия 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрация графического интерфейса пользователя в 3D-окне просмотра <https://godotengine.org/asset-library/asset/2807>`__
+- `Демонстрация графического интерфейса пользователя в 3D-окне просмотра <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -472,9 +472,9 @@ enum **SpaceOverride**: :ref:`🔗<enum_Area3D_SpaceOverride>`
 - |void| **set_gravity_point_unit_distance**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_gravity_point_unit_distance**\ (\ )
 
-The distance at which the gravity strength is equal to :ref:`gravity<class_Area3D_property_gravity>`. For example, on a planet 100 meters in radius with a surface gravity of 4.0 m/s², set the :ref:`gravity<class_Area3D_property_gravity>` to 4.0 and the unit distance to 100.0. The gravity will have falloff according to the inverse square law, so in the example, at 200 meters from the center the gravity will be 1.0 m/s² (twice the distance, 1/4th the gravity), at 50 meters it will be 16.0 m/s² (half the distance, 4× the gravity), and so on.
+Расстояние, на котором сила гравитации равна значению :ref:`gravity<class_Area3D_property_gravity>`. Например, для планеты радиусом 100 метров с ускорением свободного падения на поверхности 4,0 м/с² следует задать параметр :ref:`gravity<class_Area3D_property_gravity>` равным 4,0, а единичное расстояние (unit distance) — 100,0. Сила гравитации будет изменяться согласно закону обратных квадратов: в данном примере на расстоянии 200 метров от центра она составит 1,0 м/с² (расстояние увеличилось вдвое — гравитация уменьшилась в 4 раза), а на расстоянии 50 метров — 16,0 м/с² (расстояние уменьшилось вдвое — гравитация увеличилась в 4 раза) и так далее.
 
-The above is true only when the unit distance is a positive number. When this is set to 0.0, the gravity will be constant regardless of distance.
+Это правило действует только в том случае, если единичное расстояние задано положительным числом. Если же установить его равным 0,0, сила гравитации будет оставаться постоянной независимо от расстояния.
 
 .. rst-class:: classref-item-separator
 

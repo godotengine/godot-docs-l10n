@@ -158,17 +158,17 @@ BPTC і ASTC підтримка VRAM стиснення для текстур HD
 
 :ref:`int<class_int>` **compress/high_quality_mode** = ``0`` :ref:`🔗<class_ResourceImporterTexture_property_compress/high_quality_mode>`
 
-Controls the priorities of the VRAM compression when :ref:`compress/high_quality<class_ResourceImporterTexture_property_compress/high_quality>` is enabled.
+Керує пріоритетами стиснення VRAM, коли :ref:`compress/high_quality<class_ResourceImporterTexture_property_compress/high_quality>` увімкнено.
 
-\ **Automatic:** Automatically adjusts the quality level based on the number of unique color channels present in the image. For ASTC, this corresponds to picking 8×8 when only one channel is detected (R, L), 6×6 when two channels are detected (RG, LA), and 4×4 in all other cases.
+\ **Автоматично:** Автоматично коригує рівень якості залежно від кількості унікальних колірних каналів у зображенні. Для ASTC це відповідає вибору 8×8, коли виявлено лише один канал (R, L), 6×6 — коли виявлено два канали (RG, LA), і 4×4 — в усіх інших випадках.
 
-\ **Max Quality:** Prioritizes highest quality over compression. For ASTC, this corresponds to using a 4×4 block size.
+\ **Максимальна якість:** Надає найвищий пріоритет якості, а не стисненню. Для ASTC це відповідає використанню розміру блока 4×4.
 
-\ **Compressed:** Prioritizes some compression over quality. For ASTC, this corresponds to using a 6×6 block size.
+\ **Стиснуто:** Надає певний пріоритет стисненню над якістю. Для ASTC це відповідає використанню розміру блока 6×6.
 
-\ **Max Compression:** Prioritizes highest compression over quality. For ASTC, this corresponds to using an 8×8 block size.
+\ **Максимальне стиснення:** Надає найвищий пріоритет стисненню, а не якості. Для ASTC це відповідає використанню розміру блока 8×8.
 
-\ **Note:** Currently, only the ASTC compressor uses this setting. Other compressors will ignore it.
+\ **Примітка:** Наразі цей параметр використовує лише компресор ASTC. Інші компресори його ігнорують.
 
 .. rst-class:: classref-item-separator
 
@@ -300,7 +300,7 @@ Controls the priorities of the VRAM compression when :ref:`compress/high_quality
 
 :ref:`float<class_float>` **mipmaps/alpha_test_threshold** = ``0.5`` :ref:`🔗<class_ResourceImporterTexture_property_mipmaps/alpha_test_threshold>`
 
-The alpha threshold used when preserving alpha test coverage across mipmap levels. The coverage is measured at mipmap 0 using the setting and the lower mipmaps are adjusted to match that coverage. Higher values preserve more detail, lower values create softer edges. Note that this threshold is independent from the ``Alpha Scissor Threshold`` set on the material and they both may need to be tuned for optimal results.
+Порогове значення альфа-каналу, яке використовується для збереження покриття альфа-тесту між mipmap-рівнями. Покриття вимірюється на mipmap 0 за цим параметром, а нижчі mipmap-рівні коригуються, щоб відповідати цьому покриттю. Вищі значення зберігають більше деталей, нижчі створюють м’якші краї. Зауважте, що цей поріг незалежний від ``Alpha Scissor Threshold``, заданого в матеріалі, і для найкращого результату може знадобитися налаштувати обидва.
 
 .. rst-class:: classref-item-separator
 
@@ -344,7 +344,7 @@ The alpha threshold used when preserving alpha test coverage across mipmap level
 
 :ref:`bool<class_bool>` **mipmaps/preserve_alpha_test_coverage** = ``false`` :ref:`🔗<class_ResourceImporterTexture_property_mipmaps/preserve_alpha_test_coverage>`
 
-If ``true``, automatically adjusts alpha values to maintain consistent coverage when alpha testing is used. This is especially useful for hair, foliage, or other alpha-tested materials, as it prevents fading or popping artifacts across mipmap levels (LODs). This option is intended for color textures and clamps the alpha channel in the 0.0 - 1.0 range.
+Якщо ``true``, автоматично коригує значення альфа-каналу, щоб підтримувати стабільне покриття під час використання альфа-тесту. Це особливо корисно для волосся, листя та інших матеріалів з альфа-тестом, оскільки запобігає зникненню або різким стрибкам між mipmap-рівнями (LOD). Ця опція призначена для кольорових текстур і обмежує альфа-канал діапазоном 0.0–1.0.
 
 .. rst-class:: classref-item-separator
 

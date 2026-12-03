@@ -7,18 +7,18 @@ PhysicsIntersectPointResult3D
 
 **Наследует:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Stores the results of a point intersection query.
+Сохраняет результаты запроса на пересечение с точкой.
 
 .. rst-class:: classref-introduction-group
 
 Описание
 ----------------
 
-This class contains the intersection information produced by :ref:`PhysicsDirectSpaceState3D.intersect_point_into()<class_PhysicsDirectSpaceState3D_method_intersect_point_into>`.
+Этот класс содержит информацию о пересечениях, полученную в результате вызова метода :ref:`PhysicsDirectSpaceState3D.intersect_point_into()<class_PhysicsDirectSpaceState3D_method_intersect_point_into>`.
 
-It stores up to a user-defined number of overlapping shapes.
+В нём может храниться заданное пользователем количество пересекающихся фигур.
 
-\ **Note:** For optimal performance results, it is recommended to create this object in advance, store it, and reuse it for every subsequent query.
+\ **Примечание:** Для достижения оптимальной производительности рекомендуется создавать этот объект заранее, сохранять его и использовать повторно для каждого последующего запроса.
 
 .. rst-class:: classref-reftable-group
 
@@ -72,7 +72,7 @@ It stores up to a user-defined number of overlapping shapes.
 - |void| **set_max_intersections**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_max_intersections**\ (\ )
 
-The maximum number of intersections this result object can store.
+Максимальное количество пересечений, которое может хранить этот результирующий объект.
 
 .. rst-class:: classref-section-separator
 
@@ -89,7 +89,7 @@ The maximum number of intersections this result object can store.
 
 :ref:`Object<class_Object>` **get_collider**\ (\ intersection_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_collider>`
 
-The colliding object.
+Сталкивающийся объект.
 
 .. rst-class:: classref-item-separator
 
@@ -101,7 +101,7 @@ The colliding object.
 
 :ref:`int<class_int>` **get_collider_id**\ (\ intersection_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_collider_id>`
 
-The colliding object's ID.
+ID идентификатор сталкивающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -113,7 +113,7 @@ The colliding object's ID.
 
 :ref:`RID<class_RID>` **get_collider_rid**\ (\ intersection_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_collider_rid>`
 
-The intersecting object's :ref:`RID<class_RID>`.
+:ref:`RID<class_RID>` пересекающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -125,7 +125,7 @@ The intersecting object's :ref:`RID<class_RID>`.
 
 :ref:`int<class_int>` **get_collider_shape**\ (\ intersection_index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_collider_shape>`
 
-The shape index of the colliding shape.
+Индекс формы сталкивающегося объекта.
 
 .. rst-class:: classref-item-separator
 
@@ -137,7 +137,7 @@ The shape index of the colliding shape.
 
 :ref:`int<class_int>` **get_intersection_count**\ (\ ) |const| :ref:`🔗<class_PhysicsIntersectPointResult3D_method_get_intersection_count>`
 
-Returns the number of shapes that intersect the queried point.
+Возвращает количество фигур, пересекающих заданную точку.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -545,7 +545,7 @@ enum **Monitor**: :ref:`🔗<enum_Performance_Monitor>`
 
 :ref:`Monitor<enum_Performance_Monitor>` **RENDER_STREAMING_TEXTURE_MEM_USED** = ``59``
 
-The amount of memory used by texture streaming (in bytes). This represents the current VRAM usage of streamed textures at their currently loaded mipmap levels.
+Обсяг пам’яті, використаний потоковими текстурами (у байтах). Це поточне використання VRAM потоковими текстурами на їхніх поточно завантажених рівнях mipmap.
 
 .. _class_Performance_constant_MONITOR_MAX:
 

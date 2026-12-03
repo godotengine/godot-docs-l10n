@@ -16,13 +16,13 @@ Resource
 Опис
 --------
 
-Resource is the base class for all Godot-specific resource types, serving primarily as data containers. Since they inherit from :ref:`RefCounted<class_RefCounted>`, resources are reference-counted and freed when no longer in use. They can also be nested within other resources, and saved on disk. :ref:`PackedScene<class_PackedScene>`, one of the most common :ref:`Object<class_Object>`\ s in a Godot project, is also a resource, uniquely capable of storing and instantiating the :ref:`Node<class_Node>`\ s it contains as many times as desired.
+Resource – це базовий клас для всіх типів ресурсів, специфічних для Godot, який служить переважно контейнерами даних. Оскільки вони успадковуються від :ref:`RefCounted<class_RefCounted>`, ресурси підраховуються за посиланнями та звільняються, коли більше не використовуються. Їх також можна вкладати в інші ресурси та зберігати на диску. :ref:`PackedScene<class_PackedScene>`, один з найпоширеніших :ref:`Object<class_Object>` у проекті Godot, також є ресурсом, унікально здатним зберігати та створювати екземпляри :ref:`Node<class_Node>`, які він містить, скільки завгодно разів.
 
-In GDScript, resources can be loaded from disk by their :ref:`resource_path<class_Resource_property_resource_path>` using :ref:`@GDScript.load()<class_@GDScript_method_load>` or :ref:`@GDScript.preload()<class_@GDScript_method_preload>`.
+У GDScript ресурси можуть завантажуватися з диска за їхнім :ref:`resource_path<class_Resource_property_resource_path>` за допомогою :ref:`@GDScript.load()<class_@GDScript_method_load>` або :ref:`@GDScript.preload()<class_@GDScript_method_preload>`.
 
-The engine keeps a global cache of all loaded resources, referenced by paths (see :ref:`ResourceLoader.has_cached()<class_ResourceLoader_method_has_cached>`). A resource will be cached when loaded for the first time and removed from cache once all references are released. When a resource is cached, subsequent loads using its path will return the cached reference.
+Механізм зберігає глобальний кеш усіх завантажених ресурсів, на які посилаються шляхи (див. :ref:`ResourceLoader.has_cached()<class_ResourceLoader_method_has_cached>`). Ресурс буде кешований під час першого завантаження та видалений з кешу після звільнення всіх посилань. Коли ресурс кешується, наступні завантаження з використанням його шляху повертатимуть кешоване посилання.
 
-\ **Note:** In C#, resources will not be freed instantly after they are no longer in use. Instead, garbage collection will run periodically and will free resources that are no longer in use. This means that unused resources will remain in memory for a while before being removed.
+\ **Примітка:** У C# ресурси не звільняються миттєво після того, як вони більше не використовуються. Натомість періодично запускатиметься збирання сміття, яке звільнятиме ресурси, що більше не використовуються. Це означає, що невикористані ресурси залишатимуться в пам'яті деякий час, перш ніж будуть видалені.
 
 .. rst-class:: classref-introduction-group
 

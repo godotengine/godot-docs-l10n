@@ -317,9 +317,9 @@ GraphEdit
 
 **delete_nodes_request**\ (\ nodes\: :ref:`Array<class_Array>`\[:ref:`StringName<class_StringName>`\]\ ) :ref:`🔗<class_GraphEdit_signal_delete_nodes_request>`
 
-Emitted when this **GraphEdit** captures a ``ui_graph_delete`` action (:kbd:`Delete` by default, or :kbd:`Backspace`/:kbd:`Delete` on macOS).
+Видається, коли цей **GraphEdit** обробляє дію ``ui_graph_delete`` (за замовчуванням — клавіша :kbd:`Delete`, або :kbd:`Backspace`/:kbd:`Delete` у macOS).
 
-\ ``nodes`` is an array of node names that should be removed. These usually include all selected nodes.
+\ ``nodes`` — це масив імен вузлів, які слід видалити. Зазвичай до нього входять усі вибрані вузли.
 
 .. rst-class:: classref-item-separator
 

@@ -111,11 +111,11 @@ SyntaxHighlighter
 
 :ref:`Dictionary<class_Dictionary>` **get_line_syntax_highlighting**\ (\ line\: :ref:`int<class_int>`\ ) :ref:`🔗<class_SyntaxHighlighter_method_get_line_syntax_highlighting>`
 
-Returns the syntax highlighting data for the line at index ``line``. If the line is not cached, calls :ref:`_get_line_syntax_highlighting()<class_SyntaxHighlighter_private_method__get_line_syntax_highlighting>` first to calculate the data.
+Повертає дані підсвічування синтаксису для рядка з індексом ``line``. Якщо рядок не кешовано, спочатку викликає :ref:`_get_line_syntax_highlighting()<class_SyntaxHighlighter_private_method__get_line_syntax_highlighting>` для обчислення даних.
 
-Each entry is a column number containing a nested :ref:`Dictionary<class_Dictionary>`. The column number denotes the start of a region, the region will end if another region is found, or at the end of the line. The nested :ref:`Dictionary<class_Dictionary>` contains the data for that region. Currently only the key ``"color"`` is supported.
+Кожен запис є номером стовпця, що містить вкладений :ref:`Dictionary<class_Dictionary>`. Номер стовпця позначає початок області; область закінчується, коли знаходиться інша область, або в кінці рядка. Вкладений :ref:`Dictionary<class_Dictionary>` містить дані цієї області. Наразі підтримується лише ключ ``"color"``.
 
-\ **Example:** Possible return value. This means columns ``0`` to ``4`` should be red, and columns ``5`` to the end of the line should be green:
+\ **Приклад:** Можливе повернене значення. Це означає, що стовпці від ``0`` до ``4`` мають бути червоними, а стовпці від ``5`` до кінця рядка — зеленими:
 
 ::
 
@@ -128,7 +128,7 @@ Each entry is a column number containing a nested :ref:`Dictionary<class_Diction
         }
     }
 
-\ **Example:** Sample implementation. Colors the word ``Godot`` blue.
+\ **Приклад:** Приклад реалізації. Зафарбовує слово ``Godot`` синім.
 
 
 .. tabs::

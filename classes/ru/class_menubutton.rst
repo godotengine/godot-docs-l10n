@@ -138,11 +138,11 @@ MenuButton
 
 :ref:`bool<class_bool>` **popup/item_{index}/checked** = ``false`` :ref:`🔗<class_MenuButton_property_popup/item_{index}/checked>`
 
-If ``true``, the item at ``index`` is checked.
+Если задано значение ``true``, элемент с индексом ``index`` будет отмечен.
 
-\ **Note:** ``index`` is a value in the ``0 .. item_count - 1`` range.
+\ **Примечание:** ``index`` — это значение в диапазоне ``0 .. item_count - 1``.
 
-\ **Note:** An item cannot be both in a checked and indeterminate state, so if ``checked`` is set to ``true``, :ref:`popup/item_{index}/indeterminate<class_MenuButton_property_popup/item_{index}/indeterminate>` will be set to ``false``.
+\ **Примечание:** Элемент не может одновременно находиться в отмеченном состоянии и в состоянии неопределенности, поэтому, если для параметра ``checked`` установлено значение ``true``, для :ref:`popup/item_{index}/indeterminate<class_MenuButton_property_popup/item_{index}/indeterminate>` будет установлено значение ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -196,11 +196,11 @@ ID Идентификатор элемента по адресу ``index``.
 
 :ref:`bool<class_bool>` **popup/item_{index}/indeterminate** = ``false`` :ref:`🔗<class_MenuButton_property_popup/item_{index}/indeterminate>`
 
-If ``true``, the item at ``index`` is in an indeterminate state.
+Если установлено значение ``true``, то элемент с индексом ``index`` переходит в неопределенное состояние.
 
-\ **Note:** ``index`` is a value in the ``0 .. item_count - 1`` range.
+\ **Примечание:** ``index`` — это значение в диапазоне ``0 .. item_count - 1``.
 
-\ **Note:** An item cannot be both in a checked and indeterminate state, so if ``indeterminate`` is set to ``true``, :ref:`popup/item_{index}/checked<class_MenuButton_property_popup/item_{index}/checked>` will be set to ``false``.
+\ **Примечание:** Элемент не может одновременно находиться в отмеченном и неопределенном состояниях; поэтому, если для параметра ``indeterminate`` задано значение ``true``, свойство :ref:`popup/item_{index}/checked<class_MenuButton_property_popup/item_{index}/checked>` будет установлено в ``false``.
 
 .. rst-class:: classref-item-separator
 

@@ -252,7 +252,7 @@ ResourceImporterScene
 
 :ref:`bool<class_bool>` **mesh_library/create_categories_from_hierarchy** = ``false`` :ref:`🔗<class_ResourceImporterScene_property_mesh_library/create_categories_from_hierarchy>`
 
-If ``true``, categories will be automatically set according to the node hierarchy, using the names of the parent nodes.
+Если задано значение ``true``, категории будут назначаться автоматически в соответствии с иерархией узлов — с использованием названий родительских узлов.
 
 .. rst-class:: classref-item-separator
 

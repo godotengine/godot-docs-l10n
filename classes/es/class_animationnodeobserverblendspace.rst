@@ -9,7 +9,7 @@ AnimationNodeObserverBlendSpace
 
 **Hereda:** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeBlendSpace1D<class_AnimationNodeBlendSpace1D>` and :ref:`AnimationNodeBlendSpace2D<class_AnimationNodeBlendSpace2D>` instances.
+Observador de eventos de las instancias de :ref:`AnimationNodeBlendSpace1D<class_AnimationNodeBlendSpace1D>` y :ref:`AnimationNodeBlendSpace2D<class_AnimationNodeBlendSpace2D>`.
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Señales
 
 **closest_point_changed**\ (\ closest_point_name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_AnimationNodeObserverBlendSpace_signal_closest_point_changed>`
 
-Emitted when the closest point to the current blend position changes.
+Se emite cuando cambia el punto más cercano a la posición de mezcla actual.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

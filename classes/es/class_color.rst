@@ -26,6 +26,10 @@ All physical simulation, such as lighting calculations, and colorimetry transfor
 
 \ **Note:** In C#, color constants are defined in the ``Colors`` static class instead of ``Color``. Additionally, named colors use ``PascalCase`` syntax instead of ``UPPER_SNAKE_CASE``. For example, ``Color.ALICE_BLUE`` in GDScript is ``Colors.AliceBlue`` in C#.
 
+.. classref_note::
+
+    Color has a constructor that accepts an integer parameter not listed below. The integer must be a 32-bit unsigned value and is best specified in hexadecimal, e.g. ``Color(0xRRGGBBAA)``. The alpha value must always be specified, as ``0xRRGGBB`` would be interpreted as ``0x00RRGGBB`` instead.
+
 .. note::
 
 	Hay diferencias notables cuando usa esta API con C#. Véase :ref:`doc_c_sharp_differences` para más información.
@@ -35,11 +39,11 @@ All physical simulation, such as lighting calculations, and colorimetry transfor
 Tutoriales
 --------------------
 
-- `Demo de Pintura en 2D con GD <https://godotengine.org/asset-library/asset/2768>`__
+- `Demo de Pintura en 2D con GD <https://store.godotengine.org/asset/godot-foundation/gd-paint-demo/>`__
 
-- `Demo de Interpolación de Tweens <https://godotengine.org/asset-library/asset/2733>`__
+- `Demo de interpolación con tweens <https://store.godotengine.org/asset/godot-foundation/tween-interpolation-demo/>`__
 
-- `Demo de Arrastrar y Soltar con la interfaz gráfica de usuario <https://godotengine.org/asset-library/asset/2767>`__
+- `Demo de arrastrar y soltar con la interfaz gráfica de usuario <https://store.godotengine.org/asset/godot-foundation/drag-and-drop-gui-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -9,7 +9,7 @@ AnimationNodeObserverOneShot
 
 **Наследует:** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeOneShot<class_AnimationNodeOneShot>` instances.
+Наблюдатель за событиями от экземпляров :ref:`AnimationNodeOneShot<class_AnimationNodeOneShot>`.
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Observer for events from :ref:`AnimationNodeOneShot<class_AnimationNodeOneShot>`
 
 **fade_in_finished**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_fade_in_finished>`
 
-Emitted when the one-shot has finished fading in. Only emitted if fade-in time is greater than zero.
+Излучается по завершении плавного появления (fade-in) однократного звукового сигнала. Генерируется только в том случае, если длительность плавного появления больше нуля.
 
 .. rst-class:: classref-item-separator
 
@@ -38,7 +38,7 @@ Emitted when the one-shot has finished fading in. Only emitted if fade-in time i
 
 **fade_out_started**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_fade_out_started>`
 
-Emitted when the one-shot has started fading out. Only emitted if fade-out time is greater than zero.
+Излучается в момент начала затухания однократного звукового сигнала. Генерируется только в том случае, если время затухания больше нуля.
 
 .. rst-class:: classref-item-separator
 
@@ -50,7 +50,7 @@ Emitted when the one-shot has started fading out. Only emitted if fade-out time 
 
 **finished**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_finished>`
 
-Emitted when the one-shot has finished.
+Излучается по завершении однократного действия.
 
 .. rst-class:: classref-item-separator
 
@@ -62,7 +62,7 @@ Emitted when the one-shot has finished.
 
 **started**\ (\ ) :ref:`🔗<class_AnimationNodeObserverOneShot_signal_started>`
 
-Emitted when the one-shot has started.
+Излучается при запуске однократного действия.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

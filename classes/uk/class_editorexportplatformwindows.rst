@@ -476,11 +476,11 @@ URL сервера штампа часу. Якщо лівий порожній �
 
 :ref:`int<class_int>` **debug/export_debug_symbols** :ref:`🔗<class_EditorExportPlatformWindows_property_debug/export_debug_symbols>`
 
-If ``true``, a debug symbol file (\ ``.debugsymbols``) is exported alongside the main executable.
+Якщо ``true``, файл символів налагодження (\ ``.debugsymbols``) експортується разом із головним виконуваним файлом.
 
-\ **Note:** This requires a separate debug symbols file. This file must have the same name as the export template binary and an additional ``.debugsymbols`` extension, and must be present in the same directory as the export template binary, or in a ZIP archive with a ``.debugsymbols.zip`` extension.
+\ **Примітка:** Для цього потрібен окремий файл символів налагодження. Він повинен мати ту саму назву, що й двійковий файл шаблону експорту, додаткове розширення ``.debugsymbols`` і бути в тому самому каталозі, що й двійковий файл шаблону експорту, або в ZIP-архіві з розширенням ``.debugsymbols.zip``.
 
-\ **Note:** If debug symbols are embedded in the export template binary, they will remain embedded in the exported project binary regardless of this option, so it should be disabled in that case.
+\ **Примітка:** Якщо символи налагодження вбудовано в двійковий файл шаблону експорту, вони залишаться вбудованими в експортований двійковий файл проєкту незалежно від цієї опції, тому в такому випадку її слід вимкнути.
 
 .. rst-class:: classref-item-separator
 

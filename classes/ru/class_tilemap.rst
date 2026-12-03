@@ -31,19 +31,19 @@ TileMap
 
 - :doc:`Использование тайловых карт <../tutorials/2d/using_tilemaps>`
 
-- `Демоверсия 2D-платформера <https://godotengine.org/asset-library/asset/2727>`__
+- `Демоверсия 2D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-2d-demo/>`__
 
-- `Изометрическая 2D-демо <https://godotengine.org/asset-library/asset/2718>`__
+- `Изометрическая 2D-демо <https://store.godotengine.org/asset/godot-foundation/isometric-game-demo/>`__
 
-- `2D демонстрация шестиугольных форм <https://godotengine.org/asset-library/asset/2717>`__
+- `2D демонстрация шестиугольных форм <https://store.godotengine.org/asset/godot-foundation/hexagonal-game-demo/>`__
 
-- `Демонстрация навигации на основе 2D-сетки с помощью AStarGrid2D <https://godotengine.org/asset-library/asset/2723>`__
+- `Демонстрация навигации на основе 2D-сетки с помощью AStarGrid2D <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
-- `Демо 2D ролевой игры (РПГ) <https://godotengine.org/asset-library/asset/2729>`__
+- `Демо 2D ролевой игры (РПГ) <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `2D Kinematic Character Дэмо <https://godotengine.org/asset-library/asset/2719>`__
+- `2D Kinematic Character Дэмо <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
-- `Демонстрация 2D-динамических слоев TileMap <https://godotengine.org/asset-library/asset/2713>`__
+- `Демонстрация 2D-динамических слоев TileMap <https://store.godotengine.org/asset/godot-foundation/dynamic-tilemap-layers-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

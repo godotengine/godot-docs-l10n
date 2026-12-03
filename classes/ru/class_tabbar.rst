@@ -401,7 +401,7 @@ enum **SizingMode**: :ref:`🔗<enum_TabBar_SizingMode>`
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_FIT_CONTENT** = ``0``
 
-Size tabs individually according to the size of their content.
+Подбирайте размер каждой вкладки в зависимости от размера её содержимого.
 
 .. _class_TabBar_constant_TAB_SIZING_UNIFORM:
 
@@ -409,7 +409,7 @@ Size tabs individually according to the size of their content.
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_UNIFORM** = ``1``
 
-Size tabs uniformly, with the widest tab determining the size of all tabs. This may trigger clipping sooner than other sizing modes due to increased tab sizes.
+Устанавливайте для вкладок одинаковый размер, при этом ширина самой широкой вкладки определяет размер всех остальных. Из-за увеличения размера вкладок усечение содержимого может начаться раньше, чем при других режимах выбора размера.
 
 .. _class_TabBar_constant_TAB_SIZING_JUSTIFY:
 
@@ -417,7 +417,7 @@ Size tabs uniformly, with the widest tab determining the size of all tabs. This 
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_JUSTIFY** = ``2``
 
-Size tabs individually according to their content, expanding to the full width of the tab bar.
+Настраивайте размер каждой вкладки в зависимости от её содержимого, расширяя их так, чтобы они заняли всю ширину панели вкладок.
 
 .. _class_TabBar_constant_TAB_SIZING_EXPAND:
 
@@ -425,7 +425,7 @@ Size tabs individually according to their content, expanding to the full width o
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_EXPAND** = ``3``
 
-Size tabs equally, expanding to the full width of the tab bar if there is room, otherwise fall back to :ref:`TAB_SIZING_FIT_CONTENT<class_TabBar_constant_TAB_SIZING_FIT_CONTENT>`.
+Устанавливайте для вкладок одинаковый размер, расширяя их на всю ширину панели вкладок, если позволяет свободное место; в противном случае используйте вариант :ref:`TAB_SIZING_FIT_CONTENT<class_TabBar_constant_TAB_SIZING_FIT_CONTENT>`.
 
 .. _class_TabBar_constant_TAB_SIZING_MAX:
 
@@ -433,7 +433,7 @@ Size tabs equally, expanding to the full width of the tab bar if there is room, 
 
 :ref:`SizingMode<enum_TabBar_SizingMode>` **TAB_SIZING_MAX** = ``4``
 
-Represents the size of the :ref:`SizingMode<enum_TabBar_SizingMode>` enum.
+Определяет размер перечисления :ref:`SizingMode<enum_TabBar_SizingMode>`.
 
 .. rst-class:: classref-item-separator
 
@@ -718,7 +718,7 @@ enum **CloseButtonDisplayPolicy**: :ref:`🔗<enum_TabBar_CloseButtonDisplayPoli
 - |void| **set_tab_sizing**\ (\ value\: :ref:`SizingMode<enum_TabBar_SizingMode>`\ )
 - :ref:`SizingMode<enum_TabBar_SizingMode>` **get_tab_sizing**\ (\ )
 
-The sizing strategy used to determine tab widths.
+Стратегия выбора размеров, используемая для определения ширины вкладок.
 
 .. rst-class:: classref-item-separator
 
@@ -1479,7 +1479,7 @@ The sizing strategy used to determine tab widths.
 
 :ref:`AudioStream<class_AudioStream>` **drag_ended_sound** :ref:`🔗<class_TabBar_theme_sound_drag_ended_sound>`
 
-Played when a tab is done being dragged to rearrange it. Can only be heard if :ref:`drag_to_rearrange_enabled<class_TabBar_property_drag_to_rearrange_enabled>` is ``true``.
+Воспроизводится по завершении перетаскивания вкладки, выполняемого для изменения её положения. Звук можно услышать, только если свойство :ref:`drag_to_rearrange_enabled<class_TabBar_property_drag_to_rearrange_enabled>` имеет значение ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1491,7 +1491,7 @@ Played when a tab is done being dragged to rearrange it. Can only be heard if :r
 
 :ref:`AudioStream<class_AudioStream>` **drag_started_sound** :ref:`🔗<class_TabBar_theme_sound_drag_started_sound>`
 
-Played when a tab is beginning to be dragged to rearrange it. Can only be heard if :ref:`drag_to_rearrange_enabled<class_TabBar_property_drag_to_rearrange_enabled>` is ``true``.
+Воспроизводится в момент начала перетаскивания вкладки для изменения её положения. Слышно только в том случае, если для :ref:`drag_to_rearrange_enabled<class_TabBar_property_drag_to_rearrange_enabled>` установлено значение ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -1503,7 +1503,7 @@ Played when a tab is beginning to be dragged to rearrange it. Can only be heard 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_TabBar_theme_sound_focus_sound>`
 
-Played when this **TabBar** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Воспроизводится, когда этот **TabBar** получает фокус, вызванный клавиатурой или геймпадом. При фокусировке с помощью мыши или касания не воспроизводится звук фокусировки.
 
 .. rst-class:: classref-item-separator
 
@@ -1515,7 +1515,7 @@ Played when this **TabBar** receives keyboard or gamepad-induced focus. Mouse or
 
 :ref:`AudioStream<class_AudioStream>` **hover_sound** :ref:`🔗<class_TabBar_theme_sound_hover_sound>`
 
-Played when a tab is hovered with the mouse.
+Воспроизводится при наведении курсора мыши на вкладку.
 
 .. rst-class:: classref-item-separator
 
@@ -1527,7 +1527,7 @@ Played when a tab is hovered with the mouse.
 
 :ref:`AudioStream<class_AudioStream>` **pressed_disabled_sound** :ref:`🔗<class_TabBar_theme_sound_pressed_disabled_sound>`
 
-Played when the tab close button is pressed while the tab is disabled, or when pressing the previous/next tab navigation buttons when already at the beginning/end of the list.
+Воспроизводится, если нажать кнопку закрытия вкладки, когда сама вкладка отключена, либо при попытке воспользоваться кнопками перехода к предыдущей или следующей вкладке, когда вы уже находитесь в начале или в конце списка.
 
 .. rst-class:: classref-item-separator
 
@@ -1539,7 +1539,7 @@ Played when the tab close button is pressed while the tab is disabled, or when p
 
 :ref:`AudioStream<class_AudioStream>` **pressed_sound** :ref:`🔗<class_TabBar_theme_sound_pressed_sound>`
 
-Played when the tab close or previous/next tab navigation buttons are pressed.
+Воспроизводится при закрытии вкладки или при нажатии кнопок перехода к предыдущей/следующей вкладке.
 
 .. rst-class:: classref-item-separator
 

@@ -184,7 +184,7 @@ Informs the user the HMD refresh rate has changed.
 
 **session_begun**\ (\ ) :ref:`🔗<class_OpenXRInterface_signal_session_begun>`
 
-Informs our OpenXR session has been started.
+Informe que notre session OpenXR a démarré.
 
 .. rst-class:: classref-item-separator
 
@@ -367,7 +367,7 @@ enum **ViewConfiguration**: :ref:`🔗<enum_OpenXRInterface_ViewConfiguration>`
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_MONO** = ``0``
 
-Our XR output configuration is monoscopic.
+Notre configuration de sortie XR est monoscopique.
 
 .. _class_OpenXRInterface_constant_VIEW_CONFIGURATION_STEREO:
 
@@ -375,7 +375,7 @@ Our XR output configuration is monoscopic.
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_STEREO** = ``1``
 
-Our XR output configuration is stereoscopic.
+Notre configuration de sortie XR est stéréoscopique.
 
 .. _class_OpenXRInterface_constant_VIEW_CONFIGURATION_STEREO_WITH_INSET:
 
@@ -391,7 +391,7 @@ Our XR output configuration is stereoscopic with an additional foveated inset re
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_UNSET** = ``254``
 
-Our XR output configuration has not yet been determined.
+Notre configuration de sortie XR n'a pas encore été déterminée.
 
 .. _class_OpenXRInterface_constant_VIEW_CONFIGURATION_UNKNOWN:
 
@@ -399,7 +399,7 @@ Our XR output configuration has not yet been determined.
 
 :ref:`ViewConfiguration<enum_OpenXRInterface_ViewConfiguration>` **VIEW_CONFIGURATION_UNKNOWN** = ``255``
 
-Our XR output configuration is unknown.
+Notre configuration de sortie XR est inconnue.
 
 .. rst-class:: classref-item-separator
 

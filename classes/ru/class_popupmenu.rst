@@ -569,9 +569,9 @@ ID Идентификатор элемента по адресу ``index``.
 
 :ref:`bool<class_bool>` **item_{index}/indeterminate** = ``false`` :ref:`🔗<class_PopupMenu_property_item_{index}/indeterminate>`
 
-If ``true``, the item at ``index`` is in an indeterminate state.
+Если ``true``, то элемент с индексом ``index`` находится в неопределенном состоянии.
 
-\ **Note:** ``index`` is a value in the ``0 .. item_count - 1`` range.
+\ **Примечание:** ``index`` — это значение в диапазоне ``0 .. item_count - 1``.
 
 .. rst-class:: classref-item-separator
 
@@ -1337,11 +1337,11 @@ If ``true``, the item at ``index`` is in an indeterminate state.
 
 :ref:`bool<class_bool>` **is_item_indeterminate**\ (\ index\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_PopupMenu_method_is_item_indeterminate>`
 
-Returns ``true`` if the item at the given ``index`` is in an indeterminate state. This only applies to checkable items and is represented visually by a horizontal line instead of a checkmark or radio button.
+Возвращает ``true``, если элемент по указанному ``index`` находится в неопределенном состоянии. Это применимо только к элементам, которые можно отметить (флажками или переключателями); визуально такое состояние отображается в виде горизонтальной линии вместо галочки или переключателя.
 
-See :ref:`set_item_indeterminate()<class_PopupMenu_method_set_item_indeterminate>` for more info on how to set an item as indeterminate.
+Подробнее о том, как перевести элемент в неопределенное состояние, см. в описании метода :ref:`set_item_indeterminate()<class_PopupMenu_method_set_item_indeterminate>`.
 
-\ **Note:** Indeterminate items just display a horizontal line, but don't have any built-in behavior and must be set as indeterminate manually.
+\ **Примечание:** Элементы в неопределенном состоянии отображают лишь горизонтальную линию; они не обладают какой-либо встроенной функциональностью, поэтому переводить их в это состояние необходимо вручную.
 
 .. rst-class:: classref-item-separator
 
@@ -1605,9 +1605,9 @@ See :ref:`set_item_indeterminate()<class_PopupMenu_method_set_item_indeterminate
 
 |void| **set_item_indeterminate**\ (\ index\: :ref:`int<class_int>`, indeterminate\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_PopupMenu_method_set_item_indeterminate>`
 
-Sets the indeterminate status of the item at the given ``index``. This only applies to checkable items and is represented visually by a horizontal line instead of a checkmark or radio button.
+Устанавливает неопределенное состояние для элемента с заданным индексом ``index``. Это применимо только к элементам, которые можно отметить (флажками или переключателями); визуально такое состояние отображается в виде горизонтальной линии вместо галочки или переключателя.
 
-\ **Note:** Indeterminate items just display a horizontal line, but don't have any built-in behavior and must be set as indeterminate manually.
+\ **Примечание:** Элементы в неопределенном состоянии отображают лишь горизонтальную линию; они не обладают какой-либо встроенной функциональностью, поэтому устанавливать для них неопределенное состояние необходимо вручную.
 
 .. rst-class:: classref-item-separator
 
@@ -2074,7 +2074,7 @@ Sets the indeterminate status of the item at the given ``index``. This only appl
 
 :ref:`Texture2D<class_Texture2D>` **indeterminate** :ref:`🔗<class_PopupMenu_theme_icon_indeterminate>`
 
-:ref:`Texture2D<class_Texture2D>` icon for the indeterminate checkbox items.
+:ref:`Texture2D<class_Texture2D>` значка, для элементов флажка (checkbox) в неопределенном состоянии.
 
 .. rst-class:: classref-item-separator
 
@@ -2086,7 +2086,7 @@ Sets the indeterminate status of the item at the given ``index``. This only appl
 
 :ref:`Texture2D<class_Texture2D>` **indeterminate_disabled** :ref:`🔗<class_PopupMenu_theme_icon_indeterminate_disabled>`
 
-:ref:`Texture2D<class_Texture2D>` icon for the indeterminate checkbox items when they are disabled.
+:ref:`Texture2D<class_Texture2D>` значка, для элементов флажка (checkbox) в неопределенном состоянии, когда они отключены.
 
 .. rst-class:: classref-item-separator
 
@@ -2206,7 +2206,7 @@ Sets the indeterminate status of the item at the given ``index``. This only appl
 
 :ref:`AudioStream<class_AudioStream>` **item_activated_disabled_sound** :ref:`🔗<class_PopupMenu_theme_sound_item_activated_disabled_sound>`
 
-Played when activating a disabled item is attempted.
+Воспроизводится при попытке активировать отключенный элемент.
 
 .. rst-class:: classref-item-separator
 
@@ -2218,7 +2218,7 @@ Played when activating a disabled item is attempted.
 
 :ref:`AudioStream<class_AudioStream>` **item_activated_sound** :ref:`🔗<class_PopupMenu_theme_sound_item_activated_sound>`
 
-Played when an item is activated.
+Воспроизводится при активации элемента.
 
 .. rst-class:: classref-item-separator
 
@@ -2230,7 +2230,7 @@ Played when an item is activated.
 
 :ref:`AudioStream<class_AudioStream>` **item_hovered_sound** :ref:`🔗<class_PopupMenu_theme_sound_item_hovered_sound>`
 
-Played when an item is hovered. Disabled items do not play a hover sound.
+Воспроизводится при наведении курсора на элемент. Для отключенных элементов звук при наведении не воспроизводится.
 
 .. rst-class:: classref-item-separator
 

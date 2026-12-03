@@ -27,7 +27,7 @@ GPUParticles3D
 
 - :doc:`用粒子控制數千條魚 <../tutorials/performance/vertex_animation/controlling_thousands_of_fish>`
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

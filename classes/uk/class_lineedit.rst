@@ -17,77 +17,77 @@ LineEdit
 Опис
 --------
 
-**LineEdit** provides an input field for editing a single line of text.
+**LineEdit** надає поле введення для редагування одного рядка тексту.
 
-- When the **LineEdit** control is focused using the keyboard arrow keys, it will only gain focus and not enter edit mode.
+- Коли елемент управління **LineEdit** отримує фокус за допомогою клавіш зі стрілками на клавіатурі, він лише отримує фокус, але не переходить у режим редагування.
 
-- To enter edit mode, click on the control with the mouse, see also :ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`.
+- Щоб перейти в режим редагування, клацніть на елементі управління мишею; див. також :ref:`keep_editing_on_text_submit<class_LineEdit_property_keep_editing_on_text_submit>`.
 
-- To exit edit mode, press ``ui_text_submit`` or ``ui_cancel`` (by default :kbd:`Escape`) actions.
+- Щоб вийти з режиму редагування, натисніть дії ``ui_text_submit`` або ``ui_cancel`` (за замовчуванням :kbd:`Escape`).
 
-- Check :ref:`edit()<class_LineEdit_method_edit>`, :ref:`unedit()<class_LineEdit_method_unedit>`, :ref:`is_editing()<class_LineEdit_method_is_editing>`, and :ref:`editing_toggled<class_LineEdit_signal_editing_toggled>` for more information.
+- Докладнішу інформацію див. у :ref:`edit()<class_LineEdit_method_edit>`, :ref:`unedit()<class_LineEdit_method_unedit>`, :ref:`is_editing()<class_LineEdit_method_is_editing>` та :ref:`editing_toggled<class_LineEdit_signal_editing_toggled>`.
 
-While entering text, it is possible to insert special characters using Unicode, OEM or Windows alt codes:
+Під час введення тексту можна вставляти спеціальні символи за допомогою кодів Unicode, OEM або альтернативних кодів Windows:
 
-- To enter Unicode codepoints, hold :kbd:`Alt` and type the codepoint on the numpad. For example, to enter the character ``á`` (U+00E1), hold :kbd:`Alt` and type :kbd:`+E1` on the numpad (the leading zeroes can be omitted).
+- Щоб ввести кодові точки Unicode, утримуйте клавішу :kbd:`Alt` і введіть кодову точку на цифровій клавіатурі. Наприклад, щоб ввести символ ``á`` (U+00E1), утримуйте клавішу :kbd:`Alt` і введіть :kbd:`+E1` на цифровій клавіатурі (початкові нулі можна опустити).
 
-- To enter OEM codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (OEM 160), hold :kbd:`Alt` and type ``160`` on the numpad.
+- Щоб ввести коди OEM, утримуйте клавішу :kbd:`Alt` і введіть код на цифровій клавіатурі. Наприклад, щоб ввести символ ``á`` (OEM 160), утримуйте клавішу :kbd:`Alt` і введіть ``160`` на цифровій клавіатурі.
 
-- To enter Windows codepoints, hold :kbd:`Alt` and type the code on the numpad. For example, to enter the character ``á`` (Windows 0225), hold :kbd:`Alt` and type :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` on the numpad. The leading zero here must **not** be omitted, as this is how Windows codepoints are distinguished from OEM codepoints.
+- Щоб ввести кодові точки Windows, утримуйте клавішу :kbd:`Alt` і введіть код на цифровій клавіатурі. Наприклад, щоб ввести символ ``á`` (Windows 0225), утримуйте клавішу :kbd:`Alt` і введіть :kbd:`0`, :kbd:`2`, :kbd:`2`, :kbd:`5` на цифровій клавіатурі. Початковий нуль тут **не** можна пропускати, оскільки саме так кодові точки Windows відрізняються від кодових точок OEM.
 
-\ **Important:**\ 
+\ **Важливо:**\ 
 
-- Focusing the **LineEdit** with ``ui_focus_next`` (by default :kbd:`Tab`) or ``ui_focus_prev`` (by default :kbd:`Shift + Tab`) or :ref:`Control.grab_focus()<class_Control_method_grab_focus>` still enters edit mode (for compatibility).
+- Переміщення фокусу на **LineEdit** за допомогою ``ui_focus_next`` (за замовчуванням :kbd:`Tab`), ``ui_focus_prev`` (за замовчуванням :kbd:`Shift + Tab`) або :ref:`Control.grab_focus()<class_Control_method_grab_focus>` все одно переводить у режим редагування (з метою сумісності).
 
-\ **LineEdit** features many built-in shortcuts that are always available (:kbd:`Ctrl` here maps to :kbd:`Cmd` on macOS):
+\ **LineEdit** має багато вбудованих комбінацій клавіш, які завжди доступні (:kbd:`Ctrl` тут відповідає :kbd:`Cmd` у macOS):
 
-- :kbd:`Ctrl + C`: Copy
+- :kbd:`Ctrl + C`: Копіювати
 
-- :kbd:`Ctrl + X`: Cut
+- :kbd:`Ctrl + X`: Вирізати
 
-- :kbd:`Ctrl + V` or :kbd:`Ctrl + Y`: Paste/"yank"
+- :kbd:`Ctrl + V` або :kbd:`Ctrl + Y`: Вставити/«yank»
 
-- :kbd:`Ctrl + Z`: Undo
+- :kbd:`Ctrl + Z`: Скасувати
 
-- :kbd:`Ctrl + ~`: Swap input direction.
+- :kbd:`Ctrl + ~`: Змінити напрямок введення.
 
-- :kbd:`Ctrl + Shift + Z`: Redo
+- :kbd:`Ctrl + Shift + Z`: Повторити
 
-- :kbd:`Ctrl + U`: Delete text from the caret position to the beginning of the line
+- :kbd:`Ctrl + U`: Видалити текст від позиції курсора до початку рядка
 
-- :kbd:`Ctrl + K`: Delete text from the caret position to the end of the line
+- :kbd:`Ctrl + K`: Видалити текст від позиції курсора до кінця рядка
 
-- :kbd:`Ctrl + A`: Select all text
+- :kbd:`Ctrl + A`: Виділити весь текст
 
-- :kbd:`Up Arrow`/:kbd:`Down Arrow`: Move the caret to the beginning/end of the line
+- :kbd:`Стрілка вгору`/:kbd:`Стрілка вниз`: перемістити курсор на початок/кінець рядка
 
-On macOS, some extra keyboard shortcuts are available:
+У macOS доступні деякі додаткові комбінації клавіш:
 
-- :kbd:`Cmd + F`: Same as :kbd:`Right Arrow`, move the caret one character right
+- :kbd:`Cmd + F`: те саме, що :kbd:`Стрілка вправо`, перемістити курсор на один символ вправо
 
-- :kbd:`Cmd + B`: Same as :kbd:`Left Arrow`, move the caret one character left
+- :kbd:`Cmd + B`: те саме, що :kbd:`Стрілка вліво`, переміщення курсора на один символ вліво
 
-- :kbd:`Cmd + P`: Same as :kbd:`Up Arrow`, move the caret to the previous line
+- :kbd:`Cmd + P`: те саме, що :kbd:`Стрілка вгору`, переміщення курсора на попередній рядок
 
-- :kbd:`Cmd + N`: Same as :kbd:`Down Arrow`, move the caret to the next line
+- :kbd:`Cmd + N`: те саме, що :kbd:`Стрілка вниз`, переміщує курсор на наступний рядок
 
-- :kbd:`Cmd + D`: Same as :kbd:`Delete`, delete the character on the right side of caret
+- :kbd:`Cmd + D`: те саме, що :kbd:`Delete`, видаляє символ праворуч від курсора
 
-- :kbd:`Cmd + H`: Same as :kbd:`Backspace`, delete the character on the left side of the caret
+- :kbd:`Cmd + H`: те саме, що :kbd:`Backspace`, видаляє символ ліворуч від курсора
 
-- :kbd:`Cmd + A`: Same as :kbd:`Home`, move the caret to the beginning of the line
+- :kbd:`Cmd + A`: те саме, що :kbd:`Home`, переміщує курсор на початок рядка
 
-- :kbd:`Cmd + E`: Same as :kbd:`End`, move the caret to the end of the line
+- :kbd:`Cmd + E`: те саме, що :kbd:`End`, переміщує курсор у кінець рядка
 
-- :kbd:`Cmd + Left Arrow`: Same as :kbd:`Home`, move the caret to the beginning of the line
+- :kbd:`Cmd + стрілка вліво`: те саме, що :kbd:`Home`, переміщує курсор на початок рядка
 
-- :kbd:`Cmd + Right Arrow`: Same as :kbd:`End`, move the caret to the end of the line
+- :kbd:`Cmd + стрілка вправо`: те саме, що й :kbd:`End`, переміщує курсор у кінець рядка
 
-\ **Note:** Caret movement shortcuts listed above are not affected by :ref:`shortcut_keys_enabled<class_LineEdit_property_shortcut_keys_enabled>`.
+\ **Примітка:** На перелічені вище комбінації клавіш для переміщення курсора не впливає параметр :ref:`shortcut_keys_enabled<class_LineEdit_property_shortcut_keys_enabled>`.
 
 .. classref_note::
 
-    Column numbers are *zero-based*, like elements of an array. For example, :ref:`caret_column<class_LineEdit_property_caret_column>` being ``0`` indicates the caret is on the first column (i.e., before the first character).
+    Номери стовпців *починаються з нуля*, як і елементи масиву. Наприклад, якщо :ref:`caret_column<class_LineEdit_property_caret_column>` дорівнює ``0``, це означає, що курсор знаходиться у першому стовпці (тобто перед першим символом).
 
 .. rst-class:: classref-reftable-group
 
@@ -1023,7 +1023,7 @@ enum **ExpandMode**: :ref:`🔗<enum_LineEdit_ExpandMode>`
 - |void| **set_icon_expand_mode**\ (\ value\: :ref:`ExpandMode<enum_LineEdit_ExpandMode>`\ )
 - :ref:`ExpandMode<enum_LineEdit_ExpandMode>` **get_icon_expand_mode**\ (\ )
 
-Define the scaling behavior of the :ref:`right_icon<class_LineEdit_property_right_icon>` and the :ref:`clear<class_LineEdit_theme_icon_clear>` button.
+Визначає поведінку масштабування :ref:`right_icon<class_LineEdit_property_right_icon>` і кнопки :ref:`clear<class_LineEdit_theme_icon_clear>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1893,7 +1893,7 @@ Define the scaling behavior of the :ref:`right_icon<class_LineEdit_property_righ
 
 :ref:`int<class_int>` **minimum_character_width** = ``4`` :ref:`🔗<class_LineEdit_theme_constant_minimum_character_width>`
 
-Minimum horizontal space for the text (not counting the clear button and content margins). This value is measured in count of 'W' characters (i.e. this number of 'W' characters can be displayed without scrolling).
+Мінімальний горизонтальний простір для тексту (не підрахунок чіткої кнопки та запасів вмісту). Це значення вимірюється в кількості символів 'M' (тобто цей номер символів 'M' може відображатися без прокручування).
 
 .. rst-class:: classref-item-separator
 
@@ -1955,7 +1955,7 @@ Minimum horizontal space for the text (not counting the clear button and content
 
 :ref:`AudioStream<class_AudioStream>` **caret_move_rejected_sound** :ref:`🔗<class_LineEdit_theme_sound_caret_move_rejected_sound>`
 
-Played when the caret is attempted to be moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, or :kbd:`Page Down`, but the caret doesn't actually move since it's already at the beginning/end of the text.
+Відтворюється, коли робиться спроба перемістити каретку клавішами зі стрілками, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up` або :kbd:`Page Down`, але каретка фактично не рухається, оскільки вже перебуває на початку/в кінці тексту.
 
 .. rst-class:: classref-item-separator
 
@@ -1967,7 +1967,7 @@ Played when the caret is attempted to be moved using the arrow keys, :kbd:`Home`
 
 :ref:`AudioStream<class_AudioStream>` **caret_moved_sound** :ref:`🔗<class_LineEdit_theme_sound_caret_moved_sound>`
 
-Played when the caret is moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, :kbd:`Page Down`, or mouse clicks.
+Відтворюється, коли каретка переміщується клавішами зі стрілками, :kbd:`Home`, :kbd:`End`, :kbd:`Page Up`, :kbd:`Page Down` або клацанням миші.
 
 .. rst-class:: classref-item-separator
 
@@ -1979,7 +1979,7 @@ Played when the caret is moved using the arrow keys, :kbd:`Home`, :kbd:`End`, :k
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_LineEdit_theme_sound_focus_sound>`
 
-Played when this **LineEdit** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Відтворюється, коли цей **LineEdit** отримує фокус із клавіатури або геймпада. Фокус, отриманий мишею чи дотиком, не відтворює звук фокусу.
 
 .. rst-class:: classref-item-separator
 
@@ -1991,7 +1991,7 @@ Played when this **LineEdit** receives keyboard or gamepad-induced focus. Mouse 
 
 :ref:`AudioStream<class_AudioStream>` **text_change_rejected_sound** :ref:`🔗<class_LineEdit_theme_sound_text_change_rejected_sound>`
 
-Played when a text change is rejected (for instance, when pressing Backspace while there is no text or when :ref:`max_length<class_LineEdit_property_max_length>` is exceeded).
+Відтворюється, коли зміну тексту відхилено (наприклад, коли натиснуто Backspace за відсутності тексту або коли перевищено :ref:`max_length<class_LineEdit_property_max_length>`).
 
 .. rst-class:: classref-item-separator
 
@@ -2003,7 +2003,7 @@ Played when a text change is rejected (for instance, when pressing Backspace whi
 
 :ref:`AudioStream<class_AudioStream>` **text_changed_sound** :ref:`🔗<class_LineEdit_theme_sound_text_changed_sound>`
 
-Played when text is successfully changed through keyboard input (physical or virtual).
+Відтворюється, коли текст успішно змінено введенням із клавіатури (фізичної або віртуальної).
 
 .. rst-class:: classref-item-separator
 
@@ -2015,7 +2015,7 @@ Played when text is successfully changed through keyboard input (physical or vir
 
 :ref:`AudioStream<class_AudioStream>` **text_submitted_sound** :ref:`🔗<class_LineEdit_theme_sound_text_submitted_sound>`
 
-Played when text is submitted using the ``ui_text_submit`` action.
+Відтворюється, коли текст надсилається за допомогою дії ``ui_text_submit``.
 
 .. rst-class:: classref-item-separator
 

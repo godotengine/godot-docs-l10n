@@ -23,7 +23,7 @@ El exportador web personaliza cómo se gestiona una compilación web. En la vent
 Tutoriales
 --------------------
 
-- :doc:`Exportar para la Web <../tutorials/export/exporting_for_web>`
+- :doc:`Exportar para la web <../tutorials/export/exporting_for_web>`
 
 - :doc:`Índice de documentación web <../tutorials/platform/web/index>`
 

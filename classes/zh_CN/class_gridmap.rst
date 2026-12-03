@@ -34,9 +34,9 @@ GridMap 中包含了若干单元格。每个栅格单元格都引用着 :ref:`Me
 
 - :doc:`使用网格地图 <../tutorials/3d/using_gridmaps>`
 
-- `3D 平台跳跃演示 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳跃演示 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `3D 动力学角色演示 <https://godotengine.org/asset-library/asset/2739>`__
+- `3D 动力学角色演示 <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

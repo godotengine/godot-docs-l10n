@@ -23,7 +23,7 @@ ColorPicker
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация интерполяции твинов <https://godotengine.org/asset-library/asset/2733>`__
+- `Демонстрация интерполяции твинов <https://store.godotengine.org/asset/godot-foundation/tween-interpolation-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -94,11 +94,11 @@ PhysicsDirectSpaceState2D
 
 :ref:`bool<class_bool>` **cast_motion_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsCastMotionResult2D<class_PhysicsCastMotionResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_cast_motion_into>`
 
-Checks how far a :ref:`Shape2D<class_Shape2D>` can move without colliding. All the parameters for the query, including the shape and the motion, are supplied through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object.
+Перевіряє, наскільки далеко :ref:`Shape2D<class_Shape2D>` може переміститися без зіткнення. Усі параметри запиту, включно з формою та рухом, передаються через об'єкт :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`.
 
-If the query is successful, this method returns ``true`` and writes the motion results into the :ref:`PhysicsCastMotionResult2D<class_PhysicsCastMotionResult2D>` object passed in ``result``. If no collision occurs, it returns ``false``.
+Якщо запит успішний, метод повертає ``true`` і записує результати руху в об'єкт :ref:`PhysicsCastMotionResult2D<class_PhysicsCastMotionResult2D>`, переданий у ``result``. Якщо зіткнення не відбувається, повертає ``false``.
 
-\ **Note:** Any :ref:`Shape2D<class_Shape2D>`\ s that the shape is already colliding with e.g. inside of, will be ignored. Use :ref:`collide_shape_into()<class_PhysicsDirectSpaceState2D_method_collide_shape_into>` to determine the :ref:`Shape2D<class_Shape2D>`\ s that the shape is already colliding with.
+\ **Примітка:** Будь-які :ref:`Shape2D<class_Shape2D>`, з якими форма вже перетинається, наприклад якщо вона перебуває всередині них, ігноруються. Використовуйте :ref:`collide_shape_into()<class_PhysicsDirectSpaceState2D_method_collide_shape_into>`, щоб визначити :ref:`Shape2D<class_Shape2D>`, з якими форма вже перетинається.
 
 .. rst-class:: classref-item-separator
 
@@ -124,11 +124,11 @@ If the query is successful, this method returns ``true`` and writes the motion r
 
 :ref:`bool<class_bool>` **collide_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_collide_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object, against the space.
+Перевіряє перетини форми, заданої через об'єкт :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, із простором.
 
-If intersections are found, this method returns ``true`` and writes the collision points into the :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Якщо перетини знайдено, метод повертає ``true`` і записує точки зіткнення в об'єкт :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>`, переданий у ``result``. Якщо перетинів немає, повертає ``false``.
 
-The number of returned results can be limited using :ref:`PhysicsCollideShapeResult2D.max_collisions<class_PhysicsCollideShapeResult2D_property_max_collisions>`, to reduce the processing time.
+Кількість повернутих результатів можна обмежити за допомогою :ref:`PhysicsCollideShapeResult2D.max_collisions<class_PhysicsCollideShapeResult2D_property_max_collisions>`, щоб зменшити час обробки.
 
 .. rst-class:: classref-item-separator
 
@@ -166,9 +166,9 @@ The number of returned results can be limited using :ref:`PhysicsCollideShapeRes
 
 :ref:`bool<class_bool>` **get_rest_info_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsGetRestInfoResult2D<class_PhysicsGetRestInfoResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_get_rest_info_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object, against the space.
+Перевіряє перетини форми, заданої об’єктом :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, із простором.
 
-If the shape collides with one or more shapes, this method returns ``true`` and writes the nearest collision information into the :ref:`PhysicsGetRestInfoResult2D<class_PhysicsGetRestInfoResult2D>` object passed in ``result``. If no collisions occur, it returns ``false``.
+Якщо форма стикається з однією або кількома формами, метод повертає ``true`` і записує відомості про найближче зіткнення в об’єкт :ref:`PhysicsGetRestInfoResult2D<class_PhysicsGetRestInfoResult2D>`, переданий через ``result``. Якщо зіткнень немає, повертає ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -204,13 +204,13 @@ If the shape collides with one or more shapes, this method returns ``true`` and 
 
 :ref:`bool<class_bool>` **intersect_point_into**\ (\ parameters\: :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`, result\: :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_point_into>`
 
-Checks whether a point is inside any solid shape. Position and other parameters are defined through :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`.
+Перевіряє, чи перебуває точка всередині будь-якої суцільної форми. Позиція та інші параметри задаються через :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`.
 
-If one or more shapes overlap the point, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Якщо одна або кілька форм перекривають точку, метод повертає ``true`` і записує дані перетину в об'єкт :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>`, переданий у ``result``. Якщо перетинів немає, повертає ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectPointResult2D.max_intersections<class_PhysicsIntersectPointResult2D_property_max_intersections>`, to reduce the processing time.
+Кількість перетинів можна обмежити за допомогою :ref:`PhysicsIntersectPointResult2D.max_intersections<class_PhysicsIntersectPointResult2D_property_max_intersections>`, щоб зменшити час обробки.
 
-\ **Note:** :ref:`ConcavePolygonShape2D<class_ConcavePolygonShape2D>`\ s and :ref:`CollisionPolygon2D<class_CollisionPolygon2D>`\ s in ``Segments`` build mode are not solid shapes. Therefore, they will not be detected.
+\ **Примітка:** :ref:`ConcavePolygonShape2D<class_ConcavePolygonShape2D>` і :ref:`CollisionPolygon2D<class_CollisionPolygon2D>` у режимі побудови ``Segments`` не є суцільними формами, тому вони не виявляються.
 
 .. rst-class:: classref-item-separator
 
@@ -248,9 +248,9 @@ The number of intersections can be limited using :ref:`PhysicsIntersectPointResu
 
 :ref:`bool<class_bool>` **intersect_ray_into**\ (\ parameters\: :ref:`PhysicsRayQueryParameters2D<class_PhysicsRayQueryParameters2D>`, result\: :ref:`PhysicsIntersectRayResult2D<class_PhysicsIntersectRayResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_ray_into>`
 
-Intersects a ray in a given space. Ray position and other parameters are defined through :ref:`PhysicsRayQueryParameters2D<class_PhysicsRayQueryParameters2D>`.
+Перевіряє перетин променя в заданому просторі. Позиція променя та інші параметри визначаються через :ref:`PhysicsRayQueryParameters2D<class_PhysicsRayQueryParameters2D>`.
 
-If the ray hits a shape, this method returns ``true`` and writes the intersection information into the :ref:`PhysicsIntersectRayResult2D<class_PhysicsIntersectRayResult2D>` object passed in ``result``. If nothing is hit, it returns ``false``.
+Якщо промінь влучає у форму, метод повертає ``true`` і записує відомості про перетин в об’єкт :ref:`PhysicsIntersectRayResult2D<class_PhysicsIntersectRayResult2D>`, переданий через ``result``. Якщо промінь ні в що не влучив, повертає ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -284,11 +284,11 @@ If the ray hits a shape, this method returns ``true`` and writes the intersectio
 
 :ref:`bool<class_bool>` **intersect_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object, against the space.
+Перевіряє перетини форми, заданої через об'єкт :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, із простором.
 
-If one or more shapes are found to intersect, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>` object passed in ``result``. If no shapes are found to intersect, it returns ``false``.
+Якщо знайдено одну або кілька форм, що перетинаються, метод повертає ``true`` і записує дані перетину в об'єкт :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>`, переданий у ``result``. Якщо таких форм не знайдено, повертає ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectShapeResult2D.max_intersections<class_PhysicsIntersectShapeResult2D_property_max_intersections>`, to reduce the processing time.
+Кількість перетинів можна обмежити за допомогою :ref:`PhysicsIntersectShapeResult2D.max_intersections<class_PhysicsIntersectShapeResult2D_property_max_intersections>`, щоб зменшити час обробки.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

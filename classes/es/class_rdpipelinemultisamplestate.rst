@@ -7,14 +7,14 @@ RDPipelineMultisampleState
 
 **Hereda:** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Estado de muestreo múltiple del pipeline (utilizado por :ref:`RenderingDevice<class_RenderingDevice>`).
+Estado de multimuestra del pipeline (utilizado por :ref:`RenderingDevice<class_RenderingDevice>`).
 
 .. rst-class:: classref-introduction-group
 
 Descripción
 ----------------------
 
-**RDPipelineMultisampleState** se utiliza para controlar cómo se realiza el antialiasing de muestreo múltiple o supermuestreo al renderizar con :ref:`RenderingDevice<class_RenderingDevice>`.
+**RDPipelineMultisampleState** se utiliza para controlar cómo se realiza el antialiasing multimuestra o supermuestreo al renderizar con :ref:`RenderingDevice<class_RenderingDevice>`.
 
 .. rst-class:: classref-reftable-group
 
@@ -58,7 +58,7 @@ Descripciones de propiedades
 - |void| **set_enable_alpha_to_coverage**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **get_enable_alpha_to_coverage**\ (\ )
 
-Si es ``true``, se habilita la cobertura alfa. Esto genera un valor de cobertura temporal basado en el componente alfa de la primera salida de color del fragmento. Esto permite que la transparencia alfa haga uso del antialiasing de muestreo múltiple.
+Si es ``true``, se habilita la cobertura alfa. Esto genera un valor de cobertura temporal basado en el componente alfa de la primera salida de color del fragmento. Esto permite que la transparencia alfa haga uso del antialiasing multimuestra.
 
 .. rst-class:: classref-item-separator
 

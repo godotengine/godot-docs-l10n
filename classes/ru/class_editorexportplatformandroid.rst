@@ -609,7 +609,7 @@ EditorExportPlatformAndroid
 
 :ref:`int<class_int>` **gradle_build/export_format** :ref:`🔗<class_EditorExportPlatformAndroid_property_gradle_build/export_format>`
 
-Application export format (\ ``*.apk``, ``*.aab``, or ``*.aar``).
+Формат экспорта приложения (\ ``*.apk``, ``*.aab`` или ``*.aar``).
 
 .. rst-class:: classref-item-separator
 
@@ -645,11 +645,11 @@ Application export format (\ ``*.apk``, ``*.aab``, or ``*.aar``).
 
 :ref:`bool<class_bool>` **gradle_build/minification** :ref:`🔗<class_EditorExportPlatformAndroid_property_gradle_build/minification>`
 
-If ``true``, enables R8 code minification and obfuscation for release Gradle builds.
+Если установлено значение ``true``, для релизных сборок Gradle включается минификация и обфускация кода с помощью R8.
 
-This reduces application size, removes unused bytecode, and complies with Google Play Console optimization guidelines.
+Это позволяет уменьшить размер приложения, удалить неиспользуемый байт-код и обеспечить соответствие рекомендациям Google Play Console по оптимизации.
 
-\ **Note:** Only applies to release builds (**Export With Debug** unchecked) and requires :ref:`gradle_build/use_gradle_build<class_EditorExportPlatformAndroid_property_gradle_build/use_gradle_build>`.
+\ **Примечание:** Применяется только к релизным сборкам (когда опция **Export With Debug** отключена) и требует включения :ref:`gradle_build/use_gradle_build<class_EditorExportPlatformAndroid_property_gradle_build/use_gradle_build>`.
 
 .. rst-class:: classref-item-separator
 

@@ -16,11 +16,11 @@ ConfirmationDialog
 Описание
 ----------------
 
-A dialog used for confirmation of actions. This window is similar to :ref:`AcceptDialog<class_AcceptDialog>`, but pressing its Cancel button can have a different outcome from pressing the OK button. The order of the two buttons varies depending on the host OS.
+Диалоговое окно, предназначенное для подтверждения действий. Оно похоже на :ref:`AcceptDialog<class_AcceptDialog>`, однако нажатие кнопки «Отмена» (Cancel) может привести к иному результату, нежели нажатие кнопки «ОК». Порядок расположения этих двух кнопок зависит от используемой операционной системы.
 
-\ **Note:** The dialog controls the size of its buttons, any manual size changes will be overridden. Use the :ref:`AcceptDialog.buttons_min_width<class_AcceptDialog_theme_constant_buttons_min_width>` and :ref:`AcceptDialog.buttons_min_height<class_AcceptDialog_theme_constant_buttons_min_height>` theme constants instead.
+\ **Примечание:** Диалоговое окно самостоятельно управляет размером своих кнопок; любые изменения размера, выполненные вручную, будут проигнорированы. Вместо этого используйте константы темы :ref:`AcceptDialog.buttons_min_width<class_AcceptDialog_theme_constant_buttons_min_width>` и :ref:`AcceptDialog.buttons_min_height<class_AcceptDialog_theme_constant_buttons_min_height>`.
 
-To get cancel action, you can use:
+Чтобы обработать действие отмены, можно воспользоваться следующим:
 
 
 .. tabs::
@@ -35,7 +35,7 @@ To get cancel action, you can use:
 
 
 
-\ **Note:** :ref:`AcceptDialog<class_AcceptDialog>` is invisible by default. To make it visible, call one of the ``popup_*`` methods from :ref:`Window<class_Window>` on the node, such as :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
+\ **Примечание:** :ref:`AcceptDialog<class_AcceptDialog>` по умолчанию невидим. Чтобы сделать его видимым, вызовите у этого узла один из методов ``popup_*`` класса :ref:`Window<class_Window>` — например, :ref:`Window.popup_centered_clamped()<class_Window_method_popup_centered_clamped>`.
 
 .. rst-class:: classref-reftable-group
 

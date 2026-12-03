@@ -1053,11 +1053,11 @@ flags **SizeFlags**: :ref:`🔗<enum_Control_SizeFlags>`
 
 :ref:`SizeFlags<enum_Control_SizeFlags>` **SIZE_MAXIMIZE** = ``16``
 
-Tells the parent :ref:`Container<class_Container>` to use the node's :ref:`custom_maximum_size<class_Control_property_custom_maximum_size>` when doing minimum size calculations. Use with :ref:`size_flags_horizontal<class_Control_property_size_flags_horizontal>` and :ref:`size_flags_vertical<class_Control_property_size_flags_vertical>`.
+Вказує батьківському :ref:`Container<class_Container>` використовувати :ref:`custom_maximum_size<class_Control_property_custom_maximum_size>` вузла під час обчислення мінімального розміру. Використовуйте разом із :ref:`size_flags_horizontal<class_Control_property_size_flags_horizontal>` і :ref:`size_flags_vertical<class_Control_property_size_flags_vertical>`.
 
-\ **Note:** Setting this flag does not necessarily mean the node will be resized to its maximum size, as the parent container may not have enough space to do so.
+\ **Примітка:** Установлення цього прапорця не обов’язково означає, що вузол буде змінено до максимального розміру, оскільки батьківському контейнеру може не вистачити для цього місця.
 
-\ **Note:** If this node is a child of a Container that enables the :ref:`size_flags_stretch_ratio<class_Control_property_size_flags_stretch_ratio>` property on its children for layout, nodes with this flag set will be given priority in stretching. If multiple nodes have this flag set, their relative stretch ratios will still be respected.
+\ **Примітка:** Якщо цей вузол є дочірнім для Container, який використовує властивість :ref:`size_flags_stretch_ratio<class_Control_property_size_flags_stretch_ratio>` для розмітки дочірніх вузлів, вузли з цим прапорцем матимуть пріоритет під час розтягування. Якщо прапорець установлено для кількох вузлів, їхні відносні коефіцієнти розтягування все одно враховуватимуться.
 
 .. rst-class:: classref-item-separator
 
@@ -1113,7 +1113,7 @@ enum **GrowDirection**: :ref:`🔗<enum_Control_GrowDirection>`
 
 :ref:`GrowDirection<enum_Control_GrowDirection>` **GROW_DIRECTION_BEGIN** = ``0``
 
-The control will grow/shrink to the left or top if its size is changed to be larger/smaller than its current size on the respective axis.
+Елемент управління розшириться вліво або вгору, щоб компенсувати зміну його мінімального розміру, якщо цей розмір стане більшим за його поточний розмір по відповідній осі.
 
 .. _class_Control_constant_GROW_DIRECTION_END:
 
@@ -1121,7 +1121,7 @@ The control will grow/shrink to the left or top if its size is changed to be lar
 
 :ref:`GrowDirection<enum_Control_GrowDirection>` **GROW_DIRECTION_END** = ``1``
 
-The control will grow/shrink to the right or bottom if its size is changed to be larger/smaller than its current size on the respective axis.
+Елемент управління розшириться вправо або вниз, щоб компенсувати зміну, якщо його мінімальний розмір буде встановлено більшим за його поточний розмір по відповідній осі.
 
 .. _class_Control_constant_GROW_DIRECTION_BOTH:
 
@@ -1129,7 +1129,7 @@ The control will grow/shrink to the right or bottom if its size is changed to be
 
 :ref:`GrowDirection<enum_Control_GrowDirection>` **GROW_DIRECTION_BOTH** = ``2``
 
-The control will grow/shrink in both directions equally if its size is changed to be larger/smaller than its current size.
+Елемент управління буде розширюватися в обох напрямках однаково, щоб компенсувати зміну його мінімального розміру, якщо він стане більшим за поточний розмір.
 
 .. rst-class:: classref-item-separator
 
@@ -1649,11 +1649,11 @@ enum **TextDirection**: :ref:`🔗<enum_Control_TextDirection>`
 - |void| **set_custom_maximum_size**\ (\ value\: :ref:`Vector2<class_Vector2>`\ )
 - :ref:`Vector2<class_Vector2>` **get_custom_maximum_size**\ (\ )
 
-The maximum size of the node's bounding rectangle. If set to a value greater than or equal to ``(0, 0)``, the node's bounding rectangle will never exceed this size. A value below ``(0, 0)`` means there is no maximum size. This value has priority over :ref:`custom_minimum_size<class_Control_property_custom_minimum_size>` if the two conflict.
+Максимальний розмір обмежувального прямокутника вузла. Якщо встановлено значення, більше або рівне ``(0, 0)``, обмежувальний прямокутник вузла ніколи не перевищуватиме цей розмір. Значення менше за ``(0, 0)`` означає відсутність максимального розміру. Якщо це значення конфліктує з :ref:`custom_minimum_size<class_Control_property_custom_minimum_size>`, воно має вищий пріоритет.
 
-\ **Note:** The final effective maximum size may be subject to the parent's maximum size (via :ref:`propagate_maximum_size<class_Control_property_propagate_maximum_size>`), so it is recommended to use :ref:`get_combined_maximum_size()<class_Control_method_get_combined_maximum_size>` instead of :ref:`get_maximum_size()<class_Control_method_get_maximum_size>`. Likewise, use :ref:`get_bound_minimum_size()<class_Control_method_get_bound_minimum_size>` instead of :ref:`get_combined_minimum_size()<class_Control_method_get_combined_minimum_size>` to account for the maximum size.
+\ **Примітка:** Остаточний ефективний максимальний розмір може залежати від максимального розміру батьківського вузла (через :ref:`propagate_maximum_size<class_Control_property_propagate_maximum_size>`), тому рекомендується використовувати :ref:`get_combined_maximum_size()<class_Control_method_get_combined_maximum_size>` замість :ref:`get_maximum_size()<class_Control_method_get_maximum_size>`. Аналогічно, використовуйте :ref:`get_bound_minimum_size()<class_Control_method_get_bound_minimum_size>` замість :ref:`get_combined_minimum_size()<class_Control_method_get_combined_minimum_size>`, щоб урахувати максимальний розмір.
 
-\ **Note:** Not all **Control** subtypes handle this gracefully, and their contents may extend beyond the bounding rectangle. Set :ref:`clip_contents<class_Control_property_clip_contents>` to ``true`` to prevent child controls from rendering outside of this size, especially when this node is a :ref:`Container<class_Container>`.
+\ **Примітка:** Не всі підтипи **Control** коректно обробляють це обмеження, і їхній вміст може виходити за межі прямокутника. Установіть :ref:`clip_contents<class_Control_property_clip_contents>` у ``true``, щоб дочірні елементи керування не малювалися за межами цього розміру, особливо коли цей вузол є :ref:`Container<class_Container>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1845,7 +1845,7 @@ The maximum size of the node's bounding rectangle. If set to a value greater tha
 - |void| **set_h_grow_direction**\ (\ value\: :ref:`GrowDirection<enum_Control_GrowDirection>`\ )
 - :ref:`GrowDirection<enum_Control_GrowDirection>` **get_h_grow_direction**\ (\ )
 
-Controls the direction on the horizontal axis in which the control should grow or shrink if its horizontal size is changed.
+Визначає напрямок по горизонтальній осі, у якому елемент управління має розширюватися, якщо його мінімальний розмір по горизонталі буде змінено на величину, більшу за поточний розмір, оскільки елемент управління завжди має мати розмір не менше мінімального.
 
 .. rst-class:: classref-item-separator
 
@@ -1862,7 +1862,7 @@ Controls the direction on the horizontal axis in which the control should grow o
 - |void| **set_v_grow_direction**\ (\ value\: :ref:`GrowDirection<enum_Control_GrowDirection>`\ )
 - :ref:`GrowDirection<enum_Control_GrowDirection>` **get_v_grow_direction**\ (\ )
 
-Controls the direction on the vertical axis in which the control should grow or shrink if its vertical size is changed.
+Визначає напрямок по вертикальній осі, у якому елемент управління має збільшуватися, якщо його мінімальний розмір по вертикалі буде змінено на значення, більше за поточний розмір, оскільки елемент управління завжди має мати розмір не менше мінімального.
 
 .. rst-class:: classref-item-separator
 
@@ -2770,9 +2770,9 @@ Godot викликає цей метод для отримання даних, �
 
 |void| **_gui_input**\ (\ event\: :ref:`InputEvent<class_InputEvent>`\ ) |virtual| :ref:`🔗<class_Control_private_method__gui_input>`
 
-Virtual method to be implemented by the user. Override this method to handle and accept inputs on UI elements. See also :ref:`accept_event()<class_Control_method_accept_event>`.
+Віртуальний метод, який має реалізувати користувач. Перевизначте його для обробки та прийняття введення на елементах інтерфейсу. Див. також :ref:`accept_event()<class_Control_method_accept_event>`.
 
-\ **Example:** Click on the control to print a message:
+\ **Приклад:** Клацання по елементу керування для виведення повідомлення:
 
 
 .. tabs::
@@ -2799,19 +2799,19 @@ Virtual method to be implemented by the user. Override this method to handle and
 
 
 
-If the ``event`` inherits :ref:`InputEventMouse<class_InputEventMouse>`, this method will **not** be called when:
+Якщо ``event`` успадковує :ref:`InputEventMouse<class_InputEventMouse>`, цей метод **не** буде викликано, коли:
 
-- the control's :ref:`mouse_filter<class_Control_property_mouse_filter>` is set to :ref:`MOUSE_FILTER_IGNORE<class_Control_constant_MOUSE_FILTER_IGNORE>`;
+- :ref:`mouse_filter<class_Control_property_mouse_filter>` елемента керування встановлено в :ref:`MOUSE_FILTER_IGNORE<class_Control_constant_MOUSE_FILTER_IGNORE>`;
 
-- the control is obstructed by another control on top, that doesn't have :ref:`mouse_filter<class_Control_property_mouse_filter>` set to :ref:`MOUSE_FILTER_IGNORE<class_Control_constant_MOUSE_FILTER_IGNORE>`;
+- елемент керування перекритий іншим елементом зверху, для якого :ref:`mouse_filter<class_Control_property_mouse_filter>` не встановлено в :ref:`MOUSE_FILTER_IGNORE<class_Control_constant_MOUSE_FILTER_IGNORE>`;
 
-- a child of the control received the event and has :ref:`mouse_filter<class_Control_property_mouse_filter>` set to :ref:`MOUSE_FILTER_STOP<class_Control_constant_MOUSE_FILTER_STOP>` or has accepted the event;
+- дочірній елемент керування отримав подію і має :ref:`mouse_filter<class_Control_property_mouse_filter>`, встановлений у :ref:`MOUSE_FILTER_STOP<class_Control_constant_MOUSE_FILTER_STOP>`, або прийняв подію;
 
-- the control's parent has :ref:`clip_contents<class_Control_property_clip_contents>` enabled and the ``event``'s position is outside the parent's rectangle;
+- для батьківського елемента ввімкнено :ref:`clip_contents<class_Control_property_clip_contents>`, а позиція ``event`` розташована поза прямокутником батьківського елемента;
 
-- the ``event``'s position is outside the control (see :ref:`_has_point()<class_Control_private_method__has_point>`).
+- позиція ``event`` розташована поза елементом керування (див. :ref:`_has_point()<class_Control_private_method__has_point>`).
 
-\ **Note:** The ``event``'s position is relative to this control's origin.
+\ **Примітка:** Позиція ``event`` задається відносно початку координат цього елемента керування.
 
 .. rst-class:: classref-item-separator
 
@@ -3054,9 +3054,9 @@ If the ``event`` inherits :ref:`InputEventMouse<class_InputEventMouse>`, this me
 
 |void| **add_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`, audio\: :ref:`AudioStream<class_AudioStream>`\ ) :ref:`🔗<class_Control_method_add_theme_sound_override>`
 
-Creates a local override for a theme sound with the specified ``name``. Local overrides always take precedence when fetching theme items for the control. An override can be removed with :ref:`remove_theme_sound_override()<class_Control_method_remove_theme_sound_override>`.
+Створює локальне перевизначення для іконки теми із зазначеним ``name``. Локальні перевизначення завжди мають пріоритет при отриманні елементів теми для елемента керування. Перевизначення можна вилучити за допомогою :ref:`remove_theme_sound_override()<class_Control_method_remove_theme_sound_override>`.
 
-See also :ref:`get_theme_sound()<class_Control_method_get_theme_sound>`.
+Дивіться також :ref:`get_theme_sound()<class_Control_method_get_theme_sound>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3582,9 +3582,9 @@ See also :ref:`get_theme_sound()<class_Control_method_get_theme_sound>`.
 
 :ref:`AudioStream<class_AudioStream>` **get_theme_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Control_method_get_theme_sound>`
 
-Returns a sound from the first matching :ref:`Theme<class_Theme>` in the tree if that :ref:`Theme<class_Theme>` has a sound item with the specified ``name`` and ``theme_type``.
+Повертає звук із першої відповідної :ref:`Theme<class_Theme>` у дереві, якщо ця :ref:`Theme<class_Theme>` має звуковий елемент із указаними ``name`` і ``theme_type``.
 
-See :ref:`get_theme_color()<class_Control_method_get_theme_color>` for details.
+Докладніше див. :ref:`get_theme_color()<class_Control_method_get_theme_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3825,9 +3825,9 @@ See :ref:`get_theme_color()<class_Control_method_get_theme_color>` for details.
 
 :ref:`bool<class_bool>` **has_theme_sound**\ (\ name\: :ref:`StringName<class_StringName>`, theme_type\: :ref:`StringName<class_StringName>` = &""\ ) |const| :ref:`🔗<class_Control_method_has_theme_sound>`
 
-Returns ``true`` if there is a matching :ref:`Theme<class_Theme>` in the tree that has a sound item with the specified ``name`` and ``theme_type``.
+Повертає ``true``, якщо в дереві є відповідна тема :ref:`Theme<class_Theme>`, яка містить елемент шрифту з вказаними значеннями ``name`` та ``theme_type``.
 
-See :ref:`get_theme_color()<class_Control_method_get_theme_color>` for details.
+Докладніше див. у методі :ref:`get_theme_color()<class_Control_method_get_theme_color>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3839,9 +3839,9 @@ See :ref:`get_theme_color()<class_Control_method_get_theme_color>` for details.
 
 :ref:`bool<class_bool>` **has_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_Control_method_has_theme_sound_override>`
 
-Returns ``true`` if there is a local override for a theme sound with the specified ``name`` in this **Control** node.
+Повертає ``true``, якщо існує локальне перевизначення для значка теми з вказаним ``name`` у цьому вузлі **Control**.
 
-See :ref:`add_theme_sound_override()<class_Control_method_add_theme_sound_override>`.
+Див. :ref:`add_theme_sound_override()<class_Control_method_add_theme_sound_override>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3907,9 +3907,9 @@ See :ref:`add_theme_sound_override()<class_Control_method_add_theme_sound_overri
 
 |void| **play_theme_sound**\ (\ stream\: :ref:`AudioStream<class_AudioStream>`\ ) :ref:`🔗<class_Control_method_play_theme_sound>`
 
-Plays the sound from the ``stream`` resource non-positionally in the bus specified by the :ref:`ProjectSettings.audio/buses/gui_theme_bus<class_ProjectSettings_property_audio/buses/gui_theme_bus>` project setting. Typically, the ``stream`` resource is obtained using :ref:`get_theme_sound()<class_Control_method_get_theme_sound>`.
+Відтворює звук із ресурсу ``stream`` без позиціювання через шину, вказану параметром проєкту :ref:`ProjectSettings.audio/buses/gui_theme_bus<class_ProjectSettings_property_audio/buses/gui_theme_bus>`. Зазвичай ресурс ``stream`` отримують за допомогою :ref:`get_theme_sound()<class_Control_method_get_theme_sound>`.
 
-\ **Note:** This method should only be used to play UI-related sounds. It should not be used to play general game sounds, as it offers very limited control. Use the :ref:`AudioStreamPlayer<class_AudioStreamPlayer>`, :ref:`AudioStreamPlayer2D<class_AudioStreamPlayer2D>`, and :ref:`AudioStreamPlayer3D<class_AudioStreamPlayer3D>` nodes for general game audio instead.
+\ **Примітка:** Цей метод слід використовувати лише для звуків інтерфейсу користувача. Його не слід використовувати для загальних ігрових звуків, оскільки він надає дуже обмежений контроль. Для загального ігрового аудіо натомість використовуйте вузли :ref:`AudioStreamPlayer<class_AudioStreamPlayer>`, :ref:`AudioStreamPlayer2D<class_AudioStreamPlayer2D>` і :ref:`AudioStreamPlayer3D<class_AudioStreamPlayer3D>`.
 
 .. rst-class:: classref-item-separator
 
@@ -3993,7 +3993,7 @@ Plays the sound from the ``stream`` resource non-positionally in the bus specifi
 
 |void| **remove_theme_sound_override**\ (\ name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Control_method_remove_theme_sound_override>`
 
-Removes a local override for a theme sound with the specified ``name`` previously added by :ref:`add_theme_sound_override()<class_Control_method_add_theme_sound_override>` or via the Inspector dock.
+Видаліть локальну наречену на значок теми з вказаною ``name``, попередньо доданий :ref:`add_theme_sound_override()<class_Control_method_add_theme_sound_override>` або через Inspector dock.
 
 .. rst-class:: classref-item-separator
 

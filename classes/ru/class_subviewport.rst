@@ -31,17 +31,17 @@ SubViewport
 
 - :doc:`Преобразования области просмотра и холста <../tutorials/2d/2d_transforms>`
 
-- `Демонстрация графического интерфейса пользователя в 3D-окне просмотра <https://godotengine.org/asset-library/asset/2807>`__
+- `Демонстрация графического интерфейса пользователя в 3D-окне просмотра <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `Демонстрация 3D в 2D-виде <https://godotengine.org/asset-library/asset/2804>`__
+- `Демонстрация 3D в 2D-виде <https://store.godotengine.org/asset/godot-foundation/viewport-3d-in-2d-demo/>`__
 
-- `Демонстрация 2D в 3D-виде <https://godotengine.org/asset-library/asset/2803>`__
+- `Демонстрация 2D в 3D-виде <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
-- `Демо-версия захвата экрана <https://godotengine.org/asset-library/asset/2808>`__
+- `Демо-версия захвата экрана <https://store.godotengine.org/asset/godot-foundation/screen-capture-demo/>`__
 
-- `Демонстрация динамического разделения экрана <https://godotengine.org/asset-library/asset/2806>`__
+- `Демонстрация динамического разделения экрана <https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/>`__
 
-- `Демонстрация масштабирования 3D-разрешения <https://godotengine.org/asset-library/asset/2805>`__
+- `Демонстрация масштабирования 3D-разрешения <https://store.godotengine.org/asset/godot-foundation/viewport-3d-resolution-scaling-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

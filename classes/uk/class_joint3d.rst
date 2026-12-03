@@ -130,13 +130,13 @@ Joint3D
 - |void| **set_solver_priority**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_solver_priority**\ (\ )
 
-The priority specifies how accurately a joint is solved. Generally, higher values improve accuracy. This has very different implementations between Godot Physics and Jolt Physics:
+Пріоритет визначає, наскільки точно розв’язується з’єднання. Загалом вищі значення підвищують точність. Реалізація суттєво відрізняється між Godot Physics і Jolt Physics:
 
-\ **Godot Physics:** *Values above 1 have a performance impact*. Joint is solved ``max(1, solver_priority) * iterations`` times. A value of ``4`` would solve the same joint *4× additional times per physics step*.
+\ **Godot Physics:** *Значення понад 1 впливають на продуктивність*. З’єднання розв’язується ``max(1, solver_priority) * iterations`` разів. Значення ``4`` означає, що те саме з’єднання розв’язуватиметься *ще 4× рази за кожен фізичний крок*.
 
-\ **Jolt Physics:** Aside from sorting the joints, there is no performance impact with higher values. Joints with *high* priorities are solved *later*. A value of ``4`` would solve *after priorities of 0, 1, 2, and 3*. Later joints have the final say between the two bodies they connect.
+\ **Jolt Physics:** Окрім сортування з’єднань, вищі значення не мають впливу на продуктивність. З’єднання з *високими* пріоритетами розв’язуються *пізніше*. Значення ``4`` означає розв’язання *після пріоритетів 0, 1, 2 і 3*. Пізніші з’єднання мають остаточне слово щодо двох тіл, які вони з’єднують.
 
-Negative values are not allowed and will be silently ``max(0, solver_priority)`` when set.
+Від’ємні значення не допускаються й під час установлення без повідомлення перетворюються на ``max(0, solver_priority)``.
 
 .. rst-class:: classref-section-separator
 

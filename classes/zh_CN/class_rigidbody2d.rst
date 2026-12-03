@@ -37,9 +37,9 @@ RigidBody2D
 
 - :doc:`排查物理问题 <../tutorials/physics/troubleshooting_physics_issues>`
 
-- `2D 物理平台跳跃演示 <https://godotengine.org/asset-library/asset/2725>`__
+- `2D 物理平台跳跃演示 <https://store.godotengine.org/asset/godot-foundation/physics-platformer-2d-demo/>`__
 
-- `实例化演示 <https://godotengine.org/asset-library/asset/2716>`__
+- `实例化演示 <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

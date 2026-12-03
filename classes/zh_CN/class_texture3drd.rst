@@ -23,7 +23,7 @@ Texture3DRD
 教程
 ----
 
-- `计算纹理演示 <https://godotengine.org/asset-library/asset/2764>`__
+- `计算纹理演示 <https://store.godotengine.org/asset/godot-foundation/compute-texture-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

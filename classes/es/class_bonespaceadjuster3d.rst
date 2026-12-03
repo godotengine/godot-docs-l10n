@@ -10,16 +10,16 @@ BoneSpaceAdjuster3D
 
 **Hereda:** :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` **<** :ref:`Node3D<class_Node3D>` **<** :ref:`Node<class_Node>` **<** :ref:`Object<class_Object>`
 
-Inputs a scale and converts it to the position of a child bone.
+Recibe una escala y la convierte en la posición de un hueso hijo.
 
 .. rst-class:: classref-introduction-group
 
 Descripción
 ----------------------
 
-Inputs a scale and converts it to the position of a child bone. Intended for use in combination with :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>`.
+Recibe una escala y la convierte en la posición de un hueso hijo. Está diseñado para utilizarse junto con :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>`.
 
-This modifier repositions child bones to follow the skin transformation by :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` in cases when you want to adjust bone length using :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` or when the bone has multiple child bones.
+Este modificador cambia la posición de los huesos hijos para que sigan la transformación de la piel aplicada mediante :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>`. Esto resulta útil cuando se desea ajustar la longitud de un hueso mediante :ref:`Skeleton3D.set_bone_skin_scale()<class_Skeleton3D_method_set_bone_skin_scale>` o cuando el hueso tiene varios huesos hijos.
 
 .. rst-class:: classref-reftable-group
 
@@ -100,9 +100,9 @@ El número de configuraciones en el modificador.
 - |void| **set_use_bone_skin_scale_for_all_bones**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **are_all_bones_using_bone_skin_scale**\ (\ )
 
-If ``true``, this modifier processes all bones for which :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` is not ``Vector3(1, 1, 1)``.
+Si es ``true``, este modificador procesa todos los huesos para los que :ref:`Skeleton3D.get_bone_skin_scale()<class_Skeleton3D_method_get_bone_skin_scale>` no devuelve ``Vector3(1, 1, 1)``.
 
-If ``false``, this modifier allows you to configure whether to process bone skin scaling individually in the settings.
+Si es ``false``, este modificador permite configurar individualmente en los ajustes si se debe aplicar el escalado de la piel de los huesos.
 
 .. rst-class:: classref-section-separator
 
@@ -203,9 +203,9 @@ Sets the scaled bone name of the setting at ``index``.
 
 |void| **set_bone_scale**\ (\ index\: :ref:`int<class_int>`, scale\: :ref:`Vector3<class_Vector3>`\ ) :ref:`🔗<class_BoneSpaceAdjuster3D_method_set_bone_scale>`
 
-When :ref:`is_using_bone_skin_scale()<class_BoneSpaceAdjuster3D_method_is_using_bone_skin_scale>` returns ``false``, sets the scale of the setting at ``index``.
+Cuando :ref:`is_using_bone_skin_scale()<class_BoneSpaceAdjuster3D_method_is_using_bone_skin_scale>` devuelve ``false``, establece la escala del ajuste en ``index``.
 
-\ **Note:** The ``scale`` value is recommended to be non-zero.
+\ **Nota:** Se recomienda que el valor de ``scale`` no sea cero.
 
 .. rst-class:: classref-item-separator
 

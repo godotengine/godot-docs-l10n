@@ -113,7 +113,7 @@ CollisionObject3D
 
 **input_event**\ (\ camera\: :ref:`Node<class_Node>`, event\: :ref:`InputEvent<class_InputEvent>`, event_position\: :ref:`Vector3<class_Vector3>`, normal\: :ref:`Vector3<class_Vector3>`, shape_idx\: :ref:`int<class_int>`\ ) :ref:`🔗<class_CollisionObject3D_signal_input_event>`
 
-Emitted when an unhandled input event occurs. Requires :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set. See :ref:`_input_event()<class_CollisionObject3D_private_method__input_event>` for details.
+Викликається, коли відбувається подія введення. Потрібно, щоб :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` мав значення ``true`` та щоб був встановлений принаймні один біт :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`. Див. :ref:`_input_event()<class_CollisionObject3D_private_method__input_event>` для отримання детальної інформації.
 
 .. rst-class:: classref-item-separator
 
@@ -206,9 +206,9 @@ enum **DisableMode**: :ref:`🔗<enum_CollisionObject3D_DisableMode>`
 - |void| **set_collision_layer**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_collision_layer**\ (\ )
 
-The physics layers this CollisionObject3D **is in**. Collision objects can exist in one or more of 32 different layers. See also :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>`. For an easier way to change this value from a script, see :ref:`set_collision_layer_value()<class_CollisionObject3D_method_set_collision_layer_value>`.
+Фізичні шари, **до яких належить** цей CollisionObject3D. Об'єкти зіткнень можуть належати до одного або кількох із 32 різних шарів. Див. також :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>`. Для простішої зміни цього значення зі скрипту див. :ref:`set_collision_layer_value()<class_CollisionObject3D_method_set_collision_layer_value>`.
 
-\ **Note:** Object A can detect a contact with object B only if object B is in any of the layers that object A scans. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information.
+\ **Примітка:** Об'єкт A може виявити контакт з об'єктом B лише тоді, коли об'єкт B перебуває в одному з шарів, які перевіряє об'єкт A. Докладніше див. `Шари та маски зіткнень <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ у документації.
 
 .. rst-class:: classref-item-separator
 
@@ -225,9 +225,9 @@ The physics layers this CollisionObject3D **is in**. Collision objects can exist
 - |void| **set_collision_mask**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_collision_mask**\ (\ )
 
-The physics layers this CollisionObject3D **scans**. Collision objects can scan one or more of 32 different layers. See also :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`. For an easier way to change this value from a script, see :ref:`set_collision_mask_value()<class_CollisionObject3D_method_set_collision_mask_value>`.
+Фізичні шари, які **перевіряє** цей CollisionObject3D. Об'єкти зіткнень можуть перевіряти один або кілька з 32 різних шарів. Див. також :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`. Для простішої зміни цього значення зі скрипту див. :ref:`set_collision_mask_value()<class_CollisionObject3D_method_set_collision_mask_value>`.
 
-\ **Note:** Object A can detect a contact with object B only if object B is in any of the layers that object A scans. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information.
+\ **Примітка:** Об'єкт A може виявити контакт з об'єктом B лише тоді, коли об'єкт B перебуває в одному з шарів, які перевіряє об'єкт A. Докладніше див. `Шари та маски зіткнень <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ у документації.
 
 .. rst-class:: classref-item-separator
 
@@ -312,13 +312,13 @@ The physics layers this CollisionObject3D **scans**. Collision objects can scan 
 
 |void| **_input_event**\ (\ camera\: :ref:`Camera3D<class_Camera3D>`, event\: :ref:`InputEvent<class_InputEvent>`, event_position\: :ref:`Vector3<class_Vector3>`, normal\: :ref:`Vector3<class_Vector3>`, shape_idx\: :ref:`int<class_int>`\ ) |virtual| :ref:`🔗<class_CollisionObject3D_private_method__input_event>`
 
-Detects unhandled mouse and touch :ref:`InputEvent<class_InputEvent>`\ s through ``event`` when they happen while hovering over the object. Gesture events are not detected. ``camera`` is the :ref:`Camera3D<class_Camera3D>` that the event originated in (for cameras inside viewports other than the main one to be detected, the parent :ref:`Viewport.physics_object_picking<class_Viewport_property_physics_object_picking>` needs to be set to ``true``). ``event_position`` is the position hit by a raycast from the camera to the mouse, in global space. ``normal`` is the normal vector of the surface at that point in world space. ``shape_idx`` is the index of the detected shape from :ref:`PhysicsServer3D<class_PhysicsServer3D>`.
+Виявляє необроблені події миші та дотику :ref:`InputEvent<class_InputEvent>` через ``event``, коли вони відбуваються під час наведення на об’єкт. Події жестів не виявляються. ``camera`` — це :ref:`Camera3D<class_Camera3D>`, з якої походить подія (щоб виявляти камери всередині вікон перегляду, відмінних від головного, для батьківського :ref:`Viewport.physics_object_picking<class_Viewport_property_physics_object_picking>` має бути встановлено ``true``). ``event_position`` — позиція, у яку влучив промінь від камери до вказівника миші, у глобальному просторі. ``normal`` — вектор нормалі поверхні в цій точці у світовому просторі. ``shape_idx`` — індекс виявленої форми з :ref:`PhysicsServer3D<class_PhysicsServer3D>`.
 
-See also :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`, :ref:`shape_find_owner()<class_CollisionObject3D_method_shape_find_owner>`, and :ref:`shape_owner_get_owner()<class_CollisionObject3D_method_shape_owner_get_owner>`.
+Дивіться також :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`, :ref:`shape_find_owner()<class_CollisionObject3D_method_shape_find_owner>` і :ref:`shape_owner_get_owner()<class_CollisionObject3D_method_shape_owner_get_owner>`.
 
-\ **Note:** :ref:`InputEventScreenDrag<class_InputEventScreenDrag>` events are triggered if the drag events started while hovering the object, or when the object is in the path of the drag event.
+\ **Примітка:** Події :ref:`InputEventScreenDrag<class_InputEventScreenDrag>` спрацьовують, якщо перетягування почалося під час наведення на об’єкт або якщо об’єкт опинився на шляху події перетягування.
 
-\ **Note:** :ref:`_input_event()<class_CollisionObject3D_private_method__input_event>` requires :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` bit to be set.
+\ **Примітка:** Для :ref:`_input_event()<class_CollisionObject3D_private_method__input_event>` потрібно, щоб :ref:`input_ray_pickable<class_CollisionObject3D_property_input_ray_pickable>` мало значення ``true`` і було встановлено принаймні один біт :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`.
 
 .. rst-class:: classref-item-separator
 
@@ -438,7 +438,7 @@ See also :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_inpu
 
 |void| **set_collision_layer_value**\ (\ layer_number\: :ref:`int<class_int>`, value\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CollisionObject3D_method_set_collision_layer_value>`
 
-Based on ``value``, enables or disables the specified layer in the :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`, given a ``layer_number`` between 1 and 32. This simplifies editing this **CollisionObject3D**'s collision layer compared to assigning the :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>` property directly.
+Залежно від ``value`` вмикає або вимикає вказаний шар у :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`, де ``layer_number`` має бути від 1 до 32. Це спрощує редагування шару зіткнень цього **CollisionObject3D** порівняно з безпосереднім присвоєнням властивості :ref:`collision_layer<class_CollisionObject3D_property_collision_layer>`.
 
 .. rst-class:: classref-item-separator
 
@@ -450,7 +450,7 @@ Based on ``value``, enables or disables the specified layer in the :ref:`collisi
 
 |void| **set_collision_mask_value**\ (\ layer_number\: :ref:`int<class_int>`, value\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CollisionObject3D_method_set_collision_mask_value>`
 
-Based on ``value``, enables or disables the specified layer in the :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>`, given a ``layer_number`` between 1 and 32. This simplifies editing this **CollisionObject3D**'s collision mask compared to assigning the :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>` property directly.
+Залежно від ``value`` вмикає або вимикає вказаний шар у :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>`, де ``layer_number`` має бути від 1 до 32. Це спрощує редагування маски зіткнень цього **CollisionObject3D** порівняно з безпосереднім присвоєнням властивості :ref:`collision_mask<class_CollisionObject3D_property_collision_mask>`.
 
 .. rst-class:: classref-item-separator
 

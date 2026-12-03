@@ -23,7 +23,7 @@ Organiza los controles hijos en una vista de pestañas, creando una pestaña par
 Tutoriales
 --------------------
 
-- :doc:`Usar Contenedores <../tutorials/ui/gui_containers>`
+- :doc:`Usar contenedores <../tutorials/ui/gui_containers>`
 
 .. rst-class:: classref-reftable-group
 

@@ -21,9 +21,9 @@ MeshLibrary
 教程
 ----
 
-- `3D 动力学角色演示 <https://godotengine.org/asset-library/asset/2739>`__
+- `3D 动力学角色演示 <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `3D 平台跳跃演示 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳跃演示 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

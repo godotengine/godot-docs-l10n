@@ -127,7 +127,7 @@ CollisionObject2D
 
 **input_event**\ (\ viewport\: :ref:`Node<class_Node>`, event\: :ref:`InputEvent<class_InputEvent>`, shape_idx\: :ref:`int<class_int>`\ ) :ref:`🔗<class_CollisionObject2D_signal_input_event>`
 
-Emitted when an unhandled input event occurs. Requires :ref:`input_pickable<class_CollisionObject2D_property_input_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>` bit to be set. See :ref:`_input_event()<class_CollisionObject2D_private_method__input_event>` for details.
+Возникает при появлении необработанного входного события. Требует, чтобы для :ref:`input_pickable<class_CollisionObject2D_property_input_pickable>` было задано значение ``true``, а также чтобы был установлен хотя бы один бит в :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>`. Подробности см. в описании метода :ref:`_input_event()<class_CollisionObject2D_private_method__input_event>`.
 
 .. rst-class:: classref-item-separator
 
@@ -244,9 +244,9 @@ enum **DisableMode**: :ref:`🔗<enum_CollisionObject2D_DisableMode>`
 - |void| **set_collision_layer**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_collision_layer**\ (\ )
 
-The physics layers this CollisionObject2D is in. Collision objects can exist in one or more of 32 different layers. See also :ref:`collision_mask<class_CollisionObject2D_property_collision_mask>`. For an easier way to change this value from a script, see :ref:`set_collision_layer_value()<class_CollisionObject2D_method_set_collision_layer_value>`.
+Физические слои, к которым принадлежит данный объект CollisionObject2D. Объекты столкновений могут находиться в одном или нескольких из 32 доступных слоев. См. также :ref:`collision_mask<class_CollisionObject2D_property_collision_mask>`. Чтобы упростить изменение этого значения из скрипта, воспользуйтесь методом :ref:`set_collision_layer_value()<class_CollisionObject2D_method_set_collision_layer_value>`.
 
-\ **Note:** Object A can detect a contact with object B only if object B is in any of the layers that object A scans. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information.
+\ **Примечание:** Объект A может обнаружить контакт с объектом B только в том случае, если объект B находится в одном из слоев, которые сканирует объект A. Дополнительные сведения см. в разделе `«Слои и маски столкновений» (Collision layers and masks) <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ в документации.
 
 .. rst-class:: classref-item-separator
 
@@ -263,9 +263,9 @@ The physics layers this CollisionObject2D is in. Collision objects can exist in 
 - |void| **set_collision_mask**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_collision_mask**\ (\ )
 
-The physics layers this CollisionObject2D scans. Collision objects can scan one or more of 32 different layers. See also :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>`. For an easier way to change this value from a script, see :ref:`set_collision_mask_value()<class_CollisionObject2D_method_set_collision_mask_value>`.
+Физические слои, которые сканирует данный объект CollisionObject2D. Объекты столкновений могут сканировать один или несколько из 32 доступных слоев. См. также :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>`. Чтобы упростить изменение этого значения из скрипта, воспользуйтесь методом :ref:`set_collision_mask_value()<class_CollisionObject2D_method_set_collision_mask_value>`.
 
-\ **Note:** Object A can detect a contact with object B only if object B is in any of the layers that object A scans. See `Collision layers and masks <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ in the documentation for more information.
+\ **Примечание:** Объект A может обнаружить контакт с объектом B только в том случае, если объект B находится в одном из слоев, которые сканирует объект A. Дополнительные сведения см. в разделе `«Слои и маски столкновений» (Collision layers and masks) <../tutorials/physics/physics_introduction.html#collision-layers-and-masks>`__ в документации.
 
 .. rst-class:: classref-item-separator
 
@@ -333,13 +333,13 @@ The physics layers this CollisionObject2D scans. Collision objects can scan one 
 
 |void| **_input_event**\ (\ viewport\: :ref:`Viewport<class_Viewport>`, event\: :ref:`InputEvent<class_InputEvent>`, shape_idx\: :ref:`int<class_int>`\ ) |virtual| :ref:`🔗<class_CollisionObject2D_private_method__input_event>`
 
-Detects unhandled mouse and touch :ref:`InputEvent<class_InputEvent>`\ s through ``event`` when they happen while hovering over the object. Gesture events are not detected. ``viewport`` is the :ref:`Viewport<class_Viewport>` that the event originated in (for viewports other than the main one to be detected, :ref:`Viewport.physics_object_picking<class_Viewport_property_physics_object_picking>` needs to be set to ``true``). ``shape_idx`` is the index of the detected shape from :ref:`PhysicsServer2D<class_PhysicsServer2D>`.
+Обнаруживает необработанные события мыши и сенсорного ввода (:ref:`InputEvent<class_InputEvent>`), происходящие в момент наведения курсора (или пальца) на объект. События жестов не распознаются. Параметр ``viewport`` указывает на :ref:`Viewport<class_Viewport>`, в котором возникло событие (чтобы обнаруживать события в окнах просмотра, отличных от основного, необходимо установить свойство :ref:`Viewport.physics_object_picking<class_Viewport_property_physics_object_picking>` в значение ``true``). Параметр ``shape_idx`` — это индекс обнаруженной фигуры (формы) в :ref:`PhysicsServer2D<class_PhysicsServer2D>`.
 
-See also :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`, :ref:`shape_find_owner()<class_CollisionObject2D_method_shape_find_owner>`, and :ref:`shape_owner_get_owner()<class_CollisionObject2D_method_shape_owner_get_owner>`.
+См. также :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_input>`, :ref:`shape_find_owner()<class_CollisionObject2D_method_shape_find_owner>` и :ref:`shape_owner_get_owner()<class_CollisionObject2D_method_shape_owner_get_owner>`.
 
-\ **Note:** :ref:`InputEventScreenDrag<class_InputEventScreenDrag>` events are triggered if the drag events started while hovering the object, or when the object is in the path of the drag event.
+\ **Примечание:** События :ref:`InputEventScreenDrag<class_InputEventScreenDrag>` (перетаскивание) срабатывают, если процесс перетаскивания начался в момент наведения на объект или если объект находится на пути перемещения при перетаскивании.
 
-\ **Note:** :ref:`_input_event()<class_CollisionObject2D_private_method__input_event>` requires :ref:`input_pickable<class_CollisionObject2D_property_input_pickable>` to be ``true`` and at least one :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>` bit to be set.
+\ **Примечание:** Для работы :ref:`_input_event()<class_CollisionObject2D_private_method__input_event>` необходимо, чтобы свойство :ref:`input_pickable<class_CollisionObject2D_property_input_pickable>` было установлено в ``true``, а в :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>` был задан хотя бы один бит.
 
 .. rst-class:: classref-item-separator
 
@@ -411,7 +411,7 @@ See also :ref:`Node._unhandled_input()<class_Node_private_method__unhandled_inpu
 
 :ref:`bool<class_bool>` **get_collision_layer_value**\ (\ layer_number\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_CollisionObject2D_method_get_collision_layer_value>`
 
-Returns whether or not the specified layer of the :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>` is enabled, given a ``layer_number`` between 1 and 32. This simplifies editing this **CollisionObject2D**'s collision layer compared to assigning the :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>` property directly.
+Возвращает информацию о том, включен ли указанный слой в :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>` (принимается ``layer_number`` от 1 до 32). Это упрощает редактирование слоя столкновений для данного **CollisionObject2D** по сравнению с непосредственным изменением свойства :ref:`collision_layer<class_CollisionObject2D_property_collision_layer>`.
 
 .. rst-class:: classref-item-separator
 
@@ -423,7 +423,7 @@ Returns whether or not the specified layer of the :ref:`collision_layer<class_Co
 
 :ref:`bool<class_bool>` **get_collision_mask_value**\ (\ layer_number\: :ref:`int<class_int>`\ ) |const| :ref:`🔗<class_CollisionObject2D_method_get_collision_mask_value>`
 
-Returns whether or not the specified layer of the :ref:`collision_mask<class_CollisionObject2D_property_collision_mask>` is enabled, given a ``layer_number`` between 1 and 32. This simplifies editing this **CollisionObject2D**'s collision mask compared to assigning the :ref:`collision_mask<class_CollisionObject2D_property_collision_mask>` property directly.
+Возвращает значение, указывающее, включён ли указанный слой в :ref:`collision_mask<class_CollisionObject2D_property_collision_mask>` (принимается ``layer_number`` от 1 до 32). Это упрощает редактирование маски столкновений объекта ``CollisionObject2D) по сравнению с непосредственным изменением свойства [member collision_mask``.
 
 .. rst-class:: classref-item-separator
 

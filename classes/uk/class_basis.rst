@@ -51,13 +51,13 @@ Basis
 
 - :doc:`Використання 3D трансформацій <../tutorials/3d/using_transforms>`
 
-- `Демонстраційне перетворення матриці <https://godotengine.org/asset-library/asset/2787>`__
+- `Демонстраційне перетворення матриці <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `Демонстрація 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демонстрація 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демонстрація 3D вокселів <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `Демонстрація гри 2.5D <https://godotengine.org/asset-library/asset/2783>`__
+- `Демонстрація гри 2.5D <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -744,9 +744,9 @@ Basis
 
 :ref:`Basis<class_Basis>` **scaled_local**\ (\ scale\: :ref:`Vector3<class_Vector3>`\ ) |const| :ref:`🔗<class_Basis_method_scaled_local>`
 
-Returns this basis with each axis scaled by the corresponding component in the given ``scale``.
+Повертає цей basis, при цьому кожна вісь масштабується на відповідний компонент у заданому ``scale``.
 
-The basis matrix's columns are multiplied by ``scale``'s components. This operation is a local scale (relative to self).
+Стовпці базисної матриці множаться на компоненти ``scale``. Ця операція є локальним масштабуванням (відносно себе).
 
 
 .. tabs::
@@ -754,28 +754,28 @@ The basis matrix's columns are multiplied by ``scale``'s components. This operat
  .. code-tab:: gdscript
 
     var my_basis = Basis(
-        Vector3(1, 1, 1),
-        Vector3(2, 2, 2),
-        Vector3(3, 3, 3)
+    Vector3(1, 1, 1),
+    Vector3(2, 2, 2),
+    Vector3(3, 3, 3)
     )
     my_basis = my_basis.scaled_local(Vector3(0, 2, -2))
 
-    print(my_basis.x) # Prints (0.0, 0.0, 0.0)
-    print(my_basis.y) # Prints (4.0, 4.0, 4.0)
-    print(my_basis.z) # Prints (-6.0, -6.0, -6.0)
+    print(my_basis.x) # Виводить (0.0, 0.0, 0.0)
+    print(my_basis.y) # Виводить (4.0, 4.0, 4.0)
+    print(my_basis.z) # Виводить (-6.0, -6.0, -6.0)
 
  .. code-tab:: csharp
 
     var myBasis = new Basis(
-        new Vector3(1.0f, 1.0f, 1.0f),
-        new Vector3(2.0f, 2.0f, 2.0f),
-        new Vector3(3.0f, 3.0f, 3.0f)
+    new Vector3(1.0f, 1.0f, 1.0f),
+    new Vector3(2.0f, 2.0f, 2.0f),
+    new Vector3(3.0f, 3.0f, 3.0f)
     );
     myBasis = myBasis.ScaledLocal(new Vector3(0.0f, 2.0f, -2.0f));
 
-    GD.Print(myBasis.X); // Prints (0, 0, 0)
-    GD.Print(myBasis.Y); // Prints (4, 4, 4)
-    GD.Print(myBasis.Z); // Prints (-6, -6, -6)
+    GD.Print(myBasis.X); // Виводить (0, 0, 0)
+    GD.Print(myBasis.Y); // Виводить (4, 4, 4)
+    GD.Print(myBasis.Z); // Виводить (-6, -6, -6)
 
 
 

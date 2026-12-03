@@ -14,9 +14,9 @@ WebSocketMultiplayerPeer
 Описание
 ----------------
 
-Base class for WebSocket server and client, allowing them to be used as multiplayer peer for the :ref:`MultiplayerAPI<class_MultiplayerAPI>`.
+Базовый класс для WebSocket-сервера и клиента, позволяющий использовать их в качестве сетевых узлов (peer) для :ref:`MultiplayerAPI<class_MultiplayerAPI>`.
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте проекта под Android обязательно включите разрешение ``INTERNET`` в настройках экспорта для Android — сделать это нужно до экспорта проекта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-reftable-group
 

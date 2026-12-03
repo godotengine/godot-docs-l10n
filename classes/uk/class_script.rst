@@ -191,9 +191,9 @@ Script
 
 :ref:`Variant<class_Variant>` **get_property_default_value**\ (\ property\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_Script_method_get_property_default_value>`
 
-Returns the default value of the specified property.
+Повертає типове значення вказаної властивості.
 
-\ **Note:** In GDScript and C#, this method returns ``null`` outside of editor builds.
+\ **Примітка:** У GDScript і C# цей метод повертає ``null`` поза збірками редактора.
 
 .. rst-class:: classref-item-separator
 

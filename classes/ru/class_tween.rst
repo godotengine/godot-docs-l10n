@@ -752,9 +752,9 @@ enum **EaseType**: :ref:`🔗<enum_Tween_EaseType>`
 
 :ref:`Tween<class_Tween>` **set_parallel**\ (\ parallel\: :ref:`bool<class_bool>` = true\ ) :ref:`🔗<class_Tween_method_set_parallel>`
 
-If ``parallel`` is ``true``, the :ref:`Tweener<class_Tweener>`\ s appended after this method will by default run simultaneously, as opposed to sequentially.
+Если параметр ``parallel`` имеет значение ``true``, то объекты :ref:`Tweener<class_Tweener>`, добавленные после этого метода, по умолчанию будут выполняться одновременно, а не последовательно.
 
-\ **Note:** Just like with :ref:`parallel()<class_Tween_method_parallel>`, the tweener added right before this method will also be part of the parallel step.
+\ **Примечание:** Как и в случае с методом :ref:`parallel()<class_Tween_method_parallel>`, объект :ref:`Tweener<class_Tweener>`, добавленный непосредственно перед этим методом, также станет частью этого параллельного этапа.
 
 
 .. tabs::
@@ -763,13 +763,13 @@ If ``parallel`` is ``true``, the :ref:`Tweener<class_Tweener>`\ s appended after
 
     tween.tween_property(self, "position", Vector2(300, 0), 0.5)
     tween.set_parallel()
-    tween.tween_property(self, "modulate", Color.GREEN, 0.5) # Runs together with the position tweener.
+    tween.tween_property(self, "modulate", Color.GREEN, 0.5) # Запускается одновременно с твинером позиции.
 
  .. code-tab:: csharp
 
     tween.TweenProperty(this, "position", new Vector2(300, 0), 0.5f);
     tween.SetParallel();
-    tween.TweenProperty(this, "modulate", Colors.Green, 0.5f); // Runs together with the position tweener.
+    tween.TweenProperty(this, "modulate", Colors.Green, 0.5f); // Запускается одновременно с твинером позиции.
 
 
 
@@ -823,9 +823,9 @@ If ``parallel`` is ``true``, the :ref:`Tweener<class_Tweener>`\ s appended after
 
 :ref:`Tween<class_Tween>` **set_trans**\ (\ trans\: :ref:`TransitionType<enum_Tween_TransitionType>`\ ) :ref:`🔗<class_Tween_method_set_trans>`
 
-Sets the default transition type for :ref:`PropertyTweener<class_PropertyTweener>`\ s and :ref:`MethodTweener<class_MethodTweener>`\ s appended after this method.
+Задаёт тип перехода по умолчанию для :ref:`PropertyTweener<class_PropertyTweener>` и :ref:`MethodTweener<class_MethodTweener>`, добавляемых после вызова этого метода.
 
-Before this method is called, the default transition type is :ref:`TRANS_LINEAR<class_Tween_constant_TRANS_LINEAR>`.
+До вызова этого метода типом перехода по умолчанию является :ref:`TRANS_LINEAR<class_Tween_constant_TRANS_LINEAR>`.
 
 
 .. tabs::
@@ -833,16 +833,16 @@ Before this method is called, the default transition type is :ref:`TRANS_LINEAR<
  .. code-tab:: gdscript
 
     var tween = create_tween()
-    tween.tween_property(self, "position", Vector2(300, 0), 0.5) # Uses TRANS_LINEAR.
+    tween.tween_property(self, "position", Vector2(300, 0), 0.5) # Использует TRANS_LINEAR.
     tween.set_trans(Tween.TRANS_SINE)
-    tween.tween_property(self, "rotation_degrees", 45.0, 0.5) # Uses TRANS_SINE.
+    tween.tween_property(self, "rotation_degrees", 45.0, 0.5) # Использует TRANS_SINE.
 
  .. code-tab:: csharp
 
     Tween tween = CreateTween();
-    tween.TweenProperty(this, "position", new Vector2(300, 0), 0.5f); // Uses TransitionType.Linear.
+    tween.TweenProperty(this, "position", new Vector2(300, 0), 0.5f); // Использует TransitionType.Linear.
     tween.SetTrans(Tween.TransitionType.Sine);
-    tween.TweenProperty(this, "rotation_degrees", 45.0f, 0.5f); // Uses TransitionType.Sine.
+    tween.TweenProperty(this, "rotation_degrees", 45.0f, 0.5f); // Использует TransitionType.Sine.
 
 
 
@@ -856,9 +856,9 @@ Before this method is called, the default transition type is :ref:`TRANS_LINEAR<
 
 |void| **stop**\ (\ ) :ref:`🔗<class_Tween_method_stop>`
 
-Stops the tweening and resets the **Tween** to its initial state. This will not remove any appended :ref:`Tweener<class_Tweener>`\ s.
+Останавливает процесс анимации (tweening) и сбрасывает **Tween** в исходное состояние. При этом добавленные :ref:`Tweener<class_Tweener>`\ ы не удаляются.
 
-\ **Note:** This does *not* reset targets of :ref:`PropertyTweener<class_PropertyTweener>`\ s to their values when the **Tween** first started.
+\ **Примечание:** Это *не* возвращает целевые объекты :ref:`PropertyTweener<class_PropertyTweener>`\ ов к тем значениям, которые у них были в момент начала работы **Tween**\ а.
 
 
 .. tabs::
@@ -867,15 +867,15 @@ Stops the tweening and resets the **Tween** to its initial state. This will not 
 
     var tween = create_tween()
 
-    # Will move from 0 to 500 over 1 second.
+    # Изменится от 0 до 500 за 1 секунду.
     position.x = 0.0
     tween.tween_property(self, "position:x", 500, 1.0)
 
-    # Will be at (about) 250 when the timer finishes.
+    # Когда таймер завершится, будет около 250.
     await get_tree().create_timer(0.5).timeout
 
-    # Will now move from (about) 250 to 500 over 1 second,
-    # thus at half the speed as before.
+    # Теперь значение изменится с (примерно) 250 до 500 за 1 секунду,
+    # таким образом, со скоростью вдвое меньшей, чем прежде.
     tween.stop()
     tween.play()
 
@@ -883,21 +883,21 @@ Stops the tweening and resets the **Tween** to its initial state. This will not 
 
     Tween tween = CreateTween();
 
-    // Will move from 0 to 500 over 1 second.
+    // Изменится от 0 до 500 за 1 секунду.
     Position = Position with { X = 0.0f };
     tween.TweenProperty(this, "position:x", 500.0f, 1.0f);
 
-    // Will be at (about) 250 when the timer finishes.
+    // Когда таймер завершится, будет около 250.
     await ToSignal(GetTree().CreateTimer(0.5f), Timer.SignalName.Timeout);
 
-    // Will now move from (about) 250 to 500 over 1 second,
-    // thus at half the speed as before.
+    // Теперь значение изменится с (примерно) 250 до 500 за 1 секунду,
+    // таким образом, со скоростью вдвое меньшей, чем прежде.
     tween.Stop();
     tween.Play();
 
 
 
-\ **Note:** If a Tween is stopped and not bound to any node, it will exist indefinitely until manually started or invalidated. If you lose a reference to such Tween, you can retrieve it using :ref:`SceneTree.get_processed_tweens()<class_SceneTree_method_get_processed_tweens>`.
+\ **Примечание:** Если анимация (Tween) остановлена и не привязана ни к какому узлу (node), она будет существовать бесконечно долго, пока её не запустят вручную или не аннулируют. Если вы потеряете ссылку на такую анимацию, её можно получить обратно с помощью метода :ref:`SceneTree.get_processed_tweens()<class_SceneTree_method_get_processed_tweens>`.
 
 .. rst-class:: classref-item-separator
 
@@ -909,13 +909,13 @@ Stops the tweening and resets the **Tween** to its initial state. This will not 
 
 :ref:`AwaitTweener<class_AwaitTweener>` **tween_await**\ (\ signal\: :ref:`Signal<class_Signal>`\ ) :ref:`🔗<class_Tween_method_tween_await>`
 
-Creates and appends an :ref:`AwaitTweener<class_AwaitTweener>`. This method can be used to await a signal to be emitted and create asynchronous animations or cutscenes.
+Создает и добавляет :ref:`AwaitTweener<class_AwaitTweener>`. Этот метод можно использовать для ожидания сигнала, чтобы создавать асинхронные анимации или внутриигровые сцены (кат-сцены).
 
-The animation will not progress to the next step until the awaited signal is emitted or the connection becomes invalid (e.g. as a result of freeing the target object). If you know that the emission may not happen, use :ref:`AwaitTweener.set_timeout()<class_AwaitTweener_method_set_timeout>`.
+Анимация не перейдет к следующему этапу, пока не будет получен ожидаемый сигнал или пока соединение не станет недействительным (например, если целевой объект будет удален из памяти). Если есть вероятность, что сигнал так и не поступит, воспользуйтесь методом :ref:`AwaitTweener.set_timeout()<class_AwaitTweener_method_set_timeout>`.
 
-\ **Note:** The awaited signal should be emitted during the step when :ref:`AwaitTweener<class_AwaitTweener>` is active.
+\ **Примечание:** Ожидаемый сигнал должен быть подан в тот момент, когда :ref:`AwaitTweener<class_AwaitTweener>` активен.
 
-\ **Example:** An object launches itself and explodes upon collision or after 4 seconds.
+\ **Пример:** Объект начинает движение и взрывается при столкновении или по истечении 4 секунд.
 
 
 .. tabs::
@@ -936,7 +936,7 @@ The animation will not progress to the next step until the awaited signal is emi
 
 
 
-\ **Example:** A character walks to a specific point, says some lines and walks back when the player closes the message box.
+\ **Пример:** Персонаж подходит к определённой точке, произносит несколько реплик, а затем возвращается обратно, когда игрок закрывает окно сообщения.
 
 
 .. tabs::
@@ -946,7 +946,7 @@ The animation will not progress to the next step until the awaited signal is emi
     var tween = create_tween()
     tween.tween_callback(walk_to.bind(600.0))
     tween.tween_await(destination_reached)
-    tween.tween_callback(say_dialogue.bind("Good day, sir!"))
+    tween.tween_callback(say_dialogue.bind("Добрый день, сэр!"))
     tween.tween_await(dialogue_closed)
     tween.tween_callback(walk_to.bind(0.0))
 
@@ -955,13 +955,13 @@ The animation will not progress to the next step until the awaited signal is emi
     Tween tween = CreateTween();
     tween.TweenCallback(Callable.From(() => WalkTo(600.0f)));
     tween.TweenAwait(new Signal(this, SignalName.DestinationReached));
-    tween.TweenCallback(Callable.From(() => SayDialogue("Good day, sir!")));
+    tween.TweenCallback(Callable.From(() => SayDialogue("Добрый день, сэр!")));
     tween.TweenAwait(new Signal(this, SignalName.DialogueClosed));
     tween.TweenCallback(Callable.From(() => WalkTo(0.0f)));
 
 
 
-\ **Note:** If you are awaiting a signal from a callback called in the same **Tween**, make sure the signal is emitted *after* the await starts. If it can't be reasonably guaranteed, you can await and emit in the same step:
+\ **Примечание:** Если вы ожидаете сигнал от обратного вызова (callback), который вызывается в рамках того же **Tween**, убедитесь, что сигнал испускается *после* начала ожидания (await). Если гарантировать это должным образом невозможно, можно выполнить ожидание и испускание сигнала на одном и том же шаге:
 
 
 .. tabs::
@@ -1209,19 +1209,19 @@ The animation will not progress to the next step until the awaited signal is emi
 
 :ref:`SubtweenTweener<class_SubtweenTweener>` **tween_subtween**\ (\ subtween\: :ref:`Tween<class_Tween>`\ ) :ref:`🔗<class_Tween_method_tween_subtween>`
 
-Creates and appends a :ref:`SubtweenTweener<class_SubtweenTweener>`. This method can be used to nest ``subtween`` within this **Tween**, allowing for the creation of more complex and composable sequences.
+Создает и добавляет :ref:`SubtweenTweener<class_SubtweenTweener>`. Этот метод можно использовать для встраивания ``subtween`` в данный **Tween**, что позволяет создавать более сложные и комбинируемые последовательности.
 
 
 .. tabs::
 
  .. code-tab:: gdscript
 
-    # Subtween will rotate the object.
+    # Subtween выполнит вращение объекта.
     var subtween = create_tween()
     subtween.tween_property(self, "rotation_degrees", 45.0, 1.0)
     subtween.tween_property(self, "rotation_degrees", 0.0, 1.0)
 
-    # Parent tween will execute the subtween as one of its steps.
+    # Родительская анимация (tween) выполнит дочернюю анимацию как один из своих этапов.
     var tween = create_tween()
     tween.tween_property(self, "position:x", 500, 3.0)
     tween.tween_subtween(subtween)
@@ -1229,12 +1229,12 @@ Creates and appends a :ref:`SubtweenTweener<class_SubtweenTweener>`. This method
 
  .. code-tab:: csharp
 
-    // Subtween will rotate the object.
+    // Subtween выполнит вращение объекта.
     Tween subtween = CreateTween();
     subtween.TweenProperty(this, "rotation_degrees", 45.0f, 1.0f);
     subtween.TweenProperty(this, "rotation_degrees", 0.0f, 1.0f);
 
-    // Parent tween will execute the subtween as one of its steps.
+    // Родительская анимация (tween) выполнит дочернюю анимацию как один из своих этапов.
     Tween tween = CreateTween();
     tween.TweenProperty(this, "position:x", 500.0f, 3.0f);
     tween.TweenSubtween(subtween);
@@ -1242,9 +1242,9 @@ Creates and appends a :ref:`SubtweenTweener<class_SubtweenTweener>`. This method
 
 
 
-\ **Note:** The methods :ref:`pause()<class_Tween_method_pause>`, :ref:`stop()<class_Tween_method_stop>`, and :ref:`set_loops()<class_Tween_method_set_loops>` can cause the parent **Tween** to get stuck on the subtween step; see the documentation for those methods for more information.
+\ **Примечание:** Методы :ref:`pause()<class_Tween_method_pause>`, :ref:`stop()<class_Tween_method_stop>` и :ref:`set_loops()<class_Tween_method_set_loops>` могут привести к тому, что родительский объект **Tween** «застрянет» на этапе выполнения под-твина (subtween); подробнее см. в документации к этим методам.
 
-\ **Note:** The pause and process modes set by :ref:`set_pause_mode()<class_Tween_method_set_pause_mode>` and :ref:`set_process_mode()<class_Tween_method_set_process_mode>` on ``subtween`` will be overridden by the parent **Tween**'s settings.
+\ **Примечание:** Режимы паузы и обработки (pause mode и process mode), заданные для ``subtween`` с помощью методов :ref:`set_pause_mode()<class_Tween_method_set_pause_mode>` и :ref:`set_process_mode()<class_Tween_method_set_process_mode>`, будут переопределены настройками родительского объекта **Tween**.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

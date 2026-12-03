@@ -14,21 +14,21 @@ PacketPeerUDP
 Описание
 ----------------
 
-UDP packet peer. Can be used to send and receive raw UDP packets as well as :ref:`Variant<class_Variant>`\ s.
+Узел для работы с UDP-пакетами. Может использоваться как для отправки и получения «сырых» (raw) UDP-пакетов, так и объектов типа :ref:`Variant<class_Variant>`.
 
-\ **Example:** Send a packet:
+\ **Пример:** Отправка пакета:
 
 ::
 
     var peer = PacketPeerUDP.new()
 
-    # Optionally, you can select the local port used to send the packet.
+    # При желании можно выбрать локальный порт, используемый для отправки пакета.
     peer.bind(4444)
 
     peer.set_dest_address("1.1.1.1", 4433)
     peer.put_packet("hello".to_utf8_buffer())
 
-\ **Example:** Listen for packets:
+\ **Пример:** Ожидание пакетов:
 
 ::
 
@@ -43,9 +43,9 @@ UDP packet peer. Can be used to send and receive raw UDP packets as well as :ref
         if peer.get_available_packet_count() > 0:
             var array_bytes = peer.get_packet()
             var packet_string = array_bytes.get_string_from_ascii()
-            print("Received message: ", packet_string)
+            print("Получено сообщение: ", packet_string)
 
-\ **Note:** When exporting to Android, make sure to enable the ``INTERNET`` permission in the Android export preset before exporting the project or using remote deploy. Otherwise, network communication of any kind will be blocked by Android.
+\ **Примечание:** При экспорте под Android обязательно включите разрешение ``INTERNET`` в настройках экспорта для Android — сделать это нужно до начала экспорта проекта или использования функции удаленного развертывания (remote deploy). В противном случае Android заблокирует любые сетевые соединения.
 
 .. rst-class:: classref-reftable-group
 

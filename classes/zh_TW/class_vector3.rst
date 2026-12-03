@@ -33,7 +33,7 @@ Vector3
 
 - `3Blue1Brown《線性代數的本質》 <https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab>`__
 
-- `矩陣變換示範 <https://godotengine.org/asset-library/asset/2787>`__
+- `矩陣變換示範 <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
 - `所有 3D 範例 <https://github.com/godotengine/godot-demo-projects/tree/master/3d>`__
 

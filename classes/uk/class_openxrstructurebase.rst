@@ -97,7 +97,7 @@ OpenXRStructureBase
 
 :ref:`int<class_int>` **get_header**\ (\ next\: :ref:`int<class_int>`\ ) :ref:`🔗<class_OpenXRStructureBase_method_get_header>`
 
-Returns the structure pointer (any OpenXR structure that has an ``XrStructureType``) used for this structure. The pointer is valid as long as the instance exists.
+Повертає тип структури (OpenXR ``XrStructureType``), що використовується для цієї структури.
 
 .. rst-class:: classref-item-separator
 

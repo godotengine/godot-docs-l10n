@@ -94,11 +94,11 @@ PhysicsDirectSpaceState3D
 
 :ref:`bool<class_bool>` **cast_motion_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsCastMotionResult3D<class_PhysicsCastMotionResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_cast_motion_into>`
 
-Checks how far a :ref:`Shape3D<class_Shape3D>` can move without colliding. All the parameters for the query, including the shape and the motion, are supplied through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object.
+Перевіряє, наскільки далеко :ref:`Shape3D<class_Shape3D>` може переміститися без зіткнення. Усі параметри запиту, включно з формою та рухом, передаються через об'єкт :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`.
 
-If the query is successful, this method returns ``true`` and writes the motion results into the :ref:`PhysicsCastMotionResult3D<class_PhysicsCastMotionResult3D>` object passed in ``result``. If no collision occurs, it returns ``false``.
+Якщо запит успішний, метод повертає ``true`` і записує результати руху в об'єкт :ref:`PhysicsCastMotionResult3D<class_PhysicsCastMotionResult3D>`, переданий у ``result``. Якщо зіткнення не відбувається, повертає ``false``.
 
-\ **Note:** Any :ref:`Shape3D<class_Shape3D>`\ s that the shape is already colliding with e.g. inside of, will be ignored. Use :ref:`collide_shape_into()<class_PhysicsDirectSpaceState3D_method_collide_shape_into>` to determine the :ref:`Shape3D<class_Shape3D>`\ s that the shape is already colliding with.
+\ **Примітка:** Будь-які :ref:`Shape3D<class_Shape3D>`, з якими форма вже перетинається, наприклад якщо вона перебуває всередині них, ігноруються. Використовуйте :ref:`collide_shape_into()<class_PhysicsDirectSpaceState3D_method_collide_shape_into>`, щоб визначити :ref:`Shape3D<class_Shape3D>`, з якими форма вже перетинається.
 
 .. rst-class:: classref-item-separator
 
@@ -126,13 +126,13 @@ If the query is successful, this method returns ``true`` and writes the motion r
 
 :ref:`bool<class_bool>` **collide_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_collide_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object, against the space.
+Перевіряє перетини форми, заданої через об'єкт :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, із простором.
 
-If intersections are found, this method returns ``true`` and writes the collision points into the :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Якщо перетини знайдено, метод повертає ``true`` і записує точки зіткнення в об'єкт :ref:`PhysicsCollideShapeResult3D<class_PhysicsCollideShapeResult3D>`, переданий у ``result``. Якщо перетинів немає, повертає ``false``.
 
-The number of returned results can be limited using :ref:`PhysicsCollideShapeResult3D.max_collisions<class_PhysicsCollideShapeResult3D_property_max_collisions>`, to reduce the processing time.
+Кількість повернутих результатів можна обмежити за допомогою :ref:`PhysicsCollideShapeResult3D.max_collisions<class_PhysicsCollideShapeResult3D_property_max_collisions>`, щоб зменшити час обробки.
 
-\ **Note:** This method does not take into account the ``motion`` property of the object.
+\ **Примітка:** Цей метод не враховує властивість ``motion`` об'єкта.
 
 .. rst-class:: classref-item-separator
 
@@ -172,11 +172,11 @@ The number of returned results can be limited using :ref:`PhysicsCollideShapeRes
 
 :ref:`bool<class_bool>` **get_rest_info_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsGetRestInfoResult3D<class_PhysicsGetRestInfoResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_get_rest_info_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object, against the space.
+Перевіряє перетини форми, заданої через об'єкт :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, із простором.
 
-If the shape collides with one or more shapes, this method returns ``true`` and writes the nearest collision information into the :ref:`PhysicsGetRestInfoResult3D<class_PhysicsGetRestInfoResult3D>` object passed in ``result``. If no collisions occur, it returns ``false``.
+Якщо форма стикається з однією або кількома формами, метод повертає ``true`` і записує відомості про найближче зіткнення в об'єкт :ref:`PhysicsGetRestInfoResult3D<class_PhysicsGetRestInfoResult3D>`, переданий у ``result``. Якщо зіткнень немає, повертає ``false``.
 
-\ **Note:** This method does not take into account the ``motion`` property of the object.
+\ **Примітка:** Цей метод не враховує властивість ``motion`` об'єкта.
 
 .. rst-class:: classref-item-separator
 
@@ -210,11 +210,11 @@ If the shape collides with one or more shapes, this method returns ``true`` and 
 
 :ref:`bool<class_bool>` **intersect_point_into**\ (\ parameters\: :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`, result\: :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_intersect_point_into>`
 
-Checks whether a point is inside any solid shape. Position and other parameters are defined through :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`.
+Перевіряє, чи перебуває точка всередині будь-якої суцільної форми. Позиція та інші параметри задаються через :ref:`PhysicsPointQueryParameters3D<class_PhysicsPointQueryParameters3D>`.
 
-If one or more shapes overlap the point, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Якщо одна або кілька форм перекривають точку, метод повертає ``true`` і записує дані перетину в об'єкт :ref:`PhysicsIntersectPointResult3D<class_PhysicsIntersectPointResult3D>`, переданий у ``result``. Якщо перетинів немає, повертає ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectPointResult3D.max_intersections<class_PhysicsIntersectPointResult3D_property_max_intersections>`, to reduce the processing time.
+Кількість перетинів можна обмежити за допомогою :ref:`PhysicsIntersectPointResult3D.max_intersections<class_PhysicsIntersectPointResult3D_property_max_intersections>`, щоб зменшити час обробки.
 
 .. rst-class:: classref-item-separator
 
@@ -256,9 +256,9 @@ The number of intersections can be limited using :ref:`PhysicsIntersectPointResu
 
 :ref:`bool<class_bool>` **intersect_ray_into**\ (\ parameters\: :ref:`PhysicsRayQueryParameters3D<class_PhysicsRayQueryParameters3D>`, result\: :ref:`PhysicsIntersectRayResult3D<class_PhysicsIntersectRayResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_intersect_ray_into>`
 
-Intersects a ray in a given space. Ray position and other parameters are defined through :ref:`PhysicsRayQueryParameters3D<class_PhysicsRayQueryParameters3D>`.
+Перевіряє перетин променя в заданому просторі. Позиція променя та інші параметри визначаються через :ref:`PhysicsRayQueryParameters3D<class_PhysicsRayQueryParameters3D>`.
 
-If the ray hits a shape, this method returns ``true`` and writes the intersection information into the :ref:`PhysicsIntersectRayResult3D<class_PhysicsIntersectRayResult3D>` object passed in ``result``. If nothing is hit, it returns ``false``.
+Якщо промінь влучає у форму, метод повертає ``true`` і записує відомості про перетин в об’єкт :ref:`PhysicsIntersectRayResult3D<class_PhysicsIntersectRayResult3D>`, переданий через ``result``. Якщо промінь ні в що не влучив, повертає ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -294,13 +294,13 @@ If the ray hits a shape, this method returns ``true`` and writes the intersectio
 
 :ref:`bool<class_bool>` **intersect_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, result\: :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState3D_method_intersect_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>` object, against the space.
+Перевіряє перетини форми, заданої через об'єкт :ref:`PhysicsShapeQueryParameters3D<class_PhysicsShapeQueryParameters3D>`, із простором.
 
-If one or more shapes are found to intersect, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>` object passed in ``result``. If no shapes are found to intersect, it returns ``false``.
+Якщо знайдено одну або кілька форм, що перетинаються, метод повертає ``true`` і записує дані перетину в об'єкт :ref:`PhysicsIntersectShapeResult3D<class_PhysicsIntersectShapeResult3D>`, переданий у ``result``. Якщо таких форм не знайдено, повертає ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectShapeResult3D.max_intersections<class_PhysicsIntersectShapeResult3D_property_max_intersections>`, to reduce the processing time.
+Кількість перетинів можна обмежити за допомогою :ref:`PhysicsIntersectShapeResult3D.max_intersections<class_PhysicsIntersectShapeResult3D_property_max_intersections>`, щоб зменшити час обробки.
 
-\ **Note:** This method does not take into account the ``motion`` property of the object.
+\ **Примітка:** Цей метод не враховує властивість ``motion`` об'єкта.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

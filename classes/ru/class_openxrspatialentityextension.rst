@@ -142,7 +142,7 @@ enum **Capability**: :ref:`🔗<enum_OpenXRSpatialEntityExtension_Capability>`
 
 :ref:`Capability<enum_OpenXRSpatialEntityExtension_Capability>` **CAPABILITY_MARKER_TRACKING_ARUCO_MARKER** = ``1000743002``
 
-ArUco marker based marker tracking capability.
+Возможность отслеживания маркеров на основе маркеров ArUco.
 
 .. _class_OpenXRSpatialEntityExtension_constant_CAPABILITY_MARKER_TRACKING_APRIL_TAG:
 
@@ -274,7 +274,7 @@ enum **TrackingState**: :ref:`🔗<enum_OpenXRSpatialEntityExtension_TrackingSta
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **TRACKING_UNSUPPORTED_CAPABILITY** = ``-3``
 
-A capability supplied when creating the spatial context for tracking is unsupported.
+Функция, предоставляемая при создании пространственного контекста для отслеживания, не поддерживается.
 
 .. _class_OpenXRSpatialEntityExtension_constant_TRACKING_NO_PERMISSION:
 
@@ -282,7 +282,7 @@ A capability supplied when creating the spatial context for tracking is unsuppor
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **TRACKING_NO_PERMISSION** = ``-2``
 
-A permission required by the tracking logic is missing.
+Отсутствует разрешение, необходимое для работы логики отслеживания.
 
 .. _class_OpenXRSpatialEntityExtension_constant_TRACKING_SETUP_FAILED:
 
@@ -290,7 +290,7 @@ A permission required by the tracking logic is missing.
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **TRACKING_SETUP_FAILED** = ``-1``
 
-Setup of the tracking logic failed, consult the logs for more details.
+Не удалось настроить логику отслеживания; подробности см. в журналах.
 
 .. _class_OpenXRSpatialEntityExtension_constant_TRACKING_NOT_ACTIVE:
 
@@ -298,7 +298,7 @@ Setup of the tracking logic failed, consult the logs for more details.
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **TRACKING_NOT_ACTIVE** = ``0``
 
-Tracking is currently not active.
+В данный момент отслеживание неактивно.
 
 .. _class_OpenXRSpatialEntityExtension_constant_TRACKING_SETTING_UP:
 
@@ -306,7 +306,7 @@ Tracking is currently not active.
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **TRACKING_SETTING_UP** = ``1``
 
-Tracking is being set up.
+Настраивается отслеживание.
 
 .. _class_OpenXRSpatialEntityExtension_constant_TRACKING_ENABLED:
 
@@ -314,7 +314,7 @@ Tracking is being set up.
 
 :ref:`TrackingState<enum_OpenXRSpatialEntityExtension_TrackingState>` **TRACKING_ENABLED** = ``2``
 
-Tracking is enabled and running.
+Отслеживание включено и работает.
 
 .. rst-class:: classref-section-separator
 
@@ -343,15 +343,15 @@ Tracking is enabled and running.
 
 :ref:`OpenXRFutureResult<class_OpenXRFutureResult>` **create_spatial_context**\ (\ capability_configurations\: :ref:`Array<class_Array>`\[:ref:`OpenXRSpatialCapabilityConfigurationBaseHeader<class_OpenXRSpatialCapabilityConfigurationBaseHeader>`\], next\: :ref:`OpenXRStructureBase<class_OpenXRStructureBase>` = null, user_callback\: :ref:`Callable<class_Callable>` = Callable(), failed_callback\: :ref:`Callable<class_Callable>` = Callable()\ ) :ref:`🔗<class_OpenXRSpatialEntityExtension_method_create_spatial_context>`
 
-Creates a new spatial context that handles entities for the provided capability configurations. ``capability_configurations`` is an array of :ref:`OpenXRSpatialCapabilityConfigurationBaseHeader<class_OpenXRSpatialCapabilityConfigurationBaseHeader>` with the needed capability configuration data.
+Создает новый пространственный контекст, который управляет сущностями в соответствии с заданными конфигурациями возможностей. Параметр ``capability_configurations`` представляет собой массив объектов :ref:`OpenXRSpatialCapabilityConfigurationBaseHeader<class_OpenXRSpatialCapabilityConfigurationBaseHeader>`, содержащих необходимые данные конфигурации.
 
-\ ``next`` is an optional parameter that can contain additional information for creating our spatial context.
+Параметр ``next`` является необязательным и может содержать дополнительную информацию для создания пространственного контекста.
 
-\ **Note:** This is an asynchronous method and returns an :ref:`OpenXRFutureResult<class_OpenXRFutureResult>` object with which to track the status, discarding this object will not cancel the creation process.
+\ **Примечание:** Это асинхронный метод, возвращающий объект :ref:`OpenXRFutureResult<class_OpenXRFutureResult>`, который позволяет отслеживать состояние операции. Удаление этого объекта не приведет к отмене процесса создания.
 
-On success ``user_callback`` will be called if specified. The result data for this function is the :ref:`RID<class_RID>` for our spatial context - the argument will be the OpenXR result code (as an integer).
+В случае успеха будет вызван обратный вызов ``user_callback`` (если он был задан). Результатом выполнения функции является :ref:`RID<class_RID>` созданного пространственного контекста; в качестве аргумента передается код результата OpenXR (в виде целого числа).
 
-On failure ``failed_callback`` will be called if specified. The OpenXR result code will be supplied as an integer - the arguments will be the OpenXR result code (as an integer) and a boolean indicating whether requesting the result failed, or the execution failed.
+В случае неудачи будет вызван обратный вызов ``failed_callback`` (если он был задан). В качестве аргументов передаются код результата OpenXR (целое число) и логическое значение (boolean), указывающее, произошел ли сбой при запросе результата или при самом выполнении операции.
 
 .. rst-class:: classref-item-separator
 

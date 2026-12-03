@@ -23,13 +23,13 @@ MeshInstance3D – це вузол, який приймає ресурс :ref:`M
 Посібники
 ------------------
 
-- `3D Матеріал Тестери Демо <https://godotengine.org/asset-library/asset/2742>`__
+- `3D Матеріал Тестери Демо <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Демонстрація тривимірного кінематичного персонажа <https://godotengine.org/asset-library/asset/2739>`__
+- `Демонстрація тривимірного кінематичного персонажа <https://store.godotengine.org/asset/godot-foundation/kinematic-character-3d-demo/>`__
 
-- `Демонстрація 3D-платформера <https://godotengine.org/asset-library/asset/2748>`__
+- `Демонстрація 3D-платформера <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `Демо-версія шутера від третьої особи (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

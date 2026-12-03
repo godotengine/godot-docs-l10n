@@ -475,11 +475,11 @@ enum **Param**: :ref:`🔗<enum_Generic6DOFJoint3D_Param>`
 
 :ref:`Param<enum_Generic6DOFJoint3D_Param>` **PARAM_LINEAR_DRIVE_FORCE_LIMIT** = ``22``
 
-The maximum force the joint can apply along this linear axis.
+Максимальная сила, которую сочленение может приложить вдоль этой линейной оси.
 
-Used by both the spring drive and the linear motor; supersedes :ref:`PARAM_LINEAR_MOTOR_FORCE_LIMIT<class_Generic6DOFJoint3D_constant_PARAM_LINEAR_MOTOR_FORCE_LIMIT>` when set.
+Используется как пружинным приводом, так и линейным двигателем; при задании значения перекрывает параметр :ref:`PARAM_LINEAR_MOTOR_FORCE_LIMIT<class_Generic6DOFJoint3D_constant_PARAM_LINEAR_MOTOR_FORCE_LIMIT>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. _class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_DRIVE_TORQUE_LIMIT:
 
@@ -487,11 +487,11 @@ Used by both the spring drive and the linear motor; supersedes :ref:`PARAM_LINEA
 
 :ref:`Param<enum_Generic6DOFJoint3D_Param>` **PARAM_ANGULAR_DRIVE_TORQUE_LIMIT** = ``23``
 
-The maximum torque the joint can apply around this angular axis.
+Максимальный крутящий момент, который сочленение может приложить относительно данной угловой оси.
 
-Used by both the spring drive and the angular motor; supersedes :ref:`PARAM_ANGULAR_MOTOR_FORCE_LIMIT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_MOTOR_FORCE_LIMIT>` when set.
+Используется как пружинным приводом, так и угловым двигателем; при задании этого параметра он имеет приоритет над :ref:`PARAM_ANGULAR_MOTOR_FORCE_LIMIT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_MOTOR_FORCE_LIMIT>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. _class_Generic6DOFJoint3D_constant_PARAM_MAX:
 
@@ -557,7 +557,7 @@ enum **Flag**: :ref:`🔗<enum_Generic6DOFJoint3D_Flag>`
 
 :ref:`Flag<enum_Generic6DOFJoint3D_Flag>` **FLAG_ENABLE_ANGULAR_MOTOR** = ``4``
 
-If enabled, there is a rotational or angular motor across these axes.
+Если эта функция включена, то вдоль данных осей располагается вращательный или угловой двигатель.
 
 .. _class_Generic6DOFJoint3D_constant_FLAG_ENABLE_MOTOR:
 
@@ -567,7 +567,7 @@ If enabled, there is a rotational or angular motor across these axes.
 
 **Устарело:** Use :ref:`FLAG_ENABLE_ANGULAR_MOTOR<class_Generic6DOFJoint3D_constant_FLAG_ENABLE_ANGULAR_MOTOR>` instead.
 
-If enabled, there is a rotational or angular motor across these axes.
+Если эта функция включена, то вдоль данных осей располагается вращательный или угловой двигатель.
 
 .. _class_Generic6DOFJoint3D_constant_FLAG_ENABLE_LINEAR_MOTOR:
 
@@ -605,9 +605,9 @@ If enabled, there is a rotational or angular motor across these axes.
 - |void| **set_param_x**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`, value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_param_x**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`\ ) |const|
 
-The maximum torque the joint can apply around the X angular axis. Used by both the spring drive and the angular motor; supersedes :ref:`angular_motor_x/force_limit<class_Generic6DOFJoint3D_property_angular_motor_x/force_limit>` when explicitly set.
+Максимальный крутящий момент, который соединение может приложить вокруг угловой оси X. Используется как пружинным приводом, так и угловым двигателем; при явном задании переопределяет параметр :ref:`angular_motor_x/force_limit<class_Generic6DOFJoint3D_property_angular_motor_x/force_limit>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Актуально только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. rst-class:: classref-item-separator
 
@@ -624,9 +624,9 @@ The maximum torque the joint can apply around the X angular axis. Used by both t
 - |void| **set_param_y**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`, value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_param_y**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`\ ) |const|
 
-The maximum torque the joint can apply around the Y angular axis. Used by both the spring drive and the angular motor; supersedes :ref:`angular_motor_y/force_limit<class_Generic6DOFJoint3D_property_angular_motor_y/force_limit>` when explicitly set.
+Максимальный крутящий момент, который сочленение может приложить относительно угловой оси Y. Используется как пружинным приводом, так и угловым двигателем; при явном задании переопределяет параметр :ref:`angular_motor_y/force_limit<class_Generic6DOFJoint3D_property_angular_motor_y/force_limit>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Актуально только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. rst-class:: classref-item-separator
 
@@ -643,9 +643,9 @@ The maximum torque the joint can apply around the Y angular axis. Used by both t
 - |void| **set_param_z**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`, value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_param_z**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`\ ) |const|
 
-The maximum torque the joint can apply around the Z angular axis. Used by both the spring drive and the angular motor; supersedes :ref:`angular_motor_z/force_limit<class_Generic6DOFJoint3D_property_angular_motor_z/force_limit>` when explicitly set.
+Максимальный крутящий момент, который сочленение может приложить вокруг угловой оси Z. Используется как пружинным приводом, так и угловым двигателем; при явном задании переопределяет :ref:`angular_motor_z/force_limit<class_Generic6DOFJoint3D_property_angular_motor_z/force_limit>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Актуально только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. rst-class:: classref-item-separator
 
@@ -1459,9 +1459,9 @@ The maximum torque the joint can apply around the Z angular axis. Used by both t
 - |void| **set_param_x**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`, value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_param_x**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`\ ) |const|
 
-The maximum force the joint can apply along the X linear axis. Used by both the spring drive and the linear motor; supersedes :ref:`linear_motor_x/force_limit<class_Generic6DOFJoint3D_property_linear_motor_x/force_limit>` when explicitly set.
+Максимальная сила, которую сочленение может приложить вдоль линейной оси X. Используется как пружинным приводом (spring drive), так и линейным двигателем (linear motor); при явном задании переопределяет :ref:`linear_motor_x/force_limit<class_Generic6DOFJoint3D_property_linear_motor_x/force_limit>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Актуально только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. rst-class:: classref-item-separator
 
@@ -1478,9 +1478,9 @@ The maximum force the joint can apply along the X linear axis. Used by both the 
 - |void| **set_param_y**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`, value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_param_y**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`\ ) |const|
 
-The maximum force the joint can apply along the Y linear axis. Used by both the spring drive and the linear motor; supersedes :ref:`linear_motor_y/force_limit<class_Generic6DOFJoint3D_property_linear_motor_y/force_limit>` when explicitly set.
+Максимальная сила, которую сочленение может приложить вдоль линейной оси Y. Используется как пружинным приводом (spring drive), так и линейным двигателем (linear motor); при явном задании переопределяет :ref:`linear_motor_y/force_limit<class_Generic6DOFJoint3D_property_linear_motor_y/force_limit>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Актуально только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. rst-class:: classref-item-separator
 
@@ -1497,9 +1497,9 @@ The maximum force the joint can apply along the Y linear axis. Used by both the 
 - |void| **set_param_z**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`, value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_param_z**\ (\ param\: :ref:`Param<enum_Generic6DOFJoint3D_Param>`\ ) |const|
 
-The maximum force the joint can apply along the Z linear axis. Used by both the spring drive and the linear motor; supersedes :ref:`linear_motor_z/force_limit<class_Generic6DOFJoint3D_property_linear_motor_z/force_limit>` when explicitly set.
+Максимальная сила, которую сочленение может приложить вдоль линейной оси Z. Используется как пружинным приводом (spring drive), так и линейным двигателем (linear motor); при явном задании переопределяет параметр :ref:`linear_motor_z/force_limit<class_Generic6DOFJoint3D_property_linear_motor_z/force_limit>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Актуально только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. rst-class:: classref-item-separator
 
@@ -2209,7 +2209,7 @@ The maximum force the joint can apply along the Z linear axis. Used by both the 
 
 |void| **clear_angular_target_rotation**\ (\ ) :ref:`🔗<class_Generic6DOFJoint3D_method_clear_angular_target_rotation>`
 
-Clears the quaternion angular target. After clearing, the joint is driven by :ref:`PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT>` on each axis as configured.
+Сбрасывает целевое угловое значение, заданное кватернионом. После сброса сустав приводится в движение согласно параметру :ref:`PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT>` для каждой из осей — в соответствии с выполненной конфигурацией.
 
 .. rst-class:: classref-item-separator
 
@@ -2221,7 +2221,7 @@ Clears the quaternion angular target. After clearing, the joint is driven by :re
 
 :ref:`Quaternion<class_Quaternion>` **get_angular_target_rotation**\ (\ ) |const| :ref:`🔗<class_Generic6DOFJoint3D_method_get_angular_target_rotation>`
 
-Returns the joint's current angular target as a body-space quaternion. If no explicit target was set via :ref:`set_angular_target_rotation()<class_Generic6DOFJoint3D_method_set_angular_target_rotation>`, the value is derived from :ref:`PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT>` on backends that support it; other backends return the identity quaternion.
+Возвращает текущую целевую угловую ориентацию сочленения в виде кватерниона в системе координат тела. Если целевая ориентация не была явно задана с помощью метода :ref:`set_angular_target_rotation()<class_Generic6DOFJoint3D_method_set_angular_target_rotation>`, то в бэкендах, поддерживающих такую возможность, значение вычисляется на основе параметра :ref:`PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT>`; в остальных бэкендах возвращается единичный кватернион.
 
 .. rst-class:: classref-item-separator
 
@@ -2317,7 +2317,7 @@ Returns the joint's current angular target as a body-space quaternion. If no exp
 
 :ref:`bool<class_bool>` **has_target_rotation**\ (\ ) |const| :ref:`🔗<class_Generic6DOFJoint3D_method_has_target_rotation>`
 
-Returns ``true`` if a quaternion angular target was explicitly set via :ref:`set_angular_target_rotation()<class_Generic6DOFJoint3D_method_set_angular_target_rotation>` and has not been cleared. Returns ``false`` when the joint is driven by :ref:`PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT>` only.
+Возвращает ``true``, если целевая угловая ориентация (в виде кватерниона) была явно задана с помощью :ref:`set_angular_target_rotation()<class_Generic6DOFJoint3D_method_set_angular_target_rotation>` и не была сброшена. Возвращает ``false``, если сочленение приводится в движение только за счёт :ref:`PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT>`.
 
 .. rst-class:: classref-item-separator
 
@@ -2329,9 +2329,9 @@ Returns ``true`` if a quaternion angular target was explicitly set via :ref:`set
 
 |void| **set_angular_target_rotation**\ (\ target_rotation\: :ref:`Quaternion<class_Quaternion>`\ ) :ref:`🔗<class_Generic6DOFJoint3D_method_set_angular_target_rotation>`
 
-Sets the target angular orientation as a body-space quaternion describing the desired orientation of body B relative to body A. Replaces any previously set target and supersedes :ref:`PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT>` until :ref:`clear_angular_target_rotation()<class_Generic6DOFJoint3D_method_clear_angular_target_rotation>` is called.
+Задает целевую угловую ориентацию в виде кватерниона в локальной системе координат, описывающего желаемое положение тела B относительно тела A. Это значение заменяет собой любую ранее установленную цель и имеет приоритет над :ref:`PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT<class_Generic6DOFJoint3D_constant_PARAM_ANGULAR_SPRING_EQUILIBRIUM_POINT>` до тех пор, пока не будет вызван метод :ref:`clear_angular_target_rotation()<class_Generic6DOFJoint3D_method_clear_angular_target_rotation>`.
 
-\ **Note:** Only for Jolt backend. Other 3D physics backends may ignore this value.
+\ **Примечание:** Применимо только для бэкенда Jolt. Другие бэкенды 3D-физики могут игнорировать это значение.
 
 .. rst-class:: classref-item-separator
 

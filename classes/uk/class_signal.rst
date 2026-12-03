@@ -310,9 +310,9 @@ Constructs a **Signal** як копія даної **Signal**.
 
 :ref:`int<class_int>` **connect**\ (\ callable\: :ref:`Callable<class_Callable>`, flags\: :ref:`int<class_int>` = 0\ ) :ref:`🔗<class_Signal_method_connect>`
 
-Connects this signal to the specified ``callable``. Optional ``flags`` can be also added to configure the connection's behavior (see :ref:`ConnectFlags<enum_Object_ConnectFlags>` constants). You can provide additional arguments to the connected ``callable`` by using :ref:`Callable.bind()<class_Callable_method_bind>`. Returns :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>` if the signal was successfully connected, or :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` if the :ref:`Callable<class_Callable>` is null or invalid.
+З'єднує цей сигнал із указаним ``callable``. Необов'язкові ``flags`` також можна додати для налаштування поведінки з'єднання (див. константи :ref:`ConnectFlags<enum_Object_ConnectFlags>`). Додаткові аргументи можна передати з'єднаному ``callable`` за допомогою :ref:`Callable.bind()<class_Callable_method_bind>`. Повертає :ref:`@GlobalScope.OK<class_@GlobalScope_constant_OK>`, якщо сигнал успішно з'єднано, або :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>`, якщо :ref:`Callable<class_Callable>` дорівнює null чи недійсний.
 
-A signal can only be connected once to the same :ref:`Callable<class_Callable>`. If the signal is already connected, this method returns :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` and prints an error, unless the signal is connected with :ref:`Object.CONNECT_REFERENCE_COUNTED<class_Object_constant_CONNECT_REFERENCE_COUNTED>`. To prevent this, use :ref:`is_connected()<class_Signal_method_is_connected>` first to check for existing connections.
+Сигнал можна з'єднати з тим самим :ref:`Callable<class_Callable>` лише один раз. Якщо сигнал уже з'єднано, метод повертає :ref:`@GlobalScope.ERR_INVALID_PARAMETER<class_@GlobalScope_constant_ERR_INVALID_PARAMETER>` і виводить помилку, якщо тільки сигнал не з'єднано з :ref:`Object.CONNECT_REFERENCE_COUNTED<class_Object_constant_CONNECT_REFERENCE_COUNTED>`. Щоб запобігти цьому, спочатку використовуйте :ref:`is_connected()<class_Signal_method_is_connected>`.
 
 ::
 
@@ -322,7 +322,7 @@ A signal can only be connected once to the same :ref:`Callable<class_Callable>`.
     func _on_pressed(button):
         print(button.name, " was pressed")
 
-\ **Note:** If the ``callable``'s object is freed, the connection will be lost.
+\ **Примітка:** Якщо об'єкт ``callable`` звільнено, з'єднання буде втрачено.
 
 .. rst-class:: classref-item-separator
 
@@ -334,7 +334,7 @@ A signal can only be connected once to the same :ref:`Callable<class_Callable>`.
 
 |void| **disconnect**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) :ref:`🔗<class_Signal_method_disconnect>`
 
-Disconnects this signal from the specified :ref:`Callable<class_Callable>`. If the connection does not exist, prints an error. Use :ref:`is_connected()<class_Signal_method_is_connected>` to make sure that the connection exists.
+Від'єднує цей сигнал від указаного :ref:`Callable<class_Callable>`. Якщо з'єднання не існує, виводить помилку. Використовуйте :ref:`is_connected()<class_Signal_method_is_connected>`, щоб переконатися, що з'єднання існує.
 
 .. rst-class:: classref-item-separator
 

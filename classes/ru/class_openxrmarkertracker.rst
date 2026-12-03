@@ -16,7 +16,7 @@ OpenXRMarkerTracker
 Описание
 ----------------
 
-Spatial entity tracker for our OpenXR spatial entity marker tracking extension. These trackers identify entities in our real space detected by a visual marker such as a QRCode or ArUco code, and map their location to our virtual space.
+Трекер пространственных объектов для нашего расширения OpenXR, предназначенного для отслеживания объектов по маркерам. Такие трекеры распознают объекты в реальном пространстве с помощью визуальных маркеров (например, QR-кодов или кодов ArUco) и сопоставляют их местоположение с виртуальным пространством.
 
 .. rst-class:: classref-reftable-group
 
@@ -85,7 +85,7 @@ Spatial entity tracker for our OpenXR spatial entity marker tracking extension. 
 - |void| **set_marker_id**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_marker_id**\ (\ )
 
-The marker ID for this marker, this is only returned for ArUco and April Tag markers. Call :ref:`get_marker_data()<class_OpenXRMarkerTracker_method_get_marker_data>` for QRCode markers.
+ID Идентификатор маркера; возвращается только для маркеров ArUco и AprilTag. Для маркеров QR-кода (QRCode) используйте метод :ref:`get_marker_data()<class_OpenXRMarkerTracker_method_get_marker_data>`.
 
 .. rst-class:: classref-item-separator
 

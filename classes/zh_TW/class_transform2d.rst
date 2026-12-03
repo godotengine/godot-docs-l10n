@@ -35,9 +35,9 @@ Transform2D
 
 - :doc:`矩陣與變換 <../tutorials/math/matrices_and_transforms>`
 
-- `矩陣變換示範 <https://godotengine.org/asset-library/asset/2787>`__
+- `矩陣變換示範 <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
-- `2.5D 遊戲示範 <https://godotengine.org/asset-library/asset/2783>`__
+- `2.5D 遊戲示範 <https://store.godotengine.org/asset/godot-foundation/project-with-gdscript-2-5d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -35,7 +35,7 @@ CanvasItem
 
 - :doc:`Индивидуальный рисунок в 2D <../tutorials/2d/custom_drawing_in_2d>`
 
-- `Демонстрация визуализатора аудиоспектра <https://godotengine.org/asset-library/asset/2762>`__
+- `Демонстрация визуализатора аудиоспектра <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -654,9 +654,9 @@ enum **OversamplingWithScale**: :ref:`🔗<enum_CanvasItem_OversamplingWithScale
 - |void| **set_oversampling_with_scale**\ (\ value\: :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>`\ )
 - :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **get_oversampling_with_scale**\ (\ )
 
-If enabled, oversampling for this **CanvasItem** is automatically adjusted with scale. This makes fonts and :ref:`DPITexture<class_DPITexture>` images automatically re-render to match the actual scale they are drawn at, for crisper visuals. This has a performance impact on the CPU every time the node's scale changes, so it is disabled by default.
+Если эта функция включена, передискретизация (oversampling) для данного **CanvasItem** автоматически корректируется в зависимости от масштаба. Благодаря этому шрифты и изображения :ref:`DPITexture<class_DPITexture>` автоматически перерисовываются в соответствии с фактическим масштабом отображения, что делает их более четкими. Поскольку при каждом изменении масштаба узла возрастает нагрузка на центральный процессор (CPU), по умолчанию эта функция отключена.
 
-\ **Note:** For :ref:`Control<class_Control>` nodes with :ref:`Control.offset_transform_enabled<class_Control_property_offset_transform_enabled>` set to ``true``, scale-based oversampling is only effective if :ref:`Control.offset_transform_visual_only<class_Control_property_offset_transform_visual_only>` is ``false``. This ensures there is no performance overhead when using visual-only offset transforms (as often used in animations).
+\ **Примечание:** Для узлов :ref:`Control<class_Control>`, у которых свойство :ref:`Control.offset_transform_enabled<class_Control_property_offset_transform_enabled>` установлено в значение ``true``, передискретизация на основе масштаба работает только в том случае, если свойство :ref:`Control.offset_transform_visual_only<class_Control_property_offset_transform_visual_only>` установлено в ``false``. Это позволяет избежать дополнительных затрат ресурсов процессора при использовании чисто визуальных преобразований смещения (которые часто применяются в анимациях).
 
 .. rst-class:: classref-item-separator
 
@@ -779,9 +779,9 @@ If enabled, oversampling for this **CanvasItem** is automatically adjusted with 
 - |void| **set_visibility_layer**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_visibility_layer**\ (\ )
 
-The rendering layer in which this **CanvasItem** is rendered by :ref:`Viewport<class_Viewport>` nodes. A :ref:`Viewport<class_Viewport>` will render a **CanvasItem** if it and all its parents share a layer with the :ref:`Viewport<class_Viewport>`'s canvas cull mask. For an easier way to change this value from a script, see :ref:`set_visibility_layer_bit()<class_CanvasItem_method_set_visibility_layer_bit>`.
+Слой отрисовки, в котором данный **CanvasItem** отображается узлами :ref:`Viewport<class_Viewport>`. :ref:`Viewport<class_Viewport>` отрисовывает **CanvasItem**, если этот узел (вместе со всеми своими родительскими узлами) имеет хотя бы один общий слой с маской отсечения (canvas cull mask) данного :ref:`Viewport<class_Viewport>`. Чтобы упростить изменение этого значения из скрипта, воспользуйтесь методом :ref:`set_visibility_layer_bit()<class_CanvasItem_method_set_visibility_layer_bit>`.
 
-\ **Note:** A **CanvasItem** does not inherit its parents' visibility layers. This means that if a parent **CanvasItem** does not have all the same layers as its child, the child may not be visible even if both the parent and child have :ref:`visible<class_CanvasItem_property_visible>` set to ``true``. For example, if a parent has layer 1 and a child has layer 2, the child will not be visible in a :ref:`Viewport<class_Viewport>` with the canvas cull mask set to layer 1 or 2 (see :ref:`Viewport.canvas_cull_mask<class_Viewport_property_canvas_cull_mask>`). To ensure that both the parent and child are visible, the parent must have both layers 1 and 2, or the child must have :ref:`top_level<class_CanvasItem_property_top_level>` set to ``true``.
+\ **Примечание:** **CanvasItem** не наследует слои видимости своих родительских узлов. Это означает, что если родительский **CanvasItem** не содержит тех же слоев, что и дочерний, то дочерний узел может оказаться невидимым — даже если для обоих узлов свойство :ref:`visible<class_CanvasItem_property_visible>` установлено в ``true``. Например, если родительский узел находится на слое 1, а дочерний — на слое 2, то дочерний узел не будет виден в :ref:`Viewport<class_Viewport>`, у которого маска отсечения (canvas cull mask) настроена на слой 1 или 2 (см. :ref:`Viewport.canvas_cull_mask<class_Viewport_property_canvas_cull_mask>`). Чтобы и родительский, и дочерний узлы были видны, родительский узел должен включать в себя оба слоя (1 и 2), либо для дочернего узла должно быть установлено свойство :ref:`top_level<class_CanvasItem_property_top_level>` со значением ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -817,13 +817,13 @@ The rendering layer in which this **CanvasItem** is rendered by :ref:`Viewport<c
 - |void| **set_y_sort_enabled**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_y_sort_enabled**\ (\ )
 
-If ``true``, this and child **CanvasItem** nodes with a higher Y position are rendered in front of nodes with a lower Y position. If ``false``, this and child **CanvasItem** nodes are rendered normally in scene tree order.
+Если установлено значение ``true``, то этот узел **CanvasItem** и его дочерние узлы с бо́льшей координатой Y отрисовываются поверх узлов с меньшей координатой Y. Если установлено значение ``false``, то этот узел и его дочерние узлы **CanvasItem** отрисовываются в обычном порядке — согласно их расположению в дереве сцены.
 
-With Y-sorting enabled on a parent node ('A') but disabled on a child node ('B'), the child node ('B') is sorted but its children ('C1', 'C2', etc.) render together on the same Y position as the child node ('B'). This allows you to organize the render order of a scene without changing the scene tree.
+Если сортировка по Y включена для родительского узла («A»), но отключена для дочернего узла («B»), то дочерний узел («B») участвует в сортировке, а его собственные потомки («C1», «C2» и т. д.) отрисовываются на том же уровне по оси Y, что и узел «B». Это позволяет управлять порядком отрисовки сцены, не меняя структуру дерева сцены.
 
-Nodes sort relative to each other only if they are on the same :ref:`z_index<class_CanvasItem_property_z_index>`.
+Узлы сортируются относительно друг друга только в том случае, если они имеют одинаковый :ref:`z_index<class_CanvasItem_property_z_index>`.
 
-\ **Note:** Y-sorting does **not** affect the order in which **CanvasItem** nodes are processed, or the way input events are handled. This is especially important to keep in mind for :ref:`Control<class_Control>` nodes.
+\ **Примечание:** Сортировка по Y **не** влияет на порядок обработки узлов **CanvasItem** и на то, как обрабатываются входные события. Это особенно важно учитывать при работе с узлами :ref:`Control<class_Control>`.
 
 .. rst-class:: classref-item-separator
 
@@ -859,9 +859,9 @@ Nodes sort relative to each other only if they are on the same :ref:`z_index<cla
 - |void| **set_z_index**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_z_index**\ (\ )
 
-The order in which this node is drawn. A node with a higher Z index will display in front of others. Must be between :ref:`RenderingServer.CANVAS_ITEM_Z_MIN<class_RenderingServer_constant_CANVAS_ITEM_Z_MIN>` and :ref:`RenderingServer.CANVAS_ITEM_Z_MAX<class_RenderingServer_constant_CANVAS_ITEM_Z_MAX>` (inclusive).
+Порядок отрисовки данного узла. Узел с более высоким Z-индексом будет отображаться поверх остальных. Значение должно находиться в диапазоне от :ref:`RenderingServer.CANVAS_ITEM_Z_MIN<class_RenderingServer_constant_CANVAS_ITEM_Z_MIN>` до :ref:`RenderingServer.CANVAS_ITEM_Z_MAX<class_RenderingServer_constant_CANVAS_ITEM_Z_MAX>` (включительно).
 
-\ **Note:** The Z index does **not** affect the order in which **CanvasItem** nodes are processed, or the way input events are handled. This is especially important to keep in mind for :ref:`Control<class_Control>` nodes.
+\ **Примечание:** Z-индекс **не** влияет на порядок обработки узлов **CanvasItem** и на то, как обрабатываются события ввода. Это особенно важно учитывать при работе с узлами :ref:`Control<class_Control>`.
 
 .. rst-class:: classref-section-separator
 
@@ -944,15 +944,15 @@ The order in which this node is drawn. A node with a higher Z index will display
 
 |void| **draw_circle**\ (\ position\: :ref:`Vector2<class_Vector2>`, radius\: :ref:`float<class_float>`, color\: :ref:`Color<class_Color>`, filled\: :ref:`bool<class_bool>` = true, width\: :ref:`float<class_float>` = -1.0, antialiased\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_CanvasItem_method_draw_circle>`
 
-Draws a circle, with ``position`` defined in local space. See also :ref:`draw_ellipse()<class_CanvasItem_method_draw_ellipse>`, :ref:`draw_arc()<class_CanvasItem_method_draw_arc>`, :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`, and :ref:`draw_polygon()<class_CanvasItem_method_draw_polygon>`.
+Рисует окружность, параметр ``position`` задается в локальном пространстве. См. также :ref:`draw_ellipse()<class_CanvasItem_method_draw_ellipse>`, :ref:`draw_arc()<class_CanvasItem_method_draw_arc>`, :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>` и :ref:`draw_polygon()<class_CanvasItem_method_draw_polygon>`.
 
-If ``filled`` is ``true``, the circle will be filled with the ``color`` specified. If ``filled`` is ``false``, the circle will be drawn as a stroke with the ``color`` and ``width`` specified.
+Если ``filled`` имеет значение ``true``, окружность будет закрашена указанным цветом ``color``. Если ``filled`` имеет значение ``false``, окружность будет отрисована в виде контура с использованием заданных цвета ``color`` и толщины ``width``.
 
-If ``width`` is negative, then two-point primitives will be drawn instead of four-point ones. This means that when the CanvasItem is scaled, the lines will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``.
+Если значение ``width`` отрицательное, то вместо примитивов, определяемых четырьмя точками, будут использоваться примитивы, определяемые двумя точками. Это означает, что при масштабировании ``CanvasItem`` линии останутся тонкими. Если такое поведение нежелательно, укажите положительное значение ``width``, например ``1.0``.
 
-If ``antialiased`` is ``true``, half transparent "feathers" will be attached to the boundary, making outlines smooth.
+Если ``antialiased`` имеет значение ``true``, вдоль границы будут добавлены полупрозрачные «растушеванные» области, что сделает контуры более плавными.
 
-\ **Note:** ``width`` is only effective if ``filled`` is ``false``.
+\ **Примечание:** параметр ``width`` учитывается только в том случае, если ``filled`` имеет значение ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -980,15 +980,15 @@ If ``antialiased`` is ``true``, half transparent "feathers" will be attached to 
 
 |void| **draw_dashed_line**\ (\ from\: :ref:`Vector2<class_Vector2>`, to\: :ref:`Vector2<class_Vector2>`, color\: :ref:`Color<class_Color>`, width\: :ref:`float<class_float>` = -1.0, dash\: :ref:`float<class_float>` = 2.0, aligned\: :ref:`bool<class_bool>` = true, antialiased\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_CanvasItem_method_draw_dashed_line>`
 
-Draws a dashed line from a 2D point to another, with a given color and width. The ``from`` and ``to`` positions are defined in local space. See also :ref:`draw_line()<class_CanvasItem_method_draw_line>`, :ref:`draw_multiline()<class_CanvasItem_method_draw_multiline>`, and :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`.
+Рисует пунктирную линию между двумя 2D-точками, используя заданные цвет и толщину. Позиции ``from`` (начало) и ``to`` (конец) задаются в локальном пространстве. См. также :ref:`draw_line()<class_CanvasItem_method_draw_line>`, :ref:`draw_multiline()<class_CanvasItem_method_draw_multiline>` и :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`.
 
-If ``width`` is negative, then two-point primitives will be drawn instead of four-point ones. This means that when the CanvasItem is scaled, the line parts will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``.
+Если параметр ``width`` (толщина) отрицательный, то примитивы будут строиться на основе двух точек, а не четырех. Это означает, что при масштабировании объекта **CanvasItem** линии останутся тонкими. Если такой эффект нежелателен, укажите положительное значение ``width``, например ``1.0``.
 
-\ ``dash`` is the length of each dash in pixels, with the gap between each dash being the same length. If ``aligned`` is ``true``, the length of the first and last dashes may be shortened or lengthened to allow the line to begin and end at the precise points defined by ``from`` and ``to``. Both ends are always symmetrical when ``aligned`` is ``true``. If ``aligned`` is ``false``, all dashes will have the same length, but the line may appear incomplete at the end due to the dash length not dividing evenly into the line length. Only full dashes are drawn when ``aligned`` is ``false``.
+Параметр ``dash`` определяет длину каждого штриха в пикселях; расстояние (промежуток) между штрихами равно длине самого штриха. Если для ``aligned`` задано значение ``true``, длина первого и последнего штрихов может быть изменена (уменьшена или увеличена) так, чтобы линия начиналась и заканчивалась точно в точках, заданных параметрами ``from`` и ``to``. При ``aligned`` равном ``true`` оба конца линии всегда симметричны. Если ``aligned`` равно ``false``, все штрихи будут иметь одинаковую длину, однако в конце линия может выглядеть незавершенной, если общая длина линии не делится нацело на длину штриха. В режиме ``aligned`` = ``false`` отрисовываются только полные штрихи.
 
-If ``antialiased`` is ``true``, half transparent "feathers" will be attached to the boundary, making outlines smooth.
+Если параметр ``antialiased`` (сглаживание) установлен в ``true``, по краям линии добавляются полупрозрачные области («растушевка»), что делает контуры более плавными.
 
-\ **Note:** ``antialiased`` is only effective if ``width`` is greater than ``0.0``.
+\ **Примечание:** Сглаживание (``antialiased``) работает только в том случае, если ``width`` больше ``0.0``.
 
 .. rst-class:: classref-item-separator
 
@@ -1117,11 +1117,11 @@ If ``antialiased`` is ``true``, half transparent "feathers" will be attached to 
 
 |void| **draw_multiline**\ (\ points\: :ref:`PackedVector2Array<class_PackedVector2Array>`, color\: :ref:`Color<class_Color>`, width\: :ref:`float<class_float>` = -1.0, antialiased\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_CanvasItem_method_draw_multiline>`
 
-Draws multiple disconnected lines with a uniform ``width`` and ``color``. Each line is defined by two consecutive points from ``points`` array in local space, i.e. i-th segment consists of ``points[2 * i]``, ``points[2 * i + 1]`` endpoints. When drawing large amounts of lines, this is faster than using individual :ref:`draw_line()<class_CanvasItem_method_draw_line>` calls. To draw interconnected lines, use :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>` instead.
+Рисует несколько несвязанных линий с заданной толщиной (``width``) и цветом (``color``). Каждая линия определяется двумя последовательными точками из массива ``points`` в локальном пространстве: i-й сегмент задается конечными точками ``points[2 * i]`` и ``points[2 * i + 1]``. При отрисовке большого количества линий этот способ работает быстрее, чем многократный вызов :ref:`draw_line()<class_CanvasItem_method_draw_line>`. Для отрисовки соединенных между собой линий используйте :ref:`draw_polyline()<class_CanvasItem_method_draw_polyline>`.
 
-If ``width`` is negative, then two-point primitives will be drawn instead of four-point ones. This means that when the CanvasItem is scaled, the lines will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``.
+Если значение ``width`` отрицательное, то примитивы будут строиться на основе двух точек, а не четырех. Это означает, что при масштабировании CanvasItem линии останутся тонкими. Если такой эффект нежелателен, укажите положительное значение ``width``, например ``1.0``.
 
-\ **Note:** ``antialiased`` is only effective if ``width`` is greater than ``0.0``.
+\ **Примечание:** параметр ``antialiased`` (сглаживание) действует только в том случае, если ``width`` больше ``0.0``.
 
 .. rst-class:: classref-item-separator
 
@@ -1133,11 +1133,11 @@ If ``width`` is negative, then two-point primitives will be drawn instead of fou
 
 |void| **draw_multiline_colors**\ (\ points\: :ref:`PackedVector2Array<class_PackedVector2Array>`, colors\: :ref:`PackedColorArray<class_PackedColorArray>`, width\: :ref:`float<class_float>` = -1.0, antialiased\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_CanvasItem_method_draw_multiline_colors>`
 
-Draws multiple disconnected lines with a uniform ``width`` and segment-by-segment coloring. Each segment is defined by two consecutive points from ``points`` array in local space and a corresponding color from ``colors`` array, i.e. i-th segment consists of ``points[2 * i]``, ``points[2 * i + 1]`` endpoints and has ``colors[i]`` color. When drawing large amounts of lines, this is faster than using individual :ref:`draw_line()<class_CanvasItem_method_draw_line>` calls. To draw interconnected lines, use :ref:`draw_polyline_colors()<class_CanvasItem_method_draw_polyline_colors>` instead.
+Рисует несколько несвязанных между собой линий с заданной толщиной (``width``) и индивидуальным цветом для каждого сегмента. Каждый сегмент определяется двумя последовательными точками из массива ``points`` (в локальном пространстве) и соответствующим цветом из массива ``colors``; иными словами, i-й сегмент соединяет точки ``points[2 * i]`` и ``points[2 * i + 1]`` и имеет цвет ``colors[i]``. При отрисовке большого количества линий этот метод работает быстрее, чем многократный вызов :ref:`draw_line()<class_CanvasItem_method_draw_line>`. Для отрисовки соединенных между собой линий используйте :ref:`draw_polyline_colors()<class_CanvasItem_method_draw_polyline_colors>`.
 
-If ``width`` is negative, then two-point primitives will be drawn instead of four-point ones. This means that when the CanvasItem is scaled, the lines will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``.
+Если значение ``width`` отрицательно, то примитивы будут строиться на основе двух точек, а не четырех. Это означает, что при масштабировании объекта CanvasItem линии останутся тонкими. Если такой эффект нежелателен, укажите положительное значение ``width`` (например, ``1.0``).
 
-\ **Note:** ``antialiased`` is only effective if ``width`` is greater than ``0.0``.
+\ **Примечание:** Параметр ``antialiased`` (сглаживание) действует только в том случае, если ``width`` больше ``0.0``.
 
 .. rst-class:: classref-item-separator
 
@@ -1149,7 +1149,7 @@ If ``width`` is negative, then two-point primitives will be drawn instead of fou
 
 |void| **draw_multiline_string**\ (\ font\: :ref:`Font<class_Font>`, pos\: :ref:`Vector2<class_Vector2>`, text\: :ref:`String<class_String>`, alignment\: :ref:`HorizontalAlignment<enum_@GlobalScope_HorizontalAlignment>` = 0, width\: :ref:`float<class_float>` = -1, font_size\: :ref:`int<class_int>` = 16, max_lines\: :ref:`int<class_int>` = -1, modulate\: :ref:`Color<class_Color>` = Color(1, 1, 1, 1), brk_flags\: |bitfield|\[:ref:`LineBreakFlag<enum_TextServer_LineBreakFlag>`\] = 3, justification_flags\: |bitfield|\[:ref:`JustificationFlag<enum_TextServer_JustificationFlag>`\] = 3, direction\: :ref:`Direction<enum_TextServer_Direction>` = 0, orientation\: :ref:`Orientation<enum_TextServer_Orientation>` = 0, oversampling\: :ref:`float<class_float>` = 0.0\ ) |const| :ref:`🔗<class_CanvasItem_method_draw_multiline_string>`
 
-Breaks ``text`` into lines and draws it using the specified ``font`` at the ``pos`` in local space. ``pos.x`` indicates the left side of the column of text (including the full ``width`` even if the text is narrower, and regardless of ``alignment``); ``pos.y`` indicates the vertical position of the baseline of the first line of text. The text will have its color multiplied by ``modulate``. If ``width`` is greater than or equal to 0, the text will be clipped if it exceeds the specified width. If ``oversampling`` is greater than zero, it is used as font oversampling factor, otherwise viewport oversampling settings are used.
+Разбивает текст ``text`` на строки и отрисовывает его с использованием заданного шрифта ``font`` в позиции ``pos`` в локальном пространстве. ``pos.x`` задает левую границу текстового блока (включая всю ширину ``width``, даже если сам текст уже, и независимо от выравнивания ``alignment``); ``pos.y`` определяет вертикальное положение базовой линии первой строки текста. Цвет текста умножается на значение ``modulate``. Если ``width`` больше или равно 0, текст будет обрезан, если он выходит за пределы указанной ширины. Если ``oversampling`` больше нуля, это значение используется как коэффициент избыточной выборки (oversampling) шрифта; в противном случае применяются настройки избыточной выборки для области просмотра (viewport).
 
 .. rst-class:: classref-item-separator
 
@@ -1245,15 +1245,15 @@ Breaks ``text`` into lines and draws it using the specified ``font`` at the ``po
 
 |void| **draw_rect**\ (\ rect\: :ref:`Rect2<class_Rect2>`, color\: :ref:`Color<class_Color>`, filled\: :ref:`bool<class_bool>` = true, width\: :ref:`float<class_float>` = -1.0, antialiased\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_CanvasItem_method_draw_rect>`
 
-Draws a rectangle. If ``filled`` is ``true``, the rectangle will be filled with the ``color`` specified. If ``filled`` is ``false``, the rectangle will be drawn as a stroke with the ``color`` and ``width`` specified. The ``rect`` is specified in local space. See also :ref:`draw_texture_rect()<class_CanvasItem_method_draw_texture_rect>`.
+Рисует прямоугольник. Если параметр ``filled`` имеет значение ``true``, прямоугольник будет залит указанным цветом ``color``. Если ``filled`` имеет значение ``false``, прямоугольник будет нарисован в виде контура с использованием заданных цвета ``color`` и толщины ``width``. Прямоугольник ``rect`` задается в локальном пространстве координат. См. также :ref:`draw_texture_rect()<class_CanvasItem_method_draw_texture_rect>`.
 
-If ``width`` is negative, then two-point primitives will be drawn instead of four-point ones. This means that when the CanvasItem is scaled, the lines will remain thin. If this behavior is not desired, then pass a positive ``width`` like ``1.0``.
+Если значение ``width`` отрицательное, то вместо примитивов, определяемых четырьмя точками, будут использоваться примитивы, определяемые двумя точками. Это означает, что при масштабировании объекта CanvasItem линии останутся тонкими. Если такой эффект нежелателен, используйте положительное значение ``width``, например ``1.0``.
 
-If ``antialiased`` is ``true``, half transparent "feathers" will be attached to the boundary, making outlines smooth.
+Если параметр ``antialiased`` имеет значение ``true``, вдоль границ будут добавлены полупрозрачные «растушеванные» области, что сделает контуры более плавными.
 
-\ **Note:** ``width`` is only effective if ``filled`` is ``false``.
+\ **Примечание:** Параметр ``width`` учитывается только в том случае, если ``filled`` имеет значение ``false``.
 
-\ **Note:** Unfilled rectangles drawn with a negative ``width`` may not display perfectly. For example, corners may be missing or brighter due to overlapping lines (for a translucent ``color``).
+\ **Примечание:** Незакрашенные прямоугольники, нарисованные с отрицательным значением ``width``, могут отображаться неидеально. Например, могут отсутствовать углы или же они могут выглядеть более яркими из-за наложения линий (в случае использования полупрозрачного цвета ``color``).
 
 .. rst-class:: classref-item-separator
 
@@ -1476,7 +1476,7 @@ If ``antialiased`` is ``true``, half transparent "feathers" will be attached to 
 
 :ref:`Transform2D<class_Transform2D>` **get_global_transform_with_canvas**\ (\ ) |const| :ref:`🔗<class_CanvasItem_method_get_global_transform_with_canvas>`
 
-Returns the transform from the local coordinate system of this **CanvasItem** to the :ref:`Viewport<class_Viewport>`'s coordinate system.
+Возвращает преобразование из локальной системы координат данного **CanvasItem** в систему координат :ref:`Viewport<class_Viewport>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1738,7 +1738,7 @@ Returns the transform from the local coordinate system of this **CanvasItem** to
 
 |void| **set_visibility_layer_bit**\ (\ layer\: :ref:`int<class_int>`, enabled\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_CanvasItem_method_set_visibility_layer_bit>`
 
-Set/clear individual bits on the rendering visibility layer (``layer`` is between ``0`` and ``31``). This simplifies editing this **CanvasItem**'s visibility layer compared to assigning the :ref:`visibility_layer<class_CanvasItem_property_visibility_layer>` property directly.
+Установка или сброс отдельных битов в слое видимости при отрисовке (параметр ``layer`` должен находиться в диапазоне от ``0`` до ``31``). Это упрощает изменение слоя видимости для данного **CanvasItem** по сравнению с прямым присвоением значения свойству :ref:`visibility_layer<class_CanvasItem_property_visibility_layer>`.
 
 .. rst-class:: classref-item-separator
 

@@ -9,7 +9,7 @@ OpenXRSpatialComponentBounded2DList
 
 **Hereda:** :ref:`OpenXRSpatialComponentData<class_OpenXRSpatialComponentData>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Objeto para almacenar los datos de resultado de bounded2d de las consultas.
+Objeto para almacenar los datos de resultado de las consultas bounded2d.
 
 .. rst-class:: classref-introduction-group
 

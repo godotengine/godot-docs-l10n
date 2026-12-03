@@ -37,7 +37,7 @@ PackedStringArray
 Посібники
 ------------------
 
-- `Демонстрація тестування операційної системи <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрація тестування операційної системи <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -353,7 +353,7 @@ Constructs a **PackedStringArray** як копія даної **PackedStringArra
 
 |void| **remove_at**\ (\ index\: :ref:`int<class_int>`\ ) :ref:`🔗<class_PackedStringArray_method_remove_at>`
 
-Removes an element from the array by index. If ``index`` is out-of-bounds or negative, this method fails.
+Видаляє елемент із масиву за індексом. Якщо ``index`` виходить за межі масиву або є від’ємним, метод завершується невдачею.
 
 .. rst-class:: classref-item-separator
 

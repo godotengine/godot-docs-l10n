@@ -182,9 +182,9 @@ NavigationObstacle2D
 - |void| **set_velocity**\ (\ value\: :ref:`Vector2<class_Vector2>`\ )
 - :ref:`Vector2<class_Vector2>` **get_velocity**\ (\ )
 
-The wanted velocity for the obstacle, used by other agents to better predict the obstacle if it is moved with a velocity regularly (every frame), instead of warped to a new position.
+Бажана швидкість перешкоди, яка використовується іншими агентами для більш точного прогнозування її положення, якщо вона переміщується з постійною швидкістю (у кожному кадрі), а не переміщується у нове положення.
 
-\ **Note:** This property only affects avoidance for the obstacle's :ref:`radius<class_NavigationObstacle2D_property_radius>`. Does nothing for the obstacle's static vertices.
+\ **Примітка:** Ця властивість впливає лише на ухилення від перешкоди в межах її ``радіусу елемента``. Не впливає на статичні вершини перешкоди.
 
 .. rst-class:: classref-item-separator
 
@@ -201,7 +201,7 @@ The wanted velocity for the obstacle, used by other agents to better predict the
 - |void| **set_vertices**\ (\ value\: :ref:`PackedVector2Array<class_PackedVector2Array>`\ )
 - :ref:`PackedVector2Array<class_PackedVector2Array>` **get_vertices**\ (\ )
 
-The outline vertices of the obstacle. If the vertices are winded in clockwise order, agents will be pushed in by the obstacle, otherwise they will be pushed out. Outlines cannot be crossed or overlap. If the obstacle is warped to a new position, agents cannot predict this movement and may get trapped inside the obstacle.
+Окреслення вершин перешкоди. Якщо вершини заморожені в цілодобовому порядку агенти будуть підштовхуватися в перешкоді, то ще вони будуть виштовхуватися. Не можна перетнути або перекривати. Якщо вершини, які використовують перешкоду, повинні бути виховані до нового агента, не можуть прогнозувати цей рух, і може отримати траурований всередині перешкоди.
 
 
 

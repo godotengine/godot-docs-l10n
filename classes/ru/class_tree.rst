@@ -1941,7 +1941,7 @@ enum **ScrollHintMode**: :ref:`🔗<enum_Tree_ScrollHintMode>`
 
 :ref:`int<class_int>` **scroll_max_sticky_items** = ``0`` :ref:`🔗<class_Tree_theme_constant_scroll_max_sticky_items>`
 
-The maximum number of tree items allowed to stick to the top while its children are in view. A value of ``0`` disables sticking.
+Максимальное количество элементов дерева, которые могут оставаться закрепленными в верхней части, пока их дочерние элементы находятся в поле зрения. Значение ``0`` отключает закрепление.
 
 .. rst-class:: classref-item-separator
 
@@ -2241,7 +2241,7 @@ The maximum number of tree items allowed to stick to the top while its children 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_Tree_theme_sound_focus_sound>`
 
-Played when this **Tree** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Воспроизводится, когда этот **Tree** получает фокус с помощью клавиатуры или геймпада. При получении фокуса с помощью мыши или сенсорного ввода звук не воспроизводится.
 
 .. rst-class:: classref-item-separator
 
@@ -2253,7 +2253,7 @@ Played when this **Tree** receives keyboard or gamepad-induced focus. Mouse or t
 
 :ref:`AudioStream<class_AudioStream>` **item_hovered_sound** :ref:`🔗<class_Tree_theme_sound_item_hovered_sound>`
 
-Played when an item is hovered.
+Воспроизводится при наведении курсора на элемент.
 
 .. rst-class:: classref-item-separator
 
@@ -2265,7 +2265,7 @@ Played when an item is hovered.
 
 :ref:`AudioStream<class_AudioStream>` **item_selected_sound** :ref:`🔗<class_Tree_theme_sound_item_selected_sound>`
 
-Played when an item is selected.
+Воспроизводится при выборе элемента.
 
 .. rst-class:: classref-item-separator
 

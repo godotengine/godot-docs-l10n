@@ -163,7 +163,7 @@ Adjuntos a preservar en este pase (de lo contrario, se borran).
 - |void| **set_resolve_attachments**\ (\ value\: :ref:`PackedInt32Array<class_PackedInt32Array>`\ )
 - :ref:`PackedInt32Array<class_PackedInt32Array>` **get_resolve_attachments**\ (\ )
 
-If the color attachments are multisampled, non-multisampled resolve attachments can be provided.
+Si los adjuntos de color utilizan multimuestra, se pueden proporcionar adjuntos de resolución sin multimuestra.
 
 
 

@@ -33,7 +33,7 @@ Vector2
 
 - `3Blue1Brown《线性代数的本质》 <https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab>`__
 
-- `矩阵变换演示 <https://godotengine.org/asset-library/asset/2787>`__
+- `矩阵变换演示 <https://store.godotengine.org/asset/godot-foundation/matrix-transform-demo/>`__
 
 - `所有 2D 演示 <https://github.com/godotengine/godot-demo-projects/tree/master/2d>`__
 

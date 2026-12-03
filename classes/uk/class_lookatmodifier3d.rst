@@ -468,9 +468,9 @@ enum **OriginFrom**: :ref:`🔗<enum_LookAtModifier3D_OriginFrom>`
 - |void| **set_primary_rotation_axis**\ (\ value\: :ref:`Axis<enum_Vector3_Axis>`\ )
 - :ref:`Axis<enum_Vector3_Axis>` **get_primary_rotation_axis**\ (\ )
 
-The axis of the first rotation. This :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` works by compositing the rotation by Euler angles to prevent to rotate the :ref:`forward_axis<class_LookAtModifier3D_property_forward_axis>`.
+Вісь першого обертання. Цей :ref:`SkeletonModifier3D<class_SkeletonModifier3D>` працює, компонуючи обертання за кутами Ейлера, щоб запобігти обертанню :ref:`forward_axis<class_LookAtModifier3D_property_forward_axis>`.
 
-\ **Note:** Since **LookAtModifier3D** never modifies the twist when :ref:`use_secondary_rotation<class_LookAtModifier3D_property_use_secondary_rotation>` is ``false`` and :ref:`relative<class_LookAtModifier3D_property_relative>` is ``true``, the twist is not fixed even if :ref:`use_rest_for_limitation<class_LookAtModifier3D_property_use_rest_for_limitation>` is ``true``.
+\ **Примітка:** Оскільки **LookAtModifier3D** ніколи не змінює скручування, коли :ref:`use_secondary_rotation<class_LookAtModifier3D_property_use_secondary_rotation>` має значення ``false``, а :ref:`relative<class_LookAtModifier3D_property_relative>` — ``true``, скручування не фіксується навіть якщо :ref:`use_rest_for_limitation<class_LookAtModifier3D_property_use_rest_for_limitation>` має значення ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -487,7 +487,7 @@ The axis of the first rotation. This :ref:`SkeletonModifier3D<class_SkeletonModi
 - |void| **set_relative**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_relative**\ (\ )
 
-The relative option. If ``true``, the rotation is applied relative to the pose. If ``false``, the rotation is applied relative to the rest. It means to replace the current pose with the **LookAtModifier3D**'s result.
+Параметр відносності. Якщо ``true``, обертання застосовується відносно пози. Якщо ``false``, обертання застосовується відносно rest-пози. Це означає заміну поточної пози результатом **LookAtModifier3D**.
 
 .. rst-class:: classref-item-separator
 
@@ -606,9 +606,9 @@ The relative option. If ``true``, the rotation is applied relative to the pose. 
 - |void| **set_symmetry_limitation**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_limitation_symmetry**\ (\ )
 
-If ``true``, the limitations are spread from the bone symmetrically.
+Якщо ``true``, обмеження поширюються від кістки симетрично.
 
-If ``false``, the limitation can be specified separately for each side of the reference pose. In here, the reference pose is the bone pose immediately before processing this modifier.
+Якщо ``false``, обмеження можна вказати окремо для кожної сторони опори для кістки.
 
 .. rst-class:: classref-item-separator
 
@@ -680,11 +680,11 @@ If ``false``, the limitation can be specified separately for each side of the re
 - |void| **set_use_rest_for_limitation**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_using_rest_for_limitation**\ (\ )
 
-If ``true``, the angle limitation and the rotation axes are applied based on the :ref:`Skeleton3D.get_bone_rest()<class_Skeleton3D_method_get_bone_rest>`.
+Якщо ``true``, обмеження кута та осі обертання застосовуються відносно :ref:`Skeleton3D.get_bone_rest()<class_Skeleton3D_method_get_bone_rest>`.
 
-If ``false``, the angle limitation is applied based on the reference pose. In here, the reference pose is the bone pose immediately before processing this modifier.
+Якщо ``false``, обмеження кута застосовується відносно еталонної пози. Тут еталонною позою є поза кістки безпосередньо перед обробкою цього модифікатора.
 
-\ **Note:** The limitation is applied to the rotation computed by this modifier. If the reference pose is rotated around the same axis, the limitation behaves as if it also limits the rotation of the reference pose. A rotation that this modifier does not change, such as the twist, is not limited.
+\ **Примітка:** Обмеження застосовується до обертання, обчисленого цим модифікатором. Якщо еталонна поза обертається навколо тієї самої осі, обмеження поводиться так, ніби воно також обмежує обертання еталонної пози. Обертання, яке цей модифікатор не змінює, наприклад скручування, не обмежується.
 
 .. rst-class:: classref-item-separator
 
@@ -730,9 +730,9 @@ If ``false``, the angle limitation is applied based on the reference pose. In he
 
 :ref:`bool<class_bool>` **is_interpolating**\ (\ ) |const| :ref:`🔗<class_LookAtModifier3D_method_is_interpolating>`
 
-Returns ``true`` if time-based interpolation is running. If ``false``, it is equivalent to :ref:`get_interpolation_remaining()<class_LookAtModifier3D_method_get_interpolation_remaining>` returning ``0.0``.
+Повертає ``true``, якщо виконується інтерполяція на основі часу. Якщо ``true``, це еквівалентно тому, як :ref:`get_interpolation_remaining()<class_LookAtModifier3D_method_get_interpolation_remaining>` повертає ``0.0``.
 
-This is useful to determine whether a **LookAtModifier3D** can be removed safely.
+Це корисно для визначення, чи можна безпечно видалити **LookAtModifier3D**.
 
 .. rst-class:: classref-item-separator
 

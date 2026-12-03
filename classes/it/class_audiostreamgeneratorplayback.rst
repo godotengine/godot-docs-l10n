@@ -21,7 +21,7 @@ Questa classe è deve essere utilizzata con :ref:`AudioStreamGenerator<class_Aud
 Tutorial
 ----------------
 
-- `Demo di generatore audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Demo di generatore audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 - `Godot 3.2 otterrà nuove funzionalità audio <https://godotengine.org/article/godot-32-will-get-new-audio-features>`__
 

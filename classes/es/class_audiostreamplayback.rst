@@ -23,7 +23,7 @@ Puede reproducir, loopear, pausar y desplazarse a través del audio. Véase :ref
 Tutoriales
 --------------------
 
-- `Demo de Generador de Audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Demo de generador de audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

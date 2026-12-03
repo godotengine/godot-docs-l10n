@@ -7,7 +7,7 @@ OpenXRSpatialContainerState
 
 **Hérite de :** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-An object representing the state of an OpenXR spatial container.
+Un objet représentant l'état d'un conteneur spatial OpenXR.
 
 .. rst-class:: classref-introduction-group
 

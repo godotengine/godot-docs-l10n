@@ -23,7 +23,7 @@ Este recurso define un efecto de renderizado personalizado que se puede aplicar 
 Tutoriales
 --------------------
 
-- :doc:`El Compositor <../tutorials/rendering/compositor>`
+- :doc:`El compositor <../tutorials/rendering/compositor>`
 
 .. rst-class:: classref-reftable-group
 

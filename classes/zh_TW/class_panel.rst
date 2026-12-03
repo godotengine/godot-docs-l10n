@@ -21,9 +21,9 @@ Panel
 教學
 ----
 
-- `2D 角色扮演遊戲範例 <https://godotengine.org/asset-library/asset/2729>`__
+- `2D 角色扮演遊戲範例 <https://store.godotengine.org/asset/godot-foundation/role-playing-game-demo/>`__
 
-- `分層有限狀態機演示 <https://godotengine.org/asset-library/asset/2714>`__
+- `分層有限狀態機演示 <https://store.godotengine.org/asset/godot-foundation/hierarchical-finite-state-machine-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

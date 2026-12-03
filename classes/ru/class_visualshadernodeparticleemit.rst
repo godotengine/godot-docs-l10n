@@ -14,7 +14,7 @@ VisualShaderNodeParticleEmit
 Описание
 ----------------
 
-This node calls the internal ``emit_subparticle`` method. It will emit a particle from the configured sub-emitter and also allows to customize how it's emitted. Requires a sub-emitter assigned to the particles node that is using this shader.
+Этот узел вызывает внутренний метод ``emit_subparticle``. Он создаёт частицу с помощью настроенного субэмиттера, при этом позволяя задать параметры её создания. Для работы требуется, чтобы к узлу частиц, использующему данный шейдер, был привязан субэмиттер.
 
 .. rst-class:: classref-reftable-group
 

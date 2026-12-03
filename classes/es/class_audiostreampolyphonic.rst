@@ -23,7 +23,7 @@ El control de la reproducción se realiza a través de la instancia :ref:`AudioS
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 .. rst-class:: classref-reftable-group
 

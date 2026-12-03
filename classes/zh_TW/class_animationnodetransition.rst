@@ -77,9 +77,9 @@ Optionally, signals can be used by setting an :ref:`AnimationNodeObserverTransit
 
 - :doc:`使用 AnimationTree <../tutorials/animation/animation_tree>`
 
-- `3D 平台跳躍示範 <https://godotengine.org/asset-library/asset/2748>`__
+- `3D 平台跳躍示範 <https://store.godotengine.org/asset/godot-foundation/platformer-3d-demo/>`__
 
-- `第三人稱射擊（TPS）示範 <https://godotengine.org/asset-library/asset/2710>`__
+- `第三人稱射擊（TPS）示範 <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

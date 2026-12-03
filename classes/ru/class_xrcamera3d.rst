@@ -14,9 +14,9 @@ XRCamera3D
 Описание
 ----------------
 
-A camera node which automatically positions itself based on XR tracking data.
+Узел камеры, который автоматически меняет свое положение на основе данных отслеживания XR.
 
-\ **Note:** Due to the nature of headsets, camera positioning needs to update every frame even when your game is paused. :ref:`Node.process_mode<class_Node_property_process_mode>` must be set to :ref:`Node.PROCESS_MODE_ALWAYS<class_Node_constant_PROCESS_MODE_ALWAYS>`.
+\ **Примечание:** В силу особенностей VR-гарнитур, положение камеры должно обновляться в каждом кадре — даже во время паузы в игре. Для этого свойство :ref:`Node.process_mode<class_Node_property_process_mode>` должно быть установлено в значение :ref:`Node.PROCESS_MODE_ALWAYS<class_Node_constant_PROCESS_MODE_ALWAYS>`.
 
 .. rst-class:: classref-introduction-group
 
@@ -61,9 +61,9 @@ A camera node which automatically positions itself based on XR tracking data.
 - |void| **set_tracker**\ (\ value\: :ref:`StringName<class_StringName>`\ )
 - :ref:`StringName<class_StringName>` **get_tracker**\ (\ )
 
-The name of the camera tracker we're bound to. Which trackers are available is not known during design time.
+Имя трекера камеры, к которому мы привязаны. Какие именно трекеры доступны — на этапе проектирования неизвестно.
 
-The default tracker refers to the HMD position of the main player. Consult the documentation of the :ref:`XRInterface<class_XRInterface>` for any additional trackers. There may be additional tracked headsets for multiplayer systems or a tracker may be available for a physical camera in a mixed reality scenario.
+Трекер по умолчанию соответствует положению HMD (шлема виртуальной реальности) основного игрока. Информацию о других доступных трекерах можно найти в документации к :ref:`XRInterface<class_XRInterface>`. В многопользовательских системах могут присутствовать дополнительные отслеживаемые гарнитуры, а в сценариях смешанной реальности — трекер для физической камеры.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -452,7 +452,7 @@ EditorExportPlatformVisionOS
 
 :ref:`int<class_int>` **application/app_role** :ref:`🔗<class_EditorExportPlatformVisionOS_property_application/app_role>`
 
-The application role on the visionOS platform. It can be ``Window`` for running a 3D game on a 2D window, or ``Immersive`` for an XR experience.
+Роль приложения на платформе visionOS. Это может быть ``Window`` — для запуска 3D-игры в 2D-окне, или ``Immersive`` — для полноценного погружения в среду XR.
 
 .. rst-class:: classref-item-separator
 
@@ -464,7 +464,7 @@ The application role on the visionOS platform. It can be ``Window`` for running 
 
 :ref:`String<class_String>` **application/app_store_team_id** :ref:`🔗<class_EditorExportPlatformVisionOS_property_application/app_store_team_id>`
 
-Apple Team ID, unique 10-character string. To locate your Team ID check the "Membership details" section in your Apple developer account dashboard, or "Organizational Unit" of your code signing certificate. See `Locate your Team ID <https://developer.apple.com/help/account/manage-your-team/locate-your-team-id>`__.
+Apple Team ID — уникальная строка из 10 символов. Чтобы найти свой Team ID, проверьте раздел «Membership details» (Сведения о членстве) в панели управления вашей учетной записи разработчика Apple или поле «Organizational Unit» (Подразделение организации) в сертификате для подписи кода. См. `Поиск вашего Team ID <https://developer.apple.com/help/account/manage-your-team/locate-your-team-id>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -572,7 +572,7 @@ Apple Team ID, unique 10-character string. To locate your Team ID check the "Mem
 
 :ref:`int<class_int>` **application/immersion_style** :ref:`🔗<class_EditorExportPlatformVisionOS_property_application/immersion_style>`
 
-Initial immersion style, only applicable if you have chosen the ``Immersive`` app role. It can be ``Full`` for a VR experience; ``Mixed`` for a mixed reality experience where the rendered content is displayed along with the real environment; or ``Progressive`` for a portal style experience where the user controls the immersion level. Change it at runtime with :ref:`VisionOSXRInterface.immersion_style<class_VisionOSXRInterface_property_immersion_style>`.
+Начальный стиль погружения; применим только в том случае, если вы выбрали роль приложения ``Immersive``. Доступны следующие варианты: ``Full`` — для полноценного VR-режима; ``Mixed`` — для режима смешанной реальности, где визуализируемый контент отображается поверх реального окружения; или ``Progressive`` — для режима «портала», в котором пользователь сам управляет уровнем погружения. Изменить этот параметр во время работы приложения можно с помощью :ref:`VisionOSXRInterface.immersion_style<class_VisionOSXRInterface_property_immersion_style>`.
 
 .. rst-class:: classref-item-separator
 
@@ -598,9 +598,9 @@ Initial immersion style, only applicable if you have chosen the ``Immersive`` ap
 
 :ref:`String<class_String>` **application/provisioning_profile_specifier_debug** :ref:`🔗<class_EditorExportPlatformVisionOS_property_application/provisioning_profile_specifier_debug>`
 
-Name of the provisioning profile. Sets Xcode ``PROVISIONING_PROFILE_SPECIFIER`` for debug. `Used for manual provisioning <https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile>`__.
+Название профиля подготовки (provisioning profile). Задает параметр Xcode ``PROVISIONING_PROFILE_SPECIFIER`` для режима отладки (debug). `Используется при ручной настройке подготовки <https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile>`__.
 
-Can be overridden with the environment variable ``GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_DEBUG``.
+Значение можно переопределить с помощью переменной окружения ``GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_DEBUG``.
 
 .. rst-class:: classref-item-separator
 
@@ -612,9 +612,9 @@ Can be overridden with the environment variable ``GODOT_APPLE_PLATFORM_PROFILE_S
 
 :ref:`String<class_String>` **application/provisioning_profile_specifier_release** :ref:`🔗<class_EditorExportPlatformVisionOS_property_application/provisioning_profile_specifier_release>`
 
-Name of the provisioning profile. Sets Xcode ``PROVISIONING_PROFILE_SPECIFIER`` for release. `Used for manual provisioning <https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile>`__.
+Название профиля подготовки (provisioning profile). Задает параметр Xcode ``PROVISIONING_PROFILE_SPECIFIER`` для сборки типа «release». `Используется при ручной настройке профиля подготовки <https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile>`__.
 
-Can be overridden with the environment variable ``GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_RELEASE``.
+Значение можно переопределить с помощью переменной окружения ``GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_RELEASE``.
 
 .. rst-class:: classref-item-separator
 
@@ -694,7 +694,7 @@ UUID профиля обеспечения. Если оставить пусты
 
 :ref:`bool<class_bool>` **architectures/arm64** :ref:`🔗<class_EditorExportPlatformVisionOS_property_architectures/arm64>`
 
-If ``true``, ``arm64`` binaries are included in the exported project.
+Если задано значение ``true``, в экспортируемый проект включаются двоичные файлы ``arm64``.
 
 .. rst-class:: classref-item-separator
 
@@ -813,7 +813,7 @@ If ``true``, ``arm64`` binaries are included in the exported project.
 
 :ref:`String<class_String>` **icons/icon_1024x1024** :ref:`🔗<class_EditorExportPlatformVisionOS_property_icons/icon_1024x1024>`
 
-Base application icon used to generate other icons. If left empty, it will fall back to :ref:`ProjectSettings.application/config/icon<class_ProjectSettings_property_application/config/icon>`. See `App icons <https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons>`__.
+Базовый значок приложения, используемый для создания других значков. Если поле оставить пустым, будет использован значок, заданный в :ref:`ProjectSettings.application/config/icon<class_ProjectSettings_property_application/config/icon>`. См. `Значки приложений (App icons) <https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -849,7 +849,7 @@ Base application icon used to generate other icons. If left empty, it will fall 
 
 :ref:`String<class_String>` **icons/icon_back_layer_1024x1024** :ref:`🔗<class_EditorExportPlatformVisionOS_property_icons/icon_back_layer_1024x1024>`
 
-Back layer of the visionOS app icon. visionOS app icons are composed of three stacked layers (front/middle/back) rendered with parallax. Should be a 1024x1024 image. See `App icons <https://developer.apple.com/design/human-interface-guidelines/app-icons>`__.
+Задний слой значка приложения для visionOS. Значки приложений в visionOS состоят из трех наложенных друг на друга слоев (переднего, среднего и заднего), которые отображаются с эффектом параллакса. Изображение должно иметь размер 1024x1024 пикселя. См. раздел `«Значки приложений» <https://developer.apple.com/design/human-interface-guidelines/app-icons>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -861,7 +861,7 @@ Back layer of the visionOS app icon. visionOS app icons are composed of three st
 
 :ref:`String<class_String>` **icons/icon_front_layer_1024x1024** :ref:`🔗<class_EditorExportPlatformVisionOS_property_icons/icon_front_layer_1024x1024>`
 
-Front layer of the visionOS app icon. Should be a 1024x1024 image. Falls back to :ref:`icons/icon_1024x1024<class_EditorExportPlatformVisionOS_property_icons/icon_1024x1024>`, then :ref:`ProjectSettings.application/config/icon<class_ProjectSettings_property_application/config/icon>` when empty. See `App icons <https://developer.apple.com/design/human-interface-guidelines/app-icons>`__.
+Передний слой значка приложения для visionOS. Должен представлять собой изображение размером 1024x1024 пикселя. Если поле не заполнено, система использует :ref:`icons/icon_1024x1024<class_EditorExportPlatformVisionOS_property_icons/icon_1024x1024>`, а затем — :ref:`ProjectSettings.application/config/icon<class_ProjectSettings_property_application/config/icon>`. См. `Значки приложений (App icons) <https://developer.apple.com/design/human-interface-guidelines/app-icons>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -873,7 +873,7 @@ Front layer of the visionOS app icon. Should be a 1024x1024 image. Falls back to
 
 :ref:`String<class_String>` **icons/icon_middle_layer_1024x1024** :ref:`🔗<class_EditorExportPlatformVisionOS_property_icons/icon_middle_layer_1024x1024>`
 
-Middle layer of the visionOS app icon. Should be a 1024x1024 image. See `App icons <https://developer.apple.com/design/human-interface-guidelines/app-icons>`__.
+Средний слой значка приложения для visionOS. Должен представлять собой изображение размером 1024x1024. См. `Значки приложений <https://developer.apple.com/design/human-interface-guidelines/app-icons>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -897,7 +897,7 @@ Middle layer of the visionOS app icon. Should be a 1024x1024 image. See `App ico
 
 :ref:`String<class_String>` **privacy/accessory_tracking_usage_description** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/accessory_tracking_usage_description>`
 
-A message displayed when requesting access to controller tracking on visionOS (in English).
+Сообщение, отображаемое при запросе доступа к отслеживанию контроллеров в visionOS (на английском языке).
 
 .. rst-class:: classref-item-separator
 
@@ -909,7 +909,7 @@ A message displayed when requesting access to controller tracking on visionOS (i
 
 :ref:`Dictionary<class_Dictionary>` **privacy/accessory_tracking_usage_description_localized** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/accessory_tracking_usage_description_localized>`
 
-A message displayed when requesting access to controller tracking on visionOS (localized).
+Сообщение, отображаемое при запросе доступа к отслеживанию контроллеров в visionOS (локализованное).
 
 .. rst-class:: classref-item-separator
 
@@ -921,7 +921,7 @@ A message displayed when requesting access to controller tracking on visionOS (l
 
 :ref:`int<class_int>` **privacy/active_keyboard_access_reasons** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/active_keyboard_access_reasons>`
 
-The reasons your app uses active keyboard API. See `Describing use of required reason API <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
+Причины, по которым ваше приложение использует API активной клавиатуры. См. `Описание использования API, требующих обоснования (Required Reason API) <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -1389,7 +1389,7 @@ The reasons your app uses active keyboard API. See `Describing use of required r
 
 :ref:`bool<class_bool>` **privacy/collected_data/email_address/collected** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/email_address/collected>`
 
-Indicates whether your app collects email addresses.
+Указывает, собирает ли ваше приложение адреса электронной почты.
 
 .. rst-class:: classref-item-separator
 
@@ -1401,7 +1401,7 @@ Indicates whether your app collects email addresses.
 
 :ref:`int<class_int>` **privacy/collected_data/email_address/collection_purposes** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/email_address/collection_purposes>`
 
-The reasons your app collects email addresses. See `Describing data use in privacy manifests <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
+Причины, по которым ваше приложение собирает адреса электронной почты. См. раздел `«Описание использования данных в манифестах конфиденциальности» <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -1413,7 +1413,7 @@ The reasons your app collects email addresses. See `Describing data use in priva
 
 :ref:`bool<class_bool>` **privacy/collected_data/email_address/linked_to_user** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/email_address/linked_to_user>`
 
-Indicates whether your app links email addresses to the user's identity.
+Указывает, связывает ли ваше приложение адреса электронной почты с личностью пользователя.
 
 .. rst-class:: classref-item-separator
 
@@ -1425,7 +1425,7 @@ Indicates whether your app links email addresses to the user's identity.
 
 :ref:`bool<class_bool>` **privacy/collected_data/email_address/used_for_tracking** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/email_address/used_for_tracking>`
 
-Indicates whether your app uses email addresses for tracking.
+Указывает, использует ли ваше приложение адреса электронной почты для отслеживания.
 
 .. rst-class:: classref-item-separator
 
@@ -2205,7 +2205,7 @@ Indicates whether your app uses email addresses for tracking.
 
 :ref:`bool<class_bool>` **privacy/collected_data/phone_number/collected** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/phone_number/collected>`
 
-Indicates whether your app collects phone numbers.
+Указывает, собирает ли ваше приложение номера телефонов.
 
 .. rst-class:: classref-item-separator
 
@@ -2217,7 +2217,7 @@ Indicates whether your app collects phone numbers.
 
 :ref:`int<class_int>` **privacy/collected_data/phone_number/collection_purposes** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/phone_number/collection_purposes>`
 
-The reasons your app collects phone numbers. See `Describing data use in privacy manifests <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
+Причины, по которым ваше приложение собирает номера телефонов. См. раздел `«Описание использования данных в манифестах конфиденциальности» <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -2229,7 +2229,7 @@ The reasons your app collects phone numbers. See `Describing data use in privacy
 
 :ref:`bool<class_bool>` **privacy/collected_data/phone_number/linked_to_user** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/phone_number/linked_to_user>`
 
-Indicates whether your app links phone numbers to the user's identity.
+Указывает, связывает ли ваше приложение номера телефонов с личностью пользователя.
 
 .. rst-class:: classref-item-separator
 
@@ -2241,7 +2241,7 @@ Indicates whether your app links phone numbers to the user's identity.
 
 :ref:`bool<class_bool>` **privacy/collected_data/phone_number/used_for_tracking** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/phone_number/used_for_tracking>`
 
-Indicates whether your app uses phone numbers for tracking.
+Указывает, использует ли ваше приложение номера телефонов для отслеживания.
 
 .. rst-class:: classref-item-separator
 
@@ -2301,7 +2301,7 @@ Indicates whether your app uses phone numbers for tracking.
 
 :ref:`bool<class_bool>` **privacy/collected_data/physical_address/collected** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/physical_address/collected>`
 
-Indicates whether your app collects physical addresses.
+Указывает, собирает ли ваше приложение физические адреса.
 
 .. rst-class:: classref-item-separator
 
@@ -2313,7 +2313,7 @@ Indicates whether your app collects physical addresses.
 
 :ref:`int<class_int>` **privacy/collected_data/physical_address/collection_purposes** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/physical_address/collection_purposes>`
 
-The reasons your app collects physical addresses. See `Describing data use in privacy manifests <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
+Причины, по которым ваше приложение собирает физические адреса. См. раздел `«Описание использования данных в манифестах конфиденциальности» <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_data_use_in_privacy_manifests>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -2325,7 +2325,7 @@ The reasons your app collects physical addresses. See `Describing data use in pr
 
 :ref:`bool<class_bool>` **privacy/collected_data/physical_address/linked_to_user** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/physical_address/linked_to_user>`
 
-Indicates whether your app links physical addresses to the user's identity.
+Указывает, связывает ли ваше приложение физические адреса с личностью пользователя.
 
 .. rst-class:: classref-item-separator
 
@@ -2337,7 +2337,7 @@ Indicates whether your app links physical addresses to the user's identity.
 
 :ref:`bool<class_bool>` **privacy/collected_data/physical_address/used_for_tracking** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/collected_data/physical_address/used_for_tracking>`
 
-Indicates whether your app uses physical addresses for tracking.
+Указывает, использует ли ваше приложение физические адреса для отслеживания.
 
 .. rst-class:: classref-item-separator
 
@@ -2637,7 +2637,7 @@ Indicates whether your app uses physical addresses for tracking.
 
 :ref:`int<class_int>` **privacy/disk_space_access_reasons** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/disk_space_access_reasons>`
 
-The reasons your app uses free disk space API. See `Describing use of required reason API <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
+Причины, по которым ваше приложение использует API для получения сведений о свободном дисковом пространстве. См. раздел `«Описание использования API, требующих обоснования» (Describing use of required reason API) <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -2649,7 +2649,7 @@ The reasons your app uses free disk space API. See `Describing use of required r
 
 :ref:`int<class_int>` **privacy/file_timestamp_access_reasons** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/file_timestamp_access_reasons>`
 
-The reasons your app uses file timestamp/metadata API. See `Describing use of required reason API <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
+Причины, по которым ваше приложение использует API для работы с временными метками или метаданными файлов. См. раздел `«Описание использования API, требующих обоснования» (Describing use of required reason API) <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -2661,7 +2661,7 @@ The reasons your app uses file timestamp/metadata API. See `Describing use of re
 
 :ref:`String<class_String>` **privacy/hand_tracking_usage_description** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/hand_tracking_usage_description>`
 
-A message displayed when requesting access to hand tracking on visionOS (in English).
+Сообщение, отображаемое при запросе доступа к отслеживанию рук в visionOS (на английском языке).
 
 .. rst-class:: classref-item-separator
 
@@ -2673,7 +2673,7 @@ A message displayed when requesting access to hand tracking on visionOS (in Engl
 
 :ref:`Dictionary<class_Dictionary>` **privacy/hand_tracking_usage_description_localized** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/hand_tracking_usage_description_localized>`
 
-A message displayed when requesting access to hand tracking on visionOS (localized).
+Сообщение, отображаемое при запросе доступа к отслеживанию рук в visionOS (локализованное).
 
 .. rst-class:: classref-item-separator
 
@@ -2733,7 +2733,7 @@ A message displayed when requesting access to hand tracking on visionOS (localiz
 
 :ref:`int<class_int>` **privacy/system_boot_time_access_reasons** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/system_boot_time_access_reasons>`
 
-The reasons your app uses system boot time / absolute time API. See `Describing use of required reason API <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
+Причины, по которым ваше приложение использует API для получения времени с момента загрузки системы / абсолютного времени. См. `Описание использования API, требующих обоснования (Required Reason API) <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
 
 .. rst-class:: classref-item-separator
 
@@ -2775,7 +2775,7 @@ The reasons your app uses system boot time / absolute time API. See `Describing 
 
 :ref:`int<class_int>` **privacy/user_defaults_access_reasons** :ref:`🔗<class_EditorExportPlatformVisionOS_property_privacy/user_defaults_access_reasons>`
 
-The reasons your app uses user defaults API. See `Describing use of required reason API <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
+Причины, по которым ваше приложение использует API User Defaults. См. `Описание использования API, требующих обоснования (Required Reason API) <https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api>`__.
 
 .. rst-class:: classref-item-separator
 

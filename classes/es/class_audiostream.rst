@@ -23,13 +23,13 @@ Base class for audio streams. Audio streams are used for sound effects and music
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
-- `Demo de Generador de Audio <https://godotengine.org/asset-library/asset/2759>`__
+- `Demo de generador de audio <https://store.godotengine.org/asset/godot-foundation/audio-generator-demo/>`__
 
-- `Demo de Grabación de Audio con Micrófono <https://godotengine.org/asset-library/asset/2760>`__
+- `Demo de grabación de audio con micrófono <https://store.godotengine.org/asset/godot-foundation/audio-mic-record-demo/>`__
 
-- `Demo de Visualizador de Espectro de Audio <https://godotengine.org/asset-library/asset/2762>`__
+- `Demo de visualizador de espectro de audio <https://store.godotengine.org/asset/godot-foundation/audio-spectrum-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

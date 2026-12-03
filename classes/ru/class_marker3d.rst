@@ -14,7 +14,7 @@ Marker3D
 Описание
 ----------------
 
-Generic 3D position hint for editing. This is like a plain :ref:`Node3D<class_Node3D>`, but it displays as a cross in the 3D editor.
+Универсальный вспомогательный элемент для указания позиции в 3D-пространстве (используется при редактировании). По сути, это обычный :ref:`Node3D<class_Node3D>`, который в 3D-редакторе отображается в виде перекрестия.
 
 .. rst-class:: classref-reftable-group
 

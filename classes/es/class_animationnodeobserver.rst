@@ -11,7 +11,7 @@ AnimationNodeObserver
 
 **Heredado por:** :ref:`AnimationNodeObserverBlendSpace<class_AnimationNodeObserverBlendSpace>`, :ref:`AnimationNodeObserverOneShot<class_AnimationNodeObserverOneShot>`, :ref:`AnimationNodeObserverTransition<class_AnimationNodeObserverTransition>`
 
-Base class for observer types which relay :ref:`AnimationNode<class_AnimationNode>` events for a particular :ref:`AnimationTree<class_AnimationTree>` node.
+Clase base para los tipos de observadores que retransmiten eventos de :ref:`AnimationNode<class_AnimationNode>` correspondientes a un nodo :ref:`AnimationTree<class_AnimationTree>` específico.
 
 .. rst-class:: classref-reftable-group
 

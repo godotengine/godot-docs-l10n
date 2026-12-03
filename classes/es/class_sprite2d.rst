@@ -21,7 +21,7 @@ Un nodo que muestra una textura 2D. La textura mostrada puede ser una región de
 Tutoriales
 --------------------
 
-- `Demo de Instanciación <https://godotengine.org/asset-library/asset/2716>`__
+- `Demo de instanciación <https://store.godotengine.org/asset/godot-foundation/instancing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

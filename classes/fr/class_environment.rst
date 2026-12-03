@@ -35,9 +35,9 @@ Tutoriels
 
 - :doc:`Éclairage HDR <../tutorials/3d/high_dynamic_range>`
 
-- `Démo de test des matériaux 3D <https://godotengine.org/asset-library/asset/2742>`__
+- `Démo de test des matériaux 3D <https://store.godotengine.org/asset/godot-foundation/material-testers-demo/>`__
 
-- `Démo de tir à la troisième personne (TPS) <https://godotengine.org/asset-library/asset/2710>`__
+- `Démo de tir à la troisième personne (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

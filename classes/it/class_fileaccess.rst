@@ -68,7 +68,7 @@ Tutorial
 
 - :doc:`API di serializzazione binaria <../tutorials/io/binary_serialization_api>`
 
-- `Demo di voxel 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

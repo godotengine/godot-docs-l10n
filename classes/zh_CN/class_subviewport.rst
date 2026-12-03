@@ -31,17 +31,17 @@ SubViewport
 
 - :doc:`Viewport 和画布变换 <../tutorials/2d/2d_transforms>`
 
-- `3D 视口中的 GUI 演示 <https://godotengine.org/asset-library/asset/2807>`__
+- `3D 视口中的 GUI 演示 <https://store.godotengine.org/asset/godot-foundation/gui-in-3d-demo/>`__
 
-- `2D 视口中的 3D 演示 <https://godotengine.org/asset-library/asset/2804>`__
+- `2D 视口中的 3D 演示 <https://store.godotengine.org/asset/godot-foundation/viewport-3d-in-2d-demo/>`__
 
-- `3D 视口中的 2D 演示 <https://godotengine.org/asset-library/asset/2803>`__
+- `3D 视口中的 2D 演示 <https://store.godotengine.org/asset/godot-foundation/viewport-2d-in-3d-demo/>`__
 
-- `屏幕捕捉演示 <https://godotengine.org/asset-library/asset/2808>`__
+- `屏幕捕捉演示 <https://store.godotengine.org/asset/godot-foundation/screen-capture-demo/>`__
 
-- `动态分屏演示 <https://godotengine.org/asset-library/asset/2806>`__
+- `动态分屏演示 <https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/>`__
 
-- `3D 分辨率缩放演示 <https://godotengine.org/asset-library/asset/2805>`__
+- `3D 分辨率缩放演示 <https://store.godotengine.org/asset/godot-foundation/viewport-3d-resolution-scaling-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

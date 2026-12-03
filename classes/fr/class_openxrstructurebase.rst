@@ -9,7 +9,7 @@ OpenXRStructureBase
 
 **Hérité par :** :ref:`OpenXRSpatialContextPersistenceConfig<class_OpenXRSpatialContextPersistenceConfig>`
 
-Object for storing OpenXR structure data.
+Objet pour stocker des données de structure OpenXR.
 
 .. rst-class:: classref-introduction-group
 

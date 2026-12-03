@@ -48,7 +48,7 @@ Para eliminar un punto de la cuadrícula de búsqueda de trayectos, debes establ
 Tutoriales
 --------------------
 
-- `Demo de Navegación basada en cuadrícula con AStarGrid2D <https://godotengine.org/asset-library/asset/2723>`__
+- `Demo de Navegación basada en cuadrícula con AStarGrid2D <https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

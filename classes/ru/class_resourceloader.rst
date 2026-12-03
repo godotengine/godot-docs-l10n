@@ -27,9 +27,9 @@ ResourceLoader
 Обучающие материалы
 --------------------------------------
 
-- `Демонстрация многопоточной загрузки <https://godotengine.org/asset-library/asset/2778>`__
+- `Демонстрация многопоточной загрузки <https://store.godotengine.org/asset/godot-foundation/threaded-loading-demo/>`__
 
-- `Демонстрация тестирования операционной системы <https://godotengine.org/asset-library/asset/2789>`__
+- `Демонстрация тестирования операционной системы <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 
@@ -262,7 +262,7 @@ enum **CacheMode**: :ref:`🔗<enum_ResourceLoader_CacheMode>`
 
 :ref:`String<class_String>` **get_resource_type**\ (\ path\: :ref:`String<class_String>`\ ) :ref:`🔗<class_ResourceLoader_method_get_resource_type>`
 
-Returns the resource type associated with a given resource path.
+Возвращает тип ресурса, связанный с заданным путем к ресурсу.
 
 .. rst-class:: classref-item-separator
 

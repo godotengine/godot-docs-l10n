@@ -357,9 +357,9 @@ enum **InterpolationType**: :ref:`🔗<enum_Animation_InterpolationType>`
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_CUBIC** = ``2``
 
-Cubic interpolation. This looks smoother than linear interpolation, but is more expensive to interpolate. Stick to :ref:`INTERPOLATION_LINEAR<class_Animation_constant_INTERPOLATION_LINEAR>` for complex 3D animations imported from external software, even if it requires using a higher animation framerate in return.
+三次插值。这看起来比线性插值更平滑，但插值成本更高。对于从外部软件导入的复杂 3D 动画，坚持使用 :ref:`INTERPOLATION_LINEAR<class_Animation_constant_INTERPOLATION_LINEAR>`\ ，即使它需要使用更高的动画帧率作为回报。
 
-\ **Note:** If the last and first keys have different values and are close to the ends of the track, a huge overshoot in interpolation may occur if :ref:`track_set_interpolation_loop_wrap()<class_Animation_method_track_set_interpolation_loop_wrap>` is set to ``true``.
+\ **注意：**\ 如果首尾关键帧的数值不同且接近轨道的末端，则当 :ref:`track_set_interpolation_loop_wrap()<class_Animation_method_track_set_interpolation_loop_wrap>` 设置为 ``true`` 时，可能会出现插值过冲的情况。
 
 .. _class_Animation_constant_INTERPOLATION_LINEAR_ANGLE:
 
@@ -387,7 +387,7 @@ Cubic interpolation. This looks smoother than linear interpolation, but is more 
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_MAKIMA** = ``5``
 
-Modified Akima interpolation. Like :ref:`INTERPOLATION_CUBIC<class_Animation_constant_INTERPOLATION_CUBIC>`, this produces a smooth curve through the keys, but it overshoots less and stays flat where three or more adjacent keys have the same value. It uses two keys on each side of the current segment, so it is slightly more expensive than cubic interpolation.
+改进的 Akima 插值。与 :ref:`INTERPOLATION_CUBIC<class_Animation_constant_INTERPOLATION_CUBIC>` 类似，它会在关键帧之间生成一条平滑的曲线，但过冲更小，并且在三个或更多相邻关键帧具有相同值的地方保持平坦。它在当前段的每一侧使用两个关键帧，因此比三次插值开销略大。
 
 .. _class_Animation_constant_INTERPOLATION_MAKIMA_ANGLE:
 
@@ -395,9 +395,9 @@ Modified Akima interpolation. Like :ref:`INTERPOLATION_CUBIC<class_Animation_con
 
 :ref:`InterpolationType<enum_Animation_InterpolationType>` **INTERPOLATION_MAKIMA_ANGLE** = ``6``
 
-Modified Akima interpolation with shortest path rotation.
+具有最短路径旋转的改进的 Akima 插值。
 
-\ **Note:** The result value is always normalized and may not match the key value.
+\ **注意：**\ 结果值总是归一化的，可能与关键帧的值不匹配。
 
 .. rst-class:: classref-item-separator
 
@@ -908,9 +908,9 @@ enum **FindMode**: :ref:`🔗<enum_Animation_FindMode>`
 
 :ref:`float<class_float>` **blend_shape_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_blend_shape_track_interpolate>`
 
-Returns the interpolated blend shape value at the given time (in seconds). The ``track_idx`` must be the index of a blend shape track.
+返回位于给定时间（以秒为单位）的插值后的混合形状值。\ ``track_idx`` 必须是混合形状轨道的索引。
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **注意：**\ 如果 ``backward`` 为 ``true``\ ，则会按反向时间轴获取关键帧。另见 :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -1116,9 +1116,9 @@ Returns the interpolated blend shape value at the given time (in seconds). The `
 
 :ref:`Vector3<class_Vector3>` **position_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_position_track_interpolate>`
 
-Returns the interpolated position value at the given time (in seconds). The ``track_idx`` must be the index of a 3D position track.
+返回位于给定时间（以秒为单位）的插值后的位置值。\ ``track_idx`` 必须是 3D 位置轨道的索引。
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **注意：**\ 如果 ``backward`` 为 ``true``\ ，则会按反向时间轴获取关键帧。另见 :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -1166,9 +1166,9 @@ Returns the interpolated position value at the given time (in seconds). The ``tr
 
 :ref:`Quaternion<class_Quaternion>` **rotation_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_rotation_track_interpolate>`
 
-Returns the interpolated rotation value at the given time (in seconds). The ``track_idx`` must be the index of a 3D rotation track.
+返回位于给定时间（以秒为单位）的插值后的旋转值。\ ``track_idx`` 必须是 3D 旋转轨道的索引。
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **注意：**\ 如果 ``backward`` 为 ``true``\ ，则会按反向时间轴获取关键帧。另见 :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -1192,9 +1192,9 @@ Returns the interpolated rotation value at the given time (in seconds). The ``tr
 
 :ref:`Vector3<class_Vector3>` **scale_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_scale_track_interpolate>`
 
-Returns the interpolated scale value at the given time (in seconds). The ``track_idx`` must be the index of a 3D scale track.
+返回位于给定时间（以秒为单位）的插值后的缩放值。\ ``track_idx`` 必须是 3D 缩放轨道的索引。
 
-\ **Note:** If ``backward`` is ``true``, the keys are retrieved on the reversed timeline. See also :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`.
+\ **注意：**\ 如果 ``backward`` 为 ``true``\ ，则会按反向时间轴获取关键帧。另见\ :ref:`value_track_interpolate()<class_Animation_method_value_track_interpolate>`\ 。
 
 .. rst-class:: classref-item-separator
 
@@ -1464,9 +1464,9 @@ Returns the interpolated scale value at the given time (in seconds). The ``track
 
 |void| **track_set_interpolation_loop_wrap**\ (\ track_idx\: :ref:`int<class_int>`, interpolation\: :ref:`bool<class_bool>`\ ) :ref:`🔗<class_Animation_method_track_set_interpolation_loop_wrap>`
 
-If ``true``, the track at ``track_idx`` wraps the interpolation loop.
+如果为 ``true``\ ，则索引为 ``track_idx`` 的轨道将进行循环插值。
 
-\ **Note:** If ``interpolation`` is ``true``, the animation interpolates between the last and first key of the track. If the last key is placed exactly at the end of the animation, it is ignored as being placed outside the looped animation range.
+\ **注意：**\ 如果 ``interpolation`` 为 ``true``\ ，动画会在该轨道的最后一个关键帧与第一个关键帧之间进行插值。如果最后一个关键帧恰好位于动画的末尾，它将被视为处于循环动画范围之外而被忽略。
 
 .. rst-class:: classref-item-separator
 
@@ -1564,11 +1564,11 @@ If ``true``, the track at ``track_idx`` wraps the interpolation loop.
 
 :ref:`Variant<class_Variant>` **value_track_interpolate**\ (\ track_idx\: :ref:`int<class_int>`, time_sec\: :ref:`float<class_float>`, backward\: :ref:`bool<class_bool>` = false\ ) |const| :ref:`🔗<class_Animation_method_value_track_interpolate>`
 
-Returns the interpolated value at the given time (in seconds). The ``track_idx`` must be the index of a value track.
+返回给定时间点（单位为秒）的插值结果。\ ``track_idx`` 必须是某个数值轨道的索引。
 
-If ``backward`` is ``true``, the keys are retrieved on the reversed timeline, so the base key is the key after ``time_sec``. This changes the result only for :ref:`UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` and :ref:`INTERPOLATION_NEAREST<class_Animation_constant_INTERPOLATION_NEAREST>`; the other interpolation types give the same result as forward.
+如果 ``backward`` 为 ``true``\ ，则会基于反向的时间轴来获取关键帧，这意味着基准关键帧将变为 ``time_sec`` 之后的那一帧。该设置只会影响 :ref:`UPDATE_DISCRETE<class_Animation_constant_UPDATE_DISCRETE>` 和 :ref:`INTERPOLATION_NEAREST<class_Animation_constant_INTERPOLATION_NEAREST>` 模式下的结果；对于其他插值类型，其结果与正向一致。
 
-\ **Note:** :ref:`AnimationMixer<class_AnimationMixer>` always passes ``false`` for continuous tracks with playback API.
+\ **注意：**\ 在使用播放 API 时，\ :ref:`AnimationMixer<class_AnimationMixer>` 对于连续轨道始终会传入 ``false``\ 。
 
 .. rst-class:: classref-item-separator
 

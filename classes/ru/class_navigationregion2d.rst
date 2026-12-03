@@ -153,7 +153,7 @@ NavigationRegion2D
 - |void| **set_enter_cost**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_enter_cost**\ (\ )
 
-When pathfinding enters this region's navigation mesh from another region's navigation mesh, this property's value is added to the path distance used to determine the shortest path.
+Когда при поиске пути осуществляется переход из навигационной сетки одного региона в навигационную сетку другого, значение этого свойства прибавляется к расстоянию, используемому для определения кратчайшего пути.
 
 .. rst-class:: classref-item-separator
 

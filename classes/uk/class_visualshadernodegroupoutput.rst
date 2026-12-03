@@ -7,14 +7,14 @@ VisualShaderNodeGroupOutput
 
 **Успадковує:** :ref:`VisualShaderNode<class_VisualShaderNode>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Represents the output ports of a :ref:`VisualShaderGroup<class_VisualShaderGroup>` within its graph.
+Представляє вихідні порти :ref:`VisualShaderGroup<class_VisualShaderGroup>` у його графі.
 
 .. rst-class:: classref-introduction-group
 
 Опис
 --------
 
-This node is automatically created inside each :ref:`VisualShaderGroup<class_VisualShaderGroup>`. It has no output ports and its input ports correspond to the output ports defined on the parent :ref:`VisualShaderGroup<class_VisualShaderGroup>`.
+Цей вузол автоматично створюється всередині кожної :ref:`VisualShaderGroup<class_VisualShaderGroup>`. Він не має вихідних портів, а його вхідні порти відповідають вихідним портам, визначеним у батьківській :ref:`VisualShaderGroup<class_VisualShaderGroup>`.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

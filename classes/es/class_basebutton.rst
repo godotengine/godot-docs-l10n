@@ -442,7 +442,7 @@ Se llama cuando se presiona el botón. Si necesitas saber el estado de pulsació
 
 |void| **_toggled**\ (\ toggled_on\: :ref:`bool<class_bool>`\ ) |virtual| :ref:`🔗<class_BaseButton_private_method__toggled>`
 
-Se llama cuando se cambia el estado del botón(Activado/Desactivado) (sólo si :ref:`toggle_mode<class_BaseButton_property_toggle_mode>` está activo).
+Se llama cuando se alterna el estado del botón (solo si :ref:`toggle_mode<class_BaseButton_property_toggle_mode>` está activo).
 
 .. rst-class:: classref-item-separator
 
@@ -478,9 +478,9 @@ Devuelve ``true`` si el ratón ha entrado en el botón y no lo ha dejado todaví
 
 |void| **press**\ (\ ) :ref:`🔗<class_BaseButton_method_press>`
 
-Presses the button. This causes the corresponding virtual method to be called and the corresponding signal to be emitted, depending on :ref:`toggle_mode<class_BaseButton_property_toggle_mode>`. If :ref:`disabled<class_BaseButton_property_disabled>` is ``true``, nothing happens.
+Pulsa el botón. Esto hace que se llame al método virtual correspondiente y se emita la señal correspondiente, dependiendo de :ref:`toggle_mode<class_BaseButton_property_toggle_mode>`. Si :ref:`disabled<class_BaseButton_property_disabled>` es ``true``, no ocurre nada.
 
-\ **Note:** This method does not change the visual state of the button and does not grab focus to the button.
+\ **Nota:** Este método no cambia el estado visual del botón ni le da el foco.
 
 .. rst-class:: classref-item-separator
 
@@ -511,7 +511,7 @@ Descripciones de las propiedades del tema
 
 :ref:`int<class_int>` **click_margin** = ``0`` :ref:`🔗<class_BaseButton_theme_constant_click_margin>`
 
-Defines the margin around the button's area that still counts as a valid click. This is useful to make it easier to click small buttons.
+Define el margen alrededor del área del botón que sigue considerándose una zona de clic válida. Esto resulta útil para facilitar el clic en botones pequeños.
 
 .. rst-class:: classref-item-separator
 
@@ -523,7 +523,7 @@ Defines the margin around the button's area that still counts as a valid click. 
 
 :ref:`AudioStream<class_AudioStream>` **focus_sound** :ref:`🔗<class_BaseButton_theme_sound_focus_sound>`
 
-Played when this **BaseButton** receives keyboard or gamepad-induced focus. Mouse or touch-induced focus does not play a focus sound.
+Se reproduce cuando este **BaseButton** recibe el foco mediante el teclado o un mando. El foco obtenido mediante el ratón o la pantalla táctil no reproduce ningún sonido.
 
 .. rst-class:: classref-item-separator
 

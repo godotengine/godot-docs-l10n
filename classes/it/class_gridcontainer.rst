@@ -25,7 +25,7 @@ Tutorial
 
 - :doc:`Utilizzo dei Container <../tutorials/ui/gui_containers>`
 
-- `Demo di test di sistema operativo <https://godotengine.org/asset-library/asset/2789>`__
+- `Demo di test di sistema operativo <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -9,7 +9,7 @@ LineBase3D
 
 **Наследуется от:** :ref:`Trail3D<class_Trail3D>`
 
-A base class to draw a 3D line in space.
+Базовый класс для отрисовки 3D-линии в пространстве.
 
 .. rst-class:: classref-section-separator
 
@@ -32,7 +32,7 @@ enum **MeshAlignment**: :ref:`🔗<enum_LineBase3D_MeshAlignment>`
 
 :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **MESH_ALIGNMENT_LOCAL** = ``0``
 
-Align the line normal to the local Y axis of the line node.
+Сориентируйте линию так, чтобы она была перпендикулярна локальной оси Y узла линии.
 
 .. _class_LineBase3D_constant_MESH_ALIGNMENT_BILLBOARD:
 
@@ -40,9 +40,9 @@ Align the line normal to the local Y axis of the line node.
 
 :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **MESH_ALIGNMENT_BILLBOARD** = ``1``
 
-Align the normal of each section of the LineBase3D to face the camera.
+Сориентируйте нормаль каждого сегмента LineBase3D так, чтобы она была направлена в сторону камеры.
 
-See also :ref:`SpriteBase3D.billboard<class_SpriteBase3D_property_billboard>` and :ref:`BillboardMode<enum_BaseMaterial3D_BillboardMode>`
+См. также :ref:`SpriteBase3D.billboard<class_SpriteBase3D_property_billboard>` и :ref:`BillboardMode<enum_BaseMaterial3D_BillboardMode>`
 
 .. _class_LineBase3D_constant_MESH_ALIGNMENT_MAX:
 
@@ -50,7 +50,7 @@ See also :ref:`SpriteBase3D.billboard<class_SpriteBase3D_property_billboard>` an
 
 :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` **MESH_ALIGNMENT_MAX** = ``2``
 
-Represents the size of the :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>` enum.
+Определяет размер перечисления :ref:`MeshAlignment<enum_LineBase3D_MeshAlignment>`.
 
 .. rst-class:: classref-item-separator
 
@@ -68,7 +68,7 @@ enum **TilingMode**: :ref:`🔗<enum_LineBase3D_TilingMode>`
 
 :ref:`TilingMode<enum_LineBase3D_TilingMode>` **TILING_MODE_STRETCH** = ``0``
 
-Assign UVs from ``0`` to ``1`` across the length of the line.
+Назначьте UV-координаты в диапазоне от ``0`` до ``1`` вдоль всей длины линии.
 
 .. _class_LineBase3D_constant_TILING_MODE_TILE:
 
@@ -76,7 +76,7 @@ Assign UVs from ``0`` to ``1`` across the length of the line.
 
 :ref:`TilingMode<enum_LineBase3D_TilingMode>` **TILING_MODE_TILE** = ``1``
 
-Assign UVs from ``0`` to current length, across the length of the line.
+Назначьте UV-координаты в диапазоне от ``0`` до текущей длины, распределив их вдоль линии.
 
 .. _class_LineBase3D_constant_TILING_MAX:
 
@@ -84,7 +84,7 @@ Assign UVs from ``0`` to current length, across the length of the line.
 
 :ref:`TilingMode<enum_LineBase3D_TilingMode>` **TILING_MAX** = ``2``
 
-Represents the size of the :ref:`TilingMode<enum_LineBase3D_TilingMode>` enum.
+Определяет размер перечисления :ref:`TilingMode<enum_LineBase3D_TilingMode>`.
 
 .. rst-class:: classref-item-separator
 
@@ -102,7 +102,7 @@ enum **MaterialMode**: :ref:`🔗<enum_LineBase3D_MaterialMode>`
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_MIX** = ``0``
 
-Assign a built-in mix material to the line.
+Назначьте линии встроенный смешанный материал.
 
 .. _class_LineBase3D_constant_MATERIAL_MODE_ADD:
 
@@ -110,7 +110,7 @@ Assign a built-in mix material to the line.
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_ADD** = ``1``
 
-Assign a built-in additive material to the line.
+Назначьте линии встроенный аддитивный материал.
 
 .. _class_LineBase3D_constant_MATERIAL_MODE_CUSTOM:
 
@@ -118,7 +118,7 @@ Assign a built-in additive material to the line.
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_CUSTOM** = ``2``
 
-Assign a custom material to the line.
+Назначьте линии пользовательский материал.
 
 .. _class_LineBase3D_constant_MATERIAL_MODE_MAX:
 
@@ -126,7 +126,7 @@ Assign a custom material to the line.
 
 :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` **MATERIAL_MODE_MAX** = ``3``
 
-Represents the size of the :ref:`MaterialMode<enum_LineBase3D_MaterialMode>` enum.
+Определяет размер перечисления :ref:`MaterialMode<enum_LineBase3D_MaterialMode>`.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

@@ -7,21 +7,21 @@ AudioStreamSynchronized
 
 **Hereda:** :ref:`AudioStream<class_AudioStream>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Flujo que puede contener sub-flujos, los cuales se reproducirán de manera sincronizada.
+Flujo que puede contener subflujos, los cuales se reproducirán de manera sincronizada.
 
 .. rst-class:: classref-introduction-group
 
 Descripción
 ----------------------
 
-Este es un flujo que puede contener sub-flujos, los cuales se reproducirán de manera sincronizada. Los flujos comienzan exactamente al mismo tiempo al presionar reproducir, y terminarán cuando finalice el último de ellos. Si uno de los sub-flujos se repite en bucle, la reproducción continuará.
+Este es un flujo que puede contener subflujos, los cuales se reproducirán de manera sincronizada. Los flujos comienzan exactamente al mismo tiempo al presionar reproducir, y terminarán cuando finalice el último de ellos. Si uno de los subflujos se repite en bucle, la reproducción continuará.
 
 .. rst-class:: classref-introduction-group
 
 Tutoriales
 --------------------
 
-- :doc:`Corriente de Audio <../tutorials/audio/audio_streams>`
+- :doc:`Flujos de audio <../tutorials/audio/audio_streams>`
 
 .. rst-class:: classref-reftable-group
 

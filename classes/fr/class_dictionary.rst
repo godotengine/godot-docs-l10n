@@ -236,9 +236,9 @@ Tutoriels
 
 - `Les bases de GDScript : Les dictionnaires <../tutorials/scripting/gdscript/gdscript_basics.html#dictionary>`__
 
-- `Démo voxel 3D <https://godotengine.org/asset-library/asset/2755>`__
+- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
-- `Démo de test de système d'exploitation <https://godotengine.org/asset-library/asset/2789>`__
+- `Démo de test de système d'exploitation <https://store.godotengine.org/asset/godot-foundation/operating-system-testing-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

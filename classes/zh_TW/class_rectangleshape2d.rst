@@ -23,9 +23,9 @@ RectangleShape2D
 教學
 ----
 
-- `2D Pong 範例 <https://godotengine.org/asset-library/asset/2728>`__
+- `2D Pong 範例 <https://store.godotengine.org/asset/godot-foundation/pong-with-gdscript-demo/>`__
 
-- `2D 運動學角色演示 <https://godotengine.org/asset-library/asset/2719>`__
+- `2D 運動學角色演示 <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

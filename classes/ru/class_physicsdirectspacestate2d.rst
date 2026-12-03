@@ -94,11 +94,11 @@ PhysicsDirectSpaceState2D
 
 :ref:`bool<class_bool>` **cast_motion_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsCastMotionResult2D<class_PhysicsCastMotionResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_cast_motion_into>`
 
-Checks how far a :ref:`Shape2D<class_Shape2D>` can move without colliding. All the parameters for the query, including the shape and the motion, are supplied through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object.
+Проверяет, на какое расстояние может переместиться объект :ref:`Shape2D<class_Shape2D>` без возникновения столкновений. Все параметры запроса, включая саму фигуру и её движение, передаются через объект :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`.
 
-If the query is successful, this method returns ``true`` and writes the motion results into the :ref:`PhysicsCastMotionResult2D<class_PhysicsCastMotionResult2D>` object passed in ``result``. If no collision occurs, it returns ``false``.
+Если запрос выполнен успешно, метод возвращает ``true``, а результаты перемещения записываются в объект :ref:`PhysicsCastMotionResult2D<class_PhysicsCastMotionResult2D>`, переданный в параметре ``result``. Если столкновений не происходит, метод возвращает ``false``.
 
-\ **Note:** Any :ref:`Shape2D<class_Shape2D>`\ s that the shape is already colliding with e.g. inside of, will be ignored. Use :ref:`collide_shape_into()<class_PhysicsDirectSpaceState2D_method_collide_shape_into>` to determine the :ref:`Shape2D<class_Shape2D>`\ s that the shape is already colliding with.
+\ **Примечание:** Объекты :ref:`Shape2D<class_Shape2D>`, с которыми фигура уже сталкивается (например, если она находится внутри них), будут проигнорированы. Чтобы определить, с какими объектами :ref:`Shape2D<class_Shape2D>` фигура уже сталкивается, используйте метод :ref:`collide_shape_into()<class_PhysicsDirectSpaceState2D_method_collide_shape_into>`.
 
 .. rst-class:: classref-item-separator
 
@@ -124,11 +124,11 @@ If the query is successful, this method returns ``true`` and writes the motion r
 
 :ref:`bool<class_bool>` **collide_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_collide_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object, against the space.
+Проверяет наличие пересечений фигуры (заданной с помощью объекта :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`) с пространством.
 
-If intersections are found, this method returns ``true`` and writes the collision points into the :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Если пересечения обнаружены, метод возвращает ``true``, а точки столкновения записывает в объект :ref:`PhysicsCollideShapeResult2D<class_PhysicsCollideShapeResult2D>`, переданный в параметре ``result``. Если пересечения не найдены, метод возвращает ``false``.
 
-The number of returned results can be limited using :ref:`PhysicsCollideShapeResult2D.max_collisions<class_PhysicsCollideShapeResult2D_property_max_collisions>`, to reduce the processing time.
+Количество возвращаемых результатов можно ограничить с помощью :ref:`PhysicsCollideShapeResult2D.max_collisions<class_PhysicsCollideShapeResult2D_property_max_collisions>`, чтобы сократить время обработки.
 
 .. rst-class:: classref-item-separator
 
@@ -166,9 +166,9 @@ The number of returned results can be limited using :ref:`PhysicsCollideShapeRes
 
 :ref:`bool<class_bool>` **get_rest_info_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsGetRestInfoResult2D<class_PhysicsGetRestInfoResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_get_rest_info_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object, against the space.
+Проверяет пересечения фигуры, заданной объектом :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, с объектами в пространстве.
 
-If the shape collides with one or more shapes, this method returns ``true`` and writes the nearest collision information into the :ref:`PhysicsGetRestInfoResult2D<class_PhysicsGetRestInfoResult2D>` object passed in ``result``. If no collisions occur, it returns ``false``.
+Если фигура сталкивается с одним или несколькими объектами, метод возвращает ``true`` и записывает информацию о ближайшем столкновении в объект :ref:`PhysicsGetRestInfoResult2D<class_PhysicsGetRestInfoResult2D>`, переданный в параметре ``result``. Если столкновений нет, метод возвращает ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -204,13 +204,13 @@ If the shape collides with one or more shapes, this method returns ``true`` and 
 
 :ref:`bool<class_bool>` **intersect_point_into**\ (\ parameters\: :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`, result\: :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_point_into>`
 
-Checks whether a point is inside any solid shape. Position and other parameters are defined through :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`.
+Проверяет, находится ли точка внутри какой-либо сплошной фигуры. Положение и другие параметры задаются с помощью :ref:`PhysicsPointQueryParameters2D<class_PhysicsPointQueryParameters2D>`.
 
-If one or more shapes overlap the point, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>` object passed in ``result``. If no intersections are found, it returns ``false``.
+Если точка оказывается внутри одной или нескольких фигур, метод возвращает ``true``, а данные о пересечении записываются в объект :ref:`PhysicsIntersectPointResult2D<class_PhysicsIntersectPointResult2D>`, переданный в параметре ``result``. Если пересечений не обнаружено, метод возвращает ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectPointResult2D.max_intersections<class_PhysicsIntersectPointResult2D_property_max_intersections>`, to reduce the processing time.
+Количество пересечений можно ограничить с помощью :ref:`PhysicsIntersectPointResult2D.max_intersections<class_PhysicsIntersectPointResult2D_property_max_intersections>`, чтобы сократить время обработки.
 
-\ **Note:** :ref:`ConcavePolygonShape2D<class_ConcavePolygonShape2D>`\ s and :ref:`CollisionPolygon2D<class_CollisionPolygon2D>`\ s in ``Segments`` build mode are not solid shapes. Therefore, they will not be detected.
+\ **Примечание:** Объекты :ref:`ConcavePolygonShape2D<class_ConcavePolygonShape2D>`, а также :ref:`CollisionPolygon2D<class_CollisionPolygon2D>` в режиме построения ``Segments``, не являются сплошными фигурами. Поэтому они не будут обнаружены.
 
 .. rst-class:: classref-item-separator
 
@@ -248,9 +248,9 @@ The number of intersections can be limited using :ref:`PhysicsIntersectPointResu
 
 :ref:`bool<class_bool>` **intersect_ray_into**\ (\ parameters\: :ref:`PhysicsRayQueryParameters2D<class_PhysicsRayQueryParameters2D>`, result\: :ref:`PhysicsIntersectRayResult2D<class_PhysicsIntersectRayResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_ray_into>`
 
-Intersects a ray in a given space. Ray position and other parameters are defined through :ref:`PhysicsRayQueryParameters2D<class_PhysicsRayQueryParameters2D>`.
+Выполняет пересечение луча в заданном пространстве. Положение луча и другие параметры определяются с помощью :ref:`PhysicsRayQueryParameters2D<class_PhysicsRayQueryParameters2D>`.
 
-If the ray hits a shape, this method returns ``true`` and writes the intersection information into the :ref:`PhysicsIntersectRayResult2D<class_PhysicsIntersectRayResult2D>` object passed in ``result``. If nothing is hit, it returns ``false``.
+Если луч пересекает какую-либо фигуру, метод возвращает ``true`` и записывает информацию о пересечении в объект :ref:`PhysicsIntersectRayResult2D<class_PhysicsIntersectRayResult2D>`, переданный в параметре ``result``. Если пересечений нет, метод возвращает ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -284,11 +284,11 @@ If the ray hits a shape, this method returns ``true`` and writes the intersectio
 
 :ref:`bool<class_bool>` **intersect_shape_into**\ (\ parameters\: :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`, result\: :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>`\ ) :ref:`🔗<class_PhysicsDirectSpaceState2D_method_intersect_shape_into>`
 
-Checks the intersections of a shape, given through a :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>` object, against the space.
+Проверяет пересечения фигуры (заданной с помощью объекта :ref:`PhysicsShapeQueryParameters2D<class_PhysicsShapeQueryParameters2D>`) с объектами в пространстве.
 
-If one or more shapes are found to intersect, this method returns ``true`` and writes the intersection data into the :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>` object passed in ``result``. If no shapes are found to intersect, it returns ``false``.
+Если обнаружено одно или несколько пересечений, метод возвращает ``true``, а данные о пересечениях записывает в объект :ref:`PhysicsIntersectShapeResult2D<class_PhysicsIntersectShapeResult2D>`, переданный в параметре ``result``. Если пересечений не найдено, метод возвращает ``false``.
 
-The number of intersections can be limited using :ref:`PhysicsIntersectShapeResult2D.max_intersections<class_PhysicsIntersectShapeResult2D_property_max_intersections>`, to reduce the processing time.
+Количество учитываемых пересечений можно ограничить с помощью свойства :ref:`PhysicsIntersectShapeResult2D.max_intersections<class_PhysicsIntersectShapeResult2D_property_max_intersections>`, чтобы сократить время обработки.
 
 .. |virtual| replace:: :abbr:`virtual (Этот метод обычно должен быть переопределен пользователем, чтобы иметь какой-либо эффект.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

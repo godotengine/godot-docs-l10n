@@ -278,7 +278,7 @@ EditorInspector
 
 :ref:`Variant<class_Variant>` **get_property_clipboard**\ (\ ) |static| :ref:`🔗<class_EditorInspector_method_get_property_clipboard>`
 
-Gets the value currently in the property clipboard.
+Одержує шлях до обраного майна.
 
 .. rst-class:: classref-item-separator
 
@@ -314,7 +314,7 @@ Gets the value currently in the property clipboard.
 
 |void| **set_property_clipboard**\ (\ value\: :ref:`Variant<class_Variant>`\ ) |static| :ref:`🔗<class_EditorInspector_method_set_property_clipboard>`
 
-Sets the property clipboard's content to the given value.
+Встановлює вміст буфера користувача на даній рядці.
 
 .. |virtual| replace:: :abbr:`virtual (Зазвичай, цей метод перевизначається користувачем, щоб він мав вплив.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

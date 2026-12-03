@@ -421,9 +421,9 @@ Array
 
 :ref:`bool<class_bool>` **all**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_all>`
 
-Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns ``true`` if the :ref:`Callable<class_Callable>` returns ``true`` for *all* elements in the array. If the :ref:`Callable<class_Callable>` returns ``false`` for one array element or more, this method returns ``false``.
+Вызывает указанный :ref:`Callable<class_Callable>` для каждого элемента массива и возвращает ``true``, если :ref:`Callable<class_Callable>` возвращает ``true`` для *всех* элементов массива. Если :ref:`Callable<class_Callable>` возвращает ``false`` хотя бы для одного элемента массива, метод возвращает ``false``.
 
-The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and return a :ref:`bool<class_bool>`.
+Параметр ``callable`` должен принимать один аргумент типа :ref:`Variant<class_Variant>` (текущий элемент массива) и возвращать значение типа :ref:`bool<class_bool>`.
 
 
 .. tabs::
@@ -434,13 +434,13 @@ The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the cu
         return number > 5
 
     func _ready():
-        print([6, 10, 6].all(greater_than_5)) # Prints true (3/3 elements evaluate to true).
-        print([4, 10, 4].all(greater_than_5)) # Prints false (1/3 elements evaluate to true).
-        print([4, 4, 4].all(greater_than_5))  # Prints false (0/3 elements evaluate to true).
-        print([].all(greater_than_5))         # Prints true (0/0 elements evaluate to true).
+        print([6, 10, 6].all(greater_than_5)) # Выводит true (все 3 элемента дают значение true).
+        print([4, 10, 4].all(greater_than_5)) # Выводит false (1/3 элементов дают значение true).
+        print([4, 4, 4].all(greater_than_5))  # Выводит false (0 из 3 элементов оцениваются как true).
+        print([].all(greater_than_5))         # Выводит true (0/0 элементов оцениваются как true).
 
-        # Same as the first line above, but using a lambda function.
-        print([6, 10, 6].all(func(element): return element > 5)) # Prints true
+        # То же самое, что и в первой строке выше, но с использованием лямбда-функции.
+        print([6, 10, 6].all(func(element): return element > 5)) # Выводит true
 
  .. code-tab:: csharp
 
@@ -451,26 +451,26 @@ The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the cu
 
     public override void _Ready()
     {
-        // Prints True (3/3 elements evaluate to true).
+        // Выводит True (все 3 элемента дают значение true).
         GD.Print(new Godot.Collections.Array<int> { 6, 10, 6 }.All(GreaterThan5));
-        // Prints False (1/3 elements evaluate to true).
+        // Выводит False (1/3 элементов дают значение true).
         GD.Print(new Godot.Collections.Array<int> { 4, 10, 4 }.All(GreaterThan5));
-        // Prints False (0/3 elements evaluate to true).
+        // Выводит False (0 из 3 элементов оцениваются как true).
         GD.Print(new Godot.Collections.Array<int> { 4, 4, 4 }.All(GreaterThan5));
-        // Prints True (0/0 elements evaluate to true).
+        // Выводит True (0/0 элементов оцениваются как true).
         GD.Print(new Godot.Collections.Array<int> { }.All(GreaterThan5));
 
-        // Same as the first line above, but using a lambda function.
-        GD.Print(new Godot.Collections.Array<int> { 6, 10, 6 }.All(element => element > 5)); // Prints True
+        // То же самое, что и в первой строке выше, но с использованием лямбда-функции.
+        GD.Print(new Godot.Collections.Array<int> { 6, 10, 6 }.All(element => element > 5)); // Выводит True
     }
 
 
 
-See also :ref:`any()<class_Array_method_any>`, :ref:`filter()<class_Array_method_filter>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`.
+См. также :ref:`any()<class_Array_method_any>`, :ref:`filter()<class_Array_method_filter>`, :ref:`map()<class_Array_method_map>` и :ref:`reduce()<class_Array_method_reduce>`.
 
-\ **Note:** Unlike relying on the size of an array returned by :ref:`filter()<class_Array_method_filter>`, this method will return as early as possible to improve performance (especially with large arrays).
+\ **Примечание:** В отличие от проверки размера массива, возвращаемого методом :ref:`filter()<class_Array_method_filter>`, данный метод завершает выполнение как можно раньше, что повышает производительность (особенно при работе с большими массивами).
 
-\ **Note:** For an empty array, this method `always <https://en.wikipedia.org/wiki/Vacuous_truth>`__ returns ``true``.
+\ **Примечание:** Для пустого массива этот метод `всегда <https://en.wikipedia.org/wiki/Vacuous_truth>`__ возвращает ``true``.
 
 .. rst-class:: classref-item-separator
 
@@ -482,9 +482,9 @@ See also :ref:`any()<class_Array_method_any>`, :ref:`filter()<class_Array_method
 
 :ref:`bool<class_bool>` **any**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_any>`
 
-Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns ``true`` if the :ref:`Callable<class_Callable>` returns ``true`` for *one or more* elements in the array. If the :ref:`Callable<class_Callable>` returns ``false`` for all elements in the array, this method returns ``false``.
+Вызывает указанный :ref:`Callable<class_Callable>` для каждого элемента массива и возвращает ``true``, если :ref:`Callable<class_Callable>` возвращает ``true`` хотя бы для одного элемента массива. Если :ref:`Callable<class_Callable>` возвращает ``false`` для всех элементов массива, метод возвращает ``false``.
 
-The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and return a :ref:`bool<class_bool>`.
+Параметр ``callable`` должен принимать один аргумент типа :ref:`Variant<class_Variant>` (текущий элемент массива) и возвращать значение типа :ref:`bool<class_bool>`.
 
 ::
 
@@ -492,19 +492,19 @@ The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the cu
         return number > 5
 
     func _ready():
-        print([6, 10, 6].any(greater_than_5)) # Prints true (3 elements evaluate to true).
-        print([4, 10, 4].any(greater_than_5)) # Prints true (1 elements evaluate to true).
-        print([4, 4, 4].any(greater_than_5))  # Prints false (0 elements evaluate to true).
-        print([].any(greater_than_5))         # Prints false (0 elements evaluate to true).
+        print([6, 10, 6].any(greater_than_5)) # Выводит true (3 элемента оцениваются как true).
+        print([4, 10, 4].any(greater_than_5)) # Выводит true (1 элемент оценивается как true).
+        print([4, 4, 4].any(greater_than_5))  # Выводит false (0 элементов оцениваются как true).
+        print([].any(greater_than_5))         # Выводит false (0 элементов оцениваются как true).
 
-        # Same as the first line above, but using a lambda function.
-        print([6, 10, 6].any(func(number): return number > 5)) # Prints true
+        # То же самое, что и в первой строке выше, но с использованием лямбда-функции.
+        print([6, 10, 6].any(func(number): return number > 5)) # Выводит true
 
-See also :ref:`all()<class_Array_method_all>`, :ref:`filter()<class_Array_method_filter>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`.
+См. также :ref:`all()<class_Array_method_all>`, :ref:`filter()<class_Array_method_filter>`, :ref:`map()<class_Array_method_map>` и :ref:`reduce()<class_Array_method_reduce>`.
 
-\ **Note:** Unlike relying on the size of an array returned by :ref:`filter()<class_Array_method_filter>`, this method will return as early as possible to improve performance (especially with large arrays).
+\ **Примечание:** В отличие от проверки размера массива, возвращаемого методом :ref:`filter()<class_Array_method_filter>`, данный метод завершает выполнение как можно раньше, что повышает производительность (особенно при работе с большими массивами).
 
-\ **Note:** For an empty array, this method always returns ``false``.
+\ **Примечание:** Для пустого массива этот метод всегда возвращает ``false``.
 
 .. rst-class:: classref-item-separator
 
@@ -747,9 +747,9 @@ See also :ref:`all()<class_Array_method_all>`, :ref:`filter()<class_Array_method
 
 :ref:`Array<class_Array>` **filter**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_filter>`
 
-Calls the given :ref:`Callable<class_Callable>` on each element in the array and returns a new, filtered **Array**.
+Вызывает указанный :ref:`Callable<class_Callable>` для каждого элемента массива и возвращает новый отфильтрованный **Array**.
 
-The ``callable`` receives one of the array elements as an argument, and should return ``true`` to add the element to the filtered array, or ``false`` to exclude it.
+В качестве аргумента ``callable`` получает один из элементов массива; функция должна возвращать ``true``, чтобы добавить элемент в отфильтрованный массив, или ``false``, чтобы исключить его.
 
 ::
 
@@ -757,12 +757,12 @@ The ``callable`` receives one of the array elements as an argument, and should r
         return number % 2 == 0
 
     func _ready():
-        print([1, 4, 5, 8].filter(is_even)) # Prints [4, 8]
+        print([1, 4, 5, 8].filter(is_even)) # Выводит [4, 8]
 
-        # Same as above, but using a lambda function.
+        # То же самое, что и выше, но с использованием лямбда-функции.
         print([1, 4, 5, 8].filter(func(number): return number % 2 == 0))
 
-See also :ref:`any()<class_Array_method_any>`, :ref:`all()<class_Array_method_all>`, :ref:`map()<class_Array_method_map>` and :ref:`reduce()<class_Array_method_reduce>`.
+См. также :ref:`any()<class_Array_method_any>`, :ref:`all()<class_Array_method_all>`, :ref:`map()<class_Array_method_map>` и :ref:`reduce()<class_Array_method_reduce>`.
 
 .. rst-class:: classref-item-separator
 
@@ -790,11 +790,11 @@ See also :ref:`any()<class_Array_method_any>`, :ref:`all()<class_Array_method_al
 
 :ref:`int<class_int>` **find_custom**\ (\ callable\: :ref:`Callable<class_Callable>`, from\: :ref:`int<class_int>` = 0\ ) |const| :ref:`🔗<class_Array_method_find_custom>`
 
-Returns the index of the **first** element in the array that causes ``callable`` to return ``true``, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the end of the array.
+Возвращает индекс **первого** элемента массива, для которого ``callable`` возвращает ``true``, или ``-1``, если таких элементов нет. Поиск можно начать с указанного индекса ``from`` и продолжить до конца массива.
 
-\ ``callable`` takes an element of the array and returns a :ref:`bool<class_bool>`.
+\ ``callable`` принимает элемент массива и возвращает значение типа :ref:`bool<class_bool>`.
 
-\ **Note:** If you just want to know whether the array contains *anything* that satisfies ``callable``, use :ref:`any()<class_Array_method_any>`.
+\ **Примечание:** Если вам нужно лишь узнать, содержит ли массив *хотя бы один* элемент, удовлетворяющий условию ``callable``, используйте метод :ref:`any()<class_Array_method_any>`.
 
 
 .. tabs::
@@ -805,14 +805,14 @@ Returns the index of the **first** element in the array that causes ``callable``
         return number % 2 == 0
 
     func _ready():
-        print([1, 3, 4, 7].find_custom(is_even.bind())) # Prints 2
+        print([1, 3, 4, 7].find_custom(is_even.bind())) # Выводит 2
 
-    # Another example using `bind()` to pass an additional parameter:
+    # Ещё один пример использования `bind()` для передачи дополнительного параметра:
     func is_specific_number(number, expected):
         return number == expected
 
     func _ready():
-        print([1, 3, 4, 7].find_custom(is_specific_number.bind(4))) # Prints 2
+        print([1, 3, 4, 7].find_custom(is_specific_number.bind(4))) # Выводит 2
 
 
 
@@ -1033,9 +1033,9 @@ Returns the index of the **first** element in the array that causes ``callable``
 
 :ref:`Array<class_Array>` **map**\ (\ callable\: :ref:`Callable<class_Callable>`\ ) |const| :ref:`🔗<class_Array_method_map>`
 
-Calls the given :ref:`Callable<class_Callable>` for each element in the array and returns a new array filled with values returned by the ``callable``.
+Вызывает указанный :ref:`Callable<class_Callable>` для каждого элемента массива и возвращает новый массив, заполненный значениями, которые возвращает этот :ref:`Callable<class_Callable>`.
 
-The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the current array element) and can return any :ref:`Variant<class_Variant>`.
+\ :ref:`Callable<class_Callable>` должен принимать один параметр типа :ref:`Variant<class_Variant>` (текущий элемент массива) и может возвращать любое значение типа :ref:`Variant<class_Variant>`.
 
 ::
 
@@ -1043,12 +1043,12 @@ The ``callable`` should take one :ref:`Variant<class_Variant>` parameter (the cu
         return number * 2
 
     func _ready():
-        print([1, 2, 3].map(double)) # Prints [2, 4, 6]
+        print([1, 2, 3].map(double)) # Выводит [2, 4, 6]
 
-        # Same as above, but using a lambda function.
+        # То же самое, что и выше, но с использованием лямбда-функции.
         print([1, 2, 3].map(func(element): return element * 2))
 
-See also :ref:`filter()<class_Array_method_filter>`, :ref:`reduce()<class_Array_method_reduce>`, :ref:`any()<class_Array_method_any>` and :ref:`all()<class_Array_method_all>`.
+См. также :ref:`filter()<class_Array_method_filter>`, :ref:`reduce()<class_Array_method_reduce>`, :ref:`any()<class_Array_method_any>` и :ref:`all()<class_Array_method_all>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1181,9 +1181,9 @@ See also :ref:`filter()<class_Array_method_filter>`, :ref:`reduce()<class_Array_
 
 :ref:`Variant<class_Variant>` **reduce**\ (\ callable\: :ref:`Callable<class_Callable>`, accum\: :ref:`Variant<class_Variant>` = null\ ) |const| :ref:`🔗<class_Array_method_reduce>`
 
-Calls the given :ref:`Callable<class_Callable>` for each element in array, accumulates the result in ``accum``, then returns it.
+Вызывает указанный :ref:`Callable<class_Callable>` для каждого элемента массива, накапливает результат в ``accum`` и возвращает его.
 
-The ``callable`` takes two arguments: the current value of ``accum`` and the current array element. If ``accum`` is ``null`` (as by default), the iteration will start from the second element, with the first one used as initial value of ``accum``.
+\ ``callable`` принимает два аргумента: текущее значение ``accum`` и текущий элемент массива. Если ``accum`` равно ``null`` (по умолчанию), итерация начинается со второго элемента, при этом первый элемент используется в качестве начального значения ``accum``.
 
 ::
 
@@ -1191,13 +1191,13 @@ The ``callable`` takes two arguments: the current value of ``accum`` and the cur
         return accum + number
 
     func _ready():
-        print([1, 2, 3].reduce(sum, 0))  # Prints 6
-        print([1, 2, 3].reduce(sum, 10)) # Prints 16
+        print([1, 2, 3].reduce(sum, 0))  # Выводит 6
+        print([1, 2, 3].reduce(sum, 10)) # Выводит 16
 
-        # Same as above, but using a lambda function.
+        # То же самое, что и выше, но с использованием лямбда-функции.
         print([1, 2, 3].reduce(func(accum, number): return accum + number, 10))
 
-If :ref:`max()<class_Array_method_max>` is not desirable, this method may also be used to implement a custom comparator:
+Если :ref:`max()<class_Array_method_max>` нежелателен, этот метод также можно использовать для реализации собственного компаратора:
 
 ::
 
@@ -1205,12 +1205,12 @@ If :ref:`max()<class_Array_method_max>` is not desirable, this method may also b
         var arr = [Vector2i(5, 0), Vector2i(3, 4), Vector2i(1, 2)]
 
         var longest_vec = arr.reduce(func(max, vec): return vec if is_length_greater(vec, max) else max)
-        print(longest_vec) # Prints (3, 4)
+        print(longest_vec) # Выводит (3, 4)
 
     func is_length_greater(a, b):
         return a.length() > b.length()
 
-This method can also be used to count how many elements in an array satisfy a certain condition, similar to :ref:`count()<class_Array_method_count>`:
+Этот метод также можно использовать для подсчёта количества элементов в массиве, удовлетворяющих определённому условию — аналогично методу :ref:`count()<class_Array_method_count>`:
 
 ::
 
@@ -1219,11 +1219,11 @@ This method can also be used to count how many elements in an array satisfy a ce
 
     func _ready():
         var arr = [1, 2, 3, 4, 5]
-        # If the current element is even, increment count, otherwise leave count the same.
+        # Если текущий элемент чётный, увеличиваем счётчик, в противном случае оставляем счётчик без изменений.
         var even_count = arr.reduce(func(count, next): return count + 1 if is_even(next) else count, 0)
-        print(even_count) # Prints 2
+        print(even_count) # Выводит 2
 
-See also :ref:`map()<class_Array_method_map>`, :ref:`filter()<class_Array_method_filter>`, :ref:`any()<class_Array_method_any>`, and :ref:`all()<class_Array_method_all>`.
+См. также :ref:`map()<class_Array_method_map>`, :ref:`filter()<class_Array_method_filter>`, :ref:`any()<class_Array_method_any>` и :ref:`all()<class_Array_method_all>`.
 
 .. rst-class:: classref-item-separator
 
@@ -1291,7 +1291,7 @@ See also :ref:`map()<class_Array_method_map>`, :ref:`filter()<class_Array_method
 
 :ref:`int<class_int>` **rfind_custom**\ (\ callable\: :ref:`Callable<class_Callable>`, from\: :ref:`int<class_int>` = -1\ ) |const| :ref:`🔗<class_Array_method_rfind_custom>`
 
-Returns the index of the **last** element of the array that causes ``callable`` to return ``true``, or ``-1`` if there are none. The search's start can be specified with ``from``, continuing to the beginning of the array. This method is the reverse of :ref:`find_custom()<class_Array_method_find_custom>`.
+Возвращает индекс **последнего** элемента массива, для которого ``callable`` возвращает ``true``, или ``-1``, если такой элемент не найден. Начальную позицию поиска можно задать с помощью параметра ``from``; поиск ведется в направлении начала массива. Этот метод является обратным по отношению к :ref:`find_custom()<class_Array_method_find_custom>`.
 
 .. rst-class:: classref-item-separator
 

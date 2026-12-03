@@ -23,11 +23,11 @@ Tutoriales
 
 - :doc:`Introducción a la física <../tutorials/physics/physics_introduction>`
 
-- `Demo de Dodge The Creeps en 2D <https://godotengine.org/asset-library/asset/2712>`__
+- `Demo de Dodge The Creeps en 2D <https://store.godotengine.org/asset/godot-foundation/dodge-the-creeps-demo/>`__
 
-- `Demo de Pong en 2D <https://godotengine.org/asset-library/asset/2728>`__
+- `Demo de Pong en 2D <https://store.godotengine.org/asset/godot-foundation/pong-with-gdscript-demo/>`__
 
-- `Demo de Personaje Cinemático en 2D <https://godotengine.org/asset-library/asset/2719>`__
+- `Demo de Personaje Cinemático en 2D <https://store.godotengine.org/asset/godot-foundation/kinematic-character-2d-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

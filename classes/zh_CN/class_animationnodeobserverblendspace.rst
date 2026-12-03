@@ -9,7 +9,7 @@ AnimationNodeObserverBlendSpace
 
 **继承：** :ref:`AnimationNodeObserver<class_AnimationNodeObserver>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Observer for events from :ref:`AnimationNodeBlendSpace1D<class_AnimationNodeBlendSpace1D>` and :ref:`AnimationNodeBlendSpace2D<class_AnimationNodeBlendSpace2D>` instances.
+用于来自 :ref:`AnimationNodeBlendSpace1D<class_AnimationNodeBlendSpace1D>` 和 :ref:`AnimationNodeBlendSpace2D<class_AnimationNodeBlendSpace2D>` 实例的事件的观察者。
 
 .. rst-class:: classref-section-separator
 
@@ -26,7 +26,7 @@ Observer for events from :ref:`AnimationNodeBlendSpace1D<class_AnimationNodeBlen
 
 **closest_point_changed**\ (\ closest_point_name\: :ref:`StringName<class_StringName>`\ ) :ref:`🔗<class_AnimationNodeObserverBlendSpace_signal_closest_point_changed>`
 
-Emitted when the closest point to the current blend position changes.
+当距离当前混合位置最近的点发生变化时触发。
 
 .. |virtual| replace:: :abbr:`virtual (本方法通常需要用户覆盖才能生效。)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`
