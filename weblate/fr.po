@@ -307,12 +307,13 @@
 # Lewis Bertin <lewis@tactiqual.tech>, 2026.
 # Valentin <vava236@users.noreply.hosted.weblate.org>, 2026.
 # aioshiro <aioshiro@users.noreply.hosted.weblate.org>, 2026.
+# "David D." <dadu042@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: French (Godot Engine)\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-24 23:54+0100\n"
-"PO-Revision-Date: 2026-11-24 22:35+0000\n"
+"PO-Revision-Date: 2026-12-03 06:06+0000\n"
 "Last-Translator: Lewis Bertin <lewis@tactiqual.tech>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/fr/>\n"
@@ -321,7 +322,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -26681,6 +26682,9 @@ msgid ""
 "**2D:** Disable game input and allow selecting Node2Ds, Controls, and "
 "manipulating the 2D camera."
 msgstr ""
+"**2D :** désactive les entrées du jeu et permet la sélection de nœuds 2D "
+"(Node2D), d'éléments d'interface (Controls), ainsi que la manipulation de la "
+"caméra 2D."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:143
 msgid ""
@@ -38737,13 +38741,12 @@ msgid "**Image**"
 msgstr "Image"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:101
-#, fuzzy
 msgid ""
 "Method ``save_exr`` adds new ``color_image`` and ``max_linear_value`` "
 "optional parameters"
 msgstr ""
-"La méthode ``play_stream`` ajoute de nouveaux paramètres optionnels, "
-"``playback_type`` et ``bus``"
+"La méthode ``save_exr`` ajoute des nouveaux paramètres optionnels, "
+"``color_image`` et ``max_linear_value``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:101
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:102
@@ -38752,13 +38755,12 @@ msgid "`GH-117800`_"
 msgstr "`GH-110120`_"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:102
-#, fuzzy
 msgid ""
 "Method ``save_exr_to_buffer`` adds new ``color_image`` and "
 "``max_linear_value`` optional parameters"
 msgstr ""
-"La méthode ``shaped_text_draw`` ajoute un nouveau paramètre optionnel "
-"``oversampling``"
+"La méthode ``save_exr_to_buffer`` ajoute des nouveaux paramètres optionnels, "
+"``color_image`` et ``max_linear_value``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:103
 #, fuzzy
@@ -39090,6 +39092,10 @@ msgid ""
 "behavior to the previous version by manually setting the values to match the "
 "old defaults."
 msgstr ""
+"Les valeurs par défaut suivantes ont été modifiées. Si votre projet utilise "
+"l’une de ces propriétés avec leur valeur par défaut, vous pouvez obtenir un "
+"comportement similaire à celui de la version précédente en définissant "
+"manuellement les valeurs pour correspondre aux anciennes valeurs par défaut."
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:293
 msgid ""
@@ -46134,6 +46140,9 @@ msgid ""
 "between selected tiles, it will be left empty in the pattern that will be "
 "painted in the 2D editor."
 msgstr ""
+"La sélection finale n’a pas besoin d’être contiguë : s’il y a des espaces "
+"vides entre les carreaux sélectionnés, ils seront laissés vides dans le "
+"motif qui sera peint dans l’éditeur 2D."
 
 #: ../../docs/tutorials/2d/using_tilemaps.rst:166
 #: ../../docs/tutorials/2d/using_tilemaps.rst:170
@@ -48109,6 +48118,9 @@ msgid ""
 "All the procedural geometry generation methods described here run on the "
 "CPU. Godot doesn't support generating geometry on the GPU yet."
 msgstr ""
+"Toutes les méthodes de génération de géométrie procédurale décrites ici "
+"s’exécutent sur le CPU. Godot ne prend pas encore en charge la génération de "
+"géométries sur le GPU."
 
 #: ../../docs/tutorials/3d/procedural_geometry/index.rst:27
 msgid "What is geometry?"
@@ -53415,6 +53427,12 @@ msgid ""
 "underlying surface. Set this to ``0.0`` when creating normal/ORM-only decals "
 "such as footsteps or wet puddles."
 msgstr ""
+"**Mélange d’albédo :** L’opacité de la texture de l’albédo. Contrairement à "
+"l’utilisation d’une texture albédo avec un canal alpha plus transparent, "
+"diminuer cette valeur en dessous de ``1.0`` ne réduit *pas* l’impact de la "
+"texture normale/ORM sur la surface sous-jacente. Définissez cette option sur "
+"``0.0`` lors de la création d’autocollants normaux/ORM uniquement, tels que "
+"des bruits de pas ou des flaques humides."
 
 #: ../../docs/tutorials/3d/using_decals.rst:147
 msgid ""
@@ -57134,6 +57152,9 @@ msgid ""
 "When **Tiling Mode** is set to **Length**, you can also enable **Pin UV** to "
 "ensure UVs don't move in world space when the trail moves:"
 msgstr ""
+"Lorsque **Mode pavage (tiling)** est réglé sur **Longueur**, vous pouvez "
+"également activer **Épingler UV** pour garantir que les UV ne se déplacent "
+"pas dans l’espace mondial lorsque le sentier se déplace :"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:219
 #, fuzzy
@@ -59050,6 +59071,9 @@ msgid ""
 "SDFGI is also less accurate compared to LightmapGI. However, SDFGI can "
 "support large open worlds without any need for baking."
 msgstr ""
+"SDFGI est également moins précis que LightmapGI. Cependant, SDFGI peut "
+"prendre en charge de grands mondes ouverts sans avoir besoin de cuisson "
+"(baking)."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:75
 #: ../../docs/tutorials/shaders/your_first_shader/your_first_3d_shader.rst:62
@@ -59267,6 +59291,8 @@ msgid ""
 "as :ref:`class_BoxMesh`, :ref:`class_CylinderMesh`, :ref:`class_PlaneMesh`, "
 "etc."
 msgstr ""
+"Cette option est disponible uniquement pour les maillages primitifs tels que "
+":ref:`class_BoxMesh`, :ref:`class_CylinderMesh`, :ref:`class_PlaneMesh`, etc."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:187
 msgid ""
@@ -60665,6 +60691,7 @@ msgstr ""
 #: ../../docs/tutorials/3d/global_illumination/faking_global_illumination.rst:79
 msgid "In the secondary OmniLight3D node, perform the following changes:"
 msgstr ""
+"Dans le nœud secondaire OmniLight3D, effectuez les modifications suivantes :"
 
 #: ../../docs/tutorials/3d/global_illumination/faking_global_illumination.rst:81
 msgid ""
@@ -65844,6 +65871,10 @@ msgid ""
 "stylized/low-poly aesthetic), it's possible to achieve similar performance "
 "gains, but with less reduction in visual quality:"
 msgstr ""
+"Dans le cas de scènes comportant des détails à basse fréquence (comme celles "
+"présentant une esthétique stylisée ou de type « low-poly »), il est possible "
+"d’obtenir des gains de performance comparables, tout en limitant la perte de "
+"qualité visuelle :"
 
 #: ../../docs/tutorials/3d/variable_rate_shading.rst:48
 #: ../../docs/tutorials/3d/variable_rate_shading.rst:52
@@ -67562,6 +67593,8 @@ msgid ""
 "When the shape hits something, the camera will be placed at or near the "
 "collision point:"
 msgstr ""
+"Lorsque la forme touche quelque chose, la caméra est placée au niveau ou à "
+"proximité du point de collision :"
 
 #: ../../docs/tutorials/3d/spring_arm.rst:58
 #, fuzzy
@@ -67966,6 +67999,8 @@ msgid ""
 "If there are multiple animation libraries and you try to add an animation, a "
 "dialog box will appear with options."
 msgstr ""
+"S’il y a plusieurs bibliothèques d’animation et que vous essayez d’ajouter "
+"une animation, une boîte de dialogue apparaîtra avec des options."
 
 #: ../../docs/tutorials/animation/introduction.rst:155
 #: ../../docs/tutorials/animation/introduction.rst:158
@@ -68541,6 +68576,8 @@ msgid ""
 "It is designed for animations imported from external 3D models and can "
 "reduce resource capacity through compression."
 msgstr ""
+"Il est conçu pour les animations importées à partir de modèles 3D externes "
+"et peut réduire la capacité des ressources via compression."
 
 #: ../../docs/tutorials/animation/animation_track_types.rst:31
 #, fuzzy
@@ -68586,6 +68623,10 @@ msgid ""
 "inspector dock. There, you can change the method to call. If you expand the "
 "\"Args\" section, you will see a list of arguments you can edit."
 msgstr ""
+"Pour changer l’appel de méthode ou ses arguments, cliquez sur la touche et "
+"dirigez-vous vers le dock de l’inspecteur. Là, vous pouvez changer la "
+"méthode d’appel. Si vous agrandissez la section \"Args\", vous verrez une "
+"liste d’arguments que vous pouvez modifier."
 
 #: ../../docs/tutorials/animation/animation_track_types.rst:60
 msgid ""
@@ -71716,6 +71757,10 @@ msgid ""
 "can still use this feature (but it will lack audible sound playback, as "
 "sound is saved directly to the video file)."
 msgstr ""
+"Cela dit, si votre jeu fonctionne à des vitesses proches du temps réel lors "
+"de la capture, vous pouvez toujours utiliser cette fonctionnalité (mais il "
+"manquera une lecture sonore audible, car le son est enregistré directement "
+"dans le fichier vidéo)."
 
 #: ../../docs/tutorials/animation/creating_movies.rst:58
 msgid "Enabling Movie Maker mode"
@@ -79865,6 +79910,8 @@ msgstr ""
 #: ../../docs/tutorials/export/exporting_pcks.rst:260
 msgid "The developer uses Godot to build a GUI tool for adding their exact API"
 msgstr ""
+"Le développeur utilise Godot pour créer un outil d’interface graphique afin "
+"d’ajouter son API exacte"
 
 #: ../../docs/tutorials/export/exporting_pcks.rst:261
 #, fuzzy
@@ -82615,7 +82662,7 @@ msgstr ""
 
 #: ../../docs/tutorials/export/exporting_for_ios.rst:110
 msgid "**Location**: Relative to Project"
-msgstr ""
+msgstr "**Emplacement** : relatif au projet"
 
 #: ../../docs/tutorials/export/exporting_for_ios.rst:111
 msgid "**Build Rules**: Apply Once to Folder"
@@ -84525,7 +84572,7 @@ msgstr "Activez le mode développeur sur votre appareil."
 
 #: ../../docs/tutorials/export/one-click_deploy.rst:87
 msgid "Device can be connected via USB or local network."
-msgstr ""
+msgstr "L’appareil peut être connecté via USB ou via un réseau local."
 
 #: ../../docs/tutorials/export/one-click_deploy.rst:88
 msgid ""
@@ -99518,7 +99565,7 @@ msgstr ""
 
 #: ../../docs/tutorials/inputs/controller_features.rst:99
 msgid "Motion sensors (gyroscope and accelerometer)"
-msgstr ""
+msgstr "Capteurs de mouvement (gyroscope et accéléromètre)"
 
 #: ../../docs/tutorials/inputs/controller_features.rst:101
 msgid ""
@@ -99773,6 +99820,9 @@ msgid ""
 "this signal. If you go over this allotment, iOS will kill the app instead of "
 "pausing it."
 msgstr ""
+"Sur iOS, vous avez seulement environ 5 secondes pour terminer une tâche "
+"commencée par ce signal. Si vous dépassez ce quota, iOS tuera l’application "
+"au lieu de la mettre en pause."
 
 #: ../../docs/tutorials/inputs/handling_quit_requests.rst:67
 #, fuzzy
@@ -117697,6 +117747,11 @@ msgid ""
 "do some math to figure out where the object would be to obtain a smooth "
 "motion between the two ticks."
 msgstr ""
+"Si, dans cet exemple, nos cycles de physique se produisent 10 fois par "
+"seconde, que se passe-t-il si une image est rendue à l'instant 0,12 "
+"seconde ? Nous pouvons effectuer quelques calculs pour déterminer la "
+"position de l'objet, afin d'obtenir un mouvement fluide entre les deux "
+"cycles."
 
 #: ../../docs/tutorials/physics/interpolation/physics_interpolation_introduction.rst:130
 msgid ""
@@ -118192,6 +118247,10 @@ msgid ""
 "of games, in some cases you will want to go a stage further to get the best "
 "possible results and the smoothest possible experience."
 msgstr ""
+"Bien que les instructions précédentes donnent des résultats satisfaisants "
+"dans beaucoup de jeux, dans certains cas vous voudrez aller plus loin pour "
+"obtenir les meilleurs résultats possibles et l’expérience la plus fluide "
+"possible."
 
 #: ../../docs/tutorials/physics/interpolation/advanced_physics_interpolation.rst:11
 #, fuzzy
@@ -118729,7 +118788,7 @@ msgstr ""
 
 #: ../../docs/tutorials/physics/troubleshooting_physics_issues.rst:122
 msgid "VehicleBody simulation is unstable, especially at high speeds"
-msgstr ""
+msgstr "La simulation VehicleBody est instable, en particulier à grande vitesse"
 
 #: ../../docs/tutorials/physics/troubleshooting_physics_issues.rst:124
 msgid ""
@@ -119122,7 +119181,7 @@ msgstr ""
 
 #: ../../docs/tutorials/platform/android/android_library.rst:34
 msgid "Embedding Godot in existing Android projects"
-msgstr ""
+msgstr "Intégrer Godot dans des projets Android existants"
 
 #: ../../docs/tutorials/platform/android/android_library.rst:36
 msgid ""
@@ -119497,6 +119556,9 @@ msgid ""
 "The export tool script is used to configure the Android plugin and hook it "
 "within the Godot Editor's export process. It should look something like this:"
 msgstr ""
+"Le script de l’outil d’exportation est utilisé pour configurer le plug-in "
+"Android et le brancher dans le processus d’exportation de Godot Editor. Il "
+"devrait ressembler à quelque chose comme ceci :"
 
 #: ../../docs/tutorials/platform/android/android_plugin.rst:205
 msgid ""
@@ -119807,7 +119869,7 @@ msgstr "Lignes de guide"
 
 #: ../../docs/tutorials/platform/android/android_plugin.rst:354
 msgid "Simplify access to the exposed Java / Kotlin APIs"
-msgstr ""
+msgstr "Simplifier l’accès aux API Java / Kotlin exposées"
 
 #: ../../docs/tutorials/platform/android/android_plugin.rst:356
 msgid ""
@@ -120178,6 +120240,8 @@ msgid ""
 "Configure any other export options that makes sense for your project, then "
 "close the export window"
 msgstr ""
+"Configurez toutes les autres options d’exportation appropriées pour votre "
+"projet, puis fermez la fenêtre d’exportation"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:165
 #, fuzzy
@@ -120422,6 +120486,8 @@ msgid ""
 "It allows developers to create Godot addons using only GDScript and "
 "``JavaClassWrapper`` (no Java or Kotlin needed)"
 msgstr ""
+"Il permet aux développeurs de créer des extensions Godot en utilisant "
+"uniquement GDScript et ``JavaClassWrapper`` (aucun Java ou Kotlin nécessaire)"
 
 #: ../../docs/tutorials/platform/android/javaclasswrapper_and_androidruntimeplugin.rst:78
 msgid ""
@@ -120603,7 +120669,7 @@ msgstr ""
 
 #: ../../docs/tutorials/platform/android/resolving_crashes_on_android.rst:82
 msgid "Click the three-dot menu beside it."
-msgstr ""
+msgstr "Cliquez sur le menu à trois points à côté."
 
 #: ../../docs/tutorials/platform/android/resolving_crashes_on_android.rst:83
 msgid "Choose ``Upload native debug symbols (.zip)`` from the menu."
@@ -125692,6 +125758,8 @@ msgid ""
 "Hardware with RenderingDevice support is hardware which can run Vulkan, "
 "Direct3D 12, or Metal."
 msgstr ""
+"Le matériel prenant en charge RenderingDevice est un matériel capable de "
+"faire fonctionner Vulkan, Direct3D 12 ou Metal."
 
 #: ../../docs/tutorials/rendering/renderers.rst:123
 #, fuzzy
@@ -125835,7 +125903,7 @@ msgstr "Fonctionnalités de rendu avancées"
 
 #: ../../docs/tutorials/rendering/renderers.rst:176
 msgid "⚠️ Yes, limited by mobile hardware."
-msgstr ""
+msgstr "⚠️ Oui, limité par le matériel mobile."
 
 #: ../../docs/tutorials/rendering/renderers.rst:176
 msgid "✔️ Yes. All rendering features are supported."
@@ -127932,7 +128000,7 @@ msgstr ""
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:555
 msgid "Font and image oversampling"
-msgstr ""
+msgstr "Suréchantillonnage des polices et des images"
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:557
 msgid ""
@@ -128867,6 +128935,8 @@ msgid ""
 "Our next step is a helper function that will recompile the shader if the "
 "user code was changed."
 msgstr ""
+"Notre prochaine étape est une fonction d’aide qui recomposera le shader si "
+"le code utilisateur a été modifié."
 
 #: ../../docs/tutorials/rendering/compositor.rst:372
 msgid ""
@@ -129009,6 +129079,8 @@ msgid ""
 "On our compositor we expand the compositor effects property and press ``Add "
 "Element``."
 msgstr ""
+"Sur notre compositeur, nous agrandissons la propriété des effets du "
+"compositeur et appuyons sur ``Ajouter un élément``."
 
 #: ../../docs/tutorials/rendering/compositor.rst:566
 msgid "Now we can add our compositor effect:"
@@ -148038,7 +148110,7 @@ msgstr ""
 
 #: ../../docs/tutorials/scripting/cpp/build_system/cmake.rst:186
 msgid "A non-exhaustive list of options:"
-msgstr ""
+msgstr "Une liste non exhaustive d’options :"
 
 #: ../../docs/tutorials/scripting/cpp/build_system/cmake.rst:217
 msgid ""
@@ -149038,6 +149110,8 @@ msgid ""
 "When this option is enabled, avoidance object shapes, radiuses, and "
 "velocities will be visible in the running project."
 msgstr ""
+"Lorsque cette option est activée, les formes d’objets à éviter, les rayons "
+"et les vitesses sont visibles dans le projet en cours."
 
 #: ../../docs/tutorials/scripting/debug/overview_of_debugging_tools.rst:87
 #, fuzzy
@@ -149910,6 +149984,11 @@ msgid ""
 "specific frame number and highlight the selected data type in the result "
 "categories on the left."
 msgstr ""
+"Cliquer sur les catégories de résultats à gauche pour les mettre en évidence "
+"dans les graphiques CPU et GPU à droite. Vous pouvez également cliquer sur "
+"le graphique pour déplacer le curseur vers un numéro de trame spécifique et "
+"mettre en évidence le type de données sélectionné dans les catégories de "
+"résultats à gauche."
 
 #: ../../docs/tutorials/scripting/debug/debugger_panel.rst:166
 msgid ""
@@ -150444,6 +150523,8 @@ msgstr ""
 msgid ""
 "The summary page will then show the differences between the two snapshots:"
 msgstr ""
+"La page de résumé affichera alors les différences entre les deux instantanés "
+":"
 
 #: ../../docs/tutorials/scripting/debug/objectdb_profiler.rst:85
 #: ../../docs/tutorials/scripting/debug/objectdb_profiler.rst:89
@@ -152919,6 +153000,8 @@ msgid ""
 "**Disabled**: The node (and its children in Inherit mode) will not process "
 "at all."
 msgstr ""
+"**Désactivé** : le noeud (et ses enfants en mode hérité) ne sera pas traité "
+"du tout."
 
 #: ../../docs/tutorials/scripting/pausing_games.rst:73
 msgid ""
@@ -154663,6 +154746,8 @@ msgstr "Enregistrement"
 #: ../../docs/tutorials/scripting/logging.rst:6
 msgid "Godot comes with several ways to organize and collect log messages."
 msgstr ""
+"Godot est livré avec plusieurs façons d’organiser et de collecter les "
+"messages de journal."
 
 #: ../../docs/tutorials/scripting/logging.rst:13
 msgid ""
@@ -161622,7 +161707,7 @@ msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2700
 msgid "``δs/δy=δp/δy`` for a 1D texture, ``δp.s/δy`` otherwise"
-msgstr ""
+msgstr "``δs/δy=δp/δy`` pour une texture 1D, ``δp.s/δy`` dans les autres cas"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2701
 msgid "``δt/δx=0.0`` for a 1D texture, ``δp.t/δx`` otherwise"
@@ -163122,7 +163207,7 @@ msgstr "param exp"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:3956
 msgid "The value to be used as a source of exponent."
-msgstr ""
+msgstr "La valeur à utiliser comme source d’exposant."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:3959
 #, fuzzy
@@ -165116,6 +165201,8 @@ msgstr "sampler2D **DEPTH_TEXTURE**"
 msgid ""
 "Removed in Godot 4. Use a ``sampler2D`` with ``hint_depth_texture`` instead."
 msgstr ""
+"Supprimé dans Godot 4. Utilisez à la place ``sampler2D`` avec "
+"``hint_depth_texture``."
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:439
 msgid "out float **DEPTH**"
@@ -179407,6 +179494,10 @@ msgid ""
 "icons for different resolutions. This can be used to create a special design "
 "at lower resolutions for better readability."
 msgstr ""
+"Sous Windows, l’utilisation d’un fichier ICO conçu manuellement vous permet "
+"d’utiliser différentes icônes pour différentes résolutions. Cela peut être "
+"utilisé pour créer un design spécial à des résolutions inférieures pour une "
+"meilleure lisibilité."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:680
 msgid ""
@@ -179999,10 +180090,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/xr/xr_terminology.rst:103
-#, fuzzy
 msgid "`ARCore plugin (Android) <https://github.com/godotvr/godot_arcore>`_"
-msgstr ""
-"`Chargeurs Godot OpenXR <https://github.com/GodotVR/godot_openxr_loaders>`_"
+msgstr "`Plugin ARCore (Android) <https://github.com/godotvr/godot_arcore>`_"
 
 #: ../../docs/tutorials/xr/xr_terminology.rst:105
 msgid ""
@@ -182335,7 +182424,7 @@ msgstr ""
 #: ../../docs/tutorials/xr/xr_action_map.rst:22
 msgid ""
 "You will then find the XR Action Map interface in the bottom of the screen:"
-msgstr ""
+msgstr "Vous trouverez ensuite l’interface XR Action Map en bas de l’écran :"
 
 #: ../../docs/tutorials/xr/xr_action_map.rst:27
 msgid ""
@@ -183914,6 +184003,8 @@ msgstr ""
 #: ../../docs/tutorials/xr/openxr_hand_tracking.rst:92
 msgid "A skeleton modifier that applies finger tracking data to the skeleton."
 msgstr ""
+"Un modificateur de squelette qui applique des données de suivi des doigts au "
+"squelette."
 
 #: ../../docs/tutorials/xr/openxr_hand_tracking.rst:97
 #, fuzzy
@@ -183932,14 +184023,13 @@ msgid "This information has been separated out for the following use cases:"
 msgstr "Il y a les restrictions suivantes :"
 
 #: ../../docs/tutorials/xr/openxr_hand_tracking.rst:104
-#, fuzzy
 msgid ""
 "Tracking happens in the local space of the :ref:`XROrigin3D "
 "<class_xrorigin3d>` node. This node must be a child of the ``XROrigin3D`` "
 "node in order to be correctly placed."
 msgstr ""
 "Le suivi se produit dans l'espace local du nœud :ref:`XROrigin3D "
-"<class_xrorigin3d>`. Ce nœud doit être un enfant du nœud `XROrigin3D` afin "
+"<class_xrorigin3d>`. Ce nœud doit être un enfant du nœud ``XROrigin3D`` afin "
 "d'être correctement placé."
 
 #: ../../docs/tutorials/xr/openxr_hand_tracking.rst:106
@@ -184061,11 +184151,12 @@ msgid ""
 "With this added, when we run the project we should see the hand correctly "
 "displayed if hand tracking is supported."
 msgstr ""
+"Avec ceci ajouté, lorsque nous exécutons le projet, nous devrions voir la "
+"main affichée correctement si le suivi des mains est supporté."
 
 #: ../../docs/tutorials/xr/openxr_hand_tracking.rst:156
-#, fuzzy
 msgid "The hand tracking data source"
-msgstr "Suivi de la main"
+msgstr "La source des données du suivi des mains"
 
 #: ../../docs/tutorials/xr/openxr_hand_tracking.rst:158
 msgid ""
@@ -184282,6 +184373,9 @@ msgid ""
 "thumb and index finger, oriented so a ray cast can be used to identify a "
 "target."
 msgstr ""
+"Notez que dans ce profile la ``aim pose`` est définie en tant que pose entre "
+"le pouce et l'index, orientée de manière à ce qu'un raycast puisse être "
+"utilisé pour identifier une cible."
 
 #: ../../docs/tutorials/xr/openxr_hand_tracking.rst:276
 msgid ""
@@ -184605,9 +184699,8 @@ msgstr ""
 "doigts."
 
 #: ../../docs/tutorials/xr/openxr_render_models.rst:42
-#, fuzzy
 msgid "OpenXR Render models node"
-msgstr "Mode de rendu"
+msgstr "Nœud de modèles de rendu OpenXR"
 
 #: ../../docs/tutorials/xr/openxr_render_models.rst:44
 msgid ""
@@ -184835,6 +184928,8 @@ msgid ""
 "the :ref:`OpenXRRenderModelExtension<class_OpenXRRenderModelExtension>` "
 "singleton."
 msgstr ""
+"Pour ceci, vous pouvez accéder au singleton "
+":ref:`OpenXRRenderModelExtension<class_OpenXRRenderModelExtension>`."
 
 #: ../../docs/tutorials/xr/openxr_render_models.rst:208
 msgid ""
@@ -184864,16 +184959,22 @@ msgstr ""
 #: ../../docs/tutorials/xr/openxr_render_models.rst:225
 msgid "You should not destroy a render model outside of this logic."
 msgstr ""
+"Vous ne devriez pas détruire un modèle de rendu en dehors de cette logique."
 
 #: ../../docs/tutorials/xr/openxr_render_models.rst:227
 msgid ""
 "You can connect to the ``render_model_added`` and ``render_model_removed`` "
 "signals to be informed when new render models are added or removed."
 msgstr ""
+"Vous pouvez vous connecter aux signaux ``render_model_added`` et "
+"``render_model_removed`` pour être informé quand des nouveaux modèles de "
+"rendu sont ajoutés ou retirés."
 
 #: ../../docs/tutorials/xr/openxr_render_models.rst:231
 msgid "The core methods for working with this API are listed below:"
 msgstr ""
+"Les méthodes principales pour travailler avec cette API sont listées ci-"
+"dessous :"
 
 #: ../../docs/tutorials/xr/openxr_render_models.rst:234
 #, fuzzy
@@ -184979,9 +185080,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/xr/openxr_spatial_entities.rst:4
-#, fuzzy
 msgid "OpenXR spatial entities"
-msgstr "Spécifique OpenXR"
+msgstr "Entités spatiales OpenXR"
 
 #: ../../docs/tutorials/xr/openxr_spatial_entities.rst:6
 msgid ""
@@ -186342,9 +186442,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:8
-#, fuzzy
 msgid "enable **XR shaders**."
-msgstr "Sélectionnez ensuite **Others**."
+msgstr "activez les **shaders XR**."
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:9
 #, fuzzy
@@ -186352,9 +186451,8 @@ msgid "add an :ref:`class_XROrigin3D`."
 msgstr ":ref:`class_string`"
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:10
-#, fuzzy
 msgid "add an :ref:`class_XRCamera3D`."
-msgstr ":ref:`class_CapsuleShape3D`"
+msgstr "ajoutez une :ref:`class_XRCamera3D`."
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:12
 msgid ""
@@ -186863,6 +186961,8 @@ msgid ""
 "After doing that you need to close and re-open your project so everything is "
 "properly enabled."
 msgstr ""
+"Après avoir fait cela, vous devez fermer et rouvrir votre projet afin que "
+"tout soit correctement activé."
 
 #: ../../docs/tutorials/xr/introducing_xr_tools.rst:51
 msgid "Basic hands"
@@ -187236,9 +187336,8 @@ msgstr ""
 "pour les détails."
 
 #: ../../docs/tutorials/xr/xr_room_scale.rst:4
-#, fuzzy
 msgid "Room scale in XR"
-msgstr "Échelle de la racine"
+msgstr "Échelle de la pièce en XR"
 
 #: ../../docs/tutorials/xr/xr_room_scale.rst:6
 msgid ""
@@ -187956,6 +188055,9 @@ msgid ""
 "This is not needed when printing numbers using ``print_line()``, but you may "
 "still need to perform manual conversion for some other use cases."
 msgstr ""
+"Ce n'est pas nécessaire pour afficher des nombres avec ``print_line()``, "
+"mais vous devrez peut-être tout de même effectuer une conversion manuelle "
+"pour d'autres cas d'utilisation."
 
 #: ../../docs/engine_details/architecture/common_engine_methods_and_macros.rst:80
 msgid "Internationalize a string"
@@ -187980,16 +188082,15 @@ msgstr ""
 "pour les chaînes localisables."
 
 #: ../../docs/engine_details/architecture/common_engine_methods_and_macros.rst:88
-#, fuzzy
 msgid ""
 "``RTR()``: **Runtime translations** will be automatically localized in "
 "projects if they provide a translation for the given string. This kind of "
 "translation shouldn't be used in editor-only code."
 msgstr ""
-"``RTR()`` : **Les traductions à l'exécution** seront automatiquement "
-"localisées dans les projets s'ils fournissent une traduction pour la chaîne "
-"de caractère donnée. Ce type de traduction ne doit pas être utilisé dans du "
-"code unique à l'éditeur."
+"``RTR()`` : **Traductions à l'exécution** seront automatiquement localisées "
+"dans les projets qui fournissent une traduction pour la chaîne de caractères "
+"donnée. Ce type de traduction ne doit pas être utilisé dans du code réservé "
+"à l'éditeur."
 
 #: ../../docs/engine_details/architecture/common_engine_methods_and_macros.rst:99
 msgid ""
@@ -188053,11 +188154,10 @@ msgstr ""
 "déclaration ``end``."
 
 #: ../../docs/engine_details/architecture/common_engine_methods_and_macros.rst:152
-#, fuzzy
 msgid ""
 "You may have to ``#include \"core/os/time.h\"`` if it's not present already."
 msgstr ""
-"Vous devrez peut-être inclure ``#include \"core/os/os.h\"`` s'il n'est pas "
+"Vous devrez peut-être inclure ``#include \"core/os/time.h\"`` s'il n'est pas "
 "déjà présent."
 
 #: ../../docs/engine_details/architecture/common_engine_methods_and_macros.rst:154
@@ -188150,14 +188250,13 @@ msgstr ""
 "moteur puisse continuer à bien fonctionner."
 
 #: ../../docs/engine_details/architecture/common_engine_methods_and_macros.rst:254
-#, fuzzy
 msgid ""
 "See `core/error/error_macros.h <https://github.com/godotengine/godot/blob/"
 "master/core/error/error_macros.h>`__ in Godot's codebase for more "
 "information about each error macro."
 msgstr ""
-"Voir `core/error_macros.h <https://github.com/godotengine/godot/blob/3.x/"
-"core/error_macros.h>`__ dans la base de code de Godot pour plus "
+"Voir `core/error/error_macros.h <https://github.com/godotengine/godot/blob/"
+"master/core/error/error_macros.h>`__ dans la base de code de Godot pour plus "
 "d'informations sur chaque macro d'erreur."
 
 #: ../../docs/engine_details/architecture/common_engine_methods_and_macros.rst:257
@@ -188192,39 +188291,39 @@ msgid "Allocating memory"
 msgstr "Allouer de la mémoire"
 
 #: ../../docs/engine_details/architecture/core_types.rst:15
-#, fuzzy
 msgid ""
 "Godot has many tricks for ensuring memory safety and tracking memory usage. "
 "Because of this, the regular C and C++ library calls should not be used. "
 "Instead, a few replacements are provided."
 msgstr ""
-"Godot a de nombreux outils pour traquer l'utilisation de la mémoire dans un "
-"jeu, spécialement lors du débogage. De ce fait, les allocateurs standard de "
-"C et C++ ne doivent pas être utilisés, d'autres sont fournis."
+"Godot dispose de nombreux mécanismes pour garantir la sécurité de la mémoire "
+"et suivre son utilisation. Pour cette raison, les appels habituels aux "
+"bibliothèques C et C++ ne doivent pas être utilisés. À la place, Godot "
+"fournit quelques remplacements."
 
 #: ../../docs/engine_details/architecture/core_types.rst:19
 msgid "For C-style allocation, Godot provides a few macros:"
 msgstr "Pour les allocations style C, Godot fourni quelques macros :"
 
 #: ../../docs/engine_details/architecture/core_types.rst:27
-#, fuzzy
 msgid ""
 "These are equivalent to the usual ``malloc()``, ``realloc()``, and "
 "``free()`` of the C standard library."
 msgstr ""
-"Elles sont équivalentes au traditionnel malloc, realloc et free de la "
-"librairie standard de C."
+"Ils sont équivalents aux fonctions habituelles ``malloc()``, ``realloc()`` "
+"et ``free()`` de la bibliothèque standard C."
 
 #: ../../docs/engine_details/architecture/core_types.rst:30
 msgid "For C++-style allocation, special macros are provided:"
 msgstr "Pour les allocations style C++, des macros spéciales sont fournis :"
 
 #: ../../docs/engine_details/architecture/core_types.rst:41
-#, fuzzy
 msgid ""
 "These are equivalent to ``new``, ``delete``, ``new[]``, and ``delete[]`` "
 "respectively."
-msgstr "qui sont équivalente à new, delete, new[] et delete[]."
+msgstr ""
+"Ils sont équivalents à ``new``, ``delete``, ``new[]`` et ``delete[]``, "
+"respectivement."
 
 #: ../../docs/engine_details/architecture/core_types.rst:44
 #, fuzzy
@@ -191786,10 +191885,12 @@ msgid ""
 "This is only used internally for functionality like 3D-camera ray "
 "projections."
 msgstr ""
+"Ce système n'est utilisé qu'en interne, pour des fonctionnalités comme les "
+"projections de rayons de caméra 3D."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:58
 msgid "**Embedder Coordinates / Screen Coordinates**"
-msgstr ""
+msgstr "**Coordonnées de l'élément englobant / coordonnées d'écran**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:59
 msgid ""
@@ -191799,16 +191900,26 @@ msgid ""
 "*SubViewport* and its scale is the one of the embedder or the OS Window "
 "Manager."
 msgstr ""
+"Chaque *Viewport* (*Window* ou *SubViewport*) de l'arbre de scènes est "
+"intégré soit dans un autre nœud, soit dans le gestionnaire de fenêtres du "
+"système d'exploitation. L'origine de ce système de coordonnées est identique "
+"au coin supérieur gauche de la *Window* ou du *SubViewport*, et son échelle "
+"est celle de l'élément englobant ou du gestionnaire de fenêtres du système "
+"d'exploitation."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:64
 msgid ""
 "If the embedder is the OS Window Manager, then they are also called Screen "
 "Coordinates."
 msgstr ""
+"Si l'élément englobant est le gestionnaire de fenêtres du système "
+"d'exploitation, on parle aussi de coordonnées d'écran."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:66
 msgid "**Absolute Embedder Coordinates / Absolute Screen Coordinates**"
 msgstr ""
+"**Coordonnées absolues de l'élément englobant / coordonnées absolues "
+"d'écran**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:67
 msgid ""
@@ -191816,17 +191927,22 @@ msgid ""
 "node or the OS Window Manager screen. Its scale is the one of the embedder "
 "or the OS Window Manager."
 msgstr ""
+"L'origine de ce système de coordonnées est le coin supérieur gauche du nœud "
+"d'intégration ou de l'écran du gestionnaire de fenêtres du système "
+"d'exploitation. Son échelle est celle de l'élément englobant ou du "
+"gestionnaire de fenêtres du système d'exploitation."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:70
 msgid ""
 "If the embedder is the OS Window Manager, then they are also called Absolute "
 "Screen Coordinates."
 msgstr ""
+"Si l'élément englobant est le gestionnaire de fenêtres du système "
+"d'exploitation, on parle aussi de coordonnées absolues d'écran."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:75
-#, fuzzy
 msgid "Node transforms"
-msgstr "transform"
+msgstr "Transformations des nœuds"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:77
 msgid ""
@@ -191836,15 +191952,20 @@ msgid ""
 "are :ref:`Transform2D <class_Transform2D>` and the following list shows "
 "details and effects of each of them."
 msgstr ""
+"Chacun des nœuds mentionnés est associé à une ou plusieurs transformations, "
+"et la combinaison de ces nœuds permet de déduire les transformations entre "
+"les différents systèmes de coordonnées. À quelques exceptions près, les "
+"transformations sont des :ref:`Transform2D <class_Transform2D>`, et la liste "
+"suivante détaille chacune d'elles ainsi que ses effets."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:82
-#, fuzzy
 msgid "**CanvasItem transform**"
-msgstr "Transformation du canevas"
+msgstr "**Transformation du CanvasItem**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:83
 msgid "*CanvasItems* are either *Control*-nodes or *Node2D*-nodes."
 msgstr ""
+"Les *CanvasItems* sont soit des nœuds *Control*, soit des nœuds *Node2D*."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:85
 msgid ""
@@ -191854,6 +191975,11 @@ msgid ""
 "<class_Control_property_rotation>` around a :ref:`pivot point "
 "<class_Control_property_pivot_offset>`."
 msgstr ""
+"Pour les nœuds *Control*, cette transformation se compose d'une "
+":ref:`position <class_Control_property_position>` relative à l'origine du "
+"parent, ainsi que d'une :ref:`échelle <class_Control_property_scale>` et "
+"d'une :ref:`rotation <class_Control_property_rotation>` autour d'un "
+":ref:`point de pivot <class_Control_property_pivot_offset>`."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:90
 msgid ""
@@ -191862,6 +191988,12 @@ msgid ""
 "<class_Node2D_property_rotation>`, :ref:`scale "
 "<class_Node2D_property_scale>` and :ref:`skew <class_Node2D_property_skew>`."
 msgstr ""
+"Pour les nœuds *Node2D*, la :ref:`transformation "
+"<class_Node2D_property_transform>` se compose d'une :ref:`position "
+"<class_Node2D_property_position>`, d'une :ref:`rotation "
+"<class_Node2D_property_rotation>`, d'une :ref:`échelle "
+"<class_Node2D_property_scale>` et d'une :ref:`inclinaison "
+"<class_Node2D_property_skew>`."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:94
 msgid ""
@@ -191869,11 +192001,13 @@ msgid ""
 "and in the case of a *SubViewportContainer* it affects the contained "
 "*SubViewport*."
 msgstr ""
+"La transformation affecte l'élément lui-même et, généralement, aussi les "
+"*CanvasItems* enfants. Dans le cas d'un *SubViewportContainer*, elle affecte "
+"le *SubViewport* qu'il contient."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:97
-#, fuzzy
 msgid "**CanvasLayer transform**"
-msgstr "Transformation du canevas"
+msgstr "**Transformation du CanvasLayer**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:98
 msgid ""
@@ -191881,11 +192015,14 @@ msgid ""
 "affects all *CanvasItems* within the *CanvasLayer*. It doesn't affect other "
 "*CanvasLayers* or *Windows* in its *Viewport*."
 msgstr ""
+"La :ref:`transformation <class_CanvasLayer_property_transform>` du "
+"*CanvasLayer* affecte tous les *CanvasItems* situés dans le *CanvasLayer*. "
+"Elle n'affecte pas les autres *CanvasLayers* ni les *Windows* de son "
+"*Viewport*."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:102
-#, fuzzy
 msgid "**CanvasLayer follow viewport transform**"
-msgstr "**Transformation de la fenêtre d'affichage pour suivre CanvasLayer**"
+msgstr "**Transformation du CanvasLayer pour suivre le viewport**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:103
 msgid ""
@@ -191898,11 +192035,18 @@ msgid ""
 "achieve a pseudo-3D effect. It affects the same child nodes as the "
 "*CanvasLayer transform*."
 msgstr ""
+"La *transformation de suivi du viewport* est une transformation calculée "
+"automatiquement, qui repose sur la :ref:`transformation du canevas "
+"<class_Viewport_property_canvas_transform>` du *Viewport* et sur la "
+":ref:`échelle de suivi du viewport "
+"<class_CanvasLayer_property_follow_viewport_scale>` du *CanvasLayer*. Si "
+"elle est :ref:`activée <class_CanvasLayer_property_follow_viewport_enabled>"
+"`, elle permet d'obtenir un effet pseudo-3D. Elle affecte les mêmes nœuds "
+"enfants que la *transformation du CanvasLayer*."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:109
-#, fuzzy
 msgid "**Viewport canvas transform**"
-msgstr "Modifications de la fenêtre d'affichage et du canevas"
+msgstr "**Transformation du canevas du viewport**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:110
 msgid ""
@@ -191912,30 +192056,33 @@ msgid ""
 "*Viewport's* active :ref:`Camera2D <class_Camera2D>` works by changing this "
 "transform. It doesn't affect this *Viewport's* embedded *Windows*."
 msgstr ""
+"La :ref:`transformation du canevas <class_Viewport_property_canvas_transform>"
+"` affecte tous les *CanvasItems* du canevas par défaut du *Viewport*. Elle "
+"affecte aussi les *CanvasLayers* dont la transformation de suivi du viewport "
+"est activée. La :ref:`Camera2D <class_Camera2D>` active du *Viewport* "
+"fonctionne en modifiant cette transformation. Elle n'affecte pas les "
+"*Windows* intégrées à ce *Viewport*."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:115
-#, fuzzy
 msgid "**Viewport global canvas transform**"
-msgstr "Modifications de la fenêtre d'affichage et du canevas"
+msgstr "**Transformation globale du canevas du viewport**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:116
-#, fuzzy
 msgid ""
 "*Viewports* also have a :ref:`global canvas transform "
 "<class_Viewport_property_global_canvas_transform>`. This is the master "
 "transform and affects all individual *Canvas Layer* and embedded *Window* "
 "transforms. This is primarily used in Godot's CanvasItem Editor."
 msgstr ""
-"Les fenêtres d'affichages ont également une transformation globale de "
-"canevas (aussi un :ref:`Transform2D <class_Transform2D>`). Il s’agit de la "
-"transformation principale qui affecte toutes les transformations *Couche de "
-"canevas* individuelles. Généralement, cette transformation n’est pas très "
-"utile, mais elle est utilisée dans l’éditeur CanvasItem de l’éditeur Godot."
+"Les *Viewports* possèdent aussi une :ref:`transformation globale du canevas "
+"<class_Viewport_property_global_canvas_transform>`. Il s'agit de la "
+"transformation principale, qui affecte toutes les transformations "
+"individuelles des *Canvas Layers* et des *Windows* intégrées. Elle est "
+"principalement utilisée dans l'éditeur CanvasItem de Godot."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:120
-#, fuzzy
 msgid "**Viewport stretch transform**"
-msgstr "Transformation par étirement"
+msgstr "**Transformation d'étirement du viewport**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:121
 msgid ""
@@ -191950,11 +192097,22 @@ msgid ""
 "<class_Transform2D_method_get_skew>` are the default values and it can only "
 "have non-default :ref:`scale <class_Transform2D_method_get_scale>`."
 msgstr ""
+"Enfin, les *Viewports* possèdent une *transformation d'étirement*, utilisée "
+"lors du redimensionnement ou de l'étirement du viewport. Cette "
+"transformation est utilisée pour les :ref:`Windows <class_Window>`, comme "
+"décrit dans :ref:`doc_multiple_resolutions`, mais elle peut aussi être "
+"définie manuellement sur les *SubViewports* au moyen des propriétés "
+":ref:`size <class_SubViewport_property_size>` et :ref:`size_2d_override "
+"<class_SubViewport_property_size_2d_override>`. Sa :ref:`translation "
+"<class_Transform2D_method_get_origin>`, sa :ref:`rotation "
+"<class_Transform2D_method_get_rotation>` et son :ref:`inclinaison "
+"<class_Transform2D_method_get_skew>` sont celles par défaut, et seule son "
+":ref:`échelle <class_Transform2D_method_get_scale>` peut être différente de "
+"la valeur par défaut."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:131
-#, fuzzy
 msgid "**Window transform**"
-msgstr "**Transform**"
+msgstr "**Transformation de la fenêtre**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:132
 msgid ""
@@ -191964,11 +192122,15 @@ msgid ""
 "bars at the *Window's* sides so that the *Viewport* is displayed with a "
 "fixed aspect ratio."
 msgstr ""
+"Pour mettre à l'échelle et positionner le contenu d'une *Window*, comme "
+"décrit dans :ref:`doc_multiple_resolutions`, chaque :ref:`Window "
+"<class_Window>` contient une *transformation de fenêtre*. Elle est par "
+"exemple responsable des bandes noires sur les côtés de la *Window*, afin que "
+"le *Viewport* soit affiché avec des proportions fixes."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:137
-#, fuzzy
 msgid "**Window position**"
-msgstr "**Windows**"
+msgstr "**Position de la fenêtre**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:138
 msgid ""
@@ -191976,11 +192138,14 @@ msgid ""
 "to describe its position within its embedder. The embedder can be another "
 "*Viewport* or the OS Window Manager."
 msgstr ""
+"Chaque *Window* possède aussi une :ref:`position "
+"<class_Window_property_position>` qui décrit sa position au sein de son "
+"élément englobant. L'élément englobant peut être un autre *Viewport* ou le "
+"gestionnaire de fenêtres du système d'exploitation."
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:141
-#, fuzzy
 msgid "**SubViewportContainer shrink transform**"
-msgstr "Modifications de la fenêtre d'affichage et du canevas"
+msgstr "**Transformation de réduction du SubViewportContainer**"
 
 #: ../../docs/engine_details/architecture/2d_coordinate_systems.rst:142
 msgid ""
@@ -191990,6 +192155,11 @@ msgid ""
 "*SubViewportContainer* if and by what integer factor the contained "
 "*SubViewport* should be scaled in comparison to the container's size."
 msgstr ""
+"Les propriétés :ref:`stretch <class_SubViewportContainer_property_stretch>` "
+"et :ref:`stretch_shrink <class_SubViewportContainer_property_stretch_shrink>"
+"` déterminent, pour un *SubViewportContainer*, si le *SubViewport* qu'il "
+"contient doit être mis à l'échelle et, le cas échéant, selon quel facteur "
+"entier par rapport à la taille du conteneur."
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:4
 #: ../../docs/engine_details/development/configuring_an_ide/rider.rst:100
@@ -192233,6 +192403,9 @@ msgid ""
 "In situations where you have a common setup for several test cases with only "
 "slight variations, subcases can be very helpful. Here's an example:"
 msgstr ""
+"Dans les situations où vous avez une configuration commune pour plusieurs "
+"cas de test avec seulement de légères variations, les sous-cas peuvent être "
+"très utiles. Voici un exemple :"
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:173
 msgid ""
@@ -192314,6 +192487,8 @@ msgid ""
 "Test if condition does not hold true. Does not fail the test under any "
 "circumstance, but logs a warning if something holds true."
 msgstr ""
+"Tester si la condition n’est pas vraie. N’échoue en aucun cas au test, mais "
+"enregistre un avertissement si quelque chose reste vrai."
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:198
 msgid ""
@@ -195017,6 +195192,10 @@ msgid ""
 "anything and has nothing different than a regular ``Sprite2D`` node. We will "
 "fix that next by adding custom methods and properties."
 msgstr ""
+"Voilà ! Nous avons un nœud personnalisé qui s’exécute dans Godot. Cependant, "
+"il ne fait rien et n’a rien de différent d’un nœud ``Sprite2D`` ordinaire. "
+"Nous allons ensuite corriger cela en ajoutant des méthodes et des propriétés "
+"personnalisées."
 
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_c_example.rst:706
 #, fuzzy
@@ -195768,6 +195947,9 @@ msgid ""
 "the Vector2 one does not require destructing, it is clearer to cleanup "
 "everything."
 msgstr ""
+"À la fin, nous devons détruire les variantes que nous avons créées. Bien "
+"que, techniquement, celle correspondant à `Vector2`` ne nécessite pas de "
+"destruction, il est plus clair de tout nettoyer."
 
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_c_example.rst:2033
 msgid ""
@@ -195793,6 +195975,10 @@ msgid ""
 "since we'll be doing so at regular intervals. The other is just to cache the "
 "signal name so we don't need to create a new StringName every time."
 msgstr ""
+"La première stockera le temps écoulé depuis l'émission du dernier signal, "
+"étant donné que nous effectuerons cette opération à intervalles réguliers. "
+"La seconde sert simplement à mettre en cache le nom du signal, afin d'éviter "
+"de devoir créer un nouveau StringName à chaque fois."
 
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_c_example.rst:2073
 msgid ""
@@ -195841,6 +196027,8 @@ msgid ""
 "Run the project and you can observe the values being printed in the Output "
 "dock in the editor:"
 msgstr ""
+"Exécutez le projet et vous pourrez observer les valeurs qui s'affichent dans "
+"le panneau « Sortie » de l'éditeur :"
 
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_c_example.rst:2146
 msgid ""
@@ -199330,6 +199518,7 @@ msgstr "Niveau d'optimisation"
 #: ../../docs/engine_details/development/compiling/introduction_to_the_buildsystem.rst:244
 msgid "Several compiler optimization levels can be chosen from:"
 msgstr ""
+"Plusieurs niveaux d’optimisation du compilateur peuvent être choisis parmi :"
 
 #: ../../docs/engine_details/development/compiling/introduction_to_the_buildsystem.rst:246
 msgid ""
@@ -199863,7 +200052,7 @@ msgstr ""
 
 #: ../../docs/engine_details/development/compiling/compiling_for_windows.rst:68
 msgid "Scons will still need to be installed via pip"
-msgstr ""
+msgstr "Scons devra encore être installé via Pip"
 
 #: ../../docs/engine_details/development/compiling/compiling_for_windows.rst:71
 #, fuzzy
@@ -204228,6 +204417,9 @@ msgid ""
 "Enabling validation layers has a performance impact, so only enable them "
 "when you actually need the output to debug the application."
 msgstr ""
+"L’activation des couches de validation a un impact sur les performances. Par "
+"conséquent, activez-les uniquement lorsque vous avez réellement besoin de la "
+"sortie pour déboguer l’application."
 
 #: ../../docs/engine_details/development/debugging/vulkan/vulkan_validation_layers.rst:18
 #: ../../docs/engine_details/development/debugging/vulkan/vulkan_validation_layers.rst:44
@@ -205325,6 +205517,10 @@ msgid ""
 "it. As soon as both are running, and you have pressed the \"Connect\" button "
 "in Tracy, you'll see data coming in:"
 msgstr ""
+"Maintenant, exportez votre jeu en utilisant les modèles de version que vous "
+"avez créés ci-dessus et exécutez-le. Dès que les deux sont en cours "
+"d’exécution, et que vous avez appuyé sur le bouton « Connecter » dans Tracy, "
+"vous verrez des données arriver :"
 
 #: ../../docs/engine_details/development/profiling/tracy.rst:100
 msgid ""
@@ -205357,6 +205553,8 @@ msgid ""
 "To learn more, see the `Tracy manual <https://github.com/wolfpld/tracy/"
 "releases/latest/download/tracy.pdf>`_."
 msgstr ""
+"Pour en savoir plus, consultez le `manuel de Tracy <https://github.com/"
+"wolfpld/tracy/releases/latest/download/tracy.pdf>`_."
 
 #: ../../docs/engine_details/development/profiling/very_sleepy.rst:4
 msgid "VerySleepy"

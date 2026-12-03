@@ -456,14 +456,16 @@
 # Vert1xN <kuziyarik@users.noreply.hosted.weblate.org>, 2026.
 # Andrei Stepanov <adem@users.noreply.hosted.weblate.org>, 2026.
 # Медведев Ярослав <medvedev123366@users.noreply.hosted.weblate.org>, 2026.
+# penggrin12 <penggrin12@users.noreply.hosted.weblate.org>, 2026.
+# XZY <XZY@xyecoc.com>, 2026.
+# Akun <danilvinograd77@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-24 23:54+0100\n"
-"PO-Revision-Date: 2026-11-15 02:42+0000\n"
-"Last-Translator: Медведев Ярослав "
-"<medvedev123366@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 14:44+0000\n"
+"Last-Translator: Akun <danilvinograd77@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/ru/>\n"
 "Language: ru\n"
@@ -472,7 +474,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -6664,6 +6666,8 @@ msgid ""
 "This article describes Godot's versioning scheme and release policy, as of "
 "today."
 msgstr ""
+"В этой странице описывается схема управления версиями и политика выпуска "
+"Godot на данный момент."
 
 #: ../../docs/about/release_policy.rst:10
 msgid ""
@@ -6672,6 +6676,10 @@ msgid ""
 "release policy will be announced on the `Godot blog <https://godotengine.org/"
 "blog/>`__."
 msgstr ""
+"Мы не ожидаем, что эта политика существенно изменится в ближайшее время, "
+"хотя на практике каждая версия может незначительно отклоняться от неё. "
+"Серьёзные изменения в нашей политике релизов будут объявлены в `блоге Godot "
+"<https://godotengine.org/blog/>`__."
 
 #: ../../docs/about/release_policy.rst:15
 msgid "Godot versioning"
@@ -6695,18 +6703,18 @@ msgid ""
 "version might require substantial effort from you to change your project "
 "files."
 msgstr ""
+"``Основная`` версия движка (например, \"Godot 4\") увеличивается в том "
+"случае, когда мы нарушаем совместимость и удаляем устаревшие функции. "
+"Обновление до новой основной версии может потребовать от вас значительных "
+"усилий по изменению файлов проекта."
 
 #: ../../docs/about/release_policy.rst:25
-#, fuzzy
 msgid ""
 "The ``minor`` version is incremented for feature releases that do not break "
 "compatibility in a major way for the vast majority of projects."
 msgstr ""
-"Версия ``minor`` увеличивается для релизов функций, которые не нарушают "
-"совместимость в значительной степени. Незначительные нарушения совместимости "
-"в очень специфических областях *могут* произойти в минорных версиях, но "
-"подавляющее большинство проектов не должно быть затронуто или требовать "
-"значительной работы по переносу."
+"Версия ``minor`` увеличивается для релизов нововведений, которые не нарушают "
+"совместимость в значительной степени для большинства проектов."
 
 #: ../../docs/about/release_policy.rst:28
 msgid ""
@@ -6716,20 +6724,20 @@ msgid ""
 msgstr ""
 
 #: ../../docs/about/release_policy.rst:31
-#, fuzzy
 msgid ""
 "The ``patch`` version is incremented for maintenance releases, which provide "
 "low-risk changes such as bug fixes and security improvements, and meeting "
 "new platform requirements."
 msgstr ""
-"Версия ``patch`` увеличивается для выпусков сопровождения, которые "
-"направлены на исправление ошибок и проблем безопасности, реализацию новых "
-"требований к поддержке платформы и перенос безопасных улучшений. Выпуски "
-"патчей обратно совместимы."
+"Версия ``patch`` увеличивается для менее рискованных релизов сопровождения, "
+"которые направлены на исправление ошибок и проблем безопасности или "
+"реализацию новых требований к поддержке тех или иных платформ."
 
 #: ../../docs/about/release_policy.rst:37
 msgid "Features marked as ``experimental`` can change at any time."
 msgstr ""
+"Функции, помеченные как ``экспериментальные``, могут измениться в любое "
+"время."
 
 #: ../../docs/about/release_policy.rst:42
 msgid "Which version should I use for a new project?"
@@ -6739,6 +6747,8 @@ msgstr "Какую версию мне следует использовать �
 msgid ""
 "We recommend using the newest stable version of Godot 4 for new projects."
 msgstr ""
+"Мы рекомендуем использовать новейшую стабильную версию Godot 4 для новых "
+"проектов."
 
 #: ../../docs/about/release_policy.rst:46
 msgid ""
@@ -6748,10 +6758,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/about/release_policy.rst:52
-#, fuzzy
 msgid "Should I upgrade my project to new engine versions?"
-msgstr ""
-"Должен ли я обновить свой проект, чтобы использовать новые версии движка?"
+msgstr "Должен ли я обновить свой проект на новую версии движка?"
 
 #: ../../docs/about/release_policy.rst:54
 msgid ""
@@ -6780,7 +6788,7 @@ msgstr ""
 
 #: ../../docs/about/release_policy.rst:67
 msgid "As for new ``major`` releases:"
-msgstr ""
+msgstr "Что касается новых ``основных`` релизов:"
 
 #: ../../docs/about/release_policy.rst:69
 msgid ""
@@ -6797,9 +6805,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/about/release_policy.rst:78
-#, fuzzy
 msgid "Can I use deprecated features?"
-msgstr "Возможности языка C#"
+msgstr "Могу ли я использовать устаревшие функции?"
 
 #: ../../docs/about/release_policy.rst:80
 msgid ""
@@ -15451,7 +15458,6 @@ msgstr ""
 "привязать клавиши к этим действиям."
 
 #: ../../docs/getting_started/first_3d_game/02.player_input.rst:109
-#, fuzzy
 msgid ""
 "Godot projects come with some predefined actions designed for user interface "
 "design. These will become visible if you enable the **Show Built-in "
@@ -15460,9 +15466,10 @@ msgid ""
 msgstr ""
 "Проекты Godot содержат несколько предустановленных действий, разработанных "
 "для дизайна пользовательского интерфейса (см. скриншот выше). Они станут "
-"видимыми, если включить переключатель **Show Built-in Actions**. Мы могли бы "
-"использовать их здесь, но вместо этого определяем свои собственные для "
-"поддержки геймпадов. Оставьте **Show Built-in Actions** отключенным."
+"видимыми, если включить переключатель **Показать встроенные действия**. Мы "
+"могли бы использовать их здесь, но вместо этого определяем свои собственные "
+"для поддержки геймпадов. Оставьте **Показать встроенные действия** "
+"отключенным."
 
 #: ../../docs/getting_started/first_3d_game/02.player_input.rst:114
 msgid ""
@@ -25936,13 +25943,12 @@ msgid "Configuring game embedding"
 msgstr "Настройка встраивания игры"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:16
-#, fuzzy
 msgid ""
 "To configure game embedding modes, click the :button:`Game` main screen "
 "button at the top of the editor:"
 msgstr ""
-"Чтобы настроить эту функциональность, нажмите на главный экран Game (главная "
-"игра) в верхней части редактора:"
+"Чтобы настроить эту функциональность, нажмите на кнопку :button:`Игра` в "
+"верхней части редактора:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:18
 #: ../../docs/tutorials/editor/game_embedding.rst:22
@@ -25965,12 +25971,10 @@ msgid "Game embedding modes"
 msgstr "Встраивание игры"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:32
-#, fuzzy
 msgid "Game embedding can be in one of three states:"
-msgstr "Встраивание игры может находиться в одном из 3 состояний:"
+msgstr "Встраивание игры может находиться в одном из трёх состояний:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:34
-#, fuzzy
 msgid ""
 "**Main window** *(default)*: The game runs embedded in the editor, with a "
 "Game bar at the top that allows you to adjust settings and select nodes in "
@@ -25978,8 +25982,8 @@ msgid ""
 "to the tab with the running project."
 msgstr ""
 "**Main window (Главное окно):** Игра запускается в редакторе, вверху "
-"находится панель «Game», позволяющая настраивать параметры и выбирать узлы "
-"во встроенной игре. Нажатие :button:`Game` на главном экране переключает на "
+"находится панель «Игра», позволяющая настраивать параметры и выбирать узлы "
+"во встроенной игре. Нажатие :button:`Игра` на главном экране переключает на "
 "вкладку с запущенным проектом."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:37
@@ -220292,9 +220296,8 @@ msgstr "Для компиляции под macOS необходимо следу
 
 #: ../../docs/engine_details/development/compiling/compiling_for_macos.rst:18
 #: ../../docs/engine_details/development/compiling/compiling_for_ios.rst:16
-#, fuzzy
 msgid "`Python 3.10+ <https://www.python.org/downloads/macos/>`_."
-msgstr "`Python 3.9+ <https://www.python.org/downloads/macos/>`_."
+msgstr "`Python 3.10+ <https://www.python.org/downloads/macos/>`_."
 
 #: ../../docs/engine_details/development/compiling/compiling_for_macos.rst:24
 msgid ""

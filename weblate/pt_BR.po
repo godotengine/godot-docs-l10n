@@ -328,14 +328,16 @@
 # Ritpop <aqueledavidcamara@gmail.com>, 2026.
 # "Roberto Silva (Tipigão)" <tipigao@gmail.com>, 2026.
 # Joel Gomes da Silva <joelgomes1994@users.noreply.hosted.weblate.org>, 2026.
+# Welligston da Silva Sinfronio <welli._.silva@users.noreply.hosted.weblate.org>, 2026.
+# Matt Pin <mattpin@users.noreply.hosted.weblate.org>, 2026.
+# GuiSaiUwU <guisaiuwu@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-24 23:54+0100\n"
-"PO-Revision-Date: 2026-11-07 04:42+0000\n"
-"Last-Translator: Joel Gomes da Silva "
-"<joelgomes1994@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-27 17:53+0000\n"
+"Last-Translator: GuiSaiUwU <guisaiuwu@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "godot-engine/godot-docs/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -343,7 +345,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -6245,8 +6247,8 @@ msgid ""
 msgstr ""
 "Na tela de créditos do seu projeto, lembre-se de listar também avisos de "
 "terceiros para os recursos que você está usando, como texturas, modelos, "
-"sons, músicas e fontes. Isso inclui recursos grátis, que normalmente vem com "
-"licenças que requerem atribuição."
+"sons, músicas e fontes. Isso inclui recursos gratuitos, que geralmente vêm "
+"acompanhados de licenças que exigem atribuição."
 
 #: ../../docs/about/complying_with_licenses.rst:40
 #: ../../docs/tutorials/export/exporting_for_macos.rst:27
@@ -37547,8 +37549,8 @@ msgid ""
 "Android manifest file and assets directory have been moved to ``src/main/`` "
 "subdirectories."
 msgstr ""
-"O diretório de arquivos e ativos do Android foi movido para subdiretórios "
-"``src/main/``."
+"O arquivo de manifesto do Android e o diretório de assets foram movidos para "
+"os subdiretórios em ``src/main/``."
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:183
 msgid ""
@@ -62567,11 +62569,11 @@ msgid ""
 "not work on all hardware as a result of hardware limitations on texture "
 "sizes. Leave this at its default value of ``16384`` if unsure."
 msgstr ""
-"**Tamanho Máximo da Textura:** O tamanho máximo da textura gerada para o "
-"atlas de texturas. Valores mais altos resultarão em menos fatias sendo "
-"geradas, mas podem não funcionar em todo hardware devido às limitações de "
-"tamanho de textura. Deixe isso no valor padrão de ``16384`` se não tiver "
-"certeza."
+"**Tamanho Máximo da Textura:** O tamanho máximo de texturas para o atlas de "
+"texturas gerado. Valores maiores irão resultar em menos fatias sendo "
+"geradas, mas pode não funcionar em todos os hardwares como resultado das "
+"limitações de hardwares ao tamanho das texturas. Em caso de dúvidas, deixe "
+"esta opção em seus valores padrão de ``16384``."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:412
 msgid ""
@@ -62582,13 +62584,13 @@ msgid ""
 "Sky** or **Custom Color** to use environment lighting that differs from the "
 "actual scene's environment sky."
 msgstr ""
-"**Ambiente > Modo:** Controla como a iluminação do ambiente é fornecida ao "
-"gerar lightmaps pré-calculados. O valor padrão **Scene** é adequado para "
-"níveis com partes externas visíveis. Para cenas puramente internas, defina "
-"como **Disabled** para evitar vazamentos de luz e acelerar o pré-cálculo. "
-"Isso também pode ser definido como **Custom Sky (Céu personalizado)** ou "
-"**Custom Color (Cor personalizada)** para usar uma iluminação de ambiente "
-"diferente do céu do ambiente real da cena."
+"**Ambiente > Modo:** Controla como a luz do ambiente é fornecida quando está "
+"gerando lightmaps pré-calculadas (baking). O valor padrão da **Cena** é "
+"adaptado para níveis com partes externas visíveis. Para cenas inteiramente "
+"internas, defina esta opção como **Desabilitado** para evitar vazamentos de "
+"luz e acelerar o baking. Também pode ser definido como **Céu Personalizado** "
+"ou **Cor Personalizada** para o uso de luzes de ambientes que diferem do céu "
+"ambiente da cena atual."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:418
 msgid ""
@@ -62709,10 +62711,10 @@ msgid ""
 "skips shadow sampling entirely in this case to avoid \"double lighting\" "
 "artifacts."
 msgstr ""
-"Como tanto a luz direta quanto a indireta são armazenadas, não há maneira de "
-"objetos dinâmicos projetarem sombras sobre superfícies estáticas de forma "
-"realista. Nesse caso, o Godot ignora completamente a amostragem de sombras "
-"para evitar artefatos de \"iluminação dupla\"."
+"Como as luzes direta e indireta são pré-calculadas (baking), não há como "
+"fazer com que objetos dinâmicos projetem sombras em superfícies estáticas de "
+"maneira realista. Neste caso, o Godot ignora completamente a amostragem de "
+"sombras para evitar artefatos de \"Iluminação dupla\"."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:477
 msgid ""

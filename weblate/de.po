@@ -233,7 +233,7 @@ msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-24 23:54+0100\n"
-"PO-Revision-Date: 2026-11-19 23:31+0000\n"
+"PO-Revision-Date: 2026-12-02 13:53+0000\n"
 "Last-Translator: VfBFan <vfbfan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/de/>\n"
@@ -242,7 +242,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -1450,7 +1450,7 @@ msgstr "PathFollow2D-Node, um Nodes einem Path2D folgen zu lassen."
 
 #: ../../docs/about/list_of_features.rst:208
 msgid ":ref:`2D geometry helper class <class_Geometry2D>`."
-msgstr ":ref:`Hilfs-Klasse für 2D-Geometrie <class_Geometry2D>`."
+msgstr ":ref:`Hilfsklasse für 2D-Geometrie <class_Geometry2D>`."
 
 #: ../../docs/about/list_of_features.rst:211
 msgid "2D physics"
@@ -1459,7 +1459,7 @@ msgstr "2D-Physik"
 #: ../../docs/about/list_of_features.rst:213
 #: ../../docs/about/list_of_features.rst:472
 msgid "**Physics bodies:**"
-msgstr "**Physik-Bodies:**"
+msgstr "**Physikkörper:**"
 
 #: ../../docs/about/list_of_features.rst:215
 #: ../../docs/about/list_of_features.rst:474
@@ -4231,13 +4231,12 @@ msgstr ""
 "Cache)"
 
 #: ../../docs/about/system_requirements.rst:146
-#, fuzzy
 msgid ""
 "**Native editor:** Windows 11, macOS 14, Linux distribution released after "
 "2020"
 msgstr ""
-"**Native Editor:** Windows 11, macOS 13, Linux-Distributionen, die nach 2020 "
-"veröffentlicht wurden"
+"**Nativer Editor:** Windows 11, macOS 14, Linux-Distributionen, die nach "
+"2020 veröffentlicht wurden"
 
 #: ../../docs/about/system_requirements.rst:147
 msgid "**Web editor:** Latest version of Firefox, Chrome, Edge, Safari, Opera"
@@ -4518,12 +4517,11 @@ msgid "**For web exports:** 8 GB"
 msgstr "**Für Web-Exporte:** 8 GB"
 
 #: ../../docs/about/system_requirements.rst:330
-#, fuzzy
 msgid ""
 "**For native exports:** Windows 11, macOS 14, Linux distribution released "
 "after 2020"
 msgstr ""
-"**Für native Exporte:** Windows 11, macOS 13, Linux-Distributionen, die nach "
+"**Für native Exporte:** Windows 11, macOS 14, Linux-Distributionen, die nach "
 "2020 veröffentlicht wurden"
 
 #: ../../docs/about/system_requirements.rst:331
@@ -9467,7 +9465,7 @@ msgstr ""
 "anbietet, die als Nodes bezeichnet werden und jeweils einen bestimmten Zweck "
 "haben. Nodes sind Teil eines Baums und erben immer von ihren Parents bis hin "
 "zur Klasse Node. Obwohl die Engine über einige Nodes verfügt, wie z. B. "
-"Collision-Shapes, die von einem übergeordneten Physik-Bodies verwendet "
+"Collision-Shapes, die von einem übergeordneten Physikkörper verwendet "
 "werden, arbeiten die meisten Nodes unabhängig voneinander."
 
 #: ../../docs/getting_started/introduction/godot_design_philosophy.rst:58
@@ -12490,7 +12488,7 @@ msgid ""
 "collision shape, allowing you to know when the player collected it."
 msgstr ""
 "Beispielsweise sendet ein :ref:`Area2D <class_Area2D>`, das eine Münze "
-"darstellt, ein ``body_entered``-Signal aus, wenn der Physik-Body des "
+"darstellt, ein ``body_entered``-Signal aus, wenn der Physikkörper des "
 "Spielers in ihre Collision-Shape eintritt, sodass Sie wissen, wann der "
 "Spieler sie eingesammelt hat."
 
@@ -14882,7 +14880,7 @@ msgid ""
 "Use kinematic bodies to move 3D characters and detect when and how they "
 "collide."
 msgstr ""
-"Kinematische Bodys zu verwenden, um 3D-Charaktere zu bewegen und zu "
+"Kinematische Körper zu verwenden, um 3D-Charaktere zu bewegen und zu "
 "erkennen, wann und wie sie kollidieren."
 
 #: ../../docs/getting_started/first_3d_game/index.rst:24
@@ -17181,8 +17179,8 @@ msgid ""
 "Physics bodies have access to two complementary properties: layers and "
 "masks. Layers define on which physics layer(s) an object is."
 msgstr ""
-"Physics-Bodies haben Zugriff auf zwei komplementäre Eigenschaften: Ebenen "
-"und Masken. Ebenen definieren auf welcher/-n Physik-Ebene(n) sich ein Objekt "
+"Physikkörper haben Zugriff auf zwei komplementäre Eigenschaften: Ebenen und "
+"Masken. Ebenen definieren auf welcher/-n Physik-Ebene(n) sich ein Objekt "
 "befindet."
 
 #: ../../docs/getting_started/first_3d_game/06.jump_and_squash.rst:19
@@ -17216,7 +17214,7 @@ msgid ""
 "By default, all physics bodies and areas are set to both layer and mask "
 "``1``. This means they all collide with each other."
 msgstr ""
-"Standardmäßig sind alle Physics-Bodies und Flächen sowohl auf die Ebene als "
+"Standardmäßig sind alle Physikkörper und Flächen sowohl auf die Ebene als "
 "auch auf die Maske ``1`` eingestellt. Das bedeutet, dass sie alle "
 "miteinander kollidieren."
 
@@ -25741,9 +25739,8 @@ msgstr ""
 "Einstellungen fahren, um ihre Beschreibung anzuzeigen."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:4
-#, fuzzy
 msgid "Game embedding"
-msgstr "Padding"
+msgstr "Spieleinbettung"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:6
 msgid ""
@@ -25758,9 +25755,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/editor/game_embedding.rst:14
-#, fuzzy
 msgid "Configuring game embedding"
-msgstr "Den Build anpassen"
+msgstr "Spieleinbettung konfigurieren"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:16
 #, fuzzy
@@ -25787,9 +25783,8 @@ msgstr ""
 
 #: ../../docs/tutorials/editor/game_embedding.rst:26
 #: ../../docs/tutorials/editor/game_embedding.rst:30
-#, fuzzy
 msgid "Game embedding modes"
-msgstr "Padding"
+msgstr ""
 
 #: ../../docs/tutorials/editor/game_embedding.rst:32
 #, fuzzy
@@ -45012,7 +45007,7 @@ msgid ""
 "(or hold down the left mouse button) in the right column to \"paint\" "
 "properties onto tiles."
 msgstr ""
-"Konfigurieren Sie in der mittleren Spalte eine Eigenschaft, die gezeichnet "
+"Konfigurieren Sie in der mittleren Spalte eine Eigenschaft, die gemalt "
 "werden soll, und klicken Sie dann in der rechten Spalte auf Tiles (oder "
 "halten Sie die linke Maustaste gedrückt), um Eigenschaften auf Tiles zu "
 "\"malen\"."
@@ -49505,13 +49500,13 @@ msgid ""
 "precision is also lower when using the Mobile rendering method compared to "
 "Forward+."
 msgstr ""
-"Bei Verwendung der Render-Methoden Forward+ oder Forward Mobile rendert die "
-"3D-Engine von Godot intern in HDR. Die Render-Ausgabe wird jedoch auf einen "
-"niedrigen Dynamikbereich gemappt, damit sie auf dem Bildschirm angezeigt "
-"werden kann. Dies kann zu sichtbarem Banding führen, insbesondere bei der "
-"Verwendung von unstrukturierten Materialien. Aus Performancegründen ist die "
-"Farbgenauigkeit bei der Forward Mobile-Rendering-Methode im Vergleich zu "
-"Forward+ ebenfalls geringer."
+"Bei Verwendung der Rendering-Methoden Forward+ oder Forward Mobile rendert "
+"die 3D-Engine von Godot intern in HDR. Die Render-Ausgabe wird jedoch auf "
+"einen niedrigen Dynamikbereich gemappt, damit sie auf dem Bildschirm "
+"angezeigt werden kann. Dies kann zu sichtbarem Banding führen, insbesondere "
+"bei der Verwendung von unstrukturierten Materialien. Aus Performancegründen "
+"ist die Farbgenauigkeit bei der Forward Mobile-Rendering-Methode im "
+"Vergleich zu Forward+ ebenfalls geringer."
 
 #: ../../docs/tutorials/3d/3d_rendering_limitations.rst:43
 #, fuzzy
@@ -49521,9 +49516,9 @@ msgid ""
 "also applies to 2D rendering, where banding may be visible when using smooth "
 "gradient textures."
 msgstr ""
-"Bei der Render-Methode \"Kompatibilität\" wird HDR nicht verwendet und die "
-"Farbgenauigkeit ist die niedrigste aller Render-Methoden. Dies gilt auch für "
-"das 2D-Rendering, bei dem bei der Verwendung von Texturen mit glatten "
+"Bei der Kompatibilitäts-Rendering-Methode wird HDR nicht verwendet und die "
+"Farbgenauigkeit ist die niedrigste aller Rendering-Methoden. Dies gilt auch "
+"für das 2D-Rendering, bei dem bei der Verwendung von Texturen mit glatten "
 "Gradienten Banding sichtbar sein kann."
 
 #: ../../docs/tutorials/3d/3d_rendering_limitations.rst:47
@@ -71090,10 +71085,10 @@ msgid ""
 "mesh has a physics body and collision shape assigned, your mesh library is "
 "ready to be used."
 msgstr ""
-"Beachten Sie, dass ein \"konvexer\" Collision Body für einfache Meshes "
-"besser funktioniert. Wählen Sie für komplexere Geometrien „Statischen "
-"Trimesh-Body erzeugen“ aus. Sobald jedem Mesh ein Physik-Body und eine "
-"Collision Shape zugewiesen wurden, kann Ihre Mesh-Library verwendet werden."
+"Beachten Sie, dass ein „konvexer“ Collision Body für einfache Meshes besser "
+"funktioniert. Wählen Sie für komplexere Geometrien „Statischen Trimesh-Body "
+"erzeugen“ aus. Sobald jedem Mesh ein Physikkörper und Collision-Shape "
+"zugewiesen wurden, kann Ihre Mesh-Library verwendet werden."
 
 #: ../../docs/tutorials/3d/using_gridmaps.rst:61
 msgid "Materials"
@@ -89541,7 +89536,7 @@ msgid ""
 "using this `ImageMagick <https://www.imagemagick.org/>`_ command:"
 msgstr ""
 "Es ist auch möglich, ein PNG-Bild mit diesem `ImageMagick <https://"
-"www.imagemagick.org/>`_ Befehl in eine hiDPI-freundliche ICO-Datei zu "
+"www.imagemagick.org/>`_ Befehl in eine HiDPI-freundliche ICO-Datei zu "
 "konvertieren:"
 
 #: ../../docs/tutorials/export/changing_application_icon_for_windows.rst:33
@@ -110171,10 +110166,10 @@ msgid ""
 "same physics frame before the PhysicsServer commits to changes and does its "
 "own calculations."
 msgstr ""
-"Daher ist das Bewegen eines Physik-Body-Akteurs in der Callback-Funktion mit "
-"der sicheren Geschwindigkeit vollkommen thread- und physik-safe, da alles "
-"innerhalb desselben Physik-Frames geschieht, bevor der PhysicsServer die "
-"Änderungen festlegt und seine eigenen Berechnungen durchführt."
+"Daher ist das Bewegen eines Physikkörper-Akteurs in der Callback-Funktion "
+"mit der sicheren Geschwindigkeit vollkommen thread- und physik-sicher, da "
+"alles innerhalb desselben Physik-Frames geschieht, bevor der PhysicsServer "
+"die Änderungen festlegt und seine eigenen Berechnungen durchführt."
 
 #: ../../docs/tutorials/navigation/navigation_using_navigationmaps.rst:4
 msgid "Using NavigationMaps"
@@ -120446,10 +120441,10 @@ msgid ""
 "listed below are physics bodies and additionally extend :ref:`PhysicsBody2D "
 "<class_PhysicsBody2D>`."
 msgstr ""
-"Godot bietet vier Arten von Kollisionsobjekten, die "
-"alle :ref:`CollisionObject2D <class_CollisionObject2D>` erweitern. Die "
-"letzten drei unten aufgeführten sind Physik-Bodys und erweitern "
-"zusätzlich :ref:`PhysicsBody2D <class_PhysicsBody2D>`."
+"Godot bietet vier Arten von Kollisionsobjekten, die alle "
+":ref:`CollisionObject2D <class_CollisionObject2D>` erweitern. Die letzten "
+"drei unten aufgeführten sind Physikkörper und erweitern zusätzlich "
+":ref:`PhysicsBody2D <class_PhysicsBody2D>`."
 
 #: ../../docs/tutorials/physics/physics_introduction.rst:36
 msgid ":ref:`Area2D <class_Area2D>`"
@@ -120538,10 +120533,10 @@ msgid ""
 "as children. These shapes are used to define the object's collision bounds "
 "and to detect contact with other objects."
 msgstr ""
-"Ein Physik-Body kann eine beliebige Anzahl von :ref:`Shape2D "
-"<class_Shape2D>`-Objekten als Child-Objekte enthalten. Diese Shapes werden "
-"verwendet, um die Kollisionsgrenzen des Objekts zu definieren und den "
-"Kontakt mit anderen Objekten zu erkennen."
+"Ein Physikkörper kann eine beliebige Anzahl von :ref:`Shape2D <class_Shape2D>"
+"`-Objekten als Child-Objekte enthalten. Diese Shapes werden verwendet, um "
+"die Kollisionsgrenzen des Objekts zu definieren und den Kontakt mit anderen "
+"Objekten zu erkennen."
 
 #: ../../docs/tutorials/physics/physics_introduction.rst:72
 msgid ""
@@ -121874,8 +121869,8 @@ msgid ""
 "Please read :ref:`doc_physics_introduction` first."
 msgstr ""
 "In diesem Dokument wird davon ausgegangen, dass Sie mit den verschiedenen "
-"Physik-Bodys von Godot vertraut sind. Bitte lesen Sie "
-"zuerst :ref:`doc_physics_introduction`."
+"Physikkörpern von Godot vertraut sind. Bitte lesen Sie zuerst "
+":ref:`doc_physics_introduction`."
 
 #: ../../docs/tutorials/physics/using_area_2d.rst:19
 msgid "What is an area?"
@@ -122232,9 +122227,9 @@ msgid ""
 "physics options."
 msgstr ""
 "In diesem Dokument wird davon ausgegangen, dass Sie mit den verschiedenen "
-"Physik-Bodys von Godot vertraut sind. Bitte lesen Sie "
-"zuerst :ref:`doc_physics_introduction`, um einen Überblick über die "
-"Physikoptionen zu erhalten."
+"Physikkörpern von Godot vertraut sind. Bitte lesen Sie zuerst "
+":ref:`doc_physics_introduction`, um einen Überblick über die Physikoptionen "
+"zu erhalten."
 
 #: ../../docs/tutorials/physics/using_character_body_2d.rst:38
 #, fuzzy
@@ -122268,7 +122263,7 @@ msgid ""
 "You should handle physics body movement in the ``_physics_process()`` "
 "callback."
 msgstr ""
-"Sie sollten die Bewegung des Physik-Bodys in dem ``_physics_process()``-"
+"Sie sollten die Bewegung des Physikkörpers in dem ``_physics_process()``-"
 "Callback behandeln."
 
 #: ../../docs/tutorials/physics/using_character_body_2d.rst:51
@@ -126617,7 +126612,7 @@ msgstr ""
 
 #: ../../docs/tutorials/physics/troubleshooting_physics_issues.rst:58
 msgid "Scaled physics bodies or collision shapes do not collide correctly"
-msgstr "Skalierte Physik-Bodys oder Collision-Shapes kollidieren nicht korrekt"
+msgstr "Skalierte Physikkörper oder Collision-Shapes kollidieren nicht korrekt"
 
 #: ../../docs/tutorials/physics/troubleshooting_physics_issues.rst:60
 msgid ""
@@ -126629,7 +126624,7 @@ msgid ""
 "sure the collision shape is not a child of the visual representation in this "
 "case."
 msgstr ""
-"Godot unterstützt derzeit keine Skalierung von Physik-Bodys oder Collision-"
+"Godot unterstützt derzeit keine Skalierung von Physikkörper oder Collision-"
 "Shapes. Als Abhilfe können Sie die Ausdehnungen des Shapes ändern, anstatt "
 "seinen Maßstab zu ändern. Wenn Sie möchten, dass sich die Skalierung der "
 "visuellen Darstellung ebenfalls ändert, ändern Sie die Skalierung der "
@@ -126779,15 +126774,15 @@ msgid ""
 "ignored entirely by the vehicle (due to tunneling), but also that the "
 "simulation has little data to work with in general at such a high speed."
 msgstr ""
-"Wenn sich ein Physik-Body mit hoher Geschwindigkeit bewegt, legt er zwischen "
-"jedem Physik-Schritt eine große Strecke zurück. Wenn Sie beispielsweise die "
-"Konvention 1 Einheit = 1 Meter in 3D verwenden, legt ein Fahrzeug, das sich "
-"mit 360 km/h bewegt, 100 Einheiten pro Sekunde zurück. Bei der Default-"
-"Physiksimulationsrate von 60 Hz bewegt sich das Fahrzeug um ~1,67 Einheiten "
-"pro Physik-Tick. Das bedeutet, dass kleine Objekte vom Fahrzeug vollständig "
-"ignoriert werden können (aufgrund von Tunneling), aber auch, dass die "
-"Simulation bei einer so hohen Geschwindigkeit im Allgemeinen wenig Daten zur "
-"Verfügung hat."
+"Wenn sich ein Physikkörper mit hoher Geschwindigkeit bewegt, legt er "
+"zwischen jedem Physik-Schritt eine große Strecke zurück. Wenn Sie "
+"beispielsweise die Konvention 1 Einheit = 1 Meter in 3D verwenden, legt ein "
+"Fahrzeug, das sich mit 360 km/h bewegt, 100 Einheiten pro Sekunde zurück. "
+"Bei der Default-Physiksimulationsrate von 60 Hz bewegt sich das Fahrzeug um "
+"~1,67 Einheiten pro Physik-Tick. Das bedeutet, dass kleine Objekte vom "
+"Fahrzeug vollständig ignoriert werden können (aufgrund von Tunneling), aber "
+"auch, dass die Simulation bei einer so hohen Geschwindigkeit im Allgemeinen "
+"wenig Daten zur Verfügung hat."
 
 #: ../../docs/tutorials/physics/troubleshooting_physics_issues.rst:132
 #, fuzzy
@@ -135329,7 +135324,7 @@ msgid ""
 "Compatibility rendering method. They will appear as regular draw modes."
 msgstr ""
 "Debug-Zeichenmodi werden derzeit **nicht** unterstützt, wenn die "
-"Kompatibilität-Rendermethode verwendet wird. Sie werden als normale "
+"Kompatibilitäts-Rendering-Methode verwendet wird. Sie werden als normale "
 "Zeichenmodi angezeigt."
 
 #: ../../docs/tutorials/rendering/viewports.rst:255
@@ -136533,7 +136528,7 @@ msgstr ""
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:515
 msgid "hiDPI support"
-msgstr "hiDPI-Unterstützung"
+msgstr "HiDPI-Unterstützung"
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:517
 #, fuzzy
@@ -136544,10 +136539,10 @@ msgid ""
 "awareness can break fullscreen behavior on Windows."
 msgstr ""
 "Standardmäßig werden Godot-Projekte vom Betriebssystem als DPI-kompatibel "
-"angesehen. Dies wird durch die Projekteinstellung **Anzeige > Fenster > DPI "
-"> Hidpi zulassen** gesteuert, die nach Möglichkeit aktiviert bleiben sollte. "
-"Das Deaktivieren der DPI-Erkennung kann das Vollbildverhalten unter Windows "
-"beeinträchtigen."
+"angesehen. Dies wird durch die Projekteinstellung **Anzeige > Fenster > "
+"DPI > HiDPI zulassen** gesteuert, die nach Möglichkeit aktiviert bleiben "
+"sollte. Das Deaktivieren der DPI-Erkennung kann das Vollbildverhalten unter "
+"Windows beeinträchtigen."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:522
 msgid ""
@@ -136559,11 +136554,11 @@ msgid ""
 "according to the screen size."
 msgstr ""
 "Da Godot-Projekte DPI-konform sind, kann es vorkommen, dass sie in einem "
-"sehr kleinen Fenster erscheinen, wenn sie auf einem hiDPI-Display gestartet "
+"sehr kleinen Fenster erscheinen, wenn sie auf einem HiDPI-Display gestartet "
 "werden (proportional zur Bildschirmauflösung). Bei einem Spiel ist die "
 "gängigste Methode, dieses Problem zu umgehen, sie standardmäßig auf Vollbild "
-"zu stellen. Alternativ könnte man die Fenstergröße in der Funktion "
-"``_ready()`` von :ref:`autoload <doc_singletons_autoload>` entsprechend der "
+"zu stellen. Alternativ könnte man die Fenstergröße in der Funktion ``_ready()"
+"`` von :ref:`autoload <doc_singletons_autoload>` entsprechend der "
 "Bildschirmgröße einstellen."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:529
@@ -136615,7 +136610,7 @@ msgid ""
 "The **Allow hiDPI** setting is only effective on Windows and macOS. It's "
 "ignored on all other platforms."
 msgstr ""
-"Die Einstellung **Hidpi zulassen** ist nur unter Windows und macOS wirksam. "
+"Die Einstellung **HiDPI zulassen** ist nur unter Windows und macOS wirksam. "
 "Auf allen anderen Plattformen wird es ignoriert."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:548
@@ -136626,7 +136621,7 @@ msgid ""
 "Project Settings."
 msgstr ""
 "Der Godot-Editor selbst ist immer als DPI-fähig gekennzeichnet. Die "
-"Ausführung des Projekts aus dem Editor ist nur dann DPI-fähig, wenn **Hidpi "
+"Ausführung des Projekts aus dem Editor ist nur dann DPI-fähig, wenn **HiDPI "
 "zulassen** in den Projekteinstellungen aktiviert ist."
 
 #: ../../docs/tutorials/rendering/multiple_resolutions.rst:555
@@ -139058,9 +139053,9 @@ msgid ""
 "clicking in the gutter, ``breakpoint`` is stored in the script itself. This "
 "makes it persistent across different machines when using version control."
 msgstr ""
-"Editor-Helfer für Debugger-Breakpoints. Im Gegensatz zu Breakpoints, die "
+"Editor-Helfer für Debugger-Haltepunkte. Im Gegensatz zu Haltepunkten, die "
 "durch Klicken am Seitenrand erzeugt werden, wird ``breakpoint`` im Skript "
-"selbst gespeichert. Dadurch bleibt er bei Verwendung der Versionsverwaltung "
+"selbst gespeichert. Dadurch bleibt er beim Verwenden der Versionsverwaltung "
 "auf verschiedenen Rechnern erhalten."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:202
@@ -143859,7 +143854,7 @@ msgstr ""
 #: ../../docs/tutorials/scripting/gdscript/gdscript_exports.rst:227
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_exports.rst:224
 msgid "Limiting editor input ranges"
-msgstr "Begrenzung der Eingabebereiche des Editors"
+msgstr "Editor-Eingabebereiche begrenzen"
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_exports.rst:229
 #, fuzzy
@@ -143871,19 +143866,19 @@ msgstr "See :ref:`@GDScript.@rpc <class_@GDScript_annotation_@rpc>`."
 #: ../../docs/tutorials/scripting/gdscript/gdscript_exports.rst:231
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_exports.rst:229
 msgid "Allow integer values from 0 to 20."
-msgstr "Erlauben von Integer-Werten zwischen 0 und 20."
+msgstr "Es sind ganzzahlige Werte von 0 bis 20 zulässig."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_exports.rst:237
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_exports.rst:236
 msgid "Allow integer values from -10 to 20."
-msgstr "Erlauben von Integer-Werten zwischen -10 und 20."
+msgstr "Es sind ganzzahlige Werte von -10 bis 20 zulässig."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_exports.rst:243
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_exports.rst:243
 msgid "Allow floats from -10 to 20 and snap the value to multiples of 0.2."
 msgstr ""
-"Erlauben von Floats zwischen -10 und 20 und Einrasten des Wertes auf "
-"Vielfache von 0.2."
+"Es sind Fließkommazahlen von -10 bis 20 zulässig und der Wert wird auf "
+"Vielfache von 0,2 eingerastet."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_exports.rst:249
 msgid ""
@@ -159099,7 +159094,7 @@ msgid ""
 "tab of the debugger."
 msgstr ""
 "Der Skripteditor verfügt über eigene Debug-Tools zur Verwendung mit "
-"Breakpoints und zwei Optionen. Diese Breakpoint-Tools finden Sie auch auf "
+"Haltepunkten und zwei Optionen. Diese Haltepunkte-Tools finden Sie auch auf "
 "der **Debugger**-Tab des Debuggers."
 
 #: ../../docs/tutorials/scripting/debug/overview_of_debugging_tools.rst:213
@@ -159112,12 +159107,12 @@ msgid ""
 "remove the breakpoint. Breakpoints created this way persist across editor "
 "restarts, even if the script wasn't saved when exiting the editor."
 msgstr ""
-"Sie können einen Breakpoint erstellen, indem Sie auf die Leiste links im "
+"Sie können einen Haltepunkt erstellen, indem Sie auf die Leiste links im "
 "Skripteditor klicken (links neben den Zeilennummern). Wenn Sie mit dem "
 "Mauszeiger über diese Leiste fahren, erscheint ein transparenter roter "
 "Punkt, der sich in einen undurchsichtigen roten Punkt verwandelt, nachdem "
-"der Breakpoint durch Klicken gesetzt wurde. Klicken Sie erneut auf den roten "
-"Punkt, um den Breakpoint zu entfernen. Auf diese Weise erstellte Breakpoints "
+"der Haltepunkt durch Klicken gesetzt wurde. Klicken Sie erneut auf den roten "
+"Punkt, um den Haltepunkt zu entfernen. Auf diese Weise erstellte Haltepunkte "
 "bleiben auch nach einem Neustart des Editors erhalten, selbst wenn das "
 "Skript beim Verlassen des Editors nicht gespeichert wurde."
 
@@ -159129,11 +159124,11 @@ msgid ""
 "by clicking in the gutter, this keyword-based breakpoint is persistent "
 "across different machines when using version control."
 msgstr ""
-"Sie können auch das ``Breakpoint``-Schlüsselwort in GDScript verwenden, um "
-"einen Breakpoint zu erzeugen, der im Skript selbst gespeichert wird. Im "
-"Gegensatz zu Breakpoints, die durch Klicken auf die linke Leiste erstellt "
-"werden, bleibt dieser auf Schlüsselwörtern basierende Breakpoint bei "
-"Verwendung der Versionsverwaltung auf verschiedenen Rechnern erhalten."
+"Sie können auch das ``breakpoint``-Schlüsselwort in GDScript verwenden, um "
+"einen Haltepunkt zu erzeugen, der im Skript selbst gespeichert wird. Im "
+"Gegensatz zu Haltepunkte, die durch Klicken auf die linke Leiste erstellt "
+"werden, bleibt dieser auf Schlüsselwörtern basierende Haltepunkt beim "
+"Verwenden der Versionsverwaltung auf verschiedenen Rechnern erhalten."
 
 #: ../../docs/tutorials/scripting/debug/overview_of_debugging_tools.rst:227
 msgid ""
@@ -159143,8 +159138,8 @@ msgid ""
 "if possible. Otherwise, it does the same thing as **Step Over**."
 msgstr ""
 "Der **Break**-Button bewirkt eine Unterbrechung des Skripts wie ein "
-"Breakpoint. Mit **Fortsetzen** wird das Spiel nach dem Anhalten an einem "
-"Breakpoint fortgesetzt. Mit **Step Over** wird zur nächsten Codezeile "
+"Haltepunkt. Mit **Fortsetzen** wird das Spiel nach dem Anhalten an einem "
+"Haltepunkt fortgesetzt. Mit **Step Over** wird zur nächsten Codezeile "
 "gesprungen, und **Step Into** führt in eine Funktion, falls möglich. "
 "Andernfalls tut es das Gleiche wie **Step Over**."
 
@@ -159165,7 +159160,7 @@ msgid ""
 "in the script editor's gutter. This arrow indicates the line of code the "
 "debugger broke on."
 msgstr ""
-"Wenn der Debugger an einem Breakpoint abbricht, wird ein grüner "
+"Wenn der Debugger an einem Haltepunkt abbricht, wird ein grüner "
 "Dreieckspfeil in der Leiste des Skripteditors angezeigt. Dieser Pfeil zeigt "
 "die Codezeile an, wo der Debugger abgebrochen hat."
 
@@ -159540,13 +159535,12 @@ msgid "Stack Trace"
 msgstr ""
 
 #: ../../docs/tutorials/scripting/debug/debugger_panel.rst:16
-#, fuzzy
 msgid ""
 "The Stack Trace tab opens automatically when the GDScript compiler reaches a "
 "breakpoint in your code."
 msgstr ""
 "Das Debugger-Tab wird automatisch geöffnet, wenn der GDScript-Compiler einen "
-"Breakpoint in Ihrem Code erreicht."
+"Haltepunkt in Ihrem Code erreicht."
 
 #: ../../docs/tutorials/scripting/debug/debugger_panel.rst:19
 msgid ""
@@ -159556,12 +159550,11 @@ msgid ""
 "triangle arrow is visible in the script editor's gutter. This arrow "
 "indicates the line of code the debugger broke on."
 msgstr ""
-"Sie erhalten `ein Stack-Trace <https://en.wikipedia.org/wiki/"
-"Stack_trace>`__,-Informationen über den Zustand des Objekts und Buttons zur "
-"Steuerung der Programmausführung. Wenn der Debugger an einem Breakpoint "
-"abbricht, wird ein grüner Dreieckspfeil in der Leiste des Skripteditors "
-"angezeigt. Dieser Pfeil zeigt die Codezeile an, wo der Debugger abgebrochen "
-"hat."
+"Sie erhalten `ein Stack-Trace <https://en.wikipedia.org/wiki/Stack_trace>"
+"`__,-Informationen über den Zustand des Objekts und Buttons zur Steuerung "
+"der Programmausführung. Wenn der Debugger an einem Haltepunkt abbricht, wird "
+"ein grüner Dreieckspfeil in der Leiste des Skripteditors angezeigt. Dieser "
+"Pfeil zeigt die Codezeile an, wo der Debugger abgebrochen hat."
 
 #: ../../docs/tutorials/scripting/debug/debugger_panel.rst:39
 msgid "You can use the buttons in the top-right corner to:"
@@ -159572,7 +159565,7 @@ msgid ""
 "Skip all breakpoints. That way, you can save breakpoints for future "
 "debugging sessions."
 msgstr ""
-"Alle Breakpoints überspringen. Auf diese Weise können Sie Breakpoints für "
+"Alle Haltepunkte überspringen. Auf diese Weise können Sie Haltepunkte für "
 "zukünftige Debugging-Sitzungen speichern."
 
 #: ../../docs/tutorials/scripting/debug/debugger_panel.rst:43
@@ -159603,7 +159596,7 @@ msgstr "**Unterbrechen**. Dieser Button unterbricht die Ausführung des Spiels."
 #: ../../docs/tutorials/scripting/debug/debugger_panel.rst:49
 msgid "**Continue**. This button resumes the game after a breakpoint or pause."
 msgstr ""
-"**Fortsetzen**. Dieser Button setzt das Spiel nach einem Breakpoint oder "
+"**Fortsetzen**. Dieser Button setzt das Spiel nach einem Haltepunkt oder "
 "einer Pause fort."
 
 #: ../../docs/tutorials/scripting/debug/debugger_panel.rst:53
@@ -181412,7 +181405,7 @@ msgid ""
 "Normal-roughness texture is only supported in the Forward+ rendering method, "
 "not Mobile or Compatibility."
 msgstr ""
-"Normalen-Rauheits-Textur wird nur in der Forward+ Rendering-Methode "
+"Normalen-Rauheits-Textur wird nur in der Rendering-Methode Forward+ "
 "unterstützt, nicht in Mobile oder Kompatibilität."
 
 #: ../../docs/tutorials/shaders/screen-reading_shaders.rst:177
@@ -203540,10 +203533,8 @@ msgstr ""
 "scene/resources/material.cpp>`__"
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:380
-#, fuzzy
 msgid "**Other GLSL shaders for Forward+ and Mobile rendering methods:**"
-msgstr ""
-"**Andere GLSL-Shader für Forward+ und Forward Mobile Rendering-Methoden:**"
+msgstr "**Andere GLSL-Shader für Rendering-Methoden Forward+ und Mobile:**"
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:382
 #, fuzzy
@@ -203565,7 +203556,7 @@ msgstr ""
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:385
 msgid "**Other GLSL shaders for the Compatibility rendering method:**"
-msgstr "**Andere GLSL-Shader für die Kompatibilitäts-Renderingmethode:**"
+msgstr "**Andere GLSL-Shader für die Kompatibilitäts-Rendering-Methode:**"
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:387
 #, fuzzy
@@ -203588,10 +203579,10 @@ msgid ""
 "this when using the Compatibility renderer, or to perform 2D resolution "
 "scaling."
 msgstr ""
-"Das Folgende gilt nur für die Rendering-Methoden Forward+ und Forward "
-"Mobile, nicht aber für Kompatibilität. Mehrere Viewports können verwendet "
-"werden, um dies zu emulieren, wenn das Kompatibilität-Backend verwendet "
-"wird, oder um eine 2D-Auflösungsskalierung durchzuführen."
+"Das Folgende gilt nur für die Rendering-Methoden Forward+ und Mobile, nicht "
+"aber für Kompatibilität. Mehrere Viewports können verwendet werden, um dies "
+"zu emulieren, wenn das Kompatibilität-Backend verwendet wird, oder um eine "
+"2D-Auflösungsskalierung durchzuführen."
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:399
 msgid ""
@@ -205999,9 +205990,8 @@ msgid "**Tag**"
 msgstr ""
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:272
-#, fuzzy
 msgid "``[SceneTree]``"
-msgstr "SceneTree"
+msgstr "``[SceneTree]``"
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:272
 msgid ""
@@ -206011,9 +206001,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:274
-#, fuzzy
 msgid "``[Editor]``"
-msgstr "``[br]``"
+msgstr "``[Editor]``"
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:274
 msgid ""
@@ -206022,9 +206011,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:276
-#, fuzzy
 msgid "``[Audio]``"
-msgstr "Audio"
+msgstr "``[Audio]``"
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:276
 #, fuzzy
@@ -206035,9 +206023,8 @@ msgstr ""
 ":ref:`AudioServer <class_AudioServer>`: kümmert sich um alles rund um Audio."
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:278
-#, fuzzy
 msgid "``[Navigation2D]``"
-msgstr "Navigation"
+msgstr "``[Navigation2D]``"
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:278
 msgid ""
@@ -206045,9 +206032,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:280
-#, fuzzy
 msgid "``[Navigation3D]``"
-msgstr "Navigation"
+msgstr "``[Navigation3D]``"
 
 #: ../../docs/engine_details/architecture/unit_testing.rst:280
 msgid ""

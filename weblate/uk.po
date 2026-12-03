@@ -63,7 +63,7 @@ msgstr ""
 "Project-Id-Version: Ukrainian (Godot Engine)\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-24 23:54+0100\n"
-"PO-Revision-Date: 2026-11-17 16:51+0000\n"
+"PO-Revision-Date: 2026-11-26 06:52+0000\n"
 "Last-Translator: User2068 <user2068@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/uk/>\n"
@@ -6219,6 +6219,8 @@ msgid ""
 "This article describes Godot's versioning scheme and release policy, as of "
 "today."
 msgstr ""
+"У цій статті описано схему версій та політику випуску Godot станом на "
+"сьогодні."
 
 #: ../../docs/about/release_policy.rst:10
 msgid ""
@@ -6227,21 +6229,25 @@ msgid ""
 "release policy will be announced on the `Godot blog <https://godotengine.org/"
 "blog/>`__."
 msgstr ""
+"Ми не очікуємо, що ця політика найближчим часом істотно зміниться, хоча на "
+"практиці кожна версія може дещо відрізнятися від попередньої. Про суттєві "
+"зміни в нашій політиці випуску буде повідомлено на `блозі Godot <https://"
+"godotengine.org/blog/>`__."
 
 #: ../../docs/about/release_policy.rst:15
 msgid "Godot versioning"
 msgstr "Версії Godot"
 
 #: ../../docs/about/release_policy.rst:17
-#, fuzzy
 msgid ""
 "Godot loosely follows `Semantic Versioning <https://semver.org/>`__ with a "
 "``major.minor.patch`` versioning system, albeit an interpretation more "
 "suitable for Godot's development and users:"
 msgstr ""
-"Godot використовує систему версій `Semantic Versioning <https://semver.org/"
-">`__ з ``major.minor.patch``, але тлумачення кожного терміну адаптоване до "
-"складності ігрового движка:"
+"Godot приблизно дотримується принципів `Семантичного версіонування <https://"
+"semver.org/>`__, використовуючи систему версій у форматі "
+"``major.minor.patch``, хоча й у варіанті, який краще відповідає потребам "
+"розробки Godot та його користувачів:"
 
 #: ../../docs/about/release_policy.rst:21
 msgid ""
@@ -6250,17 +6256,18 @@ msgid ""
 "version might require substantial effort from you to change your project "
 "files."
 msgstr ""
+"``Основна`` версія (наприклад, «Godot 4») збільшується, коли ми порушуємо "
+"сумісність і видаляємо застарілі функції. Оновлення до нової основної версії "
+"може вимагати від вас значних зусиль для внесення змін у файли вашого "
+"проєкту."
 
 #: ../../docs/about/release_policy.rst:25
-#, fuzzy
 msgid ""
 "The ``minor`` version is incremented for feature releases that do not break "
 "compatibility in a major way for the vast majority of projects."
 msgstr ""
-"``minor`` версію збільшено для випусків функцій, які не порушують сумісність "
-"у значній мірі. Незначні порушення сумісності у дуже специфічних областях "
-"*можуть* траплятися у мінорних версіях, але на переважну більшість проектів "
-"це не повинно впливати або вимагати значних робіт з перенесення."
+"``Менша`` версія збільшується для випусків з новими функціями, які не "
+"порушують сумісність у значній мірі для переважної більшості проєктів."
 
 #: ../../docs/about/release_policy.rst:28
 msgid ""
@@ -6268,22 +6275,27 @@ msgid ""
 "fix that unblocks substantially more projects than it breaks compatibility "
 "for."
 msgstr ""
+"Виняток становить ситуація, коли порушення сумісності є необхідним для "
+"внесення зміни або виправлення, яке дозволяє розблокувати значно більшу "
+"кількість проєктів, ніж тих, у яких це порушення сумісності спричиняє "
+"проблеми."
 
 #: ../../docs/about/release_policy.rst:31
-#, fuzzy
 msgid ""
 "The ``patch`` version is incremented for maintenance releases, which provide "
 "low-risk changes such as bug fixes and security improvements, and meeting "
 "new platform requirements."
 msgstr ""
-"Версія ``patch`` збільшуються для технічних випусків, які націлені на "
-"виправлення помилок і проблеми безпеки, впровадження нових вимог до "
-"підтримки платформи і безпечних поліпшень зворотного перенесення. Випуски "
-"патчів зворотно сумісні."
+"Номер версії ``patch`` збільшується для випусків технічного обслуговування, "
+"які містять зміни з низьким рівнем ризику, такі як виправлення помилок та "
+"покращення безпеки, а також забезпечують відповідність новим вимогам "
+"платформи."
 
 #: ../../docs/about/release_policy.rst:37
 msgid "Features marked as ``experimental`` can change at any time."
 msgstr ""
+"Функції, позначені як ``експериментальні``, можуть змінитися в будь-який "
+"момент."
 
 #: ../../docs/about/release_policy.rst:42
 msgid "Which version should I use for a new project?"
@@ -6293,6 +6305,8 @@ msgstr "Яку версію використовувати для нового �
 msgid ""
 "We recommend using the newest stable version of Godot 4 for new projects."
 msgstr ""
+"Для нових проєктів ми рекомендуємо використовувати найновішу стабільну "
+"версію Godot 4."
 
 #: ../../docs/about/release_policy.rst:46
 msgid ""
@@ -6300,12 +6314,13 @@ msgid ""
 "than Godot 4, and will likely stop receiving support long before Godot 4 "
 "does."
 msgstr ""
+"Godot 3 досі підтримується, але для нього випускається менше виправлень "
+"помилок і нових функцій, ніж для Godot 4, і, ймовірно, підтримка цієї версії "
+"припиниться набагато раніше, ніж для Godot 4."
 
 #: ../../docs/about/release_policy.rst:52
-#, fuzzy
 msgid "Should I upgrade my project to new engine versions?"
-msgstr ""
-"Чи потрібно оновлювати свій проект, щоб використовувати нові версії рушіїв?"
+msgstr "Чи варто мені оновити свій проєкт до нових версій двигуна?"
 
 #: ../../docs/about/release_policy.rst:54
 msgid ""
@@ -6314,6 +6329,10 @@ msgid ""
 "while not requiring any additional work to upgrade for the vast majority of "
 "projects."
 msgstr ""
+"Ми рекомендуємо всім проектам якомога швидше перейти на нові ``патч-"
+"версії``, оскільки вони містять важливі виправлення помилок та покращення "
+"безпеки, при цьому для переважної більшості проектів оновлення не вимагає "
+"жодних додаткових зусиль."
 
 #: ../../docs/about/release_policy.rst:58
 msgid ""
@@ -6322,6 +6341,10 @@ msgid ""
 "relevant :ref:`migration guides <doc_migrating_to_a_new_version>` and to "
 "test your game for any regressions."
 msgstr ""
+"Щодо нових ``незначних`` випусків ми рекомендуємо оновлюватися, щойно "
+"з’явиться така можливість, але при цьому виділити трохи часу на оновлення, "
+"ознайомитися з відповідними :ref:`посібниками з міграції "
+"<doc_migrating_to_a_new_version>` та перевірити гру на наявність регресій."
 
 #: ../../docs/about/release_policy.rst:62
 msgid ""
@@ -6331,16 +6354,24 @@ msgid ""
 "ensure that even ``minor`` updates should be easy and low-risk for most "
 "projects."
 msgstr ""
+"Це пов’язано з тим, що ми не випускаємо версій із довгостроковою підтримкою "
+"(LTS), тому гра, яка залишається на старій ``незначній`` версії :ref:`згодом "
+"перестає отримувати важливі виправлення <doc_release_support_timeline>`. "
+"Однак наша політика гарантує, що навіть ``незначні`` оновлення мають бути "
+"простими та малоризиковими для більшості проєктів."
 
 #: ../../docs/about/release_policy.rst:67
 msgid "As for new ``major`` releases:"
-msgstr ""
+msgstr "Що стосується нових ``основних`` випусків:"
 
 #: ../../docs/about/release_policy.rst:69
 msgid ""
 "We do not yet have a timeline for Godot 5. When it comes, an upgrade is "
 "expected to be easy for users, as long as they don't use deprecated features."
 msgstr ""
+"Наразі у нас ще немає графіку випуску Godot 5. Коли він з’явиться, "
+"оновлення, як очікується, буде простим для користувачів, за умови, що вони "
+"не використовують застарілі функції."
 
 #: ../../docs/about/release_policy.rst:72
 msgid ""
@@ -6349,11 +6380,14 @@ msgid ""
 "<doc_upgrading_to_godot_4>` for anyone considering the upgrade, since a lot "
 "of changes came with no easy compatibility path."
 msgstr ""
+"Оновлення з Godot 3 до Godot 4 може виявитися складним для великих проєктів. "
+"Ми рекомендуємо ретельно зважити :ref:`витрати та вигоди "
+"<doc_upgrading_to_godot_4>` усім, хто розглядає можливість оновлення, "
+"оскільки багато змін не мають простих шляхів забезпечення сумісності."
 
 #: ../../docs/about/release_policy.rst:78
-#, fuzzy
 msgid "Can I use deprecated features?"
-msgstr "Особливості мови C#"
+msgstr "Чи можна використовувати застарілі функції?"
 
 #: ../../docs/about/release_policy.rst:80
 msgid ""
@@ -6361,6 +6395,9 @@ msgid ""
 "recommend switching away from them at your convenience, according to each "
 "deprecation notes' advice."
 msgstr ""
+"Ми рекомендуємо уникати застарілих функцій. Якщо ви вже використовуєте такі "
+"функції, радимо відмовитися від них у зручний для вас час, дотримуючись "
+"рекомендацій, наведених у відповідних примітках щодо виведення з обігу."
 
 #: ../../docs/about/release_policy.rst:84
 msgid ""
@@ -6368,6 +6405,10 @@ msgid ""
 "release, so you should not have issues continuing to use them as you upgrade "
 "to new ``minor`` and ``patch`` releases."
 msgstr ""
+"Застарілі функції, як правило, залишаються підтримуваними аж до остаточного "
+"випуску Godot 5, тому у вас не повинно виникнути проблем із їхнім подальшим "
+"використанням під час оновлення до нових ``незначних`` та ``виправних`` "
+"версій."
 
 #: ../../docs/about/release_policy.rst:88
 msgid ""
@@ -6377,23 +6418,29 @@ msgid ""
 "bug fixes and improvements, but generally less than the recommended "
 "alternatives."
 msgstr ""
+"Однак ми вилучаємо функції з використання лише тоді, коли для цього є вагомі "
+"підстави, тому, будь ласка, уважно ознайомтеся з примітками щодо вилучення "
+"та розгляньте можливість використання рекомендованих альтернатив. Вилучені "
+"функції будуть отримувати певну підтримку у вигляді виправлень помилок та "
+"вдосконалень, але, як правило, у меншому обсязі, ніж рекомендовані "
+"альтернативи."
 
 #: ../../docs/about/release_policy.rst:96
 msgid "Release support timeline"
 msgstr "Терміни підтримки релізу"
 
 #: ../../docs/about/release_policy.rst:100
-#, fuzzy
 msgid ""
 "Godot releases are supported *at least* until the next stable version is "
 "released and has received its first patch update. In practice, we support "
 "stable branches on a *best effort* basis for as long as they have active "
 "users who need maintenance updates."
 msgstr ""
-"Стабільні гілки підтримуються *щонайменше* до випуску наступної стабільної "
-"гілки, яка отримає перше оновлення у вигляді патчу. На практиці, ми "
-"підтримуємо стабільні гілки на основі *найбільших зусиль* до тих пір, поки у "
-"них є активні користувачі, які потребують оновлень."
+"Підтримка випусків Godot забезпечується *принаймні* до моменту виходу "
+"наступної стабільної версії та отримання нею першого оновлення. На практиці "
+"ми підтримуємо стабільні гілки, докладаючи *максимум зусиль*, доти, доки у "
+"них є активні користувачі, яким потрібні оновлення для забезпечення "
+"працездатності."
 
 #: ../../docs/about/release_policy.rst:106
 msgid "**Version**"
@@ -6716,16 +6763,21 @@ msgid ""
 "Godot 5) will happen, but it will be motivated by needing to drop "
 "compatibility for technical reasons."
 msgstr ""
+"У нас немає конкретного графіку щодо того, коли відбудеться наступне "
+"``значне`` оновлення (з Godot 4 до Godot 5), але воно буде зумовлене "
+"необхідністю відмовитися від сумісності з технічних причин."
 
 #: ../../docs/about/release_policy.rst:184
 msgid "New ``minor`` versions are released 2-3 times a year."
-msgstr ""
+msgstr "Нові ``незначні`` версії випускаються 2–3 рази на рік."
 
 #: ../../docs/about/release_policy.rst:186
 msgid ""
 "New ``patch`` versions are released as necessary, but expect them to arrive "
 "more often than new ``minor`` versions."
 msgstr ""
+"Нові ``патч-версії`` випускаються за потреби, але слід очікувати, що вони "
+"з’являтимуться частіше, ніж нові ``незначні`` версії."
 
 #: ../../docs/about/docs_changelog.rst:6
 msgid "Documentation changelog"
@@ -14949,18 +15001,17 @@ msgstr ""
 "прив’язати клавіші до цих дій."
 
 #: ../../docs/getting_started/first_3d_game/02.player_input.rst:109
-#, fuzzy
 msgid ""
 "Godot projects come with some predefined actions designed for user interface "
 "design. These will become visible if you enable the **Show Built-in "
 "Actions** toggle. We could use these here, but instead we're defining our "
 "own to support gamepads. Leave **Show Built-in Actions** disabled."
 msgstr ""
-"Проєкти Godot мають деякі попередньо визначені дії, розроблені для дизайну "
-"користувацького інтерфейсу (див. скріншот вище). Вони стануть видимими, якщо "
-"ви ввімкнете перемикач **Показувати вбудовані дії**. Ми могли б "
-"використовувати їх тут, але замість цього ми визначаємо власні для підтримки "
-"геймпадів. Залиште **Показувати вбудовані дії** вимкненим."
+"Проєкти Godot містять низку попередньо визначених дій, призначених для "
+"розробки користувацького інтерфейсу. Вони стануть видимими, якщо увімкнути "
+"перемикач **Показати вбудовані дії**. Ми могли б скористатися ними тут, але "
+"замість цього ми визначаємо власні дії для підтримки ігрових контролерів. "
+"Залиште перемикач **Показати вбудовані дії** у вимкненому стані."
 
 #: ../../docs/getting_started/first_3d_game/02.player_input.rst:114
 msgid ""
@@ -25340,13 +25391,12 @@ msgid "Configuring game embedding"
 msgstr "Налаштування вбудовування ігор"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:16
-#, fuzzy
 msgid ""
 "To configure game embedding modes, click the :button:`Game` main screen "
 "button at the top of the editor:"
 msgstr ""
-"Щоб налаштувати цю функцію, натисніть на головний екран гри у верхній "
-"частині редактора:"
+"Щоб налаштувати режими вбудовування гри, натисніть кнопку :button:`Game` на "
+"головному екрані у верхній частині редактора:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:18
 #: ../../docs/tutorials/editor/game_embedding.rst:22
@@ -25354,60 +25404,55 @@ msgid "Accessing the Game embedding main screen"
 msgstr "Перехід до головного екрана вбудованої гри"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:24
-#, fuzzy
 msgid ""
 "Once on the Game main screen, configure the embedding mode using the options "
 "on the right of the Game bar."
 msgstr ""
-"Перейшовши на головний екран гри, натисніть на випадаюче меню у верхньому "
-"правому куті панелі гри:"
+"Перейшовши на головний екран гри, налаштуйте режим вбудовування за допомогою "
+"опцій, розташованих праворуч на панелі гри."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:26
 #: ../../docs/tutorials/editor/game_embedding.rst:30
-#, fuzzy
 msgid "Game embedding modes"
-msgstr "Вбудовування ігор"
+msgstr "Режими вбудовування ігор"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:32
-#, fuzzy
 msgid "Game embedding can be in one of three states:"
-msgstr "Вбудовування гри може перебувати в одному з 3 станів:"
+msgstr "Вбудовування гри може перебувати в одному з трьох станів:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:34
-#, fuzzy
 msgid ""
 "**Main window** *(default)*: The game runs embedded in the editor, with a "
 "Game bar at the top that allows you to adjust settings and select nodes in "
 "the embedded game. Clicking the :button:`Game` main screen button switches "
 "to the tab with the running project."
 msgstr ""
-"**Головне вікно:** Гра запускається в редакторі, а у верхній частині екрана "
-"розташована панель «Гра», яка дозволяє налаштовувати параметри та вибирати "
-"вузли у вбудованій грі. Натискання кнопки :button:`Game` на головному екрані "
-"переводить вас на вкладку з запущеним проєктом."
+"**Головне вікно** *(за замовчуванням)*: Гра працює у вбудованому режимі в "
+"редакторі, а у верхній частині екрана розташована панель «Гра», яка дозволяє "
+"налаштовувати параметри та вибирати вузли у вбудованій грі. Натискання "
+"кнопки :button:`Game` на головному екрані перемикає на вкладку з запущеним "
+"проєктом."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:37
-#, fuzzy
 msgid ""
 "**Floating window:** The game runs in a separate window, with a Game bar at "
 "the top that allows you to adjust settings and select nodes in the embedded "
 "game. Clicking the :button:`Game` main screen button focuses the floating "
 "window."
 msgstr ""
-"**Плаваюче вікно** *(за замовчуванням)*: Гра запускається в окремому вікні, "
-"у верхній частині якого розташована панель гри, що дозволяє налаштовувати "
-"параметри та вибирати вузли у вбудованій грі. Натискання "
-"кнопки :button:`Game` на головному екрані активує плаваюче вікно."
+"**Плаваюче вікно:** Гра працює в окремому вікні, у верхній частині якого "
+"розташована панель гри, що дозволяє налаштовувати параметри та вибирати "
+"вузли у вбудованій грі. Натискання кнопки :button:`Game` на головному екрані "
+"переводить фокус на плаваюче вікно."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:41
-#, fuzzy
 msgid ""
 "**Disabled:** The game runs in a separate window, as if it was an exported "
 "project. The Game bar at the top is not present and selecting nodes in the "
 "embedded game is not possible."
 msgstr ""
 "**Вимкнено:** Гра запускається в окремому вікні, ніби це експортований "
-"проєкт. Панель гри у верхній частині екрана відсутня; вибирати вузли у "
+"проєкт. Панель гри у верхній частині екрана відсутня, а виділяти вузли у "
 "вбудованій грі неможливо."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:45
@@ -25415,25 +25460,26 @@ msgid "Embedded window sizing"
 msgstr "Регулювання розміру вбудованого вікна"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:47
-#, fuzzy
 msgid ""
 "The size of the embedded window can be configured using the dropdown menu on "
 "the right of the Game bar."
 msgstr ""
-"Перейшовши на головний екран гри, натисніть на випадаюче меню у верхньому "
-"правому куті панелі гри:"
+"Розмір вбудованого вікна можна налаштувати за допомогою випадаючого меню "
+"праворуч від ігрової панелі."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:49
 #: ../../docs/tutorials/editor/game_embedding.rst:53
-#, fuzzy
 msgid "Game embedding modes dropdown"
-msgstr "Випадаюче меню режиму вбудовування гри"
+msgstr "Випадаюче меню режимів вбудовування гри"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:55
 msgid ""
 "These three options affect both the floating and main window embedding "
 "modes, and do nothing when game embedding is disabled:"
 msgstr ""
+"Ці три параметри впливають як на режим вбудовування у плаваюче вікно, так і "
+"на режим вбудовування в головне вікно, і не діють, якщо вбудовування в "
+"ігрове вікно вимкнено:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:57
 msgid ""
@@ -25465,18 +25511,17 @@ msgstr ""
 "проєкту."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:64
-#, fuzzy
 msgid ""
 "**Stretch to Fit:** The viewport size stretches to match the game window "
 "size, and may use an aspect ratio different than the one defined by the "
 "``width / height`` as configured in the Project Settings. This matches the "
 "behavior when game embedding is disabled."
 msgstr ""
-"**Розтягування відповідно до розміру**: Розмір вікна перегляду розтягується "
-"відповідно до розміру ігрового вікна і може використовувати співвідношення "
-"сторін, відмінне від того, що визначено параметрами ``ширина / висота`` у "
-"налаштуваннях проєкту. Це відповідає поведінці, коли вбудовування гри "
-"вимкнено."
+"**Розтягування відповідно до розміру:** Розмір області відображення "
+"розтягується відповідно до розміру ігрового вікна і може використовувати "
+"співвідношення сторін, відмінне від того, що визначено параметрами "
+"``ширина / висота`` у налаштуваннях проєкту. Це відповідає поведінці, коли "
+"вбудовування гри вимкнено."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:72
 msgid ""
@@ -25549,16 +25594,17 @@ msgid "Game speed dropdown on the left of the Game bar"
 msgstr "Випадаюче меню швидкості гри зліва на панелі гри"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:112
-#, fuzzy
 msgid ""
 "The current setting is indicated with a small diamond icon next to the "
 "selected speed, which is 1.0× by default. Game speed can be used to view "
 "interactions in slow motion, or speed up the game significantly to test "
 "mechanics that normally take a long time to occur."
 msgstr ""
-"Цю функцію можна використовувати для перегляду ігрових дій у сповільненій "
-"зйомці або для значного прискорення гри, щоб перевірити механіки, реалізація "
-"яких зазвичай займає багато часу."
+"Поточне налаштування позначається маленькою піктограмою у вигляді ромба "
+"поруч із вибраною швидкістю, яка за замовчуванням становить 1,0×. Швидкість "
+"гри можна використовувати для перегляду взаємодій у сповільненому режимі або "
+"для значного прискорення гри, щоб перевірити механіки, реалізація яких "
+"зазвичай займає багато часу."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:118
 msgid ""
@@ -25666,16 +25712,14 @@ msgstr ""
 "увімкнена."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:160
-#, fuzzy
 msgid "Node selection mode"
-msgstr "Вибрати режим"
+msgstr "Режим вибору вузла"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:162
 msgid "This controls how nodes are selected while the game is running."
-msgstr ""
+msgstr "Цей параметр визначає, як відбувається вибір вузлів під час роботи гри."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:164
-#, fuzzy
 msgid ""
 "**Select mode** *(default)*: Nodes are selected exactly the same as in the "
 "editor. When enabling this option, the \"show list of selectable nodes at "
@@ -25683,54 +25727,51 @@ msgid ""
 "action in select mode by using :kbd:`Ctrl + Alt + Right mouse button` at the "
 "desired location."
 msgstr ""
-"При ввімкненні цієї опції режим «показати список вузлів, які можна вибрати, "
-"у місці натискання» вимикається. Проте ви все одно можете виконати цю дію в "
-"режимі вибору, натиснувши у потрібному місці комбінацію клавіш :kbd:`Ctrl + "
-"Alt + права кнопка миші`."
+"**Режим виділення** *(за замовчуванням)*: Вузли виділяються точно так само, "
+"як у редакторі. При увімкненні цієї опції режим «показати список вузлів, які "
+"можна виділити, у місці кліка» вимикається. Проте ви все одно можете "
+"виконати цю дію в режимі виділення, натиснувши :kbd:`Ctrl + Alt + права "
+"кнопка миші` у потрібному місці."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:168
-#, fuzzy
 msgid ""
 "**Show list of selectable nodes at position clicked:** Like in the editor, "
 "this shows a list of selectable nodes at the position clicked. This is "
 "useful when multiple nodes are overlapping and you want to select a specific "
 "one. When enabling this option, select mode is disabled."
 msgstr ""
-"Як і в редакторі, тут відображається список вузлів, які можна вибрати, у "
-"місці, на яке натиснули. Це корисно, коли кілька вузлів перекриваються, а "
+"**Показати список вузлів, які можна вибрати, у місці, де було натиснуто:** "
+"Як і в редакторі, ця опція показує список вузлів, які можна вибрати, у "
+"місці, де було натиснуто. Це корисно, коли кілька вузлів перекриваються, і "
 "вам потрібно вибрати саме один із них. При увімкненні цієї опції режим "
-"вибору вимикається."
+"вибору вимкнено."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:173
-#, fuzzy
 msgid ""
 "*Both node selection modes require the interaction mode to be set to 2D or "
 "3D - they do not work with Input.*"
 msgstr ""
-"*Діє лише в разі, якщо режим взаємодії встановлено як 2D або 3D, а не "
-"«Введення».*"
+"*Обидва режими вибору вузлів вимагають, щоб режим взаємодії був встановлений "
+"на 2D або 3D — вони не працюють у режимі «Введення».*"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:176
-#, fuzzy
 msgid "Node selection mode advanced options"
-msgstr "Додаткові параметри вибору"
+msgstr "Додаткові параметри режиму вибору вузлів"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:178
-#, fuzzy
 msgid ""
 "Three advanced options are available in the dropdown menu next to the node "
 "selection mode icons:"
 msgstr ""
-"У випадаючому меню поруч із піктограмами вибору режиму доступні дві "
-"додаткові опції:"
+"У випадаючому меню поруч із піктограмами режимів вибору вузлів доступні три "
+"розширені параметри:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:180
 #: ../../docs/tutorials/editor/game_embedding.rst:184
 msgid "Dropdown menu for advanced node selection options"
-msgstr ""
+msgstr "Випадаюче меню для розширених параметрів вибору вузлів"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:186
-#, fuzzy
 msgid ""
 "**Show Selection Visibility:** By default, the selected node in 2D or 3D "
 "interaction mode is highlighted with an orange rectangle or box (like in the "
@@ -25738,23 +25779,23 @@ msgid ""
 "but are still selected for inspection in the inspector. This is useful to "
 "avoid visual clutter."
 msgstr ""
-"Якщо цю опцію ввімкнено, вона відображається у вигляді піктограми із "
-"закритим оком. Надалі вибрані елементи не будуть виділятися в ігровому "
-"вікні, але залишатимуться вибраними для перегляду в інспекторі. Це допомагає "
-"уникнути візуального перевантаження."
+"**Відображення виділених об’єктів:** За замовчуванням виділений вузол у "
+"режимі взаємодії 2D або 3D підсвічується помаранчевим прямокутником або "
+"рамкою (як у редакторі). Якщо цю опцію вимкнути, виділені об’єкти не будуть "
+"підсвічуватися у ігровому вікні, але залишатимуться виділеними для перегляду "
+"в інспекторі. Це корисно для уникнення візуального перевантаження."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:190
-#, fuzzy
 msgid ""
 "**Don't Select Locked Nodes:** When enabled, nodes that are locked in the "
 "editor cannot be selected. This mimics editor behavior. This is disabled by "
 "default."
 msgstr ""
 "**Не вибирати заблоковані вузли:** Якщо ця опція увімкнена, вузли, "
-"заблоковані в редакторі, не можна вибрати. Це відтворює поведінку редактора."
+"заблоковані в редакторі, не можна вибрати. Це відтворює поведінку редактора. "
+"За замовчуванням ця опція вимкнена."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:192
-#, fuzzy
 msgid ""
 "**Select Group over Children:** When enabled, grouped nodes are selected "
 "instead of their individual children. This mimics editor behavior. This is "
@@ -25762,7 +25803,7 @@ msgid ""
 msgstr ""
 "**Вибір групи замість дочірніх елементів:** Якщо ця опція увімкнена, замість "
 "окремих дочірніх елементів вибираються згруповані вузли. Це імітує поведінку "
-"редактора."
+"редактора. За замовчуванням ця опція вимкнена."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:196
 msgid "Camera override"
@@ -25858,12 +25899,13 @@ msgid ""
 "There is a dropdown with advanced camera options next to the camera override "
 "button:"
 msgstr ""
+"Поруч із кнопкою перемикання камери розташовано випадаюче меню з розширеними "
+"налаштуваннями камери:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:237
 #: ../../docs/tutorials/editor/game_embedding.rst:241
-#, fuzzy
 msgid "Dropdown menu for camera override options"
-msgstr "Параметри ручного керування камерою"
+msgstr "Випадаюче меню з параметрами ручного керування камерою"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:243
 msgid ""
@@ -27123,9 +27165,8 @@ msgid "|release| Quit after the first iteration."
 msgstr "|release| Вийти після першої ітерації."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:85
-#, fuzzy
 msgid "``--quit-after <int>``"
-msgstr "``--quit-after``"
+msgstr "``--quit-after <int>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:85
 msgid ""
@@ -27199,18 +27240,16 @@ msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <address>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:99
-#, fuzzy
 msgid "|debug| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr "|release| Віддалена файлова система (``<host/IP>[:<port>]`` адреса)."
+msgstr "|debug| Віддалена файлова система (адреса ``<host/IP>[:<port>]``)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:101
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs-password <пароль>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:101
-#, fuzzy
 msgid "|debug| Password for remote filesystem."
-msgstr "|release| Пароль для віддаленої файлової системи."
+msgstr "|debug| Пароль для віддаленої файлової системи."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:103
 msgid "``--audio-driver <driver>``"
@@ -27293,10 +27332,11 @@ msgid "``--text-driver <driver>``"
 msgstr "``--text-driver <драйвер>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:116
-#, fuzzy
 msgid ""
 "|release| Text driver (font rendering, bidirectional support, and shaping)."
-msgstr "|release| Текстовий драйвер (Шрифти, BiDi, формування)."
+msgstr ""
+"|release| Текстовий драйвер (відтворення шрифтів, підтримка двонаправленого "
+"введення та формування символів)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:118
 msgid "``--tablet-driver <driver>``"
@@ -27319,9 +27359,8 @@ msgstr ""
 "driver Dummy``). Корисно для серверів і з ``--script``."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:122
-#, fuzzy
 msgid "``--log-file <file>``"
-msgstr "``--log-file``"
+msgstr "``--log-file <file>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:122
 msgid ""
@@ -27449,13 +27488,12 @@ msgstr ""
 "за замовчуванням), «завжди», «вимкнено»]."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:159
-#, fuzzy
 msgid "``--accessibility-driver <driver>``"
-msgstr "``--tablet-driver <драйвер>``"
+msgstr "``--accessibility-driver <driver>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:159
 msgid "|release| Select accessibility driver [\"accesskit\", \"dummy\"]."
-msgstr ""
+msgstr "|release| Виберіть драйвер доступності [\"accesskit\", \"dummy\"]."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:162
 msgid "**Debug options**"
@@ -27466,54 +27504,46 @@ msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:167
-#, fuzzy
 msgid "|debug| Debug (local stdout debugger)."
-msgstr "|release| Налагодження (локальний налагоджувач stdout)."
+msgstr "|debug| Налагодження (локальний відладчик stdout)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:169
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:169
-#, fuzzy
 msgid ""
 "|debug| Breakpoint list as source::line comma-separated pairs, no spaces "
 "(use ``%20`` instead)."
 msgstr ""
-"|release| Список точок зупину як пари джерело::рядок, розділені комами, без "
-"пробілів (замість цього використовуйте ``%20``)."
+"|debug| Список точок зупину у вигляді пар «джерело::рядок», розділених "
+"комами, без пробілів (замість пробілів використовуйте ``%20``)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:171
-#, fuzzy
 msgid "``--skip-breakpoints``"
-msgstr "``-b``, ``--breakpoints``"
+msgstr "``--skip-breakpoints``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:171
-#, fuzzy
 msgid "|debug| If debugger is connected, skips all breakpoints."
-msgstr ""
-"|release| Якщо налагоджувач підключено, запобігає надсиланню точок зупинки "
-"помилок."
+msgstr "|debug| Якщо підключено відладчик, пропускаються всі точки зупину."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:173
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:173
-#, fuzzy
 msgid "|debug| If debugger is connected, prevents sending error breakpoints."
 msgstr ""
-"|release| Якщо налагоджувач підключено, запобігає надсиланню точок зупинки "
-"помилок."
+"|debug| Якщо підключено відладчик, запобігає надсиланню точок зупину, "
+"пов’язаних з помилками."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:175
 msgid "``--profiling``"
 msgstr "``--profiling``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:175
-#, fuzzy
 msgid "|debug| Enable profiling in the script debugger."
-msgstr "|release| Увімкніть профілювання в налагоджувачі сценаріїв."
+msgstr "|debug| Увімкнути профілювання в відладчику скриптів."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:177
 msgid "``--gpu-profile``"
@@ -27556,23 +27586,24 @@ msgid "``--generate-spirv-debug-info``"
 msgstr "``--generate-spirv-debug-info``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:183
-#, fuzzy
 msgid ""
 "|release| Generate SPIR-V debug information (Vulkan only). This allows "
 "source-level shader debugging with RenderDoc."
 msgstr ""
-"|debug| Генерувати налагоджувальну інформацію SPIR-V. Це дозволяє "
-"налагоджувати шейдери на рівні вихідного коду за допомогою RenderDoc."
+"|release| Створити інформацію для налагодження у форматі SPIR-V (лише для "
+"Vulkan). Це дозволяє здійснювати налагодження шейдерів на рівні вихідного "
+"коду за допомогою RenderDoc."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:186
-#, fuzzy
 msgid "``--clear-shader-cache``"
-msgstr "``--single-threaded-scene``"
+msgstr "``--clear-shader-cache``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:186
 msgid ""
 "|release| Clear the shader_cache directory at launch, so it's re-generated."
 msgstr ""
+"|release| Очищати каталог shader_cache під час запуску, щоб його було "
+"перегенеровано."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:188
 msgid "``--extra-gpu-memory-tracking``"
@@ -27612,13 +27643,12 @@ msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <uri>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:197
-#, fuzzy
 msgid ""
 "|debug| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
 "127.0.0.1:6007``)."
 msgstr ""
-"|release| Віддалене налагодження (``<протокол>://<хост/IP>[:<порт>]``, "
-"наприклад ``tcp://127.0.0.1:6007``)."
+"|debug| Віддалене налагодження (``<протокол>://<хост/IP>[:<порт>]``, "
+"наприклад, ``tcp://127.0.0.1:6007``)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:199
 msgid "``--debug-collisions``"
@@ -27679,14 +27709,12 @@ msgstr ""
 "навантаження процесора)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:212
-#, fuzzy
 msgid "``--debug-mute-audio``"
-msgstr "``--debug-navigation``"
+msgstr "``--debug-mute-audio``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:212
-#, fuzzy
 msgid "|debug| Mute all audio output when running the scene."
-msgstr "|debug| Показувати форми зіткнень під час запуску сцени."
+msgstr "|debug| Вимкнути весь звук під час відтворення сцени."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:214
 msgid "``--max-fps <fps>``"
@@ -27795,13 +27823,12 @@ msgid "``--single-threaded-scene``"
 msgstr "``--single-threaded-scene``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:235
-#, fuzzy
 msgid ""
 "|editor| Scene tree runs in single-threaded mode. Sub-thread groups are "
 "disabled and run on the main thread."
 msgstr ""
-"|release| Дерево сцен працює в однопоточному режимі. Групи підпотоків "
-"вимкнено та запускаються в основному потоці."
+"|editor| Дерево сцен працює в однопотоковому режимі. Групи підпотоків "
+"вимкнені і виконуються в головному потоці."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:237
 msgid "``--editor-pseudolocalization``"
@@ -28068,29 +28095,28 @@ msgid "``--dump-extension-api-with-docs``"
 msgstr "``--dump-extension-api-with-docs``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:292
-#, fuzzy
 msgid ""
 "|editor| Generate JSON dump of the Godot API like ``--dump-extension-api``, "
 "but including documentation."
 msgstr ""
-"|editor| Згенеруйте JSON-дамп Godot API, як і в попередньому варіанті, але з "
-"документацією."
+"|editor| Створити JSON-дамп API Godot, як і за допомогою опції ``--dump-"
+"extension-api``, але з додаванням документації."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:294
 msgid "``--validate-extension-api <path>``"
 msgstr "``--validate-extension-api <шлях>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:294
-#, fuzzy
 msgid ""
 "|editor| Validate an extension API file dumped (with ``--dump-extension-"
 "api`` or ``--dump-extension-api-with-docs``) from a previous version of the "
 "engine to ensure API compatibility. If incompatibilities or errors are "
 "detected, the return code will be non-zero."
 msgstr ""
-"|editor| Перевірте файл розширення API, викинутий (з опцією вище) із "
-"попередньої версії механізму, щоб забезпечити сумісність API. Якщо виявлено "
-"несумісність або помилки, код повернення буде ненульовим."
+"|editor| Перевіряє файл API розширення, виведений (за допомогою опцій ``--"
+"dump-extension-api`` або ``--dump-extension-api-with-docs``) з попередньої "
+"версії движка, щоб переконатися у сумісності API. Якщо будуть виявлені "
+"несумісності або помилки, код повернення буде відмінним від нуля."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:297
 msgid "``--benchmark``"
@@ -40879,15 +40905,15 @@ msgstr ""
 "якщо у вас немає чіткої причини не використовувати його."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:40
-#, fuzzy
 msgid ""
 "You can convert a CPUParticles2D node into a GPUParticles2D node by clicking "
 "on the node in the scene tree, selecting the 2D workspace, and "
 "selecting :menu:`CPUParticles2D > Convert to GPUParticles2D` in the toolbar."
 msgstr ""
 "Ви можете перетворити вузол CPUParticles2D на вузол GPUParticles2D, "
-"клацнувши вузол у дереві сцени, вибравши робочу область 2D і вибравши "
-"**CPUParticles2D > Перетворити на GPUParticles2D** на панелі інструментів."
+"клацнувши на цьому вузлі в дереві сцени, вибравши 2D-робочу область та "
+"вибравши у панелі інструментів :menu:`CPUParticles2D > Convert to "
+"GPUParticles2D`."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:46
 msgid ""
@@ -40898,17 +40924,14 @@ msgstr ""
 "можуть виникнути проблеми, якщо ви використовуєте функції лише GPU."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:49
-#, fuzzy
 msgid ""
 "The rest of this tutorial is going to use the GPUParticles2D node. First, "
 "add a GPUParticles2D node to your scene. After creating that node you will "
 "notice that it's emitting white points downward."
 msgstr ""
-"Решта цього посібника буде використовувати вузол GPUParticles2D. Спочатку "
-"додайте вузол GPUParticles2D до вашої сцени. Після створення цього вузла ви "
-"помітите, що було створено лише білу крапку, а поруч із вашим вузлом "
-"GPUParticles2D у доку сцени є піктограма попередження. Це пояснюється тим, "
-"що вузлу для функціонування потрібен ParticleProcessMaterial."
+"У подальшій частині цього посібника ми будемо використовувати вузол "
+"GPUParticles2D. Спочатку додайте вузол GPUParticles2D до своєї сцени. Після "
+"створення цього вузла ви помітите, що він випромінює білі точки вниз."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:56
 msgid "Texture"
@@ -40927,9 +40950,8 @@ msgstr ""
 "еквівалентно таблиці спрайтів для частинок."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:63
-#, fuzzy
 msgid "The texture is set via the :inspector:`Texture` property:"
-msgstr "Текстура встановлюється за допомогою властивості **Texture**:"
+msgstr "Текстуру задають за допомогою властивості :inspector:`Texture`:"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:70
 msgid "Using an animation flipbook"
@@ -40958,16 +40980,15 @@ msgid "Example of a particle system that uses a flipbook texture"
 msgstr "Приклад системи частинок, яка використовує текстуру фліпбука"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:84
-#, fuzzy
 msgid ""
 "Using an animation flipbook requires additional configuration compared to a "
 "single texture. For demonstration purposes, we'll use this texture with 5 "
 "columns and 7 rows (right-click and choose :button:`Save as…`):"
 msgstr ""
-"Використання фліпбука з анімацією вимагає додаткової конфігурації порівняно "
+"Використання анімованого фліпбука вимагає додаткового налаштування порівняно "
 "з використанням однієї текстури. Для демонстрації ми використаємо цю "
-"текстуру з 5 стовпцями та 7 рядками (клацніть правою кнопкою миші та "
-"виберіть **Зберегти як…**):"
+"текстуру, що складається з 5 стовпців і 7 рядків (клацніть правою кнопкою "
+"миші та виберіть :button:`Save as…`):"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:88
 msgid "Particle flipbook texture example"
@@ -40998,15 +41019,14 @@ msgstr ""
 "Створення CanvasItemMaterial у нижній частині інспектора вузлів частинок"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:105
-#, fuzzy
 msgid ""
 "In this CanvasItemMaterial, enable :inspector:`Particle Animation` and "
 "set :inspector:`H Frames` and :inspector:`V Frames` to the number of columns "
 "and rows present in your flipbook texture:"
 msgstr ""
-"У цьому CanvasItemMaterial увімкніть **Particle Animation** і встановіть **H "
-"Frames** і **V Frames** відповідно до кількості стовпців і рядків у вашій "
-"текстурі фліпбука:"
+"У цьому об’єкті CanvasItemMaterial увімкніть :inspector:`Particle Animation` "
+"та встановіть для параметрів :inspector:`H Frames` і :inspector:`V Frames` "
+"кількість стовпців і рядків, що містяться у вашій текстурі фліпбука:"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:109
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:113
@@ -41024,7 +41044,6 @@ msgstr ""
 "GPUParticles2D) або в інспекторі CPUParticles2D стане ефективним."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:121
-#, fuzzy
 msgid ""
 "If your flipbook texture has a black background instead of a transparent "
 "background, you will also need to set the blend mode to **Add** instead of "
@@ -41032,11 +41051,11 @@ msgid ""
 "have a transparent background in an image editor. In `GIMP <https://"
 "gimp.org>`__, this can be done using the :menu:`Color > Color to Alpha` menu."
 msgstr ""
-"Якщо текстура вашого фліпбука має чорний фон замість прозорого фону, вам "
-"також потрібно встановити режим змішування на **Додати** замість **Змішати** "
-"для правильного відображення. Крім того, ви можете змінити текстуру, щоб "
-"отримати прозорий фон у редакторі зображень. У `GIMP <https://gimp.org>`__ "
-"це можна зробити за допомогою меню **Колір > Колір до альфа**."
+"Якщо текстура вашого фліпбука має чорний фон замість прозорого, для "
+"коректного відображення вам також потрібно буде встановити режим накладання "
+"**Add** замість **Mix**. Крім того, ви можете змінити текстуру в графічному "
+"редакторі, щоб зробити фон прозорим. У програмі `GIMP <https://gimp.org>`__ "
+"це можна зробити за допомогою меню :menu:`Color > Color to Alpha`."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:128
 msgid "Time parameters"
@@ -41233,7 +41252,6 @@ msgid "Fract Delta"
 msgstr "Фракт Дельта"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:229
-#, fuzzy
 msgid ""
 "Setting Fract Delta to :inspector:`true` results in fractional delta "
 "calculation, which has a smoother particle display effect. This increased "
@@ -41245,16 +41263,16 @@ msgid ""
 "at a point within the frame. The greater accuracy has a performance "
 "tradeoff, particularly in systems with a higher amount of particles."
 msgstr ""
-"Встановлення параметра Fract Delta у значення ``true`` призводить до "
-"обчислення дробової дельти, що має більш плавний ефект відображення "
-"частинок. Ця підвищена плавність пояснюється вищою точністю. Різниця більш "
-"помітна в системах з високою випадковістю або швидко рухомими частинками. Це "
-"допомагає підтримувати візуальну узгодженість системи частинок, гарантуючи, "
-"що рух кожної частинки узгоджується з її фактичним терміном життя. Без цього "
-"може здатися, що частинки стрибають або рухаються більше, ніж вони повинні в "
-"одному кадрі, якщо вони випромінюються в точці всередині кадру. Більша "
-"точність впливає на продуктивність, особливо в системах з більшою кількістю "
-"частинок."
+"Встановлення параметра Fract Delta на :inspector:`true` призводить до "
+"розрахунку дробового дельта, що забезпечує більш плавне відображення "
+"частинок. Така підвищена плавність зумовлена вищою точністю. Різниця є більш "
+"помітною в системах із високим рівнем випадковості або швидкорухливими "
+"частинками. Це допомагає підтримувати візуальну узгодженість системи "
+"частинок, гарантуючи, що рух кожної частинки відповідає її фактичному "
+"терміну існування. Без цього частинки можуть здаватися такими, що стрибають "
+"або рухаються більше, ніж слід, у межах одного кадру, якщо вони генеруються "
+"в певній точці цього кадру. Більша точність має певний вплив на "
+"продуктивність, особливо в системах із великою кількістю частинок."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:241
 msgid "Drawing parameters"
@@ -41275,19 +41293,17 @@ msgstr ""
 "частинки на екрані."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:249
-#, fuzzy
 msgid ""
 "The rectangle's :Inspector:`X` and :inspector:`Y` properties control the "
 "position of the upper-left corner of the rectangle, relative to the particle "
 "emitter. The :inspector:`W` and :inspector:`H` properties control its Width "
 "and Height respectively."
 msgstr ""
-"Властивості прямокутника, ``W`` та ``H`` відповідно, контролюють його ширину "
-"та висоту. Властивості ``X`` і ``Y`` контролюють положення лівого верхнього "
-"кута прямокутника відносно випромінювача частинок."
+"Властивості :Inspector:`X` та :inspector:`Y` прямокутника визначають "
+"положення його лівого верхнього кута відносно емітера частинок. Властивості "
+":inspector:`W` та :inspector:`H` визначають відповідно його ширину та висоту."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:254
-#, fuzzy
 msgid ""
 "You can have Godot generate a Visibility Rect automatically using the "
 "toolbar above the 2D view. To do so, select the GPUParticles2D node and "
@@ -41295,12 +41311,12 @@ msgid ""
 "Particles2D node emitting particles for a few seconds and set the rectangle "
 "to fit the surface the particles cover."
 msgstr ""
-"Ви можете наказати Godot автоматично генерувати Visibility Rect за допомогою "
-"панелі інструментів над двовимірним видом. Для цього виберіть вузол "
-"GPUParticles2D і натисніть ``Particles > Generate Visibility Rect``. Godot "
-"буде моделювати вузол Particles2D, що випромінює частинки протягом кількох "
-"секунд, і встановлюватиме прямокутник відповідно до поверхні, яку займають "
-"частинки."
+"Ви можете налаштувати Godot так, щоб він автоматично генерував прямокутник "
+"видимості за допомогою панелі інструментів над 2D-видом. Для цього виберіть "
+"вузол GPUParticles2D і натисніть :menu:`Particles > Generate Visibility "
+"Rect`. Godot протягом кількох секунд буде імітувати випромінювання частинок "
+"вузлом Particles2D і налаштує прямокутник так, щоб він відповідавав "
+"поверхні, яку покривають частинки."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:261
 msgid "Local Coords"
@@ -41330,19 +41346,24 @@ msgstr "Порядок малювання"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:277
 msgid "This controls the order in which individual particles are drawn:"
-msgstr ""
+msgstr "Цей параметр визначає порядок, у якому відображаються окремі частинки:"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:279
 msgid ""
 ":inspector:`Index`: particles are drawn according to their emission order "
 "(default)."
 msgstr ""
+":inspector:`Index`: частинки відображаються відповідно до порядку їх "
+"випромінювання (за замовчуванням)."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:281
 msgid ""
 ":inspector:`Lifetime`: particles are drawn in order of remaining lifetime. "
 "In other words, the particle with the highest lifetime is drawn at the front."
 msgstr ""
+":inspector:`Lifetime`: Частинки відображаються в порядку зменшення їхнього "
+"залишкового часу існування. Іншими словами, частинка з найбільшим часом "
+"існування відображається першою."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:283
 msgid ""
@@ -41350,6 +41371,9 @@ msgid ""
 "remaining lifetime. In other words, the particle with the lowest lifetime is "
 "drawn at the front."
 msgstr ""
+":inspector:`Reverse Lifetime`: Частинки відображаються у зворотному порядку "
+"за тривалістю їхнього залишкового часу існування. Іншими словами, частинка з "
+"найменшим часом існування відображається першою."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:288
 msgid "Particle Process Material Settings"
@@ -69529,13 +69553,13 @@ msgstr ""
 "візуалізацію, якщо ви не ввімкнули mipmaps на 2D текстурах у доку Import."
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:234
-#, fuzzy
 msgid ""
 "The formula used to determine the texture mipmap bias is: "
 "``log(min(scaling_3d_scale, 1.0)) / log(2) + custom_texture_mipmap_bias``"
 msgstr ""
-"Формула, яка використовується для визначення зсуву текстури mipmap, така: "
-"``log2f(min(scaling_3d_scale, 1.0)) + custom_texture_mipmap_bias``"
+"Формула, що використовується для визначення зміщення міпмап текстури, має "
+"вигляд: ``log(min(scaling_3d_scale, 1.0)) / log(2) + "
+"custom_texture_mipmap_bias``"
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:237
 msgid ""
@@ -75144,7 +75168,7 @@ msgstr ""
 
 #: ../../docs/tutorials/animation/animation_tree.rst:510
 msgid "Signals and Animation Node Observers"
-msgstr ""
+msgstr "Спостерігачі за сигналами та вузлами анімації"
 
 #: ../../docs/tutorials/animation/animation_tree.rst:512
 msgid ""
@@ -75154,6 +75178,11 @@ msgid ""
 "an :ref:`class_AnimationNodeObserverTransition` which emits signals when a "
 "transition state starts and finishes:"
 msgstr ""
+"Деякі типи вузлів анімації підтримують параметр "
+":ref:`class_AnimationNodeObserver`, який передає події анімації за допомогою "
+"сигналів. Наприклад, :ref:`class_AnimationNodeTransition` можна налаштувати "
+"за допомогою :ref:`class_AnimationNodeObserverTransition`, який генерує "
+"сигнали на початку та в кінці стану переходу:"
 
 #: ../../docs/tutorials/animation/playing_videos.rst:4
 msgid "Playing videos"
@@ -77567,6 +77596,10 @@ msgid ""
 "actually used on screen, to reduce VRAM usage. "
 "See :ref:`doc_texture_streaming`."
 msgstr ""
+"**Texture2D Streamed:** Імпортуйте зображення як двовимірну текстуру, міп-"
+"карти якої завантажуються та вивантажуються під час виконання залежно від "
+"того, як текстура фактично використовується на екрані, щоб зменшити "
+"використання VRAM. Див. :ref:`doc_texture_streaming`."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:113
 msgid ""
@@ -90629,6 +90662,10 @@ msgid ""
 "device. Use the port number displayed on the device's wireless debugging UI, "
 "not the pairing code UI which uses a different port."
 msgstr ""
+"Введіть команду ``adb connect <IP-адреса>:<порт>``, щоб підключитися до "
+"пристрою. Використовуйте номер порту, що відображається в інтерфейсі "
+"бездротового налагодження пристрою, а не в інтерфейсі коду сполучення, який "
+"використовує інший порт."
 
 #: ../../docs/tutorials/export/one-click_deploy.rst:77
 msgid ""
@@ -138423,7 +138460,6 @@ msgstr ""
 "гравців."
 
 #: ../../docs/tutorials/rendering/jitter_stutter.rst:202
-#, fuzzy
 msgid ""
 "When using the Forward+ or Mobile rendering methods, another way to reduce "
 "visual latency when V-Sync is enabled is to use double-buffered V-Sync "
@@ -138438,19 +138474,21 @@ msgid ""
 "double-buffered V-Sync is only recommended if you can *consistently* reach "
 "the display refresh rate on the target hardware."
 msgstr ""
-"Під час використання методів візуалізації Forward+ або Mobile ще одним "
-"способом зменшити візуальну затримку, коли ввімкнено V-Sync, є використання "
-"V-Sync із подвійною буферизацією замість стандартної V-Sync із потрійною "
-"буферизацією. Починаючи з Godot 4.3, цього можна досягти, зменшивши параметр "
-"проекту **Display > Window > V-Sync > Swapchain Image Count** до ``2``.  "
-"Недоліком використання подвійної буферизації є те, що частота кадрів буде "
-"менш стабільною, якщо частоту оновлення дисплея неможливо досягти через "
-"вузьке місце ЦП або ГП. Наприклад, на дисплеї з частотою 60 Гц, якщо частота "
-"кадрів зазвичай падає до 55 кадрів/с під час гри з потрійною буферизацією, "
-"її доведеться миттєво знизити до 30 кадрів/с із подвійною буферизацією (а "
-"потім повернутися до 60 кадрів/с, якщо це можливо). Як наслідок, V-Sync із "
-"подвійною буферизацією рекомендується, лише якщо ви можете *постійно* "
-"досягти частоти оновлення дисплея на цільовому обладнанні."
+"При використанні методів рендерингу «Forward+» або «Mobile» ще одним "
+"способом зменшення візуальної затримки при увімкненій функції V-Sync є "
+"використання V-Sync з подвійним буфером замість стандартного V-Sync з "
+"потрійним буфером. Починаючи з Godot 4.3, цього можна досягти, зменшивши "
+"значення параметра проекту **Rendering > Rendering Device > V-Sync > "
+"Swapchain Image Count** до ``2``.  Недоліком використання подвійного "
+"буферизації є те, що частота кадрів буде менш стабільною, якщо частота "
+"оновлення дисплея не може бути досягнута через вузьке місце в роботі "
+"процесора або відеокарти. Наприклад, на дисплеї з частотою оновлення 60 Гц, "
+"якщо під час гри з потрійним буфером частота кадрів зазвичай падає до 55 "
+"FPS, то з подвійним буфером вона тимчасово знизиться до 30 FPS (а потім, "
+"коли це стане можливим, повернеться до 60 FPS). Як наслідок, V-Sync з "
+"подвійним буфером рекомендується використовувати лише в тому випадку, якщо "
+"на цільовому обладнанні ви можете *стабільно* досягати частоти оновлення "
+"дисплея."
 
 #: ../../docs/tutorials/rendering/jitter_stutter.rst:214
 msgid ""
@@ -157974,12 +158012,12 @@ msgstr ""
 "ідентичні тим, які вам потрібні для компіляції Godot із вихідних кодів."
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:41
-#, fuzzy
 msgid ""
 "You can download the `godot-cpp repository <https://github.com/godotengine/"
 "godot-cpp>`__ from GitHub or let Git do the work for you."
 msgstr ""
-"Копія репозиторію `godot-cpp <https://github.com/godotengine/godot-cpp>`__."
+"Ви можете завантажити репозиторій `godot-cpp <https://github.com/godotengine/"
+"godot-cpp>`__ з GitHub або доручити цю роботу Git."
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:53
 msgid ""
@@ -157987,6 +158025,10 @@ msgid ""
 "individually. Instead, you should select the version of the GDExtension API "
 "you wish to use in the scons build with the argument ``api_version=4.x``."
 msgstr ""
+"Гілки конкретних версій API GDExtension більше не надаються окремо. "
+"Натомість вам слід вибрати версію API GDExtension, яку ви бажаєте "
+"використовувати під час компіляції за допомогою scons, вказавши аргумент "
+"``api_version=4.x``."
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:56
 msgid ""
@@ -158025,9 +158067,8 @@ msgid "This will initialize the repository in your project folder."
 msgstr "Це ініціалізує репозиторій у вашій папці проекту."
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:93
-#, fuzzy
 msgid "You should now be ready to move on to creating a simple plugin."
-msgstr "Тепер у вас повинно бути робоче меню паузи."
+msgstr "Тепер ви маєте бути готові перейти до створення простого плагіна."
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:96
 msgid "Creating a simple plugin"
@@ -158151,6 +158192,9 @@ msgid ""
 "cpp module is first compiled at a later step. During that step a number of "
 "header files are generated."
 msgstr ""
+"Ваша IDE може повідомляти про проблеми з підключенням файлу "
+"``sprite2d.hpp``, доки на наступному етапі не буде вперше скомпільовано "
+"модуль godot-cpp. Під час цього етапу генерується низка заголовочних файлів."
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:184
 msgid "Let's implement our functions by creating our ``gdexample.cpp`` file:"
@@ -158287,7 +158331,6 @@ msgstr ""
 "команду:"
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:319
-#, fuzzy
 msgid ""
 "You can omit the ``platform`` option if you are compiling for the platform "
 "you are currently using. The list of available ``platform`` options depends "
@@ -158297,10 +158340,11 @@ msgid ""
 "4.7)."
 msgstr ""
 "Ви можете пропустити параметр ``platform``, якщо компілюєте для тієї "
-"платформи, яку використовуєте зараз. Список доступних параметрів "
-"``platform`` залежить від того, які платформені залежності налаштовано "
+"платформи, яку використовуєте зараз. Список доступних значень параметра "
+"``platform`` залежить від того, які платформові залежності налаштовано "
 "(використовуйте ``platform=list``, щоб переглянути всі доступні платформи). "
-"Детальніше див. :ref:`doc_introduction_to_the_buildsystem`."
+"Детальніше див. :ref:`doc_introduction_to_the_buildsystem`. Однак ви повинні "
+"вибрати цільову версію api_version (наприклад, 4.7)."
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:325
 msgid ""
@@ -158326,13 +158370,17 @@ msgid ""
 "information and completion recommendations. To do this, ensure your current "
 "directory is ``gdextension_cpp_example``."
 msgstr ""
+"Залежно від вашої IDE або мовного сервера (наприклад, clangd), вам також "
+"може знадобитися створити файл ``compile_commands.json`` у каталозі "
+"gdextension_cpp_example. Деяким мовним серверам цей файл необхідний для "
+"надання інформації про шляхи до файлів включення та рекомендацій щодо "
+"автозавершення. Для цього переконайтеся, що поточний каталог — це "
+"``gdextension_cpp_example``."
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:340
-#, fuzzy
 msgid "Run the following command to generate ``compile_commands.json``:"
 msgstr ""
-"Щоб видалити згенеровані шаблони експорту, можна скористатися такими "
-"командами:"
+"Виконайте наступну команду, щоб створити файл ``compile_commands.json``:"
 
 #: ../../docs/tutorials/scripting/cpp/gdextension_cpp_example.rst:347
 msgid "Using the GDExtension module"
@@ -164148,13 +164196,13 @@ msgid "Division (``/``)"
 msgstr "Ділення (``/``)"
 
 #: ../../docs/tutorials/scripting/evaluating_expressions.rst:47
-#, fuzzy
 msgid ""
 "Performs an integer division if both operands are integers. If at least one "
 "of them is a floating-point number, returns a floating-point value."
 msgstr ""
-"Виконує цілочисельне ділення, якщо обидва операнди є цілими. Якщо хоча б "
-"одне з них є числом з плаваючою комою, повертає значення з плаваючою комою."
+"Виконує цілочисельне ділення, якщо обидва операнди є цілими числами. Якщо "
+"хоча б один із них є числом з плаваючою комою, повертає значення з плаваючою "
+"комою."
 
 #: ../../docs/tutorials/scripting/evaluating_expressions.rst:50
 msgid "Remainder (``%``)"
@@ -168251,39 +168299,32 @@ msgstr "Операція"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:542
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:48
-#, fuzzy
 msgid "Equivalent scalar operation"
 msgstr "Еквівалентна скалярна операція"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:544
-#, fuzzy
 msgid "``vec3(4.0, 5.0, 6.0) + 2.0``"
-msgstr "``vec3(4, 5, 6) + 2``"
+msgstr "``vec3(4.0, 5.0, 6.0) + 2.0``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:544
-#, fuzzy
 msgid "``vec3(4.0 + 2.0, 5.0 + 2.0, 6.0 + 2.0)``"
-msgstr "``vec3(4 + 2, 5 + 2, 6 + 2)``"
+msgstr "``vec3(4.0 + 2.0, 5.0 + 2.0, 6.0 + 2.0)``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:546
-#, fuzzy
 msgid "``vec2(3.0, 4.0) * vec2(10.0, 20.0)``"
-msgstr "``vec2(3, 4) * vec2(10, 20)``"
+msgstr "``vec2(3.0, 4.0) * vec2(10.0, 20.0)``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:546
-#, fuzzy
 msgid "``vec2(3.0 * 10.0, 4.0 * 20.0)``"
-msgstr "``vec2(3 * 10, 4 * 20)``"
+msgstr "``vec2(3.0 * 10.0, 4.0 * 20.0)``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:548
-#, fuzzy
 msgid "``mat2(vec2(1.0, 2.0), vec2(3.0, 4.0)) + 10.0``"
-msgstr "``mat2(vec2(1, 2), vec2(3, 4)) + 10``"
+msgstr "``mat2(vec2(1.0, 2.0), vec2(3.0, 4.0)) + 10.0``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:548
-#, fuzzy
 msgid "``mat2(vec2(1.0 + 10.0, 2.0 + 10.0), vec2(3.0 + 10.0, 4.0 + 10.0))``"
-msgstr "``mat2(vec2(1 + 10, 2 + 10), vec2(3 + 10, 4 + 10))``"
+msgstr "``mat2(vec2(1.0 + 10.0, 2.0 + 10.0), vec2(3.0 + 10.0, 4.0 + 10.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:551
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:61
@@ -168628,11 +168669,11 @@ msgstr "Використовується як колір."
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:884
 msgid "color_conversion_disabled"
-msgstr ""
+msgstr "color_conversion_disabled"
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:884
 msgid "Disable non-linear to linear conversion."
-msgstr ""
+msgstr "Вимкнути перетворення нелінійного сигналу в лінійний."
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:886
 msgid "hint_enum(\"String1\", \"String2\")"
@@ -168860,6 +168901,9 @@ msgid ""
 "``source_color``, allows you to maintain color inputs in sRGB color space "
 "when passed to the shader."
 msgstr ""
+"Використання параметра ``color_conversion_disabled``, якому обов’язково має "
+"передувати параметр ``source_color``, дозволяє зберегти вхідні кольори у "
+"колірному просторі sRGB під час їх передачі до шейдера."
 
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:966
 msgid ""
@@ -169599,54 +169643,44 @@ msgstr ""
 "приклади:"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:50
-#, fuzzy
 msgid "``sqrt(vec2(4.0, 64.0))``"
-msgstr "``sqrt(vec2(4, 64))``"
+msgstr "``sqrt(vec2(4.0, 64.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:50
-#, fuzzy
 msgid "``vec2(sqrt(4.0), sqrt(64.0))``"
-msgstr "``vec2(sqrt(4), sqrt(64))``"
+msgstr "``vec2(sqrt(4.0), sqrt(64.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:52
-#, fuzzy
 msgid "``min(vec2(3.0, 4.0), 1.0)``"
-msgstr "``min(vec2(3, 4), 1)``"
+msgstr "``min(vec2(3.0, 4.0), 1.0)``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:52
-#, fuzzy
 msgid "``vec2(min(3.0, 1.0), min(4.0, 1.0))``"
-msgstr "``vec2(min(3, 1), min(4, 1))``"
+msgstr "``vec2(min(3.0, 1.0), min(4.0, 1.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:54
-#, fuzzy
 msgid "``min(vec3(1.0, 2.0, 3.0), vec3(5.0, 1.0, 3.0))``"
-msgstr "``min(vec3(1, 2, 3),vec3(5, 1, 3))``"
+msgstr "``min(vec3(1.0, 2.0, 3.0), vec3(5.0, 1.0, 3.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:54
-#, fuzzy
 msgid "``vec3(min(1.0, 5.0), min(2.0, 1.0), min(3.0, 3.0))``"
-msgstr "``vec3(min(1, 5), min(2, 1), min(3, 3))``"
+msgstr "``vec3(min(1.0, 5.0), min(2.0, 1.0), min(3.0, 3.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:56
-#, fuzzy
 msgid "``mod(vec3(3.0, 8.0, 5.0), 2.0)``"
-msgstr "``pow(vec3(3, 8, 5 ), 2)``"
+msgstr "``mod(vec3(3.0, 8.0, 5.0), 2.0)``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:56
-#, fuzzy
 msgid "``vec3(mod(3.0, 2.0), mod(8.0, 2.0), mod(5.0, 2.0))``"
-msgstr "``vec3(pow(3, 2), pow(8, 2), pow(5, 2))``"
+msgstr "``vec3(mod(3.0, 2.0), mod(8.0, 2.0), mod(5.0, 2.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:58
-#, fuzzy
 msgid "``pow(vec3(3.0, 8.0, 5.0), vec3(1.0, 2.0, 4.0))``"
-msgstr "``pow(vec3(3, 8, 5), vec3(1, 2, 4))``"
+msgstr "``pow(vec3(3.0, 8.0, 5.0), vec3(1.0, 2.0, 4.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:58
-#, fuzzy
 msgid "``vec3(pow(3.0, 1.0), pow(8.0, 2.0), pow(5.0, 4.0))``"
-msgstr "``vec3(pow(3, 1), pow(8, 2), pow(5, 4))``"
+msgstr "``vec3(pow(3.0, 1.0), pow(8.0, 2.0), pow(5.0, 4.0))``"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:69
 msgid ""
@@ -178176,9 +178210,8 @@ msgstr ""
 "основі файлу ``IRRADIANCE.a``."
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:534
-#, fuzzy
 msgid "out vec2 **STREAMING_UV**"
-msgstr "In vec2 **SCREEN_UV**"
+msgstr "out vec2 **STREAMING_UV**"
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:534
 msgid ""
@@ -178187,6 +178220,13 @@ msgid ""
 "the shader samples streamed textures with coordinates other than ``UV``, "
 "such as a triplanar or world-space projection. Defaults to ``UV``."
 msgstr ""
+"Координати текстури, що використовуються для вибірки текстур, які "
+"передаються потоком, для зворотного зв’язку щодо :ref:`потокової передачі "
+"текстур <doc_texture_streaming>`. Запис у це поле необхідний лише в тому "
+"випадку, якщо шейдер здійснює вибірку текстур, що передаються потоком, за "
+"допомогою координат, відмінних від ``UV``, наприклад, за допомогою "
+"трипланарної проекції або проекції у світовому просторі. За замовчуванням "
+"встановлено значення ``UV``."
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:542
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:644
@@ -192776,16 +192816,16 @@ msgstr ""
 "верхній панелі та зніміть галочку з пункту :menu:`Embed Game on Next Play`."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:354
-#, fuzzy
 msgid "Sending desktop notifications (toasts)"
-msgstr "Надсилання сповіщень на робочому столі"
+msgstr "Надсилання сповіщень на робочий стіл (тостів)"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:356
-#, fuzzy
 msgid ""
 "*This is only supported on Windows and macOS. A workaround for Linux is "
 "available.*"
-msgstr "*Це підтримується лише у Windows та macOS.*"
+msgstr ""
+"*Ця функція підтримується лише в системах Windows та macOS. Для Linux "
+"доступний обхідний варіант.*"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:358
 msgid ""
@@ -192795,12 +192835,16 @@ msgid ""
 "and :ref:`DisplayServer.hide_toast_notification() "
 "<class_DisplayServer_method_hide_toast_notification>`:"
 msgstr ""
+"Godot може керувати спливаючими повідомленнями в Windows та macOS за "
+"допомогою :ref:`DisplayServer.send_toast_notification() "
+"<class_DisplayServer_method_send_toast_notification>` та "
+":ref:`DisplayServer.hide_toast_notification() "
+"<class_DisplayServer_method_hide_toast_notification>`:"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:362
 #: ../../docs/tutorials/ui/creating_applications.rst:366
-#, fuzzy
 msgid "Toast notification on Windows"
-msgstr "Сповіщення Godot"
+msgstr "Сповіщення у вигляді спливаючого вікна в Windows"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:368
 msgid ""
@@ -192809,6 +192853,11 @@ msgid ""
 "pressed, dismissed, or fails to be created. The notification is then hidden "
 "5 seconds after being created."
 msgstr ""
+"У наведеному нижче прикладі створюється спливаюче повідомлення з іконкою "
+"проєкту в якості іконки сповіщення, а також метод зворотного виклику, який "
+"виводить повідомлення, коли сповіщення натискають, закривають або його не "
+"вдається створити. Потім сповіщення приховується через 5 секунд після "
+"створення."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:375
 msgid ""
@@ -192816,22 +192865,25 @@ msgid ""
 "such as when notifications are disabled by the user for the application or "
 "when notifications are sent too frequently."
 msgstr ""
+"У певних обставинах повідомлення у вигляді спливаючого вікна може не "
+"з’явитися, наприклад, якщо користувач вимкнув сповіщення для цього додатка "
+"або якщо сповіщення надсилаються занадто часто."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:394
-#, fuzzy
 msgid ""
 "On Linux, you can use the ``notify-send`` command line utility to send "
 "desktop notifications:"
 msgstr ""
-"Однак, у macOS та Linux ви можете використовувати утиліти командного рядка "
-"``osascript`` та ``notify-send`` відповідно для надсилання сповіщень на "
-"робочий стіл:"
+"У Linux для надсилання сповіщень на робочий стіл можна скористатися утилітою "
+"командного рядка ``notify-send``:"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:412
 msgid ""
 "This workaround does not support custom icons, or callbacks when the "
 "notification is pressed or dismissed."
 msgstr ""
+"Цей обхідний шлях не підтримує використання власних піктограм, а також "
+"функцій зворотного виклику при натисканні або закритті сповіщення."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:416
 msgid "Remembering window position and size across sessions"
@@ -206540,6 +206592,10 @@ msgid ""
 "approach is used to render reflection probes and decals, which limits the "
 "maximum number of visible reflection probes and decals."
 msgstr ""
+"Кластеризація також використовується для проб відбиття та візуалізації "
+"наклейок у рендерері Forward+. У рендерерах Mobile та Compatibility для "
+"візуалізації проб відбиття та наклейок застосовується однопрохідний підхід, "
+"що обмежує максимальну кількість видимих проб відбиття та наклейок."
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:518
 msgid ""
@@ -213695,7 +213751,6 @@ msgstr ""
 "\\*BSD як посилання.*"
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:121
-#, fuzzy
 msgid ""
 "One or more `DisplayServers <https://github.com/godotengine/godot/blob/"
 "master/platform/linuxbsd/x11/display_server_x11.cpp>`__, with the windowing "
@@ -213705,11 +213760,12 @@ msgid ""
 "master/servers/display/display_server.h>`__ for reference."
 msgstr ""
 "Один або кілька `DisplayServers <https://github.com/godotengine/godot/blob/"
-"master/platform/linuxbsd/x11/display_server_x11.cpp>`__ з реалізованими "
-"методами вікон. DisplayServer також охоплює такі функції, як підтримка миші, "
-"підтримка сенсорного екрану та драйвер планшета (для введення пером). "
-"Дивіться `Singleton заголовок DisplayServer <https://github.com/godotengine/"
-"godot/blob/master/servers/display_server.h>`__ для довідки."
+"master/platform/linuxbsd/x11/display_server_x11.cpp>`__ із реалізованими "
+"методами роботи з вікнами. DisplayServer також охоплює такі функції, як "
+"підтримка миші, підтримка сенсорного екрану та драйвер планшета (для "
+"введення за допомогою пера). Довідкову інформацію див. у заголовку синглтона "
+"`DisplayServer <https://github.com/godotengine/godot/blob/master/servers/"
+"display/display_server.h>`__."
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:128
 msgid ""
@@ -213747,20 +213803,17 @@ msgstr ""
 "gl_manager_x11.cpp>`__."
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:138
-#, fuzzy
 msgid ""
 "Input handlers for `keyboard <https://github.com/godotengine/godot/blob/"
 "master/platform/linuxbsd/x11/key_mapping_x11.cpp>`__ and `controller "
 "<https://github.com/godotengine/godot/blob/master/drivers/sdl/"
 "joypad_sdl.cpp>`__."
 msgstr ""
-"Обробники введення для `клавіатури <https://github.com/godotengine/godot/"
-"blob/master/platform/linuxbsd/x11/key_mapping_x11.cpp>`__ і `контролера "
-"<https://github.com/godotengine/godot/ blob/master/platform/linuxbsd/"
-"joypad_linux.cpp>`__."
+"Обробники введення для `keyboard <https://github.com/godotengine/godot/blob/"
+"master/platform/linuxbsd/x11/key_mapping_x11.cpp>`__ та `controller <https://"
+"github.com/godotengine/godot/blob/master/drivers/sdl/joypad_sdl.cpp>`__."
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:140
-#, fuzzy
 msgid ""
 "One or more `audio drivers <https://github.com/godotengine/godot/blob/master/"
 "drivers/pulseaudio/audio_driver_pulseaudio.cpp>`__. The audio driver can be "
@@ -213769,12 +213822,13 @@ msgid ""
 "this audio driver. See the `AudioServer singleton header <https://github.com/"
 "godotengine/godot/blob/master/servers/audio/audio_server.h>`__ for reference."
 msgstr ""
-"Один або `кілька аудіодрайверів <https://github.com/godotengine/godot/blob/"
-"master/drivers/pulseaudio/audio_driver_pulseaudio.cpp>`__. Аудіодрайвер "
-"можна знайти в папці ``platform/`` (це робиться для платформ Android і Web) "
-"або в папці ``drivers/``, якщо цей аудіодрайвер може використовуватись на "
-"кількох платформах. Для довідки перегляньте `Singleton заголовок AudioServer "
-"<https://github.com/godotengine/godot/blob/master/servers/audio_server.h>`__."
+"Один або кілька `аудіодрайверів <https://github.com/godotengine/godot/blob/"
+"master/drivers/pulseaudio/audio_driver_pulseaudio.cpp>`__. Аудіодрайвер може "
+"розміщуватися в папці ``platform/`` (так робиться для платформ Android та "
+"Web) або в папці ``drivers/``, якщо цей аудіодрайвер може використовуватися "
+"на кількох платформах. Див. заголовок синглтона `AudioServer <https://"
+"github.com/godotengine/godot/blob/master/servers/audio/audio_server.h>`__ "
+"для довідки."
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:146
 msgid ""
@@ -216658,7 +216712,6 @@ msgstr ""
 "скомпілювати Godot, щоб мати доступ до символів налагодження."
 
 #: ../../docs/engine_details/development/compiling/introduction_to_the_buildsystem.rst:230
-#, fuzzy
 msgid ""
 "When using ``debug_symbols=yes``, you can also use "
 "``separate_debug_symbols=yes`` to put debug information in a separate file "
@@ -216667,22 +216720,23 @@ msgid ""
 "information is *always* written to a separate ``.pdb`` file regardless of "
 "``separate_debug_symbols``."
 msgstr ""
-"Використовуючи ``debug_symbols=yes``, ви також можете використовувати "
-"``separate_debug_symbols=yes``, щоб помістити інформацію про налагодження в "
-"окремий файл із суфіксом ``.debug``. Це дозволяє розповсюджувати обидва "
-"файли окремо. Зауважте, що в Windows під час компіляції за допомогою MSVC "
-"інформація про налагодження *завжди* записується в окремий файл ``.pdb`` "
-"незалежно від ``separate_debug_symbols``."
+"При використанні параметра ``debug_symbols=yes`` ви також можете застосувати "
+"параметр ``separate_debug_symbols=yes``, щоб зберегти інформацію для "
+"налагодження в окремому файлі з розширенням ``.debugsymbols``. Це дозволяє "
+"поширювати обидва файли незалежно один від одного. Зверніть увагу, що в "
+"Windows під час компіляції за допомогою MSVC інформація для налагодження "
+"*завжди* записується в окремий файл з розширенням ``.pdb``, незалежно від "
+"значення параметра ``separate_debug_symbols``."
 
 #: ../../docs/engine_details/development/compiling/introduction_to_the_buildsystem.rst:238
-#, fuzzy
 msgid ""
 "Use the ``strip <path/to/binary>`` command to remove debugging symbols from "
 "a binary you've already compiled. This is not needed if using "
 "``separate_debug_symbols``."
 msgstr ""
-"Використовуйте команду ``strip <path/to/binary>``, щоб видалити символи "
-"налагодження з двійкового файлу, який ви вже зібрали."
+"Використовуйте команду ``strip <шлях/до/бінарного_файлу>``, щоб видалити "
+"символи налагодження з уже скомпільованого бінарного файлу. Це не потрібно, "
+"якщо використовується параметр ``separate_debug_symbols``."
 
 #: ../../docs/engine_details/development/compiling/introduction_to_the_buildsystem.rst:242
 msgid "Optimization level"
@@ -217199,12 +217253,11 @@ msgstr ""
 "``x86_32`` та ``arm64``."
 
 #: ../../docs/engine_details/development/compiling/compiling_for_windows.rst:49
-#, fuzzy
 msgid ""
 "`Python 3.10+ <https://www.python.org/downloads/windows/>`_. **Make sure to "
 "enable the option to add Python to the** ``PATH`` **in the installer.**"
 msgstr ""
-"`Python 3.9+ <https://www.python.org/downloads/windows/>`_. **Обов’язково "
+"`Python 3.10+ <https://www.python.org/downloads/windows/>`_. **Обов’язково "
 "увімкніть у програмі встановлення опцію додавання Python до** ``PATH`` **.**"
 
 #: ../../docs/engine_details/development/compiling/compiling_for_windows.rst:52
@@ -218152,9 +218205,8 @@ msgstr "GCC 9+ або Clang 6+."
 
 #: ../../docs/engine_details/development/compiling/compiling_for_linuxbsd.rst:20
 #: ../../docs/engine_details/development/compiling/compiling_for_android.rst:29
-#, fuzzy
 msgid "`Python 3.10+ <https://www.python.org/downloads/>`_."
-msgstr "`Python 3.9+ <https://www.python.org/downloads/>`_."
+msgstr "`Python 3.10+ <https://www.python.org/downloads/>`_."
 
 #: ../../docs/engine_details/development/compiling/compiling_for_linuxbsd.rst:25
 #: ../../docs/engine_details/development/compiling/compiling_for_macos.rst:23
@@ -218862,9 +218914,8 @@ msgstr "Для компіляції під macOS необхідно:"
 
 #: ../../docs/engine_details/development/compiling/compiling_for_macos.rst:18
 #: ../../docs/engine_details/development/compiling/compiling_for_ios.rst:16
-#, fuzzy
 msgid "`Python 3.10+ <https://www.python.org/downloads/macos/>`_."
-msgstr "`Python 3.9+ <https://www.python.org/downloads/macos/>`_."
+msgstr "`Python 3.10+ <https://www.python.org/downloads/macos/>`_."
 
 #: ../../docs/engine_details/development/compiling/compiling_for_macos.rst:24
 msgid ""

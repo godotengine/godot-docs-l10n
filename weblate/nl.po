@@ -73,7 +73,7 @@ msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-24 23:54+0100\n"
-"PO-Revision-Date: 2026-11-22 20:46+0000\n"
+"PO-Revision-Date: 2026-12-03 06:07+0000\n"
 "Last-Translator: Luka van der Plas "
 "<lukavdplas@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/godot-engine/godot-"
@@ -83,7 +83,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -6252,6 +6252,8 @@ msgid ""
 "This article describes Godot's versioning scheme and release policy, as of "
 "today."
 msgstr ""
+"Dit artikel beschrijft het versieschema en de releasebeleid van Godot op dit "
+"moment."
 
 #: ../../docs/about/release_policy.rst:10
 msgid ""
@@ -6260,22 +6262,24 @@ msgid ""
 "release policy will be announced on the `Godot blog <https://godotengine.org/"
 "blog/>`__."
 msgstr ""
+"We verwachten niet dat dit beleid in de nabije toekomst substantieel zal "
+"veranderen, al kan iedere versie in de praktijk op kleine punten afwijken. "
+"Grote veranderingen in ons releasebeleid zullen worden aangekondigd op de "
+"`blog van Godot <https://godotengine.org/blog/>`__."
 
 #: ../../docs/about/release_policy.rst:15
 msgid "Godot versioning"
 msgstr "Versionering van Godot"
 
 #: ../../docs/about/release_policy.rst:17
-#, fuzzy
 msgid ""
 "Godot loosely follows `Semantic Versioning <https://semver.org/>`__ with a "
 "``major.minor.patch`` versioning system, albeit an interpretation more "
 "suitable for Godot's development and users:"
 msgstr ""
-"Godot volgt min of meer `Semantische Versioneren <https://semver.org/lang/nl/"
-">`__ met een ``majeur.mineur.patch`` versioneringssysteem, zij het met de "
-"interpretaties van iedere term aangepast naar de complexiteit van een game-"
-"engine:"
+"Godot volgt min of meer `Semantische Versienummering <https://semver.org/"
+"lang/nl/>`__ met een ``major.minor.patch`` versienummeringssysteem, maar met "
+"een interpretatie die beter past bij de ontwikkeling en gebruikers van Godot:"
 
 #: ../../docs/about/release_policy.rst:21
 msgid ""
@@ -6284,18 +6288,19 @@ msgid ""
 "version might require substantial effort from you to change your project "
 "files."
 msgstr ""
+"De ``major``-versie (bijvoorbeeld \"Godot 4\") wordt opgehoogd als we "
+"compatibiliteit breken en verouderde functionaliteiten weghalen. Upgraden "
+"naar een nieuwe majorversie kan veel werk van jou vragen om je "
+"projectbestanden aan te passen."
 
 #: ../../docs/about/release_policy.rst:25
-#, fuzzy
 msgid ""
 "The ``minor`` version is incremented for feature releases that do not break "
 "compatibility in a major way for the vast majority of projects."
 msgstr ""
-"De ``mineur`` versie wordt opgehoogd bij het uitrollen van features die geen "
-"grote breuk in compatibiliteit veroorzaken. Kleine breuken in "
-"compatibiliteit in specifieke gebieden *kunnen* gebeuren in mineurversies, "
-"maar het overgrote deel van projecten zou daar geen gevolg van moeten "
-"ervaren, of significant omzetwerk vereisen."
+"De ``minor``-versie wordt opgehoogd voor releases met nieuwe "
+"functionaliteiten, die voor veruit de meeste projecten compatibiliteit niet "
+"breken op een significante manier."
 
 #: ../../docs/about/release_policy.rst:28
 msgid ""
@@ -6303,23 +6308,25 @@ msgid ""
 "fix that unblocks substantially more projects than it breaks compatibility "
 "for."
 msgstr ""
+"De uitzondering hierop is wanneer het breken van compatibiliteit nodig is "
+"voor een verandering of reparatie die voor substantieel méér projecten een "
+"blokkade opheft, dan waarvoor het compatibiliteit breekt."
 
 #: ../../docs/about/release_policy.rst:31
-#, fuzzy
 msgid ""
 "The ``patch`` version is incremented for maintenance releases, which provide "
 "low-risk changes such as bug fixes and security improvements, and meeting "
 "new platform requirements."
 msgstr ""
-"De ``patch`` versie wordt opgehoogd voor onderhoudsupdates die zich richten "
-"op het oplossen van bugs en beveiligingsproblemen, het implementeren van "
-"nieuwe eisen voor de ondersteuning van platforms, en het terugwerkend "
-"corrigeren van verbeteringen voor veilig gebruik. Patchversies zijn "
-"terugwaarts compatibel."
+"De ``patch``-versie wordt opgehoogd voor onderhoudsupdates, die "
+"veranderingen met lage risico's bieden zoals het oplossen van bugs, "
+"verbeteringen in veiligheid en voldoen aan nieuwe platformeisen."
 
 #: ../../docs/about/release_policy.rst:37
 msgid "Features marked as ``experimental`` can change at any time."
 msgstr ""
+"Functionaliteiten die zijn gemarkeerd als ``experimental`` kunnen altijd nog "
+"veranderen."
 
 #: ../../docs/about/release_policy.rst:42
 msgid "Which version should I use for a new project?"
@@ -6329,6 +6336,8 @@ msgstr "Welke versie kan ik het beste gebruiken voor een nieuw project?"
 msgid ""
 "We recommend using the newest stable version of Godot 4 for new projects."
 msgstr ""
+"We raden aan om de nieuwste stabiele versie van Godot 4 te gebruiken voor "
+"nieuwe projecten."
 
 #: ../../docs/about/release_policy.rst:46
 msgid ""
@@ -6336,11 +6345,13 @@ msgid ""
 "than Godot 4, and will likely stop receiving support long before Godot 4 "
 "does."
 msgstr ""
+"Godot 3 wordt nog wel ondersteund, maar krijgt minder oplossingen voor bugs "
+"en nieuwe functionaliteiten dan Godot 4, en de ondersteuning ervoor zal "
+"waarschijnlijk eerder ophouden dan voor Godot 4."
 
 #: ../../docs/about/release_policy.rst:52
-#, fuzzy
 msgid "Should I upgrade my project to new engine versions?"
-msgstr "Moet ik mijn project upgraden naar nieuwe versies van de engine?"
+msgstr "Moet ik mijn project upgraden naar nieuwe engineversies?"
 
 #: ../../docs/about/release_policy.rst:54
 msgid ""
@@ -6349,6 +6360,10 @@ msgid ""
 "while not requiring any additional work to upgrade for the vast majority of "
 "projects."
 msgstr ""
+"Voor alle projecten raden we aan om zo snel mogelijk te upgraden naar nieuwe "
+"``patch``-versies, omdat ze belangrijke oplossingen voor bugs en "
+"verbeteringen voor veiligheid brengen, en verder geen extra werk vereisen om "
+"te upgraden voor veruit de meeste projecten."
 
 #: ../../docs/about/release_policy.rst:58
 msgid ""
@@ -6357,6 +6372,10 @@ msgid ""
 "relevant :ref:`migration guides <doc_migrating_to_a_new_version>` and to "
 "test your game for any regressions."
 msgstr ""
+"Voor nieuwe ``minor``-versies raden we aan om te updaten zodra je kunt, maar "
+"om wat tijd te reserveren voor de upgrade, de relevante "
+":ref:`migratiehandleidingen <doc_migrating_to_a_new_version>` te lezen, en "
+"je game te testen op regressies."
 
 #: ../../docs/about/release_policy.rst:62
 msgid ""
@@ -6366,16 +6385,24 @@ msgid ""
 "ensure that even ``minor`` updates should be easy and low-risk for most "
 "projects."
 msgstr ""
+"Dit is omdat we geen long-term-supportreleases (LTS) bieden, dus een game "
+"die op een oudere ``minor``-release blijft, zal uiteindelijk "
+":ref:`belangrijke reparaties niet ontvangen <doc_release_support_timeline>`. "
+"Ons beleid zorgt er wel voor dat ook ``minor`` updates eenvoudig en een laag "
+"risico zouden moeten zijn voor de meeste projecten."
 
 #: ../../docs/about/release_policy.rst:67
 msgid "As for new ``major`` releases:"
-msgstr ""
+msgstr "Wat betreft nieuwe ``major``-releases:"
 
 #: ../../docs/about/release_policy.rst:69
 msgid ""
 "We do not yet have a timeline for Godot 5. When it comes, an upgrade is "
 "expected to be easy for users, as long as they don't use deprecated features."
 msgstr ""
+"We hebben nog geen tijdlijn voor Godot 5. Wanneer die versie er is, is een "
+"upgrade waarschijnlijk eenvoudig voor de meeste gebruikers, zolang ze geen "
+"gebruik maken van verouderde functionaliteiten."
 
 #: ../../docs/about/release_policy.rst:72
 msgid ""
@@ -6384,11 +6411,14 @@ msgid ""
 "<doc_upgrading_to_godot_4>` for anyone considering the upgrade, since a lot "
 "of changes came with no easy compatibility path."
 msgstr ""
+"Upgraden van Godot 3 naar 4 kan lastig zijn voor grotere projecten. We raden "
+"aan om de :ref:`kosten en baten <doc_upgrading_to_godot_4>` zorgvuldig af te "
+"wegen als je de upgrade overweegt, omdat veel veranderingen geen makkelijk "
+"compatibiliteitspad hadden."
 
 #: ../../docs/about/release_policy.rst:78
-#, fuzzy
 msgid "Can I use deprecated features?"
-msgstr "Functionaliteiten"
+msgstr "Kan ik verouderde functionaliteiten gebruiken?"
 
 #: ../../docs/about/release_policy.rst:80
 msgid ""
@@ -6396,6 +6426,9 @@ msgid ""
 "recommend switching away from them at your convenience, according to each "
 "deprecation notes' advice."
 msgstr ""
+"We raden aan om verouderde functionaliteiten te vermijden. Als je die al "
+"gebruikt, raden we aan om er vanaf te stappen zodra dat je uitkomt, volgens "
+"het advies van het betreffende verouderingsbericht."
 
 #: ../../docs/about/release_policy.rst:84
 msgid ""
@@ -6403,6 +6436,10 @@ msgid ""
 "release, so you should not have issues continuing to use them as you upgrade "
 "to new ``minor`` and ``patch`` releases."
 msgstr ""
+"Verouderde functionaliteiten blijven over het algemeen ondersteund tot de "
+"uiteindelijke release van Godot 5, dus ook als je ze blijft gebruiken, zou "
+"je niet tegen problemen moeten aanlopen als je upgradet naar nieuwe "
+"``minor``- en ``patch``-releases."
 
 #: ../../docs/about/release_policy.rst:88
 msgid ""
@@ -6412,22 +6449,26 @@ msgid ""
 "bug fixes and improvements, but generally less than the recommended "
 "alternatives."
 msgstr ""
+"Wel verouderen we functionaliteiten alleen als daar een goede reden voor is, "
+"dus lees het verouderingsbericht zorgvuldig en overweeg om de aanbevolen "
+"alternatieven te gebruiken. Verouderde functionaliteiten zullen wat "
+"ondersteuning krijgen in de vorm van oplossingen van bugs en verbeteringen, "
+"maar vaak minder dan de aanbevolen alternatieven."
 
 #: ../../docs/about/release_policy.rst:96
 msgid "Release support timeline"
 msgstr "Tijdpad versieondersteuning"
 
 #: ../../docs/about/release_policy.rst:100
-#, fuzzy
 msgid ""
 "Godot releases are supported *at least* until the next stable version is "
 "released and has received its first patch update. In practice, we support "
 "stable branches on a *best effort* basis for as long as they have active "
 "users who need maintenance updates."
 msgstr ""
-"Stabiele takken worden *op zijn minst* ondersteund tot de volgende stabiele "
-"tak wordt uitgerold en zijn eerste patch-update heeft gehad. In de praktijk "
-"ondersteunen we stabiele takken met een *beste poging* houding, zolang ze "
+"Releases van Godot worden *op zijn minst* ondersteund tot de volgende "
+"stabiele versie is uitgerold en zijn eerste patch-update heeft gehad. In de "
+"praktijk ondersteunen we stabiele takken naar onze *beste poging*, zolang ze "
 "actieve gebruikers hebben die onderhoudsupdates nodig hebben."
 
 #: ../../docs/about/release_policy.rst:106
@@ -6752,16 +6793,21 @@ msgid ""
 "Godot 5) will happen, but it will be motivated by needing to drop "
 "compatibility for technical reasons."
 msgstr ""
+"We hebben geen concrete tijdlijn voor wanneer de volgende ``major`` update "
+"(Godot 4 naar Godot 5) gaat gebeuren, maar het zal worden gemotiveerd door "
+"de noodzaak om compatibiliteit te laten vallen om technische redenen."
 
 #: ../../docs/about/release_policy.rst:184
 msgid "New ``minor`` versions are released 2-3 times a year."
-msgstr ""
+msgstr "Nieuwe ``minor``-versies worden 2-3 keer per jaar uitgerold."
 
 #: ../../docs/about/release_policy.rst:186
 msgid ""
 "New ``patch`` versions are released as necessary, but expect them to arrive "
 "more often than new ``minor`` versions."
 msgstr ""
+"Nieuwe ``patch``-versies worden uitgerold indien nodig, maar je kunt "
+"verwachten dat ze vaker langskomen dan nieuwe ``minor``-versies."
 
 #: ../../docs/about/docs_changelog.rst:6
 msgid "Documentation changelog"
@@ -15092,17 +15138,16 @@ msgstr ""
 "labels. In het onderste deel kun je toetsen toewijzen aan deze acties."
 
 #: ../../docs/getting_started/first_3d_game/02.player_input.rst:109
-#, fuzzy
 msgid ""
 "Godot projects come with some predefined actions designed for user interface "
 "design. These will become visible if you enable the **Show Built-in "
 "Actions** toggle. We could use these here, but instead we're defining our "
 "own to support gamepads. Leave **Show Built-in Actions** disabled."
 msgstr ""
-"Godot projecten bevatten standaard als een paar acties die bedoeld zijn voor "
-"het ontwerp van gebruikersinterfaces (zie screenshot hierboven). Deze worden "
-"zichtbaar als je de optie **Ingebouwde Acties Weergeven** aantikt. We zouden "
-"die hier kunnen gebruiken, maar in plaats daarvan gaan we onze eigen acties "
+"Godot-projecten bevatten een paar voorgedefinieerde acties, die zijn "
+"ontworpen voor het ontwerp van gebruikersinterfaces. Deze worden zichtbaar "
+"als je de optie **Ingebouwde Acties Weergeven** aantikt. We zouden die hier "
+"kunnen gebruiken, maar in plaats daarvan gaan we onze eigen acties "
 "definiëren om ook gamepads te ondersteunen. Zet **Ingebouwde Acties "
 "Weergeven** dus weer uit."
 
@@ -25684,13 +25729,12 @@ msgid "Configuring game embedding"
 msgstr "Game-inbedding configureren"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:16
-#, fuzzy
 msgid ""
 "To configure game embedding modes, click the :button:`Game` main screen "
 "button at the top of the editor:"
 msgstr ""
-"Klik op de Game-werkruimte aan de bovenkant van de editor om deze "
-"functionaliteit te configureren:"
+"Om modi voor game-inbedding te configureren, kun je klikken op de knop voor "
+"het hoofdscherm :button:`Game` bovenaan de editor:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:18
 #: ../../docs/tutorials/editor/game_embedding.rst:22
@@ -25698,60 +25742,55 @@ msgid "Accessing the Game embedding main screen"
 msgstr "Het Game-hoofdscherm openen"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:24
-#, fuzzy
 msgid ""
 "Once on the Game main screen, configure the embedding mode using the options "
 "on the right of the Game bar."
 msgstr ""
-"Zodra je in het Game-hoofdscherm zit, kun je klikken op het uitvouwmenu in "
-"de hoek rechtsboven van de Game-balk:"
+"Zodra je in het Game-hoofdscherm zit, kun je de inbeddingsmodus configureren "
+"met de opties aan de rechterkant van de Game-balk."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:26
 #: ../../docs/tutorials/editor/game_embedding.rst:30
-#, fuzzy
 msgid "Game embedding modes"
-msgstr "Game inbedden"
+msgstr "Game-inbeddingsmodi"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:32
-#, fuzzy
 msgid "Game embedding can be in one of three states:"
-msgstr "Het inbedden van games kan in 3 standen:"
+msgstr "Het inbedden van games kan in 3 standen gebeuren:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:34
-#, fuzzy
 msgid ""
 "**Main window** *(default)*: The game runs embedded in the editor, with a "
 "Game bar at the top that allows you to adjust settings and select nodes in "
 "the embedded game. Clicking the :button:`Game` main screen button switches "
 "to the tab with the running project."
 msgstr ""
-"**Hoofdvenster:** De game draait binnen de editor, met een Game-balk aan de "
-"bovenkant waarmee je instellingen kunt wijzigen en knopen kunt selecteren in "
-"de ingebedde game. Als je klikt op de knop :button:`Game` in het hoofdscherm "
-"schakel je naar het tabblad met het draaiende project."
+"**Hoofdvenster** *(standaard)*: De game draait ingebed binnen de editor, met "
+"een Game-balk aan de bovenkant waarmee je instellingen kunt wijzigen en "
+"knopen kunt selecteren in de ingebedde game. Als je klikt op de knop "
+":button:`Game` in het hoofdscherm schakel je naar het tabblad met het "
+"draaiende project."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:37
-#, fuzzy
 msgid ""
 "**Floating window:** The game runs in a separate window, with a Game bar at "
 "the top that allows you to adjust settings and select nodes in the embedded "
 "game. Clicking the :button:`Game` main screen button focuses the floating "
 "window."
 msgstr ""
-"**Zwevend Venster** *(standaard)*: De game draait in een apart venster, met "
-"een Game-balk aan de bovenkant waarmee je instellingen kunt wijzigen en "
-"knopen in de ingebedde game kunt selecteren. Als je klikt op de "
-"knop :button:`Game` in het hoofdscherm, focus je op het zwevende venster."
+"**Zwevend Venster**: De game draait in een apart venster, met een Game-balk "
+"aan de bovenkant waarmee je instellingen kunt wijzigen en knopen in de "
+"ingebedde game kunt selecteren. Als je klikt op de knop :button:`Game` in "
+"het hoofdscherm, focus je op het zwevende venster."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:41
-#, fuzzy
 msgid ""
 "**Disabled:** The game runs in a separate window, as if it was an exported "
 "project. The Game bar at the top is not present and selecting nodes in the "
 "embedded game is not possible."
 msgstr ""
 "**Uitgeschakeld:** De game draait in een apart venster alsof het een "
-"geëxporteerd project is. Er staat een Game-balk aan de bovenkant; je kunt "
+"geëxporteerd project is. Er staat géén Game-balk aan de bovenkant; je kunt "
 "geen knopen selecteren in de ingebedde game."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:45
@@ -25759,25 +25798,25 @@ msgid "Embedded window sizing"
 msgstr "Grootte Aanpassen van Ingebed Venster"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:47
-#, fuzzy
 msgid ""
 "The size of the embedded window can be configured using the dropdown menu on "
 "the right of the Game bar."
 msgstr ""
-"Zodra je in het Game-hoofdscherm zit, kun je klikken op het uitvouwmenu in "
-"de hoek rechtsboven van de Game-balk:"
+"De grootte van het ingebedde venster kan worden ingesteld met het "
+"uitvouwmenu aan de rechterkant van de Game-balk."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:49
 #: ../../docs/tutorials/editor/game_embedding.rst:53
-#, fuzzy
 msgid "Game embedding modes dropdown"
-msgstr "Uitvouwmenu game-inbedmodus"
+msgstr "Uitvouwmenu game-inbeddingsmodi"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:55
 msgid ""
 "These three options affect both the floating and main window embedding "
 "modes, and do nothing when game embedding is disabled:"
 msgstr ""
+"Deze drie opties hebben invloed op zowel de inbeddingsmodus zwevend venster "
+"als hoofdvenster, en doen niets als game-inbedding is uitgeschakeld:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:57
 msgid ""
@@ -25809,18 +25848,17 @@ msgstr ""
 "Projectinstellingen."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:64
-#, fuzzy
 msgid ""
 "**Stretch to Fit:** The viewport size stretches to match the game window "
 "size, and may use an aspect ratio different than the one defined by the "
 "``width / height`` as configured in the Project Settings. This matches the "
 "behavior when game embedding is disabled."
 msgstr ""
-"**Rek om te Passen**: De grootte van het beeldvenster rekt om de grootte van "
-"het gamevenster te gebruiken, en gebruikt dus misschien een andere hoogte-"
-"breedteverhouding dan degene die is gedefinieerd door de ``width / height`` "
-"zoals geconfigureerd in de Projectinstellingen. Dit komt overeen met het "
-"gedrag als game-inbedding uitgeschakeld is."
+"**Rek om te Passen**: De grootte van het beeldvenster rekt om overeen te "
+"komen met de grootte van het gamevenster, en gebruikt dus misschien een "
+"andere hoogte-breedteverhouding dan degene die is gedefinieerd door de "
+"``width / height`` zoals geconfigureerd in de Projectinstellingen. Dit komt "
+"overeen met het gedrag als game-inbedding uitgeschakeld is."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:72
 msgid ""
@@ -25896,15 +25934,16 @@ msgid "Game speed dropdown on the left of the Game bar"
 msgstr "Uitvouwmenu gamesnelheid aan de linkerkant van de Gamebalk"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:112
-#, fuzzy
 msgid ""
 "The current setting is indicated with a small diamond icon next to the "
 "selected speed, which is 1.0× by default. Game speed can be used to view "
 "interactions in slow motion, or speed up the game significantly to test "
 "mechanics that normally take a long time to occur."
 msgstr ""
-"Dit kan worden gebruikt om interacties te bekijken in slow motion, of om de "
-"game flink te versnellen om mechanieken te testen die normaal lang duren."
+"De huidige instelling wordt aangegeven met een klein diamanticoontje naast "
+"de geselecteerde snelheid, die standaard 1.0× is. Gamesnelheid kan worden "
+"gebruik om interacties te bekijken in slow motion, of om de game flink te "
+"versnellen om mechanieken te testen die normaal lang duren."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:118
 msgid ""
@@ -26012,16 +26051,14 @@ msgstr ""
 "staat als je dit doet."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:160
-#, fuzzy
 msgid "Node selection mode"
-msgstr "Selectiemodus"
+msgstr "Knoopselectiemodus"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:162
 msgid "This controls how nodes are selected while the game is running."
-msgstr ""
+msgstr "Dit bepaalt hoe knopen worden geselecteerd terwijl de game draait."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:164
-#, fuzzy
 msgid ""
 "**Select mode** *(default)*: Nodes are selected exactly the same as in the "
 "editor. When enabling this option, the \"show list of selectable nodes at "
@@ -26029,52 +26066,51 @@ msgid ""
 "action in select mode by using :kbd:`Ctrl + Alt + Right mouse button` at the "
 "desired location."
 msgstr ""
-"Als je deze optie aanzet, wordt de modus \"toon lijst van selecteerbare "
-"knopen op de aangeklikte positie\" uitgeschakeld. Je kunt deze actie nog wel "
-"uitvoeren in selectiemodus, met :kbd:`Ctrl + Alt + Rechtermuisknop` op de "
-"gewenste locatie."
+"**Selecteermodus** *(standaard)*: Knopen worden geselecteerd op precies "
+"dezelfde manier als in de editor. Als je deze optie inschakelt, wordt de "
+"modus \"toon lijst van selecteerbare knopen op de aangeklikte positie\" "
+"uitgeschakeld. Je kunt deze actie nog wel uitvoeren in selectiemodus, met "
+":kbd:`Ctrl + Alt + Rechtermuisknop` op de gewenste locatie."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:168
-#, fuzzy
 msgid ""
 "**Show list of selectable nodes at position clicked:** Like in the editor, "
 "this shows a list of selectable nodes at the position clicked. This is "
 "useful when multiple nodes are overlapping and you want to select a specific "
 "one. When enabling this option, select mode is disabled."
 msgstr ""
-"Net als in de editor, toont dit een lijst van selecteerbare knopen op de "
-"aangeklikte positie. Dit is handig wanneer meerdere knopen met elkaar "
-"overlappen, en je wilt een specifieke knoop selecteren. Bij het inschakelen "
-"van deze optie wordt selectiemodus uitgeschakeld."
+"**Toon lijst van selecteerbare knopen op de aangeklikte positie:** Net als "
+"in de editor, toont dit een lijst van selecteerbare knopen op de aangeklikte "
+"positie. Dit is handig wanneer meerdere knopen met elkaar overlappen, en je "
+"een specifieke knoop wilt selecteren. Bij het inschakelen van deze optie "
+"wordt selectiemodus uitgeschakeld."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:173
-#, fuzzy
 msgid ""
 "*Both node selection modes require the interaction mode to be set to 2D or "
 "3D - they do not work with Input.*"
-msgstr "*Heeft alleen effect als de interactiemodus 2D of 3D is, niet Invoer.*"
+msgstr ""
+"*Voor beide knoopselectiemodi moet de interactiemodus zijn ingesteld op 2D "
+"of 3D - ze werken niet bij Invoer.*"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:176
-#, fuzzy
 msgid "Node selection mode advanced options"
-msgstr "Geavanceerde selectieopties"
+msgstr "Geavanceerde opties knoopselectiemodus"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:178
-#, fuzzy
 msgid ""
 "Three advanced options are available in the dropdown menu next to the node "
 "selection mode icons:"
 msgstr ""
-"Er zijn twee geavanceerde opties beschikbaar in het uitvouwmenu naast de "
-"selectiemodus-icoontjes:"
+"Er zijn drie geavanceerde opties beschikbaar in het uitvouwmenu naast de "
+"knoopselectiemodus-icoontjes:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:180
 #: ../../docs/tutorials/editor/game_embedding.rst:184
 msgid "Dropdown menu for advanced node selection options"
-msgstr ""
+msgstr "Uitvouwmenu voor geavanceerde opties voor knoopselectie"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:186
-#, fuzzy
 msgid ""
 "**Show Selection Visibility:** By default, the selected node in 2D or 3D "
 "interaction mode is highlighted with an orange rectangle or box (like in the "
@@ -26082,32 +26118,31 @@ msgid ""
 "but are still selected for inspection in the inspector. This is useful to "
 "avoid visual clutter."
 msgstr ""
-"Indien ingeschakeld wordt deze optie getoont als een icoontje van een "
-"gesloten oog. Verdere selecties worden dan niet gemarkeerd in de "
+"**Zichtbaarheid Selectie Tonen:** Standaard wordt de geselecteerde knoop in "
+"2D- of 3D-interactiemodus gemarkeerd met een oranje rechthoek of doos (zoals "
+"in de editor). Indien uitgeschakeld, worden selecties niet gemarkeerd in de "
 "gameweergave, maar nog wel geselecteerd voor inspectie in het infopaneel. "
 "Dit is handig om visuele drukte te verminderen."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:190
-#, fuzzy
 msgid ""
 "**Don't Select Locked Nodes:** When enabled, nodes that are locked in the "
 "editor cannot be selected. This mimics editor behavior. This is disabled by "
 "default."
 msgstr ""
-"**Geselecteerde Knopen Niet Selecteren:** Indien actief kunnen knopen die "
-"zijn vergrendeld in de editor niet worden geselecteerd. Dit volgt het gedrag "
-"in de editor."
+"**Vergrendelde Knopen Niet Selecteren:** Indien ingeschakeld kunnen knopen "
+"die zijn vergrendeld in de editor, niet worden geselecteerd. Dit volgt het "
+"gedrag in de editor. Dit is standaard uitgeschakeld."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:192
-#, fuzzy
 msgid ""
 "**Select Group over Children:** When enabled, grouped nodes are selected "
 "instead of their individual children. This mimics editor behavior. This is "
 "disabled by default."
 msgstr ""
-"**Selecteer Groep In Plaats Van Kinderen:** Wanneer actief worden "
+"**Selecteer Groep In Plaats Van Kinderen:** Indien ingeschakeld worden "
 "gegroepeerde knopen geselecteerd in plaats van hun individuele kinderen. Dit "
-"volgt het gedrag in de editor."
+"volgt het gedrag in de editor. Dit is standaard uitgeschakeld."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:196
 msgid "Camera override"
@@ -26204,12 +26239,13 @@ msgid ""
 "There is a dropdown with advanced camera options next to the camera override "
 "button:"
 msgstr ""
+"Er staat een uitvouwmenu met geavanceerde cameraopties naast de camera-"
+"overschrijvingsknop:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:237
 #: ../../docs/tutorials/editor/game_embedding.rst:241
-#, fuzzy
 msgid "Dropdown menu for camera override options"
-msgstr "Opties voor cameraoverschrijving"
+msgstr "Uitvouwmenu voor camera-overschrijvingsopties"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:243
 msgid ""
@@ -27474,9 +27510,8 @@ msgid "|release| Quit after the first iteration."
 msgstr "|release| Sluit af na de eerste iteratie."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:85
-#, fuzzy
 msgid "``--quit-after <int>``"
-msgstr "``--quit-after``"
+msgstr "``--quit-after <int>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:85
 msgid ""
@@ -27550,18 +27585,16 @@ msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <adres>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:99
-#, fuzzy
 msgid "|debug| Remote filesystem (``<host/IP>[:<port>]`` address)."
-msgstr "|release| Bestandssysteem op afstand (``<host/IP>[:<port>]`` adres)."
+msgstr "|debug| Bestandssysteem op afstand (``<host/IP>[:<port>]`` adres)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:101
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs-password <password>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:101
-#, fuzzy
 msgid "|debug| Password for remote filesystem."
-msgstr "|release| Wachtwoord voor bestandssysteem op afstand."
+msgstr "|debug| Wachtwoord voor bestandssysteem op afstand."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:103
 msgid "``--audio-driver <driver>``"
@@ -27646,10 +27679,11 @@ msgid "``--text-driver <driver>``"
 msgstr "``--text-driver <driver>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:116
-#, fuzzy
 msgid ""
 "|release| Text driver (font rendering, bidirectional support, and shaping)."
-msgstr "|release| Stuurprogramma voor tekst (Lettertypes, BiDi, shaping)."
+msgstr ""
+"|release| Stuurprogramma voor tekst (lettertypes renderen, bidirectionele "
+"ondersteuning en shaping)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:118
 msgid "``--tablet-driver <driver>``"
@@ -27672,9 +27706,8 @@ msgstr ""
 "driver Dummy``). Nuttig voor servers en met ``--script``."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:122
-#, fuzzy
 msgid "``--log-file <file>``"
-msgstr "``--log-file``"
+msgstr "``--log-file <file>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:122
 msgid ""
@@ -27804,13 +27837,14 @@ msgstr ""
 "draait, standaard), \"always\" (altijd), \"disabled\" (uit)]."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:159
-#, fuzzy
 msgid "``--accessibility-driver <driver>``"
-msgstr "``--tablet-driver <driver>``"
+msgstr "``--accessibility-driver <driver>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:159
 msgid "|release| Select accessibility driver [\"accesskit\", \"dummy\"]."
 msgstr ""
+"|release| Selecteer stuurprogramma voor toegankelijkheid [\"accesskit\", "
+"\"dummy\"]."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:162
 msgid "**Debug options**"
@@ -27821,44 +27855,38 @@ msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:167
-#, fuzzy
 msgid "|debug| Debug (local stdout debugger)."
-msgstr "|release| Foutopsporing (lokale stdout-foutopspoorder)."
+msgstr "|debug| Foutopsporing (lokale stdout-foutopspoorder)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:169
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:169
-#, fuzzy
 msgid ""
 "|debug| Breakpoint list as source::line comma-separated pairs, no spaces "
 "(use ``%20`` instead)."
 msgstr ""
-"|release| Lijst van breekpunten als kommagescheiden paren bron::regel, "
-"zonder spaties (gebruik in plaats daarvan ``%20``)."
+"|debug| Lijst van breekpunten als kommagescheiden paren bron::regel, zonder "
+"spaties (gebruik in plaats daarvan ``%20``)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:171
-#, fuzzy
 msgid "``--skip-breakpoints``"
-msgstr "``-b``, ``--breakpoints``"
+msgstr "``--skip-breakpoints``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:171
-#, fuzzy
 msgid "|debug| If debugger is connected, skips all breakpoints."
 msgstr ""
-"|release| Als de foutopspoorder is verbonden, blokkeert dit breekpunten voor "
-"foutmeldingen."
+"|debug| Als de foutopspoorder is verbonden, slaat dit alle breekpunten over."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:173
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:173
-#, fuzzy
 msgid "|debug| If debugger is connected, prevents sending error breakpoints."
 msgstr ""
-"|release| Als de foutopspoorder is verbonden, blokkeert dit breekpunten voor "
+"|debug| Als de foutopspoorder is verbonden, blokkeert dit breekpunten voor "
 "foutmeldingen."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:175
@@ -27866,9 +27894,8 @@ msgid "``--profiling``"
 msgstr "``--profiling``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:175
-#, fuzzy
 msgid "|debug| Enable profiling in the script debugger."
-msgstr "|release| Gebruik profilering in de scriptfoutopspoorder."
+msgstr "|debug| Gebruik profilering in de scriptfoutopspoorder."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:177
 msgid "``--gpu-profile``"
@@ -27911,23 +27938,23 @@ msgid "``--generate-spirv-debug-info``"
 msgstr "``--generate-spirv-debug-info``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:183
-#, fuzzy
 msgid ""
 "|release| Generate SPIR-V debug information (Vulkan only). This allows "
 "source-level shader debugging with RenderDoc."
 msgstr ""
-"|debug| Genereer SPIR-V-foutopsporingsinformatie. Dit maakt foutopsporing op "
-"bronniveau voor shaders mogelijk met RenderDoc."
+"|release| Genereer SPIR-V-foutopsporingsinformatie (alleen Vulkan). Dit "
+"maakt foutopsporing op bronniveau voor shaders mogelijk met RenderDoc."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:186
-#, fuzzy
 msgid "``--clear-shader-cache``"
-msgstr "``--single-threaded-scene``"
+msgstr "``--clear-shader-cache``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:186
 msgid ""
 "|release| Clear the shader_cache directory at launch, so it's re-generated."
 msgstr ""
+"|release| Wis de map shader_cache bij het opstarten, zodat die opnieuw wordt "
+"gegenereerd."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:188
 msgid "``--extra-gpu-memory-tracking``"
@@ -27968,13 +27995,12 @@ msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <uri>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:197
-#, fuzzy
 msgid ""
 "|debug| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
 "127.0.0.1:6007``)."
 msgstr ""
-"|release| Foutopsporing op afstand (``<protocol>://<host/IP>[:<port>]``, "
-"bijv. ``tcp://127.0.0.1:6007``)."
+"|debug| Foutopsporing op afstand (``<protocol>://<host/IP>[:<port>]``, bijv. "
+"``tcp://127.0.0.1:6007``)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:199
 msgid "``--debug-collisions``"
@@ -28033,14 +28059,12 @@ msgstr ""
 "aanvraagt (nuttig om problemen met lage processormodus op te sporen)."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:212
-#, fuzzy
 msgid "``--debug-mute-audio``"
-msgstr "``--debug-navigation``"
+msgstr "``--debug-mute-audio``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:212
-#, fuzzy
 msgid "|debug| Mute all audio output when running the scene."
-msgstr "|debug| Toon botsingsvormen bij het draaien van de scène."
+msgstr "|debug| Demp alle audio-uitvoer bij het uitvoeren van de scène."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:214
 msgid "``--max-fps <fps>``"
@@ -28150,12 +28174,11 @@ msgid "``--single-threaded-scene``"
 msgstr "``--single-threaded-scene``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:235
-#, fuzzy
 msgid ""
 "|editor| Scene tree runs in single-threaded mode. Sub-thread groups are "
 "disabled and run on the main thread."
 msgstr ""
-"|release| Scèneboom draait in single-threadmodus. Groepen van sub-threads "
+"|editor| Scèneboom draait in single-threadmodus. Groepen van sub-threads "
 "zijn uitgeschakeld en draaien op de hoofdthread."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:237
@@ -28422,30 +28445,28 @@ msgid "``--dump-extension-api-with-docs``"
 msgstr "``--dump-extension-api-with-docs``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:292
-#, fuzzy
 msgid ""
 "|editor| Generate JSON dump of the Godot API like ``--dump-extension-api``, "
 "but including documentation."
 msgstr ""
-"|editor| Genereer JSON-dump van de Godot-API net als bij de vorige optie, "
-"maar mét documentatie."
+"|editor| Genereer JSON-dump van de Godot-API net als bij ``--dump-extension-"
+"api``, maar mét documentatie."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:294
 msgid "``--validate-extension-api <path>``"
 msgstr "``--validate-extension-api <pad>``"
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:294
-#, fuzzy
 msgid ""
 "|editor| Validate an extension API file dumped (with ``--dump-extension-"
 "api`` or ``--dump-extension-api-with-docs``) from a previous version of the "
 "engine to ensure API compatibility. If incompatibilities or errors are "
 "detected, the return code will be non-zero."
 msgstr ""
-"|editor| Valideer een extensie-API-bestand dat is geschreven (met de optie "
-"hierboven) met een eerdere versie van de Engine om API-compatibiliteit te "
-"verzekeren. Als er geen incompatibiliteiten of fouten worden gedetecteerd, "
-"is de code die wordt teruggegeven ongelijk aan nul."
+"|editor| Valideer een extensie-API-bestand dat is geschreven (met ``--dump-"
+"extension-api``) met een eerdere versie van de Engine om API-compatibiliteit "
+"te verzekeren. Als er incompatibiliteiten of fouten worden gedetecteerd, is "
+"de code die wordt teruggegeven, ongelijk aan nul."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:297
 msgid "``--benchmark``"
@@ -40537,7 +40558,7 @@ msgid ""
 "**Item Cull Mask:** Controls which LightOccluder2D nodes cast shadows, "
 "depending on their respective **Occluder Light Mask** properties."
 msgstr ""
-"**Objectfiltermasker:** Bepaalt welke LightOccluder2D-knopen schaduwen "
+"**Object-cullmasker:** Bepaalt welke LightOccluder2D-knopen schaduwen "
 "werpen, afhankelijk van hun respectievelijk **Bedekking Lichtmasker**-"
 "eigenschappen."
 
@@ -41456,7 +41477,6 @@ msgstr ""
 "hebt om dat niet te doen."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:40
-#, fuzzy
 msgid ""
 "You can convert a CPUParticles2D node into a GPUParticles2D node by clicking "
 "on the node in the scene tree, selecting the 2D workspace, and "
@@ -41464,8 +41484,8 @@ msgid ""
 msgstr ""
 "Je kunt een CPUParticles2D-knoop omzetten naar een GPUParticles2D-knoop door "
 "te klikken op de knoop in de scèneboom, de 2D-werkruimte te selecteren, en "
-"**CPUParticles2D > Omzetten naar GPUParticles2D** in de werkbalk te "
-"selecteren."
+":menu:`CPUParticles2D > Omzetten naar GPUParticles2D` te selecteren in de "
+"werkbalk."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:46
 msgid ""
@@ -41477,18 +41497,14 @@ msgstr ""
 "exclusieve functionaliteiten gebruikt."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:49
-#, fuzzy
 msgid ""
 "The rest of this tutorial is going to use the GPUParticles2D node. First, "
 "add a GPUParticles2D node to your scene. After creating that node you will "
 "notice that it's emitting white points downward."
 msgstr ""
-"In de rest van deze uitleg gebruiken we de GPUParticles2D-knoop. Voeg eerst "
-"een GPUParticles2D-knoop toe aan je scène. Nadat je de knoop hebt "
-"aangemaakt, kun je zien dat er alleen een witte stip is aangemaakt, en dat "
-"er een waarschuwingsicoontje staat naast je GPUParticles2D-knoop in het "
-"scènepaneel. Dit komt doordat de knoop een ParticleProcessMaterial nodig "
-"heeft om te functioneren."
+"De rest van deze uitleg gebruikt de GPUParticles2D-knoop. Voeg eerst een "
+"GPUParticles2D-knoop toe aan je scène. Nadat je de knoop hebt aangemaakt, "
+"kun je zien dat die witte punten naar beneden uitzendt."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:56
 msgid "Texture"
@@ -41507,9 +41523,8 @@ msgstr ""
 "uitzenden. Dit is equivalent aan een spritesheet voor partikels."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:63
-#, fuzzy
 msgid "The texture is set via the :inspector:`Texture` property:"
-msgstr "De texture wordt ingesteld via de eigenschap **Texture**:"
+msgstr "De texture wordt ingesteld via de eigenschap :inspector:`Texture`:"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:70
 msgid "Using an animation flipbook"
@@ -41538,16 +41553,15 @@ msgid "Example of a particle system that uses a flipbook texture"
 msgstr "Voorbeeld van een partikelsysteem dat een flipbook-texture gebruikt"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:84
-#, fuzzy
 msgid ""
 "Using an animation flipbook requires additional configuration compared to a "
 "single texture. For demonstration purposes, we'll use this texture with 5 "
 "columns and 7 rows (right-click and choose :button:`Save as…`):"
 msgstr ""
-"Om een animatie-flipbook te gebruiken, moeten twee extra eigenschappen "
-"worden geconfigureerd, vergeleken met een enkele texture. Ter demonstratie "
-"gebruiken we deze texture met 5 kolommen en 7 rijen (klik met de "
-"rechtermuisknop en kies **Opslaan Als…**):"
+"Om een animatie-flipbook te gebruiken is extra configuratie nodig, "
+"vergeleken met een enkele texture. Ter demonstratie gebruiken we deze "
+"texture met 5 kolommen en 7 rijen (klik met de rechtermuisknop en kies "
+":button:`Opslaan Als…`):"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:88
 msgid "Particle flipbook texture example"
@@ -41575,19 +41589,18 @@ msgstr ""
 msgid ""
 "Creating a CanvasItemMaterial at the bottom of the particles node inspector"
 msgstr ""
-"Een CanvasItemMaterial aanmaken aan de onderkant van het infonapeel van de "
+"Een CanvasItemMaterial aanmaken aan de onderkant van het infopaneel van de "
 "partikelknoop"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:105
-#, fuzzy
 msgid ""
 "In this CanvasItemMaterial, enable :inspector:`Particle Animation` and "
 "set :inspector:`H Frames` and :inspector:`V Frames` to the number of columns "
 "and rows present in your flipbook texture:"
 msgstr ""
-"Schakel in dit CanvasItemMaterial **Particle Animation** in en set **H "
-"Frames** en **V Frames** in op het aantal kolommen en rijen in je flipbook-"
-"texture:"
+"Schakel in dit CanvasItemMaterial :inspector:`Partikelanimatie` in en stel "
+":inspector:`H Frames` en :inspector:`V Frames` in op het aantal kolommen en "
+"rijen in je flipbook-texture:"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:109
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:113
@@ -41606,7 +41619,6 @@ msgstr ""
 "GPUParticles2D) of CPUParticles2D in het infopaneel in werking."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:121
-#, fuzzy
 msgid ""
 "If your flipbook texture has a black background instead of a transparent "
 "background, you will also need to set the blend mode to **Add** instead of "
@@ -41616,10 +41628,10 @@ msgid ""
 msgstr ""
 "Als je flipbook-texture een zwarte achtergrond heeft in plaats van een "
 "transparante achtergrond, moet je ook nog de mengmodus instellen op **Add** "
-"in plaats van **Mix** voor correcte weergaven Je kunt eventueel ook de "
+"in plaats van **Mix** voor correcte weergave. Je kunt eventueel ook de "
 "texture bewerken zodat deze een transparante achtergrond heeft, in een "
 "afbeeldingsbewerkprogramma. In `GIMP <https://gimp.org>`__ kan dit met het "
-"menu **Color > Color to Alpha**."
+"menu :menu:`Color > Color to Alpha`."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:128
 msgid "Time parameters"
@@ -41815,7 +41827,6 @@ msgid "Fract Delta"
 msgstr "Fract Delta"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:229
-#, fuzzy
 msgid ""
 "Setting Fract Delta to :inspector:`true` results in fractional delta "
 "calculation, which has a smoother particle display effect. This increased "
@@ -41827,16 +41838,16 @@ msgid ""
 "at a point within the frame. The greater accuracy has a performance "
 "tradeoff, particularly in systems with a higher amount of particles."
 msgstr ""
-"Fract Delta instellen op ``true`` schakelt deltaberekening met breuken in, "
-"wat voor een vloeiendere partikelweergave zorgt. Deze verbetering in "
-"vloeiendheid komt door hogere accuraatheid. Het verschil is merkbaarder in "
-"systemen met hoge willekeurigheid of snel bewegende partikels. Dit helpt om "
-"het partikelsysteem visueel consistent te houden, doordat de beweging van "
-"elk partikel overeenkomt met de daadwerkelijke levensduur ervan. Zonder deze "
-"instelling kan het lijken alsof partikels verspringen of meer bewegen dan ze "
-"zouden moeten in een enkel frame, als ze binnen datzelfde frame worden "
-"uitgezonden. De hogere accuraatheid gaat ten koste van prestaties, vooral in "
-"systemen met een hoger aantal partikels."
+"Fract Delta instellen op :inspector:`true` schakelt deltaberekening met "
+"breuken in, wat voor een vloeiendere partikelweergave zorgt. Deze "
+"verbetering in vloeiendheid komt door hogere accuraatheid. Het verschil is "
+"merkbaarder in systemen met hoge willekeurigheid of snel bewegende "
+"partikels. Dit helpt om het partikelsysteem visueel consistent te houden, "
+"doordat de beweging van elk partikel overeenkomt met de daadwerkelijke "
+"levensduur ervan. Zonder deze instelling kan het lijken alsof partikels "
+"verspringen of meer bewegen dan ze zouden moeten in een enkel frame, als ze "
+"binnen datzelfde frame worden uitgezonden. De hogere accuraatheid gaat ten "
+"koste van prestaties, vooral in systemen met een hoger aantal partikels."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:241
 msgid "Drawing parameters"
@@ -41857,19 +41868,18 @@ msgstr ""
 "de partikels niet op het scherm."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:249
-#, fuzzy
 msgid ""
 "The rectangle's :Inspector:`X` and :inspector:`Y` properties control the "
 "position of the upper-left corner of the rectangle, relative to the particle "
 "emitter. The :inspector:`W` and :inspector:`H` properties control its Width "
 "and Height respectively."
 msgstr ""
-"De ``W``- en ``H``-eigenschappen van de rechthoek bepalen respectievelijk de "
-"Breedte en Hoogte. De ``X``- en ``Y``-eigenschappen bepalen de positie van "
-"de linkerbovenhoek van de rechthoek, relatief aan de partikeluitzender."
+"De :inspector:`X`- en :inspector:`Y`-eigenschappen bepalen de positie van de "
+"linkerbovenhoek van de rechthoek, relatief aan de partikeluitzender. De "
+":inspector:`W`- en :inspector:`H`-eigenschappen van de rechthoek bepalen "
+"respectievelijk de Breedte en Hoogte."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:254
-#, fuzzy
 msgid ""
 "You can have Godot generate a Visibility Rect automatically using the "
 "toolbar above the 2D view. To do so, select the GPUParticles2D node and "
@@ -41879,9 +41889,9 @@ msgid ""
 msgstr ""
 "Je kunt Godot automatisch een Zichtbaarheidsrechthoek laten genereren via de "
 "werkbalk boven de 2D-weergave. Selecteer hiervoor de GPUParticles2D-knoop en "
-"klik op ``Partikels > Genereer Zichtbaarheidsechthoek``. Godot draait dan "
-"een paar seconden een simulatie van de Particles2D-knoop die partikels "
-"uitzendt, en stelt de rechthoek in om te passen op het oppervlakte dat de "
+"klik op :menu:`Partikels > Genereer Zichtbaarheidsechthoek`. Godot draait "
+"dan een paar seconden een simulatie van de Particles2D-knoop die partikels "
+"uitzendt, en stelt de rechthoek in om het oppervlakte te dekken dat de "
 "deeltjes innemen."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:261
@@ -41913,19 +41923,24 @@ msgstr "Tekenvolgorde"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:277
 msgid "This controls the order in which individual particles are drawn:"
-msgstr ""
+msgstr "Dit bepaalt de volgorde waarin individuele partikels worden getekend:"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:279
 msgid ""
 ":inspector:`Index`: particles are drawn according to their emission order "
 "(default)."
 msgstr ""
+":inspector:`Index`: partikels worden getekend op volgorde van uitzending "
+"(standaard)."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:281
 msgid ""
 ":inspector:`Lifetime`: particles are drawn in order of remaining lifetime. "
 "In other words, the particle with the highest lifetime is drawn at the front."
 msgstr ""
+":inspector:`Lifetime`: partikels worden getekend op volgorde van hun "
+"resterende levensduur. Met andere woorden, het partikel met de hoogste "
+"levensduur wordt vooraan getekend."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:283
 msgid ""
@@ -41933,10 +41948,13 @@ msgid ""
 "remaining lifetime. In other words, the particle with the lowest lifetime is "
 "drawn at the front."
 msgstr ""
+":inspector:`Reverse Lifetime`: partikels worden getekend op omgekeerde "
+"volgorde van hun resterende levensduur. Met andere woorden, het partikel met "
+"de laagste levensduur wordt vooraan getekend."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:288
 msgid "Particle Process Material Settings"
-msgstr "Particle Process Material-eigenschappen"
+msgstr "Instellingen Partikelprocesmateriaal"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:290
 msgid ""
@@ -41953,7 +41971,7 @@ msgstr "Gebruik van ParticleProcessMaterial 2D"
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:7
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:4
 msgid "Process material properties"
-msgstr "Eigenschappen van Process material"
+msgstr "Eigenschappen van Procesmateriaal"
 
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:9
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:6
@@ -42461,7 +42479,7 @@ msgstr ""
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:289
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:452
 msgid "Customizing the process material"
-msgstr "Het process-materiaal aanpassen"
+msgstr "Het procesmateriaal aanpassen"
 
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:291
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:454
@@ -52045,7 +52063,7 @@ msgid ""
 "The **Particles Anim** section is only visible when the billboard mode is "
 "**Particle Billboard**."
 msgstr ""
-"De sectie **Particlesanim** is alleen zichtbaar als de billboardmodus "
+"De sectie **Partikelanimatie** is alleen zichtbaar als de billboardmodus "
 "**Particle Billboard** is."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:720
@@ -55433,6 +55451,9 @@ msgid ""
 "This section of the tutorial covers (3D) GPU-accelerated particle systems. "
 "Most of the things discussed here apply to CPU particles as well."
 msgstr ""
+"Deze sectie van de handleiding behandelt (3D) GPU-versnelde "
+"partikelsystemen. De meeste dingen die hier worden besproken, zijn ook van "
+"toepassing op CPU-partikels."
 
 #: ../../docs/tutorials/3d/particles/index.rst:14
 msgid ""
@@ -55440,6 +55461,10 @@ msgid ""
 "sparks, smoke, magical effects, and many more. They are very well suited for "
 "creating dynamic and organic behavior and adding \"life\" to your scenes."
 msgstr ""
+"Je kunt partikelsystemen gebruiken om complexe fysieke effecten te "
+"simuleren, zoals vuur, vonken, rook, magische effecten, en nog veel meer. Ze "
+"zijn erg geschikt om dynamisch en organisch gedrag te creëren en \"leven\" "
+"toe te voegen aan je scènes."
 
 #: ../../docs/tutorials/3d/particles/index.rst:18
 msgid ""
@@ -55449,12 +55474,19 @@ msgid ""
 "organic look is the randomness that you can add to most of its parameters "
 "and behaviors."
 msgstr ""
+"Het idee is dat er een partikel wordt uitgezonden op een vast interval en "
+"met een vaste levensduur. Gedurende diens levensduur heeft ieder partikel "
+"hetzelfde basisgedrag. Wat ieder partikel anders maakt dan de andere en het "
+"organische beeld creëert, is de willekeurigheid die je kunt toevoegen aan de "
+"meeste parameters en gedrag."
 
 #: ../../docs/tutorials/3d/particles/index.rst:23
 msgid ""
 "Every particle system you create in Godot consists of two main parts: "
 "particles and emitters."
 msgstr ""
+"Ieder partikelsysteem dat je maakt in Godot, bestaat uit twee hoofddelen: "
+"partikels en uitzenders."
 
 #: ../../docs/tutorials/3d/particles/index.rst:28
 msgid ""
@@ -55467,10 +55499,18 @@ msgid ""
 "think of a fire, you can think of all the little embers flying away from it "
 "as individual particles."
 msgstr ""
+"Een partikel is het zichtbare deel van een partikelsysteem. Dit is wat je "
+"ziet op het scherm als een partikelsysteem actief is: de kleine "
+"stofdeeltjes, de vlammen van een vuur, de gloeiende bollen van een magisch "
+"effect. Een enkel systeem kan variëren tussen een paar honderd en "
+"tienduizenden partikels. Je kunt de grootte, snelheid en bewegingsrichting "
+"van een partikel willekeurig maken, en de kleur veranderen over de "
+"levensduur. Als je je een vuur voorstelt, kun je denken aan alle kleine "
+"vonken die ervan wegvliegen, als individuele partikels."
 
 #: ../../docs/tutorials/3d/particles/index.rst:-1
 msgid "Emitters"
-msgstr ""
+msgstr "Uitzenders"
 
 #: ../../docs/tutorials/3d/particles/index.rst:38
 msgid ""
@@ -55481,19 +55521,24 @@ msgid ""
 "example, an emitter would be the heat at the center of the fire that creates "
 "the embers and the flames."
 msgstr ""
+"Een uitzender is wat de partikels aanmaakt. Uitzenders zijn meestal niet "
+"zichtbaar, maar ze kunnen wel een vorm hebben. De vorm bepaalt waar en hoe "
+"partikels verschijnen, bijvoorbeeld of ze een ruimte moeten vullen zoals "
+"stof, of wegvliegen vanaf een enkel punt zoals een fontein. Terug naar het "
+"voorbeeld van vuur: een uitzender zou de hitte in het midden van het vuur "
+"zijn, dat de vonken en vlammen maakt."
 
 #: ../../docs/tutorials/3d/particles/index.rst:-1
-#, fuzzy
 msgid "Node overview"
-msgstr "Knooppunt eigenschappen"
+msgstr "Knoopoverzicht"
 
 #: ../../docs/tutorials/3d/particles/index.rst:46
 msgid "A list of nodes related to 3D particles"
-msgstr ""
+msgstr "Een lijst van knopen gerelateerd aan 3D partikels"
 
 #: ../../docs/tutorials/3d/particles/index.rst:50
 msgid "All 3D particle nodes available in Godot"
-msgstr ""
+msgstr "Alle 3D-partikelknopen die beschikbaar zijn in Godot"
 
 #: ../../docs/tutorials/3d/particles/index.rst:52
 msgid ""
@@ -55501,6 +55546,9 @@ msgid ""
 "Godot: :ref:`class_GPUParticles3D`, which are processed on the GPU, "
 "and :ref:`class_CPUParticles3D`, which are processed on the CPU."
 msgstr ""
+"Er zijn twee typen 3D-partikelsystemen in Godot: "
+":ref:`class_GPUParticles3D`, die worden verwerkt op de GPU, en "
+":ref:`class_CPUParticles3D`, die worden verwerkt op de CPU."
 
 #: ../../docs/tutorials/3d/particles/index.rst:55
 msgid ""
@@ -55511,6 +55559,12 @@ msgid ""
 "individual particles. In addition they currently do not have all the "
 "available options GPU particles have for control."
 msgstr ""
+"CPU-partikelsystemen zijn minder flexibel dan hun GPU-tegenhanger, maar ze "
+"werken op een bredere verzameling hardware en bieden betere ondersteuning "
+"voor oudere apparaten en mobiele telefoons. Omdat ze worden verwerkt op de "
+"CPU, presteren ze niet zo goed als GPU-partikelsystemen en kunnen ze niet "
+"evenveel individuele partikels renderen. Verder hebben ze momenteel niet "
+"alle beschikbare opties van GPU-partikels voor de aansturing."
 
 #: ../../docs/tutorials/3d/particles/index.rst:60
 msgid ""
@@ -55519,6 +55573,10 @@ msgid ""
 "them, which makes them very flexible. You can also make them interact with "
 "the environment by using attractor and collision nodes."
 msgstr ""
+"GPU-partikelsystemen draaien op de GPU en kunnen honderd duizenden partikels "
+"renderen op moderne hardware. Je kunt er zelf partikelshaders voor "
+"schrijven, wat ze erg flexibel maakt. Je kunt ze ook interactie laten hebben "
+"met de omgeving, door attractor- of botsingsknopen te gebruiken."
 
 #: ../../docs/tutorials/3d/particles/index.rst:64
 msgid ""
@@ -55528,6 +55586,12 @@ msgid ""
 "applies a force to all particles in its reach and pulls them closer or "
 "pushes them away based on the direction of that force."
 msgstr ""
+"Er zijn drie partikelattractorknopen: "
+":ref:`class_GPUParticlesAttractorBox3D`, "
+":ref:`class_GPUParticlesAttractorSphere3D` en "
+":ref:`class_GPUParticlesAttractorVectorField3D`. Een attractorknoop past een "
+"kracht toe op alle partikels in diens bereik en trekt ze dichterbij of duwt "
+"ze verder weg, afhankelijk van de richting van de kracht."
 
 #: ../../docs/tutorials/3d/particles/index.rst:68
 msgid ""
@@ -55544,25 +55608,35 @@ msgid ""
 "heightmap of your world and the objects in it and uses that for large-scale "
 "particle collisions."
 msgstr ""
+"Er zijn verschillende partikelbotsingsknopen: "
+":ref:`class_GPUParticlesCollisionBox3D` en "
+":ref:`class_GPUParticlesCollisionSphere3D` zijn de simpele. Je kunt ze "
+"gebruiken om basisvormen zoals dozen, een vloer of een muur te maken, waar "
+"partikels mee botsen. De andere twee knopen bieden complexer botsingsgedrag. "
+"De :ref:`class_GPUParticlesCollisionSDF3D` is nuttig als je scènes "
+"binnenshuis wilt laten botsen met partikels zonder alle individuele doos- en "
+"bolbotsingsvormen met de hand te maken. Als je partikels wilt laten botsen "
+"met grote scènes in de buitenlucht, kun je de "
+":ref:`class_GPUParticlesCollisionHeightField3D`-knoop gebruiken. Deze maakt "
+"een hoogtekaart van je wereld en de objecten erin, en gebruikt die voor "
+"grootschalige partikelbotsingen."
 
 #: ../../docs/tutorials/3d/particles/index.rst:-1
 #: ../../docs/tutorials/scripting/evaluating_expressions.rst:23
 msgid "Basic usage"
-msgstr ""
+msgstr "Basisgebruik"
 
 #: ../../docs/tutorials/3d/particles/index.rst:-1
 msgid "Advanced topics"
-msgstr ""
+msgstr "Geavanceerde onderwerpen"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:4
-#, fuzzy
 msgid "Creating a 3D particle system"
-msgstr "2D particle systems"
+msgstr "Een 3D partikelsysteem maken"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:9
-#, fuzzy
 msgid "Required particle node properties"
-msgstr "Decal-knoop eigenschappen"
+msgstr "Vereiste eigenschappen van partikelknopen"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:11
 msgid ""
@@ -55571,11 +55645,14 @@ msgid ""
 "particles, we have to set up two parameters on the node: the ``Process "
 "Material`` and at least one ``Draw Pass``."
 msgstr ""
+"Om aan de slag te gaan met partikels, moeten we eerst een ``GPUParticles3D``-"
+"knoop toevoegen aan de scène. Alvorens we daadwerkelijk kunnen zien, moeten "
+"we twee parameters instellen op de knoop: het ``Procesmateriaal`` en "
+"minstens één ``Tekendoorgang``."
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:16
-#, fuzzy
 msgid "The process material"
-msgstr "Fysica"
+msgstr "Het procesmateriaal"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:18
 msgid ""
@@ -55583,11 +55660,14 @@ msgid ""
 "in the inspector panel. Click on the box next to ``Process Material`` and "
 "from the dropdown menu select ``New ParticleProcessMaterial``."
 msgstr ""
+"Om een procesmateriaal toe te voegen aan je partikels, ga je naar "
+"``Procesmateriaal`` in het infopaneel. Klik op het vak naast "
+"``Procesmateriaal`` en selecteer ``Nieuw ParticleProcessMaterial`` uit het "
+"uitvouwmenu."
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:24
-#, fuzzy
 msgid "Creating a process material"
-msgstr "Profiel aanmaken"
+msgstr "Een procesmateriaal aanmaken"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:26
 msgid ""
@@ -55597,14 +55677,20 @@ msgid ""
 "A click on the newly added material displays a long list of properties that "
 "you can set to control each particle's behavior."
 msgstr ""
+":ref:`class_ParticleProcessMaterial` is een speciaal soort materiaal. We "
+"gebruiken het niet om objecten te tekenen. We gebruiken het om partikeldata "
+"en -gedrag bij te werken op de GPU in plaats van de CPU, wat een enorme "
+"prestatieverhoging geeft. Een klik op het nieuw toegevoegde materiaal toont "
+"een lange lijst van eigenschappen die je kunt instellen om het gedrag van "
+"elk partikel te bepalen."
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:32
 msgid "Draw passes"
-msgstr ""
+msgstr "Tekendoorgangen"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:37
 msgid "At least one draw pass is required"
-msgstr ""
+msgstr "Minstens één tekendoorgang is vereist"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:39
 msgid ""
@@ -55615,6 +55701,12 @@ msgid ""
 "``x`` and ``y``. Reducing the mesh's size makes it a little easier to tell "
 "the individual particle meshes apart at this stage."
 msgstr ""
+"Om partikels te renderen moet minstens één tekendoorgang worden "
+"gedefinieerd. Ga daarvoor naar ``Tekendoorgangen`` in het infopaneel. Klik "
+"op het vak naast ``Doorgang 1`` en selecteer ``Nieuw QuadMesh`` vanuit het "
+"uitvouwmenu. Klik dan op de mesh en stel de ``Grootte`` in op 0.1 voor zowel "
+"``x`` als ``y``. Door de mesh kleiner te maken, is het in dit stadium wat "
+"makkelijker om individuele partikelmeshes uit elkaar te houden."
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:45
 msgid ""
@@ -55624,12 +55716,20 @@ msgid ""
 "composing complex effects: Compute particle behavior once and feed it to "
 "multiple render passes."
 msgstr ""
+"Je kunt tot 4 tekendoorgangen toevoegen per partikelsysteem. Iedere doorgang "
+"kan een andere mesh renderen met zijn eigen unieke materiaal. Alle "
+"tekendoorgangen gebruiken de data die wordt berekend door het "
+"procesmateriaal. Dit is een efficiënte methode om complexe effecten samen te "
+"stellen: bereken partikelgedrag één keer en geef het door aan meerdere "
+"renderdoorgangen."
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:52
 msgid ""
 "Using multiple draw passes: yellow rectangles (pass1) and blue spheres (pass "
 "2)"
 msgstr ""
+"Gebruik van meerdere tekendoorgangen: gele rechthoeken (doorgang 1) en "
+"blauwe bollen (doorgang 2)"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:54
 msgid ""
@@ -55641,15 +55741,21 @@ msgid ""
 "<doc_process_material_properties>` properties to learn how to make particle "
 "effects more interesting."
 msgstr ""
+"Als je de stappen hierboven hebt gevolgd, zou je partikelsysteem nu "
+"partikels moeten uitzenden als een soort waterval: het laat ze omlaag "
+"bewegen en verdwijnen na een paar seconden. Dit is de basis voor alle "
+"partikeleffecten. Bekijk de documentatie voor :ref:`partikel-"
+"<doc_3d_particles_properties>` en :ref:`partikelmateriaal- "
+"<doc_process_material_properties>`-eigenschappen om te leren hoe je "
+"partikeleffecten interessanter kunt maken."
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:63
-#, fuzzy
 msgid "Particle conversion"
-msgstr "Poorten en verbindingen"
+msgstr "Partikels converteren"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:68
 msgid "Turning GPU into CPU particles"
-msgstr ""
+msgstr "GPU- in CPU-partikels omzetten"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:70
 msgid ""
@@ -55658,107 +55764,112 @@ msgid ""
 "GPU particles is available for CPU particles, so the resulting particle "
 "system will look and behave differently from the original."
 msgstr ""
+"Je kunt GPU-partikels altijd converteren naar CPU-partikels met het element "
+"daarvoor in het beeldvenstermenu. Als je dat doet, let er dan wel op dat "
+"niet iedere functionaliteit van GPU-partikels beschikbaar is voor CPU-"
+"partikels, dus het resulterende partikelsysteem zal er anders uitzien en "
+"zich anders gedragen dan het origineel."
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:75
 msgid ""
 "You can also convert CPU particles to GPU particles if you no longer need to "
 "use CPU particles. This is also done from the viewport menu."
 msgstr ""
+"Je kunt ook CPU-partikels converteren naar GPU-partikels als je geen CPU-"
+"partikels meer hoeft te gebruiken. Dit kan ook via het beeldvenstermenu."
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:78
 msgid ""
 "Some of the most notable features that are lost during the conversion "
 "include:"
 msgstr ""
+"Een paar van de belangrijkste kenmerken die verloren gaan in het "
+"converteerproces zijn:"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:80
 msgid "multiple draw passes"
-msgstr ""
+msgstr "meerdere tekendoorgangen"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:81
 msgid "turbulence"
-msgstr ""
+msgstr "turbulentie"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:82
 msgid "sub-emitters"
-msgstr ""
+msgstr "sub-uitzenders"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:83
 msgid "trails"
-msgstr ""
+msgstr "sporen"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:84
-#, fuzzy
 msgid "attractors"
-msgstr "Operatoren"
+msgstr "attractoren"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:85
-#, fuzzy
 msgid "collision"
-msgstr "Precisie"
+msgstr "botsing"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:87
-#, fuzzy
 msgid "You also lose the following properties:"
-msgstr "De Mob-scène zal de volgende knopen gebruiken:"
+msgstr "Je verliest ook de volgende eigenschappen:"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:89
 msgid "``Amount Ratio``"
-msgstr ""
+msgstr "``Hoeveelheidsverhouding``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:90
 msgid "``Interp to End``"
-msgstr ""
+msgstr "``Interp tot Einde``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:91
-#, fuzzy
 msgid "``Damping as Friction``"
-msgstr "Content Maken"
+msgstr "``Demping als Wrijving``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:92
 msgid "``Emission Shape Offset``"
-msgstr ""
+msgstr "``Verschuiving Emissievorm``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:93
 msgid "``Emission Shape Scale``"
-msgstr ""
+msgstr "``Schaal Emissievorm``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:94
 msgid "``Inherit Velocity Ratio``"
-msgstr ""
+msgstr "``Verhouding Snelheid Overerven``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:95
-#, fuzzy
 msgid "``Velocity Pivot``"
-msgstr "Vector"
+msgstr "``Snelheidsdraaipunt``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:96
-#, fuzzy
 msgid "``Directional Velocity``"
-msgstr "woordenboek"
+msgstr "``Richtingssnelheid``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:97
 msgid "``Radial Velocity``"
-msgstr ""
+msgstr "``Radiale Snelheid``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:98
 msgid "``Velocity Limit``"
-msgstr ""
+msgstr "``Snelheidslimiet``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:99
 msgid "``Scale Over Velocity``"
-msgstr ""
+msgstr "``Schalen met Snelheid``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:101
 msgid ""
 "Converting GPU particles to CPU particles can become necessary when you want "
 "to release a game on older devices that don't support modern graphics APIs."
 msgstr ""
+"Het converteren van GPU-partikels naar CPU-partikels kan nodig zijn wanneer "
+"je een game wilt uitbrengen op oudere apparaten die geen moderne graphics-"
+"API's ondersteunen."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:4
-#, fuzzy
 msgid "3D Particle system properties"
-msgstr "2D particle systems"
+msgstr "Eigenschappen 3D-partikelsystemen"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:7
 msgid "Emitter properties"
@@ -55771,6 +55882,11 @@ msgid ""
 "checked. You can set this property at runtime if you want to activate or "
 "deactivate particle systems dynamically."
 msgstr ""
+"Het selectievakje naast de eigenschap ``Uitzendend`` activeert en "
+"deactiveert het partikelsysteem. Partikels worden alleen verwerkt en "
+"gerenderd als het vakje is aangevinkt. Je kunt deze eigenschap tijdens "
+"runtime instellen als je partikelsystemen dynamisch wilt activeren of "
+"deactiveren."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:16
 msgid ""
@@ -55778,6 +55894,9 @@ msgid ""
 "any given time. Increase the value to spawn more particles at the cost of "
 "performance."
 msgstr ""
+"De eigenschap ``Hoeveelheid`` bepaalt het maximum aantal partikels dat "
+"tegelijkertijd zichtbaar is. Verhoog de waarde om meer partikels te laten "
+"verschijnen, ten koste van prestaties."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:19
 msgid ""
@@ -55788,6 +55907,14 @@ msgid ""
 "particles and doesn't cause the particle system to restart. It's useful for "
 "making effects where the number of emitted particles varies over time."
 msgstr ""
+"De eigenschap ``Hoeveelheidsverhouding`` is de verhouding van partikels ten "
+"opzichte van de hoeveelheid die wordt uitgezonden. Als dit minder dan "
+"``1.0`` is, is het aantal partikels dat over de levensduur wordt "
+"uitgezonden, gelijk aan ``Hoeveelheid`` * ``Hoeveelheidsverhouding``. Het "
+"veranderen van deze waarde tijdens het uitzenden heeft geen effect op al "
+"aangemaakte partikels en maakt niet dat het partikelsysteem herstart. Het is "
+"nuttig om effecten te maken waar het aantal uitgezonden partikels varieert "
+"over de tijd."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:25
 msgid ""
@@ -55796,11 +55923,14 @@ msgid ""
 "<doc_3d_particles_subemitters>` section in this manual for a detailed "
 "explanation of how to add a sub-emitter to a particle system."
 msgstr ""
+"Je kunt een andere partikelknoop instellen als een ``Sub-uitzender``, die "
+"verschijnt als kind van ieder partikel. Zie de sectie :ref:`Sub-uitzenders "
+"<doc_3d_particles_subemitters>` in deze handleiding voor een gedetailleerde "
+"uitleg van hoe je een sub-uitzender toevoegt aan een partikelsysteem."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:32
-#, fuzzy
 msgid "Time properties"
-msgstr "Knooppunt eigenschappen"
+msgstr "Tijdseigenschappen"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:37
 msgid ""
@@ -55809,6 +55939,11 @@ msgid ""
 "can be set to change over the particle's lifetime and blend smoothly from "
 "one value to another."
 msgstr ""
+"De eigenschap ``Levensduur`` bepaalt hoe lang ieder partikel bestaat voordat "
+"het weer verdwijnt. Dit wordt gemeten in seconden. Veel "
+"partikeleigenschappen kunnen worden ingesteld om te veranderen over de "
+"levensduur van het partikel, en vloeiend over te lopen van de ene waarde "
+"naar de andere."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:41
 msgid ""
@@ -55816,22 +55951,29 @@ msgid ""
 "system's emission rate. Whenever you want to know how many particles are "
 "spawned per second, this is the formula you would use:"
 msgstr ""
+"``Levensduur`` en ``Hoeveelheid`` hangen samen. Ze bepalen de "
+"uitzendsnelheid van het partikelsysteem. Als je wilt weten hoeveel partikels "
+"er verschijnen per seconden, is dit de formule die je kunt gebruiken:"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:45
 msgid "Particles per second = \\frac{Amount}{Lifetime}"
-msgstr ""
+msgstr "Partikels per seconde = \\frac{Hoeveelheid}{Levensduur}"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:49
 msgid ""
 "Example: Emitting 32 particles with a lifetime of 4 seconds each would mean "
 "the system emits 8 particles per second."
 msgstr ""
+"Bijvoorbeeld: 32 partikels uitzenden met een levensduur van 4 seconden zou "
+"betekenen dat het systeem 8 partikels per seconde uitzendt."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:52
 msgid ""
 "The ``Interp to End`` property causes all the particles in the node to "
 "interpolate towards the end of their lifetime."
 msgstr ""
+"De eigenschap ``Interp tot Einde`` maakt dat alle partikels in de knoop "
+"interpoleren naar het einde van hun levensduur."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:55
 msgid ""
@@ -55842,6 +55984,13 @@ msgid ""
 "particles are a good fit for effects that react to a single event, like item "
 "pickups or splinters that burst away when a bullet hits a wall."
 msgstr ""
+"Als het selectievakje naast de eigenschap ``Eenmalig`` is aangevinkt, zendt "
+"het systeem de ``Hoeveelheid`` partikels uit en schakelt dan zichzelf uit. "
+"Het \"draait\" maar één keer. Deze eigenschap is standaard uitgevinkt, dus "
+"het systeem blijft partikels uitzenden tot het handmatig wordt uitgeschakeld "
+"of verwijderd. Eenmalige partikels zijn geschikt voor effecten die op een "
+"enkele gebeurtenis reageren, zoals het oprapen van objecten of splinters die "
+"weg spatten als een kogel een muur raakt."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:60
 msgid ""
@@ -55850,6 +55999,11 @@ msgid ""
 "is measured in seconds. A value of ``1`` means that when the particle system "
 "starts, it will look as if it has been running for one second already."
 msgstr ""
+"De eigenschap ``Voorverwerking`` is een manier om vooruit te spoelen naar "
+"een punt in het midden van de levensduur van het partikelsystem en vanaf "
+"daar te beginnen met renderen. Dit wordt gemeten in seconden. Een waarde van "
+"``1`` betekent dat wanneer het partikelsysteem opstart, het eruit ziet alsof "
+"het al één seconde aan het draaien is."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:65
 msgid ""
@@ -55863,10 +56017,20 @@ msgid ""
 "system is preprocessed for ``4`` seconds. The dust is fully visible from the "
 "very beginning because we skipped the first four seconds of \"setup\" time."
 msgstr ""
+"Dit kan nuttig zijn als je wilt dat het partikelsysteem eruit ziet alsof het "
+"al een tijdje actief is, ook al is het pas net ingeladen in de scène. Zie de "
+"voorbeelden hieronder. Beide partikelsystemen simuleren stof dat rondvliegt "
+"in het gebied. Met een voorverwerkingswaarde van ``0`` zou er geen stof zijn "
+"in de eerste paar seconden, omdat het systeem nog niet genoeg partikels "
+"heeft uitgezonden om een zichtbaar effect te krijgen. Dit kun je zien in de "
+"video links. Vergelijk dat met de video rechts waar het partikelsysteem is "
+"voorverwerkt voor ``4`` seconden. Het stof is meteen vanaf het begin "
+"volledig zichtbaar, omdat we de eerste vier seconden van \"opstarttijd\" "
+"hebben overgeslagen."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:75
 msgid "No preprocess (left) vs. 4 seconds of preprocess (right)"
-msgstr ""
+msgstr "Geen voorverwerking (links) vs. 4 seconden voorverwerking (rechts)"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:77
 msgid ""
@@ -55875,10 +56039,17 @@ msgid ""
 "particles. Set it to ``0`` to pause the particle system completely or set it "
 "to something like ``2`` to make it move twice as fast."
 msgstr ""
+"Je kunt het partikelsysteem vertragen of versnellen met de eigenschap "
+"``Snelheidsschaal``. Dit is van toepassing op zowel het verwerken van de "
+"data als het renderen van de partikels. Stel het in op ``0`` om het "
+"partikelsysteem volledig te pauzeren, of stel het in op iets als ``2`` om "
+"het twee keer zo snel te laten bewegen."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:83
 msgid "Different speed scale values: 0.1 (left), 0.5 (middle), 1.0 (right)"
 msgstr ""
+"Verschillende waardes voor de snelheidsschaal: 0,1 (links), 0,5 (midden), "
+"1,0 (rechts)"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:85
 msgid ""
@@ -55887,6 +56058,11 @@ msgid ""
 "one after the other. A value of ``1`` means that all ``amount`` particles "
 "emit at the same time, giving the effect a more \"explosive\" appearance."
 msgstr ""
+"De eigenschap ``Explosiviteit`` bepaalt of partikels na elkaar of tegelijk "
+"worden uitgezonden. Een waarde van ``0`` betekent dat partikels één voor één "
+"worden uitgezonden. Een waarde van ``1`` betekent dat alle ``Hoeveelheid`` "
+"partikels tegelijkertijd worden uitgezonden, waardoor het effect er "
+"\"explosief\" uitziet."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:90
 msgid ""
@@ -55898,14 +56074,22 @@ msgid ""
 "break up some of the uniformity in your effects. When ``Explosiveness`` is "
 "set to ``1``, this property has no effect."
 msgstr ""
+"De eigenschap ``Willekeurigheid`` voegt wat willekeurigheid toe aan de "
+"timing van de partikeluitzending. Indien ingesteld op ``0`` is er helemaal "
+"geen willekeur en is de interval tussen de uitzending van één partikel en "
+"het volgende altijd hetzelfde: de partikels worden op *regelmatige* "
+"intervallen uitgezonden. Een waarde van ``1`` voor ``Willekeurigheid`` maakt "
+"de interval volledig willekeurig. Je kunt deze eigenschap gebruiken om wat "
+"van de uniformiteit van je effecten op te breken. Als ``Explosiviteit`` is "
+"ingesteld op ``1``, heeft deze eigenschap geen effect."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:97
 msgid "Particles running at low FPS"
-msgstr ""
+msgstr "Partikels uitvoeren op lage FPS"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:101
 msgid "Interpolation off (left) vs. on (right)"
-msgstr ""
+msgstr "Interpolatie uit (links) vs. aan (rechts)"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:103
 msgid ""
@@ -55916,6 +56100,12 @@ msgid ""
 "speed at which particles move or rotate. You would use the ``Speed Scale`` "
 "property for that."
 msgstr ""
+"De eigenschap ``Vaste FPS`` beperkt hoe vaak het partikelsysteem wordt "
+"verwerkt. Hieronder vallen zowel het bijwerken van eigenschappen als "
+"botsingen en attractoren. Dit kan prestaties erg verbeteren, vooral in "
+"scènes die veel gebruik maken van partikelbotsing. Merk op dat dit de "
+"snelheid waarop partikels bewegen of roteren, niet verandert. Daarvoor zou "
+"je de eigenschap ``Snelheidsschaal`` gebruiken."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:109
 msgid ""
@@ -55926,6 +56116,13 @@ msgid ""
 "It blends particle properties between updates so that even a particle system "
 "running at ``10`` FPS appears as smooth as running at ``60``."
 msgstr ""
+"Als je ``Vaste FPS`` instelt op erg lage waardes, zul je merken dat de "
+"partikelanimatie er stotend uitziet. Dit kan soms gewenst zijn als het past "
+"bij de artistieke richting, maar meestal wil je dat partikels vloeiend "
+"worden geanimeerd. Dat is wat de eigenschap ``Interpoleren`` doet. Het mengt "
+"partikeleigenschappen tussen bijwerkmomenten, zodat zelfs een "
+"partikelsysteem dat op ``10`` FPS draait, er net zo vloeiend uit ziet als "
+"een die op ``60`` draait."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:118
 msgid ""
@@ -55933,17 +56130,22 @@ msgid ""
 "can occur if the particles move fast and colliders are thin. This can be "
 "remedied by increasing ``Fixed FPS`` (at a performance cost)."
 msgstr ""
+"Als je :ref:`partikelbotsing <doc_3d_particles_collision>` gebruikt, kunnen "
+"er tunneleffecten optreden als partikels snel bewegen en botsers dun zijn. "
+"Dit kan worden verholpen door ``Vaste FPS`` te verhogen (ten koste van "
+"prestaties)."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:125
-#, fuzzy
 msgid "Collision properties"
-msgstr "Gedeelde licht eigenschappen"
+msgstr "Botsingseigenschappen"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:129
 msgid ""
 "Setting up particle collision requires following further steps described "
 "in :ref:`doc_3d_particles_collision`."
 msgstr ""
+"Om partikelbotsing in te stellen, zijn extra stappen nodig die zijn "
+"beschreven in :ref:`doc_3d_particles_collision`."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:132
 msgid ""
@@ -55954,16 +56156,20 @@ msgid ""
 "very small and move very fast to prevent them from clipping through the "
 "collision geometry."
 msgstr ""
+"De eigenschap ``Basisgrootte`` bepaalt de standaard botsgrootte van ieder "
+"partikel, die wordt gebruikt om te controleren of een partikel momenteel "
+"botst met de omgeving. Meestal wil je dat dit ongeveer net zo groot is als "
+"het partikel. Het kan logisch zijn om deze waarde te vergroten voor "
+"partikels die erg klein zijn en erg snel bewegen, om te voorkomen dat ze "
+"door de botsgeometrie heen snijden."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:141
-#, fuzzy
 msgid "Drawing properties"
-msgstr "Decal-knoop eigenschappen"
+msgstr "Tekeneigenschappen"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:143
-#, fuzzy
 msgid "Particle drawing properties"
-msgstr "Zichtbaar bereik eigenschappen"
+msgstr "Tekeneigenschappen van partikels"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:147
 msgid ""
@@ -55973,6 +56179,12 @@ msgid ""
 "view, the particle system stops being rendered at all. You can use this "
 "property to boost performance by keeping the box as small as possible."
 msgstr ""
+"De eigenschap ``Zichtbaarheid AABB`` definieert een doos rondom de oorsprong "
+"van het partikelsysteem. Zolang er enig deel van deze doos in het "
+"gezichtsveld van de camera valt, is het partikelsysteem zichtbaar. Zodra het "
+"het gezichtsveld van de camera verlaat, stopt het partikelsysteem helemaal "
+"met renderen. Je kunt deze eigenschap gebruiken om prestaties te verbeteren "
+"door de doos zo klein mogelijk te houden."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:153
 msgid ""
@@ -55982,6 +56194,12 @@ msgid ""
 "outside the ``Visibility AABB``. While not technically a bug, this can have "
 "a negative effect on the visual experience."
 msgstr ""
+"Iets om de gaten te houden als je een grootte instelt voor de "
+"``Zichtbaarheid AABB``, is dat partikels buiten de grenzen onmiddellijk "
+"verdwijnen zodra de doos het gezichtsveld van de camera verlaat. "
+"Partikelbotsing vindt ook niet plaats buiten de ``Zichtbaarheid AABB``. "
+"Hoewel dit technisch gezien geen bug is, kan het een negatief effect hebben "
+"op de visuele ervaring."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:158
 msgid ""
@@ -55992,10 +56210,17 @@ msgid ""
 "global world space is used for these calculations: Down will always be -Y in "
 "world space, regardless of the particle system's rotation."
 msgstr ""
+"Als de eigenschap ``Lokale Coördinaten`` is aangevinkt, gebruiken alle "
+"partikelberekeningen het lokale coördinatensysteem om dingen zoals boven en "
+"onder, zwaartekracht en bewegingsrichting te bepalen. Boven en onder zouden "
+"bijvoorbeeld de rotatie van het partikelsysteem of diens ouder volgen. Als "
+"de eigenschap is uitgevinkt, wordt de globale wereldruimte gebruikt voor "
+"deze berekeningen. Omlaag is altijd -Y in wereldruimte, onafhankelijk van de "
+"rotatie van het partikelsysteem."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:166
 msgid "Local space coordinates (left) vs. world space coordinates (right)"
-msgstr ""
+msgstr "Lokale ruimtecoördinaten (links) vs. wereldruimtecoördinaten (rechts)"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:168
 msgid ""
@@ -56007,6 +56232,14 @@ msgid ""
 "Depth`` means particles are drawn according to their distance from the "
 "camera: The ones closer to the camera on top of those farther away."
 msgstr ""
+"De eigenschap ``Tekenvolgorde`` bepaalt de volgorde waarin partikels worden "
+"getekend. ``Index`` betekent dat ze worden getekend op volgorde van "
+"uitzending: partikels die later worden uitgezonden, worden boven eerdere "
+"getekend. ``Lifetime`` betekent dat ze worden getekend op volgorde van hun "
+"resterende levensduur. ``Reverse Lifetime`` keert de tekenvolgorde van "
+"``Lifetime`` om. ``View Depth`` betekent dat partikels worden getekend op "
+"volgorde van hun afstand tot de camera: partikels dichterbij de camera "
+"worden boven die verder weg getekend."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:175
 msgid ""
@@ -56022,10 +56255,21 @@ msgid ""
 "Z-axis will point towards the camera while its Y-axis will align with their "
 "velocity."
 msgstr ""
+"De eigenschap ``Transformatie Uitlijnen`` bepaalt de standaard rotatie van "
+"de partikels. ``Disabled`` betekent dat ze niet op een of andere manier "
+"uitgelijnd worden. In plaats daarvan wordt de rotatie bepaald door de "
+"waardes die zijn ingesteld in het procesmateriaal. ``Z-Billboard`` betekent "
+"dat partikels altijd naar de camera wijzen. Dit lijkt op de eigenschap "
+"``Billboard`` in het :ref:`Standaardmateriaal <doc_standard_material_3d>`. "
+"``Y to Velocity`` betekent dat ieder partikel uitlijnt met diens "
+"bewegingsrichting. Dit kan nuttig zijn voor dingen zoals kogels of pijlen, "
+"waarbij je wilt dat partikels altijd \"vooruit\" wijzen. ``Z-Billboard + Y "
+"to Velocity`` combineert de vorige twee modi. De Z-as van ieder partikel "
+"wijst naar de camera, en de Y-as wordt uitgelijnd met de snelheid."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:187
 msgid "Trail properties"
-msgstr "Spoor-eigenschappen"
+msgstr "Spooreigenschappen"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:189
 #: ../../docs/tutorials/3d/particles/trails.rst:21
@@ -56035,19 +56279,24 @@ msgstr "Partikelsporen"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:193
 msgid "Particle trail properties"
-msgstr "Partikelspoor-eigenschappen"
+msgstr "Partikelspooreigenschappen"
 
 #: ../../docs/tutorials/3d/particles/properties.rst:195
 msgid ""
 "The ``Enabled`` property controls whether particles are rendered as trails. "
 "The box needs to be checked if you want to make use of particle trails."
 msgstr ""
+"De eigenschap ``Ingeschakeld`` bepaalt of partikels worden gerenderd als "
+"sporen. Dit vakje moet zijn aangevinkt als je gebruik wilt maken van "
+"partikelsporen."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:198
 msgid ""
 "The ``Length Secs`` property controls for how long a trail should be "
 "emitted. The longer this duration is, the longer the trail will be."
 msgstr ""
+"De eigenschap ``Lengte Sec`` bepaalt hoe lang een spoor moet worden "
+"uitgezonden. Hoe langer deze duur is, hoe langer het spoor zal zijn."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:201
 msgid ""
@@ -56055,6 +56304,9 @@ msgid ""
 "manual for a detailed explanation of how particle trails work and how to set "
 "them up."
 msgstr ""
+"Zie de sectie :ref:`Partikelsporen <doc_3d_particles_trails>` in deze "
+"handleiding voor een gedetailleerde uitleg van hoe partikelsporen werken en "
+"hoe je ze kunt opzetten."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:22
 msgid ""
@@ -56062,15 +56314,17 @@ msgid ""
 "specifically. For information on how to use it in a 2D Scene "
 "see :ref:`doc_particle_process_material_2d`."
 msgstr ""
+"Deze pagina behandelt hoe je ParticleProcessMaterial specifiek voor 3D "
+"scènes kunt gebruiken. Voor informatie over hoe je het in een 2D scène kunt "
+"gebruiken, zie :ref:`doc_particle_process_material_2d`."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:26
 msgid "Time"
-msgstr ""
+msgstr "Tijd"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:34
-#, fuzzy
 msgid "Particle flags"
-msgstr "Partikels"
+msgstr "Partikelopties"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:36
 msgid ""
@@ -56078,6 +56332,10 @@ msgid ""
 "Enabling this property is the same as setting the :ref:`Transform Align "
 "<doc_3d_particles_properties_draw>` property to ``Y to Velocity``."
 msgstr ""
+"De eigenschap ``Y Uitlijnen`` lijnt de Y-as van ieder partikel uit met de "
+"snelheid. Deze eigenschap inschakelen is hetzelfde als het instellen van de "
+"eigenschap :ref:`Transformatie Uitlijnen <doc_3d_particles_properties_draw>` "
+"op ``Y to Velocity``."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:40
 msgid ""
@@ -56089,6 +56347,13 @@ msgid ""
 "``Billboard`` property is set to ``Particle Billboard``. In that case, "
 "particles rotate even without ``Rotate Y`` enabled."
 msgstr ""
+"De eigenschap ``Y Roteren`` werkt met de eigenschappen in de groepen `Hoek "
+"<#angle>`__ en `Draaisnelheid <#angular-velocity>`__ om partikelrotatie aan "
+"te sturen. ``Y Roteren`` moet zijn ingeschakeld als je enige rotatie wilt "
+"toepassen op partikels. De uitzondering hierop zijn partikels die het "
+":ref:`Standaardmateriaal <doc_standard_material_3d>` gebruiken waarbij de "
+"eigenschap ``Billboard`` is ingesteld op ``Particle Billboard``. In dat "
+"geval roteren partikels ook als ``Y Roteren`` is uitgeschakeld."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:47
 msgid ""
@@ -56097,17 +56362,22 @@ msgid ""
 "or the world Z-axis is determined by the :ref:`Local Coords "
 "<doc_3d_particles_properties_draw>` property."
 msgstr ""
+"Als de eigenschap ``Z Uitschakelen`` is ingeschakeld, bewegen partikels niet "
+"langs de Z-as. Of dat de lokale Z-as van het partikel of de wereld-Z-as is, "
+"wordt bepaald door de eigenschap :ref:`Lokale Coördinaten "
+"<doc_3d_particles_properties_draw>`."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:51
 msgid ""
 "The ``Damping as Friction`` property changes the behavior of damping from a "
 "constant deceleration to a deceleration based on speed."
 msgstr ""
+"De eigenschap ``Demping als Wrijving`` verandert het gedrag van demping van "
+"een constante vertraging naar een vertraging gebaseerd op snelheid."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:60
-#, fuzzy
 msgid "Emission shape"
-msgstr "Emissiemasker"
+msgstr "Uitzendvorm"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:62
 msgid ""
@@ -56119,27 +56389,34 @@ msgid ""
 "over the size of these shapes. ``Sphere Surface`` works like ``Sphere``, but "
 "instead of filling it out, all particles spawn on the sphere's surface."
 msgstr ""
+"Partikels kunnen uitzenden vanaf een enkel punt in de ruimte of op een "
+"manier dat ze een vorm opvullen. De eigenschap ``Vorm`` bepaalt die vorm. "
+"``Point`` is de standaardwaarde. Alle partikels zenden uit vanaf één enkel "
+"punt in het midden van het partikelsysteem. Indien ingesteld op ``Sphere`` "
+"of ``Box``, zenden partikels uit op zo'n manier dat ze een bol- of doosvorm "
+"gelijkmatig opvullen. Je hebt volledige controle over de grootte van deze "
+"vormen. ``Sphere Surface`` werkt net als ``Sphere``, maar in plaats van de "
+"bol op te vullen, verschijnen partikels op het oppervlakte van de bol."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:69
-#, fuzzy
 msgid "Simple particle emission shapes"
-msgstr "Toon collision shapes"
+msgstr "Simpele uitzendvormen voor partikels"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:72
 msgid ""
 "Particles emitting from a point (left), in a sphere (middle), and in a box "
 "(right)"
 msgstr ""
+"Partikels die uitzenden vanaf een punt (links), in een bol (midden) en in "
+"een doos (rechts)"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:74
-#, fuzzy
 msgid "Ring-shaped particle system"
-msgstr "2D particle systems"
+msgstr "Ringvormig partikelsysteem"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:78
-#, fuzzy
 msgid "A ring-shaped particle system"
-msgstr "2D particle systems"
+msgstr "Een ringvormig partikelsysteem"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:80
 msgid ""
@@ -56151,6 +56428,13 @@ msgid ""
 "with a radius of ``2`` and an inner radius of ``1.5``, the axis points along "
 "the global Z-axis."
 msgstr ""
+"Met de uitzendvorm ``Ring`` zenden partikels uit in de vorm van een ring. Je "
+"kunt de richting van de ring bepalen met de eigenschap ``Ringas``. "
+"``Ringhoogte`` bepaalt de dikte van de ring langs de as. ``Straal Ring`` en "
+"``Binnenste Straal Ring`` bepalen hoe breed de ring is en hoe groot het gat "
+"in het midden moet zijn. De afbeelding toont een partikelsysteem met een "
+"straal van ``2`` en een binnenste straal van ``1.5``; de as wijst langs de "
+"globale Z-as."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:87
 msgid ""
@@ -56159,6 +56443,10 @@ msgid ""
 "the :ref:`Complex emission shapes <doc_3d_particles_complex_shapes>` section "
 "for a detailed explanation of how to set these up."
 msgstr ""
+"Naast deze relatief eenvoudige vormen, kun je de optie ``Points`` of "
+"``Directed Points`` selecteren om zeer complexe uitzendvormen te maken. Zie "
+"de sectie :ref:`Complexe uitzendvormen <doc_3d_particles_complex_shapes>` "
+"voor een gedetailleerde uitleg over hoe je deze kunt opzetten."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:95
 msgid ""
@@ -56170,6 +56458,14 @@ msgid ""
 "<doc_standard_material_3d>`, if it is set to ``Particle Billboard``, rotates "
 "the particle around the axis that points from the particle to the camera."
 msgstr ""
+"De eigenschap ``Hoek`` bepaalt de beginrotatie van een partikel `zoals "
+"hierboven beschreven <#process-material-properties>`__. Om daadwerkelijk "
+"effect te hebben op het partikel, moet je één van twee eigenschappen "
+"inschakelen: `Y Roteren <#particle-flags>`__ roteert het partikel rondom de "
+"Y-as van het partikelsysteem. De eigenschap ``Billboard`` in het "
+":ref:`Standaardmateriaal <doc_standard_material_3d>`, indien ingesteld op "
+"``Particle Billboard``, roteert het partikel rondom de as die van het "
+"partikel naar de camera wijst."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:106
 msgid ""
@@ -56177,6 +56473,9 @@ msgid ""
 "Whatever values you set here only take effect once velocity or acceleration "
 "properties are set, too."
 msgstr ""
+"De eigenschap ``Richting`` alleen is niet genoeg om partikelbeweging te "
+"zien. De waarde die je hier instelt, heeft alleen effect als er ook "
+"eigenschappen voor snelheid of versnelling zijn ingesteld."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:109
 msgid ""
@@ -56186,16 +56485,23 @@ msgid ""
 "For something like a fountain where particles shoot out up in the air, a "
 "value of ``(X=0,Y=1,Z=0)`` would be a good starting point."
 msgstr ""
+"De eigenschap ``Richting`` is een vector die de bewegingsrichting van ieder "
+"partikel bepaalt, op het moment dat het verschijnt. Een waarde van ``"
+"(X=1,Y=0,Z=0)`` zou alle partikels zijwaarts langs de X-as laten bewegen. "
+"Voor iets als een fontein waar partikels omhoog de lucht in schieten, zou ``"
+"(X=0,Y=1,Z=0)`` een goed beginpunt zijn."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:114
 msgid "Different values for particle direction"
-msgstr ""
+msgstr "Verschillende waardes voor partikelrichting"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:117
 msgid ""
 "Different direction values: Y-axis only (left), equal values for X and Y "
 "(middle), X and Y with gravity enabled (right)"
 msgstr ""
+"Verschillende richtingswaardes: alleen Y-as (links), gelijke waardes voor X "
+"en Y (midden), X en Y met zwaartekracht ingeschakeld (rechts)"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:119
 msgid ""
@@ -56207,14 +56513,23 @@ msgid ""
 "in every direction. You could use this for something like pieces of debris "
 "during an explosion effect."
 msgstr ""
+"Nadat je een richting instelt, zul je merken dat alle partikels in een "
+"rechte lijn in dezelfde richting bewegen. De eigenschap ``Spreiding`` voegt "
+"wat variatie en willekeurigheid toe aan de richting van elk partikel. Hoe "
+"hoger de waarde, hoe groter de afwijking van het originele pad. Een waarde "
+"van ``0`` betekent dat er helemaal geen spreiding is, en een waarde van "
+"``180`` maakt dat partikels in iedere richting wegschieten. Dat zou je "
+"kunnen gebruiken voor iets als puin bij een explosie-effect."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:125
 msgid "Different values for particle spread"
-msgstr ""
+msgstr "Verschillende waardes voor partikelspreiding"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:128
 msgid "No spread (left), 45 degree angle (middle), full 180 degrees (right)"
 msgstr ""
+"Geen spreiding (links), hoek van 45 graden (midden), volledige 180 graden "
+"(rechts)"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:130
 msgid ""
@@ -56223,6 +56538,10 @@ msgid ""
 "particle movement along the Y-axis. The particles will spread out completely "
 "\"flat\"."
 msgstr ""
+"De eigenschap ``Vlakheid`` beperkt de spreiding langs de Y-as. Een waarde "
+"van ``0`` betekent dat er geen limiet is, en een waarde van ``1`` elimineert "
+"alle partikelbeweging langs de Y-as. De partikels spreiden dan volledig "
+"\"vlak\" uit."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:134
 msgid ""
@@ -56230,10 +56549,13 @@ msgid ""
 "velocity and acceleration properties below, so let's take a look at those "
 "next."
 msgstr ""
+"Je zult geen daadwerkelijke beweging zien totdat je ook wat waardes instelt "
+"voor de eigenschappen voor snelheid en versnelling, dus laten we daar nu "
+"naar kijken."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:138
 msgid "Initial velocity"
-msgstr ""
+msgstr "Beginsnelheid"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:140
 msgid ""
@@ -56246,6 +56568,15 @@ msgid ""
 "these values, so you can make particles move in the opposite direction by "
 "setting a negative velocity."
 msgstr ""
+"Waar de eigenschap ``Richting`` de bewegingsrichting van een partikel "
+"bepaalt, bepaalt de eigenschap ``Beginsnelheid`` hoe snel het gaat. Dit is "
+"opgesplitst in ``Snelheid Min`` en ``Snelheid Max``, beide standaard "
+"ingesteld op ``0``; dat is waarom je in eerste instantie geen beweging ziet. "
+"Zodra je een waarde instelt voor één van deze eigenschappen `zoals hierboven "
+"beschreven <#process-material-properties>`__, beginnen de partikels met "
+"bewegen. De richting wordt vermenigvuldigd door deze waardes, dus je kunt "
+"partikels in de tegenovergestelde richting laten bewegen door een negatieve "
+"snelheid in te stellen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:153
 msgid ""
@@ -56258,19 +56589,31 @@ msgid ""
 "of ``(X=0,Y=0,Z=0)`` means no particle will ever move at all if none of the "
 "other movement properties are set."
 msgstr ""
+"De volgende paar eigenschappen werken nauw samen om de beweging en rotatie "
+"van partikels te bepalen. ``Zwaartekracht`` trekt partikels in de richting "
+"waarnaar het wijst; standaard is dat recht naar beneden met de kracht van de "
+"zwaartekracht op aarde. Zwaartekracht beïnvloedt alle partikelbeweging. Als "
+"je game physics gebruikt en de zwaartekracht van de wereld tijdens runtime "
+"kan veranderen, kun je deze eigenschap gebruiken om de zwaartekracht van de "
+"game synchroon te houden met de zwaartekracht van de partikels. Een "
+"``Zwaartekracht``-waarde van ``(X=0,Y=0,Z=0)`` betekent dat partikels "
+"helemaal niet bewegen als er geen andere bewegingseigenschappen zijn "
+"ingesteld."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:160
 msgid "Different values for particle gravity"
-msgstr ""
+msgstr "Verschillende waardes voor partikelzwaartekracht"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:163
 msgid ""
 "Left\\: (X=0,Y=-9.8,Z=0), middle\\: (X=0,Y=9.8,Z=0), right\\: (X=4,Y=2,Z=0)."
 msgstr ""
+"Links\\: (X=0,Y=-9.8,Z=0), midden\\: (X=0,Y=9.8,Z=0), rechts\\: (X=4,Y=2,Z=0)"
+"."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:166
 msgid "Angular velocity"
-msgstr ""
+msgstr "Draaisnelheid"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:168
 msgid ""
@@ -56281,16 +56624,23 @@ msgid ""
 "`Rotate Y <#particle-flags>`__ flag is set or the ``Particle Billboard`` "
 "mode is selected in the :ref:`Standard Material <doc_standard_material_3d>`."
 msgstr ""
+"``Draaisnelheid`` bepaalt de rotatiesnelheid van een partikel `zoals "
+"hierboven beschreven <#process-material-properties>`__. Je kunt de richting "
+"omkeren door negatieve getallen te gebruiken voor ``Snelheid Min`` of "
+"``Snelheid Max``. Net als de eigenschap `Hoek <#angle>`__ is de rotatie "
+"alleen zichtbaar als de optie `Y Roteren <#particle-flags>`__ is ingesteld "
+"of de modus ``Particle Billboard`` is geselecteerd in het "
+":ref:`Standaardmateriaal <doc_standard_material_3d>`."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:175
 msgid ""
 "The `Damping <#damping>`__ property has no effect on the angular velocity."
 msgstr ""
+"De eigenschap `Demping <#damping>`__ heeft geen effect op de draaisnelheid."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:178
-#, fuzzy
 msgid "Linear acceleration"
-msgstr "Midden Selectie"
+msgstr "Lineaire versnelling"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:180
 msgid ""
@@ -56301,14 +56651,21 @@ msgid ""
 "values will speed up the particle and make it move faster. Negative values "
 "will slow it down until it stops and starts moving in the other direction."
 msgstr ""
+"De snelheid van een partikel is een constante waarde: zodra die is "
+"ingesteld, verandert die niet, en beweegt het partikel altijd op dezelfde "
+"snelheid. Je kunt de eigenschap ``Lineaire Versnelling`` gebruiken om de "
+"bewegingsnelheid te veranderen over de levensduur van een partikel `zoals "
+"hierboven beschreven <#process-material-properties>`__. Positieve waarden "
+"versnellen het partikel, zodat het sneller beweegt. Negatieve waarden "
+"vertragen het totdat het stopt en in de andere richting gaat bewegen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:186
 msgid "Different values for particle linear acceleration"
-msgstr ""
+msgstr "Verschillende waardes voor lineaire versnelling van partikels"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:189
 msgid "Negative (top) and positive (bottom) linear acceleration"
-msgstr ""
+msgstr "Negatieve (boven) en positieve (onder) lineaire versnelling"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:191
 msgid ""
@@ -56319,11 +56676,16 @@ msgid ""
 "velocity was at that moment, it will keep moving at that velocity until the "
 "acceleration is changed again."
 msgstr ""
+"Het is belangrijk om eraan te denken dat wanneer we versnelling aanpassen, "
+"we niet direct de snelheid aanpassen, maar de *verandering* in snelheid. Een "
+"waarde van ``0`` op de versnellingscurve stopt de partikelbeweging niet; het "
+"stopt de verandering van de partikelbeweging. Wat de snelheid op dat moment "
+"ook was, het partikel blijft bewegen op die snelheid totdat de versnelling "
+"weer verandert."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:198
-#, fuzzy
 msgid "Radial acceleration"
-msgstr "Poorten en verbindingen"
+msgstr "Radiale versnelling"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:200
 msgid ""
@@ -56333,24 +56695,29 @@ msgid ""
 "gravity from a planet on objects in its orbit. Positive values make "
 "particles move away from the center."
 msgstr ""
+"De eigenschap ``Radiale Versnelling`` voegt een zwaartekrachtachtige kracht "
+"toe aan alle partikels, waarbij de oorsprong van die kracht de huidige "
+"locatie van het partikelsysteem is. Bij negatieve waardes bewegen partikels "
+"richting het midden, zoals bij de zwaartekracht van een planeet op objecten "
+"in een baan eromheen. Bij positieve waardes bewegen partikels weg van het "
+"midden."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:205
 msgid "Different values for particle radial acceleration"
-msgstr ""
+msgstr "Verschillende waardes voor radiale versnelling van partikels"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:208
 msgid "Negative (left) and positive (right) radial acceleration"
-msgstr ""
+msgstr "Negatieve (links) en positieve (rechts) radiale versnelling"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:211
-#, fuzzy
 msgid "Tangential acceleration"
-msgstr "Poorten en verbindingen"
+msgstr "Tangentiële versnelling"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:213
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:217
 msgid "Tangents on a circle"
-msgstr ""
+msgstr "Raaklijnen op een cirkel"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:219
 msgid ""
@@ -56359,10 +56726,15 @@ msgid ""
 "center and a radius the distance between each particle's current location "
 "and the system's center projected onto that plane."
 msgstr ""
+"Deze eigenschap voegt partikelversnelling toe in de richting van de raaklijn "
+"(tangens) van een cirkel op het XZ-vlak van het partikelsysteem, met als "
+"oorsprong het middelpunt van het systeem en als straal de afstand tussen de "
+"huidige locatie van ieder partikel en het middelpunt van het systeem, "
+"geprojecteerd op dat vlak."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:223
 msgid "Let's unpack that."
-msgstr ""
+msgstr "Laten we dat uitleggen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:225
 msgid ""
@@ -56371,11 +56743,15 @@ msgid ""
 "particle system's XZ-plane is the circle that you see when you look straight "
 "down at the particle system from above."
 msgstr ""
+"Een raaklijn van een cirkel is een rechte lijn die de cirkel \"aanraakt\" op "
+"een rechte hoek met de straal van de cirkel op het raakpunt. Een cirkel op "
+"het XZ-vlak van het partikelsysteem is de cirkel die je ziet als je van "
+"boven het partikelsysteem recht naar beneden kijkt."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:229
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:233
 msgid "Tangential acceleration from above"
-msgstr ""
+msgstr "Tangentiële versnelling van boven"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:235
 msgid ""
@@ -56384,6 +56760,10 @@ msgid ""
 "define such a circle where the distance to the system's center is the radius "
 "if we ignore the vector's Y component."
 msgstr ""
+"``Tangentiële Versnelling`` is altijd beperkt tot dat vlak en beweegt "
+"partikels nooit langs de Y-as van het systeem. De locatie van een partikel "
+"is genoeg om zo'n cirkel te definiëren; de afstand tot het middelpunt van "
+"het systeem is de straal, als we de Y-component van de vector negeren."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:239
 msgid ""
@@ -56392,6 +56772,10 @@ msgid ""
 "particles will move away from the center in a spiral. Negative values "
 "reverse the direction."
 msgstr ""
+"De eigenschap ``Tangentiële Versnelling`` laat partikels in een baan rondom "
+"het middelpunt van het systeem bewegen, maar de straal zal steeds groter "
+"worden. Van bovenaf gezien bewegen partikels weg van het midden in een "
+"spiraal. Negatieve waardes keren de richting om."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:246
 msgid ""
@@ -56401,11 +56785,15 @@ msgid ""
 "down until it doesn't move at all. The greater the value, the less time it "
 "takes to bring particles to a complete halt."
 msgstr ""
+"De eigenschap ``Demping`` stopt geleidelijk alle beweging. Ieder frame wordt "
+"de beweging van een partikel een beetje afgeremd, tenzij de totale "
+"versnelling groter is dan het dempingseffect. Zo niet, dan blijft het "
+"partikel vertragen tot het helemaal niet meer beweegt. Hoe groter de waarde, "
+"hoe minder lang het duurt om partikels tot stilstand te brengen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:252
-#, fuzzy
 msgid "Attractor interaction"
-msgstr "Verwerker"
+msgstr "Interactie met attractoren"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:254
 msgid ""
@@ -56413,6 +56801,10 @@ msgid ""
 "<doc_3d_particles_attractors>`, you have to check the ``Enabled`` property. "
 "When it is disabled, the particle system ignores all particle attractors."
 msgstr ""
+"Als je wilt dat het partikelsysteem interactie heeft met "
+":ref:`partikelattractoren <doc_3d_particles_attractors>`, moet je de "
+"eigenschap ``Ingeschakeld`` aanvinken. Als die is uitgeschakeld, negeert het "
+"partikelsysteem alle partikelattractoren."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:264
 msgid ""
@@ -56424,6 +56816,14 @@ msgid ""
 "Material <doc_standard_material_3d>` in your draw passes has to be enabled "
 "for any scaling to have an effect."
 msgstr ""
+"``Schaal`` bepaalt de grootte van een partikel `zoals hierboven beschreven "
+"<#process-material-properties>`__. Je kunt verschillende waardes instellen "
+"voor ``Schaal Min`` en ``Schaal Max`` om de grootte van ieder partikel "
+"willekeurig te maken. Negatieve waardes zijn niet toegestaan, dus je kunt "
+"partikels niet spiegelen met deze eigenschap. Als je partikels uitzendt als "
+"billboards, moet de eigenschap ``Grootte Behouden`` op het "
+":ref:`Standaardmateriaal <doc_standard_material_3d>` zijn ingeschakeld in je "
+"tekendoorgangen, om schalen enig effect te laten hebben."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:273
 msgid ""
@@ -56433,15 +56833,20 @@ msgid ""
 "This property is multiplied with color coming from the particle material's "
 "own ``Color`` or ``Texture`` property."
 msgstr ""
+"De eigenschap ``Kleur`` bepaalt de beginkleur van een partikel. Het heeft "
+"alleen effect als de eigenschap ``Als Albedo Gebruiken`` is ingeschakeld in "
+"de groep ``Vertexkleur`` van het :ref:`Standaardmateriaal "
+"<doc_standard_material_3d>`. Deze eigenschap wordt vermenigvuldigd met de "
+"kleur die uit de eigen ``Kleur``- of ``Texture``-eigenschap van het "
+"materiaal komt."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:278
 msgid "Particle color ramp"
-msgstr ""
+msgstr "Kleurovergang voor partikels"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:282
-#, fuzzy
 msgid "Setting up a color ramp"
-msgstr "Een scène scripten"
+msgstr "Een kleurovergang instellen"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:284
 msgid ""
@@ -56452,6 +56857,12 @@ msgid ""
 "``Color Initial Ramp`` property selects the particle's initial color from a "
 "random position on the color ramp."
 msgstr ""
+"Er zijn twee ``Overgang``-eigenschappen in de groep ``Kleur``. Hiermee kun "
+"je een bereik van kleuren instellen die worden gebruikt om de kleur van het "
+"partikel te bepalen. De eigenschap ``Kleurovergang`` verandert de kleur van "
+"een partikel over de levensduur. Het partikel beweegt door het volledige "
+"kleurbereik dat je definieert. De eigenschap ``Overgang Beginkleur`` "
+"selecteert de beginkleur uit een willekeurige positie op de kleurovergang."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:290
 msgid ""
@@ -56464,11 +56875,19 @@ msgid ""
 "mouse button. When a marker is selected, you can use the color picker next "
 "to the range to change its color."
 msgstr ""
+"Om een kleurovergang in te stellen, klik je op het vak naast de "
+"eigenschapsnaam en selecteer je ``Nieuw GradientTexture1D`` in het "
+"uitvouwmenu. Klik opnieuw op het vak om de details van de texture te openen. "
+"Ga naar de eigenschap ``Gradiënt``, klik op het vak ernaast, en selecteer "
+"``Nieuw Gradient``. Klik opnieuw op dat vak en je ziet een kleurbereik. Klik "
+"ergens in dat bereik om een nieuwe markering toe te voegen. Je kunt de "
+"markering met de muis verplaatsen, en deze verwijderen door met de "
+"rechtermuisknop te klikken. Als een markering is geselecteert, kun je de "
+"kleurenkiezer naast het bereik gebruiken om de kleur aan te passen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:299
-#, fuzzy
 msgid "Hue variation"
-msgstr "Normalisering"
+msgstr "Tintvariatie"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:301
 msgid ""
@@ -56476,6 +56895,9 @@ msgid ""
 "but in a different way. It does so not by setting color values directly, but "
 "by *shifting the color's hue*."
 msgstr ""
+"Net als de eigenschap ``Kleur``, bepaalt ``Tintvariatie`` de kleur van een "
+"partikel, maar op een andere manier. Het stelt niet direct de kleurwaardes "
+"in, maar *verschuift de tint van de kleur*."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:305
 msgid ""
@@ -56484,6 +56906,10 @@ msgid ""
 "The ``Hue Variation`` property controls the range of available hues `as "
 "described above <#process-material-properties>`__."
 msgstr ""
+"Tint beschrijft het pigment van een kleur: rood, oranje, geel, groen en zo "
+"verder. Het zegt niets over hoe helder of hoe verzadigd de kleur is. De "
+"eigenschap ``Tintvariatie`` bepaalt het bereik van beschikbare tinten `zoals "
+"hierboven beschreven <#process-material-properties>`__."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:309
 msgid ""
@@ -56493,16 +56919,23 @@ msgid ""
 "while a low value limits the available colors to the closest neighbors of "
 "the original color."
 msgstr ""
+"Het werkt bovenop de huidige kleur van het partikel. De waardes die je "
+"instelt voor ``Variatie Min`` en ``Variatie Max`` bepalen hoe ver de tint "
+"mag verschuiven in beide richtingen. Een hogere waarde geeft meer "
+"kleurvariatie, en een lagere waarde beperkt de beschikbare kleuren tot de "
+"naaste buren van de originele kleur."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:314
 msgid "Different values for hue variation"
-msgstr ""
+msgstr "Verschillende waardes voor tintvariatie"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:317
 msgid ""
 "Different values for hue variation, both times with blue as base color: 0.6 "
 "(left) and 0.1 (right)"
 msgstr ""
+"Verschillende waardes voor tintvariatie, in beide gevallen met blauw als "
+"basiskleur: 0,6 (links) en 0,1 (rechts)"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:324
 msgid ""
@@ -56511,6 +56944,10 @@ msgid ""
 "<doc_standard_material_3d>`. The ``Min``, ``Max``, and ``Curve`` values work "
 "`as described above <#process-material-properties>`__."
 msgstr ""
+"De eigenschapsgroep ``Animatie`` bepaalt het gedrag van spritesheet-"
+"animaties in het :ref:`Standaardmateriaal <doc_standard_material_3d>`. De "
+"waardes ``Min``, ``Max`` en ``Curve`` werken `zoals hierboven beschreven "
+"<#process-material-properties>`__."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:328
 msgid ""
@@ -56520,14 +56957,19 @@ msgid ""
 "for animated particles like smoke or fire. These are the steps to create an "
 "animated particle system:"
 msgstr ""
+"Een geanimeerde spritesheet is een texture die meerdere kleinere "
+"afbeeldingen bevat, uitgelijnd op een raster. De afbeeldingen worden één "
+"voor één getoond, zo snel dat ze samen een korte animatie vormen, zoals een "
+"flipboekje. Je kunt ze gebruiken voor geanimeerde partikels zoals rook en "
+"vuur. Dit zijn de stappen om een geanimeerd partikelsysteem te maken:"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:333
 msgid "A sprite sheet"
-msgstr ""
+msgstr "Een spritesheet"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:337
 msgid "An 8x8 animated smoke sprite sheet"
-msgstr ""
+msgstr "Een 8x8 geanimeerd spritesheet voor rook"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:339
 msgid ""
@@ -56535,33 +56977,44 @@ msgid ""
 "hand, you can download the :download:`high-res version of the example image "
 "<img/particle_sprite_smoke.webp>`."
 msgstr ""
+"Importeer een spritesheettexture in de engine. Als je er geen bij de hand "
+"hebt, kun je de :download:`hoge-resolutieversie van de voorbeeldafbeelding "
+"<img/particle_sprite_smoke.webp>` downloaden."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:340
 msgid ""
 "Set up a particle system with at least one draw pass and assign a ``Standard "
 "Material`` to the mesh in that draw pass."
 msgstr ""
+"Zet een partikelsysteem op met minstens één tekendoorgang, en wijs een "
+"``Standaardmateriaal`` toe aan de mesh in die tekendoorgang."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:341
 msgid ""
 "Assign the sprite sheet to the ``Texture`` property in the ``Albedo`` group"
 msgstr ""
+"Wijs de spritesheet toe aan de eigenschap ``Texture`` in de groep ``Albedo``"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:342
 msgid ""
 "Set the material's ``Billboard`` property to ``Particle Billboard``. Doing "
 "so makes the ``Particles Anim`` group available in the material."
 msgstr ""
+"Stel de eigenschap ``Billboard`` van het materiaal in op ``Particle "
+"Billboard``. Hiermee wordt de groep ``Partikelanimatie`` beschikbaar gemaakt "
+"in het materiaal."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:343
 msgid ""
 "Set ``H Frames`` to the number of columns and ``V Frames`` to the number of "
 "rows in the sprite sheet."
 msgstr ""
+"Stel ``H Frames`` in op het aantal kolommen en ``V Frames`` op het aantal "
+"rijen in de spritesheet."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:344
 msgid "Check ``Loop`` if you want the animation to keep repeating."
-msgstr ""
+msgstr "Vink ``Lus`` aan als je wilt dat de animatie blijft herhalen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:346
 msgid ""
@@ -56574,15 +57027,23 @@ msgid ""
 "some variety by changing ``Offset Min`` and ``Offset Max`` to randomize the "
 "starting position."
 msgstr ""
+"Dat is het voor het Standaardmateriaal. Je zult nog niet meteen een animatie "
+"zien. Dit is waar de ``Animatie``-eigenschappen voor nodig zijn. De "
+"``Snelheid``-eigenschappen bepalen hoe snel de spritesheet animeert. Stel "
+"``Snelheid Min`` en ``Snelheid Max`` in op ``1`` en je zou de animatie "
+"moeten zien afspelen. De ``Verschuiving``-eigenschappen bepalen waar de "
+"animatie begint met spelen op een nieuw verschenen partikel. Standaard is "
+"dit altijd de eerste afbeelding in de reeks. Je kunt wat variatie toevoegen "
+"door ``Verschuiving Min`` en ``Verschuiving Max`` aan te passen, om de "
+"startpositie willekeurig te maken."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:354
-#, fuzzy
 msgid "Animated particles"
-msgstr "AnimatedSprite"
+msgstr "Geanimeerde partikels"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:357
 msgid "Three different particle systems using the same smoke sprite sheet"
-msgstr ""
+msgstr "Drie verschillende partikelsystemen met dezelfde rook-spritesheet"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:372
 msgid ""
@@ -56594,17 +57055,25 @@ msgid ""
 "make the animation smooth again, you need to increase the animation speed to "
 "something like ``3`` to reach an acceptable framerate."
 msgstr ""
+"Als je spritesheet 64 (8x8) afbeeldingen bevat en de levensduur van het "
+"partikel is ingesteld op ``1 seconde``, zal de animatie erg vloeiend zijn op "
+"**64 FPS** (1 seconde / 64 afbeeldingen). Als de levensduur is ingesteld op "
+"``2 seconden``, zal het redelijk vloeiend zijn op **32 FPS**. Maar als het "
+"partikel ``8 seconden`` leeft, zal de animatie zichtbaar stoten op **8 "
+"FPS**. Om de animatie weer vloeiend te maken, moet je de animatiesnelheid "
+"instellen op iets als ``3`` om een acceptabele framesnelheid te krijgen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:380
-#, fuzzy
 msgid "Animated particles lifetimes"
-msgstr "AnimatedSprite"
+msgstr "Levensduren van geanimeerde partikels"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:383
 msgid ""
 "The same particle system at different lifetimes: 1 second (left), 2 seconds "
 "(middle), 8 seconds (right)"
 msgstr ""
+"Hetzelfde partikelsysteem met verschillende levensduren: 1 seconde (links), "
+"2 seconden (midden), 8 seconden (rechts)"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:385
 msgid ""
@@ -56614,10 +57083,16 @@ msgid ""
 "option for your use case, set **Fixed FPS** to be equal to the effective "
 "framerate used by the flipbook animation (see above for the formula)."
 msgstr ""
+"Merk op dat de **Vaste FPS** van de GPUParticles3D-knoop ook effect heeft op "
+"het afspelen van animaties. Om animaties vloeiend te laten afspelen, is het "
+"aangeraden dat je deze op 0 instelt, zodat het partikel op ieder gerenderd "
+"frame wordt gesimuleerd. Als dit geen optie is in jouw geval, stel **Vaste "
+"FPS** dan in zodat het gelijk is aan de uiteindelijke framesnelheid die "
+"wordt gebruikt door de flipboekanimatie (zie de formule hierboven)."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:394
 msgid "Turbulence"
-msgstr ""
+msgstr "Turbulentie"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:396
 msgid ""
@@ -56628,11 +57103,17 @@ msgid ""
 "detailed explanation of these in the section on :ref:`particle turbulence "
 "<doc_3d_particles_turbulence>`."
 msgstr ""
+"Turbulentie voegt ruis toe aan partikelbeweging, wat interessante en "
+"levendige patronen creëert. Vink het vakje aan naast de eigenschap "
+"``Ingeschakeld`` om het te activeren. Er verschijnen aantal nieuwe "
+"eigenschappen die de bewegingssnelheid, het ruispatroon en de algehele "
+"invloed op het partikelsysteem bepalen. Je kunt een gedetailleerde uitleg "
+"hiervan vinden in de sectie over :ref:`partikelturbulentie "
+"<doc_3d_particles_turbulence>`."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:405
-#, fuzzy
 msgid "Collision"
-msgstr "Conclusie"
+msgstr "Botsing"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:407
 msgid ""
@@ -56643,6 +57124,13 @@ msgid ""
 "collide and bounce around. You will see two new properties appear in the "
 "inspector. They control how particles behave during collision events."
 msgstr ""
+"De eigenschap ``Modus`` bepaalt hoe en of uitzenders botsen met "
+"partikelbotsingsknopen. Stel het in op ``Disabled`` om alle botsing uit te "
+"schakelen voor dit partikelsysteem. Stel het in op ``Hide On Contact`` als "
+"je wilt dat partikels verdwijnen zodra ze botsen. Stel het in op "
+"``Constant`` om partikels te laten botsen en rondkaatsen. Je ziet dan twee "
+"nieuwe eigenschappen verschijnen in het infopaneel. Die bepalen hoe "
+"partikels zich gedragen in botsingsgebeurtenissen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:413
 msgid ""
@@ -56652,6 +57140,12 @@ msgid ""
 "snow falling on a mountain. A high ``Bounce`` value will make particles "
 "bounce off surfaces they collide with, like rubber balls on a solid floor."
 msgstr ""
+"Een hoge waarde voor ``Wrijving`` vermindert glijden langs oppervlaktes. Dit "
+"is vooral handig als partikels botsen met hellende oppervlaktes, en je wilt "
+"dat ze op hun plek blijven en plaats van helemaal naar beneden te glijden, "
+"zoals bij sneeuw die op een berg valt. Een hoge waarde voor ``Stuitering`` "
+"zorgt dat partikels stuiteren van oppervlaktes waarmee ze botsen, zoals "
+"rubberen ballen op een massieve vloer."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:419
 msgid ""
@@ -56661,24 +57155,32 @@ msgid ""
 "size and the collision size match for particles with random scale or scale "
 "that varies over time."
 msgstr ""
+"Als de eigenschap ``Schaal Gebruiken`` is ingeschakeld, wordt de "
+":ref:`basisgrootte voor botsing <doc_3d_particles_properties_collision>` "
+"vermenigvuldigd met de `huidige schaal <#scale>`__ van het partikel. Dit kun "
+"je gebruiken om te zorgen dat de gerenderde grootte en de botsingsgrootte "
+"overeenkomen voor partikels met een willekeurige schaal, of een schaal die "
+"over de tijd varieert."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:424
 msgid ""
 "You can learn more about particle collisions in the :ref:`Collisions "
 "<doc_3d_particles_collision>` section in this manual."
 msgstr ""
+"Je kunt meer leren over partikelbotsingen in de sectie :ref:`Botsingen "
+"<doc_3d_particles_collision>` van deze handleiding."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:428
 msgid "Sub-emitter"
-msgstr ""
+msgstr "Sub-uitzenders"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:430
 msgid "Sub-emitter modes"
-msgstr ""
+msgstr "Sub-uitzendermodi"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:434
 msgid "The available sub-emitter modes"
-msgstr ""
+msgstr "De beschikbare sub-uitzendermodi"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:436
 msgid ""
@@ -56693,6 +57195,17 @@ msgid ""
 "collides with the environment. The ``Amount At Collision`` property controls "
 "how many sub-emitters will be spawned."
 msgstr ""
+"De eigenschap ``Modus`` bepaalt hoe en wanneer sub-uitzenders verschijnen. "
+"Stel het in op ``Disabled`` en er worden nooit sub-uitzenders uitgezonden. "
+"Stel het in op ``Constant`` om sub-uitzenders continu op een constant tempo "
+"uit te laten zenden. De eigenschap ``Frequentie`` bepaalt dan hoe vaak dat "
+"gebeurt per seconde. Stel de modus in op ``At End`` om de sub-uitzenders te "
+"laten verschijnen aan het einde van de levensduur van de ouder-uitzender, "
+"vlak voordat die wordt vernietigd. De eigenschap ``Aantal bij Einde`` "
+"bepaalt dan hoeveel sub-uitzenders zullen verschijnen. Stel de modus in op "
+"``At Collision`` om sub-uitzenders te laten verschijnen als een partikel "
+"botst met de omgeving. De eigenschap ``Aantal Bij Botsing`` bepaalt dan "
+"hoeveel sub-uitzenders zullen verschijnen."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:445
 msgid ""
@@ -56700,6 +57213,9 @@ msgid ""
 "emitter starts off with the parent particle's velocity at the time the sub-"
 "emitter is created."
 msgstr ""
+"Als de eigenschap ``Snelheid Behouden`` is ingeschakeld, begint de nieuw "
+"verschenen sub-uitzender met de snelheid van het ouderpartikel op het moment "
+"dat de sub-uitzender is aangemaakt."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:448
 msgid ""
@@ -56707,15 +57223,17 @@ msgid ""
 "manual for a detailed explanation of how to add a sub-emitter to a particle "
 "system."
 msgstr ""
+"Zie de sectie :ref:`Sub-uitzenders <doc_3d_particles_subemitters>` in deze "
+"handleiding voor een gedetailleerde uitleg van hoe je een sub-uitzender kunt "
+"toevoegen aan een partikelsysteem."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:4
-#, fuzzy
 msgid "Particle sub-emitters"
-msgstr "Particle systems (3D)"
+msgstr "Sub-uitzenders voor partikels"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:6
 msgid "Chained sub-emitters"
-msgstr ""
+msgstr "Geketende sub-uitzenders"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:9
 msgid ""
@@ -56726,23 +57244,28 @@ msgid ""
 "happen in sequence. Sub-emitters are a good way to achieve this kind of "
 "effect."
 msgstr ""
+"Soms kan een visueel effect niet met maar één enkel partikelsysteem worden "
+"gemaakt. Soms moet een partikelsysteem verschijnen als reactie op iets dat "
+"gebeurt in een ander partikelsysteem. Vuurwerk is daar een goed voorbeeld "
+"van. Dat bestaat meestal uit verschillende stadia van explosies die in een "
+"reeks plaatsvinden. Sub-uitzenders zijn een goede manier om zo'n soort "
+"effect te maken."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:15
 msgid "Assign sub-emitter"
-msgstr ""
+msgstr "Sub-uitzender toewijzen"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:19
 msgid "Click to assign a sub-emitter..."
-msgstr ""
+msgstr "Klik om een sub-uitzender toe te wijzen..."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:21
-#, fuzzy
 msgid "List particle systems"
-msgstr "2D particle systems"
+msgstr "Lijst partikelsystemen"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:25
 msgid "\\...and select one from the scene"
-msgstr ""
+msgstr "\\...en selecteer er een uit de scène"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:27
 msgid ""
@@ -56750,6 +57273,9 @@ msgid ""
 "particle system. You can add sub-emitters to sub-emitters, chaining particle "
 "effects as deep as you like."
 msgstr ""
+"Een sub-uitzender is een partikelsysteem dat verschijnt als kind van een "
+"ander partikelsysteem. Je kunt sub-uitzenders toevoegen aan sub-uitzenders, "
+"en partikeleffecten zo diep aaneenrijgen als je wilt."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:30
 msgid ""
@@ -56759,6 +57285,12 @@ msgid ""
 "assign the sub-emitter. You will see a list of available particle systems in "
 "the scene. Select one and click the confirmation button."
 msgstr ""
+"Om een sub-uitzender te maken, moet je minstens twee partikelsystemen in "
+"dezelfde scène hebben. Eén daarvan zal de ouder worden en één zal worden "
+"ingesteld als het kind. Ga naar de eigenschap ``Sub-uitzender`` op de ouder "
+"en klik op het vak ernaast om de sub-uitzender toe te wijzen. Je ziet dan "
+"een lijst van beschikbare partikelsystemen in de scène. Selecteer er één en "
+"klik op de bevestigingsknop."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:35
 msgid ""
@@ -56768,6 +57300,11 @@ msgid ""
 "system in an instantiated scene, even one coming from a different "
 "instantiated scene."
 msgstr ""
+"Partikelsystemen uit geïnstantieerde scènes kunnen ook worden ingesteld als "
+"sub-uitzenders, zolang ``Bewerkbare Kinderen`` is ingesteld op de "
+"geïnstantieerde scène. Dit werkt ook de andere kant op: je kunt een sub-"
+"uitzender toewijzen op een partikelsysteem binnen een geïnstantieerde scène, "
+"zelfs een die uit een andere geïnstantieerde scène komt."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:42
 msgid ""
@@ -56777,6 +57314,12 @@ msgid ""
 "a sub-emitter. You also won't be able to re-enable the property as long as "
 "the particle system is used as a sub-emitter."
 msgstr ""
+"Als je een partikelsysteem instelt als de sub-uitzender van een andere, "
+"stopt het systeem met uitzenden, ook als de eigenschap ``Uitzendend`` was "
+"aangevinkt. Geen zorgen; het is niet kapot. Dit gebeurt bij ieder "
+"partikelsysteem zodra het een sub-uitzender wordt. Je kunt deze eigenschap "
+"ook niet opnieuw aanvinken, zolang het partikelsysteem wordt gebruikt als "
+"sub-uitzender."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:49
 msgid ""
@@ -56785,10 +57328,15 @@ msgid ""
 "does not work in Godot. It will simply not spawn. The same is true for any "
 "other kind of recursive or self-referential sub-emitter setup."
 msgstr ""
+"Hoewel het ouder-partikelsysteem wel kan worden geselecteerd uit de lijst "
+"van beschikbare partikelsystemen, werkt een partikelsysteem als sub-"
+"uitzender van zichzelf niet in Godot. Het verschijnt gewoon niet. Dat geldt "
+"ook voor iedere andere soort recursieve of naar zichzelf verwijzende "
+"opstelling van sub-uitzenders."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:55
 msgid "Emitter mode"
-msgstr ""
+msgstr "Uitzendermodus"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:57
 msgid ""
@@ -56798,6 +57346,11 @@ msgid ""
 "<doc_process_material_properties_subemitter>` to something other than "
 "``Disabled``."
 msgstr ""
+"Als je een sub-uitzender toewijst, zie je die niet meteen verschijnen. "
+"Uitzenden is standaard uitgeschakeld en moet eerst worden ingeschakeld. Stel "
+"in de groep ``Sub-uitzender`` van het :ref:`ParticleProcessMaterial "
+"<doc_process_material_properties_subemitter>` de eigenschap ``Modus`` in op "
+"iets anders dan ``Disabled``."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:61
 msgid ""
@@ -56807,6 +57360,11 @@ msgid ""
 "amount directly with the ``Amount At End`` and the ``Amount At Collision`` "
 "properties."
 msgstr ""
+"De uitzendermodus bepaalt ook hoeveel sub-uitzenderpartikels er verschijnen. "
+"``Constant`` laat steeds één partikel verschijnen op een frequentie die "
+"wordt ingesteld met de eigenschap ``Frequentie``. Voor ``At End`` en ``At "
+"Collision`` kun je het aantal direct instellen met de eigenschappen ``Aantal "
+"bij Einde`` en ``Aantal bij Botsing``."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:69
 msgid ""
@@ -56816,6 +57374,11 @@ msgid ""
 "spawned from the sub-emitter, you might have to increase the amount in the "
 "particle system."
 msgstr ""
+"Iets om in de gaten te houden, is dat het totaal aantal actieve partikels "
+"van de sub-uitzender altijd wordt begrensd door de eigenschap "
+"``Hoeveelheid`` op het sub-uitzenderpartikelsysteem. Als je merkt dat er "
+"niet genoeg partikels verschijnen van de sub-uitzender, moet je misschien de "
+"hoeveelheid verhogen in het partikelsysteem."
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:74
 msgid ""
@@ -56824,6 +57387,11 @@ msgid ""
 "Depending on the emitter mode, the particles are either spawned sequentially "
 "at fixed intervals or explosively all at once."
 msgstr ""
+"Sommige uitzendeigenschappen worden genegeerd als een partikelsysteem "
+"verschijnt als sub-uitzender. De eigenschap ``Explosiviteit`` heeft "
+"bijvoorbeeld geen effect. Afhankelijk van de uitzendmodus verschijnen de "
+"partikels ofwel na elkaar op vaste intervallen, of explosief allemaal in één "
+"keer."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:4
 msgid "3D Particle trails"
@@ -56834,6 +57402,7 @@ msgid ""
 "Particle trails are separate from the :ref:`Trail3D node "
 "<doc_using_trail_3d>`."
 msgstr ""
+"Partikelsporen staan los van de :ref:`Trail3D-knoop <doc_using_trail_3d>`."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:11
 msgid ""
@@ -56842,12 +57411,18 @@ msgid ""
 "it's designed for standalone trail effects, such as sword slashes or tire "
 "tracks."
 msgstr ""
+"Vergeleken met partikelsporen, werkt de Trail3D-knoop met alle renderers, "
+"maar ondersteunt die niet het weergeven van sporen achter individuele "
+"partikels. In plaats daarvan is die ontworpen voor op zichzelf staande "
+"spooreffecten, zoals houwen van een zwaard of autobandsporen."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:18
 msgid ""
 "Particle trails are only supported in the Forward+ and Mobile renderers, not "
 "Compatibility."
 msgstr ""
+"Partikelsporen worden alleen ondersteund in de Forward+- en Mobile-"
+"renderers, niet Compatibility."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:24
 msgid "Particle trail params"
@@ -56868,6 +57443,15 @@ msgid ""
 "process material, set ``Direction`` to ``(X=0,Y=1.0,Z=0)`` and ``Initial "
 "Velocity`` to ``10.0`` for both ``Min`` and ``Max``."
 msgstr ""
+"Godot biedt verschillende typen sporen die je kunt toevoegen aan een "
+"partikelsysteem. Voordat je met sporen kunt werken, moet je eerst een paar "
+"parameters instellen. Maak een nieuw partikelsysteem aan en wijs een "
+"procesmateriaal toe, :ref:`zoals hiervoor beschreven "
+"<doc_creating_3d_particle_system>`. Vink in de groep ``Sporen`` van het "
+"partikelsysteem het vakje naast ``Ingeschakeld`` aan en verhoog de "
+"uitzendduur door ``Levensduur`` in te stellen op iets als ``0.8``. Stel op "
+"het procesmateriaal ``Richting`` in op ``(X=0,Y=1.0,Z=0)`` en "
+"``Beginsnelheid`` op ``10.0`` voor zowel ``Min`` als ``Max``."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:38
 msgid ""
@@ -56875,19 +57459,20 @@ msgid ""
 "mesh that you set here controls what kind of particle trail you will end up "
 "with."
 msgstr ""
+"Het enige dat nog mist, is een mesh voor de tekendoorgang. Het soort mesh "
+"dat je hier instelt, bepaalt wat voor soort partikelspoor je gaat krijgen."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:42
 msgid "Ribbon trails"
-msgstr ""
+msgstr "Lintsporen"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:44
-#, fuzzy
 msgid "Particle ribbon"
-msgstr "Partikels"
+msgstr "Partikellint"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:48
 msgid "Important ribbon mesh parameters"
-msgstr ""
+msgstr "Belangrijke parameters voor lint-meshes"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:50
 msgid ""
@@ -56897,6 +57482,11 @@ msgid ""
 "quad that is divided into sections and then stretched and repeated along "
 "those sections."
 msgstr ""
+"Het simpelste soort partikelspoor is het lintspoor. Ga naar de sectie "
+"``Tekendoorgangen`` en selecteer ``Nieuw RibbonTrailMesh`` uit de opties "
+"voor ``Doorgang 1``. Een :ref:`RibbonTrailMesh <class_RibbonTrailMesh>` is "
+"een eenvoudige quad die is opgedeeld in secties en dan wordt uitgerekt en "
+"herhaald langs die secties."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:55
 msgid ""
@@ -56904,6 +57494,10 @@ msgid ""
 "``Material`` property and enable ``Use Particle Trails`` in the "
 "``Transform`` property group. The particles should now be emitting in trails."
 msgstr ""
+"Wijs een nieuw :ref:`Standaardmateriaal <doc_standard_material_3d>` toe aan "
+"de eigenschap ``Materiaal`` en schakel ``Partikelsporen Gebruiken`` in in de "
+"eigenschapsgroep ``Transformatie``. De partikels zouden nu in sporen moeten "
+"uitzenden."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:59
 msgid ""
@@ -56914,12 +57508,20 @@ msgid ""
 "different angles. The ``Flat`` option limits the mesh to a single quad and "
 "works best with billboard particles."
 msgstr ""
+"Je hebt twee opties voor de ``Vorm``-parameter van de lintmesh. ``Cross`` "
+"maakt twee quads aan die loodrecht op elkaar staan, waardoor het "
+"partikelspoor wat driedimensionaler is. Dit is eigenlijk alleen logisch als "
+"je de sporen niet in ``Particle Billboard``-modus tekent, en helpt als je "
+"uit verschillende hoeken naar de partikels kijkt. De optie ``Flat`` beperkt "
+"de mesh tot één enkele quad, en werkt het beste bij billboardpartikels."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:65
 msgid ""
 "The ``Size`` parameter controls the trail's width. Use it to make trails "
 "wider or more narrow."
 msgstr ""
+"De parameter ``Grootte`` bepaalt de breedte van het spoor. Gebruik het om "
+"sporen breder of smaller te maken."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:68
 msgid ""
@@ -56930,17 +57532,24 @@ msgid ""
 "section. Multiply this value by the number of sections to know the trail's "
 "total length."
 msgstr ""
+"``Secties``, ``Sectielengte`` en ``Sectiesegmenten`` werken allemaal samen "
+"om te bepalen hoe vloeiend het partikelspoor eruit ziet. Als een "
+"partikelspoor niet in een rechte lijn beweegt, geldt: hoe meer secties het "
+"heeft, hoe vloeiender het eruit ziet als het draait en wervelt. "
+"``Sectielengte`` bepaalt de lengte van elke sectie. Vermenigvuldig deze "
+"waarde met het aantal secties om te totale lengte van het spoor te weten."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:74
-#, fuzzy
 msgid "Particle ribbon sections"
-msgstr "Praktische toepassingen"
+msgstr "Secties partikellint"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:77
 msgid ""
 "3 sections, 1m section length (left) vs. 12 sections, 0.25m section length "
 "(right). Notice how the total length of the trails stays the same."
 msgstr ""
+"3 secties, 1 m sectielengte (links) vs. 12 secties, 0,25 m sectielengte "
+"(rechts). Merk op dat de totale lengte van de sporen hetzelfde blijft."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:79
 msgid ""
@@ -56952,16 +57561,26 @@ msgid ""
 "like the curve with the curve's value at ``0.0`` at the trail's head and the "
 "curve's value at ``1.0`` at the trail's tail."
 msgstr ""
+"De parameter ``Sectiesegmenten`` verdeelt iedere sectie verder onder in "
+"segmenten. Het heeft alleen geen effect op de vloeiendheid van de secties "
+"van het spoor. In plaats daarvan bepaalt het de vloeiendheid van de algehele "
+"vorm van het partikelspoor. De eigenschap ``Curve`` definieert deze vorm. "
+"Vink het vakje naast ``Curve`` aan en wijs een curve toe, of maak er een "
+"aan. Het spoor krijgt dezelfde vorm als de curve, met de curvewaarde bij "
+"``0.0`` aan het hoofd van het spoor, en de curvewaarde bij ``1.0`` aan de "
+"staart van het spoor."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:86
 msgid "Particle ribbon curves"
-msgstr ""
+msgstr "Curves voor partikellint"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:89
 msgid ""
 "Particle trails shaped by different curves. The trails move from left to "
 "right."
 msgstr ""
+"Partikelsporen gevormd door verschillende curves. De sporen bewegen van "
+"links naar rechts."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:91
 msgid ""
@@ -56971,20 +57590,27 @@ msgid ""
 "segments adds more vertices to the trail's sides so that it can follow the "
 "curve more closely."
 msgstr ""
+"Afhankelijk van de complexiteit van de curve, ziet de vorm van het "
+"partikelspoor er niet erg vloeiend uit als het aantal secties laag is. Dit "
+"is waar de eigenschap ``Sectiesegmenten`` van pas komt. Als je het aantal "
+"sectiesegmenten verhoogt, worden er meer vertices toegevoegd langs het "
+"spoor, zodat het de curve nauwer kan volgen."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:96
 msgid "Particle ribbon segments"
-msgstr ""
+msgstr "Segmenten partikellint"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:99
 msgid ""
 "Particle trail shape smoothness: 1 segment per section (top), 12 segments "
 "per section (bottom)"
 msgstr ""
+"Vloeiendheid van de vorm van een partikellint: 1 segment per sectie (boven), "
+"12 segmenten per sectie (onder)"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:102
 msgid "Tube trails"
-msgstr ""
+msgstr "Buissporen"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:104
 msgid ""
@@ -56992,6 +57618,8 @@ msgid ""
 "difference between them is that tube trails emit cylindrical meshes instead "
 "of quads."
 msgstr ""
+"Buissporen delen veel van hun eigenschappen met lintsporen. Het grote "
+"verschil is dat buissporen cilindrische meshes uitzenden in plaats van quads."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:107
 msgid "Particle tube trails"
@@ -56999,7 +57627,7 @@ msgstr "Partikel-buissporen"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:110
 msgid "Tube trails emit cylindrical particles"
-msgstr ""
+msgstr "Buissporen zenden cilindrische partikels uit"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:112
 msgid ""
@@ -57011,15 +57639,22 @@ msgid ""
 "``Use Particle Trails`` in the ``Transform`` property group. The particles "
 "should now be emitting in long, cylindrical trails."
 msgstr ""
+"Om een buisspoor te maken, ga je naar de sectie ``Tekendoorgangen`` en "
+"selecteer je ``Nieuw TubeTrailMesh`` uit de opties voor ``Doorgang 1``. Een "
+":ref:`TubeTrailMesh <class_TubeTrailMesh>` is een cilinder die is opgedeeld "
+"in secties en dan wordt uitgerekt en herhaald langs die secties. Wijs een "
+"nieuw :ref:`Standaardmateriaal <doc_standard_material_3d>` toe aan de "
+"eigenschap ``Materiaal`` en schakel ``Partikelsporen Gebruiken`` in in de "
+"eigenschapsgroep ``Transformatie``. De partikels zouden nu in lange, "
+"cilindervormige sporen moeten uitzenden."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:119
-#, fuzzy
 msgid "Particle tube"
-msgstr "Partikels"
+msgstr "Partikelbuis"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:123
 msgid "Important tube mesh parameters"
-msgstr ""
+msgstr "Belangrijke buismesh-parameters"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:125
 msgid ""
@@ -57029,6 +57664,11 @@ msgid ""
 "number of sides around the tube's circumference. A higher value increases "
 "the resolution of the tube's cap."
 msgstr ""
+"De eigenschappen ``Radius`` en ``Radiale Stappen`` zijn voor buissporen wat "
+"``Grootte`` is voor lintsporen. ``Radius`` bepaalt de straal van de buis en "
+"verhoogt of verlaagt de algehele grootte. ``Radiale Stappen`` bepaalt het "
+"aantal zijden rondom de omtrek van de buis. Een hogere waarde verhoogt de "
+"resolutie van het uiteinde van de buis."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:130
 msgid ""
@@ -57041,6 +57681,15 @@ msgid ""
 "property for ribbons. It subdivides the sections and adds more geometry to "
 "the tube to better fit the custom shape defined in the ``Curve`` property."
 msgstr ""
+"``Secties`` en ``Sectielengte`` werken hetzelfde voor buissporen en "
+"lintsporen. Ze bepalen hoe vloeiend het buisspoor eruit ziet als het draait "
+"en wervelt in plaats van in een rechte lijn te bewegen. Als je het aantal "
+"secties verhoogt, ziet het er vloeiender uit. Verander de eigenschap "
+"``Sectielengte`` om de lengte van elke sectie aan te passen, en daarmee de "
+"totale lengte van het spoor. ``Sectieringen`` is het buis-equivalent van de "
+"eigenschap ``Sectiesegmenten`` voor linten. Het verdeelt secties onder en "
+"voegt meer geometrie toe om de buis beter te laten passen op de vorm die is "
+"gedefinieerd in de eigenschap ``Curve``."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:137
 msgid ""
@@ -57050,17 +57699,24 @@ msgid ""
 "``0.0`` at the trail's head and the curve's value at ``1.0`` at the trail's "
 "tail."
 msgstr ""
+"Je kunt buissporen vormen met curves, net als dat kan bij lintsporen. Klik "
+"op het vak naast de eigenschap ``Curve`` en wijs een curve toe of maak er "
+"een aan. Het spoor neemt de vorm van de curve over, met de curvewaarde op "
+"``0.0`` aan het hoofd van het spoor en de curvewaarde op ``1.0`` aan de "
+"staart van het spoor."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:141
-#, fuzzy
 msgid "Particle tubes"
-msgstr "Partikels"
+msgstr "Partikelbuizen"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:144
 msgid ""
 "Particle tube trails with a custom curve shape: 4 radial steps, 3 sections, "
 "1 section ring (left), 12 radial steps, 9 sections, 3 section rings (right)"
 msgstr ""
+"Partikelbuissporen met een aangepaste curvevorm: 4 radiale stappen, 3 "
+"secties, 1 sectiering (links), 12 radiale stappen, 9 secties, 3 sectieringen "
+"(rechts)"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:147
 msgid ""
@@ -57071,22 +57727,30 @@ msgid ""
 "rendering artifacts. Set the property to ``Y to Velocity`` instead and each "
 "particle trail keeps its Y-axis aligned along the direction of its movement."
 msgstr ""
+"Een belangrijke eigenschap die je misschien wilt instellen is "
+"``Transformatie Uitlijnen`` in de groep ``Tekenen`` van het partikelsysteem. "
+"Als je die laat zoals die is, behouden de buizen geen volume; ze worden "
+"platter terwijl ze bewegen, omdat de Y-as naar boven blijft wijzen, ook als "
+"ze van richting veranderen. Dit kan een hoop renderartifacten veroorzaken. "
+"Stel de eigenschap in plaats daarvan in op ``Y to Velocity``, zodat ieder "
+"partikelspoor zijn Y-as uitlijnt langs de richting van zijn beweging."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:153
-#, fuzzy
 msgid "Particle tubes aligned"
-msgstr "Particle systems (3D)"
+msgstr "Partikelbuizen uitgelijnd"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:156
 msgid ""
 "Particle tube trails without alignment (left) and with Y-axis aligned to "
 "velocity (right)"
 msgstr ""
+"Partikelbuissporen zonder uitlijning (links) en met de Y-as uitgelijnd op de "
+"snelheid (rechts)"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:4
 #: ../../docs/tutorials/3d/particles/turbulence.rst:6
 msgid "Particle turbulence"
-msgstr ""
+msgstr "Partikelturbulentie"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:9
 msgid ""
@@ -57096,6 +57760,10 @@ msgid ""
 "<doc_3d_particles_collision>` nodes to create even more complex looking "
 "behavior."
 msgstr ""
+"Turbulentie gebruikt een ruistexture om variatie en interessante patronen "
+"toe te voegen aan partikelbeweging. Het kan worden gecombineerd met knopen "
+"voor :ref:`partikelattractoren <doc_3d_particles_attractors>` en "
+":ref:`botsing <doc_3d_particles_collision>` om nog complexer gedrag te maken."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:13
 msgid "Turbulence properties"
@@ -57103,7 +57771,7 @@ msgstr "Turbulentie-eigenschappen"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:17
 msgid "Particle turbulence properties"
-msgstr "Eigenschappen van deeltjesturbulentie"
+msgstr "Eigenschappen van partikelturbulentie"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:19
 msgid ""
@@ -57117,6 +57785,15 @@ msgid ""
 "<doc_process_material_properties_turbulence>`. Once enabled, you have access "
 "to all the turbulence properties."
 msgstr ""
+"Er zijn twee dingen die je moet doen voordat turbulentie enig effect heeft "
+"op een partikelsysteem. Ten eerste moet je beweging toevoegen aan het "
+"partikelsysteem. Turbulentie wijzigt de bewegingsrichting en -snelheid van "
+"een partikel, maar creëert die niet. Het is genoeg om het partikelsysteem "
+"wat zwaartekracht te geven, maar je kunt ook een paar attractoren toevoegen, "
+"als je wilt dat partikels een complexer bewegingspad volgen. Ten tweede moet "
+"je :ref:`turbulentie inschakelen in het partikelprocesmateriaal "
+"<doc_process_material_properties_turbulence>`. Zodra dat is ingeschakeld, "
+"zijn alle turbulentie-eigenschappen beschikbaar."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:28
 msgid ""
@@ -57124,6 +57801,10 @@ msgid ""
 "GPU. Only enable turbulence on a few particle systems on screen at most. "
 "Using turbulence is not recommended when targeting mobile/web platforms."
 msgstr ""
+"Turbulentie maakt gebruik van 3D ruis, wat hoge prestatiekosten heeft voor "
+"de GPU. Schakel turbulentie hoogstens op een paar partikelsystemen tegelijk "
+"in. Het gebruik van turbulentie is niet aangeraden als je ontwikkelt voor "
+"mobiel-/webplatforms."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:33
 msgid "Noise properties"
@@ -57134,6 +57815,9 @@ msgid ""
 "The basis for particle turbulence is a noise pattern. There are several "
 "properties that allow you to manipulate different attributes of this pattern."
 msgstr ""
+"De basis voor partikelturbulentie is een ruispatroon. Er zijn een aantal "
+"eigenschappen waarmee je verschillende attributen van dit patroon kunt "
+"aanpassen."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:38
 msgid ""
@@ -57142,16 +57826,22 @@ msgid ""
 "pattern where individual movement paths are not as sharply separated from "
 "another. Set this to a higher number to make the pattern more distinct."
 msgstr ""
+"De eigenschap ``Ruissterkte`` bepaalt het contrast van het patroon, wat de "
+"algehele scherpte van de turbulentie beïnvloedt. Een lagere waarde geeft een "
+"zachter patroon waarbij individuele bewegingspaden niet zo scherp gescheiden "
+"zijn. Stel dit in op een hoger getal om het patroon zichtbaarder te maken."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:43
 msgid "Turbulence noise strength"
-msgstr ""
+msgstr "Ruissterkte turbulentie"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:46
 msgid ""
 "At a value of 1 (left), the noise strength produces softer turbulence "
 "patterns than at 20 (right)"
 msgstr ""
+"Bij een waarde van 1 (links) geeft de ruissterkte zachtere "
+"turbulentiepatronen dan bij 20 (rechts)"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:48
 msgid ""
@@ -57161,16 +57851,24 @@ msgid ""
 "results in a weaker turbulence pattern overall, but the particle system can "
 "cover a larger area before repetition starts to become an issue."
 msgstr ""
+"De eigenschap ``Ruisschaal`` bepaalt de frequentie van het patroon. Het "
+"verandert in feite de UV-schaal van de ruistexture, waarbij een kleinere "
+"waarde fijner detail geeft, maar herhalende patronen sneller merkbaar "
+"worden. Een hogere waarde geeft een zwakker turbulentiepatroon over het "
+"geheel, maar het partikelsysteem kan een groter gebied omvatten voordat "
+"herhaling een probleem wordt."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:53
 msgid "Turbulence noise scale"
-msgstr ""
+msgstr "Ruisschaal turbulentie"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:56
 msgid ""
 "Turbulence noise scale produces finer details at a value of 1.5 (left) than "
 "at 6 (right)"
 msgstr ""
+"Ruisschaal voor turbulentie geeft fijnere details bij een waarde van 1,5 "
+"(links) dan bij 6 (rechts)"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:58
 msgid ""
@@ -57178,6 +57876,10 @@ msgid ""
 "speed and direction. This allows you to move the noise pattern over time, "
 "which adds another layer of movement variation to the particle system."
 msgstr ""
+"De eigenschap ``Ruissnelheid`` neemt een vector en bepaalt de pansnelheid "
+"en -richting van de ruis. Hiermee kun je het ruispatroon over de tijd laten "
+"bewegen, wat een extra laag bewegingsvariatie toevoegt aan het "
+"partikelsysteem."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:64
 msgid ""
@@ -57186,6 +57888,11 @@ msgid ""
 "including the turbulence noise. The ``Noise Speed`` property moves the "
 "pattern itself, which in turn changes where the noise affects the particles."
 msgstr ""
+"Verwar de bewegingssnelheid van partikels niet met de pansnelheid van de "
+"ruis! Dat zijn twee andere dingen. Partikelbeweging wordt bepaald door een "
+"aantal eigenschappen, waaronder de turbulentie. De eigenschap "
+"``Ruissnelheid`` beweegt het patroon zelf, wat vervolgens bepaalt waar de "
+"ruis de partikels beïnvloedt."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:69
 msgid ""
@@ -57194,16 +57901,22 @@ msgid ""
 "speed to ``(X=1,Y=0,Z=0)`` instead, and the noise pattern moves along the X-"
 "axis."
 msgstr ""
+"Bij een waarde van ``(X=0,Y=0,Z=0)`` beweegt het ruispatroon helemaal niet. "
+"De invloed op partikelbeweging op een bepaald punt blijft hetzelfde. Stel de "
+"snelheid in plaats daarvan in op ``(X=1,Y=0,Z=0)``, en het ruispatroon "
+"beweegt langs de X-as."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:73
 msgid "Turbulence noise speed"
-msgstr ""
+msgstr "Ruissnelheid turbulentie"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:76
 msgid ""
 "Different noise speed values. Left\\: (X=0,Y=0,Z=0), middle\\: "
 "(X=0.5,Y=0.5,Z=0.5), right\\: (X=0,Y=-2,Z=0)."
 msgstr ""
+"Verschillende waarden voor ruissnelheid: Links\\: (X=0,Y=0,Z=0), midden\\: "
+"(X=0.5,Y=0.5,Z=0.5), rechts\\: (X=0,Y=-2,Z=0)."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:78
 msgid ""
@@ -57211,11 +57924,13 @@ msgid ""
 "panning speed. This helps with breaking up visible patterns, especially at "
 "higher panning speeds when repetition becomes noticeable faster."
 msgstr ""
+"De eigenschap ``Ruissnelheid Willekeurig`` voegt wat willekeur toe aan de "
+"pansnelheid van de ruis. Dit helpt om zichtbare patronen op te breken, "
+"vooral bij hogere pansnelheden waar herhaling sneller opvalt."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:83
-#, fuzzy
 msgid "Influence properties"
-msgstr "Knooppunt eigenschappen"
+msgstr "Invloed-eigenschappen"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:85
 msgid ""
@@ -57228,6 +57943,14 @@ msgid ""
 "the turbulence's effect on the particle system :ref:`as described before "
 "<doc_process_material_properties>`."
 msgstr ""
+"De invloed-eigenschappen bepalen hoeveel ieder partikel wordt beïnvloed door "
+"turbulentie. Gebruik ``Invloed Min`` om een minimumwaarde in te stellen en "
+"``Invloed Max`` om een maximumwaarde in te stellen. Als een partikel "
+"verschijnt, wordt de invloed willekeurig gekozen binnen dit bereik. Je kunt "
+"ook een curve opzetten met de eigenschap ``Invloed over Levensduur`` die de "
+"waarde wijzigt over de levensduur van elk partikel. Samen bepalen deze drie "
+"eigenschappen de sterkte van het turbulentie-effect op het partikelsysteem "
+":ref:`zoals hiervoor beschreven <doc_process_material_properties>`."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:92
 msgid ""
@@ -57236,21 +57959,27 @@ msgid ""
 "different values. A stronger influence causes a particle to move faster and "
 "all particles to follow along narrower paths as a result of that."
 msgstr ""
+"Omdat deze eigenschappen de totale invloed van de turbulentie op een "
+"partikelsysteem beïnvloeden, veranderen zowel bewegingsrichting als -"
+"snelheid als je verschillende waardes instelt. Een sterkte invloed zorgt dat "
+"een partikel sneller beweegt en dat alle partikels daardoor langs nauwere "
+"paden lopen."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:96
 msgid "Turbulence influence"
-msgstr ""
+msgstr "Turbulentie-invloed"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:99
 msgid ""
 "Notice how the particle paths are more narrow and less spread out at high "
 "influence values (right)"
 msgstr ""
+"Merk op dat de partikelpaden nauwer zijn en minder uitspreiden bij hogere "
+"invloedswaardes (rechts)"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:102
-#, fuzzy
 msgid "Displacement properties"
-msgstr "Knooppunt eigenschappen"
+msgstr "Verschuivingseigenschappen"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:104
 msgid ""
@@ -57259,6 +57988,11 @@ msgid ""
 "set an upper limit. When a particle spawns, the amount of displacement is "
 "randomly chosen from within this range and multiplied by a random direction."
 msgstr ""
+"Verschuiving verandert de beginpositie van een partikel. Gebruik ``Initial "
+"Displacement Min`` om een ondergrens in te stellen, en ``Initial "
+"Displacement Max`` om een bovengrens in te stellen. Als een partikel "
+"verschijnt, wordt de hoeveelheid verschuiving willekeurig gekozen binnen dit "
+"bereik, en vermenigvuldigd met een willekeurige richting."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:109
 msgid ""
@@ -57266,25 +58000,29 @@ msgid ""
 "shapes from simpler ones. The only difference between the particle systems "
 "in the screenshot below is the value given to the displacement properties."
 msgstr ""
+"Verschuiving is erg nuttig om regelmatige vormen op te breken of om complexe "
+"vormen uit simpele te maken. Het enige verschil tussen de partikelsystemen "
+"in de screenshot hieronder is de waarde van de verschuivingseigenschappen."
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:113
 msgid "Turbulence displacement"
-msgstr ""
+msgstr "Turbulentieverschuiving"
 
 #: ../../docs/tutorials/3d/particles/turbulence.rst:116
 msgid ""
 "No displacement (left), displacement value of 5 (middle), displacement range "
 "[-20, 20] (right)"
 msgstr ""
+"Geen verschuiving (links), verschuivingswaarde van 5 (midden), "
+"verschuivingsbereik [-20, 20] (rechts)"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:4
 msgid "3D Particle attractors"
-msgstr ""
+msgstr "3D Partikelattractoren"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:6
-#, fuzzy
 msgid "Particle attractors"
-msgstr "Partikels"
+msgstr "Partikelattractoren"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:9
 msgid ""
@@ -57296,10 +58034,19 @@ msgid ""
 "them at runtime and change their properties from gameplay code; you can even "
 "animate and combine them for complex attraction effects."
 msgstr ""
+"Partikelattractoren zijn knopen die een kracht toepassen op alle partikels "
+"binnen hun bereik. Ze trekken partikels dichterbij of duwen ze verder weg, "
+"op basis van de richting van die kracht. Er zijn drie typen attractoren: "
+":ref:`class_GPUParticlesAttractorBox3D`, "
+":ref:`class_GPUParticlesAttractorSphere3D` en "
+":ref:`class_GPUParticlesAttractorVectorField3D`. Je kunt ze tijdens runtime "
+"instantiëren en hun eigenschappen veranderen via gameplaycode; je kunt zelfs "
+"ze zelfs animeren en combineren voor complexe aantrekkingseffecten."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:21
 msgid "Particle attractors are not yet implemented for 2D particle systems."
 msgstr ""
+"Partikelattractoren zijn nog niet geïmplementeerd voor 2D partikelsystemen."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:23
 msgid ""
@@ -57308,28 +58055,32 @@ msgid ""
 "for every particle system that needs to react to attractors. Like most "
 "properties in Godot, you can also change this at runtime."
 msgstr ""
+"Het eerste dat je moet doen als je attractoren wilt gebruiken, is de "
+"eigenschap ``Attractor-interactie`` inschakelen op het "
+"ParticleProcessMaterial. Doe dit voor elk partikelsysteem dat moet reageren "
+"op attractoren. Net als de meeste eigenschappen in Godot, kun je dit ook "
+"tijdens runtime veranderen."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:28
 #: ../../docs/tutorials/3d/particles/collision.rst:15
-#, fuzzy
 msgid "Common properties"
-msgstr "Gedeelde licht eigenschappen"
+msgstr "Gedeelde eigenschappen"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:30
-#, fuzzy
 msgid "Common particle attractor properties"
-msgstr "Gedeelde licht eigenschappen"
+msgstr "Gedeelde eigenschappen voor partikel-attractoren"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:34
-#, fuzzy
 msgid "Common attractor properties"
-msgstr "Gedeelde licht eigenschappen"
+msgstr "Gedeelde attractor-eigenschappen"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:36
 msgid ""
 "There are some properties that you can find on all attractors. They're "
 "located in the ``GPUParticlesAttractor3D`` section in the inspector."
 msgstr ""
+"Er zijn een aantal eigenschappen die je op alle attractoren kunt vinden. Ze "
+"staan in de sectie ``GPUParticlesAttractor3D`` in het infopaneel."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:39
 msgid ""
@@ -57337,6 +58088,9 @@ msgid ""
 "pulls particles closer to the attractor's center, while a negative value "
 "pushes them away."
 msgstr ""
+"``Kracht`` bepaalt hoe sterk de attractorkracht is. Een positieve waarde "
+"trekt partikels dichter naar het middelpunt van de attractor, en een "
+"negatieve waarde duwt ze verder weg."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:42
 msgid ""
@@ -57350,10 +58104,19 @@ msgid ""
 "strength will be half of what it is at the center. Different curve shapes "
 "change how fast particles accelerate towards the attractor."
 msgstr ""
+"``Afzwakking`` bepaalt de afzwakking van de kracht binnen de invloedssfeer "
+"van de attractor. Iedere partikel-attractor heeft een grens. De kracht is "
+"het zwakste bij de grens en het sterkst bij het middelpunt. Partikels buiten "
+"de grens worden helemaal niet beïnvloed door de attractor. De "
+"afzwakkingscurve bepaalt hoe de kracht verzwakt over die afstand. Een rechte "
+"lijn betekent dat de kracht evenredig met de afstand is: als een partikel "
+"halverwege tussen de grens en het middelpunt ligt, is de kracht van de "
+"attractor de helft van wat die is in het middelpunt. Verschillende "
+"curvevormen veranderen hoe snel partikels versnellen naar de attractor."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:51
 msgid "Different attractor attenuation curves"
-msgstr ""
+msgstr "Verschillende afzwakkingscurves voor attractoren"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:54
 msgid ""
@@ -57361,6 +58124,9 @@ msgid ""
 "(left), fast at the boundary border and slowly at the center (middle), "
 "slowly at the boundary and fast at the center (right)."
 msgstr ""
+"Variaties in krachttoename: constant over de afstand naar de attractor "
+"(links), snel bij de grens en langzaam bij het middelpunt (midden), langzaam "
+"bij de grens en snel bij het middelpunt (rechts)."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:58
 msgid ""
@@ -57372,16 +58138,25 @@ msgid ""
 "direction by rotating the attractor. If ``Strength`` is negative, particles "
 "are instead pulled along the ``+Z``-axis."
 msgstr ""
+"De eigenschap ``Directionaliteit`` verandert de richting waarin partikels "
+"worden getrokken. Bij een waarde van ``0.0`` is er geen directionaliteit, "
+"wat betekent dat partikels naar het middelpunt van de attractor worden "
+"getrokkken. Bij ``1.0`` is de attractor volledig directionaal, wat betekent "
+"dat partikels langs de lokale ``-Z``-as van de attractor worden getrokken. "
+"Je kunt de globale richting veranderen door de attractor te roteren. Als "
+"``Kracht`` negatief is, worden partikels juist langs de ``+Z``-as getrokken."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:65
 msgid "Different attractor directionality values"
-msgstr ""
+msgstr "Verschillende waardes voor attractor-directionaliteit"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:68
 msgid ""
 "No directionality (left) vs. full directionality (right). Notice how the "
 "particles move along the attractor's local Z-axis."
 msgstr ""
+"Geen directionaliteit (links) vs. volledige directionaliteit (rechts). Merk "
+"op dat partikels langs de lokale Z-as van de attractor bewegen."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:71
 msgid ""
@@ -57391,18 +58166,23 @@ msgid ""
 "attractor if at least one of the system's visibility layers is enabled in "
 "the attractor's cull mask."
 msgstr ""
+"De eigenschap ``Cullmasker`` bepaalt welke partikelsystemen worden beïnvloed "
+"door een attractor, gebaseerd op de :ref:`zichtbaarheidslagen "
+"<class_VisualInstance3D>` van ieder systeem. Een attractor heeft alleen "
+"effect op een partikelsysteem als minstens één van de zichtbaarheidslagen "
+"van het systeem is ingeschakeld in het cullmasker van de attractor."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:77
 msgid "Box attractors"
-msgstr ""
+msgstr "Doos-attractoren"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:79
 msgid "Particle attractor box"
-msgstr ""
+msgstr "Partikel-attractordoos"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:83
 msgid "Box attractor in the node list"
-msgstr ""
+msgstr "Doos-attractor in de knopenlijst"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:85
 msgid ""
@@ -57411,6 +58191,11 @@ msgid ""
 "of its bounds, so a value of ``(X=1.0,Y=1.0,Z=1.0)`` creates a box with an "
 "influence region that is 2 meters wide on each side."
 msgstr ""
+"Doos-attractoren hebben een doosvormige invloedsregio. Je bestuurt de "
+"grootte met de eigenschap ``Omvang``. De omvang van een doos meet altijd de "
+"helft van de zijden van de buitengrens, dus een waarde van ``"
+"(X=1.0,Y=1.0,Z=1.0)`` maakt een doos met een invloedsregio die 2 meter breed "
+"is langs iedere kant."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:89
 msgid ""
@@ -57419,29 +58204,34 @@ msgid ""
 "animate the box position or attach it to a moving node for more dynamic "
 "effects."
 msgstr ""
+"Om een doos-attractor aan te maken, voeg je een nieuwe kindknoop toe aan je "
+"scène en selecteer je ``GPUParticlesAttractorBox3D`` uit de lijst van "
+"beschikbare knopen. Je kunt de doospositie animeren of deze aan een "
+"bewegende knoop hangen voor dynamische effecten."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:93
 msgid "Box attractor parts particle field"
-msgstr ""
+msgstr "Doos-attractor splitst partikelveld"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:96
 msgid ""
 "A box attractor with a negative strength value parts a particle field as it "
 "moves through it."
 msgstr ""
+"Een doos-attractor met een negatieve krachtwaarde splitst een partikelveld "
+"wanneer het er doorheen beweegt."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:99
-#, fuzzy
 msgid "Sphere attractors"
-msgstr "Operatoren"
+msgstr "Bol-attractoren"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:101
 msgid "Particle attractor sphere"
-msgstr ""
+msgstr "Partikel-attractorbol"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:105
 msgid "Sphere attractor in the node list"
-msgstr ""
+msgstr "Bol-attractor in de knopenlijst"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:107
 msgid ""
@@ -57452,6 +58242,12 @@ msgid ""
 "elongated shapes, you have to change its ``Scale`` in the attractor's "
 "``Node3D`` section."
 msgstr ""
+"Bol-attractoren hebben een bolvormige invloedsregio. Je bepaalt de grootte "
+"met de eigenschap ``Radius``. Waar doos-attractoren geen perfecte kubussen "
+"hoeven te zijn, zijn bol-attractoren wel altijd bollen: je kunt de breedte "
+"niet onafhankelijk van de hoogte instellen. Als je een bol-attractor wilt "
+"gebruiken voor uitgerekte vormen, moet je de ``Schaal`` veranderen in de "
+"``Node3D``-sectie van de attractor."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:112
 msgid ""
@@ -57460,29 +58256,34 @@ msgid ""
 "animate the sphere position or attach it to a moving node for more dynamic "
 "effects."
 msgstr ""
+"Om een bol-attractor te maken, voeg je een nieuwe kindknoop toe aan je scène "
+"en selecteer je ``GPUParticlesAttractorSphere3D`` uit de lijst van "
+"beschikbare knopen. Je kunt de bolpositie animeren of aan een bewegende "
+"knoop hangen voor dynamische effecten."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:116
 msgid "Sphere attractor parts particle field"
-msgstr ""
+msgstr "Bol-attractor splitst partikelveld"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:119
 msgid ""
 "A sphere attractor with a negative strength value parts a particle field as "
 "it moves through it."
 msgstr ""
+"Een bol-attractor met een negatieve krachtwaarde splitst een partikelveld "
+"wanneer het er doorheen beweegt."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:122
-#, fuzzy
 msgid "Vector field attractors"
-msgstr "Vectoroperaties"
+msgstr "Vectorveld-attractoren"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:124
 msgid "Particle attractor vector field"
-msgstr ""
+msgstr "Partikel-attractor-vectorveld"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:128
 msgid "Vector field attractor in the node list"
-msgstr ""
+msgstr "Vectorveld-attractor in de knopenlijst"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:130
 msgid ""
@@ -57492,6 +58293,11 @@ msgid ""
 "can be completely random or aligned in a way that forms distinct patterns "
 "and paths."
 msgstr ""
+"Een vectorveld is een 3D gebied dat vectoren bevat, geordend in een raster. "
+"De rasterdichtheid bepaalt hoeveel vectoren er zijn en hoe ver ze uit elkaar "
+"liggen. Iedere vector in een vectorveld wijst in een specifieke richting. "
+"Dit kan volledig willekeurig zijn of uitgelijnd op een manier die duidelijke "
+"patronen en paden vormt."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:135
 msgid ""
@@ -57500,6 +58306,11 @@ msgid ""
 "to the next vector in the field, it changes direction to match that vector's "
 "direction. The particle's speed depends on the vector's length."
 msgstr ""
+"Als partikels interacteren met een vectorveld, verandert hun "
+"bewegingsrichting, zodat die overeenkomt met de dichtstbijzijnde vector in "
+"het veld. Wanneer een partikel de volgende vector in het veld nadert, "
+"verandert het van richting, zodat het overeenkomt met de richting van die "
+"vector. De partikelsnelheid hangt af van de lengte van de vector."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:139
 msgid ""
@@ -57510,12 +58321,21 @@ msgid ""
 "<class_Texture3D>` where every pixel represents a vector with the pixel's "
 "color interpreted as the vector's direction and size."
 msgstr ""
+"Net als doos-attractoren hebben vectorveld-attractoren een doosvormige "
+"invloedsregio. Je bepaalt de grootte met de eigenschap ``Omvang``, waarbij "
+"een waarde van ``(X=1.0,Y=1.0,Z=1.0)`` een doos maakt met een invloedsregio "
+"die 2 meter is langs elke zijde. De eigenschap ``Texture`` neemt een "
+":ref:`3D texture <class_Texture3D>` waarvan iedere pixel staat voor een "
+"vector, waarbij de pixelkleur wordt geïnterpreteerd als de richting en "
+"grootte van de vector."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:146
 msgid ""
 "When a texture is used as a vector field, there are two types of conversion "
 "you need to be aware of:"
 msgstr ""
+"Als een texture wordt gebruikt als vectorveld, zijn er twee soorten "
+"conversie waar je je van bewust moet zijn:"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:148
 msgid ""
@@ -57525,6 +58345,12 @@ msgid ""
 "the vector field attractor because ``+Y`` points down in the texture UV "
 "space, but up in Godot's world space."
 msgstr ""
+"De texturecoördinaten worden geprojecteerd naar het bereik van de attractor. "
+"De afbeelding hieronder toont welke delen van de texture overeen komen met "
+"welke delen van het volume van het vectorveld. Bijvoorbeeld, de onderste "
+"helft van de texture beïnvloedt de bovenste helft van de vectorveld-"
+"attractor, omdat ``+Y`` naar beneden wijst in de UV-ruimte van de vector, "
+"maar omhoog in de wereldruimte van Godot."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:152
 msgid ""
@@ -57535,10 +58361,17 @@ msgid ""
 "``(R=1,G=1,B=0)`` maps to the vector ``(X=1,Y=1,Z=-1)`` while a neutral gray "
 "``(R=0.5,G=0.5,B=0.5)`` results in no movement at all."
 msgstr ""
+"De kleurwaardes van pixels worden geprojecteerd naar richtingsvectoren in de "
+"ruimte. De afbeelding hieronder geeft een overzicht. Omdat partikels in twee "
+"richtingen kunnen bewegen langs iedere as, staat de onderste helft van het "
+"kleurbereik voor negatieve richtingswaardes, en de bovenste helft voor "
+"positieve richtingswaardes. Dus een gele pixel ``(R=1,G=1,B=0)`` wordt "
+"omgezet naar de vector ``(X=1,Y=1,Z=-1)``, en neutraal grijs ``"
+"(R=0.5,G=0.5,B=0.5)`` geeft helemaal geen beweging."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:158
 msgid "Mapping from texture to vector field"
-msgstr ""
+msgstr "Projectie van texture naar vectorveld"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:161
 msgid ""
@@ -57547,6 +58380,10 @@ msgid ""
 "nodes. You can animate the attractor's position or attach it to a moving "
 "node for more dynamic effects."
 msgstr ""
+"Om een vectorveld-attractor te maken, voeg je een nieuwe kindknoop toe aan "
+"je scène en selecteer je ``GPUParticlesAttractorVectorField3D`` uit de lijst "
+"van beschikbare knopen. Je kunt de attractorpositie animeren of aan een "
+"bewegende knoop hangen voor dynamische effecten."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:167
 msgid ""
@@ -57555,10 +58392,14 @@ msgid ""
 "The Color Ramp can be modified to adjust how much each coordinate is "
 "affected by the vector field."
 msgstr ""
+"Als je geen externe tools hebt om textures voor vectorvelden te maken, kun "
+"je een NoiseTexture3D met een Kleurovergang eraan gekoppeld gebruiken als "
+"veldtexture. De Kleurovergang kan worden aangepast om te bepalen hoeveel "
+"iedere coördinaat wordt beïnvloed door het vectorveld."
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:172
 msgid "Vector field attractor in a field of particles"
-msgstr ""
+msgstr "Vectorveld-attractor in een veld van partikels"
 
 #: ../../docs/tutorials/3d/particles/attractors.rst:175
 msgid ""
@@ -57566,16 +58407,17 @@ msgid ""
 "attractor. :download:`Click here to download the 3D texture <img/"
 "particle_vector_field_16x16x16.bmp>`."
 msgstr ""
+"Twee partikelsystemen worden beïnvloed door dezelfde vectorveld-attractor. "
+":download:`Klik hier om de 3D texture te downloaden <img/"
+"particle_vector_field_16x16x16.bmp>`."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:4
-#, fuzzy
 msgid "3D Particle collisions"
-msgstr "Voorbereiding voor botsingen"
+msgstr "3D partikelbotsingen"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:6
-#, fuzzy
 msgid "Particle collisions"
-msgstr "Toon collision shapes"
+msgstr "Partikelbotsingen"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:9
 msgid ""
@@ -57586,22 +58428,29 @@ msgid ""
 "them: :ref:`class_GPUParticlesCollisionBox3D`, :ref:`class_GPUParticlesCollisionSphere3D`, :ref:`class_GPUParticlesCollisionSDF3D`, "
 "and :ref:`class_GPUParticlesCollisionHeightField3D`."
 msgstr ""
+"Omdat GPU-partikels volledig op de GPU worden verwerkt, hebben ze geen "
+"toegang tot de fysieke wereld van de game. Als je partikels moeten botsen "
+"met de omgeving, moet je partikelbotsingsknopen opzetten. Daar zijn er vier "
+"van: :ref:`class_GPUParticlesCollisionBox3D`, "
+":ref:`class_GPUParticlesCollisionSphere3D`, "
+":ref:`class_GPUParticlesCollisionSDF3D` en "
+":ref:`class_GPUParticlesCollisionHeightField3D`."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:17
-#, fuzzy
 msgid "Common particle collision properties"
-msgstr "Gedeelde licht eigenschappen"
+msgstr "Gedeelde eigenschappen voor partikelbotsing"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:21
-#, fuzzy
 msgid "Common collision properties"
-msgstr "Gedeelde licht eigenschappen"
+msgstr "Gedeelde eigenschappen voor botsing"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:23
 msgid ""
 "There are some properties that you can find on all collision nodes. They're "
 "located in the ``GPUParticlesCollision3D`` section in the inspector."
 msgstr ""
+"Er zijn een paar eigenschappen die je op alle botsingsknopen kunt vinden. Ze "
+"staan in de sectie ``GPUParticlesCollision3D`` in het infopaneel."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:26
 msgid ""
@@ -57611,21 +58460,23 @@ msgid ""
 "only if at least one of the system's visibility layers is enabled in the "
 "collider's cull mask."
 msgstr ""
+"De eigenschap ``Cullmasker`` bepaalt welke partikelsystemen worden beïnvloed "
+"door een botsingsknoop, gebaseerd op de :ref:`zichtbaarheidslagen "
+"<class_VisualInstance3D>` van elk systeem. Een partikelsysteem botst alleen "
+"met een botsingsknoop als minstens één van de zichtbaarheidslagen van het "
+"systeem is ingeschakeld in het cullmasker van de botser."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:32
-#, fuzzy
 msgid "Box collision"
-msgstr "Toon collision shapes"
+msgstr "Doosbotsing"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:34
-#, fuzzy
 msgid "Particle collision box"
-msgstr "Toon collision shapes"
+msgstr "Partikelbotsingsdoos"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:38
-#, fuzzy
 msgid "Box collision in the node list"
-msgstr "Toon collision shapes"
+msgstr "Doosbotsing in de knopenlijst"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:40
 msgid ""
@@ -57635,6 +58486,12 @@ msgid ""
 "that is 2 meters wide on each side. Box collision nodes are useful for "
 "simulating floor and wall geometry that particles should collide against."
 msgstr ""
+"Doos-botsingsknopen hebben de vorm van een massieve, rechthoekige doos. Je "
+"bepaalt de grootte met de eigenschap ``Omvang``. De omvang van een doos meet "
+"altijd de helft van de zijden van de buitengrens, dus een waarde van ``"
+"(X=1.0,Y=1.0,Z=1.0)`` maakt een doos met een invloedsregio die 2 meter breed "
+"is langs iedere kant. Doos-botsingsknopen zijn nuttig om vloer- en "
+"muurgeometrie waartegen partikels moeten botsen, te simuleren."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:45
 msgid ""
@@ -57643,29 +58500,30 @@ msgid ""
 "can animate the box position or attach it to a moving node for more dynamic "
 "effects."
 msgstr ""
+"Om een doos-botsingsknoop te maken, voeg je een kindknoop toe aan je scène "
+"en selecteer je ``GPUParticlesCollisionBox3D`` uit de lijst van beschikbare "
+"knopen. Je kunt de doospositie animeren of deze aan een bewegende knoop "
+"hangen voor dynamische effecten."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:49
-#, fuzzy
 msgid "Box collision with particle systems"
-msgstr "2D particle systems"
+msgstr "Doosbotsing met partikelsystemen"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:52
 msgid "Two particle systems collide with a box collision node"
-msgstr ""
+msgstr "Twee partikelsystemen botsen met een doos-botsingsknoop"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:55
-#, fuzzy
 msgid "Sphere collision"
-msgstr "Voorbereiding voor botsingen"
+msgstr "Bolbotsing"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:57
-#, fuzzy
 msgid "Particle collision sphere"
-msgstr "Toon collision shapes"
+msgstr "Partikelbotsingsbol"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:61
 msgid "Sphere collision in the node list"
-msgstr ""
+msgstr "Bolbotsing in de knopenlijst"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:63
 msgid ""
@@ -57675,6 +58533,11 @@ msgid ""
 "you want to set width independently from height, you have to change the "
 "``Scale`` property in the ``Node3D`` section."
 msgstr ""
+"Bol-botsingsknopen hebben de vorm van een massieve bol. Je bepaalt de "
+"grootte met de eigenschap ``Radius``. Waar doos-botsingsknopen geen perfecte "
+"kubussen hoeven te zijn, zijn bol-attractoren wel altijd bollen. Als je de "
+"breedte onafhankelijk van de hoogte wilt instellen, moet je de eigenschap "
+"``Schaal`` veranderen in de ``Node3D``-sectie."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:68
 msgid ""
@@ -57683,28 +58546,30 @@ msgid ""
 "You can animate the sphere's position or attach it to a moving node for more "
 "dynamic effects."
 msgstr ""
+"Om een bol-botsingsknoop te maken, voeg je een kindknoop toe aan je scène en "
+"selecteer je ``GPUParticlesCollisionSphere3D`` uit de lijst van beschikbare "
+"knopen. Je kunt de bolpositie animeren of deze aan een bewegende knoop "
+"hangen voor dynamische effecten."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:72
 msgid "Sphere collision with particle systems"
-msgstr ""
+msgstr "Bolbotsing met partikelsystemen"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:75
 msgid "Two particle systems collide with a sphere collision node"
-msgstr ""
+msgstr "Twee partikelsystemen botsen met een bol-botsingsknoop"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:78
-#, fuzzy
 msgid "Height field collision"
-msgstr "Voorbereiding voor botsingen"
+msgstr "Hoogteveldbotsing"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:80
-#, fuzzy
 msgid "Particle collision height field"
-msgstr "Toon collision shapes"
+msgstr "Partikelbotsing hoogteveld"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:84
 msgid "Height field collision in the node list"
-msgstr ""
+msgstr "Hoogteveldbotsing in de knopenlijst"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:86
 msgid ""
@@ -57716,6 +58581,14 @@ msgid ""
 "and react to changes in the level. Different settings for the height field "
 "density offer a wide range of performance adjustments."
 msgstr ""
+"Hoogteveld-partikelbotsing is erg nuttig voor grote buitengebieden die "
+"moeten botsen met partikels. Tijdens runtime maakt de knoop een hoogteveld "
+"uit alle meshes binnen diens bereik die overeenkomen met het cullmasker. "
+"Partikels botsen tegen de mesh die dit hoogteveld representeert. Omdat de "
+"generatie van het hoogteveld dynamisch wordt gedaan, kan het de "
+"spelerscamera volgen en reageren op veranderingen in het level. "
+"Verschillende instellingen voor de dichtheid van het hoogteveld bieden een "
+"breed scala aan prestatie-aanpassingen."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:92
 msgid ""
@@ -57723,6 +58596,9 @@ msgid ""
 "and select ``GPUParticlesCollisionHeightField3D`` from the list of available "
 "nodes."
 msgstr ""
+"Om een hoogteveld-botsingsknoop te maken, voeg je een nieuwe kindkoop toe "
+"aan je scène en selecteer je ``GPUParticlesCollisionHeightField3D`` uit de "
+"lijst van beschikbare knopen."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:95
 msgid ""
@@ -57732,6 +58608,11 @@ msgid ""
 "each side. Anything outside of the node's extents is ignored for height "
 "field creation."
 msgstr ""
+"Een hoogteveld-botsingsknoop heeft de vorm van een doos. Je bepaalt de "
+"grootte met de eigenschap ``Omvang``. De omvang meet altijd de helft van de "
+"zijden van de buitengrens, dus een waarde van ``(X=1.0,Y=1.0,Z=1.0)`` maakt "
+"een doos die 2 meter breed is langs iedere kant. Alles buiten de omvang van "
+"de knoop wordt genegeerd voor de creatie van het hoogteveld."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:99
 msgid ""
@@ -57741,15 +58622,20 @@ msgid ""
 "geometry or get stuck in the air during collision events. They might also "
 "ignore some smaller meshes completely."
 msgstr ""
+"De eigenschap ``Resolutie`` bepaalt hoe gedetailleerd het hoogteveld is. Een "
+"lagere resolutie presteert sneller, ten koste van nauwkeurigheid. Als de "
+"resolutie van het hoogteveld laag is, kan het eruit zien alsof partikels de "
+"level-geometrie penetreren of blijven steken in de lucht bij "
+"botsingsgebeurtenissen. Ze kunnen ook kleinere meshes volledig negeren."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:103
 msgid "Height field resolutions"
-msgstr ""
+msgstr "Hoogteveldresoluties"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:106
 msgid ""
 "At low resolutions, height field collision misses some finer details (left)"
-msgstr ""
+msgstr "Bij lage resoluties mist hoogteveldbotsing wat kleinere details (links)"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:108
 msgid ""
@@ -57761,6 +58647,13 @@ msgid ""
 "to refresh every frame. This comes with a cost to performance and should "
 "only be used when necessary."
 msgstr ""
+"De eigenschap ``Bijwerkmodus`` bepaalt wanneer het hoogteveld opnieuw wordt "
+"aangemaakt uit de meshes binnen diens bereik. Stel dit in op ``When Moved`` "
+"om het alleen te laten verversen als het beweegt. Dit presteert goed en is "
+"geschikt voor statische scènes die niet vaak veranderen. Als je partikels "
+"moet laten botsen met dynamische objecten die vaak van positie veranderen, "
+"kun je ``Always`` selecteren om ieder frame te verversen. Dit heeft "
+"prestatiekosten en kan het beste alleen worden gebruikt indien nodig."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:116
 msgid ""
@@ -57768,6 +58661,10 @@ msgid ""
 "Moved``, it is the *height field node* whose movement triggers an update. "
 "The height field is not updated when one of the meshes inside it moves."
 msgstr ""
+"Het is belangrijk om te onthouden dat wanneer ``Bijwerkmodus`` is ingesteld "
+"op ``When Moved``, het de *hoogteveldknoop* is waarvan de beweging een "
+"update in gang zet. Het hoogteveld wordt niet bijgewerkt als een van de "
+"meshes erbinnen beweegt."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:119
 msgid ""
@@ -57777,26 +58674,31 @@ msgid ""
 "around the player while not wasting performance on regions that are out of "
 "sight or too far away."
 msgstr ""
+"De eigenschap ``Camera Volgen Ingeschakeld`` laat het hoogteveld de huidige "
+"camera volgen indien ingeschakeld. Het wordt dan bijgewerkt als de camera "
+"beweegt. Deze eigenschap kan worden gebruikt om te zorgen dat er altijd "
+"partikelbotsing rondom de speler is, en er tegelijkertijd geen prestaties "
+"worden verspild op regio's die uit zicht of te ver weg zijn."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:124
-#, fuzzy
 msgid "SDF collision"
-msgstr "Voorbereiding voor botsingen"
+msgstr "SDF-botsing"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:128
 msgid ""
 "Particle SDF collision is only supported in the Forward+ and Mobile "
 "renderers, not Compatibility."
 msgstr ""
+"Partikel-SDF-botsing wordt alleen ondersteund in de Forward+- en Mobile-"
+"renderers, niet Compatibility."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:131
-#, fuzzy
 msgid "Particle collision SDF"
-msgstr "Toon collision shapes"
+msgstr "Partikelbotsing SDF"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:135
 msgid "SDF collision in the node list"
-msgstr ""
+msgstr "SDF-botsing in de knopenlijst"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:137
 msgid ""
@@ -58361,9 +59263,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:219
-#, fuzzy
 msgid "Min Section Length"
-msgstr "Tekenreeks/Tekst lengte"
+msgstr "Min Sectielengte"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:221
 msgid ""
@@ -74974,9 +75875,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:220
-#, fuzzy
 msgid "**Materials**"
-msgstr "**particle_trails**"
+msgstr "**Materialen**"
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:222
 msgid ""
@@ -109788,19 +110688,16 @@ msgid "Godot provides the following primitive collision shape types:"
 msgstr ""
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:33
-#, fuzzy
 msgid ":ref:`class_RectangleShape2D`"
-msgstr ":ref:`Shaders <doc_shaders>`"
+msgstr ":ref:`class_RectangleShape2D`"
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:34
-#, fuzzy
 msgid ":ref:`class_CircleShape2D`"
-msgstr ":ref:`Shaders <doc_shaders>`"
+msgstr ":ref:`class_CircleShape2D`"
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:35
-#, fuzzy
 msgid ":ref:`class_CapsuleShape2D`"
-msgstr ":ref:`Shaders <doc_shaders>`"
+msgstr ":ref:`class_CapsuleShape2D`"
 
 #: ../../docs/tutorials/physics/collision_shapes_2d.rst:36
 #, fuzzy
@@ -131291,11 +132188,11 @@ msgstr "Wiskunde"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:130
 msgid "angle_difference"
-msgstr "hoek_verschil"
+msgstr "angle_difference"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:130
 msgid "Mathf.AngleDifference"
-msgstr ""
+msgstr "Mathf.AngleDifference"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:131
 msgid "asin"
@@ -131433,14 +132330,12 @@ msgid "cubic_interpolate"
 msgstr ""
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:148
-#, fuzzy
 msgid "Mathf.CubicInterpolate"
-msgstr "Fysica"
+msgstr "Mathf.CubicInterpolate"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:149
-#, fuzzy
 msgid "cubic_interpolate_angle"
-msgstr "Verwerker"
+msgstr "cubic_interpolate_angle"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:149
 msgid "Mathf.CubicInterpolateAngle"
@@ -131460,7 +132355,7 @@ msgstr ""
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:151
 msgid "Mathf.CubicInterpolateAngleInTime"
-msgstr ""
+msgstr "Mathf.CubicInterpolateAngleInTime"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:152
 msgid "db_to_linear"
@@ -131650,7 +132545,7 @@ msgstr "lerp_angle"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:174
 msgid "Mathf.LerpAngle"
-msgstr ""
+msgstr "Mathf.LerpAngle"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:175
 msgid "lerpf"

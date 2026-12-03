@@ -322,12 +322,13 @@
 # Samuel Ordás Antoñanzas <samuelordant@gmail.com>, 2026.
 # Samuel Ordás Antoñanzas <samuelordant@users.noreply.hosted.weblate.org>, 2026.
 # Ivanna B <ivo@users.noreply.hosted.weblate.org>, 2026.
+# Jean Asanza <alllternate@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-11-24 23:54+0100\n"
-"PO-Revision-Date: 2026-11-24 22:34+0000\n"
+"PO-Revision-Date: 2026-12-03 06:06+0000\n"
 "Last-Translator: Samuel Ordás Antoñanzas "
 "<samuelordant@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/godot-engine/"
@@ -337,7 +338,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -1451,10 +1452,10 @@ msgid ""
 "requiring re-rasterization. Multi-channel usage makes SDF fonts scale down "
 "to lower sizes better compared to monochrome SDF fonts."
 msgstr ""
-"Las fuentes signed distance field se pueden escalar a cualquier resolución "
-"sin volver a rasterizarlas. Utilizar múltiples canales hace que las fuentes "
-"SDF escalen mejor a tamaños más pequeños en comparación con las fuentes SDF "
-"monocromáticas."
+"Las fuentes de campo de distancia con signo (SDF) pueden escalar a cualquier "
+"resolución sin volver a rasterizarlas. Utilizar múltiples canales hace que "
+"las fuentes SDF escalen mejor a tamaños más pequeños en comparación con las "
+"fuentes SDF monocromáticas."
 
 #: ../../docs/about/list_of_features.rst:183
 msgid ""
@@ -1895,8 +1896,8 @@ msgid ""
 "Optionally supports baking a shadowmask for distant static directional "
 "shadows."
 msgstr ""
-"Permite, de forma opcional, generar (bakear) una máscara de sombras "
-"(shadowmask) para las sombras direccionales estáticas distantes."
+"Permite, de forma opcional, procesa una máscara de sombras para las sombras "
+"direccionales estáticas distantes."
 
 #: ../../docs/about/list_of_features.rst:300
 msgid ""
@@ -2472,7 +2473,7 @@ msgid ""
 "torus, ribbon, tube."
 msgstr ""
 "Mallas integradas: cubo, cilindro/cono, (semi)esfera, prisma, plano, quad, "
-"toro, cinta, tubo."
+"toroide, cinta, tubo."
 
 #: ../../docs/about/list_of_features.rst:457
 msgid ":ref:`GridMaps <doc_using_gridmaps>` for 3D tile-based level design."
@@ -2787,7 +2788,7 @@ msgstr "Reproducción posicional y no posicional en 2D y 3D."
 
 #: ../../docs/about/list_of_features.rst:566
 msgid "Optional Doppler effect in 2D and 3D."
-msgstr "Effecto doppler 2D y 3D opcional."
+msgstr "Effecto Doppler 2D y 3D opcional."
 
 #: ../../docs/about/list_of_features.rst:568
 msgid ""
@@ -3510,7 +3511,7 @@ msgstr "Botones."
 
 #: ../../docs/about/list_of_features.rst:783
 msgid "Checkboxes, check buttons, radio buttons."
-msgstr "Casillas de cheque, botones de cheque, botones de selección."
+msgstr "Casillas de verificación, botones de casilla, botones de opción."
 
 #: ../../docs/about/list_of_features.rst:784
 msgid ""
@@ -5380,9 +5381,9 @@ msgid ""
 "folder), so you don't accidentally move it and break the shortcut in the "
 "future."
 msgstr ""
-"Mueve el archivo ejecutable de Godot a una localización definitiva (por "
-"ejemplo fuera de tu directorio de descargas), de esta forma después nunca lo "
-"moverás accidentalmente y romperás los accesos directos en el futuro."
+"Mueve el archivo ejecutable de Godot a una ubicación permanente (por "
+"ejemplo, fuera de tu carpeta de descargas), de esta forma no lo moverás "
+"accidentalmente y romperás los accesos directos en el futuro."
 
 #: ../../docs/about/faq.rst:278
 msgid ""
@@ -6541,6 +6542,8 @@ msgid ""
 "This article describes Godot's versioning scheme and release policy, as of "
 "today."
 msgstr ""
+"Este articulo describe el esquema de versiones y política de lanzamiento de "
+"Godot, a día hoy."
 
 #: ../../docs/about/release_policy.rst:10
 msgid ""
@@ -6549,21 +6552,25 @@ msgid ""
 "release policy will be announced on the `Godot blog <https://godotengine.org/"
 "blog/>`__."
 msgstr ""
+"No esperamos cambiar esta política en un futuro cercano, aunque cada versión "
+"podría tener pequeños cambios en la practica. Los cambios mayores en nuestra "
+"política serán anunciados en el `blog de Godot <https://godotengine.org/"
+"blog/>`__."
 
 #: ../../docs/about/release_policy.rst:15
 msgid "Godot versioning"
 msgstr "Versionado de Godot"
 
 #: ../../docs/about/release_policy.rst:17
-#, fuzzy
 msgid ""
 "Godot loosely follows `Semantic Versioning <https://semver.org/>`__ with a "
 "``major.minor.patch`` versioning system, albeit an interpretation more "
 "suitable for Godot's development and users:"
 msgstr ""
-"Godot sigue vagamente `Semantic Versioning <https://semver.org/>`__ con un "
-"sistema de versionado ``mayor.menor.parche``, aunque con una interpretación "
-"de cada término adaptada a la complejidad de un motor de juego:"
+"Godot sigue de manera flexible `Versionado Semántico <https://semver.org/>"
+"`__ con un sistema de versiones ``mayor.menor.parche``, aunque con una "
+"interpretación de cada término más adecuada para el desarrollo de Godot y "
+"sus usuarios:"
 
 #: ../../docs/about/release_policy.rst:21
 msgid ""
@@ -6572,6 +6579,10 @@ msgid ""
 "version might require substantial effort from you to change your project "
 "files."
 msgstr ""
+"La versión ``principal`` (por ejemplo, \"Godot 4\") se incrementa cuando "
+"rompemos la compatibilidad y removemos funcionalidades obsoletas. Actualizar "
+"a una nueva versión principal podría requerir un esfuerzo sustancial de tu "
+"parte al modificar los archivos de tu proyecto."
 
 #: ../../docs/about/release_policy.rst:25
 #, fuzzy
@@ -6591,6 +6602,9 @@ msgid ""
 "fix that unblocks substantially more projects than it breaks compatibility "
 "for."
 msgstr ""
+"La excepción sucede cuando romper la compatibilidad es necesario para una "
+"modificación o corrección que desbloquea una cantidad de proyectos mas de "
+"los que rompe compatibilidad."
 
 #: ../../docs/about/release_policy.rst:31
 #, fuzzy
@@ -6608,6 +6622,8 @@ msgstr ""
 #: ../../docs/about/release_policy.rst:37
 msgid "Features marked as ``experimental`` can change at any time."
 msgstr ""
+"Características marcadas como ``experimentales`` puede cambiar en cualquier "
+"momento."
 
 #: ../../docs/about/release_policy.rst:42
 msgid "Which version should I use for a new project?"
@@ -6617,6 +6633,8 @@ msgstr "¿Qué versión debería usar para un proyecto nuevo?"
 msgid ""
 "We recommend using the newest stable version of Godot 4 for new projects."
 msgstr ""
+"Recomendamos usar la versión estable mas reciente de Godot 4 para nuevos "
+"proyectos."
 
 #: ../../docs/about/release_policy.rst:46
 msgid ""
@@ -6624,6 +6642,9 @@ msgid ""
 "than Godot 4, and will likely stop receiving support long before Godot 4 "
 "does."
 msgstr ""
+"Godot 3 sigue siendo soportado, pero recibe menos correcciones de errores y "
+"menos características nuevas que Godot 4, y es probable que deje de recibir "
+"soporte mucho antes que Godot 4."
 
 #: ../../docs/about/release_policy.rst:52
 #, fuzzy
@@ -6674,9 +6695,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/about/release_policy.rst:78
-#, fuzzy
 msgid "Can I use deprecated features?"
-msgstr "Características de C#"
+msgstr "¿Puedo usar funcionalidades obsoletas?"
 
 #: ../../docs/about/release_policy.rst:80
 msgid ""
@@ -13202,9 +13222,9 @@ msgid ""
 "*length* to ``1``, then multiply by the desired speed. This means no more "
 "fast diagonal movement."
 msgstr ""
-"Podemos prevenir eso *normalizando* ``velocity``, lo que significa que su "
-"*longitud* será ``1``, y multiplicando por la velocidad total deseada. Esto "
-"hará que el movimiento diagonal no sea más rápido."
+"Podemos prevenir eso *normalizando* la velocidad, lo que significa que su "
+"*longitud* será ``1``, y luego multiplicando por la velocidad total deseada. "
+"Esto hará que el movimiento diagonal no sea más rápido."
 
 #: ../../docs/getting_started/first_2d_game/03.coding_the_player.rst:212
 msgid ""
@@ -16398,8 +16418,8 @@ msgid ""
 "In this part, we're going to spawn monsters along a path randomly. By the "
 "end, you will have monsters roaming the game board."
 msgstr ""
-"En esta parte, generaremos monstruos aleatoriamente según la ruta. Cuando "
-"termines, tendrás monstruos vagando la tablero."
+"En esta parte, generaremos monstruos aleatoriamente según una ruta. Cuando "
+"termines, tendrás monstruos vagando por el tablero."
 
 #: ../../docs/getting_started/first_3d_game/05.spawning_mobs.rst:11
 msgid ""
@@ -18204,8 +18224,8 @@ msgid ""
 msgstr ""
 "Incluimos una banda sonora en el directorio ``art/``, llamada ``House In a "
 "Forest Loop.ogg``. Haz clic y arrástrala hasta la propiedad *Stream* en el "
-"*Inspector*. Además, activa *Autoplay* para que la música se reproduzca "
-"automáticamente al inicio del juego."
+"*Inspector*. Además, activa *Reproducción automática* para que la música se "
+"reproduzca automáticamente al inicio del juego."
 
 #: ../../docs/getting_started/first_3d_game/08.score_and_replay.rst:324
 msgid "Save the scene as ``music_player.tscn``."
@@ -25121,9 +25141,9 @@ msgid ""
 "lines to the next line. Note that this is just a visual change and no new "
 "linebreaks are added."
 msgstr ""
-"**Activar ajuste de línea**: Desactiva la barra de desplazamiento horizontal "
-"ajustando las líneas largas a la siguiente. Ten en cuenta que esto es solo "
-"un cambio visual y no se añaden saltos de línea."
+"**Alternar ajuste de línea**: Desactiva la barra de desplazamiento "
+"horizontal ajustando las líneas largas a la siguiente. Ten en cuenta que "
+"esto es solo un cambio visual y no se añaden saltos de línea."
 
 #: ../../docs/tutorials/editor/script_editor.rst:249
 msgid ""
@@ -26079,13 +26099,12 @@ msgid "Accessing the Game embedding main screen"
 msgstr "Acceso a la pantalla principal de incrustación del juego"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:24
-#, fuzzy
 msgid ""
 "Once on the Game main screen, configure the embedding mode using the options "
 "on the right of the Game bar."
 msgstr ""
-"Para separar el editor de shaders en su propia ventana, haz clic en el botón "
-"correspondiente en la esquina superior derecha del editor de shaders:"
+"Una vez en la pantalla principal del panel Juego, configura el modo de "
+"integración mediante las opciones situadas a la derecha de la barra Juego."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:26
 #: ../../docs/tutorials/editor/game_embedding.rst:30
@@ -26140,13 +26159,12 @@ msgid "Embedded window sizing"
 msgstr "Dimensionamiento de ventanas empotradas"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:47
-#, fuzzy
 msgid ""
 "The size of the embedded window can be configured using the dropdown menu on "
 "the right of the Game bar."
 msgstr ""
-"Para separar el editor de shaders en su propia ventana, haz clic en el botón "
-"correspondiente en la esquina superior derecha del editor de shaders:"
+"El tamaño de la ventana integrada se puede configurar mediante el menú "
+"desplegable situado a la derecha de la barra Juego."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:49
 #: ../../docs/tutorials/editor/game_embedding.rst:53
@@ -27912,10 +27930,10 @@ msgid ""
 "language code in lowercase and the rest is optional. See :ref:`doc_locales` "
 "for more details."
 msgstr ""
-"|release| Utilizar una localización específica. ``<locale>`` sigue el "
-"formato ``language_Script_COUNTRY_VARIANT`` donde language es un código de "
-"idioma de 2 o 3 letras en minúsculas y el resto es opcional. "
-"Consultar :ref:`doc_locales` para más detalles."
+"|release| Utilizar una configuración regionalespecífica. ``<locale>`` sigue "
+"el formato ``language_Script_COUNTRY_VARIANT`` donde language es un código "
+"de idioma de 2 o 3 letras en minúsculas y el resto es opcional. Consulta "
+":ref:`doc_locales` para más detalles."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:90
 msgid "``--path <directory>``"
@@ -36621,12 +36639,12 @@ msgid ""
 "You can use ``MeshInstance3D`` for rendering non-manifold geometry, such as "
 "quads or planes."
 msgstr ""
-"La implementación de CSG ahora utiliza la biblioteca `Manifold <https://"
+"La implementación de CSG ahora utiliza la librería `Manifold <https://"
 "github.com/elalish/manifold>`_ de Emmett Lalish (`GH-94321`_). Esta nueva "
-"implementación es más consistente con las definiciones de manifold y corrige "
+"implementación es más consistente con las definiciones de variedad y corrige "
 "varios errores y problemas de estabilidad. Como resultado, ya no se admiten "
-"mallas no manifold. Puede usar ``MeshInstance3D`` para renderizar geometría "
-"no manifold, como cuadriláteros o planos."
+"mallas que no sean variedades. Puedes utilizar ``MeshInstance3D`` para "
+"renderizar geometría que no sea una variedad, como cuadriláteros o planos."
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.4.rst:206
 msgid ""
@@ -37595,9 +37613,8 @@ msgid "`GH-110767`_"
 msgstr "`GH-110767`_"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:45
-#, fuzzy
 msgid "Property ``autoplay`` changes type from ``String`` to ``StringName``"
-msgstr "La propiedad ``priority`` cambia el tipo de ``float`` a ``int``"
+msgstr "La propiedad ``autoplay`` cambia el tipo de ``String`` a ``StringName``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:46
 #, fuzzy
@@ -39600,17 +39617,15 @@ msgstr ""
 "también se ajustará a esos puntos mientras se arrastra."
 
 #: ../../docs/tutorials/2d/introduction_to_2d.rst:88
-#, fuzzy
 msgid ""
 "**Pan Mode** (:kbd:`G`): Allows you to navigate in the viewport without "
 "accidentally selecting any nodes. In other modes, you can also "
 "hold :kbd:`Space` and drag with the left mouse button to do the same."
 msgstr ""
-"**Modo de desplazamiento** (:kbd:`G`): Permite desplazarse por el área de "
-"trabajo (viewport) sin seleccionar accidentalmente ningún nodo. En otros "
-"modos, se puede conseguir este mismo efecto si mantiene presionada la barra "
-"de espacio mientras arrastra con el botón izquierdo del ratón; o bien, "
-"manteniendo presionado solo el botón central del ratón."
+"**Modo Paneo** (:kbd:`G`): Permite navegar por el viewport sin seleccionar "
+"accidentalmente ningún nodo. En otros modos, también puedes mantener pulsada "
+":kbd:`Espacio` y arrastrar con el botón izquierdo del ratón para hacer lo "
+"mismo."
 
 #: ../../docs/tutorials/2d/introduction_to_2d.rst:90
 msgid ""
@@ -39778,7 +39793,7 @@ msgid ""
 "**Configure Snap**: Opens the window shown above, offering a set of snapping "
 "parameters."
 msgstr ""
-"**Configurar Ajuste**: Abre la ventana que se muestra arriba, ofreciendo un "
+"**Configurar ajuste**: Abre la ventana que se muestra arriba, ofreciendo un "
 "conjunto de parámetros de ajuste."
 
 #: ../../docs/tutorials/2d/introduction_to_2d.rst:143
@@ -40742,15 +40757,14 @@ msgstr ""
 "al resto de la escena para simular la iluminación."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:56
-#, fuzzy
 msgid ""
 ":ref:`LightOccluder2Ds <class_LightOccluder2D>` are used to tell the shader "
 "which parts of the scene cast shadows. These occluders can be placed as "
 "independent nodes or can be part of a TileMapLayer node."
 msgstr ""
 "Los :ref:`LightOccluder2D <class_LightOccluder2D>` se utilizan para decirle "
-"al shader qué parte de la escena debe producir sombra. Estos elementos "
-"pueden ubicarse como nodos independientes o ser parte de un nodo TileMap."
+"al shader qué parte de la escena proyectan sombra. Estos oclusores pueden "
+"ubicarse como nodos independientes o ser parte de un nodo TileMap."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:60
 msgid ""
@@ -41019,19 +41033,19 @@ msgstr ""
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:164
 msgid "**Range > Z Min:** The lowest Z index affected by the light."
-msgstr "**Range > Z Min:** El índice Z más bajo afectado por la luz."
+msgstr "**Rango > Z mínimo:** El índice Z más bajo afectado por la luz."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:165
 msgid "**Range > Z Max:** The highest Z index affected by the light."
-msgstr "**Range > Z Max:** El índice Z más alto afectado por la luz."
+msgstr "**Rango > Z máximo:** El índice Z más alto afectado por la luz."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:166
 msgid "**Range > Layer Min:** The lowest visual layer affected by the light."
-msgstr "**Rango > Capa Mín:** La capa visual más baja afectada por la luz."
+msgstr "**Rango > Capa mínima:** La capa visual más baja afectada por la luz."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:167
 msgid "**Range > Layer Max:** The highest visual layer affected by the light."
-msgstr "**Rango > Capa Máx:** La capa visual más alta afectada por la luz."
+msgstr "**Rango > Capa máxima:** La capa visual más alta afectada por la luz."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:168
 msgid ""
@@ -41039,10 +41053,9 @@ msgid ""
 "node, depending on the other nodes' enabled visual layers **Occluder Light "
 "Mask**. This can be used to prevent certain objects from receiving light."
 msgstr ""
-"**Range > Item Cull Mask:** Controla qué nodos recibirán luz de este nodo, "
-"dependiendo de las **Occluder Light Mask** (máscaras de iluminación) "
-"habilitadas. Esto puede utilizarse para evitar que ciertos objetos reciban "
-"luz."
+"**Rango > Máscara de cull de ítems:** Controla qué nodos recibirán luz de "
+"este nodo, dependiendo de las **Máscara de luz del oclusor** habilitadas. "
+"Esto puede utilizarse para evitar que ciertos objetos reciban luz."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:175
 msgid "Setting up shadows"
@@ -41056,8 +41069,8 @@ msgid ""
 "used as a basis for shadow casting."
 msgstr ""
 "No habrá ningún cambio visual en un nodo PointLight2D o DirectionalLight2D "
-"después de habilitar la propiedad **Shadow > Enabled**. Esto es debido a que "
-"no hay nodos en tu escena que tengan algún *occluder* todavía, los cuales "
+"después de habilitar la propiedad **Sombra > Activado**. Esto es debido a "
+"que no hay nodos en tu escena que tengan algún *oclusor* todavía, los cuales "
 "son usados como base para proyectar sombras."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:182
@@ -41066,9 +41079,9 @@ msgid ""
 "the scene. These nodes must also have occluder polygons that are designed to "
 "match the sprite's outline."
 msgstr ""
-"Para que las sombras aparezcan en la escena, los nodos LightOcclured2D deben "
-"estar en la escena. Estos nodos también deben tener polígonos bloqueadores "
-"de luz que estén diseñados para coincidir con el borde del sprite."
+"Para que las sombras aparezcan en la escena, los nodos LightOccluder2D deben "
+"estar en la escena. Estos nodos también deben tener polígonos oclusores de "
+"luz que estén diseñados para coincidir con el borde del sprite."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:186
 msgid ""
@@ -41099,10 +41112,10 @@ msgid ""
 "objects cast shadows for each light. This can be used to prevent specific "
 "objects from casting shadows."
 msgstr ""
-"**Occluder Light Mask:** Esta es usada en conjunto con la propiedad **Shadow "
-"> Item Cull Mask** de PointLight2D y DirectionalLight2D para controlar qué "
-"objetos producen sombras para cada luz. Esto puede utilizarse para prevenir "
-"que ciertos objetos generen sombra."
+"**Máscara de luz del oclusor:** Esta es usada en conjunto con la propiedad "
+"**Sombra > Máscara de cull de ítems** de PointLight2D y DirectionalLight2D "
+"para controlar qué objetos producen sombras para cada luz. Esto puede "
+"utilizarse para prevenir que ciertos objetos generen sombra."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:199
 msgid "There are two ways to create light occluders:"
@@ -41154,7 +41167,7 @@ msgstr ""
 "Crea un nodo LightOccluder2D, luego selecciona el nodo y haz clic en el "
 "botón \"+\" en la parte superior del editor 2D. Cuando te pida para crear un "
 "recurso polígono, elige **Sí**. Entonces ahora podrás comenzar a dibujar el "
-"polígono bloqueador haciendo clic para crear nuevos puntos. Puedes remover "
+"polígono oclusor haciendo clic para crear nuevos puntos. Puedes remover "
 "puntos existentes con clic derecho en ellos y puedes crear nuevos puntos en "
 "la línea existente haciendo clic en la línea y luego arrastrando."
 
@@ -41209,8 +41222,9 @@ msgid ""
 "**Item Cull Mask:** Controls which LightOccluder2D nodes cast shadows, "
 "depending on their respective **Occluder Light Mask** properties."
 msgstr ""
-"**Item Cull Mask:** Controla cuáles nodos LightOccluder2D producen sombra, "
-"dependiendo de sus respectivas propiedades **Occluder Light Mask**."
+"**Máscara de cull de ítems:** Controla cuáles nodos LightOccluder2D producen "
+"sombra, dependiendo de sus respectivas propiedades **Máscara de luz del "
+"oclusor**."
 
 #: ../../docs/tutorials/2d/2d_lights_and_shadows.rst:241
 msgid "**Lighting and shadow resolution in pixel-art games**"
@@ -41224,7 +41238,7 @@ msgid ""
 "the resolution of individual sprite textures."
 msgstr ""
 "El motor calcula la iluminación y las sombras 2D a la **resolución de "
-"píxeles del Viewport**, no a la resolución de texeles de la textura de "
+"píxeles del Viewport**, no a la resolución de téxeles de la textura de "
 "origen. La apariencia de las luces y sombras depende de la resolución de la "
 "ventana o del Viewport, no de la resolución de las texturas individuales de "
 "los sprites."
@@ -42465,6 +42479,10 @@ msgid ""
 "physics interpolation should not be confused with "
 "the :inspector:`Interpolate` property on GPUParticles2D."
 msgstr ""
+"Actualmente, Godot no admite la :ref:`interpolación física "
+"<doc_physics_interpolation_introduction>` para GPUParticles2D. Ten en cuenta "
+"que no se debe confundir la interpolación física con la propiedad "
+":inspector:`Interpolar` de GPUParticles2D."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:221
 #, fuzzy
@@ -50571,7 +50589,6 @@ msgid "Label3D"
 msgstr "Etiqueta 3D"
 
 #: ../../docs/tutorials/3d/3d_text.rst:32
-#, fuzzy
 msgid ""
 "Label3D behaves like a Label node, but in 3D space. Unlike the Label node, "
 "this Label3D node does **not** inherit properties of a GUI theme. However, "
@@ -50579,10 +50596,12 @@ msgid ""
 "nodes (including support for :abbr:`MSDF (Multi-channel Signed Distance "
 "Font)` font rendering)."
 msgstr ""
-"Label3D se comporta como un nodo de etiqueta, pero en un espacio 3D. A "
-"diferencia del nodo de etiqueta, este no puede heredar las propiedades de un "
-"tema de GUI. Sin embargo, su apariencia sigue siendo personalizable y "
-"utiliza los mismos nodos de control de sub-recursos DynamicFont y BitmapFont."
+"Label3D se comporta como un nodo Label, pero en un espacio 3D. A diferencia "
+"del nodo Label, este **no** puede heredar las propiedades de un tema de GUI. "
+"Sin embargo, su apariencia sigue siendo personalizable y utiliza el mismo "
+"subrecurso de fuente que los nodos Control (incluida la compatibilidad con "
+"la representación de fuentes de :abbr:`MSDF (campo de distancia con signo "
+"multicanal)`)."
 
 #: ../../docs/tutorials/3d/3d_text.rst:39
 #: ../../docs/tutorials/3d/3d_text.rst:97
@@ -50612,10 +50631,10 @@ msgid ""
 "with self-intersecting outlines or colored fonts (emoji)."
 msgstr ""
 "Label3D puede utilizar fuentes de mapa de bits (bitmap) y fuentes dinámicas "
-"(con y sin :abbr:`MSDF (Fuentes de distancia firmadas multicanal)` o "
-"mipmaps). Esto lo hace más flexible en ese aspecto en comparación con "
-"TextMesh, especialmente para renderizar fuentes con contornos que se "
-"entrecruzan entre sí o fuentes de colores (emojis)."
+"(con y sin :abbr:`MSDF (campo de distancia firmadas multicanal)` o mipmaps). "
+"Esto lo hace más flexible en ese aspecto en comparación con TextMesh, "
+"especialmente para renderizar fuentes con contornos que se entrecruzan entre "
+"sí o fuentes de colores (emojis)."
 
 #: ../../docs/tutorials/3d/3d_text.rst:52
 msgid ""
@@ -51271,7 +51290,6 @@ msgid "This tutorial explains the parameters present in both materials."
 msgstr "Este tutorial explica los parámetros presentes en ambos materiales."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:16
-#, fuzzy
 msgid ""
 "There are 4 ways to add these materials to an object. A material can be "
 "added in the *Material* property of the mesh. It can be added in the "
@@ -51279,10 +51297,11 @@ msgid ""
 "node), the *Material Override* property of the node using the mesh, and the "
 "*Material Overlay*."
 msgstr ""
-"Hay 4 maneras de añadir un ``SpatialMaterial`` a un objeto. Se puede añadir "
-"en la propiedad *Material* de la malla. Se puede añadir en la propiedad "
-"*Material* del nodo que utiliza la malla (como un nodo MeshInstance), o en "
-"la propiedad *Material Override* del nodo que utiliza la malla."
+"Hay cuatro formas de añadir estos materiales a un objeto. Se puede añadir un "
+"material en la propiedad *Material* de la malla, en la propiedad *Material* "
+"del nodo que utiliza la malla (como un nodo MeshInstance3D), en la propiedad "
+"*Sobrescritura de material* del nodo que utiliza la malla o mediante "
+"*Superposición de material*."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:23
 msgid ""
@@ -51295,11 +51314,12 @@ msgid ""
 "property of the mesh."
 msgstr ""
 "Si se añade un material a la propia malla, cada vez que se utilice esa malla "
-"tendrá ese material. Si añade un material al nodo usando la malla, el "
-"material sólo será usado por ese nodo, también sobrescribirá la propiedad de "
-"material de la malla. Si se añade un material en la propiedad *Material "
-"Override* del nodo, sólo será usado por ese nodo. También sobrescribirá la "
-"propiedad material regular del nodo y la propiedad material de la malla."
+"tendrá ese material. Si añade un material al nodo utilizando la malla, el "
+"material solo será utilizado por ese nodo, también sobrescribirá la "
+"propiedad de material de la malla. Si se añade un material en la propiedad "
+"*Sobrescritura de material* del nodo, solo será utilizado por ese nodo. "
+"También sobrescribirá la propiedad material regular del nodo y la propiedad "
+"material de la malla."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:30
 msgid ""
@@ -51307,9 +51327,10 @@ msgid ""
 "one being used by the mesh. As an example, this can be used to put a "
 "transparent shield effect on a mesh."
 msgstr ""
-"La propiedad *Material Overlay* permite renderizar un material **sobre** el "
-"que actualmente se está utilizando en el malla. Por ejemplo, esto se puede "
-"utilizar para aplicar un efecto de escudo transparente en una malla."
+"La propiedad *Superposición de material* permite renderizar un material "
+"**sobre** el que actualmente se está utilizando en el malla. Por ejemplo, "
+"esto se puede utilizar para aplicar un efecto de escudo transparente en una "
+"malla."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:34
 #, fuzzy
@@ -56662,9 +56683,8 @@ msgid "``Amount Ratio``"
 msgstr "``Relación de cantidad``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:90
-#, fuzzy
 msgid "``Interp to End``"
-msgstr "Interpolación"
+msgstr "``Interpolar hasta el final``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:91
 #, fuzzy
@@ -56819,8 +56839,8 @@ msgid ""
 "The ``Interp to End`` property causes all the particles in the node to "
 "interpolate towards the end of their lifetime."
 msgstr ""
-"La propiedad ``Interp to End`` hace que todas las partículas del nodo "
-"interpolen hacia el final de su tiempo de vida."
+"La propiedad ``Interpolar hasta el final`` hace que todas las partículas del "
+"nodo interpolen hacia el final de su tiempo de vida."
 
 #: ../../docs/tutorials/3d/particles/properties.rst:55
 msgid ""
@@ -60647,10 +60667,10 @@ msgid ""
 "This works fine on PC and consoles, but most mobile devices don't support "
 "it, or they don't support it on compressed texture formats (iOS for example)."
 msgstr ""
-"La GPU hará la conversión después de leer el texto usando reales. Esto "
-"funciona bien en PC y consolas, pero la mayoría de los dispositivos móviles "
-"no lo soportan, o no lo soportan en formatos de texturas comprimidas (iOS "
-"por ejemplo)."
+"La GPU hará la conversión después de leer el téxel mediante punto flotante. "
+"Esto funciona bien en PC y consolas, pero la mayoría de los dispositivos "
+"móviles no lo soportan, o no lo soportan en formatos de texturas comprimidas "
+"(iOS por ejemplo)."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:102
 msgid "Scene linear to display-referred nonlinear"
@@ -62319,18 +62339,18 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:63
-#, fuzzy
 msgid ""
 "Here are some comparisons of how LightmapGI vs. VoxelGI look. Notice that "
 "lightmaps are more accurate, but also suffer from the fact that lighting is "
 "on an unwrapped texture, so transitions and resolution may not be that good. "
 "VoxelGI looks less accurate (as it's an approximation), but smoother overall."
 msgstr ""
-"Aquí hay algunas comparaciones de cómo se ven los Baked Lightmaps vs. el "
-"GIProbe. Noten que los mapas de luz son más precisos, pero también sufren "
-"del hecho de que la iluminación está en una textura desenvuelta, así que las "
-"transiciones y la resolución pueden no ser tan buenas. El GIProbe parece "
-"menos preciso (ya que es una aproximación), pero más suave en general."
+"Aquí hay algunas comparaciones del aspecto de LightmapGI y VoxelGI. Observa "
+"que LightmapGI ofrece resultados más precisos, pero también presenta las "
+"limitaciones de que la iluminación se almacena en una textura desplegada, "
+"por lo que las transiciones y la resolución pueden no ser tan buenas. "
+"VoxelGI ofrece resultados menos precisos (ya que es una aproximación), pero "
+"en general son más suaves."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:71
 msgid ""
@@ -62381,22 +62401,21 @@ msgstr ""
 "tamaño de textura únicos:"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:98
-#, fuzzy
 msgid "Unwrap on scene import (recommended)"
-msgstr "Unwrap al importar escena"
+msgstr "Desplegar al importar la escena (recomendado)"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:100
-#, fuzzy
 msgid ""
 "In most scenarios, this is the best approach to use. The only downside is "
 "that, on large models, unwrapping can take a while on import. Nonetheless, "
 "Godot will cache the UV2 across reimports, so it will only be regenerated "
 "when needed."
 msgstr ""
-"Este es probablemente el mejor enfoque en general. El único inconveniente es "
-"que, en modelos grandes, el desenvolvimiento puede tardar un poco en la "
-"importación. No obstante, Godot guardará en caché la UV2 a través de las "
-"reimportaciones, por lo que sólo se regenerará cuando sea necesario."
+"Este es probablemente el mejor enfoque en la mayoría de los casos. El único "
+"inconveniente es que, en modelos grandes, el desplegado puede tardar un "
+"tiempo durante la importación. No obstante, Godot guardará en caché la UV2 "
+"entre reimportaciones, por lo que solo se volverá a generar cuando sea "
+"necesario."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:104
 msgid ""
@@ -62424,6 +62443,16 @@ msgid ""
 "frequency data (which means it doesn't need high-resolution textures to be "
 "accurately represented)."
 msgstr ""
+"Al desplegar durante la importación, puedes ajustar el tamaño de la textura "
+"mediante la opción **Meshes > Tamaño de téxel del Lightmap**. Los valores "
+"*más bajos* producirán Lightmaps más detallados, lo que puede mejorar la "
+"calidad visual, pero a costa de tiempos de horneado más largos y archivos "
+"Lightmap de mayor tamaño. El valor predeterminado de ``0.2`` es adecuado "
+"para escenas pequeñas o medianas, pero puede que quieras aumentarlo a "
+"``0.5`` o incluso más en escenas grandes. Esto es especialmente recomendable "
+"si solo horneas la iluminación indirecta, ya que la luz indirecta contiene "
+"datos de baja frecuencia (lo que significa que no necesita texturas de alta "
+"resolución para representarse con precisión)."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:122
 msgid ""
@@ -62472,14 +62501,14 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:147
-#, fuzzy
 msgid ""
 "Godot has an option to unwrap meshes and visualize the UV channels. After "
 "selecting a MeshInstance3D node, it can be found in the **Mesh** menu at the "
 "top of the 3D editor viewport:"
 msgstr ""
-"Godot tiene la opción de desplegar mallas y visualizar los canales UV. Se "
-"puede encontrar en el menú Malla:"
+"Godot permite desplegar mallas y visualizar los canales UV. Esta opción se "
+"encuentra en el menú **Mesh**, en la parte superior de la vista del editor "
+"3D, después de seleccionar un nodo MeshInstance3D:"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:153
 #, fuzzy
@@ -62491,12 +62520,10 @@ msgstr ""
 "para procesar, y también fijará el tamaño de la textura automáticamente."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:157
-#, fuzzy
 msgid "Unwrap from your 3D modeling software"
-msgstr "Desplegar desde de su 3D DCC"
+msgstr "Desplegar desde el software de modelado 3D"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:159
-#, fuzzy
 msgid ""
 "The last option is to do it from your favorite 3D app. This approach is "
 "generally **not recommended**, but it's explained so that you know it "
@@ -62504,16 +62531,16 @@ msgid ""
 "re-import a lot, the texture generation process can be quite costly within "
 "Godot, so having it unwrapped before import can be faster."
 msgstr ""
-"La última opción es hacerlo desde tu aplicación 3D favorita. Este enfoque "
-"generalmente no se recomienda, pero se explica primero para que sepa que "
-"existe. La principal ventaja es que, en objetos complejos que es posible que "
-"desee volver a importar mucho, el proceso de generación de texturas puede "
-"ser bastante costoso dentro de Godot, por lo que desenvolverlo antes de la "
-"importación puede ser más rápido."
+"La última opción es hacerlo desde tu aplicación de modelado 3D favorita. "
+"Este enfoque generalmente **no se recomienda**, pero se explica para que "
+"sepas que existe. La principal ventaja es que, en objetos complejos que "
+"tengas que importar repetidamente, el proceso de generación de texturas "
+"puede ser bastante costoso en Godot, por lo que tener la malla desplegada "
+"antes de la importación puede ser más rápido."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:165
 msgid "Simply do an unwrap on the second UV2 layer."
-msgstr "Simplemente despliegue la segunda capa UV2."
+msgstr "Simplemente, despliegue la segunda capa UV2."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:169
 msgid ""
@@ -62524,18 +62551,17 @@ msgstr ""
 "el tamaño de la textura en la malla después de la importación."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:174
-#, fuzzy
 msgid ""
 "If you use external meshes on import, the size will be kept. Be wary that "
 "most unwrappers in 3D modeling software are not quality-oriented, as they "
 "are meant to work quickly. You will mostly need to use seams or other "
 "techniques to create better unwrapping."
 msgstr ""
-"Si se usan mallas externas en la importación, el tamaño se mantendrá. Ten "
-"cuidado de que la mayoría de los desenvolvedores en los DCC 3D no están "
-"orientados a la calidad, ya que están destinados a trabajar rápidamente. La "
-"mayoría de las veces necesitarás usar costuras u otras técnicas para crear "
-"un mejor desenvolvimiento."
+"Si se utilizan mallas externas durante la importación, se conservará el "
+"tamaño. Ten en cuenta que la mayoría de las herramientas de desplegado de "
+"los programas de modelado 3D no están orientadas a la calidad, sino a la "
+"rapidez. En la mayoría de los casos, necesitarás utilizar costuras u otras "
+"técnicas para conseguir un mejor desplegado."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:180
 #, fuzzy
@@ -62556,6 +62582,11 @@ msgid ""
 "For instance, you could hide a torus that has an emissive material after "
 "baking lightmaps to create an area light that follows the shape of a torus."
 msgstr ""
+"Al habilitar UV2 en las mallas primitivas, estas pueden recibir y contribuir "
+"a la iluminación precalculada. Esto puede utilizarse en determinadas "
+"configuraciones de iluminación. Por ejemplo, puedes ocultar un toroide con "
+"un material emisivo después de precalcular los mapas de iluminación para "
+"crear una luz de área que siga la forma de un toroide."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:192
 msgid ""
@@ -62604,6 +62635,8 @@ msgid ""
 "Select the newly created MeshInstance3D node and choose **Mesh > Unwrap UV2 "
 "for Lightmap/AO**."
 msgstr ""
+"Selecciona el nodo MeshInstance3D recién creado y elige **Mesh > Desplegar "
+"UV2 para Lightmap / oclusión ambiental**."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:215
 msgid "Bake lightmaps."
@@ -62650,17 +62683,17 @@ msgstr ""
 "subnodos) de esa escena, incluso en las escenas instantes."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:241
-#, fuzzy
 msgid ""
 "A sub-scene can be instantiated several times, as this is supported by the "
 "baker. Each instance will be assigned a lightmap of its own. To avoid issues "
 "with inconsistent lightmap texel scaling, make sure to respect the rule "
 "about mesh scaling mentioned before."
 msgstr ""
-"Se puede instanciar una sub-escena varias veces, ya que esto es apoyado por "
-"el baker. A cada Instancia se le asignará un mapa de luz propio. Para evitar "
-"problemas de inconsistencia con el escalado de texels, asegúrate de respetar "
-"la regla de escalado mencionada anteriormente."
+"Se puede instanciar una subescena varias veces, ya que el procesador es "
+"compatible con esto. A cada Instancia se le asignará un lightmap propio. "
+"Para evitar problemas con un escalado de téxel del lightmap inconsistente, "
+"asegúrate de respetar la regla sobre el escalado de malla mencionada "
+"anteriormente."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:247
 msgid "Setting up meshes"
@@ -62767,6 +62800,11 @@ msgid ""
 "to be real-time and show dynamic objects, while allowing static objects in "
 "the distance to still cast shadows."
 msgstr ""
+"Dependiendo del valor de **Modo de máscara de sombras**, es posible seguir "
+"obteniendo sombras procesadas distantes para DirectionalLight3D. Esto "
+"permite que las sombras cercanas sean en tiempo real y muestren objetos "
+"dinámicos, mientras que los objetos estáticos en la distancia pueden seguir "
+"proyectando sombras."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:300
 msgid "Static"
@@ -62866,6 +62904,9 @@ msgid ""
 "To avoid crashes, make sure the lightmap texel size in the Import dock is "
 "set to a high enough value."
 msgstr ""
+"Para evitar cierres inesperados, asegúrate de que el tamaño de téxel de "
+"Lightmap en el panel Importar esté configurado con un valor suficientemente "
+"alto."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:351
 msgid "Tweaks"
@@ -62956,6 +62997,14 @@ msgid ""
 "camera. See the :ref:`section on shadowmasking "
 "<doc_using_lightmap_gi_shadowmask>` for further details."
 msgstr ""
+"**Modo de máscara de sombras:** Si se establece en un modo distinto de "
+"**None**, las sombras estáticas del primer DirectionalLight3D de la escena "
+"con el modo de iluminación global **Dynamic** se procesarán en una textura "
+"separada llamada *máscara de sombras*. Esto se puede usar para permitir que "
+"los objetos estáticos distantes proyecten sombras sobre otros objetos "
+"estáticos sin importar la distancia desde la cámara. Consulta la "
+":ref:`sección sobre el enmascaramiento de sombras "
+"<doc_using_lightmap_gi_shadowmask>` para más detalles."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:388
 msgid ""
@@ -63086,6 +63135,15 @@ msgid ""
 "lightmaps, and consider switching to the OIDN denoiser as described in "
 "the :ref:`doc_using_lightmap_gi_denoising` section."
 msgstr ""
+"El efecto es una aproximación, ya que solo puede inferir la dirección "
+"especular a partir de la información direccional del lightmap. Esta "
+"información se promedia a partir de todas las luces que afectan a un téxel "
+"de lightmap determinado. Esto puede hacer que los lóbulos especulares "
+"parezcan deformarse cuando varias fuentes de luz afectan a un mismo téxel. "
+"Para obtener mejores resultados, asegúrate de que **Eliminador de ruido** "
+"esté activado al procesar los lightmaps y considera cambiar al eliminador de "
+"ruido OIDN, tal como se describe en la sección "
+":ref:`doc_using_lightmap_gi_denoising`."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:457
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:461
@@ -63096,7 +63154,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:466
 msgid "Using shadowmasking for distant directional shadows"
-msgstr ""
+msgstr "Uso de máscaras de sombras para sombras direccionales distantes"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:468
 msgid ""
@@ -63107,6 +63165,13 @@ msgid ""
 "**Static** global illumination mode on the DirectionalLight3D, this has "
 "several downsides:"
 msgstr ""
+"Al usar una DirectionalLight3D, la distancia máxima a la que puede dibujar "
+"sombras en tiempo real está limitada por su propiedad **Distancia máxima de "
+"sombra**. Esto puede ser un problema en escenas grandes, ya que los objetos "
+"lejanos no parecerán tener ninguna sombra proveniente de la "
+"DirectionalLight3D. Aunque esto se puede resolver usando el modo de "
+"iluminación global **Static** en la DirectionalLight3D, esto tiene varias "
+"desventajas:"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:474
 msgid ""
@@ -63129,12 +63194,20 @@ msgid ""
 "shadowmask, it still greatly improves visuals since most scenes are "
 "primarily comprised of static objects."
 msgstr ""
+"Podemos evitar estas desventajas y al mismo tiempo beneficiarnos de las "
+"sombras distantes utilizando el *enmascaramiento de sombras*. Si bien los "
+"objetos dinámicos no recibirán sombras de la máscara de sombras, esto mejora "
+"en gran medida los gráficos, ya que la mayoría de las escenas se componen "
+"principalmente de objetos estáticos."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:485
 msgid ""
 "Since the lightmap texture alone doesn't contain shadow information, we can "
 "bake this shadow information to a separate texture called a *shadowmask*."
 msgstr ""
+"Como la textura del lightmap por sí sola no contiene información de sombras, "
+"podemos procesar esta información de sombras en una textura separada llamada "
+"*máscara de sombras*."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:488
 msgid ""
@@ -63145,11 +63218,16 @@ msgid ""
 "entirely. This is because the Static global illumination mode bakes both "
 "direct and indirect light."
 msgstr ""
+"El enmascaramiento de sombras solo afecta al primer DirectionalLight3D de la "
+"escena (determinado por el orden del árbol) que tenga el modo de iluminación "
+"global **Dynamic**. No es posible usar el shadowmasking con el modo de "
+"iluminación global **Static**, ya que este modo omite por completo el "
+"muestreo de sombras en los objetos estáticos. Esto se debe a que el modo de "
+"iluminación global estático procesa tanto la luz directa como la indirecta."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:494
-#, fuzzy
 msgid "Three shadowmasking modes are available:"
-msgstr "Los siguientes operadores están disponibles:"
+msgstr "Hay tres modos de enmascaramiento de sombras disponibles:"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:496
 msgid ""
@@ -63157,6 +63235,9 @@ msgid ""
 "will not be visible outside the range specified by the DirectionalLight3D's "
 "**Shadow Max Distance** property."
 msgstr ""
+"**None (predeterminado):** No procesa una textura de máscara de sombras. Las "
+"sombras direccionales no serán visibles fuera del rango especificado por la "
+"propiedad **Distancia máxima de sombra** de DirectionalLight3D."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:499
 msgid ""
@@ -63167,6 +63248,13 @@ msgid ""
 "can deal well with static objects that exhibit subtle motion (e.g. foliage "
 "shadows)."
 msgstr ""
+"**Replace:** Procesa una textura de máscara de sombras y la usa para dibujar "
+"sombras direccionales cuando se está fuera del rango especificado por la "
+"propiedad **Distancia máxima de sombra** de DirectionalLight3D. Las sombras "
+"dentro de este rango siguen siendo completamente en tiempo real. Esta opción "
+"suele ser la más lógica para la mayoría de las escenas, ya que se adapta "
+"bien a los objetos estáticos que presentan un movimiento sutil (por ejemplo, "
+"las sombras del follaje)."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:504
 msgid ""
@@ -63181,6 +63269,17 @@ msgid ""
 "for scenes where the camera moves quickly, this may be a better choice than "
 "**Replace**."
 msgstr ""
+"**Overlay:** Procesa una textura de máscara de sombras y la usa para dibujar "
+"sombras direccionales independientemente de la distancia a la cámara. Las "
+"sombras dentro del rango de la propiedad **Distancia máxima de sombra** de "
+"DirectionalLight3D se superpondrán con sombras en tiempo real. Esto puede "
+"hacer que la transición entre las sombras en tiempo real y las procesadas "
+"sea menos brusca, a costa de un efecto de «embadurnado» presente en las "
+"sombras de los objetos estáticos según la densidad de téxel de lightmap. "
+"Además, este modo no lidia tan bien con los objetos estáticos que presentan "
+"un movimiento sutil (como el follaje), ya que las sombras procesadas no "
+"pueden animarse con el tiempo. Aun así, para escenas en las que la cámara se "
+"mueve rápido, esta puede ser una mejor opción que **Replace**."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:514
 msgid ""
@@ -63190,17 +63289,24 @@ msgid ""
 "There is only a single DirectionalLight3D in the scene with the Dynamic "
 "global illumination mode:"
 msgstr ""
+"Aquí tienes una comparación visual de los modos de máscara de sombras en una "
+"escena donde la **Distancia máxima de sombra** se estableció muy baja con "
+"fines comparativos. Las cajas azules son objetos dinámicos, mientras que el "
+"resto de la escena es un objeto estático. Solo hay una única "
+"DirectionalLight3D en la escena con el modo de iluminación global Dynamic:"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:520
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:524
 msgid "Comparison between shadowmask modes"
-msgstr ""
+msgstr "Comparación entre los modos de máscara de sombras"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:528
 msgid ""
 "It is possible to switch between the **Replace** and **Overlay** shadowmask "
 "modes without having to bake lightmaps again."
 msgstr ""
+"Es posible cambiar entre los modos de máscara de sombras **Replace** y "
+"**Overlay** sin necesidad de volver a procesar los lightmaps."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:532
 msgid "Balancing bake times with quality"
@@ -63228,6 +63334,10 @@ msgid ""
 "this will require you to reimport all lightmapped 3D scenes before you can "
 "bake lightmaps again."
 msgstr ""
+"Reducir la resolución de Lightmap aumentando **Tamaño de téxel de Lightmap** "
+"en las escenas 3D importadas también acelerará considerablemente el "
+"procesado. Sin embargo, tendrás que volver a importar todas las escenas 3D "
+"con Lightmap antes de poder procesar los Lightmaps de nuevo."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:547
 msgid "Denoising"
@@ -69808,9 +69918,9 @@ msgid ""
 "the mesh is *manifold*. The mesh can be modeled in other software and "
 "imported into Godot. Multiple materials are supported."
 msgstr ""
-"Se pueden usar mallas personalizadas para :ref:`CSGMesh3D <class_CSGMesh3D>` "
-"siempre que la malla sea *múltiple*. La malla se puede modelar en otro "
-"software e importar a Godot. Se admiten múltiples materiales."
+"Se pueden utilizar mallas personalizadas para :ref:`CSGMesh3D "
+"<class_CSGMesh3D>` siempre que la malla sea *de variedad*. La malla se puede "
+"modelar en otro software e importar a Godot. Se admiten múltiples materiales."
 
 #: ../../docs/tutorials/3d/csg_tools.rst:97
 msgid "For a mesh to be used as a CSG mesh, it is required to:"
@@ -69855,6 +69965,11 @@ msgid ""
 "<https://github.com/elalish/manifold/wiki/Manifold-Library#manifoldness-"
 "definition>`__:"
 msgstr ""
+"Godot utiliza la `librería manifold <https://github.com/elalish/manifold>`__ "
+"para implementar las mallas CSG. La definición técnica de «variedad» que "
+"utiliza Godot es la siguiente, adaptada de `la definición de «manifold» "
+"<https://github.com/elalish/manifold/wiki/Manifold-Library#manifoldness-"
+"definition>`__ de dicha librería:"
 
 #: ../../docs/tutorials/3d/csg_tools.rst:114
 msgid ""
@@ -69864,16 +69979,23 @@ msgid ""
 "clockwise order when viewed from the outside of the Godot Engine manifold "
 "mesh."
 msgstr ""
+"Cada arista de cada triángulo debe compartir los mismos dos vértices (por "
+"índice) que exactamente otra arista de otro triángulo, y los vértices "
+"inicial y final deben estar intercambiados entre ambas aristas. Los vértices "
+"de los triángulos deben aparecer en sentido horario al observar la malla de "
+"variedad de Godot Engine desde el exterior."
 
 #: ../../docs/tutorials/3d/csg_tools.rst:122
 msgid "Making an existing mesh manifold with Blender"
-msgstr ""
+msgstr "Convertir una malla existente en una malla de variedad con Blender"
 
 #: ../../docs/tutorials/3d/csg_tools.rst:127
 msgid ""
 "If you have an existing mesh that is not already manifold, you can make it "
 "manifold using Blender."
 msgstr ""
+"Si tienes una malla existente que no sea de variedad, puedes convertirla en "
+"una malla de variedad con Blender."
 
 #: ../../docs/tutorials/3d/csg_tools.rst:130
 msgid ""
@@ -69888,16 +70010,22 @@ msgid ""
 "Select the mesh you want to make manifold. Open the sidebar by clicking on "
 "the arrow:"
 msgstr ""
+"Selecciona la malla que quieras convertir en una malla de variedad. Abre la "
+"barra lateral haciendo clic en la flecha:"
 
 #: ../../docs/tutorials/3d/csg_tools.rst:138
 msgid ""
 "In the **3D Print** tab, under **Clean Up**, click the **Make Manifold** "
 "button:"
 msgstr ""
+"En la pestaña **3D Print**, dentro de **Limpiar**, haz clic en el botón "
+"**Hacer desplegable**:"
 
 #: ../../docs/tutorials/3d/csg_tools.rst:142
 msgid "The mesh should now be manifold, and can be used as a custom mesh."
 msgstr ""
+"La malla ahora debería ser de variedad y podrá utilizarse como malla "
+"personalizada."
 
 #: ../../docs/tutorials/3d/csg_tools.rst:145
 msgid "CSGCombiner3D"
@@ -70241,16 +70369,15 @@ msgid "There are two ways to apply a material to a CSG node:"
 msgstr "Existen dos modos de aplicar un material a un nodo CSG:"
 
 #: ../../docs/tutorials/3d/csg_tools.rst:315
-#, fuzzy
 msgid ""
 "Applying it to a CSGCombiner3D node as a material override (**Geometry > "
 "Material Override** in the Inspector). This will affect its children "
 "automatically, but will make it impossible to change the material in "
 "individual children."
 msgstr ""
-"Aplicándolo a un nodo CombinadorCSG como sobreescritura de material "
-"(**Geometry > Material Override** en el Inspector). Esto afectará a sus "
-"hijos automáticamente, pero hará imposible cambiar el material en hijos "
+"Aplicarlo a un nodo CSGCombiner3D como sobreescritura de material "
+"(**Geometría > Sobrescritura de material** en el Inspector). Esto afectará a "
+"sus hijos automáticamente, pero hará imposible cambiar el material en hijos "
 "individuales."
 
 #: ../../docs/tutorials/3d/csg_tools.rst:319
@@ -70265,7 +70392,6 @@ msgstr ""
 "\"excavando\"."
 
 #: ../../docs/tutorials/3d/csg_tools.rst:323
-#, fuzzy
 msgid ""
 "To apply triplanar mapping to a CSG node, select it, go to the Inspector, "
 "click the **[empty]** text next to **Material Override** (or **Material** "
@@ -70278,11 +70404,11 @@ msgid ""
 "repeat more often."
 msgstr ""
 "Para aplicar el mapeo triplanar a un nodo CSG, selecciónelo, ve al "
-"Inspector, haz clic en el texto **[vacío]** junto a **Sobreescritura "
-"Material** (o **Material** para nodos CSG individuales). Elige **Nuevo "
-"Material Espacial**. Haz clic en el icono del material recién creado para "
+"Inspector, haz clic en el texto **<vacío>** junto a **Sobreescritura de "
+"material** (o **Material** para nodos CSG individuales). Elige **Nuevo "
+"StandardMaterial3D**. Haz clic en el icono del material recién creado para "
 "editarlo. Despliega la sección **Albedo** y carga una textura en la "
-"propiedad **Texture**. Ahora, despliega la sección **Uv1** y marca "
+"propiedad **Textura**. Ahora, despliega la sección **UV1** y marca "
 "**Triplanar**. Puedes cambiar el desplazamiento y la escala de la textura en "
 "cada eje jugando con las propiedades **Escala** y **Desplazamiento** justo "
 "arriba. Valores más altos en la propiedad **Escala** harán que la textura se "
@@ -70572,6 +70698,15 @@ msgid ""
 "scene is converted to a MeshLibrary, as changing it later on will not affect "
 "the existing MeshLibrary data."
 msgstr ""
+"Es posible procesar Lightmaps en un GridMap. Se reutilizarán los datos UV2 "
+"de las mallas si ya están presentes. Si no hay datos UV2, se generarán "
+"automáticamente durante el procesado con un tamaño de téxel de Lightmap de "
+"0.1 unidades. Para generar datos UV2 con un tamaño de téxel de Lightmap "
+"diferente, puedes establecer el modo de iluminación global en **Static "
+"Lightmaps** en el panel Importar e indicar allí el tamaño del téxel. Esta "
+"opción debe cambiarse *antes* de convertir la escena en una MeshLibrary, ya "
+"que modificarla posteriormente no afectará a los datos existentes de "
+"MeshLibrary."
 
 #: ../../docs/tutorials/3d/using_gridmaps.rst:104
 msgid ""
@@ -71489,9 +71624,8 @@ msgid "The animation"
 msgstr "La animación"
 
 #: ../../docs/tutorials/animation/introduction.rst:222
-#, fuzzy
 msgid "Autoplay on load"
-msgstr "AutoLoad"
+msgstr "Reproducción automática al cargar"
 
 #: ../../docs/tutorials/animation/introduction.rst:224
 msgid ""
@@ -71499,12 +71633,19 @@ msgid ""
 "nodes scene starts, or joins another scene. To do this click the \"Autoplay "
 "on load\" button in the animation editor, it's right next to the edit button."
 msgstr ""
+"Puedes hacer que una animación se reproduzca automáticamente cuando se "
+"inicie la escena del nodo AnimationPlayer o cuando este se incorpore a otra "
+"escena. Para ello, haz clic en el botón «Reproducción automática al cargar» "
+"del editor de animación, situado al lado del botón de edición."
 
 #: ../../docs/tutorials/animation/introduction.rst:230
 msgid ""
 "The icon for it will also appear in front of the name of the animation, so "
 "you can easily identify which one is the autoplay animation."
 msgstr ""
+"Su icono también aparecerá delante del nombre de la animación, para que "
+"puedas identificar fácilmente cuál es la animación que se reproduce "
+"automáticamente."
 
 #: ../../docs/tutorials/animation/introduction.rst:234
 msgid "Back and forth"
@@ -71677,9 +71818,10 @@ msgid ""
 "the last keyframe for this track. When the first keyframe is reached again, "
 "the animation will reset to its values."
 msgstr ""
-"Clamp loop interpolation: Cuando se selecciona esta opción, la animación se "
-"detiene después del último fotograma clave de esta pista. Cuando se alcanza "
-"de nuevo el primer fotograma clave, la animación se restablece a sus valores."
+"Interpolación de bucle acotada: Cuando se selecciona esta opción, la "
+"animación se detiene después del último fotograma clave de esta pista. "
+"Cuando se alcanza de nuevo el primer fotograma clave, la animación se "
+"restablece a sus valores."
 
 #: ../../docs/tutorials/animation/introduction.rst:314
 msgid ""
@@ -71687,9 +71829,9 @@ msgid ""
 "animation after the last keyframe to reach the values of the first keyframe "
 "again."
 msgstr ""
-"Wrap loop interpolation: Cuando se selecciona esta opción, Godot calcula la "
-"animación después del último fotograma clave para alcanzar de nuevo los "
-"valores del primer fotograma clave."
+"Interpolación de bucle cíclica: Cuando se selecciona esta opción, Godot "
+"calcula la animación después del último fotograma clave para alcanzar de "
+"nuevo los valores del primer fotograma clave."
 
 #: ../../docs/tutorials/animation/introduction.rst:319
 #: ../../docs/tutorials/animation/introduction.rst:329
@@ -72763,16 +72905,16 @@ msgstr ""
 
 #: ../../docs/tutorials/animation/cutout_animation.rst:302
 msgid "Creating a rest pose"
-msgstr "Crear una posición de descanso"
+msgstr "Crear una pose de reposo"
 
 #: ../../docs/tutorials/animation/cutout_animation.rst:304
 msgid ""
 "Think of a rest pose as a default pose that your cutout rig should be set to "
 "when no other pose is active in your game. Create a rest pose as follows:"
 msgstr ""
-"Piensa en una pose de descanso como una pose predeterminada que tu equipo de "
-"recorte debe estar configurado cuando ninguna otra pose esté activa en tu "
-"juego. Crea una pose de descanso de la siguiente manera:"
+"Piensa en la pose de reposo como una pose predeterminada que debe adoptar tu "
+"estructura articulada cuando no haya otra pose activa en tu juego. Crea una "
+"pose de reposo de la siguiente manera:"
 
 #: ../../docs/tutorials/animation/cutout_animation.rst:307
 msgid ""
@@ -72784,7 +72926,7 @@ msgstr ""
 
 #: ../../docs/tutorials/animation/cutout_animation.rst:310
 msgid "Create a new animation, rename it \"rest\"."
-msgstr "Crea una nueva animación, renómbrala a \"rest\" (descanso)."
+msgstr "Crea una nueva animación y nómbrala «reposo»."
 
 #: ../../docs/tutorials/animation/cutout_animation.rst:312
 msgid "Select all nodes in your rig (box selection should work fine)."
@@ -72806,10 +72948,10 @@ msgid ""
 "storing their current arrangement. This pose can now be recalled when "
 "necessary in your game by playing the \"rest\" animation you've created."
 msgstr ""
-"5. Presiona el botón llave. Se insertarán las teclas para todas las partes "
-"seleccionadas que guarden su disposición actual. Esta pose puede ahora ser "
-"recordada cuando sea necesario en tu juego jugando la animación \"descanso\" "
-"que ha creado."
+"5. Pulsa el botón de la llave. Se insertarán claves para todas las partes "
+"seleccionadas que almacenarán su disposición actual. Ahora esta pose puede "
+"ser recordada cuando sea necesario en tu juego reproduciendo la animación «"
+"reposo» que has creado."
 
 #: ../../docs/tutorials/animation/cutout_animation.rst:324
 msgid "Modifying rotation only"
@@ -73210,8 +73352,8 @@ msgid ""
 "The warnings will go away. If you modify the skeleton (add/remove bones) you "
 "will need to set the rest pose again."
 msgstr ""
-"Las advertencias desaparecerán. Si modificas el esqueleto (añadir/quitar "
-"huesos) tendrás que volver a establecer la pose de descanso."
+"Las advertencias desaparecerán. Si modificas el esqueleto (añades o quitas "
+"huesos), tendrás que volver a establecer la pose de reposo."
 
 #: ../../docs/tutorials/animation/2d_skeletons.rst:156
 msgid "Deforming the polygons"
@@ -74130,6 +74272,10 @@ msgid ""
 "prevent rotations greater than 180 degrees from the initial value as blended "
 "animation."
 msgstr ""
+"Ten en cuenta también que las pistas de rotación 3D y las pistas de "
+"propiedad para la rotación 2D, cuando tienen el tipo de interpolación "
+"establecido en Ángulo lineal o Ángulo cúbico, impiden que las rotaciones "
+"superen los 180 grados respecto al valor inicial al combinar animaciones."
 
 #: ../../docs/tutorials/animation/animation_tree.rst:413
 msgid ""
@@ -74529,15 +74675,14 @@ msgstr ""
 "con el tamaño de tu video en píxeles."
 
 #: ../../docs/tutorials/animation/playing_videos.rst:99
-#, fuzzy
 msgid ""
 "Create a VideoStreamPlayer node *as a child of the SubViewport node* and "
 "specify a video path in it. Make sure **Expand** is disabled, and enable "
 "**Autoplay** if needed."
 msgstr ""
 "Crea un nodo VideoPlayer *como hijo del nodo Viewport* y especifica una ruta "
-"de video en él. Asegúrate de que **Expand** esté desactivado y habilita "
-"**Autoplay** si es necesario."
+"de video en él. Asegúrate de que **Expandir** esté desactivado y habilita "
+"**Reproducción automática** si es necesario."
 
 #: ../../docs/tutorials/animation/playing_videos.rst:101
 #, fuzzy
@@ -74551,13 +74696,12 @@ msgstr ""
 "relación de aspecto del video (de lo contrario, aparecerá distorsionado)."
 
 #: ../../docs/tutorials/animation/playing_videos.rst:103
-#, fuzzy
 msgid ""
 "Create a new StandardMaterial3D resource in the **Material Override** "
 "property in the GeometryInstance3D section."
 msgstr ""
-"Crea un nuevo recurso SpatialMaterial en la propiedad **Material Override** "
-"en la sección de GeometryInstance."
+"Crea un nuevo recurso StandardMaterial3D en la propiedad **Sobrescritura del "
+"material** en la sección de GeometryInstance3D."
 
 #: ../../docs/tutorials/animation/playing_videos.rst:105
 #, fuzzy
@@ -75478,6 +75622,13 @@ msgid ""
 "Size > Window Width Override** and **Window Height Override** advanced "
 "project settings."
 msgstr ""
+"Al utilizar los modos de ajuste ``disabled`` o ``2d`` (:ref:`modos de ajuste "
+"<doc_multiple_resolutions>`), la resolución del archivo de salida se "
+"establece según el tamaño de la ventana. Asegúrate de cambiar el tamaño de "
+"la ventana *antes* de que finalice la pantalla de presentación. Para ello, "
+"se recomienda ajustar las opciones avanzadas de configuración del proyecto "
+"**Visualización> Ventana > Tamaño > Sobrescribir ancho de ventana** y "
+"**Sobrescribir alto de ventana**."
 
 #: ../../docs/tutorials/animation/creating_movies.rst:286
 msgid "See also :ref:`doc_creating_movies_recording_at_higher_resolution`."
@@ -77404,6 +77555,11 @@ msgid ""
 "sticking to power-of-two texture sizes, it's usually possible to keep "
 "texture detail fairly consistent throughout a 3D scene."
 msgstr ""
+"El tamaño de una textura debe ajustarse para tener una densidad de téxel "
+"consistente en comparación con los objetos circundantes. Si bien esto no se "
+"puede garantizar perfectamente al limitarse a tamaños de textura potencia de "
+"dos, por lo general es posible mantener el detalle de las texturas bastante "
+"consistente en toda la escena 3D."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:650
 msgid ""
@@ -77448,6 +77604,9 @@ msgid ""
 "use mirrored UVs to double the effective texel density. This may look "
 "unnatural when used on human faces though."
 msgstr ""
+"Al trabajar con modelos 3D que son mayormente simétricos, es posible que "
+"puedas usar UVs reflejados para duplicar la densidad de téxel efectiva. Sin "
+"embargo, esto puede verse poco natural cuando se usa en rostros humanos."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:671
 msgid ""
@@ -78487,6 +78646,10 @@ msgid ""
 "Collada scenes, such as unwrapping UV2 on import "
 "(for :ref:`doc_using_lightmap_gi`)."
 msgstr ""
+"Cambia su modo de importación a **OBJ como escena** en el panel Importar y, "
+"a continuación, reinicia el editor. Esto te permitirá utilizar las mismas "
+"opciones de importación que en las escenas glTF o Collada, como desplegar "
+"UV2 durante la importación (consulta :ref:`doc_using_lightmap_gi`)."
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/available_formats.rst:171
 msgid ""
@@ -79180,6 +79343,11 @@ msgid ""
 "basis, you'll need to use the Advanced Import Settings dialog, import hints, "
 "or possibly both."
 msgstr ""
+"Para personalizaciones básicas, basta con utilizar el panel Importar. Sin "
+"embargo, para operaciones más complejas, como definir sobrescrituras de "
+"material para cada material, tendrás que utilizar el cuadro de diálogo "
+"Ajustes de importación avanzados, las indicaciones de importación o, "
+"posiblemente, ambos."
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:57
 #, fuzzy
@@ -79267,6 +79435,11 @@ msgid ""
 "smaller value results in more precise lightmaps, at the cost of larger "
 "lightmap sizes and longer bake times."
 msgstr ""
+"**Tamaño de téxel del Lightmap**: Solo está visible si **Procesado de "
+"luces** está configurado como **Static Lightmaps**. Controla el tamaño de "
+"cada téxel en el Lightmap procesado. Un valor más bajo produce Lightmaps más "
+"precisos, a costa de un mayor tamaño de los Lightmaps y tiempos de procesado "
+"más largos."
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:105
 #, fuzzy
@@ -80455,9 +80628,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/retargeting_3d_skeletons.rst:112
-#, fuzzy
 msgid "Rest Fixer"
-msgstr "Hueso en reposo"
+msgstr "Corrector de reposo"
 
 #: ../../docs/tutorials/assets_pipeline/retargeting_3d_skeletons.rst:114
 msgid ""
@@ -86462,6 +86634,8 @@ msgid ""
 ":ref:`Reverberation and doppler <doc_audio_streams_reverb_buses>` effects "
 "are not supported."
 msgstr ""
+"Los efectos de :ref:`reverberación y Doppler <doc_audio_streams_reverb_buses>"
+"` no son compatibles."
 
 #: ../../docs/tutorials/export/exporting_for_web.rst:119
 #, fuzzy
@@ -86776,6 +86950,11 @@ msgid ""
 "button to enable audio, for instance when displaying a splash screen at the "
 "start of your game."
 msgstr ""
+"Algunos navegadores restringen la reproducción automática de audio en sitios "
+"web. La forma más sencilla de evitar esta limitación es pedirle al jugador "
+"que haga clic, toque la pantalla o pulse una tecla o un botón para habilitar "
+"el audio, por ejemplo, al mostrar una pantalla de presentación al inicio del "
+"juego."
 
 #: ../../docs/tutorials/export/exporting_for_web.rst:280
 #, fuzzy
@@ -86997,7 +87176,8 @@ msgstr ""
 "binario de WebAssembly que implementa el motor. El archivo ``.pck`` es el "
 "paquete principal de Godot que contiene tu juego. El archivo ``.js`` "
 "contiene código de inicio y es usado por el archivo ``.html`` para acceder "
-"al motor. El archivo ``.png`` contiene la imagen de bienvenida al inicio."
+"al motor. El archivo ``.png`` contiene la imagen de la pantalla de "
+"presentación."
 
 #: ../../docs/tutorials/export/exporting_for_web.rst:388
 msgid ""
@@ -101651,7 +101831,7 @@ msgid ""
 "ultimately the scene root, can provide more generalized behavior if needed."
 msgstr ""
 "De acuerdo al diseño basado en nodos de Godot, esto habilita que nodos hijos "
-"especializados manipulen y consuman eventos particulares, mientras que los "
+"especializados gestionen y consuman eventos particulares, mientras que los "
 "ancestros y finalmente el árbol de escenas, pueden proveer un comportamiento "
 "más generalizado si es necesario."
 
@@ -109847,6 +110027,9 @@ msgid ""
 "Prefer using simple shapes with as few edges as possible e.g. nothing "
 "rounded like a circle, sphere or torus."
 msgstr ""
+"Es preferible utilizar formas simples con el menor número posible de "
+"aristas; por ejemplo, evita formas redondeadas como círculos, esferas o "
+"toroides."
 
 #: ../../docs/tutorials/navigation/navigation_optimizing_performance.rst:25
 msgid ""
@@ -117322,6 +117505,13 @@ msgid ""
 "will only be accurate in cases where the two bodies in question are not "
 "colliding with any other bodies."
 msgstr ""
+"Debido a limitaciones internas de Jolt, los impulsos de contacto "
+"proporcionados por :ref:`PhysicsDirectBodyState3D.get_contact_impulse()"
+"<class_physicsdirectbodystate3d_method_get_contact_impulse>` se estiman de "
+"antemano basándose en factores como la variedad de contacto y las "
+"velocidades de los cuerpos que colisionan. Esto significa que los impulsos "
+"notificados solo serán precisos cuando los dos cuerpos en cuestión no estén "
+"colisionando con ningún otro cuerpo."
 
 #: ../../docs/tutorials/physics/using_jolt_physics.rst:182
 msgid "Area3D and SoftBody3D"
@@ -121132,6 +121322,9 @@ msgid ""
 "Physics Interpolation<class_ProjectSettings_property_physics/common/"
 "physics_interpolation>`"
 msgstr ""
+"Activa la interpolación de física: :ref:`Configuración del proyecto > "
+"Física > Común > Interpolación de "
+"física<class_ProjectSettings_property_physics/common/physics_interpolation>`"
 
 #: ../../docs/tutorials/physics/interpolation/physics_interpolation_quick_start_guide.rst:7
 msgid ""
@@ -121569,6 +121762,10 @@ msgid ""
 "Interpolation<class_ProjectSettings_property_physics/common/"
 "physics_interpolation>` You can now run your game."
 msgstr ""
+"El primer paso es activar la interpolación de física en :ref:`Configuración "
+"del proyecto > Física > Común > Interpolación de "
+"física<class_ProjectSettings_property_physics/common/physics_interpolation>"
+"`. Ahora ya puedes ejecutar el juego."
 
 #: ../../docs/tutorials/physics/interpolation/using_physics_interpolation.rst:20
 msgid ""
@@ -123880,6 +124077,10 @@ msgid ""
 "``androidx-fragment`` and ``androidx-core-splashscreen`` libraries, so they "
 "need to be included in the Android project dependencies as well."
 msgstr ""
+"Los binarios ``AAR`` del proyecto de Godot exportado tienen dependencias de "
+"las librerias ``androidx-fragment`` y ``androidx-core-splashscreen``, por lo "
+"que estas también deben incluirse entre las dependencias del proyecto de "
+"Android."
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:216
 msgid ""
@@ -126124,6 +126325,10 @@ msgid ""
 "in the :ref:`Image <class_ProjectSettings_property_application/boot_splash/"
 "image>` setting in **Project Settings > Application > Boot Splash**."
 msgstr ""
+"``$GODOT_SPLASH``: Ruta a la imagen utilizada como pantalla de presentación, "
+"según lo establecido en el ajuste :ref:`Imagen "
+"<class_ProjectSettings_property_application/boot_splash/image>` de "
+"**Configuración del proyecto > Aplicación > Pantalla de presentación**."
 
 #: ../../docs/tutorials/platform/web/customizing_html5_shell.rst:79
 msgid ""
@@ -126132,6 +126337,11 @@ msgid ""
 "bg_color>` setting in **Project Settings > Application > Boot Splash**, "
 "converted to a hex color code."
 msgstr ""
+"``$GODOT_SPLASH_COLOR`` El color de fondo de la pantalla de presentación, "
+"tal como se define en el ajuste :ref:`Color de fondo "
+"<class_ProjectSettings_property_application/boot_splash/bg_color>` de "
+"**Configuración del proyecto > Aplicación > Pantalla de presentación**, "
+"convertido a un código hexadecimal de color."
 
 #: ../../docs/tutorials/platform/web/customizing_html5_shell.rst:84
 msgid ""
@@ -126142,24 +126352,40 @@ msgid ""
 "**Project Settings > Application > Boot Splash** are provided, represented "
 "by the class names shown below depending on the setting's boolean value:"
 msgstr ""
+"``$GODOT_SPLASH_CLASSES``: Este marcador de posición proporciona una cadena "
+"con los nombres de los ajustes y sus valores que afectan a la pantalla de "
+"presentación. Esta cadena está pensada para utilizarse como un conjunto de "
+"nombres de clases CSS, lo que permite aplicar estilos a la imagen de "
+"presentación en función de la configuración del proyecto relacionados con "
+"ella. Se proporcionan los siguientes ajustes de **Configuración del "
+"proyecto > Aplicación > Pantalla de presentación**, representados mediante "
+"los nombres de clase que se indican a continuación según el valor booleano "
+"de cada ajuste:"
 
 #: ../../docs/tutorials/platform/web/customizing_html5_shell.rst:91
 msgid ""
 ":ref:`Show Image <class_ProjectSettings_property_application/boot_splash/"
 "show_image>`: ``show-image--true``, ``show-image--false``"
 msgstr ""
+":ref:`Mostrar imagen <class_ProjectSettings_property_application/boot_splash/"
+"show_image>`: ``show-image--true``, ``show-image--false``"
 
 #: ../../docs/tutorials/platform/web/customizing_html5_shell.rst:93
 msgid ""
 ":ref:`Stretch Mode <class_ProjectSettings_property_application/boot_splash/"
 "stretch_mode>`: ``fullsize--true`` (if **not** Disabled), ``fullsize--false``"
 msgstr ""
+":ref:`Modo de estiraminto <class_ProjectSettings_property_application/"
+"boot_splash/stretch_mode>`: ``fullsize--true`` (si el valor **no** es "
+"Disabled), ``fullsize--false``"
 
 #: ../../docs/tutorials/platform/web/customizing_html5_shell.rst:95
 msgid ""
 ":ref:`Use Filter <class_ProjectSettings_property_application/boot_splash/"
 "use_filter>`: ``use-filter--true``, ``use-filter--false``"
 msgstr ""
+":ref:`Usar filtro <class_ProjectSettings_property_application/boot_splash/"
+"use_filter>`: ``use-filter--true``, ``use-filter--false``"
 
 #: ../../docs/tutorials/platform/web/customizing_html5_shell.rst:98
 msgid ""
@@ -137894,6 +138120,13 @@ msgid ""
 "updates can persist. Whereas in ``_iter_get()``, the state is not wrapped "
 "because it is supposed to be read-only."
 msgstr ""
+"Es posible almacenar el estado en una variable miembro, pero no es "
+"recomendable. Se necesitan varios estados en casos como los bucles anidados, "
+"en los que se utiliza simultáneamente la misma instancia del iterador. El "
+"parámetro ``iter`` de ``_iter_init()`` y ``_iter_next()`` es un array de un "
+"solo elemento que actúa como envoltorio para que las modificaciones se "
+"conserven. En cambio, en ``_iter_get()``, el estado no está envuelto porque "
+"se supone que es de solo lectura."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_advanced.rst:468
 msgid ""
@@ -147604,6 +147837,13 @@ msgid ""
 "a Godot collection requires marshaling which can be expensive especially "
 "inside a loop."
 msgstr ""
+"La principal diferencia entre las `colecciones de .NET <https://"
+"learn.microsoft.com/es-es/dotnet/standard/collections/>`_ y las colecciones "
+"de Godot es que las primeras están implementadas en C#, mientras que las de "
+"Godot están implementadas en C++ y la API de C# de Godot actúa como un "
+"envoltorio de estas. Esta distinción es importante, ya que implica que cada "
+"operación sobre una colección de Godot requiere una conversión de datos, lo "
+"que puede resultar costoso, especialmente dentro de un bucle."
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_collections.rst:19
 msgid ""
@@ -164016,7 +164256,7 @@ msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2300
 msgid "Fetches a single texel using integer coordinates."
-msgstr "Obtiene un solo texel usando coordenadas enteras."
+msgstr "Obtiene un solo téxel usando coordenadas enteras."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:0
 msgid ""
@@ -164044,9 +164284,8 @@ msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2304
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2827
-#, fuzzy
 msgid "Gathers four texels from a texture."
-msgstr "Obtiene el tamaño de una textura."
+msgstr "Obtiene cuatro téxeles de una textura."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2308
 msgid ":ref:`dFdx<shader_func_dFdx>`\\ (\\ |vec_type| p)"
@@ -164408,9 +164647,8 @@ msgstr ""
 "bias] ) :ref:`🔗<shader_func_texture>`"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2508
-#, fuzzy
 msgid "Retrieves texels from a texture."
-msgstr "Obtiene el tamaño de una textura."
+msgstr "Obtiene téxeles de una textura."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2510
 msgid ""
@@ -164418,6 +164656,10 @@ msgid ""
 "An optional bias, specified in ``bias`` is included in the level-of-detail "
 "computation that is used to choose mipmap(s) from which to sample."
 msgstr ""
+"Muestrea téxeles de la textura enlazada a ``s`` en la coordenada de textura "
+"``p``. Se incluye un sesgo opcional, especificado en ``bias``, en el cálculo "
+"del nivel de detalle que se utiliza para elegir el o los mipmaps de los "
+"cuales realizar el muestreo."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2513
 msgid ""
@@ -164443,6 +164685,8 @@ msgid ""
 "The sampler to which the texture from which texels will be retrieved is "
 "bound."
 msgstr ""
+"El muestreador al que está enlazada la textura de la cual se recuperarán los "
+"téxeles."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2522
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2564
@@ -164470,7 +164714,7 @@ msgstr ""
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2765
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2802
 msgid "A texel."
-msgstr ""
+msgstr "Un téxel."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2530
 msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texture.xhtml"
@@ -164626,11 +164870,11 @@ msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2662
 msgid "The explicit level-of-detail from which to fetch texels."
-msgstr ""
+msgstr "El nivel de detalle explícito del cual obtener los téxeles."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2665
 msgid "a texel"
-msgstr ""
+msgstr "un téxel"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2667
 msgid ""
@@ -164822,12 +165066,16 @@ msgid ""
 "Performs a lookup of a single texel from texture coordinate ``p`` in the "
 "texture bound to sampler."
 msgstr ""
+"Realiza una búsqueda de un único téxel a partir de la coordenada de textura "
+"``p`` en la textura enlazada al muestreador."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2799
 msgid ""
 "Specifies the level-of-detail within the texture from which the texel will "
 "be fetched."
 msgstr ""
+"Especifica el nivel de detalle dentro de la textura del cual se obtendrá el "
+"téxel."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2804
 msgid ""
@@ -164874,7 +165122,7 @@ msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2848
 msgid "The gathered texel."
-msgstr "El texel recogido."
+msgstr "El téxel recogido."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2850
 msgid ""
@@ -172220,6 +172468,8 @@ msgstr ""
 msgid ""
 "The ``Online Docs`` button opens this documentation page in your web browser."
 msgstr ""
+"El botón ``Documentación en línea`` abre esta página de documentación en el "
+"navegador web."
 
 #: ../../docs/tutorials/shaders/visual_shaders.rst:64
 msgid ""
@@ -174429,8 +174679,8 @@ msgid ""
 "MeshInstance3D > GeometryInstance > Geometry > Material Override > ``New "
 "StandardMaterial3D``"
 msgstr ""
-"MeshInstance > GeometryInstance > Geometría > Material Override > ``New "
-"StandardMaterial3D``"
+"MeshInstance3D > GeometryInstance > Geometría > Sobrescritura de material > "
+"``New StandardMaterial3D``"
 
 #: ../../docs/tutorials/shaders/using_viewport_as_texture.rst:90
 msgid "Then click the dropdown for the StandardMaterial3D and click \"Edit\""
@@ -178210,6 +178460,9 @@ msgid ""
 "fonts at any size, without having to re-rasterize them when their size "
 "changes."
 msgstr ""
+"El renderizado de fuentes de campo de distancia con signo multicanal (MSDF) "
+"permite mostrar fuentes a cualquier tamaño sin necesidad de volver a "
+"rasterizarlas cuando cambia su tamaño."
 
 #: ../../docs/tutorials/ui/gui_using_fonts.rst:358
 msgid ""
@@ -180993,6 +181246,8 @@ msgid ""
 "Region rect of the image. This can be used to display a single image from a "
 "spritesheet."
 msgstr ""
+"Rectángulo de la región de la imagen. Permite mostrar una única imagen de "
+"una hoja de sprites."
 
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:764
 msgid "**pad**"
@@ -182253,7 +182508,7 @@ msgstr ""
 
 #: ../../docs/tutorials/ui/creating_applications.rst:477
 msgid "Hiding the window during the splash screen"
-msgstr ""
+msgstr "Ocultar la ventana durante la pantalla de presentación"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:479
 msgid ""
@@ -182261,6 +182516,10 @@ msgid ""
 "a custom splash screen with a progress bar instead (or even no splash screen "
 "at all, if the application boots quickly)."
 msgstr ""
+"En algunas aplicaciones, puede ser preferible ocultar la pantalla de "
+"presentación para mostrar en su lugar una pantalla de presentación "
+"personalizada con una barra de progreso (o incluso no mostrar ninguna "
+"pantalla de presentación si la aplicación se inicia rápidamente)."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:483
 msgid ""
@@ -182269,6 +182528,11 @@ msgid ""
 "project settings, then resizing the window and disabling transparency once "
 "the main scene is loaded."
 msgstr ""
+"Godot no ofrece compatibilidad nativa para ocultar la ventana durante la "
+"pantalla de presentación, pero puedes conseguirlo utilizando una ventana "
+"transparente de dimensiones muy reducidas en los ajustes del proyecto. "
+"Después, puedes cambiar el tamaño de la ventana y desactivar la "
+"transparencia una vez que se haya cargado la escena principal."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:488
 #, fuzzy
@@ -182281,6 +182545,9 @@ msgid ""
 "<class_ProjectSettings_property_application/boot_splash/bg_color>` set to a "
 "transparent black color (RGBA: 0, 0, 0, 0)."
 msgstr ""
+":ref:`application/boot_splash/bg_color "
+"<class_ProjectSettings_property_application/boot_splash/bg_color>` "
+"establecido en un color negro transparente (RGBA: 0, 0, 0, 0)."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:492
 msgid ""
@@ -182288,6 +182555,9 @@ msgid ""
 "<class_ProjectSettings_property_application/boot_splash/show_image>` "
 "disabled."
 msgstr ""
+":ref:`application/boot_splash/show_image "
+"<class_ProjectSettings_property_application/boot_splash/show_image>` "
+"desactivado."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:494
 msgid ""
@@ -182340,9 +182610,9 @@ msgid ""
 "This script can be used as an :ref:`Autoload <doc_singletons_autoload>` to "
 "restore original settings once the splash screen is done displaying:"
 msgstr ""
-"Este script puede utilizarse como un :ref:`Autoload "
-"<doc_singletons_autoload>` para restaurar la configuración original una vez "
-"que la pantalla de inicio (splash screen) haya terminado de mostrarse:"
+"Este script puede utilizarse como un :ref:`Autoload <doc_singletons_autoload>"
+"` para restaurar la configuración original una vez que la pantalla de "
+"presentación haya terminado de mostrarse:"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:529
 #, fuzzy
@@ -194100,13 +194370,12 @@ msgid "**Occlusion culling C++ code:**"
 msgstr "Eliminación de oclusión"
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:813
-#, fuzzy
 msgid ""
 "`scene/3d/occluder_instance_3d.cpp <https://github.com/godotengine/godot/"
 "blob/4.6/scene/3d/occluder_instance_3d.cpp>`__"
 msgstr ""
 "`scene/3d/occluder_instance_3d.cpp <https://github.com/godotengine/godot/"
-"blob/4.2/scene/3d/occluder_instance_3d.cpp>`__"
+"blob/4.6/scene/3d/occluder_instance_3d.cpp>`__"
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:814
 #, fuzzy
@@ -199252,16 +199521,16 @@ msgid ""
 msgstr ""
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:138
-#, fuzzy
 msgid ""
 "Input handlers for `keyboard <https://github.com/godotengine/godot/blob/"
 "master/platform/linuxbsd/x11/key_mapping_x11.cpp>`__ and `controller "
 "<https://github.com/godotengine/godot/blob/master/drivers/sdl/"
 "joypad_sdl.cpp>`__."
 msgstr ""
-"Código fuente correspondiente: `/drivers/* <https://github.com/godotengine/"
-"godot/tree/master/drivers>`__ y `/platform/* <https://github.com/godotengine/"
-"godot/tree/master/platform>`__"
+"Controladores de entrada para `teclados <https://github.com/godotengine/"
+"godot/blob/master/platform/linuxbsd/x11/key_mapping_x11.cpp>`__ y `mandos "
+"<https://github.com/godotengine/godot/blob/master/drivers/sdl/joypad_sdl.cpp>"
+"`__."
 
 #: ../../docs/engine_details/engine_api/custom_platform_ports.rst:140
 msgid ""
@@ -210178,6 +210447,8 @@ msgid ""
 "``loop_mode``: ``0`` = no looping, ``1`` = wrap-around looping, ``2`` = "
 "clamped looping."
 msgstr ""
+"``loop_mode``: ``0`` = sin bucle, ``1`` = bucle cíclico, ``2`` = bucle "
+"acotado."
 
 #: ../../docs/engine_details/file_formats/tscn.rst:395
 msgid ""
@@ -210244,6 +210515,9 @@ msgid ""
 "animation is looping, ``false`` if the track clamps to the first/last "
 "keyframes."
 msgstr ""
+"``loop_wrap``: ``true`` si la pista está configurada para volver al "
+"principio al reproducir la animación en bucle; ``false`` si la pista limita "
+"la interpolación al primer y al último fotograma clave."
 
 #: ../../docs/engine_details/file_formats/tscn.rst:420
 msgid ""
