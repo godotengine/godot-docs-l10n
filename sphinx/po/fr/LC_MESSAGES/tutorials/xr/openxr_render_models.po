@@ -57,6 +57,9 @@ msgstr ""
 "Par exemple, nous pouvons positionner et animer correctement la gâchette ou "
 "afficher l'appui sur des boutons."
 
+msgid "OpenXR Render models node"
+msgstr "Nœud de modèles de rendu OpenXR"
+
 msgid ""
 "The :ref:`OpenXRRenderModelManager<class_OpenXRRenderModelManager>` node can "
 "be used to automate most of the render models functionality. This node keeps "
@@ -92,6 +95,31 @@ msgstr ""
 
 msgid "This falls beyond the scope of this documentation."
 msgstr "Cela dépasse la portée de cette documentation."
+
+msgid ""
+"For this you can access "
+"the :ref:`OpenXRRenderModelExtension<class_OpenXRRenderModelExtension>` "
+"singleton."
+msgstr ""
+"Pour ceci, vous pouvez accéder au "
+"singleton :ref:`OpenXRRenderModelExtension<class_OpenXRRenderModelExtension>`."
+
+msgid "You should not destroy a render model outside of this logic."
+msgstr ""
+"Vous ne devriez pas détruire un modèle de rendu en dehors de cette logique."
+
+msgid ""
+"You can connect to the ``render_model_added`` and ``render_model_removed`` "
+"signals to be informed when new render models are added or removed."
+msgstr ""
+"Vous pouvez vous connecter aux signaux ``render_model_added`` et "
+"``render_model_removed`` pour être informé quand des nouveaux modèles de "
+"rendu sont ajoutés ou retirés."
+
+msgid "The core methods for working with this API are listed below:"
+msgstr ""
+"Les méthodes principales pour travailler avec cette API sont listées ci-"
+"dessous :"
 
 msgid "Function"
 msgstr "Fonction"

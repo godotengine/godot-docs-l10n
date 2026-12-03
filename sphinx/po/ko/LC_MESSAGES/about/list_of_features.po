@@ -901,13 +901,6 @@ msgstr ""
 "적화로 렌더링되어 개별 비용을 줄입니다. 클러스터형 렌더링은 또한 메시에서 사"
 "용할 수 있는 데칼 수에 대한 제한을 해제합니다."
 
-msgid ""
-"When using the Mobile renderer, up to 8 decals can be displayed per mesh "
-"resource."
-msgstr ""
-"모바일 렌더러를 사용하는 경우, 메시 리소스당 최대 8개의 데칼이 표시될 수 있습"
-"니다."
-
 msgid "**Sky:**"
 msgstr "**하늘:**"
 
@@ -1046,9 +1039,6 @@ msgid ""
 msgstr ""
 "조절 가능한 보케 시뮬레이션(상자, 육각형, 원)이 포함된 근거리 및 원거리 피사"
 "계 심도."
-
-msgid "Screen-space ambient occlusion (SSAO) at half or full resolution."
-msgstr "절반 또는 전체 해상도의 스크린 스페이스 앰비언트 오클루전(SSAO)."
 
 msgid ""
 "Glow/bloom with optional bicubic upscaling and several blend modes "
@@ -1325,16 +1315,6 @@ msgstr ""
 "성능이 적합하다면 게임 스크립트로는 GDScript나 C#을 사용할 것을 권장합니다."
 
 msgid ""
-"Official GDExtension bindings for `C <https://github.com/godotengine/godot-"
-"headers>`__ and `C++ <https://github.com/godotengine/godot-cpp>`__."
-msgstr ""
-"공식 GDExtension 바인딩: `C <https://github.com/godotengine/godot-headers>` "
-"및 `C++ <https://github.com/godotengine/godot-cpp>`__."
-
-msgid "Use any build system and language features you wish."
-msgstr "여러분이 사용하는 어느 빌드 시스템이나 언어든 사용할 수 있습니다."
-
-msgid ""
 "Actively developed GDExtension bindings for `D <https://github.com/godot-"
 "dlang/godot-dlang>`__, `Swift <https://github.com/migueldeicaza/"
 "SwiftGodot>`__, and `Rust <https://github.com/godot-rust/gdextension>`__ "
@@ -1377,13 +1357,6 @@ msgstr "무작위 볼륨 및 피치에 대한 지원."
 
 msgid "Support for real-time pitch scaling."
 msgstr "실시간 피치 스케일링 지원."
-
-msgid ""
-"Support for sequential/random sample selection, including repetition "
-"prevention when using random sample selection."
-msgstr ""
-"무작위 샘플 선택을 사용할 때 반복 방지를 포함하여 순차/무작위 샘플 선택에 대"
-"한 지원."
 
 msgid ""
 ":ref:`class_AudioListener2D` and :ref:`class_AudioListener3D` nodes to "
@@ -1739,9 +1712,6 @@ msgstr ""
 msgid "Parse custom command line arguments."
 msgstr "사용자 지정 명령줄 인수를 파싱합니다."
 
-msgid "Support for screen readers on Windows, macOS, and Linux."
-msgstr "Windows, macOS 및 Linux에서 화면 판독기를 지원합니다."
-
 msgid ""
 "Any Godot binary (editor or exported project) can be :ref:`used as a "
 "headless server <doc_exporting_for_dedicated_servers>` by starting it with "
@@ -1922,9 +1892,6 @@ msgstr "애니메이션"
 
 msgid "Direct kinematics and inverse kinematics."
 msgstr "직운동학과 역운동학."
-
-msgid "Support for animating any property with customizable interpolation."
-msgstr "모든 속성에 대해 보간법을 사용자 지정할 수 있는 애니메이팅 지원."
 
 msgid "Support for calling methods in animation tracks."
 msgstr "애니메이션 트랙에서 메서드 호출 지원."

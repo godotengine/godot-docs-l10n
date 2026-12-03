@@ -128,6 +128,39 @@ msgstr ""
 msgid "Operation"
 msgstr "Операція"
 
+msgid "Equivalent scalar operation"
+msgstr "Еквівалентна скалярна операція"
+
+msgid "``sqrt(vec2(4.0, 64.0))``"
+msgstr "``sqrt(vec2(4.0, 64.0))``"
+
+msgid "``vec2(sqrt(4.0), sqrt(64.0))``"
+msgstr "``vec2(sqrt(4.0), sqrt(64.0))``"
+
+msgid "``min(vec2(3.0, 4.0), 1.0)``"
+msgstr "``min(vec2(3.0, 4.0), 1.0)``"
+
+msgid "``vec2(min(3.0, 1.0), min(4.0, 1.0))``"
+msgstr "``vec2(min(3.0, 1.0), min(4.0, 1.0))``"
+
+msgid "``min(vec3(1.0, 2.0, 3.0), vec3(5.0, 1.0, 3.0))``"
+msgstr "``min(vec3(1.0, 2.0, 3.0), vec3(5.0, 1.0, 3.0))``"
+
+msgid "``vec3(min(1.0, 5.0), min(2.0, 1.0), min(3.0, 3.0))``"
+msgstr "``vec3(min(1.0, 5.0), min(2.0, 1.0), min(3.0, 3.0))``"
+
+msgid "``mod(vec3(3.0, 8.0, 5.0), 2.0)``"
+msgstr "``mod(vec3(3.0, 8.0, 5.0), 2.0)``"
+
+msgid "``vec3(mod(3.0, 2.0), mod(8.0, 2.0), mod(5.0, 2.0))``"
+msgstr "``vec3(mod(3.0, 2.0), mod(8.0, 2.0), mod(5.0, 2.0))``"
+
+msgid "``pow(vec3(3.0, 8.0, 5.0), vec3(1.0, 2.0, 4.0))``"
+msgstr "``pow(vec3(3.0, 8.0, 5.0), vec3(1.0, 2.0, 4.0))``"
+
+msgid "``vec3(pow(3.0, 1.0), pow(8.0, 2.0), pow(5.0, 4.0))``"
+msgstr "``vec3(pow(3.0, 1.0), pow(8.0, 2.0), pow(5.0, 4.0))``"
+
 msgid ""
 "The `GLSL Language Specification <http://www.opengl.org/registry/doc/"
 "GLSLangSpec.4.30.6.pdf>`_ says under section 5.10 Vector and Matrix "

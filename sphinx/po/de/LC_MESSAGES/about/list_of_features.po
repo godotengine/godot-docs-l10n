@@ -527,13 +527,13 @@ msgid "PathFollow2D node to make nodes follow a Path2D."
 msgstr "PathFollow2D-Node, um Nodes einem Path2D folgen zu lassen."
 
 msgid ":ref:`2D geometry helper class <class_Geometry2D>`."
-msgstr ":ref:`Hilfs-Klasse für 2D-Geometrie <class_Geometry2D>`."
+msgstr ":ref:`Hilfsklasse für 2D-Geometrie <class_Geometry2D>`."
 
 msgid "2D physics"
 msgstr "2D-Physik"
 
 msgid "**Physics bodies:**"
-msgstr "**Physik-Bodies:**"
+msgstr "**Physikkörper:**"
 
 msgid "Static bodies."
 msgstr "Static-Bodies."
@@ -802,11 +802,6 @@ msgstr ""
 "Unterstützt die Beleuchtung dynamischer Objekte mit automatischen und "
 "manuell platzierten Probes."
 
-msgid "Optionally supports directional lighting based on spherical harmonics."
-msgstr ""
-"Unterstützt optional gerichtete Beleuchtung auf Basis von "
-"Kugelflächenfunktionen."
-
 msgid ""
 "Optionally supports baking a shadowmask for distant static directional "
 "shadows."
@@ -994,13 +989,6 @@ msgstr ""
 "Kosten zu senken. Das Cluster-Rendering hebt auch alle Beschränkungen für "
 "die Anzahl der Decals auf, die auf einem Mesh verwendet werden können."
 
-msgid ""
-"When using the Mobile renderer, up to 8 decals can be displayed per mesh "
-"resource."
-msgstr ""
-"Bei Verwendung des mobilen Renderers können bis zu 8 Decals pro Mesh-"
-"Ressource angezeigt werden."
-
 msgid "**Sky:**"
 msgstr "**Himmel:**"
 
@@ -1153,10 +1141,6 @@ msgid ""
 msgstr ""
 "Nah- und Fern-Schärfentiefe mit einstellbarer Bokeh-Simulation (Box, "
 "Hexagon, Kreis)."
-
-msgid "Screen-space ambient occlusion (SSAO) at half or full resolution."
-msgstr ""
-"Screen-Space Ambient Occlusion (SSAO) bei halber oder voller Auflösung."
 
 msgid ""
 "Glow/bloom with optional bicubic upscaling and several blend modes "
@@ -1514,16 +1498,6 @@ msgstr ""
 "Performance ausreicht."
 
 msgid ""
-"Official GDExtension bindings for `C <https://github.com/godotengine/godot-"
-"headers>`__ and `C++ <https://github.com/godotengine/godot-cpp>`__."
-msgstr ""
-"Offizielle GDExtension-Zuweisungen für `C <https://github.com/godotengine/"
-"godot-headers>`__ und `C++ <https://github.com/godotengine/godot-cpp>`__."
-
-msgid "Use any build system and language features you wish."
-msgstr "Nutzen Sie das Buildsystem und die Sprachfeatures die Sie möchten."
-
-msgid ""
 "Actively developed GDExtension bindings for `D <https://github.com/godot-"
 "dlang/godot-dlang>`__, `Swift <https://github.com/migueldeicaza/"
 "SwiftGodot>`__, and `Rust <https://github.com/godot-rust/gdextension>`__ "
@@ -1567,14 +1541,6 @@ msgstr "Unterstützung für zufällige Lautstärke und Tonhöhe."
 
 msgid "Support for real-time pitch scaling."
 msgstr "Unterstützung für die Tonhöhenskalierung in Echtzeit."
-
-msgid ""
-"Support for sequential/random sample selection, including repetition "
-"prevention when using random sample selection."
-msgstr ""
-"Unterstützung für sequentielle/zufällige Stichprobenauswahl, einschließlich "
-"der Vermeidung von Wiederholungen wenn eine zufällige Stichprobe gezogen "
-"wird."
 
 msgid ""
 ":ref:`class_AudioListener2D` and :ref:`class_AudioListener3D` nodes to "
@@ -1995,9 +1961,6 @@ msgstr ""
 msgid "Parse custom command line arguments."
 msgstr "Kommandozeilenargumente parsen."
 
-msgid "Support for screen readers on Windows, macOS, and Linux."
-msgstr "Unterstützung für Screenreader unter Windows, macOS und Linux."
-
 msgid ""
 "Any Godot binary (editor or exported project) can be :ref:`used as a "
 "headless server <doc_exporting_for_dedicated_servers>` by starting it with "
@@ -2259,11 +2222,6 @@ msgstr "Animation"
 
 msgid "Direct kinematics and inverse kinematics."
 msgstr "Direct Kinematics und inverse Kinematics."
-
-msgid "Support for animating any property with customizable interpolation."
-msgstr ""
-"Unterstützung für die Animation jeder Eigenschaft mit änderbarer "
-"Interpolation."
 
 msgid "Support for calling methods in animation tracks."
 msgstr "Unterstützung um Methoden aufzurufen innerhalb von Animations-Tracks."

@@ -708,9 +708,6 @@ msgid ""
 "Supports lighting dynamic objects using automatic and manually placed probes."
 msgstr "支援使用基於八叉樹的自動系統照明動態對象。 不需要手動放置探頭。"
 
-msgid "Optionally supports directional lighting based on spherical harmonics."
-msgstr "可選擇基於球諧函式的方向性照明支援。"
-
 msgid ""
 "Optionally supports baking a shadowmask for distant static directional "
 "shadows."
@@ -866,11 +863,6 @@ msgstr ""
 "當使用 Forward+ 彩現器（桌機預設）時，貼花會以叢集式前向最佳化方式彩現，以降"
 "低個別的效能成本。叢集式彩現也解除了單一網格上可使用貼花的數量限制。"
 
-msgid ""
-"When using the Mobile renderer, up to 8 decals can be displayed per mesh "
-"resource."
-msgstr "當使用行動彩現器時，每個網格資源最多可顯示 8 個貼花。"
-
 msgid "**Sky:**"
 msgstr "**天空:**"
 
@@ -997,9 +989,6 @@ msgid ""
 "Near and far depth of field with adjustable bokeh simulation (box, hexagon, "
 "circle)."
 msgstr "可以通過景深的遠近調節對焦外散斑的模擬（方框、六邊形、圓形）。"
-
-msgid "Screen-space ambient occlusion (SSAO) at half or full resolution."
-msgstr "以半解析度或完整解析度執行螢幕空間環境光遮蔽（SSAO）。"
 
 msgid ""
 "Glow/bloom with optional bicubic upscaling and several blend modes "
@@ -1317,16 +1306,6 @@ msgid ""
 msgstr "若要撰寫遊戲腳本邏輯，則建議在效能允許的情況下使用 GDScript 或 C#。"
 
 msgid ""
-"Official GDExtension bindings for `C <https://github.com/godotengine/godot-"
-"headers>`__ and `C++ <https://github.com/godotengine/godot-cpp>`__."
-msgstr ""
-"官方對 `C <https://github.com/godotengine/godot-headers>`__ 和 `C++ <https://"
-"github.com/godotengine/godot-cpp>`__ 的 GDExtension 綁定。"
-
-msgid "Use any build system and language features you wish."
-msgstr "可依照需求使用任何建置系統與語言功能。"
-
-msgid ""
 "Actively developed GDExtension bindings for `D <https://github.com/godot-"
 "dlang/godot-dlang>`__, `Swift <https://github.com/migueldeicaza/"
 "SwiftGodot>`__, and `Rust <https://github.com/godot-rust/gdextension>`__ "
@@ -1367,11 +1346,6 @@ msgstr "支援視覺著色器外掛。"
 
 msgid "Support for real-time pitch scaling."
 msgstr "支援視覺著色器外掛。"
-
-msgid ""
-"Support for sequential/random sample selection, including repetition "
-"prevention when using random sample selection."
-msgstr "支援順序 / 隨機取樣，包括在隨機取樣時防止重複。"
 
 msgid ""
 ":ref:`class_AudioListener2D` and :ref:`class_AudioListener3D` nodes to "
@@ -1736,9 +1710,6 @@ msgstr ""
 msgid "Parse custom command line arguments."
 msgstr "解析自定命令列參數。"
 
-msgid "Support for screen readers on Windows, macOS, and Linux."
-msgstr "支援 Windows、macOS 和 Linux 上的螢幕閱讀器。"
-
 msgid ""
 "Any Godot binary (editor or exported project) can be :ref:`used as a "
 "headless server <doc_exporting_for_dedicated_servers>` by starting it with "
@@ -1971,9 +1942,6 @@ msgstr "動畫"
 
 msgid "Direct kinematics and inverse kinematics."
 msgstr "正向運動學與反向運動學。"
-
-msgid "Support for animating any property with customizable interpolation."
-msgstr "支援以可客製化的插值算法來動畫化任何屬性。"
 
 msgid "Support for calling methods in animation tracks."
 msgstr "支援在動畫軌中呼叫方法。"

@@ -816,11 +816,6 @@ msgstr ""
 "Поддерживает освещение динамических объектов используя автоматические и "
 "ручные датчики."
 
-msgid "Optionally supports directional lighting based on spherical harmonics."
-msgstr ""
-"Дополнительно поддерживается направленное освещение на основе сферических "
-"гармоник."
-
 msgid ""
 "Optionally supports baking a shadowmask for distant static directional "
 "shadows."
@@ -1010,13 +1005,6 @@ msgstr ""
 "индивидуальной стоимости. Кластеризованный рендеринг также снимает любые "
 "ограничения на количество декалей, которые могут быть использованы на сетке."
 
-msgid ""
-"When using the Mobile renderer, up to 8 decals can be displayed per mesh "
-"resource."
-msgstr ""
-"При использовании Mobile рендерера на один ресурс сетки может быть "
-"отображено до 8 декалей."
-
 msgid "**Sky:**"
 msgstr "**Небо:**"
 
@@ -1168,11 +1156,6 @@ msgid ""
 msgstr ""
 "Глубина резкости вблизи и вдали с настраиваемой имитацией боке "
 "(прямоугольник, шестиугольник, круг)."
-
-msgid "Screen-space ambient occlusion (SSAO) at half or full resolution."
-msgstr ""
-"Окружающая окклюзия экранного пространства (SSAO) при половинном или полном "
-"разрешении."
 
 msgid ""
 "Glow/bloom with optional bicubic upscaling and several blend modes "
@@ -1545,17 +1528,6 @@ msgstr ""
 "или C#, если их производительность подходит."
 
 msgid ""
-"Official GDExtension bindings for `C <https://github.com/godotengine/godot-"
-"headers>`__ and `C++ <https://github.com/godotengine/godot-cpp>`__."
-msgstr ""
-"Официальные привязки GDExtension для `C <https://github.com/godotengine/"
-"godot-headers>`__ и `C++ <https://github.com/godotengine/godot-cpp>`__."
-
-msgid "Use any build system and language features you wish."
-msgstr ""
-"Используйте любую систему сборки и языковые возможности по вашему желанию."
-
-msgid ""
 "Actively developed GDExtension bindings for `D <https://github.com/godot-"
 "dlang/godot-dlang>`__, `Swift <https://github.com/migueldeicaza/"
 "SwiftGodot>`__, and `Rust <https://github.com/godot-rust/gdextension>`__ "
@@ -1599,13 +1571,6 @@ msgstr "Поддержка случайной громкости и высоты
 
 msgid "Support for real-time pitch scaling."
 msgstr "Поддержка обработки высоты звука в реальном времени."
-
-msgid ""
-"Support for sequential/random sample selection, including repetition "
-"prevention when using random sample selection."
-msgstr ""
-"Поддержка последовательного/случайного отбора сэмплов, включая "
-"предотвращение повторов при использовании случайного отбора сэмплов."
 
 msgid ""
 ":ref:`class_AudioListener2D` and :ref:`class_AudioListener3D` nodes to "
@@ -2018,10 +1983,6 @@ msgstr ""
 msgid "Parse custom command line arguments."
 msgstr "Анализ пользовательских аргументов командной строки."
 
-msgid "Support for screen readers on Windows, macOS, and Linux."
-msgstr ""
-"Поддержка программ чтения с экрана поддерживается в Windows, macOS и Linux."
-
 msgid ""
 "Any Godot binary (editor or exported project) can be :ref:`used as a "
 "headless server <doc_exporting_for_dedicated_servers>` by starting it with "
@@ -2284,9 +2245,6 @@ msgstr "Анимация"
 
 msgid "Direct kinematics and inverse kinematics."
 msgstr "Прямая кинематика и обратная кинематика."
-
-msgid "Support for animating any property with customizable interpolation."
-msgstr "Поддержка любого свойства анимации с настраиваемой интерполяцией."
 
 msgid "Support for calling methods in animation tracks."
 msgstr "Поддержка вызова методов в дорожках анимации."

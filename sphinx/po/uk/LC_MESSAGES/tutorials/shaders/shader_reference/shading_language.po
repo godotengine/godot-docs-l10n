@@ -758,6 +758,27 @@ msgstr ""
 msgid "Operation"
 msgstr "Операція"
 
+msgid "Equivalent scalar operation"
+msgstr "Еквівалентна скалярна операція"
+
+msgid "``vec3(4.0, 5.0, 6.0) + 2.0``"
+msgstr "``vec3(4.0, 5.0, 6.0) + 2.0``"
+
+msgid "``vec3(4.0 + 2.0, 5.0 + 2.0, 6.0 + 2.0)``"
+msgstr "``vec3(4.0 + 2.0, 5.0 + 2.0, 6.0 + 2.0)``"
+
+msgid "``vec2(3.0, 4.0) * vec2(10.0, 20.0)``"
+msgstr "``vec2(3.0, 4.0) * vec2(10.0, 20.0)``"
+
+msgid "``vec2(3.0 * 10.0, 4.0 * 20.0)``"
+msgstr "``vec2(3.0 * 10.0, 4.0 * 20.0)``"
+
+msgid "``mat2(vec2(1.0, 2.0), vec2(3.0, 4.0)) + 10.0``"
+msgstr "``mat2(vec2(1.0, 2.0), vec2(3.0, 4.0)) + 10.0``"
+
+msgid "``mat2(vec2(1.0 + 10.0, 2.0 + 10.0), vec2(3.0 + 10.0, 4.0 + 10.0))``"
+msgstr "``mat2(vec2(1.0 + 10.0, 2.0 + 10.0), vec2(3.0 + 10.0, 4.0 + 10.0))``"
+
 msgid ""
 "The `GLSL Language Specification <http://www.opengl.org/registry/doc/"
 "GLSLangSpec.4.30.6.pdf>`_ says under section 5.10 Vector and Matrix "
@@ -1048,6 +1069,12 @@ msgstr "source_color"
 msgid "Used as color."
 msgstr "Використовується як колір."
 
+msgid "color_conversion_disabled"
+msgstr "color_conversion_disabled"
+
+msgid "Disable non-linear to linear conversion."
+msgstr "Вимкнути перетворення нелінійного сигналу в лінійний."
+
 msgid "hint_enum(\"String1\", \"String2\")"
 msgstr "hint_enum(\"String1\", \"String2\")"
 
@@ -1226,6 +1253,15 @@ msgstr ""
 "Альбедо та кольорові текстури зазвичай мають мати підказку ``source_color``. "
 "Нормальні, шорсткі, металеві та висотні текстури зазвичай не потребують "
 "підказки ``source_color``."
+
+msgid ""
+"Using ``color_conversion_disabled``, which must be preceded by "
+"``source_color``, allows you to maintain color inputs in sRGB color space "
+"when passed to the shader."
+msgstr ""
+"Використання параметра ``color_conversion_disabled``, якому обов’язково має "
+"передувати параметр ``source_color``, дозволяє зберегти вхідні кольори у "
+"колірному просторі sRGB під час їх передачі до шейдера."
 
 msgid ""
 "Using ``source_color`` hint is required in the Forward+ and Mobile "

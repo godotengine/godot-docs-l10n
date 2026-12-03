@@ -1652,7 +1652,7 @@ msgstr ""
 "lod)"
 
 msgid "Fetches a single texel using integer coordinates."
-msgstr "Obtiene un solo texel usando coordenadas enteras."
+msgstr "Obtiene un solo téxel usando coordenadas enteras."
 
 msgid ""
 ":ref:`textureGather<shader_func_textureGather>`\\ (\\ |gsampler2D| s, vec2 p "
@@ -1674,6 +1674,9 @@ msgid ""
 msgstr ""
 ":ref:`textureGather<shader_func_textureGather>`\\ (\\ samplerCube s, vec3 p "
 "[, int comps] )"
+
+msgid "Gathers four texels from a texture."
+msgstr "Obtiene cuatro téxeles de una textura."
 
 msgid ":ref:`dFdx<shader_func_dFdx>`\\ (\\ |vec_type| p)"
 msgstr ":ref:`dFdx<shader_func_dFdx>`\\ (\\ |vec_type| p)"
@@ -1872,8 +1875,31 @@ msgstr ""
 "vec4 **texture**\\ (\\ samplerExternalOES s, vec2 p [, float "
 "bias] ) :ref:`🔗<shader_func_texture>`"
 
+msgid "Retrieves texels from a texture."
+msgstr "Obtiene téxeles de una textura."
+
+msgid ""
+"Samples texels from the texture bound to ``s`` at texture coordinate ``p``. "
+"An optional bias, specified in ``bias`` is included in the level-of-detail "
+"computation that is used to choose mipmap(s) from which to sample."
+msgstr ""
+"Muestrea téxeles de la textura enlazada a ``s`` en la coordenada de textura "
+"``p``. Se incluye un sesgo opcional, especificado en ``bias``, en el cálculo "
+"del nivel de detalle que se utiliza para elegir el o los mipmaps de los "
+"cuales realizar el muestreo."
+
+msgid ""
+"The sampler to which the texture from which texels will be retrieved is "
+"bound."
+msgstr ""
+"El muestreador al que está enlazada la textura de la cual se recuperarán los "
+"téxeles."
+
 msgid "param bias"
 msgstr "param bias"
+
+msgid "A texel."
+msgstr "Un téxel."
 
 msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texture.xhtml"
 msgstr ""
@@ -1965,6 +1991,12 @@ msgid ""
 msgstr ""
 "|gvec4_type| **textureProjLod**\\ (\\ |gsampler3D| s, vec4 p, float "
 "lod) :ref:`🔗<shader_func_textureProjLod>`"
+
+msgid "The explicit level-of-detail from which to fetch texels."
+msgstr "El nivel de detalle explícito del cual obtener los téxeles."
+
+msgid "a texel"
+msgstr "un téxel"
 
 msgid ""
 "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
@@ -2062,6 +2094,20 @@ msgstr ""
 "lod) :ref:`🔗<shader_func_texelFetch>`"
 
 msgid ""
+"Performs a lookup of a single texel from texture coordinate ``p`` in the "
+"texture bound to sampler."
+msgstr ""
+"Realiza una búsqueda de un único téxel a partir de la coordenada de textura "
+"``p`` en la textura enlazada al muestreador."
+
+msgid ""
+"Specifies the level-of-detail within the texture from which the texel will "
+"be fetched."
+msgstr ""
+"Especifica el nivel de detalle dentro de la textura del cual se obtendrá el "
+"téxel."
+
+msgid ""
 "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texelFetch.xhtml"
 msgstr ""
 "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texelFetch.xhtml"
@@ -2087,7 +2133,7 @@ msgid "param comps"
 msgstr "param comps"
 
 msgid "The gathered texel."
-msgstr "El texel recogido."
+msgstr "El téxel recogido."
 
 msgid ""
 "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureGather.xhtml"

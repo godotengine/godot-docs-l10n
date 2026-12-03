@@ -74,6 +74,13 @@ msgstr ""
 "Le premier parent qui a un état n'étant pas Inherit."
 
 msgid ""
+"**Disabled**: The node (and its children in Inherit mode) will not process "
+"at all."
+msgstr ""
+"**Désactivé** : le noeud (et ses enfants en mode hérité) ne sera pas traité "
+"du tout."
+
+msgid ""
 "By default, all nodes have this property in the \"Inherit\" state. If the "
 "parent is set to \"Inherit\", then the grandparent will be checked and so "
 "on. If a state can't be found in any of the grandparents, the pause state in "

@@ -220,6 +220,9 @@ msgstr "``--вийти``"
 msgid "|release| Quit after the first iteration."
 msgstr "|release| Вийти після першої ітерації."
 
+msgid "``--quit-after <int>``"
+msgstr "``--quit-after <int>``"
+
 msgid ""
 "|release| Quit after the given number of iterations. Set to 0 to disable."
 msgstr ""
@@ -279,8 +282,14 @@ msgstr ""
 msgid "``--remote-fs <address>``"
 msgstr "``--remote-fs <address>``"
 
+msgid "|debug| Remote filesystem (``<host/IP>[:<port>]`` address)."
+msgstr "|debug| Віддалена файлова система (адреса ``<host/IP>[:<port>]``)."
+
 msgid "``--remote-fs-password <password>``"
 msgstr "``--remote-fs-password <пароль>``"
+
+msgid "|debug| Password for remote filesystem."
+msgstr "|debug| Пароль для віддаленої файлової системи."
 
 msgid "``--audio-driver <driver>``"
 msgstr "``--audio-driver <driver>``"
@@ -349,6 +358,12 @@ msgstr ""
 msgid "``--text-driver <driver>``"
 msgstr "``--text-driver <драйвер>``"
 
+msgid ""
+"|release| Text driver (font rendering, bidirectional support, and shaping)."
+msgstr ""
+"|release| Текстовий драйвер (відтворення шрифтів, підтримка двонаправленого "
+"введення та формування символів)."
+
 msgid "``--tablet-driver <driver>``"
 msgstr "``--tablet-driver <драйвер>``"
 
@@ -364,6 +379,9 @@ msgid ""
 msgstr ""
 "|release| Увімкнути безголовий режим (``--display-driver headless --audio-"
 "driver Dummy``). Корисно для серверів і з ``--script``."
+
+msgid "``--log-file <file>``"
+msgstr "``--log-file <file>``"
 
 msgid ""
 "|release| Write output/error log to the specified path instead of the "
@@ -464,20 +482,50 @@ msgstr ""
 "|release| Виберіть режим доступності [«авто» (коли працює екранний зчитувач, "
 "за замовчуванням), «завжди», «вимкнено»]."
 
+msgid "``--accessibility-driver <driver>``"
+msgstr "``--accessibility-driver <driver>``"
+
+msgid "|release| Select accessibility driver [\"accesskit\", \"dummy\"]."
+msgstr "|release| Виберіть драйвер доступності [\"accesskit\", \"dummy\"]."
+
 msgid "**Debug options**"
 msgstr "**Команди налагодження**"
 
 msgid "``-d``, ``--debug``"
 msgstr "``-d``, ``--debug``"
 
+msgid "|debug| Debug (local stdout debugger)."
+msgstr "|debug| Налагодження (локальний відладчик stdout)."
+
 msgid "``-b``, ``--breakpoints``"
 msgstr "``-b``, ``--breakpoints``"
+
+msgid ""
+"|debug| Breakpoint list as source::line comma-separated pairs, no spaces "
+"(use ``%20`` instead)."
+msgstr ""
+"|debug| Список точок зупину у вигляді пар «джерело::рядок», розділених "
+"комами, без пробілів (замість пробілів використовуйте ``%20``)."
+
+msgid "``--skip-breakpoints``"
+msgstr "``--skip-breakpoints``"
+
+msgid "|debug| If debugger is connected, skips all breakpoints."
+msgstr "|debug| Якщо підключено відладчик, пропускаються всі точки зупину."
 
 msgid "``--ignore-error-breaks``"
 msgstr "``--ignore-error-breaks``"
 
+msgid "|debug| If debugger is connected, prevents sending error breakpoints."
+msgstr ""
+"|debug| Якщо підключено відладчик, запобігає надсиланню точок зупину, "
+"пов’язаних з помилками."
+
 msgid "``--profiling``"
 msgstr "``--profiling``"
+
+msgid "|debug| Enable profiling in the script debugger."
+msgstr "|debug| Увімкнути профілювання в відладчику скриптів."
 
 msgid "``--gpu-profile``"
 msgstr "``--gpu-profile``"
@@ -512,6 +560,23 @@ msgstr ""
 msgid "``--generate-spirv-debug-info``"
 msgstr "``--generate-spirv-debug-info``"
 
+msgid ""
+"|release| Generate SPIR-V debug information (Vulkan only). This allows "
+"source-level shader debugging with RenderDoc."
+msgstr ""
+"|release| Створити інформацію для налагодження у форматі SPIR-V (лише для "
+"Vulkan). Це дозволяє здійснювати налагодження шейдерів на рівні вихідного "
+"коду за допомогою RenderDoc."
+
+msgid "``--clear-shader-cache``"
+msgstr "``--clear-shader-cache``"
+
+msgid ""
+"|release| Clear the shader_cache directory at launch, so it's re-generated."
+msgstr ""
+"|release| Очищати каталог shader_cache під час запуску, щоб його було "
+"перегенеровано."
+
 msgid "``--extra-gpu-memory-tracking``"
 msgstr "``--extra-gpu-memory-tracking``"
 
@@ -543,6 +608,13 @@ msgstr ""
 
 msgid "``--remote-debug <uri>``"
 msgstr "``--remote-debug <uri>``"
+
+msgid ""
+"|debug| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
+"127.0.0.1:6007``)."
+msgstr ""
+"|debug| Віддалене налагодження (``<протокол>://<хост/IP>[:<порт>]``, "
+"наприклад, ``tcp://127.0.0.1:6007``)."
 
 msgid "``--debug-collisions``"
 msgstr "``--debug-collisions``"
@@ -589,6 +661,12 @@ msgstr ""
 "|debug| Відображати прямокутник щоразу, коли елемент полотна запитує "
 "перемальовування (корисно для усунення несправностей у режимі низького "
 "навантаження процесора)."
+
+msgid "``--debug-mute-audio``"
+msgstr "``--debug-mute-audio``"
+
+msgid "|debug| Mute all audio output when running the scene."
+msgstr "|debug| Вимкнути весь звук під час відтворення сцени."
 
 msgid "``--max-fps <fps>``"
 msgstr "``--max-fps <fps>``"
@@ -676,6 +754,13 @@ msgstr "|release| Вивести кількість кадрів за секун
 
 msgid "``--single-threaded-scene``"
 msgstr "``--single-threaded-scene``"
+
+msgid ""
+"|editor| Scene tree runs in single-threaded mode. Sub-thread groups are "
+"disabled and run on the main thread."
+msgstr ""
+"|editor| Дерево сцен працює в однопотоковому режимі. Групи підпотоків "
+"вимкнені і виконуються в головному потоці."
 
 msgid "``--editor-pseudolocalization``"
 msgstr "``--editor-pseudolocalization``"
@@ -897,8 +982,26 @@ msgstr ""
 msgid "``--dump-extension-api-with-docs``"
 msgstr "``--dump-extension-api-with-docs``"
 
+msgid ""
+"|editor| Generate JSON dump of the Godot API like ``--dump-extension-api``, "
+"but including documentation."
+msgstr ""
+"|editor| Створити JSON-дамп API Godot, як і за допомогою опції ``--dump-"
+"extension-api``, але з додаванням документації."
+
 msgid "``--validate-extension-api <path>``"
 msgstr "``--validate-extension-api <шлях>``"
+
+msgid ""
+"|editor| Validate an extension API file dumped (with ``--dump-extension-"
+"api`` or ``--dump-extension-api-with-docs``) from a previous version of the "
+"engine to ensure API compatibility. If incompatibilities or errors are "
+"detected, the return code will be non-zero."
+msgstr ""
+"|editor| Перевіряє файл API розширення, виведений (за допомогою опцій ``--"
+"dump-extension-api`` або ``--dump-extension-api-with-docs``) з попередньої "
+"версії движка, щоб переконатися у сумісності API. Якщо будуть виявлені "
+"несумісності або помилки, код повернення буде відмінним від нуля."
 
 msgid "``--benchmark``"
 msgstr "``--еталон``"

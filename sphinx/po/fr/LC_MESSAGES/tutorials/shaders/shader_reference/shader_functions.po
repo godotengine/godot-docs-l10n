@@ -2362,6 +2362,9 @@ msgstr ""
 "vec4 **textureGrad**\\ (\\ samplerCubeArray s, vec3 p, vec3 dPdx, vec3 "
 "dPdy) :ref:`🔗<shader_func_textureGrad>`"
 
+msgid "``δs/δy=δp/δy`` for a 1D texture, ``δp.s/δy`` otherwise"
+msgstr "``δs/δy=δp/δy`` pour une texture 1D, ``δp.s/δy`` dans les autres cas"
+
 msgid "param dPdx"
 msgstr "param dPdx"
 
@@ -2967,6 +2970,9 @@ msgstr ""
 
 msgid "param exp"
 msgstr "param exp"
+
+msgid "The value to be used as a source of exponent."
+msgstr "La valeur à utiliser comme source d’exposant."
 
 msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/ldexp.xhtml"
 msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/ldexp.xhtml"

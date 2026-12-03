@@ -745,13 +745,6 @@ msgstr ""
 "されます。またクラスター化されたレンダリングでは、メッシュで使用できるデカー"
 "ルの数の制限も解除されます。"
 
-msgid ""
-"When using the Mobile renderer, up to 8 decals can be displayed per mesh "
-"resource."
-msgstr ""
-"Mobile レンダラーを使用する場合、メッシュリソースごとに最大8個のデカールを表"
-"示できます。"
-
 msgid "**Sky:**"
 msgstr "**空:**"
 
@@ -895,10 +888,6 @@ msgid ""
 msgstr ""
 "調節可能なボケのシミュレーション (箱形、六角形、円形) 付きの、近景と遠景の被"
 "写界深度。"
-
-msgid "Screen-space ambient occlusion (SSAO) at half or full resolution."
-msgstr ""
-"半分または完全解像度によるスクリーン空間アンビエントオクルージョン (SSAO)。"
 
 msgid ""
 "Glow/bloom with optional bicubic upscaling and several blend modes "
@@ -1183,16 +1172,6 @@ msgstr ""
 "使用することをおすすめします。"
 
 msgid ""
-"Official GDExtension bindings for `C <https://github.com/godotengine/godot-"
-"headers>`__ and `C++ <https://github.com/godotengine/godot-cpp>`__."
-msgstr ""
-"公式のGDExtensionは`C <https://github.com/godotengine/godot-headers>`__ およ"
-"び `C++ <https://github.com/godotengine/godot-cpp>`__ 用です。"
-
-msgid "Use any build system and language features you wish."
-msgstr "ビルドシステムや言語機能はなんでも使うことができます。"
-
-msgid ""
 "Actively developed GDExtension bindings for `D <https://github.com/godot-"
 "dlang/godot-dlang>`__, `Swift <https://github.com/migueldeicaza/"
 "SwiftGodot>`__, and `Rust <https://github.com/godot-rust/gdextension>`__ "
@@ -1229,13 +1208,6 @@ msgstr "ランダムボリュームとピッチをサポート。"
 
 msgid "Support for real-time pitch scaling."
 msgstr "リアルタイムピッチでスケーリングするのをサポート。"
-
-msgid ""
-"Support for sequential/random sample selection, including repetition "
-"prevention when using random sample selection."
-msgstr ""
-"ランダム、または、連続的なサンプル選択や、ランダムサンプル選択時に重複を防止"
-"します。"
 
 msgid ""
 "Support for :ref:`procedural audio generation <class_AudioStreamGenerator>`."
@@ -1581,9 +1553,6 @@ msgstr ""
 msgid "Parse custom command line arguments."
 msgstr "カスタムのコマンドライン引数をパース。"
 
-msgid "Support for screen readers on Windows, macOS, and Linux."
-msgstr "Windows、macOS、およびLinuxにおけるスクリーンリーダーのサポート。"
-
 msgid ""
 "Any Godot binary (editor or exported project) can be :ref:`used as a "
 "headless server <doc_exporting_for_dedicated_servers>` by starting it with "
@@ -1750,10 +1719,6 @@ msgstr "アニメーション"
 
 msgid "Direct kinematics and inverse kinematics."
 msgstr "ダイレクトキネマティクスとインバースキネマティクス。"
-
-msgid "Support for animating any property with customizable interpolation."
-msgstr ""
-"カスタマイズ可能な補間による、あらゆるプロパティのアニメーションに対応。"
 
 msgid "Support for calling methods in animation tracks."
 msgstr "アニメーショントラックでのメソッド呼び出しに対応。"

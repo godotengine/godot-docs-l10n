@@ -812,11 +812,6 @@ msgstr ""
 "Supporte l'éclairage dynamique d'objets en utilisant un système automatique "
 "et manuel de sondes."
 
-msgid "Optionally supports directional lighting based on spherical harmonics."
-msgstr ""
-"Prend en charge, de manière optionnelle, l'éclairage directionnel et les "
-"réflexions approximatives basées sur les harmoniques sphériques."
-
 msgid ""
 "Optionally supports baking a shadowmask for distant static directional "
 "shadows."
@@ -1009,13 +1004,6 @@ msgstr ""
 "coût individuel. Le rendu groupé lève également toute limite sur le nombre "
 "de décalques pouvant être utilisés sur un maillage."
 
-msgid ""
-"When using the Mobile renderer, up to 8 decals can be displayed per mesh "
-"resource."
-msgstr ""
-"Lors de l'utilisation du backend Mobile, jusqu'à 8 décalques peuvent être "
-"affichés par ressource de maillage."
-
 msgid "**Sky:**"
 msgstr "**Ciel :**"
 
@@ -1174,10 +1162,6 @@ msgid ""
 msgstr ""
 "Profondeur de champ rapprochée et lointaine avec simulation de bokeh "
 "ajustable (boîte, hexagone, cercle)."
-
-msgid "Screen-space ambient occlusion (SSAO) at half or full resolution."
-msgstr ""
-"Occlusion ambiante en espace d'écran (SSAO) à demi ou pleine résolution."
 
 msgid ""
 "Glow/bloom with optional bicubic upscaling and several blend modes "
@@ -1547,19 +1531,6 @@ msgstr ""
 "leurs performances sont appropriées."
 
 msgid ""
-"Official GDExtension bindings for `C <https://github.com/godotengine/godot-"
-"headers>`__ and `C++ <https://github.com/godotengine/godot-cpp>`__."
-msgstr ""
-"les liaisons GDExtension officiels pour le `C <https://github.com/"
-"godotengine/godot-headers>`__ et pour le `C++ <https://github.com/"
-"godotengine/godot-cpp>`__."
-
-msgid "Use any build system and language features you wish."
-msgstr ""
-"Utilisez le système de compilation et les fonctionnalités de langage que "
-"vous souhaitez."
-
-msgid ""
 "Actively developed GDExtension bindings for `D <https://github.com/godot-"
 "dlang/godot-dlang>`__, `Swift <https://github.com/migueldeicaza/"
 "SwiftGodot>`__, and `Rust <https://github.com/godot-rust/gdextension>`__ "
@@ -1603,14 +1574,6 @@ msgstr "Support pour le volume et le pitch aléatoires."
 
 msgid "Support for real-time pitch scaling."
 msgstr "Support pour l'ajustement du pitch en temps réel."
-
-msgid ""
-"Support for sequential/random sample selection, including repetition "
-"prevention when using random sample selection."
-msgstr ""
-"Prise en charge de la sélection d'échantillons séquentiels/ aléatoires, y "
-"compris la prévention de répétitions lors de l'utilisation d'échantillons "
-"aléatoires."
 
 msgid ""
 ":ref:`class_AudioListener2D` and :ref:`class_AudioListener3D` nodes to "
@@ -2039,9 +2002,6 @@ msgstr ""
 msgid "Parse custom command line arguments."
 msgstr "Analyser les arguments de ligne de commande personnalisés."
 
-msgid "Support for screen readers on Windows, macOS, and Linux."
-msgstr "Support pour les lecteurs d'écran sur Windows, macOS et Linux."
-
 msgid ""
 "Any Godot binary (editor or exported project) can be :ref:`used as a "
 "headless server <doc_exporting_for_dedicated_servers>` by starting it with "
@@ -2311,11 +2271,6 @@ msgstr "Animation"
 
 msgid "Direct kinematics and inverse kinematics."
 msgstr "Cinématiques directes et cinématiques inverses."
-
-msgid "Support for animating any property with customizable interpolation."
-msgstr ""
-"Prise en charge de l'animation de n'importe quelle propriété avec "
-"interpolation personnalisable."
 
 msgid "Support for calling methods in animation tracks."
 msgstr "Prise en charge de l'appel des méthodes dans les pistes d'animation."
