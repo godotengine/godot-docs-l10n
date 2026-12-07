@@ -328,7 +328,7 @@ msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-12-03 17:01+0100\n"
-"PO-Revision-Date: 2026-12-03 06:06+0000\n"
+"PO-Revision-Date: 2026-12-06 21:37+0000\n"
 "Last-Translator: Samuel Ordás Antoñanzas "
 "<samuelordant@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/godot-engine/"
@@ -338,7 +338,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -1785,8 +1785,8 @@ msgid ""
 "Optional distance fade system to fade distant lights and their shadows, "
 "improving performance."
 msgstr ""
-"Sistema opcional de atenuación a distancia para atenuar las luces distantes "
-"y sus sombras, mejorando el rendimiento."
+"Sistema opcional de desvanecimiento por distancia para atenuar las luces "
+"distantes y sus sombras, mejorando el rendimiento."
 
 #: ../../docs/about/list_of_features.rst:269
 msgid ""
@@ -2110,8 +2110,8 @@ msgstr ""
 msgid ""
 "Optional distance fade system to fade distant decals, improving performance."
 msgstr ""
-"Sistema opcional de atenuación por distancia para atenuar los decals lejanos "
-"y mejorar el rendimiento."
+"Sistema opcional de desvanecimiento por distancia para atenuar los decals "
+"lejanos y mejorar el rendimiento."
 
 #: ../../docs/about/list_of_features.rst:356
 msgid ""
@@ -2712,9 +2712,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/about/list_of_features.rst:532
-#, fuzzy
 msgid ":ref:`Random number generation <doc_random_number_generation>`."
-msgstr ":ref:`doc_random_number_generation`"
+msgstr ":ref:`Generación de números aleatorios <doc_random_number_generation>`."
 
 #: ../../docs/about/list_of_features.rst:534
 msgid ":ref:`GDScript: <doc_gdscript>`"
@@ -5422,9 +5421,9 @@ msgid ""
 "how another third-party library integrates with Godot."
 msgstr ""
 "También puedes revisar la implementación de GDScript, los módulos de Godot, "
-"así como la `integración del motor de física Jolt <https://github.com/godot-"
-"jolt/godot-jolt>`__ para Godot. Este sería un buen punto de partida para ver "
-"cómo otra biblioteca de terceros se integra con Godot."
+"así como la `integración del motor de física Jolt Physics <https://"
+"github.com/godot-jolt/godot-jolt>`__ para Godot. Este sería un buen punto de "
+"partida para ver cómo otra librería de terceros se integra con Godot."
 
 #: ../../docs/about/faq.rst:243
 msgid ""
@@ -24467,7 +24466,7 @@ msgstr ""
 
 #: ../../docs/tutorials/editor/project_settings.rst:21
 msgid "The Project Settings window"
-msgstr "La ventana de Configuración del proyecto"
+msgstr "La ventana Configuración del proyecto"
 
 #: ../../docs/tutorials/editor/project_settings.rst:23
 msgid ""
@@ -26546,9 +26545,8 @@ msgstr ""
 "que :menu:`Debug > Synchronize Scene Changes` esté habilitado al hacer esto."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:160
-#, fuzzy
 msgid "Node selection mode"
-msgstr "Modo de Selección"
+msgstr "Modo de selección de nodos"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:162
 msgid "This controls how nodes are selected while the game is running."
@@ -26906,9 +26904,8 @@ msgstr ""
 "experiencia. Véase :ref:`doc_using_the_xr_editor_limitations` a continuación."
 
 #: ../../docs/tutorials/editor/using_the_xr_editor.rst:19
-#, fuzzy
 msgid "XR devices support"
-msgstr "Soporte de dispositivos Android"
+msgstr "Compatibilidad con dispositivos XR"
 
 #: ../../docs/tutorials/editor/using_the_xr_editor.rst:21
 msgid ""
@@ -32631,9 +32628,8 @@ msgstr ""
 "transferirán a Godot 4.0; tendrás que volver a establecer sus valores."
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.rst:793
-#, fuzzy
 msgid "Updating version control settings"
-msgstr "Usar Ajustes del Proyecto"
+msgstr "Actualizar la configuración del control de versiones"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.rst:795
 msgid ""
@@ -33835,7 +33831,7 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:133
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:157
 msgid "|✔️ with compat|"
-msgstr "|✔️ compatible|"
+msgstr "|✔️ with compat|"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.1.rst:43
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.1.rst:191
@@ -36850,7 +36846,7 @@ msgstr "El método ``push_list`` añade un nuevo parámetro opcional ``bullet``"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:42
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:137
 msgid "|❌ with stub|"
-msgstr "|❌ con implementación provisional|"
+msgstr "|❌ with stub|"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:42
 msgid "`GH-104890`_"
@@ -40441,7 +40437,7 @@ msgstr "Capas de Canvas"
 
 #: ../../docs/tutorials/2d/canvas_layers.rst:7
 msgid "Viewport and Canvas items"
-msgstr "Viewport y elementos de Canvas"
+msgstr "Elementos de viewport y canvas"
 
 #: ../../docs/tutorials/2d/canvas_layers.rst:9
 msgid ""
@@ -40596,7 +40592,7 @@ msgstr ""
 
 #: ../../docs/tutorials/2d/2d_transforms.rst:4
 msgid "Viewport and canvas transforms"
-msgstr "Transformaciones de Viewport y Canvas"
+msgstr "Transformaciones de viewport y canvas"
 
 #: ../../docs/tutorials/2d/2d_transforms.rst:9
 #, fuzzy
@@ -42913,7 +42909,7 @@ msgstr ""
 
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:69
 msgid "Spread"
-msgstr "Spread (Propagación)"
+msgstr "Dispersión"
 
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:71
 msgid ""
@@ -42923,12 +42919,13 @@ msgid ""
 "parameter must be greater than 0."
 msgstr ""
 "Este parámetro es el ángulo en grados que se añadirá aleatoriamente en "
-"cualquier dirección a la base ``Direction``. Un spread(Dispersión) de "
-"``180`` emitirá en todas las direcciones (+/- 180)."
+"cualquier dirección a la base ``Direction``. Una dispersión de ``180`` "
+"emitirá en todas las direcciones (+/- 180). Para que la dispersión tenga "
+"algún efecto, el parámetro «Velocidad inicial» debe ser mayor que 0."
 
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:79
 msgid "Flatness"
-msgstr "Llanura"
+msgstr "Aplanamiento"
 
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:81
 msgid "This property is only useful for 3D particles."
@@ -45372,7 +45369,7 @@ msgstr ""
 
 #: ../../docs/tutorials/2d/using_tilesets.rst:29
 msgid "Creating a new TileSet"
-msgstr "Crear un nuevo Tileset"
+msgstr "Crear un nuevo TileSet"
 
 #: ../../docs/tutorials/2d/using_tilesets.rst:34
 msgid "Using a tilesheet"
@@ -45982,7 +45979,7 @@ msgstr ""
 #: ../../docs/tutorials/2d/using_tilesets.rst:315
 #: ../../docs/tutorials/2d/using_tilesets.rst:319
 msgid "Opening the collision editor while in Select mode"
-msgstr "Apertura del editor de colisiones mientras está en el modo Seleccionar"
+msgstr "Apertura del editor de colisiones mientras está en el modo Selección"
 
 #: ../../docs/tutorials/2d/using_tilesets.rst:321
 msgid ""
@@ -47719,14 +47716,12 @@ msgid "An example 3D game demo created using Godot"
 msgstr "Un ejemplo de demostración de un juego en 3D creado con Godot"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:18
-#, fuzzy
 msgid ""
 "Godot Third Person Shooter (TPS) Demo, available on the `Github repository "
 "<https://github.com/godotengine/tps-demo>`__."
 msgstr ""
 "Demo del juego de disparos en tercera persona (TPS) Godot, disponible en el "
-"`repositorio de Github <https://github.com/godotengine/tps-demo>`__ o en "
-"la :ref:`Biblioteca de assets <doc_project_manager_downloading_demos>`."
+"`repositorio de Github <https://github.com/godotengine/tps-demo>`__."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:21
 #, fuzzy
@@ -48660,7 +48655,7 @@ msgid ""
 msgstr ""
 "Las cámaras están asociadas y sólo se muestran en el Viewport de un padre o "
 "abuelo. Dado que la raíz del árbol de escenas es un viewport, las cámaras se "
-"mostrarán en él de forma predeterminada, pero si se desean sub-viewports (ya "
+"mostrarán en él de forma predeterminada, pero si se desean subviewports (ya "
 "sea como objetivo de render o como imagen-en-imagen), estos necesitan sus "
 "propias cámaras hijas para que se muestre su contenido."
 
@@ -51401,15 +51396,14 @@ msgstr ""
 "a veces puede funcionar (aunque a costa de un rendimiento inferior)."
 
 #: ../../docs/tutorials/3d/3d_rendering_limitations.rst:149
-#, fuzzy
 msgid ""
 "If you want a material to fade with distance, use the StandardMaterial3D "
 "distance fade mode **Pixel Dither** or **Object Dither** instead of **Pixel "
 "Alpha**. This will make the material opaque, which also speeds up rendering."
 msgstr ""
-"Si quieres que un material se desvanezca con la distancia, usa el modo de "
-"desvanecimiento de distancia de Material Espacial **Pixel Dither** o "
-"**Object Dither** en lugar de **PixelAlpha**. Esto hará que el material sea "
+"Si quieres que un material se desvanezca con la distancia, utiliza el modo "
+"de desvanecimiento por distancia **PixelDither** o **ObjectDither** de "
+"StandardMaterial3D en lugar de **PixelAlpha**. Esto hará que el material sea "
 "opaco. De esta manera, también puede proyectar sombras."
 
 #: ../../docs/tutorials/3d/3d_rendering_limitations.rst:153
@@ -51651,9 +51645,10 @@ msgid "Setting a blend mode other than the default **Mix**"
 msgstr "Establecer un modo de fusión distinto del predeterminado **Mezcla**"
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:103
-#, fuzzy
 msgid "Enabling **Refraction**, **Proximity Fade**, or **Distance Fade**."
-msgstr "Habilitar **Refraction**, **Proximity Fade**, o **Distance Fade**."
+msgstr ""
+"Habilitar **Refracción**, **Desvanecimiento por proximidad**, o "
+"**Desvanecimiento por distancia**."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:105
 msgid ""
@@ -51909,7 +51904,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:207
 msgid "Cull Mode"
-msgstr "Cull Mode (Modo de Sacrificio)"
+msgstr "Modo de descarte"
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:209
 msgid ""
@@ -51958,7 +51953,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:225
 msgid "Depth Draw Mode"
-msgstr "Modo de Dibujo Profundo"
+msgstr "Modo de Dibujo de profundidad"
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:227
 msgid "Specifies when depth rendering must take place."
@@ -53036,7 +53031,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:720
 msgid "Billboard Keep Scale"
-msgstr "Mantiene la Escala del Billboard"
+msgstr "Mantener la escala del billboard"
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:722
 msgid "Enables scaling a mesh in billboard mode."
@@ -53194,7 +53189,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:804
 msgid "Proximity and Distance Fade"
-msgstr "Desvanecimiento de proximidad y distancia"
+msgstr "Desvanecimiento por proximidad y distancia"
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:806
 #, fuzzy
@@ -53216,8 +53211,8 @@ msgid ""
 "Distance fade is useful for light shafts or indicators that are only present "
 "after a given distance."
 msgstr ""
-"El desvanecimiento de la distancia es útil para haces de luz o indicadores "
-"que solo están presentes después de una distancia determinada."
+"El desvanecimiento por distancia es útil para haces de luz o indicadores que "
+"solo están presentes después de una distancia determinada."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:815
 msgid ""
@@ -53334,11 +53329,11 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:873
 msgid "Material Settings"
-msgstr "Configuración de Material"
+msgstr "Configuración del material"
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:876
 msgid "Render priority"
-msgstr "Prioridad de Renderización"
+msgstr "Prioridad de renderizado"
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:878
 msgid ""
@@ -53660,8 +53655,8 @@ msgid ""
 msgstr ""
 "Si se supera el límite de renderizado, las luces empezarán a aparecer y "
 "desaparecer durante el movimiento de la cámara, lo que puede resultar "
-"molesto. Activar la función **Desvanecimiento de Distancia** en los nodos de "
-"luz puede ayudar a reducir este problema y, al mismo tiempo, mejorar el "
+"molesto. Activar la función **Desvanecimiento por distancia** en los nodos "
+"de luz puede ayudar a reducir este problema y, al mismo tiempo, mejorar el "
 "rendimiento. Dividir las mallas en porciones más pequeñas también puede ser "
 "útil, especialmente para la geometría de nivel (lo que también mejora la "
 "eficiencia de la selección)."
@@ -54961,9 +54956,8 @@ msgstr ""
 "apenas perceptible, lo que puede afectar significativamente el rendimiento."
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:674
-#, fuzzy
 msgid "Light/shadow distance fade"
-msgstr "Desvanecimiento de proximidad y distancia"
+msgstr "Desvanecimiento por distancia de luces y sombras"
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:676
 #, fuzzy
@@ -55502,7 +55496,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/using_decals.rst:165
 msgid "Distance Fade"
-msgstr "Distancia de desvanecimiento"
+msgstr "Desvanecimiento por distancia"
 
 #: ../../docs/tutorials/3d/using_decals.rst:167
 msgid ""
@@ -55639,12 +55633,11 @@ msgid ""
 "essential decorative decals from spawning based on user configuration."
 msgstr ""
 "Para mejorar el rendimiento del renderizado, puedes activar la propiedad "
-"**Distance Fade** (Desvanecimiento por distancia) como se describió "
-"anteriormente. Esto hará que los decals distantes se desvanezcan cuando "
-"estén lejos de la cámara (donde pueden tener un impacto escaso o nulo en el "
-"renderizado final de la escena). Utilizando grupos de nodos, también puedes "
-"evitar que se generen decals decorativos no esenciales basándote en la "
-"configuración del usuario."
+"**Desvanecimiento por distancia** como se describió anteriormente. Esto hará "
+"que los decals distantes se desvanezcan cuando estén lejos de la cámara "
+"(donde pueden tener un impacto escaso o nulo en el renderizado final de la "
+"escena). Utilizando grupos de nodos, también puedes evitar que se generen "
+"decals decorativos no esenciales basándote en la configuración del usuario."
 
 #: ../../docs/tutorials/3d/using_decals.rst:229
 msgid ""
@@ -55903,9 +55896,8 @@ msgstr ""
 "profundidad de campo en los ajustes avanzados del proyecto."
 
 #: ../../docs/tutorials/3d/physical_light_and_camera_units.rst:71
-#, fuzzy
 msgid "Enable the project setting"
-msgstr "Usar Ajustes del Proyecto"
+msgstr "Habilitar la configuración del proyecto"
 
 #: ../../docs/tutorials/3d/physical_light_and_camera_units.rst:73
 msgid ""
@@ -56846,14 +56838,12 @@ msgid "``Damping as Friction``"
 msgstr "Capturar acciones"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:92
-#, fuzzy
 msgid "``Emission Shape Offset``"
-msgstr "Formas de Emisión"
+msgstr "``Desplazamiento de la forma de emisión``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:93
-#, fuzzy
 msgid "``Emission Shape Scale``"
-msgstr "Formas de Emisión"
+msgstr "``Escala de la forma de emisión``"
 
 #: ../../docs/tutorials/3d/particles/creating_a_3d_particle_system.rst:94
 #, fuzzy
@@ -57410,9 +57400,8 @@ msgstr ""
 "la velocidad."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:60
-#, fuzzy
 msgid "Emission shape"
-msgstr "Formas de Emisión"
+msgstr "Forma de emisión"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:62
 msgid ""
@@ -57555,23 +57544,23 @@ msgid ""
 "during an explosion effect."
 msgstr ""
 "Después de establecer una dirección, notarás que todas las partículas se "
-"mueven en la misma dirección en línea recta. La propiedad ``Spread`` añade "
-"variación y aleatoriedad a la dirección de cada partícula. Cuanto mayor es "
-"el valor, mayor es la desviación de la trayectoria original. Un valor de "
-"``0`` significa que no hay dispersión en absoluto, mientras que un valor de "
-"``180`` hace que las partículas salgan disparadas en todas direcciones. "
-"Podrías usar esto para algo como fragmentos de escombros durante un efecto "
-"de explosión."
+"mueven en la misma dirección en línea recta. La propiedad ``Dispersión`` "
+"añade variación y aleatoriedad a la dirección de cada partícula. Cuanto "
+"mayor es el valor, mayor es la desviación de la trayectoria original. Un "
+"valor de ``0`` significa que no hay dispersión en absoluto, mientras que un "
+"valor de ``180`` hace que las partículas salgan disparadas en todas "
+"direcciones. Podrías usar esto para algo como fragmentos de escombros "
+"durante un efecto de explosión."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:125
 msgid "Different values for particle spread"
-msgstr "Diferentes valores de Spread de partículas"
+msgstr "Diferentes valores de dispersión de partículas"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:128
 msgid "No spread (left), 45 degree angle (middle), full 180 degrees (right)"
 msgstr ""
-"Sin spread (izquierda), ángulo de 45 grados (centro), 180 grados completos "
-"(derecha)"
+"Sin dispersión (izquierda), ángulo de 45 grados (centro), dispersión "
+"completa de 180 grados (derecha)"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:130
 msgid ""
@@ -57580,10 +57569,10 @@ msgid ""
 "particle movement along the Y-axis. The particles will spread out completely "
 "\"flat\"."
 msgstr ""
-"La propiedad ``Flatness`` limita la dispersión a lo largo del eje Y. Un "
+"La propiedad ``Aplanamiento`` limita la dispersión a lo largo del eje Y. Un "
 "valor de ``0`` significa que no hay límite, y un valor de ``1`` eliminará "
 "todo movimiento de partículas a lo largo del eje Y. Las partículas se "
-"dispersarán de forma completamente \"plana\"."
+"dispersarán de forma completamente «plana»."
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:134
 msgid ""
@@ -57645,7 +57634,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:160
 msgid "Different values for particle gravity"
-msgstr "Diferentes valores de Gravity de partículas"
+msgstr "Diferentes valores de gravedad de las partículas"
 
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:163
 msgid ""
@@ -58402,7 +58391,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:55
 msgid "Emitter mode"
-msgstr "Modo Emisor"
+msgstr "Modo de emisión"
 
 #: ../../docs/tutorials/3d/particles/subemitters.rst:57
 msgid ""
@@ -58811,9 +58800,8 @@ msgstr ""
 "mantendrá su eje Y alineado a lo largo de la dirección de su movimiento."
 
 #: ../../docs/tutorials/3d/particles/trails.rst:153
-#, fuzzy
 msgid "Particle tubes aligned"
-msgstr "Shaders Particle"
+msgstr "Tubos de partículas alineados"
 
 #: ../../docs/tutorials/3d/particles/trails.rst:156
 msgid ""
@@ -60049,9 +60037,8 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:4
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:6
-#, fuzzy
 msgid "Complex emission shapes"
-msgstr "Figuras de Colisión"
+msgstr "Formas de emisión complejas"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:9
 #, fuzzy
@@ -60195,14 +60182,12 @@ msgstr ""
 "sistema de partículas o la malla fuente."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:70
-#, fuzzy
 msgid "Emission shape textures"
-msgstr "Formas de Emisión"
+msgstr "Texturas de la forma de emisión"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:72
-#, fuzzy
 msgid "Emission textures"
-msgstr "Formas de Emisión"
+msgstr "Texturas de emisión"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:76
 #, fuzzy
@@ -60520,9 +60505,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:186
-#, fuzzy
 msgid "Tiling Mode"
-msgstr "Modo de Escalado"
+msgstr "Modo de repetición"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:190
 msgid ""
@@ -61275,6 +61259,11 @@ msgid ""
 "as a cubemap). This essentially acts as local ambient lighting. Reflections "
 "and indirect lighting are blended with other nearby probes."
 msgstr ""
+"La iluminación indirecta se puede desactivar, establecer en un color "
+"constante que se distribuya por toda la sonda o leer automáticamente del "
+"entorno de la sonda (y aplicarse como un mapa cúbico). Esto actúa "
+"esencialmente como iluminación ambiental local. Las reflexiones y la "
+"iluminación indirecta se mezclan con las de otras sondas cercanas."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:239
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:242
@@ -62075,9 +62064,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/using_sdfgi.rst:61
-#, fuzzy
 msgid "Environment SDFGI properties"
-msgstr "Opciones de Environment"
+msgstr "Propiedades de SDFGI del entorno"
 
 #: ../../docs/tutorials/3d/global_illumination/using_sdfgi.rst:63
 msgid ""
@@ -62169,6 +62157,12 @@ msgid ""
 "``50%`` can provide better quality and reduce light leaks without impacting "
 "performance."
 msgstr ""
+"**Escala Y:** Controla la distancia de separación *vertical* entre las "
+"sondas de SDFGI. De forma predeterminada, la separación vertical es la misma "
+"que la horizontal. Sin embargo, como la mayoría de las escenas de los juegos "
+"no tienen una gran extensión vertical, establecer la escala Y en ``75%`` o "
+"incluso en ``50%`` puede proporcionar una mayor calidad y reducir las fugas "
+"de luz sin afectar al rendimiento."
 
 #: ../../docs/tutorials/3d/global_illumination/using_sdfgi.rst:105
 msgid "**Energy:** The brightness multiplier for SDFGI's indirect lighting."
@@ -62326,9 +62320,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/using_sdfgi.rst:204
-#, fuzzy
 msgid "SDFGI caveats"
-msgstr "Algunas Advertencias"
+msgstr "Consideraciones sobre SDFGI"
 
 #: ../../docs/tutorials/3d/global_illumination/using_sdfgi.rst:206
 msgid ""
@@ -63656,6 +63649,13 @@ msgid ""
 "that have their bake mode set to **Static** (as dynamic objects continue to "
 "be lit in real-time)."
 msgstr ""
+"Para mostrar la iluminación indirecta en objetos dinámicos, se utiliza un "
+"sistema de sondas 3D, con sondas de luz distribuidas por toda la escena. Al "
+"hornear los mapas de luz, el generador de mapas de luz calculará la cantidad "
+"de luz *indirecta* que recibe cada sonda. La luz directa no se almacena en "
+"las sondas de luz, ni siquiera en el caso de las luces cuyo modo de horneado "
+"está establecido en **Static** (ya que los objetos dinámicos siguen "
+"recibiendo iluminación en tiempo real)."
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:650
 #, fuzzy
@@ -63740,7 +63740,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/reflection_probes.rst:4
 msgid "Reflection probes"
-msgstr "Reflection Probe"
+msgstr "Sondas de reflexión"
 
 #: ../../docs/tutorials/3d/global_illumination/reflection_probes.rst:6
 #, fuzzy
@@ -63865,9 +63865,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/reflection_probes.rst:93
-#, fuzzy
 msgid "ReflectionProbe properties"
-msgstr "Reflection Probe"
+msgstr "Propiedades de ReflectionProbe"
 
 #: ../../docs/tutorials/3d/global_illumination/reflection_probes.rst:95
 msgid ""
@@ -63987,9 +63986,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/reflection_probes.rst:159
-#, fuzzy
 msgid "ReflectionProbe blending"
-msgstr "Reflection Probe"
+msgstr "Mezcla de ReflectionProbe"
 
 #: ../../docs/tutorials/3d/global_illumination/reflection_probes.rst:161
 msgid ""
@@ -64468,7 +64466,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/environment_and_post_processing.rst:127
 msgid "Environment options"
-msgstr "Opciones de Environment"
+msgstr "Opciones del entorno"
 
 #: ../../docs/tutorials/3d/environment_and_post_processing.rst:129
 #, fuzzy
@@ -64553,9 +64551,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/environment_and_post_processing.rst:165
-#, fuzzy
 msgid "Sky materials"
-msgstr "Materiales Shader"
+msgstr "Materiales de cielo"
 
 #: ../../docs/tutorials/3d/environment_and_post_processing.rst:167
 msgid ""
@@ -66245,6 +66242,9 @@ msgid ""
 "buffer. A higher value compresses the froxels closer to the camera and "
 "places more detail closer to the camera."
 msgstr ""
+"**Dispersión del detalle:** La distribución del tamaño a lo largo del búfer "
+"de fróxeles. Un valor más alto comprime los fróxeles más cerca de la cámara "
+"y concentra más detalles cerca de ella."
 
 #: ../../docs/tutorials/3d/volumetric_fog.rst:70
 msgid ""
@@ -66530,9 +66530,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/volumetric_fog.rst:233
-#, fuzzy
 msgid "FogMaterial comparison (without and with density texture)"
-msgstr "Componentes de la matriz y la matriz de Identidad"
+msgstr "Comparación de FogMaterial (sin textura de densidad y con ella)"
 
 #: ../../docs/tutorials/3d/volumetric_fog.rst:236
 msgid ""
@@ -66662,6 +66661,10 @@ msgid ""
 "**Billboard > Mode** to **Enabled**, enable **Proximity Fade** and set "
 "**Distance Fade** to **Pixel Alpha**."
 msgstr ""
+"En StandardMaterial3D, establece **Sombreado > Modo de sombreado** en "
+"**Unshaded**, **Billboard > Modo** en **Enabled**, activa **Desvanecimiento "
+"por proximidad** y establece **Desvanecimiento por distancia** en "
+"**PixelAlpha**."
 
 #: ../../docs/tutorials/3d/volumetric_fog.rst:294
 msgid ""
@@ -66682,6 +66685,11 @@ msgid ""
 "adjust **Proximity Fade > Distance** and **Distance Fade > Max Distance** "
 "depending on the size of your QuadMesh."
 msgstr ""
+"El color de la niebla se establece mediante la propiedad **Albedo > Color**; "
+"su densidad se establece mediante el canal alfa del color. Para obtener los "
+"mejores resultados, tendrás que ajustar **Desvanecimiento por proximidad > "
+"Distancia** y **Desvanecimiento por distancia > Distancia máxima** en "
+"función del tamaño de tu QuadMesh."
 
 #: ../../docs/tutorials/3d/volumetric_fog.rst:306
 msgid ""
@@ -66829,7 +66837,7 @@ msgstr ""
 "fotogramas previamente renderizados a un solo fotograma de alta calidad. Es "
 "un proceso continuo que funciona sacudiendo la posición de todos los "
 "vértices en la escena cada fotograma. Este traqueteo sirve para capturar "
-"detalles sub-píxel y debería ser imperceptible excepto en situaciones "
+"detalles subpíxel y debería ser imperceptible excepto en situaciones "
 "extremas."
 
 #: ../../docs/tutorials/3d/3d_antialiasing.rst:108
@@ -68249,9 +68257,8 @@ msgid "Normal Map (especially on mobile platforms)"
 msgstr ""
 
 #: ../../docs/tutorials/3d/visibility_ranges.rst:223
-#, fuzzy
 msgid "Proximity Fade"
-msgstr "Modo de Prioridad"
+msgstr "Desvanecimiento por proximidad"
 
 #: ../../docs/tutorials/3d/visibility_ranges.rst:226
 #, fuzzy
@@ -68296,6 +68303,10 @@ msgid ""
 "fading when far away, this setup is best used with only two LODs as part of "
 "the setup."
 msgstr ""
+"Además, como el desvanecimiento por distancia de BaseMaterial3D solo permite "
+"desvanecer los objetos cuando están cerca *o* cuando están lejos, esta "
+"configuración es más adecuada si se utilizan únicamente dos niveles de "
+"detalle (LOD)."
 
 #: ../../docs/tutorials/3d/visibility_ranges.rst:248
 msgid ""
@@ -68317,6 +68328,11 @@ msgid ""
 "Distance** to the same value as the visibility range **End**. Set **Max "
 "Distance** to the same value *minus* the fade transition distance."
 msgstr ""
+"En el MeshInstance3D que se muestra de cerca, modifica su material en el "
+"Inspector. Establece el modo de **Desvanecimiento por distancia** en "
+"**ObjectDither**. Establece **Distancia mínima** en el mismo valor que "
+"**Fin** del rango de visibilidad. Establece **Distancia máxima** en ese "
+"mismo valor *menos* la distancia de transición del desvanecimiento."
 
 #: ../../docs/tutorials/3d/visibility_ranges.rst:257
 msgid ""
@@ -68325,6 +68341,11 @@ msgid ""
 "Distance** to the same value as the visibility range **Begin**. Set **Max "
 "Distance** to the same value *plus* the fade transition distance."
 msgstr ""
+"En el MeshInstance3D que se muestra a lo lejos, modifica su material en el "
+"Inspector. Establece el modo de **Desvanecimiento por distancia** en "
+"**ObjectDither**. Establece **Distancia mínima** en el mismo valor que "
+"**Inicio** del rango de visibilidad. Establece **Distancia máxima** en ese "
+"mismo valor *más* la distancia de transición del desvanecimiento."
 
 #: ../../docs/tutorials/3d/occlusion_culling.rst:4
 #: ../../docs/tutorials/performance/optimizing_3d_performance.rst:18
@@ -70108,9 +70129,8 @@ msgid "self-intersection"
 msgstr "Centrar Selección"
 
 #: ../../docs/tutorials/3d/csg_tools.rst:107
-#, fuzzy
 msgid "interior faces"
-msgstr "Interfaces en Godot"
+msgstr "caras interiores"
 
 #: ../../docs/tutorials/3d/csg_tools.rst:109
 msgid ""
@@ -70914,6 +70934,11 @@ msgid ""
 "for placing *nodes* on a grid, but rather a specific, optimized system, "
 "designed to place *meshes* with collisions and navigation."
 msgstr ""
+"Solo se reconoce este formato específico. Otros tipos de nodos colocados "
+"como hijos no se reconocerán ni se exportarán. GridMap no es un sistema de "
+"propósito general para colocar *nodos* en una cuadrícula, sino un sistema "
+"específico y optimizado, diseñado para colocar *mallas* con colisiones y "
+"navegación."
 
 #: ../../docs/tutorials/3d/using_gridmaps.rst:131
 msgid "Exporting the MeshLibrary"
@@ -70995,15 +71020,16 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/3d/using_gridmaps.rst:173
-#, fuzzy
 msgid "GridMap panel"
-msgstr "Panel de Scripts"
+msgstr "Panel GridMap"
 
 #: ../../docs/tutorials/3d/using_gridmaps.rst:175
 msgid ""
 "At the bottom of the editor is the GridMap panel, which should have opened "
 "automatically when you added the GridMap node."
 msgstr ""
+"En la parte inferior del editor se encuentra el panel GridMap, que debería "
+"haberse abierto automáticamente al añadir el nodo GridMap."
 
 #: ../../docs/tutorials/3d/using_gridmaps.rst:180
 #: ../../docs/tutorials/shaders/visual_shaders.rst:44
@@ -71382,7 +71408,7 @@ msgstr "En esta guía aprenderás a hacerlo:"
 
 #: ../../docs/tutorials/animation/introduction.rst:11
 msgid "Work with the Animation Panel"
-msgstr "Trabajar con el Panel de Animación"
+msgstr "Trabajar con el panel Animación"
 
 #: ../../docs/tutorials/animation/introduction.rst:12
 msgid "Animate any property of any node"
@@ -71623,7 +71649,7 @@ msgstr ""
 
 #: ../../docs/tutorials/animation/introduction.rst:352
 msgid "Add Animation"
-msgstr "Añadir Animación"
+msgstr "Añadir animación"
 
 #: ../../docs/tutorials/animation/introduction.rst:138
 #: ../../docs/tutorials/animation/introduction.rst:141
@@ -72243,9 +72269,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/animation/animation_track_types.rst:38
-#, fuzzy
 msgid "Call Method Track"
-msgstr "Añadir una Pista de Llamada a Función"
+msgstr "Pista de llamada a método"
 
 #: ../../docs/tutorials/animation/animation_track_types.rst:40
 msgid ""
@@ -74281,9 +74306,8 @@ msgstr ""
 "que los triángulos no son necesarios)."
 
 #: ../../docs/tutorials/animation/animation_tree.rst:338
-#, fuzzy
 msgid "Sync mode"
-msgstr "Modo de Escalado"
+msgstr "Modo de sincronización"
 
 #: ../../docs/tutorials/animation/animation_tree.rst:340
 msgid ""
@@ -74346,9 +74370,8 @@ msgstr ""
 
 #: ../../docs/tutorials/animation/animation_tree.rst:371
 #: ../../docs/tutorials/xr/ar_passthrough.rst:41
-#, fuzzy
 msgid "Blend mode"
-msgstr "Modo de Fusión"
+msgstr "Modo de mezcla"
 
 #: ../../docs/tutorials/animation/animation_tree.rst:373
 msgid ""
@@ -77189,9 +77212,8 @@ msgstr ""
 "descarta durante la importación."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:321
-#, fuzzy
 msgid "Compress > Normal Map"
-msgstr "Mapa de Normales"
+msgstr "Comprimir > Mapa normal"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:323
 #, fuzzy
@@ -77426,9 +77448,8 @@ msgid "Roughness filtering on import is only used in 3D rendering, not 2D."
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:466
-#, fuzzy
 msgid "Process > Fix Alpha Border"
-msgstr "Corregir Borde Alfa"
+msgstr "Proceso > Corregir bordes alfa"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:468
 #, fuzzy
@@ -77449,9 +77470,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:478
-#, fuzzy
 msgid "Process > Premult Alpha"
-msgstr "Premult Alpha"
+msgstr "Proceso > Alfa premultiplicado"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:480
 msgid ""
@@ -77460,8 +77480,8 @@ msgid ""
 "converted to this format. A premultiplied alpha texture requires specific "
 "materials to be displayed correctly:"
 msgstr ""
-"Una alternativa para corregir los bordes oscurecidos con **Corregir Borde "
-"Alfa** es usar alfa premultiplicado. Activando esta opción, la textura se "
+"Una alternativa para corregir los bordes oscurecidos con **Corregir bordes "
+"alfa** es usar alfa premultiplicado. Activando esta opción, la textura se "
 "convertirá a este formato. Una textura con alfa premultiplicado requiere "
 "mareriales específicos para poder verse de manera correcta:"
 
@@ -77481,6 +77501,10 @@ msgid ""
 "In :ref:`custom spatial shaders <doc_spatial_shader>`, ``render_mode "
 "blend_premul_alpha;`` should be used."
 msgstr ""
+"En 3D, será necesario crear y configurar un :ref:`class_BaseMaterial3D` para "
+"utilizar el modo de mezcla **Alfa premultiplicado** en los materiales que "
+"utilicen esta textura. En los :ref:`sombreadores espaciales personalizados "
+"<doc_spatial_shader>`, se debe utilizar ``render_mode blend_premul_alpha;``."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:495
 msgid "Process > Normal Map Invert Y"
@@ -77980,9 +78004,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_audio_samples.rst:90
-#, fuzzy
 msgid "Import options (WAV)"
-msgstr "Opciones de Importación"
+msgstr "Opciones de importación (WAV)"
 
 #: ../../docs/tutorials/assets_pipeline/importing_audio_samples.rst:93
 msgid "Force > 8 Bit"
@@ -78298,9 +78321,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_audio_samples.rst:277
-#, fuzzy
 msgid "Use appropriate quality settings"
-msgstr "Usar Ajustes del Proyecto"
+msgstr "Usar los ajustes de calidad adecuados"
 
 #: ../../docs/tutorials/assets_pipeline/importing_audio_samples.rst:279
 msgid ""
@@ -79401,9 +79423,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/node_type_customization.rst:165
-#, fuzzy
 msgid "Material vertex color (-vcol)"
-msgstr "Pintar con Vertex Colors"
+msgstr "Color de vértice del material (-vcol)"
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/node_type_customization.rst:167
 msgid ""
@@ -79994,9 +80015,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:319
-#, fuzzy
 msgid "Filter script"
-msgstr "Filtro de Script"
+msgstr "Script de filtrado"
 
 #: ../../docs/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.rst:321
 msgid ""
@@ -80713,9 +80733,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/retargeting_3d_skeletons.rst:71
-#, fuzzy
 msgid "Remove Tracks"
-msgstr "Eliminar Todos los Puntos de Ruptura"
+msgstr "Eliminar pistas"
 
 #: ../../docs/tutorials/assets_pipeline/retargeting_3d_skeletons.rst:73
 msgid ""
@@ -80735,9 +80754,8 @@ msgid "Removes any tracks except the bone Transform track from the animations."
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/retargeting_3d_skeletons.rst:84
-#, fuzzy
 msgid "Unimportant Positions"
-msgstr "Opciones de Importación"
+msgstr "Posiciones poco importantes"
 
 #: ../../docs/tutorials/assets_pipeline/retargeting_3d_skeletons.rst:86
 msgid ""
@@ -80820,9 +80838,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/retargeting_3d_skeletons.rst:126
-#, fuzzy
 msgid "Apply Node Transform"
-msgstr "Reestablecer Transformación"
+msgstr "Aplicar transformación del nodo"
 
 #: ../../docs/tutorials/assets_pipeline/retargeting_3d_skeletons.rst:128
 msgid ""
@@ -92090,9 +92107,8 @@ msgstr ""
 "locale codes <doc_locales>`."
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:4
-#, fuzzy
 msgid "Localization using spreadsheets"
-msgstr "Localización usando gettext"
+msgstr "Localización mediante hojas de cálculo"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:6
 msgid ""
@@ -92100,6 +92116,9 @@ msgid ""
 "Godot, spreadsheets are supported through the CSV format. This guide "
 "explains how to work with CSVs."
 msgstr ""
+"Las hojas de cálculo son uno de los formatos más utilizados para localizar "
+"videojuegos. En Godot, las hojas de cálculo son compatibles mediante el "
+"formato CSV. Esta guía explica cómo trabajar con archivos CSV."
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:10
 #, fuzzy
@@ -92208,15 +92227,15 @@ msgstr "GREET"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:50
 msgid "Hello, friend!"
-msgstr "Hola, amigo!"
-
-#: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:50
-msgid "Hola, amigo!"
 msgstr "Hello, friend!"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:50
+msgid "Hola, amigo!"
+msgstr "¡Hola, amigo!"
+
+#: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:50
 msgid "こんにちは"
-msgstr "Hola"
+msgstr "こんにちは"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:52
 msgid "ASK"
@@ -92224,15 +92243,15 @@ msgstr "ASK"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:52
 msgid "How are you?"
-msgstr "¿Como estás?"
-
-#: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:52
-msgid "Cómo está?"
 msgstr "How are you?"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:52
+msgid "Cómo está?"
+msgstr "¿Cómo estás?"
+
+#: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:52
 msgid "元気ですか"
-msgstr "Cómo estás"
+msgstr "元気ですか"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:54
 msgid "BYE"
@@ -92240,7 +92259,7 @@ msgstr "BYE"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:54
 msgid "Goodbye"
-msgstr "Adiós"
+msgstr "Goodbye"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:54
 msgid "Adiós"
@@ -92248,7 +92267,7 @@ msgstr "Adiós"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:54
 msgid "さようなら"
-msgstr "Adiós"
+msgstr "さようなら"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:56
 msgid "QUOTE"
@@ -92256,15 +92275,15 @@ msgstr "QUOTE"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:56
 msgid "\"Hello\" said the man."
-msgstr "\"Hola\" dijo el hombre."
+msgstr "\"Hello\" said the man."
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:56
 msgid "\"Hola\" dijo el hombre."
-msgstr "\"Hola\" dijo el hombre."
+msgstr "«Hola», dijo el hombre."
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:56
 msgid "「こんにちは」男は言いました"
-msgstr "\"Hola\" dijo el hombre"
+msgstr "「こんにちは」男は言いました"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:59
 msgid ""
@@ -92291,7 +92310,7 @@ msgstr ""
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:78
 msgid "Specifying plural forms"
-msgstr ""
+msgstr "Especificar las formas plurales"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:80
 msgid ""
@@ -92316,9 +92335,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:103
-#, fuzzy
 msgid "Specifying translation contexts"
-msgstr "Estado de traducción"
+msgstr "Especificar los contextos de traducción"
 
 #: ../../docs/tutorials/i18n/localization_using_spreadsheets.rst:105
 msgid ""
@@ -101781,7 +101799,6 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/inputs/inputevent.rst:81
-#, fuzzy
 msgid ""
 "First of all, the standard :ref:`Node._input() "
 "<class_Node_private_method__input>` function will be called in any node that "
@@ -101795,20 +101812,20 @@ msgid ""
 "<class_Node_private_method__unhandled_input>` is generally a better fit, "
 "because it allows the GUI to intercept the events."
 msgstr ""
-"Primero, la función estándar :ref:`Node._input() <class_Node_method__input>` "
-"será llamada en cualquier nodo que la haya sobreescrito (y que no tenga "
-"deshabilitado el procesamiento de entradas "
-"con :ref:`Node.set_process_input() <class_Node_method_set_process_input>`). "
-"Si una función consume el evento, podrá llamar "
-"a :ref:`SceneTree.set_input_as_handled() "
-"<class_SceneTree_method_set_input_as_handled>` y el evento no se propagará "
-"más. Esto asegura que se puedan filtrar eventos de interés, incluso antes de "
-"que lleguen a la GUI. Para entradas de gameplay, generalmente es mejor "
-"utilizar :ref:`Node._unhandled_input() <class_Node_method__unhandled_input>` "
-"porque permite que la GUI intercepte los eventos previamente."
+"Primero, se llamará a la función estándar :ref:`Node._input() "
+"<class_Node_private_method__input>` en cualquier nodo que la haya "
+"sobreescrito (y que no tenga deshabilitado el procesamiento de entradas "
+"mediante :ref:`Node.set_process_input() <class_Node_method_set_process_input>"
+"`). Si una función consume el evento, puede llamar a "
+":ref:`Viewport.set_input_as_handled() "
+"<class_Viewport_method_set_input_as_handled>` y el evento dejará de "
+"propagarse. Esto asegura que se puedan filtrar eventos de interés, incluso "
+"antes de que lleguen a la GUI. Para entradas del juego, generalmente es más "
+"adecuado utilizar :ref:`Node._unhandled_input() "
+"<class_Node_private_method__unhandled_input>`, ya que permite que la GUI "
+"intercepte los eventos."
 
 #: ../../docs/tutorials/inputs/inputevent.rst:86
-#, fuzzy
 msgid ""
 "Second, it will try to feed the input to the GUI, and see if any control can "
 "receive it. If so, the :ref:`Control <class_Control>` will be called via the "
@@ -101823,19 +101840,18 @@ msgid ""
 "via :ref:`Control._gui_input() <class_Control_private_method__gui_input>` "
 "callback, and whether these events are propagated further."
 msgstr ""
-"Seguido, intentará transmitir el evento a la GUI y ver si algún Control la "
-"puede recibir. De ser así, el :ref:`Control <class_Control>` será llamado "
-"mediante la función virtual :ref:`Control._gui_input() "
-"<class_Control_method__gui_input>` y la señal \"input_event\" será emitida "
-"(esta función se puede re-implementar por script en caso utilizar herencia). "
-"Si el Control quiere \"consumir\" el evento, llamará "
-"a :ref:`Control.accept_event() <class_Control_method_accept_event>` y el "
-"evento no se propagará más. Los eventos que no son consumidos, se propagarán "
-"**hacia arriba** hasta sus ancestros. Utiliza la "
-"propiedad :ref:`Control.mouse_filter <class_Control_property_mouse_filter>` "
-"para controlar si un :ref:`Control <class_Control>` es notificado de eventos "
-"de ratón mediante :ref:`Control._gui_input() "
-"<class_Control_method__gui_input>` y si esos eventos deberán propagarse más."
+"En segundo lugar, intentará transmitir el evento a la GUI y ver si algún "
+"Control la puede recibir. De ser así, se llamará al :ref:`Control "
+"<class_Control>` mediante la función virtual :ref:`Control._gui_input() "
+"<class_Control_private_method__gui_input>` y la señal «gui_input» será "
+"emitida (esta función se puede volver a implementar por script al heredar de "
+"esta clase). Si el Control quiere «consumir» el evento, llamará a "
+":ref:`Control.accept_event() <class_Control_method_accept_event>` y el "
+"evento no se propagará más. Utiliza la propiedad :ref:`Control.mouse_filter "
+"<class_Control_property_mouse_filter>` para controlar si un :ref:`Control "
+"<class_Control>` es notificado de eventos de ratón mediante "
+":ref:`Control._gui_input() <class_Control_private_method__gui_input>` y si "
+"esos eventos deberán propagarse más."
 
 #: ../../docs/tutorials/inputs/inputevent.rst:96
 #, fuzzy
@@ -115360,7 +115376,7 @@ msgid ""
 msgstr ""
 "Los :ref:`decals <doc_using_decals>` y las :ref:`luces "
 "<doc_lights_and_shadows>` también pueden beneficiarse del nivel de detalle "
-"mediante sus respectivas propiedades **Distance Fade**."
+"mediante sus respectivas propiedades **Desvanecimiento por distancia**."
 
 #: ../../docs/tutorials/performance/optimizing_3d_performance.rst:78
 msgid ""
@@ -133723,9 +133739,8 @@ msgid "LOD level"
 msgstr ""
 
 #: ../../docs/tutorials/rendering/texture_streaming.rst:74
-#, fuzzy
 msgid "Size of a 4096² texture"
-msgstr "Obtiene el tamaño de una textura."
+msgstr "Tamaño de una textura de 4096²"
 
 #: ../../docs/tutorials/rendering/texture_streaming.rst:76
 #, fuzzy
@@ -133757,9 +133772,8 @@ msgid "…"
 msgstr ""
 
 #: ../../docs/tutorials/rendering/texture_streaming.rst:88
-#, fuzzy
 msgid "1×1 (lowest supported)"
-msgstr "❌ No soportados."
+msgstr "1×1 (mínimo compatible)"
 
 #: ../../docs/tutorials/rendering/texture_streaming.rst:91
 msgid "Two limits control the range a texture may use:"
@@ -136597,13 +136611,12 @@ msgstr ""
 "forma no pueden empezar con un número."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:988
-#, fuzzy
 msgid ""
 "To add a key to an existing dictionary, access it like an existing key and "
 "assign to it:"
 msgstr ""
 "Para añadir una clave a un diccionario ya existente, accede a ella como a "
-"cualquier clave ya existente y asígnala::"
+"cualquier clave ya existente y asígnala:"
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:1006
 msgid ""
@@ -193998,6 +194011,12 @@ msgid ""
 "done by procedurally generating the required shader code depending on the "
 "features enabled in the material."
 msgstr ""
+"Algunas características de los materiales, como el mapeado de altura, la "
+"refracción y el desvanecimiento por proximidad, no forman parte de los "
+"sombreadores básicos, sino que se implementan en el BaseMaterial3D "
+"predeterminado mediante el lenguaje de sombreado de Godot (no GLSL). Esto se "
+"consigue generando de forma procedimental el código de sombreado necesario "
+"en función de las características habilitadas en el material."
 
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:334
 msgid ""

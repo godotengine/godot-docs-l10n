@@ -73,7 +73,7 @@ msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-12-03 17:01+0100\n"
-"PO-Revision-Date: 2026-12-03 06:07+0000\n"
+"PO-Revision-Date: 2026-12-06 21:44+0000\n"
 "Last-Translator: Luka van der Plas "
 "<lukavdplas@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/godot-engine/godot-"
@@ -83,7 +83,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -810,7 +810,7 @@ msgstr "Ondersteuning voor debuggen in threads."
 
 #: ../../docs/about/list_of_features.rst:78
 msgid "GDScript symbol renaming (refactoring)."
-msgstr ""
+msgstr "Symboolhernoeming in GDScript (refactoring)."
 
 #: ../../docs/about/list_of_features.rst:79
 msgid ""
@@ -1108,9 +1108,9 @@ msgid ""
 "illumination."
 msgstr ""
 "Eigen shaders hebben toegang tot een real-time :abbr:`SDF (Signed Distance "
-"Field)` representatie van de 2D scène, gebaseerd "
-"op :ref:`class_LightOccluder2D` knopen, die kan worden gebruikt voor "
-"verbeterde 2D belichtingseffecten, inclusief 2D globale belichting."
+"Field)` representatie van de 2D scène, gebaseerd op "
+":ref:`class_LightOccluder2D` knopen, die kan worden gebruikt voor verbeterde "
+"2D belichtingseffecten, inclusief 2D globale verlichting."
 
 #: ../../docs/about/list_of_features.rst:166
 msgid ""
@@ -1365,6 +1365,8 @@ msgstr "Perspectief, ortographisch en frustrum-offset camera's."
 msgid ""
 "Experimental support for custom camera projections (designed for XR usage)."
 msgstr ""
+"Experimentele ondersteuning voor zelfgedefinieerde cameraprojecties "
+"(ontworpen voor XR-gebruik)."
 
 #: ../../docs/about/list_of_features.rst:237
 msgid ""
@@ -1594,13 +1596,12 @@ msgid "Adjustable shadow blur on a per-light basis."
 msgstr "Instelbare schaduwvervaging per licht."
 
 #: ../../docs/about/list_of_features.rst:291
-#, fuzzy
 msgid ""
 "Optional screen-space contact shadows for additional shadow detail "
 "(directional lights only)."
 msgstr ""
-"Ondersteunt eventueel bakken van een schaduwmasker voor vergelegen statische "
-"gerichte schaduwen."
+"Optionele schermruimte-contactschaduwen voor extra schaduwdetail (alleen "
+"gerichte lichten)."
 
 #: ../../docs/about/list_of_features.rst:293
 msgid "**Global illumination with indirect lighting:**"
@@ -1632,12 +1633,12 @@ msgstr ""
 "hand geplaatste probes."
 
 #: ../../docs/about/list_of_features.rst:301
-#, fuzzy
 msgid ""
 "Optionally supports directional lighting based on spherical harmonics, as "
 "well as specular light approximation based on directional lighting."
 msgstr ""
-"Ondersteunt optionele gerichte verlichting gebaseerd op sferische boventonen."
+"Ondersteunt optioneel gericht licht gebaseerd op sferische harmonische "
+"functies, en ook speculaire lichtbenadering gebaseerd op gericht licht."
 
 #: ../../docs/about/list_of_features.rst:303
 msgid ""
@@ -1851,13 +1852,12 @@ msgstr ""
 "opgeheven op het aantal decals op dat kan worden gebruikt in een mesh."
 
 #: ../../docs/about/list_of_features.rst:359
-#, fuzzy
 msgid ""
 "When using the Mobile and Compatibility renderers, up to 8 decals can be "
 "displayed per mesh resource."
 msgstr ""
-"Bij gebruik van de Mobile renderer kunnen maximaal 8 decals worden "
-"weergegeven per meshbron."
+"Bij gebruik van de Mobile- en Compatibility-renderer kunnen tot 8 decals "
+"worden weergegeven per meshbron."
 
 #: ../../docs/about/list_of_features.rst:362
 msgid "**Sky:**"
@@ -2019,9 +2019,8 @@ msgstr ""
 "ingestelde emissie."
 
 #: ../../docs/about/list_of_features.rst:404
-#, fuzzy
 msgid ":ref:`Trails <doc_using_trail_3d>` for VFX."
-msgstr ":ref:`ruimtelijk <doc_spatial_shader>` voor 3D rendering."
+msgstr ":ref:`Sporen <doc_using_trail_3d>` voor VFX."
 
 #: ../../docs/about/list_of_features.rst:406
 msgid "**Post-processing:**"
@@ -2048,11 +2047,12 @@ msgstr ""
 "zeshoek, circel)."
 
 #: ../../docs/about/list_of_features.rst:411
-#, fuzzy
 msgid ""
 "Screen-space ambient occlusion (SSAO) at half or full resolution, with "
 "support for multi-bounce ambient occlusion approximation."
-msgstr "Screen-space ambient occlusion (SSAO) op halve of volledige resolutie."
+msgstr ""
+"Screen-space ambient occlusion (SSAO) op halve of volledige resolutie, met "
+"ondersteuning voor benaderde omgevingsverhulling met meerdere weerkaatsingen."
 
 #: ../../docs/about/list_of_features.rst:413
 msgid ""
@@ -2108,6 +2108,9 @@ msgid ""
 "<doc_importing_images_mipmaps_preserve_alpha_test_coverage>`, which prevents "
 "objects from becoming more transparent than intended at a distance."
 msgstr ""
+"Transparante texture-mipmaps kunnen optioneel :ref:`alfatestbereik behouden "
+"bij importeren <doc_importing_images_mipmaps_preserve_alpha_test_coverage>`, "
+"wat voorkomt dat objecten op afstand transparanter worden dan bedoeld."
 
 #: ../../docs/about/list_of_features.rst:429
 msgid "**Texture VRAM compression:**"
@@ -2137,11 +2140,8 @@ msgstr ""
 "platforms)."
 
 #: ../../docs/about/list_of_features.rst:436
-#, fuzzy
 msgid "Support for :ref:`texture streaming <doc_texture_streaming>`."
-msgstr ""
-"Ondersteuning voor :ref:`scripts in meerdere talen "
-"<doc_cross_language_scripting>`."
+msgstr "Ondersteuning voor :ref:`texture streaming <doc_texture_streaming>`."
 
 #: ../../docs/about/list_of_features.rst:438
 msgid "**Antialiasing:**"
@@ -2376,6 +2376,8 @@ msgid ""
 "Visual shaders can make use of node groups (also known as subgraphs or "
 "functions) to organize and reuse parts of the shader."
 msgstr ""
+"Visuele shaders kunnen gebruik maken van knopengroepen (ook bekend als "
+"subgrafen of functies) om delen van de shader te organiseren of hergebruiken."
 
 #: ../../docs/about/list_of_features.rst:518
 #: ../../docs/about/docs_changelog.rst:51
@@ -2419,25 +2421,28 @@ msgid ""
 ":ref:`Expression language <doc_evaluating_expressions>` to evaluate simple "
 "expressions within the engine, independently of any scripting language."
 msgstr ""
+":ref:`Expressietaal <doc_evaluating_expressions>` om eenvoudige expressies "
+"te evalueren binnen de engine, onafhankelijk van enige programmeertaal."
 
 #: ../../docs/about/list_of_features.rst:528
 msgid "Regular expressions with :ref:`class_RegEx`."
-msgstr ""
+msgstr "Reguliere expressies met :ref:`class_RegEx`."
 
 #: ../../docs/about/list_of_features.rst:529
 msgid "Fuzzy search with :ref:`class_FuzzySearch`."
-msgstr ""
+msgstr "Fuzzy zoeken met :ref:`class_FuzzySearch`."
 
 #: ../../docs/about/list_of_features.rst:530
 msgid ""
 "Over 100 common math helper methods in :ref:`class_@GlobalScope`, tailored "
 "for game development."
 msgstr ""
+"Meer dan 100 algemene wiskundige hulpmethoden in :ref:`class_@GlobalScope`, "
+"toegespitst op game-ontwikkeling."
 
 #: ../../docs/about/list_of_features.rst:532
-#, fuzzy
 msgid ":ref:`Random number generation <doc_random_number_generation>`."
-msgstr ":ref:`doc_random_number_generation`"
+msgstr ":ref:`Willekeurige getallen genereren <doc_random_number_generation>`."
 
 #: ../../docs/about/list_of_features.rst:534
 msgid ":ref:`GDScript: <doc_gdscript>`"
@@ -2541,17 +2546,16 @@ msgstr ""
 "prestaties geschikt zijn."
 
 #: ../../docs/about/list_of_features.rst:568
-#, fuzzy
 msgid ""
 "Official GDExtension bindings for `C++ <https://github.com/godotengine/godot-"
 "cpp>`__."
 msgstr ""
-"Officiële GDExtension-bindings voor `C <https://github.com/godotengine/godot-"
-"headers>`__ en `C++ <https://github.com/godotengine/godot-cpp>`__."
+"Officiële GDExtension-toewijzingen voor `C++ <https://github.com/godotengine/"
+"godot-cpp>`__."
 
 #: ../../docs/about/list_of_features.rst:570
 msgid "Official bindings support SCons and CMake as build systems."
-msgstr ""
+msgstr "Officiële toewijzingen ondersteunen SCons en CMake als build-systemen."
 
 #: ../../docs/about/list_of_features.rst:572
 msgid ""
@@ -2613,15 +2617,14 @@ msgid "Support for real-time pitch scaling."
 msgstr "Ondersteuning voor real-time toonhoogte opschaling."
 
 #: ../../docs/about/list_of_features.rst:592
-#, fuzzy
 msgid ""
 "Support for sequential/random sample selection "
 "with :ref:`class_AudioStreamRandomizer`, including repetition prevention "
 "when using random sample selection."
 msgstr ""
-"Ondersteuning voor opeenvolgende/willekeurige steekproefselectie, inclusief "
-"het voorkomen van herhaling wanneer een willekeurige steekproef wordt "
-"gemaakt."
+"Ondersteuning voor opeenvolgende/willekeurige sampleselectie, with "
+":ref:`class_AudioStreamRandomizer`, inclusief het voorkomen van herhaling "
+"wanneer een willekeurige sample wordt gemaakt."
 
 #: ../../docs/about/list_of_features.rst:595
 msgid ""
@@ -2860,13 +2863,12 @@ msgstr ""
 "gebruikt voor gyro-richten)."
 
 #: ../../docs/about/list_of_features.rst:664
-#, fuzzy
 msgid ""
 "Support for :ref:`reading touchpad input <doc_controller_features_touchpad>` "
 "on supported controllers."
 msgstr ""
-"Ondersteuning voor :ref:`LED-kleuren veranderen "
-"<doc_controller_features_led_color>` op ondersteunde controllers."
+"Ondersteuning voor :ref:`het lezen van touchpad-invoer "
+"<doc_controller_features_touchpad>` op ondersteunde controllers."
 
 #: ../../docs/about/list_of_features.rst:667
 msgid "Pen/tablet input with pressure and tilt support."
@@ -3122,18 +3124,17 @@ msgstr ""
 "en Android."
 
 #: ../../docs/about/list_of_features.rst:737
-#, fuzzy
 msgid "Desktop notification (toast) support on Windows and macOS."
-msgstr "Ondersteuning voor systeemvak-icoon op Windows en macOS."
+msgstr "Ondersteuning voor meldingen (toast) op Windows en macOS."
 
 #: ../../docs/about/list_of_features.rst:738
 msgid "Tray icon support on Windows and macOS."
 msgstr "Ondersteuning voor systeemvak-icoon op Windows en macOS."
 
 #: ../../docs/about/list_of_features.rst:739
-#, fuzzy
 msgid "Taskbar/Dock progress reporting on Windows and macOS."
-msgstr "Ondersteuning voor systeemvak-icoon op Windows en macOS."
+msgstr ""
+"Ondersteuning voor voortgangsrapportage in taakbalk/Dock op Windows en macOS."
 
 #: ../../docs/about/list_of_features.rst:740
 msgid "Global menu integration on macOS."
@@ -3164,11 +3165,12 @@ msgid "Parse custom command line arguments."
 msgstr "Lees eigen command line argumenten in."
 
 #: ../../docs/about/list_of_features.rst:746
-#, fuzzy
 msgid ""
 "Support for screen readers on Windows, macOS, and Linux "
 "with :ref:`class_AccessibilityServer`."
-msgstr "Ondersteuning voor schermlezers op Windows, macOS en Linux."
+msgstr ""
+"Ondersteuning voor schermlezers op Windows, macOS en Linux met "
+":ref:`class_AccessibilityServer`."
 
 #: ../../docs/about/list_of_features.rst:747
 msgid ""
@@ -3285,7 +3287,7 @@ msgstr "Android XR-headsets"
 
 #: ../../docs/about/list_of_features.rst:787
 msgid "Support for the XREAL Aura optical see-through glasses on Android XR."
-msgstr ""
+msgstr "Ondersteuning voor de XREAL Aura optische doorkijkbril op Android XR."
 
 #: ../../docs/about/list_of_features.rst:789
 msgid "Support for the Linux-based standalone Steam Frame using OpenXR."
@@ -3400,6 +3402,8 @@ msgstr "Drag-and-drop-ondersteuning."
 #: ../../docs/about/list_of_features.rst:822
 msgid "Touchscreen support in many control nodes, with intuitive actions."
 msgstr ""
+"Touchscreen-ondersteuning in veel besturingselementknopen, met intuïtieve "
+"acties."
 
 #: ../../docs/about/list_of_features.rst:824
 msgid "**Sizing:**"
@@ -3468,6 +3472,8 @@ msgid ""
 "Label and RichTextLabel options to automatically adjust their size based on "
 "content."
 msgstr ""
+"Opties voor Label en RichTextLabel om de grootte automatisch af te stellen "
+"op te inhoud."
 
 #: ../../docs/about/list_of_features.rst:843
 msgid "**Theming:**"
@@ -3502,6 +3508,8 @@ msgstr "Texture-gebaseerde thema's met :ref:`class_StyleBoxTexture`."
 msgid ""
 "Sound theme items to play audio on common events (such as pressing buttons)."
 msgstr ""
+"Thema-items voor geluiden om audio af te spelen bij veelvoorkomende "
+"gebeurtenissen (zoals knoppen indrukken)."
 
 #: ../../docs/about/list_of_features.rst:856
 msgid ""
@@ -3536,18 +3544,13 @@ msgid "Direct kinematics and inverse kinematics."
 msgstr "Directe Kinematics en inverse Kinematics."
 
 #: ../../docs/about/list_of_features.rst:863
-#, fuzzy
 msgid "Support for animating any property with customizable easing."
 msgstr ""
-"Ondersteuning voor het animeren van elke eigenschap via instelbare "
-"interpolatie."
+"Ondersteuning voor het animeren van elke eigenschap met instelbare easing."
 
 #: ../../docs/about/list_of_features.rst:864
-#, fuzzy
 msgid "Support for nearest, linear, cubic, and Makima interpolation."
-msgstr ""
-"Ondersteuning voor het animeren van elke eigenschap via instelbare "
-"interpolatie."
+msgstr "Ondersteuning naaste-, lineaire, kubische en Makima-interpolatie."
 
 #: ../../docs/about/list_of_features.rst:865
 msgid "Support for calling methods in animation tracks."
@@ -3756,6 +3759,8 @@ msgid ""
 "The engine can be :ref:`used as a library <doc_faq_use_godot_as_library>` on "
 "desktop platforms (experimental)."
 msgstr ""
+"De engine kan worden :ref:`gebruikt als bibliotheek "
+"<doc_faq_use_godot_as_library>` op desktop-platformen (experimenteel)."
 
 #: ../../docs/about/list_of_features.rst:931
 msgid "Licensed under the permissive MIT license."
@@ -26643,7 +26648,6 @@ msgid "**Input**"
 msgstr "**Invoer**"
 
 #: ../../docs/tutorials/editor/using_the_xr_editor.rst:48
-#, fuzzy
 msgid ""
 "For the best experience and high level of productivity, connecting a "
 "bluetooth keyboard & mouse is recommended to interact with the XR editor. "
@@ -26651,9 +26655,7 @@ msgid ""
 msgstr ""
 "Voor de beste ervaring en hogere productiviteit is het aangeraden om een "
 "bluetooth toetsenbord & muis te verbinden om met de XR-editor te werken. De "
-"XR-editor ondersteunt alle `gebruikelijke sneltoetsen en toetstoewijzingen "
-"<https://docs.godotengine.org/en/stable/tutorials/editor/"
-"default_key_mapping.html>`__."
+"XR-editor ondersteunt alle gebruikelijke sneltoetsen en toetstoewijzingen."
 
 #: ../../docs/tutorials/editor/using_the_xr_editor.rst:50
 msgid ""
@@ -26875,7 +26877,6 @@ msgid "Chromebooks supporting Android apps"
 msgstr "Chromebooks die Android apps ondersteunen"
 
 #: ../../docs/tutorials/editor/using_the_android_editor.rst:39
-#, fuzzy
 msgid ""
 "For the best experience and high level of productivity, connecting a "
 "bluetooth keyboard & mouse is recommended to interact with the Android "
@@ -26884,9 +26885,8 @@ msgid ""
 msgstr ""
 "Voor de beste ervaring en hogere productiviteit is het aangeraden om een "
 "bluetooth toetsenbord & muis te verbinden om met de Android-editor te "
-"werken. De Android-editor ondersteunt alle `gebruikelijke sneltoetsen en "
-"toetstoewijzingen <https://docs.godotengine.org/en/stable/tutorials/editor/"
-"default_key_mapping.html>`__."
+"werken. De Android-editor ondersteunt alle gebruikelijke sneltoetsen en "
+"toetstoewijzingen."
 
 #: ../../docs/tutorials/editor/using_the_android_editor.rst:41
 msgid ""
@@ -46993,14 +46993,12 @@ msgid "An example 3D game demo created using Godot"
 msgstr "Een voorbeeld van een 3D game-demo gemaakt met Godot"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:18
-#, fuzzy
 msgid ""
 "Godot Third Person Shooter (TPS) Demo, available on the `Github repository "
 "<https://github.com/godotengine/tps-demo>`__."
 msgstr ""
 "Godot Third Person Shooter (TPS) Demo, beschikbaar via het `Github-"
-"repository <https://github.com/godotengine/tps-demo>`__ of "
-"de :ref:`Assetbibliotheek <doc_project_manager_downloading_demos>`."
+"repository <https://github.com/godotengine/tps-demo>`__."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:21
 msgid ""
@@ -47197,7 +47195,6 @@ msgstr ""
 "kinderen ervan."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:86
-#, fuzzy
 msgid ""
 "**Use Snap** (:kbd:`Y`): If enabled, movement and rotation snap to grid. "
 "Snapping can also temporarily be activated using :kbd:`Ctrl` while "
@@ -47297,18 +47294,16 @@ msgstr ""
 "door dekkende oppervlaktes."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:120
-#, fuzzy
 msgid ""
 "Clicking on :button:`Settings...` in this view menu opens a window to change "
 "the *Vertical Field of View (VFOV)* parameter (in degrees), *Z-Near*, and *Z-"
 "Far* values."
 msgstr ""
-"Als je in dit weergavemenu op *Instellingen* klikt, opent een venster om de "
-"parameterwaarden *Verticale Gezichtsveld (VFOV)* (in graden), *Z-Near*, en "
-"*Z-Far* te veranderen."
+"Als je in dit weergavemenu op :button:`Instellingen` klikt, opent een "
+"venster om de parameterwaarden *Verticale Gezichtsveld (VFOV)* (in graden), "
+"*Z-Near*, en *Z-Far* te veranderen."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:124
-#, fuzzy
 msgid ""
 "Next to the View menu, additional buttons may be visible. In the toolbar "
 "image at the beginning of this chapter, an additional :button:`Mesh` button "
@@ -47317,9 +47312,9 @@ msgid ""
 msgstr ""
 "Naast het Weergavemenu zijn misschien nog meer knoppen te zien. In de "
 "afbeelding van de werkbalk aan het begin van dit hoofdstuk verschijnt een "
-"extra knop *Mesh* omdat een MeshInstance3D is geselecteerd. Dit menu biedt "
-"een paar snelle acties of tools om met een specifieke knoop of selectie te "
-"werken."
+"extra knop :button:`Mesh` omdat een :ref:`class_MeshInstance3D` is "
+"geselecteerd. Dit menu biedt een paar snelle acties of tools om met een "
+"specifieke knoop of selectie te werken."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:130
 msgid "View menu of viewport"
@@ -47486,7 +47481,6 @@ msgstr ""
 "navigeren door de 3D omgeving in het beeldvenster (of ruimtelijke editor)."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:214
-#, fuzzy
 msgid ""
 "The default 3D scene navigation controls are similar to Blender (aiming to "
 "have some sort of consistency in the free software pipeline), but options "
@@ -47499,8 +47493,9 @@ msgstr ""
 "enige consistentie in de pijplijn van vrije software te hebben), maar er "
 "zijn opties beschikbaar in de Editorinstellingen om het gedrag en de knoppen "
 "van de muis te laten lijken op andere software. Om de besturing naar Maya- "
-"of Modo-besturing aan te passen, kun je navigeren naar **Editorinstellingen "
-"> Editors > 3D**. Zoek dan onder *Navigatie* naar *Navigatiestelsel*."
+"of Modo-besturing aan te passen, kun je navigeren naar "
+":menu:`Editorinstellingen > Editors > 3D`. Zoek dan onder *Navigatie* naar "
+"*Navigatiestelsel*."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:223
 msgid ""
@@ -47583,13 +47578,12 @@ msgid "Using Blender-style transform shortcuts"
 msgstr "Transformatiesneltoetsen in de stijl van Blender gebruiken"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:258
-#, fuzzy
 msgid ""
 "You can enable Blender-style shortcuts for translating, rotating, and "
 "scaling nodes. In Blender, these shortcuts are:"
 msgstr ""
-"Sinds Godot 4.2 kun je Blender-achtige sneltoetsen inschakelen voor het "
-"verplaatsen, roteren en schalen van knopen. In Blender zijn deze sneltoetsen:"
+"Je kunt Blender-achtige sneltoetsen inschakelen voor het verplaatsen, "
+"roteren en schalen van knopen. In Blender zijn deze sneltoetsen:"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:261
 msgid ":kbd:`G` for translating"
@@ -47631,13 +47625,12 @@ msgid ":kbd:`G`-:kbd:`Y`-:kbd:`2`-:kbd:`.`-:kbd:`5`-:kbd:`Enter`"
 msgstr ":kbd:`G`-:kbd:`Y`-:kbd:`2`-:kbd:`.`-:kbd:`5`-:kbd:`Enter`"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:276
-#, fuzzy
 msgid ""
 "To use Blender-style transform shortcuts in Godot, go to the Editor "
 "Settings' :button:`Shortcuts` tab, then in the Spatial Editor section:"
 msgstr ""
 "Om Blender-achtige transformaties in Godot te gebruiken, moet je naar het "
-"tabblad **Sneltoetsen** van de Editorinstellingen gaan en de volgende "
+"tabblad :button:`Sneltoetsen` van de Editorinstellingen gaan en de volgende "
 "aanpassingen maken in de sectie Spatial Editor:"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:279
@@ -47665,18 +47658,16 @@ msgid "Node3D node"
 msgstr "Node3D-knoop"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:288
-#, fuzzy
 msgid ""
 ":ref:`class_Node2D` is the base node for 2D. :ref:`class_Control` is the "
 "base node for everything GUI. Following this reasoning, the 3D engine uses "
 "the :ref:`class_Node3D` node for everything 3D."
 msgstr ""
-":ref:`Node2D <class_Node2D>` is de basisknoop voor 2D. :ref:`Control "
-"<class_Control>` is de basisknoop voor alles in de GUI. In lijn hiermee "
-"gebruikt de 3D-engine de knoop :ref:`Node3D <class_Node3D>` voor alles in 3D."
+":ref:`class_Node2D` is de basisknoop voor 2D. :ref:`class_Control` is de "
+"basisknoop voor alles in de GUI. In lijn hiermee gebruikt de 3D-engine de "
+"knoop :ref:`class_Node3D` voor alles in 3D."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:295
-#, fuzzy
 msgid ""
 "Node3Ds have a local transform, which is relative to the parent node (as "
 "long as the parent node is also of **or inherits from** the type Node3D). "
@@ -47686,9 +47677,9 @@ msgid ""
 msgstr ""
 "Node3D's hebben een lokale transformatie, die relatief is aan de ouderknoop "
 "(zolang de ouderknoop ook van het type Node3D is **of ervan erft**). Deze "
-"transformatie kan worden opgehaald als een 3×4 :ref:`Transform3D "
-"<class_Transform3D>`, of als 3 :ref:`Vector3 <class_Vector3>`-attributen die "
-"de locatie, Euler-rotatie (X-, Y- Z-hoeken) en schaal aangeven."
+"transformatie kan worden opgehaald als een 3×4 :ref:`class_Transform3D`, of "
+"als 3 :ref:`class_Vector3`-attributen die de locatie, Euler-rotatie (X-, Y- "
+"en Z-hoeken) en schaal aangeven."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:305
 msgid "3D content"
@@ -47710,9 +47701,8 @@ msgstr ""
 "formaten niet zo gestandaardiseerd zijn als afbeeldingen."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:314
-#, fuzzy
 msgid "Importing 3D models"
-msgstr "3D Scènes importeren"
+msgstr "3D modellen importeren"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:316
 msgid ""
@@ -47735,7 +47725,6 @@ msgid "Generated geometry"
 msgstr "Gegenereerde geometrie"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:326
-#, fuzzy
 msgid ""
 "It is possible to create custom geometry by using the :ref:`class_ArrayMesh` "
 "resource directly. Simply create your arrays and use "
@@ -47745,13 +47734,12 @@ msgid ""
 "straightforward API and helpers for indexing, generating normals, tangents, "
 "etc."
 msgstr ""
-"Het is mogelijk om zelfgedefinieerde geometrie te direct maken met "
-"de :ref:`ArrayMesh <class_ArrayMesh>`-bron. Maak gewoon je arrays en gebruik "
-"de functie :ref:`ArrayMesh.add_surface_from_arrays() "
+"Het is mogelijk om zelfgedefinieerde geometrie te direct maken met de "
+":ref:`class_ArrayMesh`-bron. Maak gewoon je arrays en gebruik de functie "
+":ref:`ArrayMesh.add_surface_from_arrays() "
 "<class_ArrayMesh_method_add_surface_from_arrays>`. Er is ook een hulpklasse "
-"beschikbaar, :ref:`SurfaceTool <class_SurfaceTool>`, die een duidelijkere "
-"API biedt, met hulpfuncties voor indexeren, normalen en raaklijnen "
-"genereren, enz."
+"beschikbaar, :ref:`class_SurfaceTool`, die een duidelijkere API biedt, met "
+"hulpfuncties voor indexeren, normalen en raaklijnen genereren, enz."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:333
 msgid ""
@@ -47777,17 +47765,15 @@ msgid "Immediate geometry"
 msgstr "Onmiddelijke geometrie"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:344
-#, fuzzy
 msgid ""
 "If, instead, you need to generate simple geometry that will be updated "
 "often, Godot provides a special :ref:`class_ImmediateMesh` resource that can "
 "be used in a :ref:`class_MeshInstance3D` node. This provides an OpenGL 1.x-"
 "style immediate-mode API to create points, lines, triangles, etc."
 msgstr ""
-"Als je in plaats daarvan eenvoudige geometrie wilt die vaak zal worden "
-"bijgewerkt, biedt Godot een speciale :ref:`ImmediateMesh "
-"<class_ImmediateMesh>`-bron die kan worden gebruikt in "
-"een :ref:`MeshInstance3D <class_MeshInstance3D>`-knoop. Deze biedt een "
+"Als je in plaats daarvan eenvoudige geometrie nodig hebt die vaak zal worden "
+"bijgewerkt, biedt Godot een speciale :ref:`class_ImmediateMesh`-bron die kan "
+"worden gebruikt in een :ref:`class_MeshInstance3D`-knoop. Deze biedt een "
 "OpenGL 1.x-achtige onmiddelijke-modus-API om punten, lijnen, driehoeken, "
 "enz. te maken."
 
@@ -47796,7 +47782,6 @@ msgid "2D in 3D"
 msgstr "2D in 3D"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:353
-#, fuzzy
 msgid ""
 "While Godot packs a powerful 2D engine, many types of games use 2D in a 3D "
 "environment. By using a fixed camera (either orthogonal or perspective) that "
@@ -47807,10 +47792,10 @@ msgid ""
 msgstr ""
 "Hoewel Godot een krachtige 2D-engine heeft, gebruiken veel soorten games 2D "
 "in een 3D omgeving. Door een vaste camera te gebruiken (ofwel orthogonaal "
-"ofwel perspectief) die niet roteert, kunnen knopen zoals :ref:`Sprite3D "
-"<class_Sprite3D>` en :ref:`AnimatedSprite3D <class_AnimatedSprite3D>` worden "
-"gebruikt om 2D games te maken, die een mix met 3D achtergronden, "
-"realistischere parallax, licht-/schaduweffecten, enz. benutten."
+"ofwel perspectief) die niet roteert, kunnen knopen zoals "
+":ref:`class_Sprite3D` en :ref:`class_AnimatedSprite3D` worden gebruikt om 2D "
+"games te maken, die een mix met 3D achtergronden, realistischere parallax, "
+"licht-/schaduweffecten, enz. benutten."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:361
 msgid ""
@@ -47828,7 +47813,6 @@ msgid "Environment"
 msgstr "Omgeving"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:368
-#, fuzzy
 msgid ""
 "Besides editing a scene, it is often common to edit the environment. Godot "
 "provides a :ref:`class_WorldEnvironment` node that allows changing the "
@@ -47837,26 +47821,25 @@ msgid ""
 "Camera."
 msgstr ""
 "Naast het bewerken van een scène is het gebruikelijk om de omgeving te "
-"bewerken. Godot biedt een :ref:`WorldEnvironment <class_WorldEnvironment>`-"
-"knoop waarmee de achtergrondkleur, modus (zoals een skybox), en de "
-"toepassing van verschillende soorten nabewerkingseffecten kunnen worden "
-"aangepast. Omgevingen kunnen ook worden overschreven in de Camera."
+"bewerken. Godot biedt een :ref:`class_WorldEnvironment`-knoop waarmee de "
+"achtergrondkleur, modus (zoals een skybox), en de toepassing van "
+"verschillende soorten nabewerkingseffecten kunnen worden aangepast. "
+"Omgevingen kunnen ook worden overschreven in de Camera."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:377
 msgid "Preview environment and light"
 msgstr "Voorvertoningsomgeving en -licht"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:379
-#, fuzzy
 msgid ""
 "By default, any 3D scene that doesn't have a :ref:`class_WorldEnvironment` "
 "node, or a :ref:`class_DirectionalLight3D` node, will will use an editor-"
 "only preview node to act in its place."
 msgstr ""
-"Standaard wordt voor een 3D scène die geen :ref:`WorldEnvironment "
-"<class_WorldEnvironment>`-knoop of een :ref:`DirectionalLight3D "
-"<class_DirectionalLight3D>` heeft, een voorvertoning inschakeld die de "
-"ontbrekende belichting aan de scène toevoegt."
+"Standaard gebruikt iedere 3D scène die geen :ref:`class_WorldEnvironment`-"
+"knoop of :ref:`class_DirectionalLight3D`-knoop heeft, een "
+"voorvertoningsknoop, die alleen binnen de editor actief is en dan als "
+"plaatsvervanger dient."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:383
 msgid ""
@@ -47902,15 +47885,14 @@ msgid "Cameras"
 msgstr "Camera's"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:406
-#, fuzzy
 msgid ""
 "No matter how many objects are placed in the 3D space, nothing will be "
 "displayed unless a :ref:`class_Camera3D` is also added to the scene. Cameras "
 "can work in either orthogonal or perspective projections:"
 msgstr ""
-"Hoeveel objecten er ook zijn geplaatst in de 3D ruimte, er wordt niets "
-"weergegeven tenzij er een :ref:`Camera3D <class_Camera3D>` aan de scène is "
-"toegevoegd. Camera's kunnen in orthogonaal- of perspectiefprojecties werken:"
+"Hoeveel objecten er ook worden geplaatst in de 3D ruimte, er wordt niets "
+"weergegeven tenzij er een :ref:`class_Camera3D` aan de scène is toegevoegd. "
+"Camera's kunnen in orthogonaal- of perspectiefprojecties werken:"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:413
 msgid ""
@@ -49966,7 +49948,6 @@ msgid "Label3D"
 msgstr "Label3D"
 
 #: ../../docs/tutorials/3d/3d_text.rst:32
-#, fuzzy
 msgid ""
 "Label3D behaves like a Label node, but in 3D space. Unlike the Label node, "
 "this Label3D node does **not** inherit properties of a GUI theme. However, "
@@ -49977,9 +49958,8 @@ msgstr ""
 "Label3D gedraagt zich als een Label-knoop, maar in 3D ruimte. Anders dan de "
 "Label-knoop erft de Label3D-knoop **geen** eigenschappen over van een GUI-"
 "thema. Het uiterlijk is wel nog steeds aanpasbaar en gebruikt dezelfde sub-"
-"bron voor lettertypes als Control-knopen (inclusief ondersteuning "
-"voor :abbr:`MSDF (Multi-channel Signed Distance Font)`-renderen van "
-"lettertypes)."
+"bron voor lettertypes als Control-knopen (inclusief ondersteuning voor "
+":abbr:`MSDF (Multi-channel Signed Distance Field)`-renderen van lettertypes)."
 
 #: ../../docs/tutorials/3d/3d_text.rst:39
 #: ../../docs/tutorials/3d/3d_text.rst:97
@@ -50002,18 +49982,17 @@ msgstr ""
 "toestellen."
 
 #: ../../docs/tutorials/3d/3d_text.rst:45
-#, fuzzy
 msgid ""
 "Label3D can use bitmap fonts and dynamic fonts (with and without :abbr:`MSDF "
 "(Multi-channel Signed Distance Field)` or mipmaps). This makes it more "
 "flexible on that aspect compared to TextMesh, especially for rendering fonts "
 "with self-intersecting outlines or colored fonts (emoji)."
 msgstr ""
-"Label3D kan bitmap-lettertypen en dynamische lettertypen (met of "
-"zonder :abbr:`MSDF (Multi-channel Signed Distance Font)` of mipmaps) "
-"gebruiken. Dit maakt het flexibeler in dat aspect vergeleken met TextMesh, "
-"vooral voor het renderen van lettertypes met zelf-kruisende omlijningen of "
-"gekleurde lettertypen (emoji)."
+"Label3D kan bitmap-lettertypen en dynamische lettertypen (met of zonder "
+":abbr:`MSDF (Multi-channel Signed Distance Field)` of mipmaps) gebruiken. "
+"Dit maakt het flexibeler in dat aspect vergeleken met TextMesh, vooral voor "
+"het renderen van lettertypes met zelf-kruisende omlijningen of gekleurde "
+"lettertypen (emoji)."
 
 #: ../../docs/tutorials/3d/3d_text.rst:52
 msgid ""
@@ -51648,7 +51627,7 @@ msgid ""
 "Indirect diffuse lighting is made to match global illumination more closely."
 msgstr ""
 "Indirecte diffuse belichting wordt beter in overeenstemming gebracht met "
-"globale belichting."
+"globale verlichting."
 
 #: ../../docs/tutorials/3d/standard_material_3d.rst:453
 msgid ""
@@ -58867,6 +58846,15 @@ msgid ""
 "alone. The performance overhead is larger compared to height fields, so "
 "they're best suited for small-to-medium-sized environments."
 msgstr ""
+"SDF-botsingsknopen maken een `signed distance field <https://www.reddit.com/"
+"r/explainlikeimfive/comments/k2zbos/"
+"eli5_what_are_distance_fields_in_graphics>`_ aan waarmee partikels kunnen "
+"botsen. SDF-botsing lijkt op hoogteveld-botsing, in de zin dat het meerdere "
+"meshes binnen het bereik omzet naar één enkel botsingsvolume voor partikels. "
+"Een belangrijk verschil is dat signed distance fields gaten, tunnels en "
+"overhangende delen kunnen representeren, wat niet kan met alleen "
+"hoogtevelden. De prestatiekosten zijn groter vergeleken met hoogtevelden, "
+"dus ze zijn vooral geschikt voor kleine tot middelgrote omgevingen."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:143
 msgid ""
@@ -58878,17 +58866,26 @@ msgid ""
 "store the baked data. Since SDF collision needs to be baked in the editor, "
 "it's static and cannot change at runtime."
 msgstr ""
+"Om een SDF-botsingsknoop te maken, voeg je een nieuwe kindknoop toe aan je "
+"scène en selecteer je ``GPUParticlesCollisionSDF3D`` uit de lijst van "
+"beschikbare knopen. SDF-botsingsknopen moeten worden gebakken om enig effect "
+"op de partikels in het level te hebben. Klik daarvoor op de knop "
+":button:`SDF bakken` in de werkbalk van het beeldvenster, terwijl de SDF-"
+"knoop is geselecteerd, en kies een map om de gebakken data in op te slaan. "
+"Omdat SDF-botsing moet worden gebakken in de editor, is het statisch en kan "
+"het niet veranderen tijdens runtime."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:149
-#, fuzzy
 msgid "SDF particle collision"
-msgstr "Voorbereiding voor botsingen"
+msgstr "SDF-partikelbotsing"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:152
 msgid ""
 "SDF particle collision allows for very detailed 3-dimensional collision "
 "shapes"
 msgstr ""
+"SDF-partikelbotsing maakt erg gedetailleerde 3-dimensionale botsingsvormen "
+"mogelijk"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:154
 msgid ""
@@ -58897,6 +58894,11 @@ msgid ""
 "so a value of ``(X=1.0,Y=1.0,Z=1.0)`` creates a box that is 2 meters wide on "
 "each side. Anything outside of the node's extents is ignored for collision."
 msgstr ""
+"Een SDF-botsingsknoop heeft de vorm van een doos. Je bepaalt de grootte met "
+"de eigenschap ``Omvang``. De omvang meet altijd de helft van de zijden van "
+"de buitengrens, dus een waarde van ``(X=1.0,Y=1.0,Z=1.0)`` maakt een doos "
+"die 2 meter breed is langs iedere kant. Alles buiten de omvang van de knoop "
+"wordt genegeerd voor botsing."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:158
 msgid ""
@@ -58906,17 +58908,23 @@ msgid ""
 "in the air during collision events. They might also ignore some smaller "
 "meshes completely."
 msgstr ""
+"De eigenschap ``Resolutie`` bepaalt hoe gedetailleerd het afstandsveld is. "
+"Een lagere resolutie presteert sneller, ten koste van nauwkeurigheid. Als de "
+"resolutie te laag is, kan het eruit zien alsof partikels de level-geometrie "
+"penetreren of blijven steken in de lucht bij botsingsgebeurtenissen. Ze "
+"kunnen ook kleinere meshes volledig negeren."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:162
-#, fuzzy
 msgid "Resolution comparison"
-msgstr "Resolutie opschaal options"
+msgstr "Resolutievergelijking"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:165
 msgid ""
 "The same area covered by a signed distance field at different resolutions: "
 "16 (left) and 256 (right)"
 msgstr ""
+"Hetzelfde gebied gedekt door een signed distance field op verschillende "
+"resoluties 16 (links) en 256 (rechts)"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:167
 msgid ""
@@ -58926,6 +58934,11 @@ msgid ""
 "geometry and instead shoot right through it, try setting this property to a "
 "higher value."
 msgstr ""
+"De eigenschap ``Dikte`` geeft het signed distance field, dat meestal hol van "
+"binnen is, een dikte om te voorkomen dat partikels het doordingen op hoge "
+"snelheid. Als je merkt dat sommige partikels niet botsen met de level-"
+"geometrie en er juist recht doorheen schieten, probeer dan om deze "
+"eigenschap in te stellen op een hogere waarde."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:171
 msgid ""
@@ -58933,6 +58946,9 @@ msgid ""
 "SDF is baked. Only meshes that render on the active layers in the bake mask "
 "contribute to particle collision."
 msgstr ""
+"De eigenschap ``Bakmasker`` bepaalt welke meshes worden meegenomen bij het "
+"bakken van het SDF. Alleen meshes die renderen op de actieve lagen in het "
+"bakmasker dragen bij aan partikelbotsing."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:177
 msgid ""
@@ -58943,12 +58959,21 @@ msgid ""
 "choosing **GPUParticles3D > Generate Visibility AABB…** at the top of the 3D "
 "editor viewport."
 msgstr ""
+"Om partikelbotsing te laten werken, moet de :ref:`zichtbaarheids-AABB "
+"<doc_3d_particles_properties_draw>` van het partikel overlappen met de AABB "
+"van de botser. Als botsingen niet lijken te werken terwijl je wel botsers "
+"hebt opgezet, genereer dan een bijgewerkte zichtbaarheids-AABB door de "
+"GPUParticles3D-knoop te selecteren en **GPUParticles3D > Genereer "
+"Zichtbaarheids-AABB…** te selecteren aan de bovenkant van het beeldvenster "
+"van de 3D-editor."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:183
 msgid ""
 "If the particles move fast and colliders are thin. There are two solutions "
 "for this:"
 msgstr ""
+"Als de partikels snel bewegen en de botsers dun zijn, zijn er twee "
+"oplossingen:"
 
 #: ../../docs/tutorials/3d/particles/collision.rst:185
 msgid ""
@@ -58958,6 +58983,11 @@ msgid ""
 "handles this by design, as heightfields cannot represent \"room over room\" "
 "collision."
 msgstr ""
+"Je kunt de botsers dikker maken. Bijvoorbeeld, als partikels niet onder een "
+"massieve vloer kunnen komen, kun je de botser die de vloer representeert, "
+"dikker maken dan de daadwerkelijke visuele representatie. De hoogteveld-"
+"botser is ontworpen om dit automatisch te doen, omdat hoogtevelden geen "
+"\"kamer boven kamer\"-botsingen kunnen representeren."
 
 #: ../../docs/tutorials/3d/particles/collision.rst:190
 msgid ""
@@ -58965,12 +58995,14 @@ msgid ""
 "collision checks more often. This comes at a performance cost, so avoid "
 "setting this too high."
 msgstr ""
+"Je kunt ``Vaste FPS`` verhogen in de GPUParticles3D-knoop, waardoor "
+"botsingschecks vaker worden uitgevoerd. Dit heeft prestatiekosten, dus stel "
+"dit niet te hoog in."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:4
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:6
-#, fuzzy
 msgid "Complex emission shapes"
-msgstr "Toon collision shapes"
+msgstr "Complexe uitzendvormen"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:9
 msgid ""
@@ -58983,6 +59015,15 @@ msgid ""
 "systems for things that go beyond traditional use cases, like foliage, "
 "leaves on a tree, or complex holographic effects."
 msgstr ""
+"Als het niet voldoende is om partikels uit te zenden uit één van de "
+"eenvoudige vormen die beschikbaar zijn in :ref:`procesmateriaal "
+"<doc_process_material_properties_shapes>`, biedt Godot een manier om "
+"partikels uit arbitraire, complexe vormen uit te zenden. De vormen worden "
+"gegenereerd uit meshes in de scène en opgeslagen als textures in het "
+"partikel-procesmateriaal. Dit is een veelzijdige werkwijze die is gebruikt "
+"om partikelsystemen te maken voor dingen die voorbij traditioneel gebruik "
+"gaan, zoals struikgewas, bladeren op een boom, of complexe holografische "
+"effecten."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:19
 msgid ""
@@ -58991,31 +59032,34 @@ msgid ""
 "you either have to create several particle systems or combine the meshes "
 "into one in an external DCC software."
 msgstr ""
+"Als je emissiepunten aanmaakt uit meshes, kun je maar één enkele knoop als "
+"uitzendbron selecteren. Als je partikels wilt uitzenden van meerdere vormen, "
+"moet je ofwel meerdere partikelsystemen aanmaken, ofwel de meshes "
+"samenvoegen in externe DCC-software."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:24
-#, fuzzy
 msgid "Creating emission points"
-msgstr "Content Maken"
+msgstr "Emissiepunten aanmaken"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:28
 msgid "Create particle emission points..."
-msgstr ""
+msgstr "Partikel-emissiepunten aanmaken...."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:30
 msgid "Select mesh for emission"
-msgstr ""
+msgstr "Mesh voor uitzending selecteren"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:34
 msgid "\\...from a mesh instance as the source"
-msgstr ""
+msgstr "\\...van een mesh-instantie als de bron"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:36
 msgid "Set emission density"
-msgstr ""
+msgstr "Uitzenddichtheid instellen"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:40
 msgid "More points = higher particle density"
-msgstr ""
+msgstr "Meer punten = hogere partikeldichtheid"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:42
 msgid ""
@@ -59025,6 +59069,11 @@ msgid ""
 "menu and select the *GPUParticles3D* entry. From there, select ``Create "
 "Emission Points From Node``."
 msgstr ""
+"Om gebruik te maken van deze functionaliteit, moet je eerst een "
+"partikelsysteem aanmaken in de huidige scène. Voeg een mesh-instantie toe "
+"die dient als de bron van de partikel-emissiepunten. Selecteer het "
+"partikelsysteem, navigeer naar het beeldvenstermenu en selecteer het submenu "
+"*GPUParticles3D*. Selecteer vanuit daar ``Emissiepunten Aanmaken Uit Knoop``."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:47
 msgid ""
@@ -59033,6 +59082,10 @@ msgid ""
 "selection. The next dialog window deals with the amount of points and how to "
 "generate them."
 msgstr ""
+"Er verschijnt een dialoogvenster dat je vraagt om een knoop als de "
+"uitzendbron te selecteren. Kies één van de mesh-instanties in de scène en "
+"bevestig je selectie. Het volgende dialoogvenster gaat over de hoeveelheid "
+"punten en hoe die gegenereerd moeten worden."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:51
 msgid ""
@@ -59041,6 +59094,10 @@ msgid ""
 "depends on the size of the source mesh (how much area you have to cover) and "
 "the desired density of the particles."
 msgstr ""
+"``Emissiepunten`` bepaalt het totaal aantal punten dat je gaat genereren. "
+"Partikels zullen verschijnen uit deze punten, dus wat je hier moet invoeren, "
+"hangt af van de grootte van de bronmesh (hoeveel opppervlakte je moet "
+"dekken) en de gewenste capaciteit van de partikels."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:56
 msgid ""
@@ -59052,6 +59109,13 @@ msgid ""
 "point at. The last option, ``Volume``, creates emission points everywhere "
 "inside the mesh, not just across its surface."
 msgstr ""
+"``Emissiebron`` biedt 3 verschillende opties voor hoe de punten worden "
+"gegenereerd. Selecteer ``Surface Points`` als je de emissiepunten alleen "
+"wilt verdelen over het oppervlak van de mesh. Selecteer ``Surface Points + "
+"Normal (Directed)`` als je ook informatie wilt genereren over de normalen "
+"van het oppervlakte, en de partikels wilt laten bewegen in de richting "
+"waarnaar de normalen wijzen. De laatste optie, ``Volume``, maakt overal "
+"binnen de mesh emissiepunten, niet alleen op het oppervlak."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:63
 msgid ""
@@ -59062,20 +59126,24 @@ msgid ""
 "regenerate the emission points when you move either the particle system or "
 "the source mesh."
 msgstr ""
+"De emissiepunten worden opgeslagen in het lokale coördinatenstelsel van het "
+"partikelsysteem, dus je kunt de partikelknoop bewegen, en de emissiepunten "
+"volgen. Dit kan nuttig zijn als je hetzelfde partikelsysteem op "
+"verschillende plekken wilt gebruiken. Aan de andere kant moet je de "
+"emissiepunten misschien opnieuw genereren als je het partikelsysteem of de "
+"bronmesh verplaatst."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:70
-#, fuzzy
 msgid "Emission shape textures"
-msgstr "Vectoren optellen"
+msgstr "Textures voor uitzendvormen"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:72
-#, fuzzy
 msgid "Emission textures"
-msgstr "Emissiekleuren"
+msgstr "Uitzendtextures"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:76
 msgid "The available emission shape textures"
-msgstr ""
+msgstr "De beschikbare textures voor uitzendvormen"
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:78
 msgid ""
@@ -59086,6 +59154,13 @@ msgid ""
 "``Point Texture`` and the ``Color Texture``. Set it to ``Directed Points`` "
 "and there is a third property called ``Normal Texture``."
 msgstr ""
+"Alle data voor complexe partikel-uitzendvormen wordt opgeslagen in een set "
+"van textures. Hoeveel dat er zijn, hangt af van het type uitzendvorm dat je "
+"gebruikt. Als je de eigenschap ``Vorm`` in de groep ``Uitzendvorm`` van het "
+"partikel-procesmateriaal instelt op ``Points`` heb je 2 texture-"
+"eigenschappen tot je beschikking: de ``Texture Emissiepunten`` en ``Texture "
+"Emissiekleur``. Stel het in op ``Directed Points`` en er verschijnt een "
+"derde eigenschap genaamd ``Texture Emissienormaal``."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:84
 msgid ""
@@ -59097,6 +59172,13 @@ msgid ""
 "two textures and modulating any other color that was set up on the process "
 "material."
 msgstr ""
+"``Texture Emissiepunten`` bevat alle mogelijke emissiepunten die zijn "
+"gegenereerd in de vorige stap. Een punt wordt willekeurig geselecteerd voor "
+"ieder partikel wanneer het verschijnt. ``Texture Emissienormaal``, als die "
+"bestaat, biedt een richtingsvector voor diezelfde locatie. Als de ``Texture "
+"Emissiekleur`` ook is ingesteld, biedt het kleur voor het partikel, "
+"afgesteld op dezelfde locatie als de andere twee textures; dit moduleert de "
+"kleur die is ingesteld in het procesmateriaal."
 
 #: ../../docs/tutorials/3d/particles/complex_shapes.rst:91
 msgid ""
@@ -59104,17 +59186,22 @@ msgid ""
 "number of emission points at any time after creating the emission shape. "
 "This includes dynamically at runtime while the playing the game."
 msgstr ""
+"Er is ook de eigenschap ``Aantal Emissiepunten``, die je kunt gebruiken om "
+"het aantal emissiepunten op enig moment na het aanmaken van de emissievorm "
+"te veranderen. Hieronder valt ook dynamisch tijdens runtime, tijdens het "
+"spelen van het spel."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:4
-#, fuzzy
 msgid "Using Trail3D"
-msgstr "Aan de slag"
+msgstr "Trail3D gebruiken"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:8
 msgid ""
 "The Trail3D node is separate from the :ref:`particle trails "
 "<doc_3d_particles_trails>` functionality available in GPUParticles3D."
 msgstr ""
+"De Trail3D-knoop staat los van de functionaliteit voor :ref:`partikelsporen "
+"<doc_3d_particles_trails>`, beschikbaar in GPUParticles3D."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:12
 msgid ""
@@ -59123,6 +59210,11 @@ msgid ""
 "displaying trails behind individual particles. Instead, Trail3D is designed "
 "for standalone trail effects."
 msgstr ""
+"Partikelsporen worden alleen ondersteund in de Forward+- en Mobile-"
+"renderers; Trail3D werkt daarentegen met alle renderers. Trail3D heeft "
+"alleen geen ondersteuning voor het tonen van sporen achter individuele "
+"partikels. Trail3D is in plaats daarvan ontworpen voor losstaande "
+"spooreffecten."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:17
 msgid ""
@@ -59130,26 +59222,26 @@ msgid ""
 "to create trails in 3D space. This node is designed to be used for "
 "standalone trail effects, such as sword slashes or tire tracks."
 msgstr ""
+"Sinds Godot 4.8 heeft Godot een :ref:`class_Trail3D`-knoop die kan worden "
+"gebruik om sporen in 3D ruimte te maken. Deze knoop is ontworpen om voor "
+"losstaande spooreffecten te worden gebruikt, zoals houwen van een zwaard of "
+"autobandsporen."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:23
-#, fuzzy
 msgid ""
 "You can see how trails work in the `3D Trails demo project <https://"
 "github.com/godotengine/godot-demo-projects/tree/master/3d/trails>`__."
 msgstr ""
-"Naast deze documentatie kun je misschien ook een kijkje nemen bij "
-"verscheidene`Godot demo projects <https://github.com/godotengine/godot-demo-"
-"projects>`_."
+"Je kunt zien hoe sporen werken in het `demoproject 3D Trails <https://"
+"github.com/godotengine/godot-demo-projects/tree/master/3d/trails>`__."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:27
-#, fuzzy
 msgid "Trail3D properties"
-msgstr "Spoor-eigenschappen"
+msgstr "Trail3D-eigenschappen"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:30
-#, fuzzy
 msgid "Emitting"
-msgstr "Formaat"
+msgstr "Uitzendend"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:32
 msgid ""
@@ -59157,6 +59249,10 @@ msgid ""
 "trail from emitting new segments, while still allowing the existing segments "
 "to fade out over time."
 msgstr ""
+"Indien ingeschakeld, zendt het spoor actief uit. Dit kan worden "
+"uitgeschakeld om het spoor te laten stoppen met het uitzenden van nieuwe "
+"segmenten, terwijl de bestaande segmenten nog kunnen vervagen over de loop "
+"der tijd."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:36
 msgid ""
@@ -59164,6 +59260,10 @@ msgid ""
 "will reset, which means all existing segments will be cleared. It will then "
 "start emitting new segments from the current position of the Trail3D node."
 msgstr ""
+"Als je de eigenschap **Uitzendend** opnieuw inschakelt nadat deze was "
+"uitgeschakeld, reset het spoor, wat betekent dat alle bestaande segmenten "
+"worden gewist. Het begint dan nieuwe segmenten uit te zenden vanuit de "
+"huidige positie van de Trail3D-knoop."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:42
 msgid ""
@@ -59171,6 +59271,9 @@ msgid ""
 "all other properties can be adjusted at runtime without causing the trail to "
 "be reset."
 msgstr ""
+"Met uitzondering van **Uitzendend**, **Limietmodus** en **Mesh-uitlijning** "
+"kunnen alle andere eigenschappen worden aangepast tijdens runtime, zonder "
+"dat het spoor reset."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:46
 msgid ""
@@ -59178,10 +59281,14 @@ msgid ""
 "it while changing properties, consider setting its **Limit Mode** to "
 "**Length**, then move it around and adjust the properties."
 msgstr ""
+"Het spoor wordt uitgezonden op basis van de beweging van de knoop. Als je "
+"het moet visualiseren terwijl je eigenschappen aanpast, overweeg dan om de "
+"**Limietmodus** in te stellen op **Length**, het dan rond te bewegen, en de "
+"eigenschappen aan te passen."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:51
 msgid "Limit Mode"
-msgstr ""
+msgstr "Limietmodus"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:53
 msgid ""
@@ -59189,6 +59296,10 @@ msgid ""
 "length is effectively determined by the node's movement speed, with the "
 "trail appearing longer at higher speeds."
 msgstr ""
+"**Time:** Het spoor vervaagt over een tijdsduur die wordt ingesteld in "
+"**Levensduur**. De lengte van het spoor wordt uiteindelijk bepaald door de "
+"bewegingssnelheid van de knoop, zodat het spoor er langer uitziet bij hogere "
+"snelheden."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:56
 msgid ""
@@ -59196,18 +59307,22 @@ msgid ""
 "property. The trail's lifetime is effectively determined by the node's "
 "movement speed. If the trail does not move, it remains visible indefinitely."
 msgstr ""
+"**Length:** De lengte van het spoor staat vast en wordt bepaald door de "
+"eigenschap **Max Lengte**. De levensduur van het spoor wordt uiteindelijk "
+"bepaald door de bewegingssnelheid van de knoop. Als het spoor niet beweegt, "
+"blijft het oneindig lang zichtbaar."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:62
 msgid "Width"
-msgstr ""
+msgstr "Breedte"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:64
 msgid "The trail's width in meters."
-msgstr ""
+msgstr "De breedte van het spoor in meters."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:67
 msgid "Width Curve"
-msgstr ""
+msgstr "Breedtecurve"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:69
 msgid ""
@@ -59217,6 +59332,11 @@ msgid ""
 "the start of the trail), while the vertical axis represents the width "
 "multiplier."
 msgstr ""
+"De curve werkt als vermenigvuldigingsfactor voor de breedte van het spoor, "
+"in combinatie met de lengte van het spoor. Gebruik het om sporen te maken "
+"die geleidelijk smaller worden of een specifieke vorm hebben. De horizontale "
+"as van de curve staat voor de lengte van het spoor (met X = 0 als het begin "
+"van het spoor), en de verticale as staat voor de breedtefactor."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:74
 msgid ""
@@ -59224,11 +59344,16 @@ msgid ""
 "applied incorrectly, try decreasing the **Min Section Length** property to "
 "create more vertices along the trail."
 msgstr ""
+"De breedtecurve wordt per vertex toegepast. Als de curve incorrect toegepast "
+"lijkt te zijn, probeer dan om de eigenschap **Min Sectielengte** te verlagen "
+"om meer vertices langs het spoor te maken."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:81
 msgid ""
 "The trail's color and opacity (determined by the color's alpha channel)."
 msgstr ""
+"De kleur en dekking van het spoor (dekking bepaald door het alfakanaal van "
+"de kleur)."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:85
 msgid ""
@@ -59236,6 +59361,10 @@ msgid ""
 "colors. If using a custom shader, make sure to multiply ``ALBEDO`` and "
 "``ALPHA`` by ``COLOR.rgb`` and ``COLOR.a`` respectively in ``fragment()``."
 msgstr ""
+"Voor zowel **Kleur** als **Kleurgradiënt** wordt de kleur ingesteld met "
+"vertexkleuren. Als je een zelfgedefinieerde shader gebruikt, zorg dan dat "
+"``ALBEDO`` en ``ALPHA`` respectievelijk met ``COLOR.rgb`` en ``COLOR.a`` "
+"vermenigvuldigd worden in ``fragment()``."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:89
 msgid ""
@@ -59245,11 +59374,17 @@ msgid ""
 "and in the custom shader, add a brightness multiplier ``float`` uniform to "
 "the shader and use it to multiply the final color in ``fragment()``."
 msgstr ""
+"HDR-kleuren van deze eigenschap zijn beperkt tot het SDR-bereik, omdat "
+"vertexkleuren in Godot zijn beperkt tot ``0.0`` en ``1.0`` voor elk kanaal. "
+"Om helderdere kleuren uit deze eigenschap te krijgen, moet je de "
+"materiaalmodus instellen op **Custom**, in de zelfgedefinieerde shader een "
+"``float``-uniform als helderheidsfactor toevoegen aan de shader, en die "
+"gebruiken om de uiteindelijke kleur ermee te vermenigvuldigen in ``fragment()"
+"``."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:97
-#, fuzzy
 msgid "Color Gradient"
-msgstr "Precisie"
+msgstr "Kleurgradiënt"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:99
 msgid ""
@@ -59259,6 +59394,11 @@ msgid ""
 "being the start of the trail), while the vertical axis represents the color "
 "multiplier."
 msgstr ""
+"Deze gradiënt werkt als vermenigvuldigingsfactor voor de kleur van het spoor "
+"over de lengte het spoor. Gebruik het om sporen te maken die over de tijd "
+"vervagen of van kleur veranderen. De horizontale als van de gradiënt staat "
+"voor de lengte van het spoor (met X = 0 als het begin van het spoor) en de "
+"verticale as staat voor de kleurfactor."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:104
 msgid ""
@@ -59266,10 +59406,13 @@ msgid ""
 "to be applied incorrectly, try decreasing the **Min Section Length** "
 "property to create more vertices along the trail."
 msgstr ""
+"De kleurgradiënt wordt per vertex toegepast. Als de gradiënt incorrect "
+"toegepast lijkt te zijn, probeer dan om de eigenschap **Min Sectielengte** "
+"te verlagen om meer vertices langs het spoor te maken."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:109
 msgid "Mesh Alignment"
-msgstr ""
+msgstr "Mesh-uitlijning"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:111
 msgid ""
@@ -59280,6 +59423,12 @@ msgid ""
 "along a path, the path's tilt is taken into account. This is generally the "
 "mode to use for effects like sword slashes."
 msgstr ""
+"Bij gebruik van de **Local**-modus wordt de gegenereerde mesh uitgelijnd met "
+"de lokale ruimte van het spoor. Dit betekent dat de mesh roteert en schaalt "
+"op basis van de beweging en oriëntatie van het spoor. Bijvoorbeeld, als je "
+"een :ref:`class_Path3D` + :ref:`class_PathFollow3D`-opzet gebruikt om een "
+"spoor langs het pad te tekenen, wordt de helling van het pad meegenomen. Dit "
+"is meestal de modus om te gebruiken voor effecten zoals zwaardhouwen."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:117
 msgid ""
@@ -59288,6 +59437,10 @@ msgid ""
 "This mode is useful to create effects that need to be visible from any "
 "angle, such as smoke or fire trails."
 msgstr ""
+"Bij gebruik van de **Billboard**-modus, draait het spoor altijd richting de "
+"camera, onafhankelijk van de oriëntatie of beweging. De schaal van de knoop "
+"wordt ook genegeerd. Deze modus is nuttig om effecten te maken die van "
+"iedere hoek zichtbaar moeten zijn, zoals rook of vuursporen."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:122
 #: ../../docs/tutorials/3d/using_trail_3d.rst:126
@@ -59295,21 +59448,24 @@ msgid ""
 "Comparison of local and billboard mesh alignment modes (with shading enabled "
 "to ease visualization)"
 msgstr ""
+"Vergelijking van mesh-uitlijningsmodi local en billboard (met schaduwen "
+"ingeschakeld om visualisatie te vergemakkelijken)"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:129
-#, fuzzy
 msgid "Material Mode"
-msgstr "Materiaal Instellingen"
+msgstr "Materiaalmodus"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:131
 msgid ""
 "Controls what material is used to display the trail. The available options "
 "are:"
 msgstr ""
+"Bepaalt wat voor materiaal wordt gebruikt om het spoor weer te geven. De "
+"beschikbare opties zijn:"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:133
 msgid "**Default:** Provides an unshaded material with \"mix\" blending."
-msgstr ""
+msgstr "**Default:** Biedt een niet-geschaduwd materiaal met \"mix\"-mengen."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:134
 msgid ""
@@ -59317,6 +59473,9 @@ msgid ""
 "blending instead. You can use it for energy-based effects such as lasers or "
 "magic spells."
 msgstr ""
+"**Default Additive:** Zelfde als het Default-materiaal, maar gebruikt in "
+"plaats daarvan additief mengen. Je kunt het gebruiken voor energie-achtige "
+"effecten zoals lasers of magische spreuken."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:136
 msgid ""
@@ -59327,6 +59486,13 @@ msgid ""
 "to create your own effects, such as displaying textures or distorting the "
 "trail's vertices."
 msgstr ""
+"**Custom:** Een door de gebruiker gedefinieerde :ref:`spatial shader "
+"<doc_spatial_shader>` die kan worden bewerkt. Het wordt vooraf ingevuld met "
+"een shader die de gewenste billboard-modus biedt, afhankelijk van de waarde "
+"van de eigenschap **Mesh-uitlijning** op het moment dat je de **Custom**-"
+"materiaalmodus selecteert. Je kunt deze shader bewerken om je eigen effecten "
+"te maken, zoals het tonen van textures of het vervormen van de vertices van "
+"het spoor."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:143
 #: ../../docs/tutorials/3d/using_trail_3d.rst:147
@@ -59334,6 +59500,8 @@ msgid ""
 "Comparison of untextured and textured trails (with GradientTexture2D for "
 "tapered or dashed trails)"
 msgstr ""
+"Vergelijking van sporen met en zonder textures (met GradientTexture2D voor "
+"aflopende of gestreepte sporen)"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:149
 #: ../../docs/tutorials/3d/using_trail_3d.rst:153
@@ -59341,17 +59509,18 @@ msgid ""
 "Example of trails using textures and vertex distortion to achieve lightning "
 "or smoke effects"
 msgstr ""
+"Voorbeeld van sporen met textures en vertexvervorming om bliksem- of "
+"rookeffecten te krijgen"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:155
-#, fuzzy
 msgid ""
 "There are several examples of custom trail shaders in the `3D Trails demo "
 "project <https://github.com/godotengine/godot-demo-projects/tree/master/3d/"
 "trails>`__."
 msgstr ""
-"Als voorbeeld voor de 3D tekst kan je kijken naar het `3D Labels en Teksten "
-"demo project <https://github.com/godotengine/godot-demo-projects/tree/master/"
-"3d/labels_and_texts>`__."
+"Er zijn verschillende voorbeelden van zelfgedefinieerde sporenshaders in het "
+"`demoproject 3D Trails <https://github.com/godotengine/godot-demo-projects/"
+"tree/master/3d/trails>`__."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:160
 msgid ""
@@ -59359,23 +59528,29 @@ msgid ""
 "**Custom** material mode, you will need to adapt your custom shader "
 "accordingly:"
 msgstr ""
+"Als je de **Mesh-uitlijning** verandert nadat je naar **Custom** "
+"materiaalmodus bent geschakeld, moet je je zelfgedefinieerde shader als "
+"volgt aanpassen:"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:163
 msgid ""
 "If using the **Local** mode, remove the billboarding code below from the "
 "``vertex()`` function."
 msgstr ""
+"Als je de **Lokale** modus gebruikt, verwijder dan de billboardcode "
+"hieronder uit de ``vertex()``-functie."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:164
 msgid ""
 "If using the **Billboard** mode, ensure that the billboarding code is "
 "present in the ``vertex()`` function:"
 msgstr ""
+"Als je de **Billboard**-modus gebruikt, zorg dan dat de billboardcode "
+"aanwezig is in de ``vertex()``-functie:"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:186
-#, fuzzy
 msgid "Tiling Mode"
-msgstr "Opschaal modus"
+msgstr "Tegelmodus"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:190
 msgid ""
@@ -59383,11 +59558,13 @@ msgid ""
 "shader, as there is currently no way to supply a texture in the default "
 "shader."
 msgstr ""
+"Deze tegelmodus heeft alleen een zichtbaar effect op sporen die een "
+"zelfgedefinieerde shader gebruiken, omdat er momenteel geen manier is om een "
+"texture mee te geven aan de standaard shader."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:194
-#, fuzzy
 msgid "There are two tiling modes available for the Trail3D's UV map:"
-msgstr "Er zijn 3 soorten schildermodi beschikbaar voor terreinverbindingen:"
+msgstr "Er zijn twee tegelmodi beschikbaar voor de UV-kaart van het Trail3D:"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:196
 msgid ""
@@ -59395,12 +59572,18 @@ msgid ""
 "change according to the trail's length, which can cause stretching of the "
 "texture."
 msgstr ""
+"**Unit:** De UV reikt over de hele lengte van het spoor. De hoogte-"
+"breedteverhouding van de UV verandert met de lengte van het spoor, waardoor "
+"de texture uitgerekt kan worden."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:199
 msgid ""
 "**Length:** The UV has a fixed length in world space. The UV's aspect ratio "
 "is unaffected by the trail's length."
 msgstr ""
+"**Lengte:** De UV heeft een vaste lengte in wereldruimte. De hoogte-"
+"breedteverhouding van de UV wordt niet beïnvloed door de lengte van het "
+"spoor."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:202
 msgid ""
@@ -59410,12 +59593,20 @@ msgid ""
 "repeat the texture twice along the trail's length. This value can be set to "
 "a negative number to flip the UVs."
 msgstr ""
+"In beide modi kan de eigenschap **Tegelmultiplicator** worden gebruikt om de "
+"UV's te schalen. Bij gebruik van de **Unit**-tegelmodus betekent een waarde "
+"van ``1.0`` dat de UV's over de volledige lengte van het spoor reiken; bij "
+"een waarde van ``2.0`` herhaalt de texture twee keer over de lengte van het "
+"spoor. Deze waarde kan ook negatief worden ingesteld om de UV's te spiegelen."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:208
 msgid ""
 "When **Tiling Mode** is set to **Length**, you can also enable **Pin UV** to "
 "ensure UVs don't move in world space when the trail moves:"
 msgstr ""
+"Als **Tegelmodus** is ingesteld op **Lengte**, kun je ook **UV Vastzetten** "
+"inschakelen om te zorgen dat UV's niet bewegen in wereldruimte als het spoor "
+"beweegt:"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:219
 msgid "Min Section Length"
@@ -59429,6 +59620,11 @@ msgid ""
 "smoother in curved sections, and allow width/color curves to be represented "
 "more accurately."
 msgstr ""
+"De eigenschap **Min Sectielengte** bepaalt het detailniveau van het spoor. "
+"Lagere waarden geven een spoor met meer segmenten, en hogere waarden creëren "
+"een spoor met minder segmenten. Sporen met meer segmenten zullen er "
+"vloeiender uitzien in krommende secties, en maken het mogelijk om breedte-/"
+"kleurcurves accurater weer te geven."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:226
 msgid ""
@@ -59438,24 +59634,36 @@ msgid ""
 "use lower values, while trails with longer lifetimes may require higher "
 "values to avoid excessive segment counts."
 msgstr ""
+"Pas deze waarde aan op basis van de typische bewegingssnelheid van het "
+"spoor, het gewenste visuele effect, en prestatie-overwegingen (lagere "
+"waarden zijn zwaarder voor de CPU en GPU). Sporen met kortere levensduren "
+"kunnen meestal lagere waardes gebruiken, en sporen met langere levensduren "
+"hebben misschien hogere waardes nodig om buitensporige segmentenaantallen te "
+"vermijden."
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:232
 #: ../../docs/tutorials/3d/using_trail_3d.rst:236
 msgid ""
 "Comparison of different Min Section Length values on a corkscrew trail effect"
 msgstr ""
+"Vergelijking van verschillende waardes voor Min Sectielengte op een "
+"kurkentrekkerspooreffect"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:238
 msgid ""
 "A lower value also allows the trail to better follow the object, with less "
 "of a visible gap between the object and the beginning of the trail:"
 msgstr ""
+"Bij een lagere waarde kan het spoor het object beter volgen, met een minder "
+"zichtbaar gat tussen het object en het begin van het spoor:"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:241
 #: ../../docs/tutorials/3d/using_trail_3d.rst:245
 msgid ""
 "Comparison of different Min Section Length values on a sword slash effect"
 msgstr ""
+"Vergelijking van verschillende waardes voor Min Sectielengte op een "
+"zwaardhouw-effect"
 
 #: ../../docs/tutorials/3d/using_trail_3d.rst:249
 msgid ""
@@ -59464,10 +59672,15 @@ msgid ""
 "case, you should increase **Min Section Length**, or decrease the trail's "
 "lifetime or maximum length to reduce its vertex count."
 msgstr ""
+"Er is een harde limiet van 65.536 vertices per spoor. Als deze limiet wordt "
+"bereikt, wordt er een waarschuwing geprint en zal het spoor er incorrect "
+"uitzien. In dat geval moet je **Min Sectielengte** verhogen of de levensduur "
+"of maximale lengte van het spoor verminderen om het vertexaantal omlaag te "
+"brengen."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:6
 msgid "High dynamic range lighting"
-msgstr ""
+msgstr "Belichting met hoog dynamisch bereik"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:11
 msgid ""
@@ -59476,12 +59689,18 @@ msgid ""
 "fantastic, ready for integration!\" then goes into the game, lighting is "
 "setup and the game runs."
 msgstr ""
+"Normaal doet een ontwerper al het 3D modelleren, dan alle textures, kijkt "
+"naar diens prachtig uitziende model in de 3D-modelleringssoftware en zegt "
+"\"ziet er fantastisch uit, klaar voor integratie!\", gaat dan naar het spel, "
+"de belichting wordt ingesteld, en het spel draait."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:16
 msgid ""
 "So at what point does all this \"HDR\" business come into play? To "
 "understand the answer, we need to look at how displays behave."
 msgstr ""
+"Dus op welk punt komt al dit \"HDR\"-gedoe in het spel? Om dat antwoord te "
+"begrijpen, moeten we kijken naar hoe beeldschermen werken."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:19
 msgid ""
@@ -59489,6 +59708,10 @@ msgid ""
 "intensity. Modern game engines perform complex math on linear light values "
 "in their respective scenes. So what's the problem?"
 msgstr ""
+"Je beeldscherm voert lineaire lichtverhoudingen uit, van een maximale tot "
+"een minimale intensiteit. Moderne game-engines voeren complexe berekeningen "
+"uit op lineaire lichtwaardes in hun respectievelijke scènes. Dus wat is het "
+"probleem?"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:23
 msgid ""
@@ -59498,6 +59721,12 @@ msgid ""
 "bearing in the game engine; there is only a potentially infinitely wide "
 "range of intensity values generated per frame of rendering."
 msgstr ""
+"Het beeldscherm heeft een beperkt bereik van intensiteit, afhankelijk van "
+"het soort scherm. De game-engine rendert echter naar een onbeperkt bereik "
+"van intensiteitswaardes. Hoewel \"maximale intensiteit\" iets betekent voor "
+"een sRGB-beeldscherm, heeft het geen effect op de game-engine; er is alleen "
+"een potentieel oneindig groot bereik van intensiteitswaardes, die worden "
+"gegenereerd per gerenderd frame."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:29
 msgid ""
@@ -59509,22 +59738,35 @@ msgid ""
 "particular camera rendering transform to the scene data, and the output "
 "would be ready for display on a particular display type."
 msgstr ""
+"Dit betekent dat de lichtintensiteit van de scène, ook wel *scène-"
+"gerefereerde* lichtverhoudingen genoemd, moet worden getransformeerd en "
+"toegewezen om te passen binnen het specifieke uitvoerbereik van het gegeven "
+"beeldscherm. De makkelijkste manier om dit te begrijpen, is als we ons "
+"voorstellen dat we virtueel een foto maken van de scène in onze game-engine "
+"met een virtuele camera. Hier zou onze virtuele camera een specifieke "
+"camerarendertransformatie toepassen op de scènedata, en de uitvoer zou klaar "
+"zijn om te tonen in een specifiek beeldschermtype."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:39
 msgid ""
 "Godot supports high dynamic range *output*. You can read more about this on "
 "the :ref:`doc_hdr_output` page."
 msgstr ""
+"Godot ondersteunt *uitvoer* met hoog dynamisch bereik. Je kunt daar meer "
+"over lezen op de pagina :ref:`doc_hdr_output`."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:42
 msgid ""
 "For advanced users, it is possible to get a non-tonemapped image of the "
 "viewport with full HDR data, which can then be saved to an OpenEXR file."
 msgstr ""
+"Voor geavanceerde gebruikers is het mogelijk om een afbeelding van het "
+"beeldvenster zonder tonemapping met volledige HDR-data te krijgen, die dan "
+"kan worden opgeslagen naar een OpenEXR-bestand."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:46
 msgid "Computer displays"
-msgstr ""
+msgstr "Computerschermen"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:48
 msgid ""
@@ -59534,6 +59776,12 @@ msgid ""
 "the ratios out of the uniquely colored lights at each reddish, greenish, and "
 "blueish emission site."
 msgstr ""
+"Bijna alle beeldschermen hebben een niet-lineaire encodering nodig voor de "
+"codewaardes die ernaartoe worden gestuurd. Het beeldscherm gebruikt dan een "
+"unieke overdrachtskarakteristiek, \"decodeert\" de codewaarde naar lineaire "
+"lichtverhoudingen als uitvoer, en projecteert te verhoudingen van de uniek "
+"gekleurde lichten op elke roodachtige, groenachtige en blauwachtige "
+"emissielocatie."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:54
 msgid ""
@@ -59543,6 +59791,12 @@ msgid ""
 "including the color of the lights in the LED pixels as well as the transfer "
 "characteristics of the input (OETF) and output (EOTF)."
 msgstr ""
+"Voor de meerderheid van computerschermen zijn de specificaties van het "
+"beeldscherm opgesteld in overeenkomst met IEC 61966-2-1, ook bekend als de "
+"1996 sRGB-specificatie. Deze specificatie beschrijft hoe een sRGB-"
+"beeldscherm zich moet gedragen, inclusief de kleur van de lichten in de LED-"
+"pixels en de overdrachtskarakteristiek van de invoer (OETF) en uitvoer (EOTF)"
+"."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:60
 msgid ""
@@ -59550,12 +59804,17 @@ msgid ""
 "example, television broadcast displays use the BT.1886 EOTF. However, Godot "
 "only supports sRGB and HDR displays."
 msgstr ""
+"Niet alle beeldschermen gebruiken dezelfde OETF en EOTF als een "
+"computerscherm. Bijvoorbeeld, televisieschermen gebruiken de BT.1886-EOTF. "
+"Godot ondersteunt echter alleen sRGB- en HDR-beeldschermen."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:64
 msgid ""
 "The sRGB standard is based around the nonlinear relationship between the "
 "current to light output of common desktop computing CRT displays."
 msgstr ""
+"De sRGB-standaard is gebaseerd op de non-lineair relatie in de stroom-naar-"
+"lichtuitvoer van typische CRT-beeldschermen voor desktopcomputers."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:69
 msgid ""
@@ -59566,10 +59825,17 @@ msgid ""
 "simple transfer function of the display. A more complex approach to encoding "
 "is required."
 msgstr ""
+"De berekeningen achter een scène-gerefereerd model vereisen dat we de scène "
+"vermenigvuldigen door verschillende waardes om de intensiteiten en "
+"belichting aan te passen aan verschillende lichtbereiken. De "
+"overdrachtsfunctie van het beeldscherm kan het grotere dynamisch bereik van "
+"de scène-uitvoer van de game-engine niet goed renderen met de eenvoudige "
+"overdrachtsfunctie van het beeldscherm. Er is dus een complexere aanpak voor "
+"het encoderen nodig."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:77
 msgid "Scene linear & asset pipelines"
-msgstr ""
+msgstr "Scène-lineaire & asset-pijplijnen"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:79
 msgid ""
@@ -59578,14 +59844,21 @@ msgid ""
 "import. Even when linearized, those assets may not be perfectly well-suited "
 "for use as textures, depending on how they were generated."
 msgstr ""
+"In scène-lineaire sRGB werken is complexer dan één enkel knopje omzetten. "
+"Eerst moeten geïmporteerde afbeeldingsassets worden geconverteerd naar "
+"lineaire lichtverhoudingen bij het importeren. Ook wanneer deze lineair "
+"gemaakt zijn, zijn de assets misschien niet perfect geschikt om te gebruiken "
+"als textures, afhankelijk van hoe ze zijn gegenereerd."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:84
 msgid "There are two ways to do this:"
-msgstr ""
+msgstr "Er zijn twee manieren om dit te doen:"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:87
 msgid "sRGB transfer function to display linear ratios on image import"
 msgstr ""
+"sRGB-overdrachtsfunctie bij het importeren van afbeeldingen om lineaire "
+"verhoudingen te tonen"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:89
 msgid ""
@@ -59595,10 +59868,15 @@ msgid ""
 "correctly. These textures may also be compressed later, which can exacerbate "
 "the problem."
 msgstr ""
+"Dit is de eenvoudigste methode om sRGB-assets te gebruiken, maar het is niet "
+"ideaal. Eén probleem hiermee is verlies van kwaliteit. Het gebruik van 8 "
+"bits per kanaal om lineaire lichtverhoudingen te representeren, is niet "
+"genoeg om de waardes correct te kwantiseren. Deze textures kunnen ook nog "
+"later gecomprimeerd worden, wat het probleem kan verergeren."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:95
 msgid "Hardware sRGB transfer function to display linear conversion"
-msgstr ""
+msgstr "Hardware-sRGB-overdrachtsfunctie om lineaire conversie te tonen"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:97
 msgid ""
@@ -59606,10 +59884,14 @@ msgid ""
 "This works fine on PC and consoles, but most mobile devices don't support "
 "it, or they don't support it on compressed texture formats (iOS for example)."
 msgstr ""
+"De GPU doet de conversie na het uitlezen van de texel met zwevende "
+"kommagetallen. Dit werkt prima op PC en consoles, maar de meeste mobiele "
+"apparaten ondersteunen het niet, of ze ondersteunen het niet voor "
+"gecomprimeerde textureformaten (bijvoorbeeld iOS)."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:102
 msgid "Scene linear to display-referred nonlinear"
-msgstr ""
+msgstr "Van scène-lineair naar beeldscherm-gerefereerd niet-lineair"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:104
 msgid ""
@@ -59618,6 +59900,10 @@ msgid ""
 "enable sRGB conversion in the current :ref:`Environment <class_Environment>` "
 "(more on that below)."
 msgstr ""
+"Nadat al het renderen klaar is, vereist de scène-lineaire render nog een "
+"transformatie naar een geschikte uitvoer zoals een sRGB-beeldscherm. Schakel "
+"hiervoor sRGB-conversie in in het huidige :ref:`Environment "
+"<class_Environment>` (daarover hieronder meer)."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:108
 msgid ""
@@ -59626,10 +59912,14 @@ msgid ""
 "them will result in horrible visuals suitable only for avant-garde "
 "experimental indie games."
 msgstr ""
+"Houd in de gaten dat de **sRGB -> Display Linear**- en **Display Linear -> "
+"sRGB**-conversies altijd **allebei** moeten zijn ingeschakeld. Als je er één "
+"vergeet in te schakelen, krijg je vreselijk beeld dat alleen geschikt is "
+"voor avant-garde, experimentele indie games."
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:114
 msgid "Parameters of HDR"
-msgstr ""
+msgstr "Parameters van HDR"
 
 #: ../../docs/tutorials/3d/high_dynamic_range.rst:116
 msgid ""
@@ -59638,17 +59928,19 @@ msgid ""
 "<class_WorldEnvironment>` node or set in a Camera node. For more "
 "information, see :ref:`doc_environment_and_post_processing`."
 msgstr ""
+"HDR-instellingen kunnen worden gevonden in de :ref:`Environment "
+"<class_Environment>`-bron. Meestal staan deze in een :ref:`WorldEnvironment "
+"<class_WorldEnvironment>`-knoop of worden ze ingesteld in de Camera-knoop. "
+"Voor meer informatie, zie :ref:`doc_environment_and_post_processing`."
 
 #: ../../docs/tutorials/3d/global_illumination/index.rst:6
 #: ../../docs/engine_details/architecture/internal_rendering_architecture.rst:575
-#, fuzzy
 msgid "Global illumination"
-msgstr "Constanten"
+msgstr "Globale Verlichting"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:4
-#, fuzzy
 msgid "Introduction to global illumination"
-msgstr "Introductie"
+msgstr "Inleiding in globale verlichting"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:7
 msgid "What is global illumination?"
@@ -59664,6 +59956,14 @@ msgid ""
 "behaves in real life, such as light bouncing on surfaces and light being "
 "emitted from emissive materials."
 msgstr ""
+"*Globale verlichting* is een algemene term die wordt gebruikt om een systeem "
+"van belichting te beschrijven dat zowel direct licht (licht dat direct van "
+"een lichtbron komt) als indirect licht (licht dat weerkaatst van een "
+"oppervlak) gebruikt. In een 3D-renderengine is globale verlichting een van "
+"de belangrijkste elementen om realistische belichting te krijgen. Globale "
+"verlichting probeert na te bootsen hoe licht zich gedraagt in het echt, "
+"zoals licht dat op oppervlaktes weerkaatst en licht dat wordt uitgezonden "
+"van lichtgevende materialen."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:17
 msgid ""
@@ -59672,20 +59972,27 @@ msgid ""
 "back is tinted red and green close to the walls, as the light bouncing on "
 "the colored walls is being reflected back onto the rest of the scene."
 msgstr ""
+"In het voorbeeld hieronder wordt de hele scène belicht door een lichtgevend "
+"materiaal (het witte vierkant bovenin). De witte muur en het plafond zijn "
+"rood en groen getint in de buurt van de muren, omdat het licht dat op de "
+"gekleurde muren weerkaatst, terug wordt gereflecteerd naar de rest van de "
+"scène."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:24
 msgid "Global illumination is composed of several key concepts:"
-msgstr ""
+msgstr "Globale belichting bestaat uit een aantal kernbegrippen:"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:27
 msgid "Indirect diffuse lighting"
-msgstr ""
+msgstr "Indirecte diffuse belichting"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:29
 msgid ""
 "This is the lighting that does not change depending on the camera's angle. "
 "There are two main sources of indirect diffuse lighting:"
 msgstr ""
+"Dit is de belichting die niet afhankelijk van de hoek van de camera "
+"verandert. Er zijn twee hoofdbronnen van indirecte diffuse belichting:"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:32
 msgid ""
@@ -59698,6 +60005,15 @@ msgid ""
 "number of bounces will lead to more realistic light falloff in shaded areas, "
 "at the cost of lower performance or greater bake times."
 msgstr ""
+"Licht dat *weerkaatst* op oppervlaktes. Dit weerkaatste licht wordt "
+"vermenigvuldigd met de albedokleur van het materiaal. Het weerkaatste licht "
+"kan dan worden gereflecteerd door andere oppervlaktes, met afnemende impact "
+"vanwege lichtafzwakking. In het echt weerkaatst licht een oneindig aantal "
+"keren. Alleen kan dit om prestatieredenen niet worden gesimuleerd in een "
+"game-engine. In plaats daarvan wordt het aantal weerkaatsingen meestal "
+"beperkt tot 1 of 2 (of tot wel 16 bij het bakken van lightmaps). Een hoger "
+"aantal lichtweerkaatsingen zorgt voor realistischere lichtafname in "
+"beschaduwde gebieden, ten koste van prestaties of langere baktijden."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:40
 msgid ""
@@ -59706,6 +60022,11 @@ msgid ""
 "point emit light using an OmniLight3D or SpotLight3D node, an area of a "
 "determined size will emit light using its own surface."
 msgstr ""
+"Lichtgevende materialen kunnen ook licht uitzenden dat kan worden weerkaatst "
+"op oppervlaktes. Dit werkt als een vorm van *oppervlaktelicht*. In plaats "
+"van een oneindig klein punt dat licht uitzendt, zoals een OmniLight3D- of "
+"SpotLight3D-knoop, zendt een gebied van een bepaalde grootte licht uit met "
+"zijn eigen oppervlak."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:45
 msgid ""
@@ -59713,6 +60034,9 @@ msgid ""
 "which means that global illumination algorithms only try to represent "
 "indirect lighting."
 msgstr ""
+"Directe diffuse belichting wordt al afgehandeld door de lichtknopen zelf, "
+"wat betekent dat globale verlichtingsalgoritmes alleen proberen om indirecte "
+"belichting voor te stellen."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:49
 msgid ""
@@ -59720,6 +60044,9 @@ msgid ""
 "represent indirect diffuse lighting. See the comparison table at the bottom "
 "of this page for more information."
 msgstr ""
+"Verschillende technieken voor globale verlichting bieden verschillende "
+"niveaus van accuraatheid om indirecte diffuse belichting te representeren. "
+"Zie de vergelijkingstabel onderaan deze pagina voor meer informatie."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:53
 msgid ""
@@ -59728,6 +60055,11 @@ msgid ""
 "<doc_environment_and_post_processing>` settings. SSAO has a significant "
 "performance cost, so make sure to disable it when targeting low-end hardware."
 msgstr ""
+"Om accuratere omgevingsverhulling te bieden voor kleine objecten, kan screen-"
+"space ambient occlusion (SSAO) worden ingeschakeld in de instellingen van de "
+":ref:`omgeving <doc_environment_and_post_processing>`. SSAO heeft "
+"significante prestatiekosten, dus zorg dat het is uitgeschakeld als je "
+"ontwikkelt voor laagwaardige hardware."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:60
 msgid ""
@@ -59737,11 +60069,15 @@ msgid ""
 "the :ref:`doc_3d_rendering_limitations_color_banding` section in the 3D "
 "rendering limitations documentation for ways to reduce this effect."
 msgstr ""
+"Indirecte diffuse belichting kan een bron van color banding zijn in scènes "
+"zonder gedetailleerde textures. Dit geeft lichtverlopen die niet vloeiend "
+"zijn, maar juist een zichtbaar \"stappen\"-effect hebben. Zie de sectie "
+":ref:`doc_3d_rendering_limitations_color_banding` in de documentatie over 3D-"
+"renderbeperkingen voor manieren om dit effect tegen te gaan."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:67
-#, fuzzy
 msgid "Specular lighting"
-msgstr "Scripting"
+msgstr "Speculaire belichting"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:69
 msgid ""
@@ -59749,6 +60085,9 @@ msgid ""
 "that changes in intensity depending on the camera's angle. This specular "
 "lighting can be *direct* or *indirect*."
 msgstr ""
+"Speculaire belichting wordt ook wel *spiegeling* genoemd. Dit is de "
+"belichting die verandert in intensiteit afhankelijk van de hoek van de "
+"camera. Deze speculaire belichting kan *direct* of *indirect* zijn."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:73
 msgid ""
@@ -59757,6 +60096,10 @@ msgid ""
 "varies greatly from technique to technique. See the comparison table at the "
 "bottom of this page for more information."
 msgstr ""
+"De meeste globale verlichtingstechnieken bieden een manier om speculaire "
+"belichting te renderen. Alleen varieert de mate van nauwkeurigheid waarmee "
+"speculaire belichting wordt gerenderd sterk van techniek tot techniek. Zie "
+"de vergelijkingstabel onderaan deze pagina voor meer informatie."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:78
 msgid ""
@@ -59766,17 +60109,23 @@ msgid ""
 "performance cost (even more so than SSAO), so make sure to disable it when "
 "targeting low-end hardware."
 msgstr ""
+"Om accuratere reflecties te bieden voor kleine objecten, kan screen-space "
+"ambient occlusion (SSAO) worden ingeschakeld in de instellingen van de "
+":ref:`omgeving <doc_environment_and_post_processing>`. SSAO heeft "
+"significante prestatiekosten, dus zorg dat het is uitgeschakeld als je "
+"ontwikkelt voor laagwaardige hardware."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:86
-#, fuzzy
 msgid "Which global illumination technique should I use?"
-msgstr "Wat is GDScript en waarom zou ik het gebruiken?"
+msgstr "Welke globale verlichtingstechniek moet ik gebruiken?"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:88
 msgid ""
 "When determining a global illumination (GI) technique to use, there are "
 "several criteria to keep in mind:"
 msgstr ""
+"Als je een techniek voor globale verlichting (global illumination / GI) "
+"kiest, zijn er verschillende criteria om aan te denken:"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:91
 msgid ""
@@ -59784,6 +60133,9 @@ msgid ""
 "to semi-real-time or baked techniques. Note that most of the cost in GI "
 "rendering is spent on the GPU, rather than the CPU."
 msgstr ""
+"**Prestaties.** GI-technieken in real-time zijn meestal duurder vergeleken "
+"met semi-real-time of gebakken technieken. Merk op dat de meeste kosten van "
+"GI-renderen op de GPU zijn, niet de CPU."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:94
 msgid ""
@@ -59793,6 +60145,12 @@ msgid ""
 "easily noticeable. If maximizing visual quality is your goal, baked "
 "techniques will often look better and will result in fewer light leaks."
 msgstr ""
+"**Beeld.** Afgezien van de verminderde prestaties, geven real-time GI-"
+"technieken meestal ook niet het beste visuele resultaat. Dit geldt vooral "
+"voor grotendeels statische scènes, waar de dynamische aard van real-time GI "
+"niet snel merkbaar is. Als het jouw doel is om visuele kwaliteit te "
+"maximaliseren, zullen gebakken technieken er vaak beter uitzien en minder "
+"lichtlekken geven."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:99
 msgid ""
@@ -59805,6 +60163,15 @@ msgid ""
 "near emissive surfaces). Real-time ability also affects the GI technique's "
 "viability in procedurally generated levels."
 msgstr ""
+"**Real-time-mogelijkheden.** Sommige GI-technieken zijn volledig real-time, "
+"en anderen zijn maar deels real-time of helemaal niet real-time. Semi-real-"
+"time technieken hebben beperkingen die volledige real-time technieken niet "
+"hebben. Bijvoorbeeld, dynamische objecten dragen misschien niet bij aan "
+"emissiebelichting van de scène. Niet-real-time technieken ondersteunen *geen "
+"enkele* vorm van dynamische GI, dus het moet worden nagebootst met andere "
+"technieken waar nodig (zoals het plaatsen van positionele lichten bij "
+"lichtgevende oppervlaktes). Real-time-mogelijkheden beïnvloeden ook hoe "
+"haalbaar de GI-techniek is in procedureel gegenereerde levels."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:108
 msgid ""
@@ -59812,21 +60179,26 @@ msgid ""
 "require careful planning and manual work on the user's side. Depending on "
 "your time budget, some GI techniques may be preferable to others."
 msgstr ""
+"**Werk van de gebruiker nodig.** Sommige GI-technieken zijn volledig "
+"automatisch, en andere vragen zorgvuldige planning en handwerk van de "
+"gebruikerskant. Afhankelijk van jouw beschikbare tijd kunnen sommige GI-"
+"technieken de voorkeur hebben boven andere."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:112
 msgid ""
 "Here's a comparison of all the global illumination techniques available in "
 "Godot:"
 msgstr ""
+"Hier is een vergelijking van alle globale verlichtingstechnieken beschikbaar "
+"in Godot:"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:117
 msgid "In order of performance from fastest to slowest:"
-msgstr ""
+msgstr "Op volgorde van prestaties, van snelste naar traagste:"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:119
-#, fuzzy
 msgid "**ReflectionProbe:**"
-msgstr "**Weerkaatsing:**"
+msgstr "**ReflectionProbe:**"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:121
 msgid ""
@@ -59835,10 +60207,14 @@ msgid ""
 "Suited for integrated graphics when using the **Once** update mode. "
 "*Available in all renderers.*"
 msgstr ""
+"ReflectionProbes waarbij de bijwerkmodus is ingesteld op **Always** zijn "
+"veel duurder dan probes waarbij de bijwerkmodus is ingesteld op **Once** (de "
+"standaard). Geschikt voor geïntegreerde graphics bij gebruik van de "
+"bijwerkmodus **Once**. *Beschikbaar in alle renderers*"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:126
 msgid "**LightmapGI:**"
-msgstr ""
+msgstr "**LightmapGI:**"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:128
 msgid ""
@@ -59850,10 +60226,18 @@ msgid ""
 "integrated graphics. *Available in all renderers. However, baking lightmaps "
 "requires hardware with RenderingDevice support.*"
 msgstr ""
+"Lichten kunnen alleen met indirecte belichting worden gebakken, of volledig "
+"worden gebakken per licht om prestaties te verbeteren. Er kunnen hybride "
+"opzetten worden gebruikt (zoals een real-time gericht licht en volledig "
+"gebakken positionele lichten). Richtingsinformatie kan worden ingeschakeld "
+"vóór het bakken om het visuele resultaat te verbeteren met kleine "
+"prestatiekosten (en ten koste van grotere bestanden). Geschikt voor "
+"geïntegreerde graphics. *Beschikbaar in alle renderers. Het bakken van "
+"lightmaps vereist echter wel hardware met RenderingDevice-ondersteuning.*"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:137
 msgid "**VoxelGI:**"
-msgstr ""
+msgstr "**VoxelGI:**"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:139
 msgid ""
@@ -59863,10 +60247,16 @@ msgid ""
 "resolution (and then linearly scaled) to improve performance significantly. "
 "**Not available** *when using the Mobile or Compatibility renderers.*"
 msgstr ""
+"Het aantal onderverdelingen van het bakken kan worden bijgesteld om "
+"prestaties en kwaliteit te balanceren. De VoxelGI-renderkwaliteit kan worden "
+"aangepast in de Projectinstellingen. Het renderen kan optioneel op halve "
+"resolutie worden uitgevoerd (en dan lineair geschaald) om prestaties "
+"significant te verbeteren. **Niet beschikbaar** *bij gebruik van de Mobile- "
+"of Compatibility-renderers.*"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:145
 msgid "**Screen-space indirect lighting (SSIL):**"
-msgstr ""
+msgstr "**Screen-space indirect lighting (SSIL):**"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:147
 msgid ""
@@ -59875,10 +60265,15 @@ msgid ""
 "then linearly scaled) to ensure a reasonable performance level. **Not "
 "available** *when using the Mobile or Compatibility renderers.*"
 msgstr ""
+"De SSIL-kwaliteit en het aantal vervagingsdoorgangen kunnen worden aangepast "
+"in de Projectinstellingen. Standaard wordt SSIL uitgevoerd op halve "
+"resolutie (en dan lineair geschaald) om voor een redelijk prestatieniveau te "
+"zorgen. **Niet beschikbaar** *bij gebruik van de Mobile- of Compatibility-"
+"renderers.*"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:152
 msgid "**SDFGI:**"
-msgstr ""
+msgstr "**SDFGI:**"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:154
 msgid ""
@@ -59888,16 +60283,23 @@ msgid ""
 "linearly scaled) to improve performance significantly. **Not available** "
 "*when using the Mobile or Compatibility renderers.*"
 msgstr ""
+"Het aantal cascades kan worden aangepast om prestaties en kwaliteit te "
+"balanceren. Het aantal stralen dat per frame wordt uitgeworpen kan worden "
+"aangepast in de Projectinstellingen. Het renderen kan optioneel op halve "
+"resolutie worden uitgevoerd (en dan lineair geschaald) om prestaties "
+"significant te verbeteren. **Niet beschikbaar** *bij gebruik van de Mobile- "
+"of Compatiblity-renderers.*"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:161
-#, fuzzy
 msgid "Visuals"
-msgstr "VisualScript"
+msgstr "Visueel resultaat"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:163
 msgid ""
 "For comparison, here's a 3D scene with no global illumination options used:"
 msgstr ""
+"Ter vergelijking is hier een 3D scène waarbij géén globale "
+"verlichtingsopties zijn gebruikt:"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:165
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:168
@@ -59906,20 +60308,27 @@ msgid ""
 "environment lighting). The box and sphere near the camera are both dynamic "
 "objects."
 msgstr ""
+"Een 3D scène zonder enige vorm van globale verlichting (alleen constante "
+"omgevingsbelichting). De doos en bol vlakbij de camera zijn allebei "
+"dynamische objecten."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:170
 msgid "Here's how Godot's various global illumination techniques compare:"
 msgstr ""
+"Hier zijn de verschillende globale verlichtingstechnieken van Godot met "
+"elkaar vergeleken:"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:172
 msgid ""
 "**VoxelGI:** |average| Good reflections and indirect lighting, but beware of "
 "leaks."
 msgstr ""
+"**VoxelGI:** |average| Goede reflecties en indirecte belichting, maar pas op "
+"voor lekken."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:323
 msgid "average"
-msgstr ""
+msgstr "gemiddeld"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:174
 msgid ""
@@ -59927,6 +60336,9 @@ msgid ""
 "floors are too thin. It's recommended to make sure all solid surfaces are at "
 "least as thick as one voxel."
 msgstr ""
+"Vanwege de op voxels gebaseerde aard zal VoxelGI lekken vertonen als muren "
+"en vloeren te dun zijn. Het is aangeraden om alle massieve oppervlaktes "
+"minstens zo dik als één voxel te maken."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:177
 msgid ""
@@ -59934,23 +60346,30 @@ msgid ""
 "tweaking the bias properties or rotating the VoxelGI node can help combat "
 "this."
 msgstr ""
+"Er kunnen ook streepartifacten zichtbaar zijn op hellende oppervlaktes. In "
+"dat geval kan het helpen om de afwijkingseigenschappen bij te stellen of de "
+"VoxelGI-knoop te roteren."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:181
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:184
 msgid "VoxelGI in action."
-msgstr ""
+msgstr "VoxelGI in actie."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:186
 msgid ""
 "**SDFGI:** |average| Good reflections and indirect lighting, but beware of "
 "leaks and visible cascade shifts."
 msgstr ""
+"**SDFGI:** |average| Goede reflecties en indirecte belichting, maar pas op "
+"voor lekken en zichtbare cascade-overgangen."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:188
 msgid ""
 "GI level of detail varies depending on the distance between the camera and "
 "surface."
 msgstr ""
+"GI-detailniveau varieert afhankelijk van de afstand tussen de camera en het "
+"oppervlak."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:191
 msgid ""
@@ -59958,23 +60377,31 @@ msgid ""
 "property. This has a small performance cost, but it often results in fewer "
 "leaks compared to VoxelGI."
 msgstr ""
+"Lekken kunnen significant worden verminderd door de eigenschap **Verhulling "
+"Gebruiken** in te schakelen. Dit heeft lichte prestatiekosten, maar geeft "
+"vaak minder lekken in vergelijking met VoxelGI."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:195
 msgid ""
 "Cascade shifts may be visible when the camera moves fast. This can be made "
 "less noticeable by adjusting the cascade sizes or using fog."
 msgstr ""
+"Cascade-overgangen kunnen zichtbaar zijn als de camera snel beweegt. Dit kan "
+"minder merkbaar worden gemaakt door de cascadegroottes aan te passen of mist "
+"te gebruiken."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:198
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:201
 msgid "SDFGI in action."
-msgstr ""
+msgstr "SDFGI in actie."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:203
 msgid ""
 "**Screen-space indirect lighting (SSIL):** |average| Good *secondary* source "
 "of indirect lighting, but no reflections."
 msgstr ""
+"**Screen-space indirect lighting (SSIL):** |average| Goede *secundaire* bron "
+"van indirecte belichting, maar geen reflecties."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:205
 msgid ""
@@ -59988,6 +60415,16 @@ msgid ""
 "post-processing) which means that emissive decals and custom shaders are "
 "included (as long as they're present on screen)."
 msgstr ""
+"SSIL is ontworpen om te gebruiken als aanvulling op een andere GI-techniek "
+"zoals VoxelGI, SDFGI of LightmapGI. SSIL werkt het beste voor kleinschalige "
+"details, omdat het op zichzelf geen accurate indirecte belichting kan bieden "
+"voor grote structuren. SSIL kan real-time indirecte belichting bieden in "
+"gevallen waar andere GI-technieken geen kleinschalige details of dynamische "
+"objecten kunnen vangen. De schermruimte-aard zal wat artifacten geven, "
+"vooral als objecten het scherm binnenkomen en verlaten. SSIL werkt met de "
+"kleur van het vorige frame (voor nabewerking) wat betekent dat lichtgevende "
+"decals en zelfgedefinieerde shaders worden meegenomen (zolang ze aanwezig "
+"zijn op het scherm)."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:215
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:218
@@ -59995,17 +60432,21 @@ msgid ""
 "SSIL in action (without any other GI technique). Notice the emissive "
 "lighting around the yellow box."
 msgstr ""
+"SSIL in actie (zonder een andere GI-techniek). Let op de emissiebelichting "
+"rondom de gele doos."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:220
 msgid ""
 "**LightmapGI:** |good| Excellent indirect lighting, decent reflections "
 "(optional)."
 msgstr ""
+"**LightmapGI:** |good| Uitstekende indirecte belichting, redelijke "
+"reflecties (optioneel)."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:321
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:230
 msgid "good"
-msgstr ""
+msgstr "goed"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:222
 msgid ""
@@ -60013,6 +60454,10 @@ msgid ""
 "above 2 (up to 16). When directional information is enabled, spherical "
 "harmonics (SH) are used to provide blurry reflections."
 msgstr ""
+"Dit is de enige techniek waar het aantal lichtweerkaatsingen boven de 2 (tot "
+"16) verhoogd kan worden. Als richtingsinformatie is ingeschakeld, kunnen "
+"sferische harmonische functies (SH) worden gebruik om wazige reflecties te "
+"bieden."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:227
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:230
@@ -60020,11 +60465,15 @@ msgid ""
 "LightmapGI in action. Only indirect lighting is baked here, but direct light "
 "can also be baked."
 msgstr ""
+"LightmapGI in actie. Alleen indirecte belichting is hier gebakken, maar "
+"directe belichting kan ook worden gebakken."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:232
 msgid ""
 "**ReflectionProbe:** |average| Good reflections, but poor indirect lighting."
 msgstr ""
+"**ReflectionProbe:** |average| Goede reflecties, maar slechte indirecte "
+"belichting."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:234
 msgid ""
@@ -60033,6 +60482,11 @@ msgid ""
 "as a cubemap). This essentially acts as local ambient lighting. Reflections "
 "and indirect lighting are blended with other nearby probes."
 msgstr ""
+"Indirecte belichting kan worden uitgeschakeld, worden ingesteld op een "
+"constante kleur die over de probe wordt uitgespreid, of automatisch "
+"afgelezen uit de omgeving van de probe (en toegepast als cubemap). Dit werkt "
+"in essentie als lokale omgevingsbelichting. Reflecties en indirecte "
+"belichting worden gemengd met andere nabijgelegen probes."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:239
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:242
@@ -60040,14 +60494,16 @@ msgid ""
 "ReflectionProbe in action (without any other GI technique). Notice the "
 "reflective sphere."
 msgstr ""
+"ReflectionProbe in actie (zonder een andere GI-techniek). Let op de "
+"reflectieve bol."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:245
 msgid "Real-time ability"
-msgstr ""
+msgstr "Real-time-mogelijkheden"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:247
 msgid "**VoxelGI:** |good| Fully real-time."
-msgstr ""
+msgstr "**VoxelGI:** |good| Volledig real-time."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:249
 msgid ""
@@ -60055,6 +60511,10 @@ msgid ""
 "receive GI *and* contribute to it with their emissive surfaces. Custom "
 "shaders can also emit their own light, which will be emitted accurately."
 msgstr ""
+"Indirecte belichting en reflecties zijn volledig real-time. Dynamische "
+"objecten kunnen GI ontvangen *én* eraan bijdragen met hun emissie-"
+"oppervlaktes. Zelfgedefinieerde shaders kunnen ook hun eigen licht "
+"uitzenden, wat accuraat wordt uitgezonden."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:253
 msgid ""
@@ -60062,16 +60522,23 @@ msgid ""
 "(and not during gameplay). Baking requires several seconds or more to "
 "complete, but it can be done from both the editor and an exported project."
 msgstr ""
+"Geschikt voor procedureel gegenereerde levels *als ze vooraf worden "
+"gegenereerd* (en niet tijdens gameplay). Bakken duurt een paar seconden of "
+"meer om te voltooien, maar dit kan vanuit zowel de editor als een "
+"geëxporteerd project worden gedaan."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:257
 msgid "**SDFGI:** |average| Semi-real-time."
-msgstr ""
+msgstr "**SDFGI:** |average| Semi-real-time."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:259
 msgid ""
 "Cascades are generated in real-time, making SDFGI viable for procedurally "
 "generated levels (including when structures are generated during gameplay)."
 msgstr ""
+"Cascades worden in real-time gegenereerd, waardoor SDFGI geschikt is voor "
+"procedureel gegenereerde levels (ook als structuren tijdens gameplay worden "
+"gegenereerd)."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:263
 msgid ""
@@ -60079,25 +60546,30 @@ msgid ""
 "lighting will only update when an object enters a cascade, so it may still "
 "work for slow-moving objects."
 msgstr ""
+"Dynamische objecten kunnen GI *ontvangen* maar er niet aan *bijdragen*. "
+"Emissie-belichting wordt alleen bijgewerkt als een object een cascade "
+"binnenkomt, dus het kan nog wel werken voor langzaam bewegende objecten."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:267
 msgid "**Screen-space indirect lighting (SSIL):** |good| Fully real-time."
-msgstr ""
+msgstr "**Screen-space indirect lighting (SSIL):** |good| Volledig real-time."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:269
 msgid ""
 "SSIL works with both static and dynamic lights. It also works with both "
 "static and dynamic occluders (including emissive materials)."
 msgstr ""
+"SSIL werkt met zowel statische als dynamische lichten. Het werkt ook met "
+"zowel statische als dynamische verhullers (inclusief emissie-materialen)."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:272
 msgid "**LightmapGI:** |bad| Baked, and therefore not real-time."
-msgstr ""
+msgstr "**LightmapGI:** |bad| Gebakken, en dus niet real-time."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:325
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:228
 msgid "bad"
-msgstr ""
+msgstr "slecht"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:274
 msgid ""
@@ -60109,16 +60581,26 @@ msgid ""
 "viable for procedurally generated levels, as baking lightmaps is only "
 "possible from the editor."
 msgstr ""
+"Zowel indirecte belichting als SH-reflecties zijn gebakken en kunnen tijdens "
+"runtime niet worden veranderd. GI moet worden :ref:`gesimuleerd op een "
+"andere manier <doc_faking_global_illumination>`, zoals real-time positionele "
+"lichten. Dynamische objecten ontvangen indirecte belichting via lichtprobes, "
+"die automatisch of handmatig door de gebruiker kunnen worden geplaatst "
+"(LightmapProbe-knoop). Niet geschikt voor procedureel gegenereerde levels, "
+"omdat het bakken van lightmaps alleen kan vanuit de editor."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:282
 msgid "**ReflectionProbe:** |average| Optionally real-time."
-msgstr ""
+msgstr "**ReflectionProbe:** |average| Optioneel real-time."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:284
 msgid ""
 "By default, reflections update when the probe is moved. They update as often "
 "as possible if the update mode is set to **Always** (which is expensive)."
 msgstr ""
+"Standaard worden reflecties bijgewerkt wanneer de probe wordt verplaatst. Ze "
+"werken zo vaak mogelijk bij als de bijwerkmodus is ingesteld op **Always** "
+"(wat duur is)."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:288
 msgid ""
@@ -60127,14 +60609,19 @@ msgid ""
 "the scenes. This makes ReflectionProbes viable for procedurally generated "
 "levels."
 msgstr ""
+"Indirecte belichting moet handmatig worden geconfigureerd door de gebruiker, "
+"maar kan tijdens runtime worden veranderd zonder dat er achter de schermen "
+"moet dure berekening plaatsvinden. Hierdoor zijn ReflectionProbes geschikt "
+"voor procedureel gegenereerde levels."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:293
 msgid "User work needed"
-msgstr ""
+msgstr "Werk van de gebruiker nodig"
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:295
 msgid "**VoxelGI:** One or more VoxelGI nodes need to be created and baked."
 msgstr ""
+"**VoxelGI:** Eén of meer VoxelGI-knopen moeten worden aangemaakt en gebakken."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:297
 msgid ""
@@ -60143,10 +60630,14 @@ msgid ""
 "artifacts in certain situations. Bake times are fast – usually below 10 "
 "seconds for a scene of medium complexity."
 msgstr ""
+"De omvang correct bijstellen is nodig om goede resultaten te krijgen. Het "
+"kan helpen om de knoop nog te roteren en opnieuw te bakken om lekken of "
+"streepartifacten tegen te gaan in bepaalde gevallen. Baktijden zijn snel – "
+"meestal onder 10 seconden voor een scène met gemiddelde complexiteit."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:302
 msgid "**SDFGI:** Very little."
-msgstr ""
+msgstr "**SDFGI:** Erg weinig."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:304
 msgid ""
@@ -60154,20 +60645,27 @@ msgid ""
 "resource. The only manual work required is to set MeshInstances' bake mode "
 "property correctly. No node needs to be created, and no baking is required."
 msgstr ""
+"SDFGI is volledig automatisch; het hoeft alleen maar te worden ingeschakeld "
+"in de Environment-bron. Het enige handwerk dat nodig is, is om de bakmodus-"
+"eigenschap van de MeshInstances correct in te stellen. Er hoeft geen knoop "
+"te worden aangemaakt, en bakken is niet nodig."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:308
 msgid "**Screen-space indirect lighting (SSIL):** Very little."
-msgstr ""
+msgstr "**Screen-space indirect lighting (SSIL):** Erg weinig."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:310
 msgid ""
 "SSIL is fully automatic; it only needs to be enabled in the Environment "
 "resource. No node needs to be created, and no baking is required."
 msgstr ""
+"SSILGI is volledig automatisch; het hoeft alleen maar te worden ingeschakeld "
+"in de Environment-bron. Er hoeft geen knoop te worden aangemaakt, en bakken "
+"is niet nodig."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:313
 msgid "**LightmapGI:** Requires UV2 setup and baking."
-msgstr ""
+msgstr "**LightmapGI:** Heeft UV2-opzet en bakken nodig."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:315
 msgid ""
@@ -60175,10 +60673,14 @@ msgid ""
 "On a dedicated GPU, bake times are relatively fast thanks to the GPU-based "
 "lightmap baking – usually below 1 minute for a scene of medium complexity."
 msgstr ""
+"Statische meshes moeten opnieuw worden geïmporteerd met UV2- en lightmap-"
+"generatie ingeschakeld. Op een toegewijde GPU zijn baktijden relatief snel "
+"danzij GPU-gebaseerd lightmap bakken – meestal onder 1 minuut voor een scène "
+"van middelgrote complexiteit."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:319
 msgid "**ReflectionProbe:** Placed manually by the user."
-msgstr ""
+msgstr "**ReflectionProbe:** Handmatig geplaatst door de gebruiker."
 
 #: ../../docs/tutorials/3d/global_illumination/introduction_to_global_illumination.rst:330
 msgid "If you are unsure about which GI technique to use:"
@@ -150917,7 +151419,7 @@ msgstr ""
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:3091
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:3122
 msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fwidth.xhtml"
-msgstr ""
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fwidth.xhtml"
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:3104
 msgid ""

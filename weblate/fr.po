@@ -313,7 +313,7 @@ msgstr ""
 "Project-Id-Version: French (Godot Engine)\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-12-03 17:01+0100\n"
-"PO-Revision-Date: 2026-12-03 06:06+0000\n"
+"PO-Revision-Date: 2026-12-06 20:24+0000\n"
 "Last-Translator: Lewis Bertin <lewis@tactiqual.tech>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/fr/>\n"
@@ -322,7 +322,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -25260,7 +25260,6 @@ msgstr ""
 "les fichiers non sauvegardés."
 
 #: ../../docs/tutorials/editor/script_editor.rst:145
-#, fuzzy
 msgid ""
 "You can drag a file to change the ordering. Middle-clicking on a file closes "
 "it. Right-clicking on a file provides several options to save or close "
@@ -25269,7 +25268,7 @@ msgstr ""
 "Vous pouvez glisser un fichier pour changer l'ordre. Le clic du milieu sur "
 "un fichier le ferme. Le clic droit sur un fichier offre plusieurs options "
 "pour enregistrer ou fermer des fichiers, ou pour copier le chemin relatif du "
-"fichier. Dans ce menu :"
+"fichier."
 
 #: ../../docs/tutorials/editor/script_editor.rst:149
 #, fuzzy
@@ -82125,9 +82124,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:39
-#, fuzzy
 msgid "The feature can be enabled from two locations:"
-msgstr "La région peut être activée / désactivée."
+msgstr "La fonctionnalité peut être activée depuis deux endroits :"
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:41
 msgid "From the Project menu, select :menu:`Setup Android Build...`."
@@ -106000,15 +105998,21 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/navigation/navigation_using_navigationobstacles.rst:166
+#, fuzzy
 msgid ""
 "Static obstacles define their boundaries with an array of outline "
 "``vertices`` (positions), and in case of 3D with an additional ``height`` "
 "property."
 msgstr ""
+"Les obstacles statiques définissent leurs limites avec un tableau de sommet "
+"des positions du conteur, ``vertices``, et dans le cas de la 3D une "
+"propriété en plus, ``height`` (taille)."
 
 #: ../../docs/tutorials/navigation/navigation_using_navigationobstacles.rst:167
 msgid "Static obstacles only work for agents that use the 2D avoidance mode."
 msgstr ""
+"Les obstacles statiques ne fonctionnent que pour des agents qui utilisent le "
+"mode d'évitement 2D."
 
 #: ../../docs/tutorials/navigation/navigation_using_navigationobstacles.rst:168
 msgid ""
@@ -106499,12 +106503,16 @@ msgid ""
 "The default 2D ``edge_connection_margin`` can be changed in the "
 "ProjectSettings under ``navigation/2d/default_edge_connection_margin``."
 msgstr ""
+"La ``edge_connection_margin`` 2D par défaut peut être changée dans les "
+"paramètres du projet sous ``navigation/2d/default_edge_connection_margin``."
 
 #: ../../docs/tutorials/navigation/navigation_connecting_navmesh.rst:42
 msgid ""
 "The default 3D ``edge_connection_margin`` can be changed in the "
 "ProjectSettings under ``navigation/3d/default_edge_connection_margin``."
 msgstr ""
+"La ``edge_connection_margin`` 3D par défaut peut être changée dans les "
+"paramètres du projet sous ``navigation/3d/default_edge_connection_margin``."
 
 #: ../../docs/tutorials/navigation/navigation_connecting_navmesh.rst:44
 msgid ""
@@ -106519,9 +106527,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/navigation/navigation_different_actor_types.rst:4
-#, fuzzy
 msgid "Support different actor types"
-msgstr "Prise en charge de différents types d'acteurs"
+msgstr "Supporter différents types d'acteurs"
 
 #: ../../docs/tutorials/navigation/navigation_different_actor_types.rst:8
 msgid ""
@@ -120516,9 +120523,8 @@ msgstr ""
 "référence"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:150
-#, fuzzy
 msgid "Configure the project settings:"
-msgstr "Utilisation des paramètres du projet"
+msgstr "Configurez les paramètres du projet :"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:152
 msgid ""
@@ -120535,9 +120541,8 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:155
-#, fuzzy
 msgid "Configure the project Android export preset:"
-msgstr "Configurez le projet Godot comme désiré"
+msgstr "Configurez le pré-réglage d'export Android du projet :"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:157
 msgid ""
@@ -137014,7 +137019,7 @@ msgstr "Nom de paramètre (comme code)"
 #: ../../docs/tutorials/scripting/gdscript/gdscript_documentation_comments.rst:281
 #: ../../docs/engine_details/class_reference/index.rst:170
 msgid "``Takes [param size] for the size.``"
-msgstr "``Prends [param size] pour la taille.``"
+msgstr "``Prend [param size] pour la taille.``"
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_documentation_comments.rst:281
 #: ../../docs/engine_details/class_reference/index.rst:170
@@ -179994,13 +179999,12 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/ui/creating_applications.rst:394
-#, fuzzy
 msgid ""
 "On Linux, you can use the ``notify-send`` command line utility to send "
 "desktop notifications:"
 msgstr ""
-"Vous pouvez utiliser l'option de ligne de commande ``--xr-mode on`` pour "
-"forcer cela."
+"Sur Linux, vous pouvez utiliser l'utilitaire de ligne de commande ``notify`` "
+"pour envoyer des notifications de bureau :"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:412
 msgid ""
@@ -187978,7 +187982,7 @@ msgstr ""
 
 #: ../../docs/tutorials/xr/basic_xr_locomotion.rst:4
 msgid "Basic XR Locomotion"
-msgstr "Locomotion en XR basique"
+msgstr "Locomotion basique en XR"
 
 #: ../../docs/tutorials/xr/basic_xr_locomotion.rst:6
 msgid ""
@@ -189234,14 +189238,15 @@ msgstr ""
 "respectivement."
 
 #: ../../docs/engine_details/architecture/core_types.rst:44
-#, fuzzy
 msgid ""
 "``memnew``/``memdelete`` also use a little C++ magic to automatically call "
 "post-init and pre-release functions. For example, this is used to notify "
 "Objects right after they are created, and right before they are deleted."
 msgstr ""
-"memnew/memdelete utilise aussi un peu de lmagie du C++ pour notifier les "
-"Objets juste après leur création et juste avant leur destruction."
+"``memnew``/``memdelete`` utilisent aussi un peu de magie C++ pour appeler "
+"automatiquement les fonctions de post-initialisation et de pré-libération. "
+"Par exemple, cela sert à notifier les objets juste après leur création, et "
+"juste avant leur suppression."
 
 #: ../../docs/engine_details/architecture/core_types.rst:48
 msgid ""
@@ -189261,6 +189266,10 @@ msgid ""
 "``std::string`` and ``std::vector`` are generally not used in the codebase. "
 "See :ref:`doc_faq_why_not_stl` for more information."
 msgstr ""
+"Godot fournit ses propres conteneurs, ce qui signifie que les conteneurs de "
+"la STL, comme ``std::string`` et ``std::vector``, ne sont généralement pas "
+"utilisés dans la base de code. Voir :ref:`doc_faq_why_not_stl` pour plus "
+"d'informations."
 
 #: ../../docs/engine_details/architecture/core_types.rst:56
 msgid ""
@@ -189268,17 +189277,19 @@ msgid ""
 "This means it can be used as a parameter or return value of a method exposed "
 "to the scripting API."
 msgstr ""
+"Une icône 📜 indique que le type fait partie de :ref:`Variant "
+"<doc_variant_class>`. Cela signifie qu'il peut être utilisé comme paramètre "
+"ou valeur de retour d'une méthode exposée à l'API de script."
 
 #: ../../docs/engine_details/architecture/core_types.rst:61
 #: ../../docs/engine_details/architecture/core_types.rst:190
-#, fuzzy
 msgid "Godot datatype"
-msgstr "Éditeur Godot"
+msgstr "Type de données Godot"
 
 #: ../../docs/engine_details/architecture/core_types.rst:61
 #: ../../docs/engine_details/architecture/core_types.rst:190
 msgid "Closest C++ STL datatype"
-msgstr ""
+msgstr "Type STL C++ le plus proche"
 
 #: ../../docs/engine_details/architecture/core_types.rst:63
 msgid "|string| 📜"
@@ -189294,6 +189305,9 @@ msgid ""
 "**Use this as the \"default\" string type.** ``String`` uses UTF-32 encoding "
 "to simplify processing thanks to its fixed character size."
 msgstr ""
+"**Utilisez ceci comme type de chaîne \"par défaut\".** ``String`` utilise "
+"l'encodage UTF-32 pour simplifier le traitement grâce à sa taille de "
+"caractère fixe."
 
 #: ../../docs/engine_details/architecture/core_types.rst:66
 #: ../../docs/engine_details/architecture/core_types.rst:82
@@ -189310,6 +189324,11 @@ msgid ""
 "for free. Use ``LocalVector`` instead where COW isn't needed and performance "
 "matters."
 msgstr ""
+"**Utilisez ceci comme type de vecteur \"par défaut\".** Utilise la "
+"sémantique de copie à l'écriture (COW). Cela signifie qu'il est généralement "
+"plus lent, mais qu'il peut être copié presque gratuitement. Utilisez plutôt "
+"``LocalVector`` là où la copie à l'écriture n'est pas nécessaire et où les "
+"performances comptent."
 
 #: ../../docs/engine_details/architecture/core_types.rst:70
 msgid "|hash_set|"
@@ -189321,7 +189340,7 @@ msgstr "``std::unordered_set``"
 
 #: ../../docs/engine_details/architecture/core_types.rst:70
 msgid "**Use this as the \"default\" set type.**"
-msgstr ""
+msgstr "**Utilisez ceci comme type d'ensemble \"par défaut\".**"
 
 #: ../../docs/engine_details/architecture/core_types.rst:72
 msgid "|a_hash_map|"
@@ -189341,6 +189360,10 @@ msgid ""
 "mutations. If either of these affordances are needed, use ``HashMap`` "
 "instead."
 msgstr ""
+"**Utilisez ceci comme type de carte \"par défaut\".** Ne préserve pas "
+"l'ordre d'insertion. Notez que les pointeurs vers les éléments de la carte, "
+"ainsi que les itérateurs, ne sont pas stables lors des modifications. Si "
+"l'une de ces fonctionnalités est nécessaire, utilisez plutôt ``HashMap``."
 
 #: ../../docs/engine_details/architecture/core_types.rst:76
 msgid "|string_name| 📜"
@@ -189351,20 +189374,26 @@ msgid ""
 "Uses string interning for fast comparisons. Use this for static strings that "
 "are referenced frequently and used in multiple locations in the engine."
 msgstr ""
+"Utilise l'internement de chaînes pour des comparaisons rapides. Utilisez-le "
+"pour les chaînes statiques fréquemment référencées et utilisées à plusieurs "
+"endroits du moteur."
 
 #: ../../docs/engine_details/architecture/core_types.rst:79
 msgid "|char_string|, |char16_string|"
-msgstr ""
+msgstr "|char_string|, |char16_string|"
 
 #: ../../docs/engine_details/architecture/core_types.rst:79
 msgid "``std::u8string`` ``std::u16string``"
-msgstr ""
+msgstr "``std::u8string`` ``std::u16string``"
 
 #: ../../docs/engine_details/architecture/core_types.rst:79
 msgid ""
 "``String``-likes that use ``char`` and ``char16_t``, respectively. These are "
 "aliases of ``CharStringT<T>``; ``wchar_t`` and others are also supported."
 msgstr ""
+"Équivalents de ``String`` utilisant ``char`` et ``char16_t``, "
+"respectivement. Ce sont des alias de ``CharStringT<T>`` ; ``wchar_t`` et "
+"d'autres types sont également pris en charge."
 
 #: ../../docs/engine_details/architecture/core_types.rst:82
 msgid "|local_vector|"
@@ -189376,6 +189405,9 @@ msgid ""
 "it's faster than ``Vector``. Prefer it over ``Vector`` when copying it "
 "cheaply is not needed."
 msgstr ""
+"Plus proche de ``std::vector`` dans sa sémantique, il n'utilise pas la copie "
+"à l'écriture (COW) et est donc plus rapide que ``Vector``. Préférez-le à "
+"``Vector`` lorsque la copie peu coûteuse n'est pas nécessaire."
 
 #: ../../docs/engine_details/architecture/core_types.rst:86
 msgid "|array| 📜"
@@ -189387,6 +189419,9 @@ msgid ""
 "reference counting, similar to ``std::shared_ptr``. Uses Vector<Variant> "
 "internally."
 msgstr ""
+"Les valeurs peuvent être de n'importe quel type de Variant. Aucun typage "
+"statique n'est imposé. Utilise un comptage de références partagé, similaire "
+"à ``std::shared_ptr``. Utilise en interne Vector<Variant>."
 
 #: ../../docs/engine_details/architecture/core_types.rst:90
 msgid "|typed_array| 📜"
@@ -189397,6 +189432,9 @@ msgid ""
 "Subclass of ``Array`` but with static typing for its elements. Not to be "
 "confused with ``Packed*Array``, which is internally a ``Vector``."
 msgstr ""
+"Sous-classe de ``Array``, mais avec un typage statique pour ses éléments. À "
+"ne pas confondre avec ``Packed*Array``, qui repose en interne sur un "
+"``Vector``."
 
 #: ../../docs/engine_details/architecture/core_types.rst:93
 msgid "|packed_array| 📜"
@@ -189408,6 +189446,9 @@ msgid ""
 "limited list of packed array types are available (use ``TypedArray`` "
 "otherwise)."
 msgstr ""
+"Alias de ``Vector``, par exemple ``PackedColorArray = Vector<Color>``. Seule "
+"une liste limitée de types de tableaux compactés est disponible (utilisez "
+"``TypedArray`` sinon)."
 
 #: ../../docs/engine_details/architecture/core_types.rst:97
 msgid "|list|"
@@ -189423,6 +189464,9 @@ msgid ""
 "using other types in new code, unless using ``List`` avoids the need for "
 "type conversions."
 msgstr ""
+"Liste chaînée. Généralement plus lente que les autres types de tableaux et "
+"de vecteurs. Préférez utiliser d'autres types dans le nouveau code, sauf si "
+"``List`` évite le besoin de conversions de types."
 
 #: ../../docs/engine_details/architecture/core_types.rst:100
 msgid "|fixed_vector|"

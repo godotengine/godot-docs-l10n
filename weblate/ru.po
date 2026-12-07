@@ -464,8 +464,8 @@ msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
 "POT-Creation-Date: 2026-12-03 17:01+0100\n"
-"PO-Revision-Date: 2026-12-03 14:44+0000\n"
-"Last-Translator: Akun <danilvinograd77@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 14:08+0000\n"
+"Last-Translator: Deniil <bug@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/godot-engine/"
 "godot-docs/ru/>\n"
 "Language: ru\n"
@@ -474,7 +474,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: ../../docs/_templates/layout.html:58
 msgid "Previous"
@@ -1203,7 +1203,7 @@ msgstr "Поддерживает отладку в потоках."
 
 #: ../../docs/about/list_of_features.rst:78
 msgid "GDScript symbol renaming (refactoring)."
-msgstr ""
+msgstr "Переименование символов в GDScript (refactoring)."
 
 #: ../../docs/about/list_of_features.rst:79
 msgid ""
@@ -1768,6 +1768,8 @@ msgstr "Перспективные, ортографические и усечё
 msgid ""
 "Experimental support for custom camera projections (designed for XR usage)."
 msgstr ""
+"Экспериментальная поддержка пользовательских проекций камеры (предназначена "
+"для использования в XR)."
 
 #: ../../docs/about/list_of_features.rst:237
 msgid ""
@@ -2525,6 +2527,10 @@ msgid ""
 "<doc_importing_images_mipmaps_preserve_alpha_test_coverage>`, which prevents "
 "objects from becoming more transparent than intended at a distance."
 msgstr ""
+"При создании mipmaps для текстур с прозрачностью можно дополнительно "
+":ref:`сохранить покрытие альфа-теста при импорте "
+"<doc_importing_images_mipmaps_preserve_alpha_test_coverage>` — это "
+"предотвращает чрезмерную прозрачность объектов при их удалении от камеры."
 
 #: ../../docs/about/list_of_features.rst:429
 msgid "**Texture VRAM compression:**"
@@ -2802,6 +2808,9 @@ msgid ""
 "Visual shaders can make use of node groups (also known as subgraphs or "
 "functions) to organize and reuse parts of the shader."
 msgstr ""
+"В визуальных шейдерах можно использовать группы узлов (также известные как "
+"подграфы или функции) для организации и повторного использования частей "
+"шейдера."
 
 #: ../../docs/about/list_of_features.rst:518
 #: ../../docs/about/docs_changelog.rst:51
@@ -2846,25 +2855,31 @@ msgid ""
 ":ref:`Expression language <doc_evaluating_expressions>` to evaluate simple "
 "expressions within the engine, independently of any scripting language."
 msgstr ""
+":ref:`Expression language (Язык выражений) <doc_evaluating_expressions>` "
+"вычислять простые выражения внутри движка, независимо от какого-либо языка "
+"cкриптов."
 
 #: ../../docs/about/list_of_features.rst:528
 msgid "Regular expressions with :ref:`class_RegEx`."
-msgstr ""
+msgstr "Регулярные выражения с :ref:`class_RegEx`."
 
 #: ../../docs/about/list_of_features.rst:529
 msgid "Fuzzy search with :ref:`class_FuzzySearch`."
-msgstr ""
+msgstr "Нечеткий поиск с помощью :ref:`class_FuzzySearch`."
 
 #: ../../docs/about/list_of_features.rst:530
 msgid ""
 "Over 100 common math helper methods in :ref:`class_@GlobalScope`, tailored "
 "for game development."
 msgstr ""
+"Более 100 часто используемых вспомогательных математических методов в "
+":ref:`class_@GlobalScope`, разработанных специально для разработки игр."
 
 #: ../../docs/about/list_of_features.rst:532
-#, fuzzy
 msgid ":ref:`Random number generation <doc_random_number_generation>`."
-msgstr ":ref:`doc_random_number_generation`"
+msgstr ""
+":ref:`Генерация случайных чисел (Random number generation) "
+"<doc_random_number_generation>`."
 
 #: ../../docs/about/list_of_features.rst:534
 msgid ":ref:`GDScript: <doc_gdscript>`"
@@ -2977,6 +2992,7 @@ msgstr ""
 #: ../../docs/about/list_of_features.rst:570
 msgid "Official bindings support SCons and CMake as build systems."
 msgstr ""
+"Официальные привязки поддерживают SCons и CMake в качестве систем сборки."
 
 #: ../../docs/about/list_of_features.rst:572
 msgid ""
@@ -3279,13 +3295,12 @@ msgstr ""
 "(используется для реализации гироскопического прицеливания)."
 
 #: ../../docs/about/list_of_features.rst:664
-#, fuzzy
 msgid ""
 "Support for :ref:`reading touchpad input <doc_controller_features_touchpad>` "
 "on supported controllers."
 msgstr ""
-"Поддержка :ref:`changing the LED color (изменения цвета светодиода) "
-"<doc_controller_features_led_color>` на поддерживаемых контроллерах."
+"Поддержка :ref:`считывания данных с тачпада (reading touchpad input) "
+"<doc_controller_features_touchpad>` на совместимых контроллерах."
 
 #: ../../docs/about/list_of_features.rst:667
 msgid "Pen/tablet input with pressure and tilt support."
@@ -3708,6 +3723,8 @@ msgstr "Гарнитуры Android XR"
 #: ../../docs/about/list_of_features.rst:787
 msgid "Support for the XREAL Aura optical see-through glasses on Android XR."
 msgstr ""
+"Поддержка очков дополненной реальности (optical see-through) XREAL Aura на "
+"платформе Android XR."
 
 #: ../../docs/about/list_of_features.rst:789
 msgid "Support for the Linux-based standalone Steam Frame using OpenXR."
@@ -3822,6 +3839,8 @@ msgstr "Поддержка перетаскивания."
 #: ../../docs/about/list_of_features.rst:822
 msgid "Touchscreen support in many control nodes, with intuitive actions."
 msgstr ""
+"Поддержка сенсорного управления во многих узлах контроля, с интуитивно "
+"понятными действиями."
 
 #: ../../docs/about/list_of_features.rst:824
 msgid "**Sizing:**"
@@ -3891,6 +3910,8 @@ msgid ""
 "Label and RichTextLabel options to automatically adjust their size based on "
 "content."
 msgstr ""
+"Опции для Label и RichTextLabel, позволяющие автоматически подстраивать их "
+"размер в зависимости от содержимого."
 
 #: ../../docs/about/list_of_features.rst:843
 msgid "**Theming:**"
@@ -3924,6 +3945,8 @@ msgstr "Темы на основе текстур с использование�
 msgid ""
 "Sound theme items to play audio on common events (such as pressing buttons)."
 msgstr ""
+"Элементы звуковой темы для воспроизведения аудио при стандартных событиях "
+"(например, при нажатии кнопок)."
 
 #: ../../docs/about/list_of_features.rst:856
 msgid ""
@@ -4174,6 +4197,8 @@ msgid ""
 "The engine can be :ref:`used as a library <doc_faq_use_godot_as_library>` on "
 "desktop platforms (experimental)."
 msgstr ""
+"На настольных платформах движок можно :ref:`использовать в качестве "
+"библиотеки <doc_faq_use_godot_as_library>` (экспериментальная возможность)."
 
 #: ../../docs/about/list_of_features.rst:931
 msgid "Licensed under the permissive MIT license."
@@ -6853,6 +6878,9 @@ msgid ""
 "fix that unblocks substantially more projects than it breaks compatibility "
 "for."
 msgstr ""
+"Исключение составляют случаи, когда нарушение совместимости необходимо для "
+"внесения изменений или исправления, которые разблокируют значительно больше "
+"проектов, чем тех, для которых совместимость будет нарушена."
 
 #: ../../docs/about/release_policy.rst:31
 msgid ""
@@ -6887,6 +6915,9 @@ msgid ""
 "than Godot 4, and will likely stop receiving support long before Godot 4 "
 "does."
 msgstr ""
+"Godot 3 по-прежнему поддерживается, однако получает меньше исправлений "
+"ошибок и новых функций, чем Godot 4, и, скорее всего, его поддержка "
+"прекратится задолго до того, как это произойдет с Godot 4."
 
 #: ../../docs/about/release_policy.rst:52
 msgid "Should I upgrade my project to new engine versions?"
@@ -6899,6 +6930,10 @@ msgid ""
 "while not requiring any additional work to upgrade for the vast majority of "
 "projects."
 msgstr ""
+"Мы рекомендуем для всех проектов как можно скорее переходить на новые "
+"``patch`` версии, поскольку они содержат важные исправления ошибок и "
+"улучшения безопасности, при этом для подавляющего большинства проектов такой "
+"переход не потребует никаких дополнительных усилий."
 
 #: ../../docs/about/release_policy.rst:58
 msgid ""
@@ -6907,6 +6942,11 @@ msgid ""
 "relevant :ref:`migration guides <doc_migrating_to_a_new_version>` and to "
 "test your game for any regressions."
 msgstr ""
+"Для новых ``minor`` (промежуточных) выпусков мы рекомендуем выполнять "
+"обновление при первой же возможности, однако советуем выделить время на сам "
+"процесс, ознакомиться с соответствующими :ref:`руководствами по переходу на "
+"новую версию <doc_migrating_to_a_new_version>` и протестировать игру на "
+"предмет возникновения регрессий."
 
 #: ../../docs/about/release_policy.rst:62
 msgid ""
@@ -6916,6 +6956,12 @@ msgid ""
 "ensure that even ``minor`` updates should be easy and low-risk for most "
 "projects."
 msgstr ""
+"Дело в том, что мы не выпускаем версии с долгосрочной поддержкой (LTS), "
+"поэтому игра, остающаяся на более старом ``minor`` (промежуточном) релизе, "
+"со временем :ref:`перестает получать важные исправления "
+"<doc_release_support_timeline>`. Впрочем, наши принципы разработки "
+"гарантируют, что даже ``minor`` обновления должны быть простыми и "
+"безопасными для большинства проектов."
 
 #: ../../docs/about/release_policy.rst:67
 msgid "As for new ``major`` releases:"
@@ -6926,6 +6972,9 @@ msgid ""
 "We do not yet have a timeline for Godot 5. When it comes, an upgrade is "
 "expected to be easy for users, as long as they don't use deprecated features."
 msgstr ""
+"У нас пока нет графика выхода Godot 5. Ожидается, что переход на новую "
+"версию будет простым для пользователей — при условии, что они не используют "
+"устаревшие функции."
 
 #: ../../docs/about/release_policy.rst:72
 msgid ""
@@ -6934,6 +6983,11 @@ msgid ""
 "<doc_upgrading_to_godot_4>` for anyone considering the upgrade, since a lot "
 "of changes came with no easy compatibility path."
 msgstr ""
+"Переход с Godot 3 на Godot 4 может оказаться непростой задачей для крупных "
+"проектов. Тем, кто задумывается о таком обновлении, мы рекомендуем тщательно "
+"взвесить :ref:`все «за» и «против» <doc_upgrading_to_godot_4>`, поскольку "
+"многие внесённые изменения не предусматривают простого пути обеспечения "
+"совместимости."
 
 #: ../../docs/about/release_policy.rst:78
 msgid "Can I use deprecated features?"
@@ -6945,6 +6999,10 @@ msgid ""
 "recommend switching away from them at your convenience, according to each "
 "deprecation notes' advice."
 msgstr ""
+"Мы рекомендуем избегать использования устаревших функций. Если вы уже "
+"применяете какие-либо из них, советуем при первой возможности отказаться от "
+"их использования, следуя рекомендациям, приведённым в соответствующих "
+"примечаниях об устаревании."
 
 #: ../../docs/about/release_policy.rst:84
 msgid ""
@@ -6952,6 +7010,9 @@ msgid ""
 "release, so you should not have issues continuing to use them as you upgrade "
 "to new ``minor`` and ``patch`` releases."
 msgstr ""
+"Устаревшие функции, как правило, остаются доступными вплоть до выхода Godot "
+"5, поэтому у вас не должно возникнуть проблем с их дальнейшим использованием "
+"при переходе на новые ``minor`` и ``patch`` релизы."
 
 #: ../../docs/about/release_policy.rst:88
 msgid ""
@@ -6961,6 +7022,12 @@ msgid ""
 "bug fixes and improvements, but generally less than the recommended "
 "alternatives."
 msgstr ""
+"Тем не менее, мы помечаем функции как устаревшие только при наличии веских "
+"причин, поэтому, пожалуйста, внимательно ознакомьтесь с соответствующими "
+"примечаниями и рассмотрите возможность использования рекомендованных "
+"альтернатив. Для устаревших функций по-прежнему будет предоставляться "
+"определенная поддержка — в частности, исправление ошибок и улучшения, — "
+"однако, как правило, в меньшем объеме, чем для рекомендованных альтернатив."
 
 #: ../../docs/about/release_policy.rst:96
 msgid "Release support timeline"
@@ -7300,16 +7367,22 @@ msgid ""
 "Godot 5) will happen, but it will be motivated by needing to drop "
 "compatibility for technical reasons."
 msgstr ""
+"У нас нет точных сроков выхода следующего ``major`` (крупного) обновления (с "
+"Godot 4 на Godot 5), однако необходимость его выпуска будет обусловлена тем, "
+"что по техническим причинам нам придётся отказаться от обратной "
+"совместимости."
 
 #: ../../docs/about/release_policy.rst:184
 msgid "New ``minor`` versions are released 2-3 times a year."
-msgstr ""
+msgstr "Новые ``minor`` версии выпускаются 2–3 раза в год."
 
 #: ../../docs/about/release_policy.rst:186
 msgid ""
 "New ``patch`` versions are released as necessary, but expect them to arrive "
 "more often than new ``minor`` versions."
 msgstr ""
+"Новые ``patch`` версии выпускаются по мере необходимости, однако они будут "
+"появляться чаще, чем новые ``minor`` версии."
 
 #: ../../docs/about/docs_changelog.rst:6
 msgid "Documentation changelog"
@@ -26087,13 +26160,13 @@ msgid "Accessing the Game embedding main screen"
 msgstr "Доступ к главному экрану встраивания игры"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:24
-#, fuzzy
 msgid ""
 "Once on the Game main screen, configure the embedding mode using the options "
 "on the right of the Game bar."
 msgstr ""
-"Оказавшись на главном экране игры, нажмите на выпадающее меню в правом "
-"верхнем углу панели игры:"
+"Находясь на Главном экране игры (Game main screen), настройте режим "
+"встраивания (embedding mode) с помощью параметров, расположенных справа на "
+"Игровой панели (Game bar)."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:26
 #: ../../docs/tutorials/editor/game_embedding.rst:30
@@ -26146,13 +26219,12 @@ msgid "Embedded window sizing"
 msgstr "Встроенное окно масштабирование размера"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:47
-#, fuzzy
 msgid ""
 "The size of the embedded window can be configured using the dropdown menu on "
 "the right of the Game bar."
 msgstr ""
-"Оказавшись на главном экране игры, нажмите на выпадающее меню в правом "
-"верхнем углу панели игры:"
+"Размер встроенного окна можно настроить с помощью выпадающего меню справа от "
+"игровой панели (Game bar)."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:49
 #: ../../docs/tutorials/editor/game_embedding.rst:53
@@ -26165,6 +26237,9 @@ msgid ""
 "These three options affect both the floating and main window embedding "
 "modes, and do nothing when game embedding is disabled:"
 msgstr ""
+"Эти три параметра влияют как на режим \"плавающего окна\" (floating), так и "
+"на режим \"встраивания в главное окно\" (main window embedding); если же "
+"встраивание в игру отключено, они не оказывают никакого действия:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:57
 msgid ""
@@ -26403,7 +26478,7 @@ msgstr "Режим выбора"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:162
 msgid "This controls how nodes are selected while the game is running."
-msgstr ""
+msgstr "Это определяет, как узлы выбираются во время работы игры."
 
 #: ../../docs/tutorials/editor/game_embedding.rst:164
 #, fuzzy
@@ -26455,7 +26530,7 @@ msgstr ""
 #: ../../docs/tutorials/editor/game_embedding.rst:180
 #: ../../docs/tutorials/editor/game_embedding.rst:184
 msgid "Dropdown menu for advanced node selection options"
-msgstr ""
+msgstr "Выпадающее меню с расширенными опциями выбора узлов"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:186
 #, fuzzy
@@ -26586,6 +26661,8 @@ msgid ""
 "There is a dropdown with advanced camera options next to the camera override "
 "button:"
 msgstr ""
+"Рядом с кнопкой переопределения настроек камеры находится выпадающий список "
+"с расширенными параметрами камеры:"
 
 #: ../../docs/tutorials/editor/game_embedding.rst:237
 #: ../../docs/tutorials/editor/game_embedding.rst:241
@@ -28182,6 +28259,8 @@ msgstr "``--tablet-driver <драйвер>``"
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:159
 msgid "|release| Select accessibility driver [\"accesskit\", \"dummy\"]."
 msgstr ""
+"|release| Выберите драйвер специальных возможностей [\"accesskit\", "
+"\"dummy\"]."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:162
 msgid "**Debug options**"
@@ -28299,6 +28378,8 @@ msgstr "``--single-threaded-scene``"
 msgid ""
 "|release| Clear the shader_cache directory at launch, so it's re-generated."
 msgstr ""
+"|release| Очищайте директорию shader_cache при запуске, чтобы она была "
+"создана заново."
 
 #: ../../docs/tutorials/editor/command_line_tutorial.rst:188
 msgid "``--extra-gpu-memory-tracking``"
@@ -31623,7 +31704,9 @@ msgstr "``hint_color``теперь``source_color``."
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.rst:569
 msgid ":ref:`Built in matrix variables were renamed. <doc_spatial_shader>`"
-msgstr ":ref:`Built in matrix variables were renamed. <doc_spatial_shader>`"
+msgstr ""
+":ref:`Built in matrix variables were renamed. <doc_spatial_shader>` "
+"(Встроенные матричные переменные были переименованы)"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.rst:570
 msgid ""
@@ -37111,7 +37194,7 @@ msgstr ""
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:194
 msgid "TileMapLayer"
-msgstr "TileMapLayer"
+msgstr "TileMapLayer (Слой тайловой карты)"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:196
 msgid ""
@@ -42185,19 +42268,24 @@ msgstr "Порядок рисования"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:277
 msgid "This controls the order in which individual particles are drawn:"
-msgstr ""
+msgstr "Это определяет порядок, в котором отрисовываются отдельные частицы:"
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:279
 msgid ""
 ":inspector:`Index`: particles are drawn according to their emission order "
 "(default)."
 msgstr ""
+":inspector:`Index`: частицы отрисовываются в порядке их испускания (по "
+"умолчанию)."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:281
 msgid ""
 ":inspector:`Lifetime`: particles are drawn in order of remaining lifetime. "
 "In other words, the particle with the highest lifetime is drawn at the front."
 msgstr ""
+":inspector:`Lifetime`: частицы отрисовываются в порядке убывания оставшегося "
+"времени жизни. Иными словами, частица с наибольшим временем жизни "
+"отрисовывается на переднем плане."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:283
 msgid ""
@@ -42205,6 +42293,9 @@ msgid ""
 "remaining lifetime. In other words, the particle with the lowest lifetime is "
 "drawn at the front."
 msgstr ""
+":inspector:`Reverse Lifetime`: частицы отрисовываются в порядке, обратном их "
+"оставшемуся времени жизни. Иными словами, частица с наименьшим временем "
+"жизни отрисовывается на переднем плане."
 
 #: ../../docs/tutorials/2d/particle_systems_2d.rst:288
 msgid "Particle Process Material Settings"
@@ -47038,14 +47129,12 @@ msgid "An example 3D game demo created using Godot"
 msgstr "Пример 3D-демонстрации игры, созданной с помощью Godot"
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:18
-#, fuzzy
 msgid ""
 "Godot Third Person Shooter (TPS) Demo, available on the `Github repository "
 "<https://github.com/godotengine/tps-demo>`__."
 msgstr ""
-"Демонстрационная версия шутера от третьего лица Godot (TPS), доступная в "
-"`репозитории Github <https://github.com/godotengine/tps-demo>`__ "
-"или :ref:`Asset Library <doc_project_manager_downloading_demos>`."
+"Демоверсия Шутера от третьего лица (TPS) Godot доступна на `Github "
+"repository <https://github.com/godotengine/tps-demo>`__."
 
 #: ../../docs/tutorials/3d/introduction_to_3d.rst:21
 msgid ""
@@ -54213,16 +54302,17 @@ msgid ""
 "Mipmaps Anisotropic**, which is the highest-quality mode, but also the most "
 "expensive."
 msgstr ""
-"Способ рендеринга проекторов также влияет на производительность. Расширенная "
-"настройка проекта **Рендеринг > Текстуры > Проекторы света > Фильтр** "
-"позволяет вам контролировать, как должны фильтроваться текстуры проектора. "
-"**Ближайшие/Линейные** не используют MIP-карты, что ускоряет их рендеринг. "
-"Однако проекторы будут выглядеть зернистыми на расстоянии. **Ближайшие/"
-"Линейные MIP-карты** будут выглядеть более гладкими на расстоянии, но "
-"проекторы будут выглядеть размытыми при просмотре под косыми углами. Эту "
-"проблему можно решить с помощью **Ближайшие/Линейные MIP-карты "
-"Анизотропные**, который является режимом наивысшего качества, но и самым "
-"дорогим."
+"То, как отображаются проекторы, также влияет на производительность. "
+"**Rendering > Textures > Light Projectors > Filter** - расширенная настройка "
+"проекта позволяет управлять тем, как должны фильтроваться текстуры "
+"проектора. **Nearest/Linear** - не использует мип-карты (mipmaps) — это "
+"ускоряет их отрисовку. Однако при просмотре с расстояния изображение с "
+"проекторов будет выглядеть зернистым. **Nearest/Linear Mipmaps** - на "
+"расстоянии изображение будет выглядеть более гладким, однако при просмотре "
+"под косыми углами картинка с проектора будет казаться размытой. Эту проблему "
+"можно решить с помощью режима **Nearest/Linear Mipmaps Anisotropic** — он "
+"обеспечивает наилучшее качество, но при этом является наиболее "
+"ресурсозатратным."
 
 #: ../../docs/tutorials/3d/lights_and_shadows.rst:728
 msgid ""
@@ -61246,10 +61336,10 @@ msgid ""
 "tracing will only use 4 taps instead of 6. This speeds up rendering at the "
 "cost of less pronounced ambient occlusion."
 msgstr ""
-"**Voxel GI > Quality (Качество)**: При установке значения **Low** (Низкое) "
-"вместо **High** (Высокое) трассировка воксельных конусов будет использовать "
-"только 4 замера вместо 6. Это ускоряет рендеринг, но снижает выраженность "
-"эффекта окружающего затенения."
+"**Voxel GI > Quality (качество)**: При установке значения **Low** (низкое) "
+"вместо **High** (высокое) трассировка воксельных конусов будет использовать "
+"только 4 замера вместо 6. Это ускоряет рендеринг, но делает эффект "
+"окружающей окклюзии (ambient occlusion) менее выраженным."
 
 #: ../../docs/tutorials/3d/global_illumination/using_voxel_gi.rst:180
 msgid ""
@@ -61919,7 +62009,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:4
 msgid "Using Lightmap global illumination"
-msgstr "Использование глобального освещения LightmapGI"
+msgstr "Использование Глобального освещения (Lightmap global illumination)"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:6
 msgid ""
@@ -62464,7 +62554,7 @@ msgstr "Основные режимы:"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:272
 msgid "Disabled"
-msgstr "Отключённый (DIsabled)"
+msgstr "Отключён (DIsabled)"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:274
 msgid ""
@@ -65167,9 +65257,10 @@ msgid ""
 "aliasing around the edges of objects. Setting too low will make object edges "
 "appear blurry."
 msgstr ""
-"**Sharpness:** Степень размытия эффекта SSAO на границах объектов. Слишком "
-"высокое значение вызывает ступенчатость на краях, слишком низкое — "
-"размытость."
+"**Sharpness:** Степень, в которой эффект затенения в экранном пространстве "
+"(screen-space ambient occlusion - SSAO) может размывать границы объектов. "
+"Слишком высокое значение приведет к появлению «лесенок» (aliasing) по краям "
+"объектов. Слишком низкое значение сделает края объектов размытыми."
 
 #: ../../docs/tutorials/3d/environment_and_post_processing.rst:451
 msgid ""
@@ -67081,7 +67172,9 @@ msgstr ""
 msgid ""
 "Set the **Albedo > Texture** to the texture below (right-click and choose "
 "**Save as…**):"
-msgstr "Назначьте текстуру ниже в **Albedo > Texture** (ПКМ → **Save as…**):"
+msgstr ""
+"Установите для параметра **Albedo > Texture** текстуру, приведённую ниже "
+"(щёлкните правой кнопкой мыши и выберите **Save as…**):"
 
 #: ../../docs/tutorials/3d/volumetric_fog.rst:298
 msgid ""
@@ -67167,6 +67260,14 @@ msgid ""
 "properties are defined in the :ref:`MSAA <enum_Viewport_MSAA>` "
 "and :ref:`ScreenSpaceAA <enum_Viewport_ScreenSpaceAA>` enums."
 msgstr ""
+"Сглаживание можно настроить в окне :ref:`Project Settings "
+"<doc_project_settings>` (Настройки проекта) или изменить программно, "
+"используя свойства класса :ref:`class_Viewport` во время выполнения — "
+"например, :ref:`msaa_3d <class_Viewport_property_msaa_3d>`, "
+":ref:`screen_space_aa <class_Viewport_property_screen_space_aa>` и "
+":ref:`use_taa <class_Viewport_property_use_taa>`. Допустимые значения для "
+"этих свойств определены в перечислениях :ref:`MSAA <enum_Viewport_MSAA>` и "
+":ref:`ScreenSpaceAA <enum_Viewport_ScreenSpaceAA>`."
 
 #: ../../docs/tutorials/3d/3d_antialiasing.rst:46
 msgid ""
@@ -67633,6 +67734,14 @@ msgid ""
 "<class_ProjectSettings_property_rendering/anti_aliasing/"
 "screen_space_roughness_limiter/limit>` settings respectively."
 msgstr ""
+"При необходимости параметры ``amount`` и ``limit`` можно настроить в разделе "
+"«Настройки проекта» (Project Settings), изменив значения :ref:`Rendering > "
+"Anti Aliasing > Screen Space Roughness Limiter > Amount "
+"<class_ProjectSettings_property_rendering/anti_aliasing/"
+"screen_space_roughness_limiter/amount>` и :ref:`Rendering > Anti Aliasing > "
+"Screen Space Roughness Limiter > Limit "
+"<class_ProjectSettings_property_rendering/anti_aliasing/"
+"screen_space_roughness_limiter/limit>`."
 
 #: ../../docs/tutorials/3d/3d_antialiasing.rst:285
 msgid "Texture roughness limiter on import"
@@ -70374,7 +70483,7 @@ msgstr ""
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:219
 msgid "Mipmap bias"
-msgstr "Смещение MIP-карты"
+msgstr "Смещение MIP-карты (Mipmap bias)"
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:224
 msgid ""
@@ -70401,13 +70510,13 @@ msgstr ""
 "только вы не включили mip-карты для 2D-текстур в доке импорта."
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:234
-#, fuzzy
 msgid ""
 "The formula used to determine the texture mipmap bias is: "
 "``log(min(scaling_3d_scale, 1.0)) / log(2) + custom_texture_mipmap_bias``"
 msgstr ""
-"Формула, используемая для определения смещения текстуры MIP-карты, "
-"следующая: ``log2f(min(scaling_3d_scale, 1.0)) + custom_texture_mipmap_bias``"
+"Формула, используемая для определения смещения мип-уровней (mipmap bias) "
+"текстуры, такова: ``log(min(scaling_3d_scale, 1.0)) / log(2) + "
+"custom_texture_mipmap_bias``"
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:237
 msgid ""
@@ -76060,6 +76169,7 @@ msgstr ""
 #: ../../docs/tutorials/animation/animation_tree.rst:510
 msgid "Signals and Animation Node Observers"
 msgstr ""
+"Signals and Animation Node Observers (Сигналы и узлы наблюдатели анимации)"
 
 #: ../../docs/tutorials/animation/animation_tree.rst:512
 msgid ""
@@ -76069,6 +76179,11 @@ msgid ""
 "an :ref:`class_AnimationNodeObserverTransition` which emits signals when a "
 "transition state starts and finishes:"
 msgstr ""
+"Некоторые типы узлов анимации поддерживают параметр "
+":ref:`class_AnimationNodeObserver`, который передаёт события анимации "
+"посредством сигналов. Например, для :ref:`class_AnimationNodeTransition` "
+"можно настроить :ref:`class_AnimationNodeObserverTransition`, который "
+"испускает сигналы в моменты начала и завершения состояния перехода:"
 
 #: ../../docs/tutorials/animation/playing_videos.rst:4
 msgid "Playing videos"
@@ -78006,12 +78121,12 @@ msgid ""
 "reimport in the file system. In the import tab there will now be a checkbox "
 "to the left of every import parameter."
 msgstr ""
-"Во время работы над проектом вы можете обнаружить, что для нескольких "
-"ресурсов необходимо изменить одни и те же параметры, например включить MIP-"
-"карты, но вам нужно изменить только эти конкретные параметры. Для этого "
-"выберите каждый ресурс, который вы хотите повторно импортировать в файловую "
-"систему. На вкладке импорта теперь будет флажок слева от каждого параметра "
-"импорта."
+"В процессе работы над проектом может возникнуть необходимость изменить одни "
+"и те же параметры у нескольких ассетов — например, включить для них мип-мапы "
+"(mipmaps), — при этом требуется, чтобы были изменены только эти конкретные "
+"параметры. Для этого выберите в файловой системе все ассеты, которые вы "
+"хотите повторно импортировать. На вкладке импорта теперь слева от каждого "
+"параметра импорта появится флажок."
 
 #: ../../docs/tutorials/assets_pipeline/import_process.rst:64
 msgid ""
@@ -78237,9 +78352,10 @@ msgid ""
 "will be loaded directly. This can be used to achieve effects using custom "
 "mipmaps."
 msgstr ""
-"DirectDraw Surface (``.dds``) - если MIP-карты присутствуют в текстуре, они "
-"будут загружены напрямую. Это можно использовать для достижения эффектов с "
-"помощью настраиваемых MIP-карт."
+"DirectDraw Surface (``.dds``) (Поверхность для прямого рисования) - если в "
+"текстуре присутствуют мип-карты (mipmaps), они будут загружены напрямую. Это "
+"можно использовать для создания различных эффектов с помощью "
+"пользовательских мип-карт."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:19
 msgid ""
@@ -78493,6 +78609,11 @@ msgid ""
 "actually used on screen, to reduce VRAM usage. "
 "See :ref:`doc_texture_streaming`."
 msgstr ""
+"**Texture2D Streamed:** импорт изображения в качестве двумерной текстуры, "
+"мип-карты (mipmaps) которой загружаются и выгружаются во время выполнения "
+"программы в зависимости от того, как текстура фактически используется на "
+"экране; это позволяет снизить потребление видеопамяти (VRAM). См. "
+":ref:`doc_texture_streaming`."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:113
 msgid ""
@@ -78612,14 +78733,15 @@ msgid ""
 "**Detect 3D**, as mipmap generation remains enabled to prevent textures from "
 "looking grainy at a distance."
 msgstr ""
-"Если при обнаружении текстуры, предназначенной для использования в 3D "
-"(например, для текстур пиксельной графики), возникают проблемы с качеством, "
-"измените параметр :ref:`doc_importing_images_detect_3d_compress_to` перед "
-"использованием текстуры в 3D или измените "
-"параметр :ref:`doc_importing_images_compress_mode` на **Lossless** после "
-"использования текстуры в 3D. Это предпочтительнее, чем отключение параметра "
-"**Detect 3D**, поскольку генерация MIP-текстур остаётся включённой, "
-"предотвращая зернистость текстур на расстоянии."
+"Если при использовании текстуры в 3D-сцене возникают проблемы с качеством "
+"(например, в случае с текстурами для пиксель-арта), измените параметр "
+":ref:`doc_importing_images_detect_3d_compress_to` перед использованием "
+"текстуры в 3D или установите для параметра "
+":ref:`doc_importing_images_compress_mode` значение **Lossless** (без потерь) "
+"уже после того, как текстура была добавлена в 3D-сцену. Это "
+"предпочтительнее, чем отключение функции **Detect 3D**, поскольку генерация "
+"мип-карт (mipmap) остается включенной, что не даёт текстурам выглядеть "
+"зернистыми на расстоянии."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:160
 msgid "Import options"
@@ -79208,7 +79330,7 @@ msgstr ""
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:379
 msgid "Mipmaps > Generate"
-msgstr "MIP-карты > Генерировать"
+msgstr "Mipmaps > Generate (Мип-карты > Создать)"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:381
 msgid ""
@@ -79216,9 +79338,9 @@ msgid ""
 "example, a 64×64 texture will generate 6 mipmaps (32×32, 16×16, 8×8, 4×4, "
 "2×2, 1×1). This has several benefits:"
 msgstr ""
-"Если эта опция включена, при импорте генерируются уменьшенные версии "
-"текстуры. Например, для текстуры размером 64×64 будут сгенерированы 6 MIP-"
-"текстур (32×32, 16×16, 8×8, 4×4, 2×2, 1×1). Это даёт несколько преимуществ:"
+"Если эта функция включена, то при импорте создаются уменьшенные версии "
+"текстуры. Например, для текстуры размером 64×64 будет сгенерировано 6 "
+"mipmaps (32×32, 16×16, 8×8, 4×4, 2×2, 1×1). Это дает ряд преимуществ:"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:385
 msgid ""
@@ -79242,7 +79364,7 @@ msgstr ""
 msgid ""
 "The downside of mipmaps is that they increase memory usage by roughly 33%."
 msgstr ""
-"Недостатком MIP-текстур является то, что они увеличивают использование "
+"Недостатком мип-карт (mipmaps) является то, что они увеличивают потребление "
 "памяти примерно на 33%."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:393
@@ -79252,14 +79374,15 @@ msgid ""
 "the camera never zooms out significantly, there won't be a benefit to "
 "enabling mipmaps but memory usage will increase."
 msgstr ""
-"Рекомендуется включить MIP-текстурирование в 3D. Однако в 2D это следует "
-"делать только в том случае, если ваш проект явно выигрывает от использования "
-"MIP-текстурирования. Если камера никогда не отдаляется значительно, MIP-"
-"текстурирование не даст никакого эффекта, но увеличит потребление памяти."
+"В 3D-режиме рекомендуется включить mipmaps. Однако в 2D-режиме эту функцию "
+"стоит включать только в том случае, если ваш проект действительно выигрывает "
+"от использования mipmaps. Если камера никогда существенно не отдаляется, "
+"включение mipmaps не даст преимуществ, а потребление памяти при этом "
+"возрастёт."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:399
 msgid "Mipmaps > Limit"
-msgstr "MIP-карты > Лимит"
+msgstr "Mipmaps > Limit (mip-карты > лимит)"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:406
 msgid ""
@@ -79277,13 +79400,15 @@ msgid ""
 "graininess."
 msgstr ""
 "Если установлено значение больше ``-1``, ограничивается максимальное "
-"количество создаваемых MIP-карт. Это значение можно уменьшить, если вы не "
-"хотите, чтобы текстуры становились слишком низкого разрешения на больших "
+"количество создаваемых mip-карт. Это значение можно уменьшить, если вы не "
+"хотите, чтобы текстуры становились слишком низкодетализированными на больших "
 "расстояниях, что может привести к некоторой зернистости."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:415
 msgid "Mipmaps > Preserve Alpha Test Coverage"
 msgstr ""
+"Mipmaps > Preserve Alpha Test Coverage (Сохранить покрытие альфа-"
+"тестирования)"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:417
 msgid ""
@@ -79294,6 +79419,13 @@ msgid ""
 "This can result in a loss of coverage for alpha-tested materials, causing "
 "them to appear more transparent than intended at a distance."
 msgstr ""
+"Мип-текстуры (mipmaps) помогают улучшить качество текстур при их просмотре с "
+"расстояния, однако у них есть ограничения при использовании для материалов с "
+"альфа-тестированием (то есть материалов, в которых применяется режим "
+"прозрачности **Alpha Scissor**). При создании мип-текстур (mipmaps) значения "
+"альфа-канала усредняются с соседними пикселями. Это может привести к "
+"уменьшению площади покрытия у материалов с альфа-тестированием, из-за чего "
+"на расстоянии они будут выглядеть более прозрачными, чем задумывалось."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:424
 msgid ""
@@ -79303,6 +79435,13 @@ msgid ""
 "tested materials. It should be left disabled for all other transparency "
 "modes including **Alpha Hash**."
 msgstr ""
+"Чтобы решить эту проблему, после включения мип-мапов (mipmaps) на панели "
+"импорта (Import dock) активируйте опцию **Preserve Alpha Test Coverage** («"
+"Сохранение покрытия при альфа-тестировании»). Эта настройка влияет только на "
+"текстуры с альфа-каналом; её следует включать исключительно для тех текстур, "
+"которые используются в материалах с альфа-тестированием (alpha-tested "
+"materials). Для всех остальных режимов прозрачности, включая **Alpha Hash**, "
+"эту опцию нужно оставить отключённой."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:430
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:434
@@ -79310,12 +79449,16 @@ msgid ""
 "Preserve Alpha Test Coverage disabled (left) and enabled (right) when viewed "
 "up close"
 msgstr ""
+"Функция «Сохранение покрытия альфа-теста» (Preserve Alpha Test Coverage): "
+"отключена (слева) и включена (справа) — вид крупным планом"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:436
 msgid ""
 "The effect depends on the texture resolution, viewport resolution, and "
 "viewing distance:"
 msgstr ""
+"Эффект зависит от разрешения текстур, разрешения окна просмотра и расстояния "
+"до объекта:"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:438
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:442
@@ -79323,6 +79466,9 @@ msgid ""
 "Preserve Alpha Test Coverage disabled (left) and enabled (right) when viewed "
 "from a distance"
 msgstr ""
+"Функция Preserve Alpha Test Coverage («Сохранение покрытия при альфа-"
+"тестировании») отключена (слева) и включена (справа) при просмотре с "
+"расстояния"
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:444
 msgid ""
@@ -79333,6 +79479,13 @@ msgid ""
 "Scissor Threshold** is set to a value other than ``0.5`` (the values do not "
 "have to match)."
 msgstr ""
+"Если эта функция включена, вы также можете настроить параметр **Mipmaps > "
+"Alpha Test Threshold**, чтобы скорректировать внешний вид текстуры на "
+"расстоянии. Более высокие значения позволяют эффективнее сохранять "
+"непрозрачность при удалении объекта. В большинстве случаев рекомендуется "
+"оставить для этого параметра значение по умолчанию — ``0.5``, даже если для "
+"свойства материала **Alpha Scissor Threshold** задано другое значение, "
+"отличное от ``0.5`` (эти параметры не обязательно должны совпадать)."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:452
 msgid "Roughness > Mode"
@@ -79695,7 +79848,7 @@ msgid ""
 msgstr ""
 "После этого вы можете заметить, что текстуры становятся зернистыми при "
 "низком разрешении области просмотра. Чтобы решить эту проблему, включите "
-"**MIP-карты** для текстур, используемых в 2D, в панели импорта. Однако, это "
+"**Mipmaps** для текстур, используемых в 2D, в панели импорта. Однако, это "
 "увеличит потребление памяти."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:635
@@ -79705,7 +79858,7 @@ msgid ""
 "**Rendering > Textures > Default Filters > Texture Mipmap Bias** to a "
 "negative value."
 msgstr ""
-"Включение MIP-карт также может сделать текстуры более размытыми, но вы "
+"Включение mip-карт также может сделать текстуры более размытыми, но вы "
 "можете сделать текстуры более резкими (за счет некоторой зернистости), "
 "установив для параметра **Rendering > Textures > Default Filters > Texture "
 "Mipmap Bias** отрицательное значение."
@@ -83978,7 +84131,7 @@ msgstr ""
 
 #: ../../docs/tutorials/audio/audio_buses.rst:127
 msgid "GUI theme sounds"
-msgstr ""
+msgstr "Звуки темы GUI (графического интерфейса)"
 
 #: ../../docs/tutorials/audio/audio_buses.rst:129
 msgid ""
@@ -83989,6 +84142,13 @@ msgid ""
 "useful to let the player adjust their volume separately from the rest of the "
 "game, or to add various effects."
 msgstr ""
+"Звуки, воспроизводимые через :ref:`элементы темы оформления (Control theme "
+"items) <doc_gui_skinning_theme_items>`, по умолчанию проходят через "
+"аудиошину ``Master``. Это поведение можно изменить с помощью настройки "
+"проекта **Audio > Buses > GUI Theme Bus**. Использование отдельной аудиошины "
+"для звуков темы оформления позволяет игроку регулировать их громкость "
+"независимо от остальных звуков в игре, а также дает возможность применять к "
+"ним различные аудиоэффекты."
 
 #: ../../docs/tutorials/audio/audio_buses.rst:137
 msgid "Default bus layout"
@@ -86763,7 +86923,7 @@ msgstr "Работает в Linux (но не в веб-браузере)"
 #: ../../docs/tutorials/export/feature_tags.rst:49
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:93
 msgid "**macos**"
-msgstr "**macOS**"
+msgstr "**macos**"
 
 #: ../../docs/tutorials/export/feature_tags.rst:49
 msgid "Running on macOS (but not within a Web browser)"
@@ -87000,7 +87160,7 @@ msgstr "Работает на 32-битной сборке WebAssembly"
 
 #: ../../docs/tutorials/export/feature_tags.rst:105
 msgid "**wasm**"
-msgstr "**WASM**"
+msgstr "**wasm**"
 
 #: ../../docs/tutorials/export/feature_tags.rst:105
 msgid "Running on a WebAssembly build (any bitness)"
@@ -87191,15 +87351,20 @@ msgid ""
 "when running the project from the editor. Multiple feature tags can be "
 "separated by commas:"
 msgstr ""
+"Вы можете протестировать пользовательские теги функций, не экспортируя "
+"проект, с помощью диалогового окна :menu:`Debug > Customize Run "
+"Instances...`. Если в этом окне установлен флажок :button:`Enable Multiple "
+"Instances` (даже если количество экземпляров равно 1), то при запуске "
+"проекта из редактора будут использоваться заданные там пользовательские "
+"функции. Несколько тегов функций можно разделять запятыми:"
 
 #: ../../docs/tutorials/export/feature_tags.rst:171
-#, fuzzy
 msgid ""
 "Custom feature tags defined in an export preset marked as **Runnable** are "
 "not used when running the project from the editor."
 msgstr ""
-"Убедитесь, что для целевой платформы (Android, iOS или Web) имеется "
-"предустановка экспорта, отмеченная как **Runnable**."
+"Пользовательские теги функций, заданные в пресете экспорта и помеченные как "
+"**Runnable** (запускаемые), не используются при запуске проекта из редактора."
 
 #: ../../docs/tutorials/export/feature_tags.rst:174
 msgid ""
@@ -87750,10 +87915,11 @@ msgid ""
 "we do not recommend exporting for this unless you have a computer with one "
 "of these processors you know you can, and want to have your game running on."
 msgstr ""
-"arm32-исполняемые файлы предназначены для старых 32-битных процессоров ARM, "
-"таких как использовались в Raspberry Pi 1 и 2. Учитывая, что они сейчас не "
-"распространены, мы не рекомендуем экспортировать для них, если у вас нет "
-"компьютера с одним из этих процессоров, на котором вы хотите запустить игру."
+"Исполняемые файлы для архитектуры arm32 предназначены для более старых 32-"
+"битных процессоров ARM — например, тех, что использовались в Raspberry Pi 1 "
+"и 2. Поскольку сегодня такие процессоры встречаются крайне редко, мы не "
+"рекомендуем выполнять экспорт под эту платформу — разве что у вас есть "
+"устройство с таким процессором, на котором вы хотите запустить свою игру."
 
 #: ../../docs/tutorials/export/exporting_for_linux.rst:58
 msgid ""
@@ -88694,7 +88860,7 @@ msgstr ""
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:4
 msgid "Exporting for Android"
-msgstr "Экспортирование для ОС Android"
+msgstr "Экспорт для Android"
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:9
 msgid ""
@@ -88769,6 +88935,11 @@ msgid ""
 "in :ref:`doc_exporting_for_android_manual_android_build_setup` for those "
 "that may need it."
 msgstr ""
+"Начиная с версии Godot 4.8, в редакторе предусмотрена поддержка "
+"автоматической настройки Android SDK и Java SDK. Инструкции по ручной "
+"настройке по-прежнему доступны в разделе "
+":ref:`doc_exporting_for_android_manual_android_build_setup` — они могут "
+"пригодиться тем, кому это необходимо."
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:39
 msgid "The feature can be enabled from two locations:"
@@ -88776,7 +88947,7 @@ msgstr "Эту функцию можно включить двумя спосо�
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:41
 msgid "From the Project menu, select :menu:`Setup Android Build...`."
-msgstr ""
+msgstr "В Project menu выберите :menu:`Setup Android Build...`."
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:45
 msgid ""
@@ -88784,6 +88955,9 @@ msgid ""
 "link will show when an Android preset is added and the Android and/or Java "
 "SDKs are not set up."
 msgstr ""
+"Кроме того, в окне **Export Presets** (Пресеты экспорта) появятся "
+"предупреждение и ссылка, по которой можно перейти, если выбран пресет для "
+"Android, а Android SDK и/или Java SDK не настроены."
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:49
 msgid ""
@@ -88791,6 +88965,9 @@ msgid ""
 "download, and install the Android and Java SDKs in a location specific to "
 "the Godot editor."
 msgstr ""
+"При нажатии на любой из этих вариантов откроется ряд диалоговых окон, в "
+"которых будет предложено загрузить и установить Android SDK и Java SDK в "
+"папку, предназначенную для редактора Godot."
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:54
 #, fuzzy
@@ -89624,26 +89801,35 @@ msgid ""
 "An Apple account, for code-signing (`free for on-device testing <https://"
 "developer.apple.com/support/compare-memberships/>`_)."
 msgstr ""
+"Учетная запись Apple для подписи кода (`бесплатно для тестирования на "
+"устройстве <https://developer.apple.com/support/compare-memberships/>`_)."
 
 #: ../../docs/tutorials/export/exporting_for_visionos.rst:23
 msgid ""
 "Projects written in C# are currently not supported on visionOS, as "
 "the :ref:`.NET runtime <doc_c_sharp_platforms>` does not support visionOS."
 msgstr ""
+"Проекты, написанные на C#, в настоящее время не поддерживаются в visionOS, "
+"поскольку среда выполнения :ref:`.NET runtime <doc_c_sharp_platforms>` не "
+"поддерживает visionOS."
 
 #: ../../docs/tutorials/export/exporting_for_visionos.rst:27
+#, fuzzy
 msgid "App Role"
-msgstr ""
+msgstr "App Role (?Роль приложения?)"
 
 #: ../../docs/tutorials/export/exporting_for_visionos.rst:31
 msgid ""
 "The **Window** mode (default) presents your game in a flat window, similar "
 "to an iOS app."
 msgstr ""
+"В режиме **Window** (по умолчанию) игра отображается в обычном окне — так "
+"же, как приложение для iOS."
 
 #: ../../docs/tutorials/export/exporting_for_visionos.rst:32
 msgid "The **Immersive** mode presents your game as an XR app."
 msgstr ""
+"В режиме **Immersive** (погружения) ваша игра представлена как XR-приложение."
 
 #: ../../docs/tutorials/export/exporting_for_visionos.rst:34
 #, fuzzy
@@ -89664,6 +89850,11 @@ msgid ""
 "display your game on top of an opaque background and defines a 1.5-meter "
 "boundary around the player."
 msgstr ""
+"Режим погружения **Mixed** (смешанный) отображает вашу игру на движке Godot "
+"поверх окружающего пространства, видимого в режиме сквозного обзора "
+"(passthrough). Режимы погружения **Full** (полный) и **Progressive** "
+"(прогрессивный) отображают игру на непрозрачном фоне и задают вокруг игрока "
+"границы радиусом 1,5 метра."
 
 #: ../../docs/tutorials/export/exporting_for_visionos.rst:45
 msgid ""
@@ -89671,6 +89862,9 @@ msgid ""
 "human-interface-guidelines/immersive-experiences#Immersion-styles>`_ for "
 "more details."
 msgstr ""
+"Более подробную информацию см. в документе Apple `Human Interface Guidelines "
+"<https://developer.apple.com/design/human-interface-guidelines/immersive-"
+"experiences#Immersion-styles>`_."
 
 #: ../../docs/tutorials/export/exporting_for_web.rst:4
 msgid "Exporting for the Web"
@@ -91180,11 +91374,15 @@ msgid ""
 "Export an AAR binary that can be :ref:`embedded within an Android "
 "application <doc_embedding_in_android_projects>`."
 msgstr ""
+"Экспортируйте AAR-файл, который можно :ref:`встроить в Android-приложение "
+"<doc_embedding_in_android_projects>`."
 
 #: ../../docs/tutorials/export/android_gradle_build.rst:14
 msgid ""
 "Modify and customize the Android template project used to export the project."
 msgstr ""
+"Измените и настройте шаблон проекта Android, используемый для экспорта "
+"проекта."
 
 #: ../../docs/tutorials/export/android_gradle_build.rst:15
 #, fuzzy
@@ -91193,18 +91391,17 @@ msgid ""
 msgstr "Добавление внешнего SDK, которые собираются вместе с вашим проектом."
 
 #: ../../docs/tutorials/export/android_gradle_build.rst:17
-#, fuzzy
 msgid ""
 "The native portion of the template (the ``.so`` library included in the "
 "exported binary) remains precompiled. This means that unlike :ref:`compiling "
 "a custom Android export template <doc_compiling_for_android>`, you don't "
 "need to install a C++ toolchain or clone the Godot source code."
 msgstr ""
-"Нативная часть шаблона (включенная в APK библиотека ``.so``) остается "
-"предварительно скомпилированной. Это означает, что в отличие "
-"от :ref:`компиляции пользовательского шаблона экспорта Android "
-"<doc_compiling_for_android>`, вам не нужно устанавливать набор инструментов "
-"C++ или клонировать исходный код Godot."
+"Нативная часть шаблона (библиотека ``.so``, включенная в экспортированный "
+"бинарный файл) остается предварительно скомпилированной. Это означает, что, "
+"в отличие от :ref:`компиляции пользовательского шаблона экспорта для Android "
+"<doc_compiling_for_android>`, вам не нужно устанавливать инструментарий C++ "
+"или клонировать исходный код Godot."
 
 #: ../../docs/tutorials/export/android_gradle_build.rst:22
 #, fuzzy
@@ -91559,6 +91756,10 @@ msgid ""
 "device. Use the port number displayed on the device's wireless debugging UI, "
 "not the pairing code UI which uses a different port."
 msgstr ""
+"Введите команду ``adb connect <ip address>:<port>`` для подключения к "
+"устройству. Используйте номер порта, отображаемый в интерфейсе беспроводной "
+"отладки на устройстве; не используйте данные из интерфейса сопряжения, так "
+"как там используется другой порт."
 
 #: ../../docs/tutorials/export/one-click_deploy.rst:77
 msgid ""
@@ -96489,9 +96690,8 @@ msgstr ""
 "поскольку они изначально не компилируются в файле MO."
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:249
-#, fuzzy
 msgid "Extracting localizable strings from project files"
-msgstr "Извлечение локализуемых строк из файлов GDScript"
+msgstr "Извлечение локализуемых строк из файлов проекта"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:251
 msgid ""
@@ -96519,43 +96719,40 @@ msgid ""
 "In ``.tscn`` or ``.scn`` scene files, these property names are recognized "
 "(``*`` is a wildcard):"
 msgstr ""
+"В файлах сцен ``.tscn`` или ``.scn`` распознаются следующие имена свойств "
+"(``*`` — это подстановочный знак):"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:262
 msgid "``text`` (except in LineEdit, TextEdit, and CodeEdit nodes);"
-msgstr ""
+msgstr "``text`` (за исключением узлов LineEdit, TextEdit и CodeEdit);"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:263
 msgid "``*_text`` (e.g., ``placeholder_text``);"
-msgstr ""
+msgstr "``*_text`` (например, ``placeholder_text``);"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:264
 msgid "``popup/*/text``;"
-msgstr ""
+msgstr "``popup/*/text``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:265
-#, fuzzy
 msgid "``title``;"
-msgstr "``Scale``"
+msgstr "``title``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:266
-#, fuzzy
 msgid "``filters``;"
-msgstr "filter"
+msgstr "``filters``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:267
-#, fuzzy
 msgid "``script``;"
-msgstr "``<description>``"
+msgstr "``script``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:268
-#, fuzzy
 msgid "``item_*/text``;"
-msgstr "``{text}``"
+msgstr "``item_*/text``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:269
-#, fuzzy
 msgid "``accessibility_name``;"
-msgstr "``--accessibility <mode>``"
+msgstr "``accessibility_name``;"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:270
 msgid "``accessibility_description``."
@@ -96569,6 +96766,11 @@ msgid ""
 "If automatic translation is disabled on a node, then no strings will be "
 "extracted for that node."
 msgstr ""
+"Такое поведение определяется свойствами :ref:`Auto Translate "
+"<class_Node_property_auto_translate_mode>` (для узлов Node) и :ref:`Tooltip "
+"Auto Translate <class_Control_property_tooltip_auto_translate_mode>` (для "
+"элементов управления Control). Если для узла отключён автоматический "
+"перевод, то строки из этого узла извлекаться не будут."
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:277
 msgid ""
@@ -96576,6 +96778,9 @@ msgid ""
 "<class_Control_property_translation_context>` property is also followed when "
 "extracting translations from scene files."
 msgstr ""
+"При извлечении переводов из файлов сцен также учитывается свойство "
+":ref:`Translation Context <class_Control_property_translation_context>` "
+"элемента Control."
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:281
 #, fuzzy
@@ -96584,7 +96789,7 @@ msgstr "Типы GDScript"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:283
 msgid "In GDScript files, these patterns are recognized:"
-msgstr ""
+msgstr "В файлах GDScript распознаются следующие шаблоны:"
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:285
 msgid "``tr()``, ``tr_n()``, ``atr()``, and ``atr_n()`` calls;"
@@ -105167,6 +105372,9 @@ msgid ""
 "the :button:`Preview Translation > Pseudolocalization` checkbox in the 2D "
 "editor's :menu:`View` menu:"
 msgstr ""
+"Вы можете предварительно просмотреть псевдолокализацию, не запуская проект; "
+"для этого установите флажок :button:`Preview Translation > "
+"Pseudolocalization` в меню :menu:`View` 2D-редактора:"
 
 #: ../../docs/tutorials/i18n/pseudolocalization.rst:44
 msgid ""
@@ -105174,6 +105382,9 @@ msgid ""
 "available for localization, as they won't be replaced by pseudolocalized "
 "variants."
 msgstr ""
+"Это полезно для быстрого выявления строк в сцене, которые недоступны для "
+"локализации, поскольку они не будут заменены псевдолокализованными "
+"вариантами."
 
 #: ../../docs/tutorials/i18n/pseudolocalization.rst:48
 msgid "Pseudolocalization configurations"
@@ -106814,6 +107025,9 @@ msgid ""
 "Projects created on Godot 4.8 or later have **Ignore Joypad on Unfocused "
 "Application** set to ``true`` by default."
 msgstr ""
+"В проектах, созданных в Godot 4.8 или более поздней версии, для параметра "
+"**Ignore Joypad on Unfocused Application** по умолчанию установлено значение "
+"``true``."
 
 #: ../../docs/tutorials/inputs/controllers_gamepads_joysticks.rst:235
 #, fuzzy
@@ -107360,7 +107574,6 @@ msgid ""
 msgstr "В *Death Stranding* BB можно успокоить, мягко вращая контроллер."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:146
-#, fuzzy
 msgid ""
 "Note that before using the gyroscope's data, we must first *calibrate* it. "
 "This is like how a weighing scale can need calibration to tell it what "
@@ -107370,23 +107583,18 @@ msgid ""
 "values its gyroscope reports when it is actually not moving at all (its "
 "\"bias\"), and uses this information to make its rotation data more accurate."
 msgstr ""
-"Обратите внимание, что перед использованием данных гироскопа мы должны "
-"сначала откалибровать его, "
-"вызвав :ref:`Input.start_joy_motion_sensors_calibration() "
-"<class_Input_method_start_joy_motion_sensors_calibration>` "
-"и :ref:`Input.stop_joy_motion_sensors_calibration() "
-"<class_Input_method_stop_joy_motion_sensors_calibration>`. Это связано с "
-"тем, что современные гироскопы часто нуждаются в калибровке. Это похоже на "
-"то, как весам может потребоваться калибровка, чтобы указать, что такое "
-"\"ноль\". Как и весы, только правильно откалиброванный гироскоп даст точные "
-"показания. Во время калибровки пользователь кладёт контроллер на ровную "
-"поверхность. Затем контроллер определяет, какие значения сообщает его "
-"гироскоп, когда он вообще не движется (его \"смещение\"), и использует эту "
-"информацию для повышения точности данных о вращении."
+"Обратите внимание: прежде чем использовать данные гироскопа, его необходимо "
+"*откалибровать*. Это похоже на то, как весам может потребоваться калибровка, "
+"чтобы они «поняли», где находится «ноль». Как и в случае с весами, только "
+"правильно откалиброванный гироскоп покажет точный результат. Во время "
+"калибровки пользователь кладет контроллер на ровную поверхность. Затем "
+"контроллер определяет, какие значения выдаёт его гироскоп, когда устройство "
+"совершенно неподвижно (так называемое «смещение» (\"bias\")), и использует "
+"эту информацию для повышения точности данных о вращении."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:153
 msgid "Godot supports two approaches to gyroscope calibration:"
-msgstr ""
+msgstr "Godot поддерживает два подхода к калибровке гироскопа:"
 
 #: ../../docs/tutorials/inputs/controller_features.rst:155
 #, fuzzy
@@ -107400,6 +107608,10 @@ msgid ""
 "where the user would have to lay the controller on a flat surface for manual "
 "calibration."
 msgstr ""
+"В Godot 4.8 и более поздних версиях доступна автоматическая калибровка "
+"датчиков, которая включена по умолчанию. Благодаря этому отпадает "
+"необходимость в ручной калибровке, при которой пользователю приходилось "
+"класть контроллер на плоскую поверхность."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:161
 msgid ""
@@ -107408,16 +107620,24 @@ msgid ""
 "automatic calibration is still desirable in some cases. To get the best of "
 "both worlds, you can do this:"
 msgstr ""
+"Автоматическая калибровка — это удобно, но она может быть менее точной, чем "
+"ручная, особенно при медленных или едва заметных движениях. Поэтому в ряде "
+"случаев всё же желательно отключать автоматическую калибровку. Чтобы "
+"воспользоваться преимуществами обоих подходов, можно поступить следующим "
+"образом:"
 
 #: ../../docs/tutorials/inputs/controller_features.rst:166
 msgid "Enable automatic calibration when menus are open."
-msgstr ""
+msgstr "Включить автоматическую калибровку при открытых меню."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:167
 msgid ""
 "Disable automatic calibration at all other times, including during regular "
 "gameplay, so that it never messes with the player's aim while they're aiming."
 msgstr ""
+"Отключите автоматическую калибровку во всех остальных случаях — в том числе "
+"во время обычного игрового процесса, — чтобы она никогда не вмешивалась в "
+"прицеливание игрока в тот момент, когда он целится."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:170
 msgid ""
@@ -107428,17 +107648,21 @@ msgid ""
 "using :ref:`Input.is_joy_motion_sensors_auto_calibration_enabled() "
 "<class_Input_method_is_joy_motion_sensors_auto_calibration_enabled>`."
 msgstr ""
+"Автоматическую калибровку можно включить или отключить с помощью "
+":ref:`Input.set_joy_motion_sensors_auto_calibration_enabled() "
+"<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`, а "
+"проверить, включена ли она, можно посредством "
+":ref:`Input.is_joy_motion_sensors_auto_calibration_enabled() "
+"<class_Input_method_is_joy_motion_sensors_auto_calibration_enabled>`."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:175
-#, fuzzy
 msgid ""
 "The following example rotates an object using a controller's gyroscope "
 "sensor, relying on the default automatic calibration."
 msgstr ""
-"В следующем примере объект вращается с помощью датчика гироскопа "
-"контроллера. Вы также можете ознакомиться с этим примером, взглянув на "
-"документацию :ref:`Input.start_joy_motion_sensors_calibration() "
-"<class_Input_method_start_joy_motion_sensors_calibration>`."
+"В следующем примере объект поворачивается с использованием гироскопического "
+"датчика контроллера; при этом задействуется стандартная автоматическая "
+"калибровка."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:203
 #, fuzzy
@@ -107562,6 +107786,10 @@ msgid ""
 "way to interact with the game. This is mainly used for navigating menus, "
 "controlling in-game cursors, or interacting with maps."
 msgstr ""
+"В играх можно использовать сенсорную панель )touchpad( на некоторых "
+"контроллерах — это дает дополнительный способ взаимодействия с игрой. Чаще "
+"всего она применяется для навигации по меню, управления внутриигровыми "
+"курсорами или работы с картами."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:347
 #, fuzzy
@@ -107573,10 +107801,15 @@ msgid ""
 "In *Deep Rock Galactic*, the touchpad can be swiped in different directions "
 "to change weapons/equipment. You can use it to rotate the 3D map as well."
 msgstr ""
+"В *Deep Rock Galactic* по тачпаду можно проводить пальцем в разных "
+"направлениях, чтобы переключать оружие или снаряжение. Также с его помощью "
+"можно вращать 3D-карту."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:351
 msgid "In *Final Fantasy XIV*, the touchpad can be used as a mouse pad."
 msgstr ""
+"В *Final Fantasy XIV* сенсорную панель можно использовать в качестве коврика "
+"для мыши."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:353
 msgid ""
@@ -107589,6 +107822,16 @@ msgid ""
 "one finger is reported per touchpad (additional fingers will average out the "
 "touch position)."
 msgstr ""
+"Тачпады могут поддерживать мультитач-ввод, при этом максимальное количество "
+"одновременно распознаваемых точек касания зависит от используемого "
+"контроллера. Некоторые устройства могут быть оснащены сразу несколькими "
+"тачпадами. Например, контроллеры DualShock 4, DualSense и DualSense Edge "
+"поддерживают регистрацию двух одновременных точек касания, что позволяет "
+"использовать жесты двумя пальцами — такие как перемещение (панорамирование) "
+"или масштабирование (щипок). В контроллере Steam Controller (2026) "
+"предусмотрены два тачпада, однако каждый из них распознает только одно "
+"касание (если пальцев несколько, система вычисляет среднее значение их "
+"координат)."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:361
 msgid ""
@@ -116124,7 +116367,7 @@ msgstr "Чтобы проверить, является ли пир сервер
 
 #: ../../docs/tutorials/networking/high_level_multiplayer.rst:213
 msgid "Remote procedure calls"
-msgstr "Удалённые вызовы процедур (RPC)"
+msgstr "Удалённые вызовы процедур (remote procedure calls)"
 
 #: ../../docs/tutorials/networking/high_level_multiplayer.rst:215
 msgid ""
@@ -116313,9 +116556,9 @@ msgid ""
 "The function ``multiplayer.get_remote_sender_id()`` can be used to get the "
 "unique id of an rpc sender, when used within the function called by rpc."
 msgstr ""
-"Функцию ``multiplayer.get_remote_sender_id()`` можно использовать для "
-"получения уникального идентификатора отправителя RPC, при использовании "
-"внутри метода, вызванного через RPC."
+"Функцию ``multiplayer.get_remote_sender_id()`` может использоваться для "
+"получения уникального идентификатора отправителя RPC — в том случае, если "
+"это происходит внутри функции, вызываемой через RPC."
 
 #: ../../docs/tutorials/networking/high_level_multiplayer.rst:343
 msgid ""
@@ -116875,10 +117118,12 @@ msgid ""
 "generate a self-signed certificate and tell the client to consider your self-"
 "signed certificate as trusted."
 msgstr ""
-"В большинстве случаев рекомендуется получать сертификат через центр "
-"сертификации, так как этот процесс бесплатен с такими CA как Let's Encrypt. "
-"Однако если использование CA невозможно, вы можете создать самоподписанный "
-"сертификат и вручную добавить его в доверенные на стороне клиента."
+"В большинстве случаев рекомендуется воспользоваться услугами центра "
+"сертификации (certificate authority) — например, Let's Encrypt, который "
+"предоставляет сертификаты бесплатно. Однако, если использование центра "
+"сертификации по какой-либо причине невозможно, можно создать самоподписанный "
+"сертификат (self-signed certificate), а затем настроить клиент так, чтобы он "
+"считал этот сертификат доверенным."
 
 #: ../../docs/tutorials/networking/ssl_certificates.rst:60
 msgid ""
@@ -119422,9 +119667,9 @@ msgstr ""
 "текстур. Чтение текстур — дорогостоящая операция, особенно при чтении "
 "нескольких текстур в одном фрагментном шейдере. Кроме того, следует "
 "учитывать, что фильтрация может ещё больше замедлить процесс (трилинейная "
-"фильтрация между MIP-текстурами и усреднение). Чтение текстур также "
-"потребляет много энергии, что является серьёзной проблемой на мобильных "
-"устройствах."
+"фильтрация между mip-текстурами (mipmaps) и усреднение (averaging)). Чтение "
+"текстур также потребляет много энергии, что является серьёзной проблемой на "
+"мобильных устройствах."
 
 #: ../../docs/tutorials/performance/gpu_optimization.rst:200
 msgid ""
@@ -119578,9 +119823,10 @@ msgid ""
 "for disaster."
 msgstr ""
 "Если вы планируете выпустить игру на нескольких платформах, тестируйте её "
-"*как можно раньше* и *часто* на всех платформах, особенно на мобильных. "
-"Разрабатывать игру для ПК, а в последний момент пытаться портировать её на "
-"мобильные устройства — верный путь к провалу."
+"*как можно раньше* и *часто* на всех платформах, особенно на мобильных "
+"устройствах. Разрабатывать игру для настольного каопьютера, а в последний "
+"момент пытаться портировать её на мобильные устройства — верный путь к "
+"провалу."
 
 #: ../../docs/tutorials/performance/gpu_optimization.rst:272
 msgid ""
@@ -130203,7 +130449,7 @@ msgid ""
 "by ``_get_android_dependencies``"
 msgstr ""
 "Получите URL-адреса репозиториев Maven для зависимостей Android, "
-"предоставленных функцией ``_get_android_dependencies``"
+"предоставленных ``_get_android_dependencies``"
 
 #: ../../docs/tutorials/platform/android/android_plugin.rst:0
 msgid ""
@@ -130886,15 +131132,15 @@ msgstr ""
 "отправки :ref:`signals <doc_signals>` к скриптам встроенного проекта Godot."
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:120
-#, fuzzy
 msgid ""
 "The runtime ``GodotPlugin`` can also be used by the embedded Godot project "
 "scripts to access methods from the host Android project. For more "
 "information, see :ref:`Godot Android plugins <doc_android_plugin>`."
 msgstr ""
-"``GodotPlugin`` среды выполнения также может использоваться логикой "
-"``gdscript`` для доступа к методам JVM. Подробнее см. в разделе :ref:`Godot "
-"Android plugins <doc_android_plugin>`."
+"Встроенный скрипт проекта Godot также может использовать плагин среды "
+"выполнения ``GodotPlugin`` для доступа к методам из основного проекта "
+"Android. Подробнее см. в разделе :ref:`Godot Android plugins "
+"<doc_android_plugin>`."
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:122
 msgid "Add any additional logic that will be used by your application"
@@ -130961,9 +131207,8 @@ msgstr ""
 "Android-Samples/tree/master/apps/gltf_viewer/src/main/assets>`_"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:150
-#, fuzzy
 msgid "Configure the project settings:"
-msgstr "Включение настройки проекта"
+msgstr "Настройте параметры проекта (project settings):"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:152
 #, fuzzy
@@ -130990,9 +131235,8 @@ msgstr ""
 "vram-compression-import-etc2-astc>`_ установлено в значение `true`"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:155
-#, fuzzy
 msgid "Configure the project Android export preset:"
-msgstr "Настройка проекта Godot по своему усмотрению"
+msgstr "Настройте пресет экспорта проекта для Android:"
 
 #: ../../docs/tutorials/platform/android/embedding_in_android_projects.rst:157
 #, fuzzy
@@ -132360,9 +132604,8 @@ msgid ""
 msgstr "А вот более полный пример того, как загрузить ранее сохраненный файл:"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:11
-#, fuzzy
 msgid "Web export JavaScript reference"
-msgstr "Справочник по GDScript"
+msgstr "Справочник по JavaScript для веб-экспорта"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:13
 msgid ""
@@ -132471,11 +132714,10 @@ msgstr ""
 "majorVersion=1 ]* **)**"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:36
-#, fuzzy
 msgid ":js:attr:`isFetchAvailable <Engine.isFetchAvailable>` **(** **)**"
 msgstr ""
-":js:attr:`isWebGLAvailable <Engine.isWebGLAvailable>` **(** *[ номер "
-"majorVersion=1 ]* **)**"
+":js:attr:`isFetchAvailable <Engine.isFetchAvailable>` **(** **)** (Доступен "
+"ли Fetch?)"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:38
 #, fuzzy
@@ -132489,22 +132731,20 @@ msgid ""
 msgstr ":js:attr:`unload <Engine.unload>` **(** **)**"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:42
-#, fuzzy
 msgid ""
 ":js:attr:`isSharedArrayBufferAvailable "
 "<Engine.isSharedArrayBufferAvailable>` **(** **)**"
 msgstr ""
-":js:attr:`isWebGLAvailable <Engine.isWebGLAvailable>` **(** *[ номер "
-"majorVersion=1 ]* **)**"
+":js:attr:`isSharedArrayBufferAvailable <Engine.isSharedArrayBufferAvailable>"
+"` **(** **)**"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:44
-#, fuzzy
 msgid ""
 ":js:attr:`isAudioWorkletAvailable <Engine.isAudioWorkletAvailable>` **(** "
 "**)**"
 msgstr ""
-":js:attr:`isWebGLAvailable <Engine.isWebGLAvailable>` **(** *[ номер "
-"majorVersion=1 ]* **)**"
+":js:attr:`isAudioWorkletAvailable <Engine.isAudioWorkletAvailable>` **(** **)"
+"**"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:46
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:173
@@ -139313,8 +139553,8 @@ msgid ""
 "mipmaps will increase memory usage which can be an issue on low-end mobile "
 "devices."
 msgstr ""
-"Чтобы решить эту проблему, можно :ref:`enable mipmaps "
-"<doc_importing_images_mipmaps>` для всех 2D-текстур. Однако включение MIP-"
+"Чтобы решить эту проблему, можно :ref:`включить mipmaps "
+"<doc_importing_images_mipmaps>` для всех 2D-текстур. Однако включение mip-"
 "текстур увеличит потребление памяти, что может стать проблемой на недорогих "
 "мобильных устройствах."
 
@@ -140960,9 +141200,8 @@ msgid "LOD level"
 msgstr ""
 
 #: ../../docs/tutorials/rendering/texture_streaming.rst:74
-#, fuzzy
 msgid "Size of a 4096² texture"
-msgstr "Получает размер текстуры."
+msgstr "Размер текстуры 4096²"
 
 #: ../../docs/tutorials/rendering/texture_streaming.rst:76
 #, fuzzy
@@ -140994,9 +141233,8 @@ msgid "…"
 msgstr ""
 
 #: ../../docs/tutorials/rendering/texture_streaming.rst:88
-#, fuzzy
 msgid "1×1 (lowest supported)"
-msgstr "❌ Не поддерживается."
+msgstr "1×1 (минимально поддерживаемый)"
 
 #: ../../docs/tutorials/rendering/texture_streaming.rst:91
 msgid "Two limits control the range a texture may use:"
@@ -142654,7 +142892,8 @@ msgstr "NAN"
 msgid ""
 "NaN (Not a Number) constant. Used as an impossible result from calculations."
 msgstr ""
-"Константа NAN (не число). Используется как невозможный результат вычислений."
+"Константа NaN (Not a Number - не число). Используется как невозможный "
+"результат вычислений."
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:222
 #: ../../docs/tutorials/shaders/shader_reference/shading_language.rst:496
@@ -151923,7 +152162,7 @@ msgstr "MonоDevelop"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_basics.rst:74
 msgid "Visual Studio for Mac"
-msgstr "Visual Studio для MacOS"
+msgstr "Visual Studio для Mac"
 
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_basics.rst:77
 msgid "See the following sections for how to configure an external editor:"
@@ -164110,12 +164349,13 @@ msgid ""
 "(1,000 per second), and the second measures in microseconds (1,000,000 per "
 "second)."
 msgstr ""
-"Вы можете сузить диапазон измерений, вручную подсчитывая тики во время "
-"выполнения кода с использованием временных функций. Эти две функции являются "
-"частью объекта класса ``Time``. Это :ref:`get_ticks_msec() "
-"<class_time_method_get_ticks_msec>` и :ref:`get_ticks_usec() "
-"<class_time_method_get_ticks_usec>`. Первая измеряет в миллисекундах (1 000 "
-"в секунду), а вторая — в микросекундах (1 000 000 в секунду)."
+"Вы можете уточнить результат измерения, вручную подсчитав количество тактов "
+"во время выполнения кода — для этого можно воспользоваться вспомогательными "
+"временными функциями. Эти две функции являются частью объекта класса "
+"``Time``. Это :ref:`get_ticks_msec() <class_time_method_get_ticks_msec>` и "
+":ref:`get_ticks_usec() <class_time_method_get_ticks_usec>`. Первая измеряет "
+"в миллисекундах (1,000 в секунду), а вторая — в микросекундах (1,000,000 в "
+"секунду)."
 
 #: ../../docs/tutorials/scripting/debug/the_profiler.rst:139
 msgid ""
@@ -167222,10 +167462,11 @@ msgid ""
 "containers**. They don't do anything on their own: instead, nodes use the "
 "data contained in resources."
 msgstr ""
-"*Узлы* дают вам функциональность: они рисуют спрайты, 3D модели, моделируют "
-"физику, организовывают UI и т.д. **Ресурсы** являются **контейнерами "
-"данных**. Они ничего не делают сами по себе: вместо этого узлы используют "
-"данные, содержащиеся в ресурсах."
+"*Nodes (узлы)* предоставляют функциональные возможности: они отрисовывают "
+"спрайты и 3D-модели, моделируют физические процессы, выстраивают "
+"пользовательские интерфейсы и т. д. **Resources (ресурсы)** являются **data "
+"containers (контейнерами данных)**. Сами по себе они ничего не делают; "
+"вместо этого узлы используют данные, содержащиеся в ресурсах."
 
 #: ../../docs/tutorials/scripting/resources.rst:19
 msgid ""
@@ -175173,7 +175414,7 @@ msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2280
 msgid "Performs a texture read at custom mipmap."
-msgstr "Выполняет чтение текстуры в пользовательском MIP-текстуре."
+msgstr "Выполняет чтение текстуры в пользовательском mipmap."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:0
 msgid ""
@@ -175719,7 +175960,7 @@ msgid ""
 msgstr ""
 "Выполняет выборку текселей из текстуры, привязанной к ``s`` в координате "
 "текстуры ``p``. Необязательное смещение, указанное в ``bias``, включается в "
-"вычисление уровня детализации, используемое для выбора MIP-карт для выборки."
+"вычисление уровня детализации, используемое для выбора mip-карт для выборки."
 
 #: ../../docs/tutorials/shaders/shader_reference/shader_functions.rst:2513
 msgid ""
@@ -185214,10 +185455,10 @@ msgid ""
 "calculate the blurred texture for you."
 msgstr ""
 "Здесь используется ``textureLod``, поскольку мы хотим читать только из "
-"нижней MIP-карты. Если вы хотите читать из размытой версии текстуры, можно "
-"увеличить третий аргумент до ``textureLod`` и изменить подсказку "
-"``filter_nearest`` на ``filter_nearest_mipmap`` (или любой другой фильтр с "
-"поддержкой MIP-карт). При использовании фильтра с MIP-картами Godot "
+"нижней mip-карты (mipmap). Если вы хотите читать из размытой версии "
+"текстуры, можно увеличить третий аргумент до ``textureLod`` и изменить "
+"подсказку ``filter_nearest`` на ``filter_nearest_mipmap`` (или любой другой "
+"фильтр с поддержкой mip-карт). При использовании фильтра с mip-картами Godot "
 "автоматически рассчитает размытую текстуру."
 
 #: ../../docs/tutorials/shaders/screen-reading_shaders.rst:49
@@ -190458,7 +190699,7 @@ msgid ""
 "appearance."
 msgstr ""
 "После выбора шрифта в панели FileSystem (Файловая система), вы можете "
-"включить **MIP-карты** в панели импорта, чтобы улучшить отображение "
+"включить **Mipmaps** в панели импорта, чтобы улучшить отображение "
 "уменьшенных шрифтов."
 
 #: ../../docs/tutorials/ui/gui_using_fonts.rst:346
@@ -195101,14 +195342,12 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/ui/creating_applications.rst:394
-#, fuzzy
 msgid ""
 "On Linux, you can use the ``notify-send`` command line utility to send "
 "desktop notifications:"
 msgstr ""
-"Однако в macOS и Linux вы можете использовать утилиты командной строки "
-"``osascript`` и ``notify-send`` соответственно для отправки уведомлений "
-"рабочего стола:"
+"В Linux для отправки уведомлений на рабочий стол можно использовать утилиту "
+"командной строки ``notify-send``:"
 
 #: ../../docs/tutorials/ui/creating_applications.rst:412
 msgid ""
@@ -195651,9 +195890,9 @@ msgid ""
 "theming and are seen as native operating system windows."
 msgstr ""
 "Отключите :ref:`display/window/subwindows/embed_subwindows "
-"<class_ProjectSettings_property_display/window/subwindows/"
-"embed_subwindows>`, чтобы дополнительные окна использовали оформление "
-"операционной системы и воспринимались как нативные окна ОС."
+"<class_ProjectSettings_property_display/window/subwindows/embed_subwindows>"
+"`, чтобы дополнительные окна использовали темы операционной системы и "
+"воспринимались как собственные окна системы."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:693
 msgid ""
@@ -204015,9 +204254,8 @@ msgid "Color(0, 0, 0, 0)"
 msgstr "(0, 0, 0)"
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:55
-#, fuzzy
 msgid "Passthrough"
-msgstr "AR / Сквозная передача"
+msgstr "Passthrough (Сквозная передача)"
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:57
 #, fuzzy
@@ -204034,9 +204272,8 @@ msgid "Color(0, 0, 0, 0.9)"
 msgstr "``Color(1, 1, 1, 1)``"
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:59
-#, fuzzy
 msgid "Dimmed Passthrough"
-msgstr "AR / Сквозная передача"
+msgstr "Dimmed Passthrough (Затемнённый сквозной режим)"
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:61
 msgid "Color(0.5, 0.25, 0, 0.5)"
@@ -204047,9 +204284,8 @@ msgid "Orange semi-transparent"
 msgstr ""
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:63
-#, fuzzy
 msgid "Color(1.0, 0.5, 0, 0)"
-msgstr "``Color(1, 1, 1, 1)``"
+msgstr "Color(1.0, 0.5, 0, 0)"
 
 #: ../../docs/tutorials/xr/visionos_intro.rst:63
 #, fuzzy
@@ -206825,7 +207061,7 @@ msgstr "Nil (можно хранить только ``null``)"
 #: ../../docs/engine_details/architecture/variant_class.rst:59
 #: ../../docs/engine_details/architecture/variant_class.rst:107
 msgid "Nullable type"
-msgstr "Тип, допускающий значение NULL"
+msgstr "Nullable type (Допускающий значение null тип)"
 
 #: ../../docs/engine_details/architecture/variant_class.rst:61
 msgid ":ref:`class_bool`"
@@ -216533,10 +216769,11 @@ msgid ""
 msgstr ""
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:95
-#, fuzzy
 msgid ""
 "Within the Godot Editor export window, create a new Android export preset."
-msgstr "В окне ``Export`` создайте ``Android export preset``"
+msgstr ""
+"В окне экспорта редактора Godot создайте новый пресет для экспорта под "
+"Android."
 
 #: ../../docs/engine_details/development/configuring_an_ide/android_studio.rst:96
 msgid ""
