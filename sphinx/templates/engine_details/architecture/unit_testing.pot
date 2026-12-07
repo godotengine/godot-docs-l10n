@@ -536,3 +536,11 @@ msgstr ""
 #: ../../docs/engine_details/architecture/unit_testing.rst:450
 msgid "If your test case requires that there is no ``test()`` function present inside the script file, you can disable the runtime section of the test by naming the script file so that it matches the pattern ``*.notest.gd``. For example, \"test_empty_file.notest.gd\"."
 msgstr ""
+
+#: ../../docs/engine_details/architecture/unit_testing.rst:457
+msgid "By default, GDScript tests suppress the ``UNTYPED_DECLARATION`` and ``INFERRED_DECLARATION`` warnings. Add the comments ``# enable UNTYPED_DECLARATION`` and/or ``# enable INFERRED_DECLARATION`` to the GDScript test file to enable the corresponding warning(s) for that test."
+msgstr ""
+
+#: ../../docs/engine_details/architecture/unit_testing.rst:461
+msgid "In general, GDScript tests should not use statically-typed variables. Only enable static typing warnings if you are specifically testing them."
+msgstr ""

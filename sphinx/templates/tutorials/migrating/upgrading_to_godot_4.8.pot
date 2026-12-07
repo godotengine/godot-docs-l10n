@@ -1,0 +1,437 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2014-present Juan Linietsky, Ariel Manzur and the Godot community (CC BY 3.0)
+# This file is distributed under the same license as the Godot Engine package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:4
+msgid "Upgrading from Godot 4.7 to Godot 4.8"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:6
+msgid "For most games and apps made with 4.7 it should be relatively safe to migrate to 4.8. This page intends to cover everything you need to pay attention to when migrating your project."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:11
+msgid "Breaking changes"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:13
+msgid "If you are migrating from 4.7 to 4.8, the breaking changes listed here might affect you. Changes are grouped by areas/systems."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:16
+msgid "This article indicates whether each breaking change affects GDScript and whether the C# breaking change is *binary compatible* or *source compatible*:"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:19
+msgid "**Binary compatible** - Existing binaries will load and execute successfully without recompilation, and the runtime behavior won't change."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:21
+msgid "**Source compatible** - Source code will compile successfully without changes when upgrading Godot."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:25
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:180
+msgid "GDScript"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
+msgid "Change"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
+msgid "GDScript Compatible"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
+msgid "C# Binary Compatible"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
+msgid "C# Source Compatible"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
+msgid "Introduced"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:30
+msgid "**GDScriptTextDocument**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:31
+msgid "Method ``codeLens`` removed"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:31
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:32
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:33
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:49
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:51
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:52
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:72
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:109
+msgid "|❌|"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:31
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:32
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:33
+msgid "`GH-114533`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:32
+msgid "Method ``colorPresentation`` removed"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:33
+msgid "Method ``foldingRange`` removed"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:38
+msgid "The methods were stubs that were never implemented, so they were removed."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:41
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:143
+msgid "Rendering"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:46
+msgid "**DisplayServer**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:47
+msgid "Method ``get_display_cutouts`` adds new ``screen`` optional parameter"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:47
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:48
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:49
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:53
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:54
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:58
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:72
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:74
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:75
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:99
+msgid "|✔️|"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:47
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:48
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:51
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:52
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:53
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:54
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:58
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:74
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:75
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:99
+msgid "|✔️ with compat|"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:47
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:48
+msgid "`GH-119196`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:48
+msgid "Method ``get_display_safe_area`` adds new ``screen`` optional parameter"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:49
+msgid "Signal ``orientation_changed`` changes ``orientation`` parameter type from ``int`` to ``DisplayServer.SensorOrientation``"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:49
+msgid "`GH-121895`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:50
+msgid "**Image**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:51
+msgid "Method ``compress`` replaces parameter ``astc_format`` with ``profile``"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:51
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:52
+msgid "`GH-115003`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:52
+msgid "Method ``compress_from_channels`` replaces parameter ``astc_format`` with ``profile``"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:53
+msgid "Method ``generate_mipmaps`` adds new ``preserve_alpha_test_coverage`` optional parameter"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:53
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:54
+msgid "`GH-104289`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:54
+msgid "Method ``generate_mipmaps`` adds new ``alpha_test_threshold`` optional parameter"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:55
+msgid "**MovieWriter**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:56
+msgid "Method ``_write_frame`` changes ``audio_frame_block`` parameter type from ``const void*`` to ``const int32_t*``"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:56
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:85
+msgid "N/A"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:56
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:85
+msgid "`GH-120749`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:57
+msgid "**RenderingDevice**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:58
+msgid "Method ``texture_create_shared_from_slice`` adds new ``layers`` optional parameter"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:58
+msgid "`GH-121937`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:63
+msgid "The method ``_write_frame`` has pointer parameters so it's not exposed to scripting."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:66
+msgid "Animation"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:71
+msgid "**AnimationNodeBlendSpace2D**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:72
+msgid "Property ``triangles`` removed"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:72
+msgid "`GH-121318`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:73
+msgid "**Skeleton3D**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:74
+msgid "Method ``reset_bone_pose`` adds a new ``reset_bone_skin_scale`` optional parameter"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:74
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:75
+msgid "`GH-120609`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:75
+msgid "Method ``reset_bone_poses`` adds a new ``reset_bone_skin_scale`` optional parameter"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:79
+msgid "Audio"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:84
+msgid "**AudioEffectInstance**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:85
+msgid "Method ``_process`` changes ``src_buffer`` parameter type from ``const void*`` to ``const AudioFrame*``"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:90
+msgid "The method ``_process`` has pointer parameters so it's not exposed to scripting."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:93
+msgid "XR"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:98
+msgid "**OpenXRSpatialEntityExtension**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:99
+msgid "Method ``create_spatial_context`` adds a new ``failed_callback`` optional parameter"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:99
+msgid "`GH-121123`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:103
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:198
+msgid "Editor"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:108
+msgid "**ScriptEditor**"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:109
+msgid "Type ``ScriptEditor`` changes inheritance from ``PanelContainer`` to ``EditorDock``"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:109
+msgid "`GH-113051`_"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:113
+msgid "Behavior changes"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:116
+msgid "Core"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:120
+msgid "The method ``ClassDB.can_instantiate`` no longer considers names of global class scripts (`GH-123379`_). Users that need to check for global class scripts can use ``ProjectSettings.get_global_class_list``."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:124
+msgid "GDExtension"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:128
+msgid "GDExtension classes are no longer allowed to shadow superclasses' members (i.e. register one of the same name without using ``GDVIRTUAL``) (`GH-122751`_). This was never fully supported. Shadowing in 4.7 and earlier worked in some cases by accident, but not in other cases. Affected cases will result in an error like \"Object 'X' already has member 'Y'\". GDExtension authors are advised to use ``GDVIRTUAL`` when supported, or choose another member name if not."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:135
+msgid "3D"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:139
+msgid "The undocumented ``Node3D._enter_world`` and ``Node3D._exit_world`` callbacks have been removed (`GH-111504`_). Users should use ``NOTIFICATION_ENTER_WORLD`` and ``NOTIFICATION_EXIT_WORLD`` instead."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:147
+msgid "The depth buffer is now only resolved after the transparent pass when ``access_resolved_depth`` is true (`GH-124378`_)."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:151
+msgid "Input"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:155
+msgid "There is now a built-in keyboard shortcut to toggle fullscreen in a project, set to :kbd:`Alt + Enter` by default (as well as :kbd:`Ctrl + Cmd + F` on macOS) (`GH-39708`_). This shortcut can be modified or removed in the Project Settings' :ui:`Input Map` tab by enabling the :button:`Show Built-in Actions`: toggle in the top-right corner and editing the ``ui_toggle_fullscreen`` action."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:161
+msgid "When upgrading, remove custom fullscreen toggle implementations and change the binding of the ``ui_toggle_fullscreen`` action in the Input Map instead if other shortcuts such as :kbd:`F11` are desired. Alternatively, disable ``display/window/size/enable_toggle_fullscreen_shortcut`` in the Project Settings to disable the built-in fullscreen toggle."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:169
+msgid ":ref:`Gamepad gyro input <doc_controller_features>` now supports automatic calibration, which is enabled by default (`GH-121487`_). If your project has manual calibration implemented, it will still function, but automatic calibration will resume once the manual calibration process is completed. This can affect how gyro inputs are interpreted by your project."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:175
+msgid "To disable automatic gyro calibration, call :ref:`Input.set_joy_motion_sensors_auto_calibration_enabled() <class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>` with the gamepad ID and ``false`` as parameters."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:184
+msgid "GDScripts now explicitly disallow inheriting from their own inner classes (`GH-121171`_). The previous behavior added complexity and resulted in confusing bugs, so now users get a clear error message instead. Users with a valid use case may use inheritance by path (``extends \"res://some_other_script\"``)."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:190
+msgid ".NET/C#"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:194
+msgid "The new minimum required .NET version is 10.0. This change will also require upgrading from Visual Studio 2022 to Visual Studio 2026 (`GH-123738`_)."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:202
+msgid "Main screens are now docks (`GH-113051`_). While compatibility code exists to ensure that old main screen plugins still work, they will only work if the plugin implements main screen in the most standard way. There are some edge cases that aren't supported, e.g. when a control isn't added to the main screen in the same frame as the plugin enters the tree."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:207
+msgid "The method ``EditorInterface.get_editor_main_screen`` is now deprecated and doesn't function the same way as before. Now, it no longer returns a real main screen."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:210
+msgid "As a result of this change, the :button:`Make Floating` functionality of the script editor now uses the dock system, accessible through a right mouse button click on the :ui:`Script tab`."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:214
+msgid "Android"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:218
+msgid "The directory structure of ``res://android/build`` has changed (`GH-123574`_). ``GodotApp.java`` has been moved to ``res://android/build/dataLib/src/main/java/com/godot/game/GodotApp.java`` and ``res://android/build/res`` has been moved to ``res://android/build/dataLib/src/main/res``."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:223
+msgid "Changed defaults"
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:225
+msgid "The following default values have been changed. If your project uses any of these properties with their default value, you can achieve a similar behavior to the previous version by manually setting the values to match the old defaults."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:231
+msgid "The default GUI focus strategy in **newly created** projects is set to a new option called **Balloon** (`GH-120631`_). This aims to improve the consistency of keyboard/controller navigation depending on neighboring controls' position. This can lead to different focus behavior in some cases. This can be changed in the Project Settings under ``gui/common/auto_focus_strategy``."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:238
+msgid "Gamepad input is now ignored on unfocused windows by default for **newly created** projects (`GH-120399`_). This aims to avoid accidental inputs that are performed when the project is unfocused, as controller input is normally sent to all windows by the operating system (unlike keyboard/mouse input). This can be changed in the Project Settings under ``input_devices/joypads/ignore_joypad_on_unfocused_application``."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:245
+msgid "Multi-bounce ambient occlusion is enabled by default for **newly created** projects (`GH-115426`_). This affects the appearance of 3D projects in Forward+ with SSAO enabled or when ambient occlusion maps are used. This can be changed in the Project Settings under ``rendering/lights_and_shadows/multi_bounce_occlusion/enabled``."
+msgstr ""
