@@ -463,7 +463,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine latest\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot-docs-l10n\n"
-"POT-Creation-Date: 2026-12-03 17:01+0100\n"
+"POT-Creation-Date: 2026-12-07 17:55+0100\n"
 "PO-Revision-Date: 2026-12-07 14:08+0000\n"
 "Last-Translator: Deniil <bug@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/godot-engine/"
@@ -1164,6 +1164,8 @@ msgstr ""
 #: ../../docs/tutorials/editor/external_editor.rst:43
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:127
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:161
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:103
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:198
 #: ../../docs/engine_details/development/compiling/compiling_with_dotnet.rst:204
 msgid "Editor"
 msgstr "Редактор"
@@ -1392,6 +1394,8 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:282
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:95
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:197
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:41
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:143
 #: ../../docs/tutorials/2d/index.rst:26
 #: ../../docs/tutorials/2d/using_tilemaps.rst:58
 #: ../../docs/tutorials/3d/index.rst:18
@@ -2527,8 +2531,8 @@ msgid ""
 "<doc_importing_images_mipmaps_preserve_alpha_test_coverage>`, which prevents "
 "objects from becoming more transparent than intended at a distance."
 msgstr ""
-"При создании mipmaps для текстур с прозрачностью можно дополнительно "
-":ref:`сохранить покрытие альфа-теста при импорте "
+"При создании mipmaps для текстур с прозрачностью можно "
+"дополнительно :ref:`сохранить покрытие альфа-теста при импорте "
 "<doc_importing_images_mipmaps_preserve_alpha_test_coverage>` — это "
 "предотвращает чрезмерную прозрачность объектов при их удалении от камеры."
 
@@ -2872,8 +2876,8 @@ msgid ""
 "Over 100 common math helper methods in :ref:`class_@GlobalScope`, tailored "
 "for game development."
 msgstr ""
-"Более 100 часто используемых вспомогательных математических методов в "
-":ref:`class_@GlobalScope`, разработанных специально для разработки игр."
+"Более 100 часто используемых вспомогательных математических методов "
+"в :ref:`class_@GlobalScope`, разработанных специально для разработки игр."
 
 #: ../../docs/about/list_of_features.rst:532
 msgid ":ref:`Random number generation <doc_random_number_generation>`."
@@ -3012,6 +3016,7 @@ msgstr ""
 #: ../../docs/about/docs_changelog.rst:415
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.3.rst:150
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:139
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:79
 #: ../../docs/tutorials/audio/index.rst:4
 #: ../../docs/tutorials/export/exporting_for_web.rst:275
 msgid "Audio"
@@ -3203,6 +3208,7 @@ msgstr ""
 #: ../../docs/about/docs_changelog.rst:35
 #: ../../docs/about/docs_changelog.rst:361
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:251
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:151
 #: ../../docs/tutorials/rendering/viewports.rst:39
 #: ../../docs/tutorials/ui/custom_gui_controls.rst:112
 msgid "Input"
@@ -3968,6 +3974,7 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:113
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:182
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:299
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:66
 #: ../../docs/tutorials/2d/particle_process_material_2d.rst:178
 #: ../../docs/tutorials/2d/custom_drawing_in_2d.rst:718
 #: ../../docs/tutorials/3d/particles/process_material_properties.rst:322
@@ -5085,6 +5092,7 @@ msgstr "**Для экспорта ваших игр:**"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.3.rst:328
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.4.rst:202
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:172
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:214
 #: ../../docs/tutorials/export/one-click_deploy.rst:111
 #: ../../docs/tutorials/inputs/controllers_gamepads_joysticks.rst:369
 #: ../../docs/tutorials/platform/android/index.rst:4
@@ -7480,6 +7488,7 @@ msgstr ":ref:`doc_engine_compilation_configuration_editor`"
 #: ../../docs/about/docs_changelog.rst:64
 #: ../../docs/about/docs_changelog.rst:151
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.3.rst:25
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:124
 #: ../../docs/engine_details/development/compiling/compiling_for_web.rst:85
 msgid "GDExtension"
 msgstr "GDExtension"
@@ -7522,6 +7531,7 @@ msgstr ":ref:`doc_introduction_to_2d`"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:52
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:267
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:51
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:135
 #: ../../docs/tutorials/3d/index.rst:4
 #: ../../docs/tutorials/performance/index.rst:75
 msgid "3D"
@@ -7653,6 +7663,7 @@ msgstr ":ref:`doc_compositor`"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.3.rst:198
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:146
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:149
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:93
 #: ../../docs/tutorials/rendering/renderers.rst:156
 #: ../../docs/tutorials/xr/index.rst:4
 msgid "XR"
@@ -7910,6 +7921,8 @@ msgstr "Новые страницы с версии 3.3"
 #: ../../docs/getting_started/step_by_step/scripting_languages.rst:57
 #: ../../docs/getting_started/first_2d_game/01.project_setup.rst:15
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:262
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:25
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:180
 #: ../../docs/tutorials/performance/cpu_optimization.rst:171
 #: ../../docs/tutorials/scripting/gdscript/index.rst:6
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:49
@@ -26744,7 +26757,7 @@ msgstr ""
 #: ../../docs/tutorials/export/exporting_for_web.rst:221
 #: ../../docs/tutorials/performance/general_optimization.rst:78
 #: ../../docs/tutorials/physics/large_world_coordinates.rst:222
-#: ../../docs/tutorials/rendering/texture_streaming.rst:328
+#: ../../docs/tutorials/rendering/texture_streaming.rst:349
 #: ../../docs/tutorials/xr/xr_full_screen_effects.rst:67
 msgid "Limitations"
 msgstr "Ограничения"
@@ -32454,6 +32467,7 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:11
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:11
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:11
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:11
 msgid "Breaking changes"
 msgstr "Изменения ломающие обратную совместимость"
 
@@ -32485,6 +32499,7 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:27
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:16
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:16
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:16
 msgid ""
 "This article indicates whether each breaking change affects GDScript and "
 "whether the C# breaking change is *binary compatible* or *source compatible*:"
@@ -32497,6 +32512,7 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.2.rst:46
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.3.rst:19
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:19
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:19
 msgid ""
 "**Binary compatible** - Existing binaries will load and execute successfully "
 "without recompilation, and the runtime behavior won't change."
@@ -32512,6 +32528,7 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:32
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:21
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:21
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:21
 msgid ""
 "**Source compatible** - Source code will compile successfully without "
 "changes when upgrading Godot."
@@ -32530,6 +32547,7 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:187
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:25
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:309
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:116
 #: ../../docs/engine_details/architecture/godot_architecture_diagram.rst:41
 msgid "Core"
 msgstr "Ядро"
@@ -32595,6 +32613,12 @@ msgstr "Ядро"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:142
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:152
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:164
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
 msgid "Change"
 msgstr "Изменение"
 
@@ -32658,6 +32682,12 @@ msgstr "Изменение"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:142
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:152
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:164
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
 msgid "GDScript Compatible"
 msgstr "Совместимо с GDScript"
 
@@ -32721,6 +32751,12 @@ msgstr "Совместимо с GDScript"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:142
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:152
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:164
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
 msgid "C# Binary Compatible"
 msgstr "Совместимо с бинарным кодом C#"
 
@@ -32784,6 +32820,12 @@ msgstr "Совместимо с бинарным кодом C#"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:142
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:152
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:164
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
 msgid "C# Source Compatible"
 msgstr "Совместимо с исходным кодом C#"
 
@@ -32851,6 +32893,12 @@ msgstr "Совместимо с исходным кодом C#"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:142
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:152
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:164
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:28
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:44
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:69
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:82
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:96
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:106
 msgid "Introduced"
 msgstr "Введено в"
 
@@ -33208,6 +33256,16 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:171
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:172
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:173
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:47
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:48
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:49
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:53
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:54
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:58
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:72
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:74
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:75
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:99
 msgid "|✔️|"
 msgstr "|✔️|"
 
@@ -33412,6 +33470,14 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:172
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:173
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:175
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:31
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:32
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:33
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:49
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:51
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:52
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:72
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:109
 msgid "|❌|"
 msgstr "|❌|"
 
@@ -33622,6 +33688,16 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:123
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:133
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:157
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:47
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:48
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:51
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:52
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:53
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:54
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:58
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:74
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:75
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:99
 msgid "|✔️ with compat|"
 msgstr "|✔️ with compat|"
 
@@ -33893,6 +33969,7 @@ msgstr ""
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.3.rst:93
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.4.rst:117
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:57
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:57
 msgid "**RenderingDevice**"
 msgstr "**RenderingDevice**"
 
@@ -34118,6 +34195,7 @@ msgstr "**EditorUndoRedoManager**"
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:189
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:169
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:179
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:113
 msgid "Behavior changes"
 msgstr "Изменения в поведении"
 
@@ -35201,6 +35279,7 @@ msgid "`GH-86687`_"
 msgstr "`GH-86687`_"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.3.rst:54
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:73
 msgid "**Skeleton3D**"
 msgstr "**Skeleton3D** (Скелет3D)"
 
@@ -36630,6 +36709,7 @@ msgstr "`GH-76560`_"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.5.rst:54
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:72
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:46
 msgid "**DisplayServer**"
 msgstr "**DisplayServer**"
 
@@ -37723,6 +37803,8 @@ msgstr ""
 "параметр ``xr_version``"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:118
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:56
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:85
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:207
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:208
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:258
@@ -38109,6 +38191,7 @@ msgstr ""
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.6.rst:251
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:284
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:223
 msgid "Changed defaults"
 msgstr "Изменённые значения по умолчанию"
 
@@ -38277,7 +38360,7 @@ msgstr "2"
 #: ../../docs/tutorials/io/binary_serialization_api.rst:49
 #: ../../docs/tutorials/io/binary_serialization_api.rst:496
 #: ../../docs/tutorials/rendering/texture_streaming.rst:78
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1018
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1026
 #: ../../docs/tutorials/xr/xr_action_map.rst:140
 #: ../../docs/tutorials/xr/xr_action_map.rst:230
 msgid "1"
@@ -38591,6 +38674,7 @@ msgid "`GH-119367`_"
 msgstr "`GH-119367`_"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:100
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:50
 msgid "**Image**"
 msgstr "**Image**"
 
@@ -38676,6 +38760,7 @@ msgid "`GH-110369`_"
 msgstr "`GH-110369`_"
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:122
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:71
 msgid "**AnimationNodeBlendSpace2D**"
 msgstr "**AnimationNodeBlendSpace2D**"
 
@@ -38988,6 +39073,7 @@ msgstr ""
 "macOS 10.13 (High Sierra) до macOS 11 (Big Sur)."
 
 #: ../../docs/tutorials/migrating/upgrading_to_godot_4.7.rst:286
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:225
 msgid ""
 "The following default values have been changed. If your project uses any of "
 "these properties with their default value, you can achieve a similar "
@@ -39089,6 +39175,418 @@ msgstr "Свойство ``hinting``"
 #: ../../docs/tutorials/xr/xr_action_map.rst:240
 msgid "3"
 msgstr "3"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:4
+#, fuzzy
+msgid "Upgrading from Godot 4.7 to Godot 4.8"
+msgstr "Обновление с Godot 4.6 до Godot 4.7"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:6
+#, fuzzy
+msgid ""
+"For most games and apps made with 4.7 it should be relatively safe to "
+"migrate to 4.8. This page intends to cover everything you need to pay "
+"attention to when migrating your project."
+msgstr ""
+"Для большинства игр и приложений, созданных на Godot версии 4.6, переход на "
+"версию 4.7 должен пройти относительно безопасно. На этой странице собрана "
+"информация обо всем, на что следует обратить внимание при переносе вашего "
+"проекта."
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:13
+#, fuzzy
+msgid ""
+"If you are migrating from 4.7 to 4.8, the breaking changes listed here might "
+"affect you. Changes are grouped by areas/systems."
+msgstr ""
+"Если вы переходите с версии 4.6 на 4.7, вас могут затронуть перечисленные "
+"здесь критические изменения. Изменения сгруппированы по областям/системам."
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:30
+#, fuzzy
+msgid "**GDScriptTextDocument**"
+msgstr "**Описание**"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:31
+#, fuzzy
+msgid "Method ``codeLens`` removed"
+msgstr "Method ``add_side_menu`` был удален"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:31
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:32
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:33
+#, fuzzy
+msgid "`GH-114533`_"
+msgstr "`GH-114053`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:32
+#, fuzzy
+msgid "Method ``colorPresentation`` removed"
+msgstr "Method ``close_library`` удален"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:33
+#, fuzzy
+msgid "Method ``foldingRange`` removed"
+msgstr "Метод ``open_library`` удален"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:38
+msgid ""
+"The methods were stubs that were never implemented, so they were removed."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:47
+#, fuzzy
+msgid "Method ``get_display_cutouts`` adds new ``screen`` optional parameter"
+msgstr ""
+"Method ``get_depth_layer`` добавляет новый дополнительный параметр ``msaa``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:47
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:48
+#, fuzzy
+msgid "`GH-119196`_"
+msgstr "`GH-119563`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:48
+#, fuzzy
+msgid "Method ``get_display_safe_area`` adds new ``screen`` optional parameter"
+msgstr ""
+"Method ``get_depth_layer`` добавляет новый дополнительный параметр ``msaa``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:49
+#, fuzzy
+msgid ""
+"Signal ``orientation_changed`` changes ``orientation`` parameter type from "
+"``int`` to ``DisplayServer.SensorOrientation``"
+msgstr ""
+"Сигнал ``current_animation_changed`` изменяет тип параметра ``name`` с "
+"``String`` на ``StringName``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:49
+#, fuzzy
+msgid "`GH-121895`_"
+msgstr "`GH-118582`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:51
+#, fuzzy
+msgid "Method ``compress`` replaces parameter ``astc_format`` with ``profile``"
+msgstr "Метод ``set_scope`` заменён на ``set_method``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:51
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:52
+#, fuzzy
+msgid "`GH-115003`_"
+msgstr "`GH-114053`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:52
+#, fuzzy
+msgid ""
+"Method ``compress_from_channels`` replaces parameter ``astc_format`` with "
+"``profile``"
+msgstr ""
+"Метод ``commit`` изменяет тип параметра у ``flags`` с ``uint32`` на "
+"``uint64``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:53
+#, fuzzy
+msgid ""
+"Method ``generate_mipmaps`` adds new ``preserve_alpha_test_coverage`` "
+"optional parameter"
+msgstr ""
+"Метод ``select`` добавляет новый необязательный параметр ``set_as_cursor``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:53
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:54
+#, fuzzy
+msgid "`GH-104289`_"
+msgstr "`GH-104269`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:54
+#, fuzzy
+msgid ""
+"Method ``generate_mipmaps`` adds new ``alpha_test_threshold`` optional "
+"parameter"
+msgstr ""
+"Method ``get_id_path`` добавляет новый необязательный параметр "
+"``allow_partial_path``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:55
+#, fuzzy
+msgid "**MovieWriter**"
+msgstr "**movie**"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:56
+#, fuzzy
+msgid ""
+"Method ``_write_frame`` changes ``audio_frame_block`` parameter type from "
+"``const void*`` to ``const int32_t*``"
+msgstr ""
+"Метод ``set_name`` изменяет тип параметра ``name`` с ``String`` на "
+"``StringName``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:56
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:85
+#, fuzzy
+msgid "`GH-120749`_"
+msgstr "`GH-72749`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:58
+#, fuzzy
+msgid ""
+"Method ``texture_create_shared_from_slice`` adds new ``layers`` optional "
+"parameter"
+msgstr ""
+"Метод ``texture_create_from_extension`` добавляет новый необязательный "
+"параметр ``mipmaps``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:58
+#, fuzzy
+msgid "`GH-121937`_"
+msgstr "`GH-119367`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:63
+msgid ""
+"The method ``_write_frame`` has pointer parameters so it's not exposed to "
+"scripting."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:72
+#, fuzzy
+msgid "Property ``triangles`` removed"
+msgstr "Свойство ``language`` удалено"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:72
+#, fuzzy
+msgid "`GH-121318`_"
+msgstr "`GH-81138`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:74
+#, fuzzy
+msgid ""
+"Method ``reset_bone_pose`` adds a new ``reset_bone_skin_scale`` optional "
+"parameter"
+msgstr "У метода ``blend_node`` добавлен новый параметр ``test_only``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:74
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:75
+#, fuzzy
+msgid "`GH-120609`_"
+msgstr "`GH-100129`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:75
+#, fuzzy
+msgid ""
+"Method ``reset_bone_poses`` adds a new ``reset_bone_skin_scale`` optional "
+"parameter"
+msgstr "У метода ``blend_node`` добавлен новый параметр ``test_only``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:84
+#, fuzzy
+msgid "**AudioEffectInstance**"
+msgstr "**AudioEffectSpectrumAnalyzer**"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:85
+#, fuzzy
+msgid ""
+"Method ``_process`` changes ``src_buffer`` parameter type from ``const "
+"void*`` to ``const AudioFrame*``"
+msgstr ""
+"Метод ``is_class`` меняет тип параметра ``class`` с ``String`` на "
+"``StringName``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:90
+msgid ""
+"The method ``_process`` has pointer parameters so it's not exposed to "
+"scripting."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:98
+#, fuzzy
+msgid "**OpenXRSpatialEntityExtension**"
+msgstr "**OpenXRAPIExtension**"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:99
+#, fuzzy
+msgid ""
+"Method ``create_spatial_context`` adds a new ``failed_callback`` optional "
+"parameter"
+msgstr ""
+"Метод ``query_path`` добавляет новый необязательный параметр ``callback``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:99
+#, fuzzy
+msgid "`GH-121123`_"
+msgstr "`GH-112379`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:108
+#, fuzzy
+msgid "**ScriptEditor**"
+msgstr "Редактор Скрипта"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:109
+#, fuzzy
+msgid ""
+"Type ``ScriptEditor`` changes inheritance from ``PanelContainer`` to "
+"``EditorDock``"
+msgstr "Тип ``EditorInterface`` изменил наследование с ``Node`` на ``Object``"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:109
+#, fuzzy
+msgid "`GH-113051`_"
+msgstr "`GH-113459`_"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:120
+msgid ""
+"The method ``ClassDB.can_instantiate`` no longer considers names of global "
+"class scripts (`GH-123379`_). Users that need to check for global class "
+"scripts can use ``ProjectSettings.get_global_class_list``."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:128
+msgid ""
+"GDExtension classes are no longer allowed to shadow superclasses' members "
+"(i.e. register one of the same name without using ``GDVIRTUAL``) "
+"(`GH-122751`_). This was never fully supported. Shadowing in 4.7 and earlier "
+"worked in some cases by accident, but not in other cases. Affected cases "
+"will result in an error like \"Object 'X' already has member 'Y'\". "
+"GDExtension authors are advised to use ``GDVIRTUAL`` when supported, or "
+"choose another member name if not."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:139
+msgid ""
+"The undocumented ``Node3D._enter_world`` and ``Node3D._exit_world`` "
+"callbacks have been removed (`GH-111504`_). Users should use "
+"``NOTIFICATION_ENTER_WORLD`` and ``NOTIFICATION_EXIT_WORLD`` instead."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:147
+msgid ""
+"The depth buffer is now only resolved after the transparent pass when "
+"``access_resolved_depth`` is true (`GH-124378`_)."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:155
+msgid ""
+"There is now a built-in keyboard shortcut to toggle fullscreen in a project, "
+"set to :kbd:`Alt + Enter` by default (as well as :kbd:`Ctrl + Cmd + F` on "
+"macOS) (`GH-39708`_). This shortcut can be modified or removed in the "
+"Project Settings' :ui:`Input Map` tab by enabling the :button:`Show Built-in "
+"Actions`: toggle in the top-right corner and editing the "
+"``ui_toggle_fullscreen`` action."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:161
+msgid ""
+"When upgrading, remove custom fullscreen toggle implementations and change "
+"the binding of the ``ui_toggle_fullscreen`` action in the Input Map instead "
+"if other shortcuts such as :kbd:`F11` are desired. Alternatively, disable "
+"``display/window/size/enable_toggle_fullscreen_shortcut`` in the Project "
+"Settings to disable the built-in fullscreen toggle."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:169
+msgid ""
+":ref:`Gamepad gyro input <doc_controller_features>` now supports automatic "
+"calibration, which is enabled by default (`GH-121487`_). If your project has "
+"manual calibration implemented, it will still function, but automatic "
+"calibration will resume once the manual calibration process is completed. "
+"This can affect how gyro inputs are interpreted by your project."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:175
+#, fuzzy
+msgid ""
+"To disable automatic gyro calibration, "
+"call :ref:`Input.set_joy_motion_sensors_auto_calibration_enabled() "
+"<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>` with "
+"the gamepad ID and ``false`` as parameters."
+msgstr ""
+"Автоматическую калибровку можно включить или отключить с "
+"помощью :ref:`Input.set_joy_motion_sensors_auto_calibration_enabled() "
+"<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`, а "
+"проверить, включена ли она, можно "
+"посредством :ref:`Input.is_joy_motion_sensors_auto_calibration_enabled() "
+"<class_Input_method_is_joy_motion_sensors_auto_calibration_enabled>`."
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:184
+msgid ""
+"GDScripts now explicitly disallow inheriting from their own inner classes "
+"(`GH-121171`_). The previous behavior added complexity and resulted in "
+"confusing bugs, so now users get a clear error message instead. Users with a "
+"valid use case may use inheritance by path (``extends \"res://"
+"some_other_script\"``)."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:190
+#, fuzzy
+msgid ".NET/C#"
+msgstr ".NET / C#"
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:194
+msgid ""
+"The new minimum required .NET version is 10.0. This change will also require "
+"upgrading from Visual Studio 2022 to Visual Studio 2026 (`GH-123738`_)."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:202
+msgid ""
+"Main screens are now docks (`GH-113051`_). While compatibility code exists "
+"to ensure that old main screen plugins still work, they will only work if "
+"the plugin implements main screen in the most standard way. There are some "
+"edge cases that aren't supported, e.g. when a control isn't added to the "
+"main screen in the same frame as the plugin enters the tree."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:207
+msgid ""
+"The method ``EditorInterface.get_editor_main_screen`` is now deprecated and "
+"doesn't function the same way as before. Now, it no longer returns a real "
+"main screen."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:210
+msgid ""
+"As a result of this change, the :button:`Make Floating` functionality of the "
+"script editor now uses the dock system, accessible through a right mouse "
+"button click on the :ui:`Script tab`."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:218
+msgid ""
+"The directory structure of ``res://android/build`` has changed "
+"(`GH-123574`_). ``GodotApp.java`` has been moved to ``res://android/build/"
+"dataLib/src/main/java/com/godot/game/GodotApp.java`` and ``res://android/"
+"build/res`` has been moved to ``res://android/build/dataLib/src/main/res``."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:231
+msgid ""
+"The default GUI focus strategy in **newly created** projects is set to a new "
+"option called **Balloon** (`GH-120631`_). This aims to improve the "
+"consistency of keyboard/controller navigation depending on neighboring "
+"controls' position. This can lead to different focus behavior in some cases. "
+"This can be changed in the Project Settings under ``gui/common/"
+"auto_focus_strategy``."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:238
+msgid ""
+"Gamepad input is now ignored on unfocused windows by default for **newly "
+"created** projects (`GH-120399`_). This aims to avoid accidental inputs that "
+"are performed when the project is unfocused, as controller input is normally "
+"sent to all windows by the operating system (unlike keyboard/mouse input). "
+"This can be changed in the Project Settings under ``input_devices/joypads/"
+"ignore_joypad_on_unfocused_application``."
+msgstr ""
+
+#: ../../docs/tutorials/migrating/upgrading_to_godot_4.8.rst:245
+msgid ""
+"Multi-bounce ambient occlusion is enabled by default for **newly created** "
+"projects (`GH-115426`_). This affects the appearance of 3D projects in "
+"Forward+ with SSAO enabled or when ambient occlusion maps are used. This can "
+"be changed in the Project Settings under ``rendering/lights_and_shadows/"
+"multi_bounce_occlusion/enabled``."
+msgstr ""
 
 #: ../../docs/tutorials/2d/index.rst:3
 msgid ""
@@ -62618,15 +63116,16 @@ msgid "Static"
 msgstr "Статичный (Static)"
 
 #: ../../docs/tutorials/3d/global_illumination/using_lightmap_gi.rst:302
+#, fuzzy
 msgid ""
 "Both indirect and direct lighting will be baked. Since static surfaces can "
 "skip lighting and shadow computations entirely, this mode provides the best "
 "performance along with smooth shadows that never fade based on distance. The "
 "real-time light will not affect baked surfaces anymore, but it will still "
-"affect dynamic objects. When using the **All** bake mode on a light, dynamic "
-"objects will not cast real-time shadows onto baked surfaces, so you need to "
-"use a different approach such as blob shadows instead. Blob shadows can be "
-"implemented with a Decal node."
+"affect dynamic objects. When using the **Static** bake mode on a light, "
+"dynamic objects will not cast real-time shadows onto baked surfaces, so you "
+"need to use a different approach such as blob shadows instead. Blob shadows "
+"can be implemented with a Decal node."
 msgstr ""
 "Запекается как **непрямое**, так и **прямое освещение**. Поскольку "
 "статические поверхности могут полностью **пропустить вычисления освещения и "
@@ -67263,11 +67762,12 @@ msgstr ""
 "Сглаживание можно настроить в окне :ref:`Project Settings "
 "<doc_project_settings>` (Настройки проекта) или изменить программно, "
 "используя свойства класса :ref:`class_Viewport` во время выполнения — "
-"например, :ref:`msaa_3d <class_Viewport_property_msaa_3d>`, "
-":ref:`screen_space_aa <class_Viewport_property_screen_space_aa>` и "
-":ref:`use_taa <class_Viewport_property_use_taa>`. Допустимые значения для "
-"этих свойств определены в перечислениях :ref:`MSAA <enum_Viewport_MSAA>` и "
-":ref:`ScreenSpaceAA <enum_Viewport_ScreenSpaceAA>`."
+"например, :ref:`msaa_3d "
+"<class_Viewport_property_msaa_3d>`, :ref:`screen_space_aa "
+"<class_Viewport_property_screen_space_aa>` и :ref:`use_taa "
+"<class_Viewport_property_use_taa>`. Допустимые значения для этих свойств "
+"определены в перечислениях :ref:`MSAA <enum_Viewport_MSAA>` "
+"и :ref:`ScreenSpaceAA <enum_Viewport_ScreenSpaceAA>`."
 
 #: ../../docs/tutorials/3d/3d_antialiasing.rst:46
 msgid ""
@@ -70032,13 +70532,14 @@ msgstr ""
 "Forward+.*"
 
 #: ../../docs/tutorials/3d/resolution_scaling.rst:53
+#, fuzzy
 msgid ""
-"**FSR 2.2:** AMD FidelityFX Super Resolution 2.2 (since Godot 4.2). Slowest, "
-"but even higher quality compared to FSR1 and bilinear scaling. On slow GPUs, "
-"the cost of FSR2 may be too expensive to be worth using it over bilinear "
-"scaling or FSR1. To match FSR2 performance with FSR1, you need to use a "
-"lower resolution scale factor. *Only available when using the Forward+ "
-"renderer.*"
+"**FSR 2.2:** `AMD FidelityFX Super Resolution 2.2 <https://gpuopen.com/"
+"fidelityfx-superresolution-2/>`__ (since Godot 4.2). Slowest, but even "
+"higher quality compared to FSR1 and bilinear scaling. On slow GPUs, the cost "
+"of FSR2 may be too expensive to be worth using it over bilinear scaling or "
+"FSR1. To match FSR2 performance with FSR1, you need to use a lower "
+"resolution scale factor. *Only available when using the Forward+ renderer.*"
 msgstr ""
 "**FSR 2.2:** AMD FidelityFX Super Resolution 2.2 (начиная с Godot 4.2). "
 "Самый медленный, но даже более качественный по сравнению с FSR1 и билинейным "
@@ -76179,11 +76680,12 @@ msgid ""
 "an :ref:`class_AnimationNodeObserverTransition` which emits signals when a "
 "transition state starts and finishes:"
 msgstr ""
-"Некоторые типы узлов анимации поддерживают параметр "
-":ref:`class_AnimationNodeObserver`, который передаёт события анимации "
-"посредством сигналов. Например, для :ref:`class_AnimationNodeTransition` "
-"можно настроить :ref:`class_AnimationNodeObserverTransition`, который "
-"испускает сигналы в моменты начала и завершения состояния перехода:"
+"Некоторые типы узлов анимации поддерживают "
+"параметр :ref:`class_AnimationNodeObserver`, который передаёт события "
+"анимации посредством сигналов. Например, "
+"для :ref:`class_AnimationNodeTransition` можно "
+"настроить :ref:`class_AnimationNodeObserverTransition`, который испускает "
+"сигналы в моменты начала и завершения состояния перехода:"
 
 #: ../../docs/tutorials/animation/playing_videos.rst:4
 msgid "Playing videos"
@@ -78612,8 +79114,8 @@ msgstr ""
 "**Texture2D Streamed:** импорт изображения в качестве двумерной текстуры, "
 "мип-карты (mipmaps) которой загружаются и выгружаются во время выполнения "
 "программы в зависимости от того, как текстура фактически используется на "
-"экране; это позволяет снизить потребление видеопамяти (VRAM). См. "
-":ref:`doc_texture_streaming`."
+"экране; это позволяет снизить потребление видеопамяти (VRAM). "
+"См. :ref:`doc_texture_streaming`."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:113
 msgid ""
@@ -78734,11 +79236,11 @@ msgid ""
 "looking grainy at a distance."
 msgstr ""
 "Если при использовании текстуры в 3D-сцене возникают проблемы с качеством "
-"(например, в случае с текстурами для пиксель-арта), измените параметр "
-":ref:`doc_importing_images_detect_3d_compress_to` перед использованием "
-"текстуры в 3D или установите для параметра "
-":ref:`doc_importing_images_compress_mode` значение **Lossless** (без потерь) "
-"уже после того, как текстура была добавлена в 3D-сцену. Это "
+"(например, в случае с текстурами для пиксель-арта), измените "
+"параметр :ref:`doc_importing_images_detect_3d_compress_to` перед "
+"использованием текстуры в 3D или установите для "
+"параметра :ref:`doc_importing_images_compress_mode` значение **Lossless** "
+"(без потерь) уже после того, как текстура была добавлена в 3D-сцену. Это "
 "предпочтительнее, чем отключение функции **Detect 3D**, поскольку генерация "
 "мип-карт (mipmap) остается включенной, что не даёт текстурам выглядеть "
 "зернистыми на расстоянии."
@@ -79436,12 +79938,12 @@ msgid ""
 "modes including **Alpha Hash**."
 msgstr ""
 "Чтобы решить эту проблему, после включения мип-мапов (mipmaps) на панели "
-"импорта (Import dock) активируйте опцию **Preserve Alpha Test Coverage** («"
-"Сохранение покрытия при альфа-тестировании»). Эта настройка влияет только на "
-"текстуры с альфа-каналом; её следует включать исключительно для тех текстур, "
-"которые используются в материалах с альфа-тестированием (alpha-tested "
-"materials). Для всех остальных режимов прозрачности, включая **Alpha Hash**, "
-"эту опцию нужно оставить отключённой."
+"импорта (Import dock) активируйте опцию **Preserve Alpha Test Coverage** "
+"(«Сохранение покрытия при альфа-тестировании»). Эта настройка влияет только "
+"на текстуры с альфа-каналом; её следует включать исключительно для тех "
+"текстур, которые используются в материалах с альфа-тестированием (alpha-"
+"tested materials). Для всех остальных режимов прозрачности, включая **Alpha "
+"Hash**, эту опцию нужно оставить отключённой."
 
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:430
 #: ../../docs/tutorials/assets_pipeline/importing_images.rst:434
@@ -87236,7 +87738,8 @@ msgid "**web_macos**"
 msgstr "**web_macos**"
 
 #: ../../docs/tutorials/export/feature_tags.rst:123
-msgid "Host OS is a Web browser running on macOS"
+#, fuzzy
+msgid "Host OS is a Web browser running on macOS (or iPadOS)"
 msgstr "Host ОС — это веб-браузер, работающий на macOS"
 
 #: ../../docs/tutorials/export/feature_tags.rst:125
@@ -87322,19 +87825,22 @@ msgstr ""
 "экспортированного в Web, на мобильном устройстве."
 
 #: ../../docs/tutorials/export/feature_tags.rst:150
+#, fuzzy
 msgid ""
 "To check whether a project exported to Web is running on a mobile device, "
-"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``."
+"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``. To "
+"also support iPadOS, which runs with the ``web_macos`` feature flag, you can "
+"call ``DisplayServer.is_touchscreen_available()``."
 msgstr ""
 "Чтобы проверить, запущен ли экспортированный в Интернет проект на мобильном "
 "устройстве, используйте ``OS.has_feature(\"web_android\") или "
 "OS.has_feature(\"web_ios\")``."
 
-#: ../../docs/tutorials/export/feature_tags.rst:154
+#: ../../docs/tutorials/export/feature_tags.rst:156
 msgid "Custom features"
 msgstr "Пользовательские особенности"
 
-#: ../../docs/tutorials/export/feature_tags.rst:156
+#: ../../docs/tutorials/export/feature_tags.rst:158
 msgid ""
 "It is possible to add custom features to a build; use the relevant field in "
 "the *export preset* used to generate it:"
@@ -87342,7 +87848,7 @@ msgstr ""
 "Можно добавить пользовательские особенности в сборку; используйте "
 "соответствующее поле в *export preset*, используемое для их создания:"
 
-#: ../../docs/tutorials/export/feature_tags.rst:161
+#: ../../docs/tutorials/export/feature_tags.rst:163
 msgid ""
 "You can test custom feature tags without exporting the project using "
 "the :menu:`Debug > Customize Run Instances...` dialog. As long "
@@ -87358,7 +87864,7 @@ msgstr ""
 "проекта из редактора будут использоваться заданные там пользовательские "
 "функции. Несколько тегов функций можно разделять запятыми:"
 
-#: ../../docs/tutorials/export/feature_tags.rst:171
+#: ../../docs/tutorials/export/feature_tags.rst:173
 msgid ""
 "Custom feature tags defined in an export preset marked as **Runnable** are "
 "not used when running the project from the editor."
@@ -87366,7 +87872,7 @@ msgstr ""
 "Пользовательские теги функций, заданные в пресете экспорта и помеченные как "
 "**Runnable** (запускаемые), не используются при запуске проекта из редактора."
 
-#: ../../docs/tutorials/export/feature_tags.rst:174
+#: ../../docs/tutorials/export/feature_tags.rst:176
 msgid ""
 "Custom feature tags are also not used in :ref:`class_EditorExportPlugin` "
 "scripts. Instead, feature tags in :ref:`class_EditorExportPlugin` will "
@@ -87377,11 +87883,11 @@ msgstr ""
 "в :ref:`class_EditorExportPlugin` будут отражать устройство, на котором в "
 "данный момент запущен редактор."
 
-#: ../../docs/tutorials/export/feature_tags.rst:179
+#: ../../docs/tutorials/export/feature_tags.rst:181
 msgid "Overriding project settings"
 msgstr "Переопределение параметров проекта"
 
-#: ../../docs/tutorials/export/feature_tags.rst:181
+#: ../../docs/tutorials/export/feature_tags.rst:183
 msgid ""
 "Features can be used to override specific configuration values in the "
 "*Project Settings*. This allows you to better customize any configuration "
@@ -87391,7 +87897,7 @@ msgstr ""
 "значений конфигурации в *Project Settings*. Это позволяет лучше настроить "
 "любую конфигурацию при выполнении сборки."
 
-#: ../../docs/tutorials/export/feature_tags.rst:184
+#: ../../docs/tutorials/export/feature_tags.rst:186
 msgid ""
 "In the following example, a different icon is added for the demo build of "
 "the game (which was customized in a special export preset, which, in turn, "
@@ -87401,11 +87907,11 @@ msgstr ""
 "был настроен в специальном пресете экспорта, который, в свою очередь, "
 "включает только демо-уровни)."
 
-#: ../../docs/tutorials/export/feature_tags.rst:187
+#: ../../docs/tutorials/export/feature_tags.rst:189
 msgid "The Project Settings panel"
 msgstr "Панель Настроек Проекта"
 
-#: ../../docs/tutorials/export/feature_tags.rst:190
+#: ../../docs/tutorials/export/feature_tags.rst:192
 msgid ""
 "The desired configuration is selected, which effectively copies its "
 "properties to the panel above (1). The \"demo_build\" feature tag is "
@@ -87415,13 +87921,13 @@ msgstr ""
 "панель выше (1). Выбирается тег функции \"demo_build\" (2). Конфигурация "
 "добавляется в настройки проекта (3)."
 
-#: ../../docs/tutorials/export/feature_tags.rst:192
+#: ../../docs/tutorials/export/feature_tags.rst:194
 msgid "After overriding, a new field is added for this specific configuration."
 msgstr ""
 "После переопределения добавляется новое поле для данной конкретной "
 "конфигурации."
 
-#: ../../docs/tutorials/export/feature_tags.rst:198
+#: ../../docs/tutorials/export/feature_tags.rst:200
 msgid ""
 "When using the :ref:`project settings \"override.cfg\" functionality "
 "<class_ProjectSettings>` (which is unrelated to feature tags), remember that "
@@ -87435,11 +87941,11 @@ msgstr ""
 "настройку с помощью желаемого тега(-ов) функции, если вы хотите, чтобы они "
 "переопределяли настройки базового проекта на всех платформах и конфигурациях."
 
-#: ../../docs/tutorials/export/feature_tags.rst:206
+#: ../../docs/tutorials/export/feature_tags.rst:208
 msgid "Default overrides"
 msgstr "Основные переопределения"
 
-#: ../../docs/tutorials/export/feature_tags.rst:208
+#: ../../docs/tutorials/export/feature_tags.rst:210
 msgid ""
 "There are already a lot of settings that come with overrides by default; "
 "they can be found in many sections of the project settings."
@@ -87447,11 +87953,11 @@ msgstr ""
 "Уже существует множество настроек, которые по умолчанию поставляются с "
 "переопределением; их можно найти во многих разделах настроек проекта."
 
-#: ../../docs/tutorials/export/feature_tags.rst:214
+#: ../../docs/tutorials/export/feature_tags.rst:216
 msgid "Taking feature tags into account when reading project settings"
 msgstr "Учет тегов функций при чтении настроек проекта"
 
-#: ../../docs/tutorials/export/feature_tags.rst:216
+#: ../../docs/tutorials/export/feature_tags.rst:218
 msgid ""
 "By default, feature tags are **not** taken into account when reading project "
 "settings using the typical approaches "
@@ -87467,11 +87973,11 @@ msgstr ""
 "этого вы должны использовать :ref:`ProjectSettings.get_setting_with_override "
 "<class_ProjectSettings_method_get_setting>`."
 
-#: ../../docs/tutorials/export/feature_tags.rst:221
+#: ../../docs/tutorials/export/feature_tags.rst:223
 msgid "For example, with the following project settings:"
 msgstr "Например, со следующими настройками проекта:"
 
-#: ../../docs/tutorials/export/feature_tags.rst:230
+#: ../../docs/tutorials/export/feature_tags.rst:232
 msgid ""
 "Using ``ProjectSettings.get_setting(\"section/subsection/example\")`` will "
 "return ``\"Release\"`` regardless of whether a debug build is currently "
@@ -87487,11 +87993,11 @@ msgstr ""
 "example\")`` будет подчиняться тегам функций и вернет ``\"Debug\"`` при "
 "использовании отладочной сборки."
 
-#: ../../docs/tutorials/export/feature_tags.rst:236
+#: ../../docs/tutorials/export/feature_tags.rst:238
 msgid "Customizing the build"
 msgstr "Настройка сборки"
 
-#: ../../docs/tutorials/export/feature_tags.rst:238
+#: ../../docs/tutorials/export/feature_tags.rst:240
 msgid ""
 "Feature tags can be used to customize a build process too, by writing a "
 "custom **ExportPlugin**. They are also used to specify which shared library "
@@ -88937,9 +89443,9 @@ msgid ""
 msgstr ""
 "Начиная с версии Godot 4.8, в редакторе предусмотрена поддержка "
 "автоматической настройки Android SDK и Java SDK. Инструкции по ручной "
-"настройке по-прежнему доступны в разделе "
-":ref:`doc_exporting_for_android_manual_android_build_setup` — они могут "
-"пригодиться тем, кому это необходимо."
+"настройке по-прежнему доступны в "
+"разделе :ref:`doc_exporting_for_android_manual_android_build_setup` — они "
+"могут пригодиться тем, кому это необходимо."
 
 #: ../../docs/tutorials/export/exporting_for_android.rst:39
 msgid "The feature can be enabled from two locations:"
@@ -92511,7 +93017,7 @@ msgstr ""
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_basics.rst:222
 #: ../../docs/tutorials/scripting/cpp/build_system/scons.rst:125
 #: ../../docs/tutorials/shaders/visual_shaders.rst:134
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:241
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:249
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_interface_json_file.rst:147
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_interface_json_file.rst:196
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_interface_json_file.rst:217
@@ -96778,9 +97284,9 @@ msgid ""
 "<class_Control_property_translation_context>` property is also followed when "
 "extracting translations from scene files."
 msgstr ""
-"При извлечении переводов из файлов сцен также учитывается свойство "
-":ref:`Translation Context <class_Control_property_translation_context>` "
-"элемента Control."
+"При извлечении переводов из файлов сцен также учитывается "
+"свойство :ref:`Translation Context "
+"<class_Control_property_translation_context>` элемента Control."
 
 #: ../../docs/tutorials/i18n/localization_using_gettext.rst:281
 #, fuzzy
@@ -107648,11 +108154,11 @@ msgid ""
 "using :ref:`Input.is_joy_motion_sensors_auto_calibration_enabled() "
 "<class_Input_method_is_joy_motion_sensors_auto_calibration_enabled>`."
 msgstr ""
-"Автоматическую калибровку можно включить или отключить с помощью "
-":ref:`Input.set_joy_motion_sensors_auto_calibration_enabled() "
+"Автоматическую калибровку можно включить или отключить с "
+"помощью :ref:`Input.set_joy_motion_sensors_auto_calibration_enabled() "
 "<class_Input_method_set_joy_motion_sensors_auto_calibration_enabled>`, а "
-"проверить, включена ли она, можно посредством "
-":ref:`Input.is_joy_motion_sensors_auto_calibration_enabled() "
+"проверить, включена ли она, можно "
+"посредством :ref:`Input.is_joy_motion_sensors_auto_calibration_enabled() "
 "<class_Input_method_is_joy_motion_sensors_auto_calibration_enabled>`."
 
 #: ../../docs/tutorials/inputs/controller_features.rst:175
@@ -132735,16 +133241,16 @@ msgid ""
 ":js:attr:`isSharedArrayBufferAvailable "
 "<Engine.isSharedArrayBufferAvailable>` **(** **)**"
 msgstr ""
-":js:attr:`isSharedArrayBufferAvailable <Engine.isSharedArrayBufferAvailable>"
-"` **(** **)**"
+":js:attr:`isSharedArrayBufferAvailable "
+"<Engine.isSharedArrayBufferAvailable>` **(** **)**"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:44
 msgid ""
 ":js:attr:`isAudioWorkletAvailable <Engine.isAudioWorkletAvailable>` **(** "
 "**)**"
 msgstr ""
-":js:attr:`isAudioWorkletAvailable <Engine.isAudioWorkletAvailable>` **(** **)"
-"**"
+":js:attr:`isAudioWorkletAvailable <Engine.isAudioWorkletAvailable>` **(** "
+"**)**"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:46
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:173
@@ -133319,7 +133825,7 @@ msgstr "значение"
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:354
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:426
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1008
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1016
 msgid "``true``"
 msgstr "``true``"
 
@@ -133409,7 +133915,7 @@ msgstr ""
 "браузера."
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:406
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:641
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:649
 msgid "``2``"
 msgstr "``2``"
 
@@ -133448,7 +133954,7 @@ msgid ""
 msgstr ""
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:434
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:769
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:777
 msgid "``false``"
 msgstr "``false``"
 
@@ -133466,7 +133972,7 @@ msgid "The Process ID assigned to this instance (useful for debugging)."
 msgstr ""
 
 #: ../../docs/tutorials/platform/web/html5_shell_classref.rst:458
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:921
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:929
 msgid "``0``"
 msgstr "``0``"
 
@@ -135284,8 +135790,8 @@ msgstr "``name``"
 #: ../../docs/tutorials/plugins/editor/import_plugins.rst:250
 #: ../../docs/tutorials/plugins/editor/import_plugins.rst:256
 #: ../../docs/tutorials/scripting/c_sharp/c_sharp_differences.rst:378
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:777
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:797
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:785
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:805
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:20
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:24
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:27
@@ -141555,21 +142061,49 @@ msgstr "Пользовательские меши"
 #: ../../docs/tutorials/rendering/texture_streaming.rst:302
 msgid ""
 "Feedback is generated automatically for spatial shaders that use ``UV``, "
-"which covers :ref:`class_BaseMaterial3D` and most custom shaders. If a "
-"shader samples its streamed textures with coordinates that are not ``UV`` "
-"(for instance, a triplanar or world-space projection), write the coordinates "
-"the textures are actually sampled with to the ``STREAMING_UV`` built-in in "
-"``fragment()``, and the streaming system will use those instead:"
+"which covers :ref:`class_BaseMaterial3D` and most custom shaders. The level "
+"requested for each pixel is based on how fast ``UV`` changes between "
+"neighboring pixels."
 msgstr ""
 
-#: ../../docs/tutorials/rendering/texture_streaming.rst:323
+#: ../../docs/tutorials/rendering/texture_streaming.rst:306
 msgid ""
-"Without this, a shader that only uses non-``UV`` coordinates produces no "
-"feedback, and its textures decay to **Max LOD**. Shaders that write no UVs "
-"at all and do not use streamed textures are unaffected."
+"Shaders that sample streamed textures some other way (such as a world-space "
+"or triplanar projection) produce no feedback; the textures will decay to "
+"**Max LOD**. To avoid this, these shaders can write the level they need to "
+"``STREAMING_LOD`` in ``fragment()`` instead. Once a shader writes "
+"``STREAMING_LOD``, ``UV`` is no longer used for its feedback."
 msgstr ""
 
-#: ../../docs/tutorials/rendering/texture_streaming.rst:330
+#: ../../docs/tutorials/rendering/texture_streaming.rst:313
+#, fuzzy
+msgid "Choosing the level"
+msgstr "Раскрашиваем планету"
+
+#: ../../docs/tutorials/rendering/texture_streaming.rst:315
+msgid ""
+"``STREAMING_LOD`` is the LOD level for a 4096×4096 texture. Smaller textures "
+"subtract one level each time their size halves; for example, a value of "
+"``3.0`` loads level 2 of a 2048×2048 texture. The value is clamped between "
+"``-32.0`` and ``32.0``."
+msgstr ""
+
+#: ../../docs/tutorials/rendering/texture_streaming.rst:320
+msgid ""
+"A material reports one level for all of its streamed textures, so those "
+"textures should share the same UV scale. The highest quality level written "
+"by any pixel is used, and pixels that do not write ``STREAMING_LOD`` are "
+"ignored."
+msgstr ""
+
+#: ../../docs/tutorials/rendering/texture_streaming.rst:324
+msgid ""
+"To compute the level from other coordinates the same way the streaming "
+"system does for ``UV``, take the screen-space derivatives of those "
+"coordinates:"
+msgstr ""
+
+#: ../../docs/tutorials/rendering/texture_streaming.rst:351
 #, fuzzy
 msgid ""
 "Streaming requires the Forward+ or Mobile renderer. The Compatibility "
@@ -141577,7 +142111,7 @@ msgid ""
 msgstr ""
 "Доступно только в рендерах Forward+ и Mobile, но не в рендере Compatibility."
 
-#: ../../docs/tutorials/rendering/texture_streaming.rst:332
+#: ../../docs/tutorials/rendering/texture_streaming.rst:353
 msgid ""
 "Feedback comes from 3D (spatial) rendering only. A streamed texture used "
 "exclusively in 2D, in the UI, or in a shader that produces no feedback gets "
@@ -141585,18 +142119,18 @@ msgid ""
 "importer for those textures."
 msgstr ""
 
-#: ../../docs/tutorials/rendering/texture_streaming.rst:336
+#: ../../docs/tutorials/rendering/texture_streaming.rst:357
 msgid ""
 "Depth-only passes (shadow maps, depth prepass) do not contribute feedback."
 msgstr ""
 
-#: ../../docs/tutorials/rendering/texture_streaming.rst:337
+#: ../../docs/tutorials/rendering/texture_streaming.rst:358
 msgid ""
 "Feedback is per material, not per texture, so textures used by the same "
 "material with very different UV scales all follow the same decision."
 msgstr ""
 
-#: ../../docs/tutorials/rendering/texture_streaming.rst:339
+#: ../../docs/tutorials/rendering/texture_streaming.rst:360
 msgid ""
 "A texture always reports its full dimensions (:ref:`Texture2D.get_width() "
 "<class_Texture2D_method_get_width>` and :ref:`Texture2D.get_height() "
@@ -141605,14 +142139,22 @@ msgid ""
 "reads the full-resolution image from disk."
 msgstr ""
 
-#: ../../docs/tutorials/rendering/texture_streaming.rst:345
+#: ../../docs/tutorials/rendering/texture_streaming.rst:366
+msgid ""
+"In shaders, streamed textures only contain the mipmaps currently loaded: "
+"``textureSize()`` returns the loaded size, and the level passed to "
+"``textureLod()`` counts from the finest loaded mipmap. The return values of "
+"both functions will change as the texture LOD level changes."
+msgstr ""
+
+#: ../../docs/tutorials/rendering/texture_streaming.rst:370
 msgid ""
 "Streaming reads from the imported ``.stex`` files during gameplay, so it "
 "trades VRAM for disk I/O. On storage with high latency (such as mechanical "
 "hard drives), expect textures to take longer to sharpen."
 msgstr ""
 
-#: ../../docs/tutorials/rendering/texture_streaming.rst:351
+#: ../../docs/tutorials/rendering/texture_streaming.rst:376
 msgid ""
 ":ref:`doc_importing_images` covers the regular, non-streamed texture import "
 "workflow and the compression options in more detail."
@@ -143339,8 +143881,8 @@ msgid "Null value"
 msgstr "Нулевое значение"
 
 #: ../../docs/tutorials/scripting/gdscript/gdscript_basics.rst:341
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:767
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1006
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:775
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1014
 msgid "``false``, ``true``"
 msgstr "``false``, ``true``"
 
@@ -164352,10 +164894,10 @@ msgstr ""
 "Вы можете уточнить результат измерения, вручную подсчитав количество тактов "
 "во время выполнения кода — для этого можно воспользоваться вспомогательными "
 "временными функциями. Эти две функции являются частью объекта класса "
-"``Time``. Это :ref:`get_ticks_msec() <class_time_method_get_ticks_msec>` и "
-":ref:`get_ticks_usec() <class_time_method_get_ticks_usec>`. Первая измеряет "
-"в миллисекундах (1,000 в секунду), а вторая — в микросекундах (1,000,000 в "
-"секунду)."
+"``Time``. Это :ref:`get_ticks_msec() <class_time_method_get_ticks_msec>` "
+"и :ref:`get_ticks_usec() <class_time_method_get_ticks_usec>`. Первая "
+"измеряет в миллисекундах (1,000 в секунду), а вторая — в микросекундах "
+"(1,000,000 в секунду)."
 
 #: ../../docs/tutorials/scripting/debug/the_profiler.rst:139
 msgid ""
@@ -180541,15 +181083,15 @@ msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:534
 #, fuzzy
-msgid "out vec2 **STREAMING_UV**"
-msgstr "vec2 **SCREEN_UV**"
+msgid "out float **STREAMING_LOD**"
+msgstr "out float **SSS_STRENGTH**"
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:534
 msgid ""
-"The texture coordinates used to sample streamed textures, for :ref:`texture "
-"streaming <doc_texture_streaming>` feedback. Only needs to be written to if "
-"the shader samples streamed textures with coordinates other than ``UV``, "
-"such as a triplanar or world-space projection. Defaults to ``UV``."
+"If written to, sets the LOD level requested for :ref:`texture streaming "
+"<doc_texture_streaming>` instead of computing it from ``UV``. Expressed for "
+"a 4096×4096 texture. Use when sampling streamed textures with coordinates "
+"other than ``UV``, such as a triplanar or world-space projection."
 msgstr ""
 
 #: ../../docs/tutorials/shaders/shader_reference/spatial_shader.rst:542
@@ -192513,7 +193055,15 @@ msgstr ""
 "переменных скрипта ``@export``, а также в исходном XML-коде ссылки на класс. "
 "Подробнее см. :ref:`Ссылка на класс BBCode <doc_class_reference_bbcode>`."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:240
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:237
+msgid ""
+"In the examples below, curly brackets (such as ``{text}`` or ``{color}``) "
+"indicate placeholders to replace with your own values, without typing the "
+"curly brackets themselves. For example, :bbcode:`[color={code/name}]{text}[/"
+"color]` would be written as :bbcode:`[color=green]Hello[/color]`."
+msgstr ""
+
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:248
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:89
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:112
 #: ../../docs/engine_details/engine_api/gdextension/gdextension_file.rst:125
@@ -192531,7 +193081,7 @@ msgstr ""
 "Заставляет ``{text}`` использовать жирный (или жирный курсив) шрифт "
 "``RichTextLabel``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:246
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:254
 #, fuzzy
 msgid ":bbcode:`[b]{text}[/b]`"
 msgstr "``[b]{text}[/b]``"
@@ -192547,7 +193097,7 @@ msgstr ""
 "Заставляет ``{text}`` использовать курсив (или полужирный курсив) шрифта "
 "``RichTextLabel``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:251
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:259
 #, fuzzy
 msgid ":bbcode:`[i]{text}[/i]`"
 msgstr "``[i]{text}[/i]``"
@@ -192560,7 +193110,7 @@ msgstr "**u**"
 msgid "Makes ``{text}`` underlined."
 msgstr "Делает ``{text}`` подчеркнутым."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:256
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:264
 #, fuzzy
 msgid ":bbcode:`[u]{text}[/u]` :bbcode:`[u color={color}]{text}[/u]`"
 msgstr "``[u]{text}[/u]`` ``[u color={color}]{text}[/u]``"
@@ -192573,7 +193123,7 @@ msgstr "**s**"
 msgid "Makes ``{text}`` strikethrough."
 msgstr "Делает ``{text}`` зачеркнутым."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:262
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:270
 #, fuzzy
 msgid ":bbcode:`[s]{text}[/s]` :bbcode:`[s color={color}]{text}[/s]`"
 msgstr "``[s]{text}[/s]`` ``[s color={color}]{text}[/s]``"
@@ -192587,7 +193137,7 @@ msgid "Makes ``{text}`` use the mono font of ``RichTextLabel``."
 msgstr ""
 "Заставляет ``{text}`` использовать монохромный шрифт ``RichTextLabel``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:268
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:276
 #, fuzzy
 msgid ":bbcode:`[code]{text}[/code]`"
 msgstr "``[code]{text}[/code]``"
@@ -192601,7 +193151,7 @@ msgid "Adds Unicode character with hexadecimal UTF-32 ``{codepoint}``."
 msgstr ""
 "Добавляет символ Unicode с шестнадцатеричным кодом UTF-32 ``{codepoint}``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:273
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:281
 #, fuzzy
 msgid ":bbcode:`[char={codepoint}]`"
 msgstr "``[char={codepoint}]``"
@@ -192642,7 +193192,7 @@ msgstr ""
 "использовании в списке новый элемент списка не создаётся, а вместо этого "
 "добавляет перенос строки в текущий элемент."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:287
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:295
 msgid ":bbcode:`[br]`"
 msgstr ""
 
@@ -192680,7 +193230,7 @@ msgstr "Выравнивает ``{text}`` по горизонтали и цен�
 msgid "Same as :bbcode:`[p align=center]`."
 msgstr "То же, что и ``[p align=center]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:300
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:308
 #, fuzzy
 msgid ":bbcode:`[center]{text}[/center]`"
 msgstr "``[center]{text}[/center]``"
@@ -192698,7 +193248,7 @@ msgstr "Выравнивает ``{text}`` по горизонтали и по л
 msgid "Same as :bbcode:`[p align=left]`."
 msgstr "То же, что и ``[p align=left]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:306
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:314
 #, fuzzy
 msgid ":bbcode:`[left]{text}[/left]`"
 msgstr "``[left]{text}[/left]``"
@@ -192716,7 +193266,7 @@ msgstr "Выравнивает ``{text}`` по горизонтали и по п
 msgid "Same as :bbcode:`[p align=right]`."
 msgstr "То же, что и ``[p align=right]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:312
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:320
 #, fuzzy
 msgid ":bbcode:`[right]{text}[/right]`"
 msgstr "``[right]{text}[/right]``"
@@ -192734,7 +193284,7 @@ msgstr "Заставляет ``{text}`` заполнять всю ширину `
 msgid "Same as :bbcode:`[p align=fill]`."
 msgstr "То же, что и ``[p align=fill]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:318
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:326
 #, fuzzy
 msgid ":bbcode:`[fill]{text}[/fill]`"
 msgstr "``[fill]{text}[/fill]``"
@@ -192752,7 +193302,7 @@ msgstr ""
 "Добавляет отступ ``{text}`` один раз. Ширина отступа такая же, как у "
 "``[ul]`` или ``[ol]``, но без маркера."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:324
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:332
 #, fuzzy
 msgid ":bbcode:`[indent]{text}[/indent]`"
 msgstr "``[indent]{text}[/indent]``"
@@ -192942,7 +193492,7 @@ msgstr "**font_size**"
 msgid "Use custom font size for ``{text}``."
 msgstr "Используйте нестандартный размер шрифта для ``{text}``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:372
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:380
 #, fuzzy
 msgid ":bbcode:`[font_size={size}]{text}[/font_size]`"
 msgstr "``[font_size={size}]{text}[/font_size]``"
@@ -192978,7 +193528,7 @@ msgstr ""
 "Отрицательные верхние и нижние поля особенно полезны, поскольку позволяют "
 "отображать оставшуюся часть абзаца под буквицей."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:384
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:392
 #, fuzzy
 msgid ""
 ":bbcode:`[dropcap font={font} font_size={size} color={color} "
@@ -193038,14 +193588,14 @@ msgstr ""
 "нового абзаца. Некоторые файлы шрифтов могут содержать замены, специфичные "
 "для конкретной письменности, и в этом случае они будут использоваться."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:402
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:410
 #, fuzzy
 msgid ":bbcode:`[lang={code}]{text}[/lang]`"
 msgstr "``[lang={code}]{text}[/lang]``"
 
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:0
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:626
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:708
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:634
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:716
 msgid "**color**"
 msgstr "**color**"
 
@@ -193059,7 +193609,7 @@ msgstr ""
 "(см. :ref:`doc_bbcode_in_richtextlabel_named_colors`) или в HEX формате "
 "(например, ``#ff00ff``, см. :ref:`doc_bbcode_in_richtextlabel_hex_colors`)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:409
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:417
 #, fuzzy
 msgid ":bbcode:`[color={code/name}]{text}[/color]`"
 msgstr "``[color={code/name}]{text}[/color]``"
@@ -193084,7 +193634,7 @@ msgstr ""
 "RichTextLabel. Установите отступ на ``0``, чтобы избежать возможных проблем "
 "с наложением фоновых цветов в соседних строках/столбцах."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:419
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:427
 #, fuzzy
 msgid ":bbcode:`[bgcolor={code/name}]{text}[/bgcolor]`"
 msgstr "``[bgcolor={code/name}]{text}[/bgcolor]``"
@@ -193110,7 +193660,7 @@ msgstr ""
 "``0``, чтобы избежать возможных проблем с наложением при наличии цветов "
 "переднего плана в соседних строках/столбцах."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:429
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:437
 #, fuzzy
 msgid ":bbcode:`[fgcolor={code/name}]{text}[/fgcolor]`"
 msgstr "``[fgcolor={code/name}]{text}[/fgcolor]``"
@@ -193302,7 +193852,7 @@ msgstr ""
 "должен быть представлен путем размещения одного элемента на каждой строке "
 "текста."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:481
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:489
 #, fuzzy
 msgid ":bbcode:`[ol type={type}]{items}[/ol]`"
 msgstr "``[ol type={type}]{items}[/ol]``"
@@ -193399,7 +193949,7 @@ msgstr ""
 msgid ":bbcode:`[shy]` (soft hyphen)"
 msgstr "``[shy]`` (мягкий дефис)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:503
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:511
 #, fuzzy
 msgid ""
 "Tags for bold (:bbcode:`[b]`) and italics (:bbcode:`[i]`) formatting work "
@@ -193417,7 +193967,7 @@ msgstr ""
 "faux_fake_pseudo_synthesized>`__. Такие шрифты редко выглядят хорошо по "
 "сравнению с вариантами жирного или курсивного шрифтов, созданными вручную."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:509
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:517
 #, fuzzy
 msgid ""
 "The monospaced (:bbcode:`[code]`) tag **only** works if a custom font is set "
@@ -193428,47 +193978,94 @@ msgstr ""
 "темы узла RichTextLabel настроен пользовательский шрифт. В противном случае "
 "для моноширинного текста будет использоваться обычный шрифт."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:512
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:520
 msgid "There are no BBCode tags to control vertical centering of text yet."
 msgstr ""
 "Тегов BBCode для управления вертикальным центрированием текста пока нет."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:514
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:522
 msgid "Options can be skipped for all tags."
 msgstr "Опции могут быть пропущены для всех тегов."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:519
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:527
 msgid "Paragraph options"
 msgstr "Параметры абзаца"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:521
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:656
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:784
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:529
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:664
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:792
 msgid "**align**"
 msgstr "**align**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:524
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:532
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:542
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:553
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:565
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:575
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:585
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:637
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:647
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:657
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:667
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:683
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:693
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:703
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:719
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:729
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:747
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:765
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:775
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:785
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:795
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:805
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:857
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:867
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:877
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:887
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:897
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:907
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:917
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:927
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:937
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:947
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:963
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1014
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1024
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1035
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1045
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1056
+msgid "**Values**"
+msgstr "**Значения**"
+
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:532
+msgid ""
+"``left`` (or ``l``), ``center`` (or ``c``), ``right`` (or ``r``), ``fill`` "
+"(or ``f``)"
+msgstr ""
+"``left`` (или ``l``), ``center`` (или ``c``), ``right`` (или ``r``), "
+"``fill`` (или ``f``)"
+
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:534
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:545
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:557
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:567
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:577
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:629
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:587
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:639
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:649
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:659
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:675
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:669
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:685
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:695
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:711
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:705
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:721
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:739
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:757
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:731
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:749
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:767
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:777
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:787
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:797
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:849
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:807
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:859
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:869
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:879
@@ -193478,76 +194075,29 @@ msgstr "**align**"
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:919
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:929
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:939
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:955
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1006
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:949
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:965
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1016
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1027
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1026
 #: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1037
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1048
-msgid "**Values**"
-msgstr "**Значения**"
-
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:524
-msgid ""
-"``left`` (or ``l``), ``center`` (or ``c``), ``right`` (or ``r``), ``fill`` "
-"(or ``f``)"
-msgstr ""
-"``left`` (или ``l``), ``center`` (или ``c``), ``right`` (или ``r``), "
-"``fill`` (или ``f``)"
-
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:526
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:537
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:549
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:559
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:569
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:579
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:631
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:641
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:651
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:661
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:677
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:687
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:697
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:713
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:723
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:741
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:759
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:769
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:779
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:789
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:799
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:851
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:861
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:871
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:881
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:891
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:901
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:911
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:921
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:931
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:941
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:957
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1008
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1018
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1029
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1039
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1050
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1047
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1058
 msgid "**Default**"
 msgstr "**По умолчанию**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:526
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:534
 msgid "``left``"
 msgstr "``left``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:529
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:537
 msgid "Text horizontal alignment."
 msgstr "Горизонтальное выравнивание текста."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:531
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:539
 msgid "**bidi_override**, **st**"
 msgstr "**bidi_override**, **st**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:534
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:542
 msgid ""
 "``default`` (of ``d``), ``uri`` (or ``u``), ``file`` (or ``f``), ``email`` "
 "(or ``e``), ``list`` (or ``l``), ``none`` (or ``n``), ``custom`` (or ``c``)"
@@ -193556,19 +194106,19 @@ msgstr ""
 "(или ``e``), ``list`` (или ``l``), ``none`` (или ``n``), ``custom`` (или "
 "``c``)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:537
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:545
 msgid "``default``"
 msgstr "``default``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:540
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:548
 msgid "Structured text override."
 msgstr "Переопределение структурированного текста."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:542
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:550
 msgid "**justification_flags**, **jst**"
 msgstr "**justification_flags**, **jst**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:545
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:553
 msgid ""
 "Comma-separated list of the following values (no space after each comma): "
 "``kashida`` (or ``k``), ``word`` (or ``w``), ``trim`` (or ``tr``), "
@@ -193580,55 +194130,55 @@ msgstr ""
 "``tr``), ``after_last_tab`` (или ``lt``), ``skip_last`` (или ``sl``), "
 "``skip_last_with_chars`` (или ``sv``), ``do_not_skip_single`` (или ``ns``)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:549
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:557
 msgid "``word,kashida,skip_last,do_not_skip_single``"
 msgstr "``word,kashida,skip_last,do_not_skip_single``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:552
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:560
 msgid ""
 "Justification (fill alignment) option. See :ref:`class_TextServer` for more "
 "details."
 msgstr ""
 "Параметр выравнивания (заполнения). Подробнее см. :ref:`class_TextServer`."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:554
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:562
 msgid "**direction**, **dir**"
 msgstr "**direction**, **dir**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:557
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:565
 msgid "``ltr`` (or ``l``), ``rtl`` (or ``r``), ``auto`` (or ``a``)"
 msgstr "``ltr`` (или ``l``), ``rtl`` (или ``r``), ``auto`` (или ``a``)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:559
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:569
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:713
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:723
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:741
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:759
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:851
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:861
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:871
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:881
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:891
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:901
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1029
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1039
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:567
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:577
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:721
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:731
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:749
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:767
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:859
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:869
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:879
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:889
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:899
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:909
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1037
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1047
 msgid "Inherit"
 msgstr "Inherit (Наследовать)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:562
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:570
 msgid "Base BiDi direction."
 msgstr "Базовое направление BiDi."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:564
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:572
 msgid "**language**, **lang**"
 msgstr "**language**, **lang**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:567
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:575
 msgid "ISO language codes. See :ref:`doc_locales`"
 msgstr "Коды языков ISO. См. :ref:`doc_locales`"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:572
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:580
 msgid ""
 "Locale override. Some font files may contain script-specific substitutes, in "
 "which case they will be used."
@@ -193636,19 +194186,19 @@ msgstr ""
 "Переопределение локали. Некоторые файлы шрифтов могут содержать специфичные "
 "для системы замены, и в этом случае они будут использоваться."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:574
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:582
 msgid "**tab_stops**"
 msgstr "**tab_stops**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:577
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:585
 msgid "List of floating-point numbers, e.g. ``10.0,30.0``"
 msgstr "Список чисел с плавающей точкой, например, ``10.0,30.0``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:579
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:587
 msgid "Width of the space character in the font"
 msgstr "Ширина символа пробела в шрифте"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:582
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:590
 msgid ""
 "Overrides the horizontal offsets for each tab character. When the end of the "
 "list is reached, the tab stops will loop over. For example, if you set "
@@ -193663,12 +194213,12 @@ msgstr ""
 "40`` пикселей, а третья — на отметке ``10 + 30 + 10 = 50`` пикселей от "
 "начала RichTextLabel."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:591
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:599
 #, fuzzy
 msgid "Handling :bbcode:`[url]` tag clicks"
 msgstr "Обработка кликов по тегу ``[url]``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:593
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:601
 #, fuzzy
 msgid ""
 "By default, :bbcode:`[url]` tags do nothing when clicked. This is to allow "
@@ -193679,7 +194229,7 @@ msgstr ""
 "сделано для того, чтобы обеспечить гибкое использование тегов ``[url]``, а "
 "не ограничивать их открытием URL-адресов в веб-браузере."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:596
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:604
 #, fuzzy
 msgid ""
 "To handle clicked :bbcode:`[url]` tags, connect the ``RichTextLabel`` "
@@ -193690,7 +194240,7 @@ msgstr ""
 "<class_RichTextLabel_signal_meta_clicked>` узла ``RichTextLabel`` к функции "
 "скрипта."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:599
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:607
 msgid ""
 "For example, the following method can be connected to ``meta_clicked`` to "
 "open clicked URLs using the user's default web browser:"
@@ -193698,7 +194248,7 @@ msgstr ""
 "Например, следующий метод можно подключить к ``meta_clicked`` для открытия "
 "выбранных URL-адресов с помощью веб-браузера пользователя по умолчанию:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:611
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:619
 #, fuzzy
 msgid ""
 "For more advanced use cases, it's also possible to store JSON in "
@@ -193709,37 +194259,37 @@ msgstr ""
 "параметре тега ``[url]`` и проанализировать его в функции, обрабатывающей "
 "сигнал ``meta_clicked``. Например:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:624
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:632
 msgid "Horizontal rule options"
 msgstr "Параметры горизонтальной линейки"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:629
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:711
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1027
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1037
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:637
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:719
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1035
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1045
 msgid "Color name or color in HEX format"
 msgstr "Название цвета или цвет в шестнадцатеричном (HEX) формате"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:631
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:639
 msgid "``Color(1, 1, 1, 1)``"
 msgstr "``Color(1, 1, 1, 1)``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:634
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:642
 msgid "Color tint of the rule (modulation)."
 msgstr "Цветовой оттенок правила (модуляция)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:636
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:718
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:644
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:726
 msgid "**height**"
 msgstr "**lіght_only**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:639
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:649
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1016
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:647
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:657
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1024
 msgid "Integer number"
 msgstr "Integer number (Целое число)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:644
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:652
 msgid ""
 "Target height of the rule in pixels, add ``%`` to the end of value to "
 "specify it as percentages of the control width instead of pixels."
@@ -193747,16 +194297,16 @@ msgstr ""
 "Целевая высота линейки в пикселях. Добавьте ``%`` в конец значения, чтобы "
 "указать ее в процентах от ширины элемента управления, а не в пикселях."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:646
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:736
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:654
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:744
 msgid "**width**"
 msgstr "**width**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:651
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:659
 msgid "``90%``"
 msgstr "``90%``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:654
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:662
 msgid ""
 "Target width of the rule in pixels, add ``%`` to the end of value to specify "
 "it as percentages of the control width instead of pixels."
@@ -193764,83 +194314,83 @@ msgstr ""
 "Целевая ширина линейки в пикселях. Добавьте ``%`` в конец значения, чтобы "
 "указать ее в процентах от ширины элемента управления, а не в пикселях."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:659
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:667
 msgid "``left`` (or ``l``), ``center`` (or ``c``), ``right`` (or ``r``)"
 msgstr "``left`` (или ``l``), ``center`` (или ``c``), ``right`` (или ``r``)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:661
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:669
 msgid "``center``"
 msgstr "``center``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:664
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:672
 msgid "Horizontal alignment."
 msgstr "Горизонтальное выравнивание."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:670
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:678
 msgid "URL options"
 msgstr "Параметры URL"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:672
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:680
 msgid "**underline**"
 msgstr "**underline**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:675
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:683
 msgid "``always``, ``never``, ``hover``"
 msgstr "``always``, ``never``, ``hover``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:677
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:685
 msgid "``always``"
 msgstr "``always``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:680
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:688
 msgid "URL underlining mode."
 msgstr "Режим подчёркивания URL."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:682
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:774
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:690
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:782
 msgid "**tooltip**"
 msgstr "**tooltip**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:685
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:695
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:693
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:703
 msgid "String."
 msgstr "Строка."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:690
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:698
 msgid "URL tooltip."
 msgstr "Всплывающая подсказка URL."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:692
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:700
 msgid "**href**"
 msgstr "**href**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:700
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:708
 msgid "URL target address."
 msgstr "Адрес назначения URL."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:706
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:714
 msgid "Image options"
 msgstr "Image options"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:716
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:724
 msgid "Color tint of the image (modulation)."
 msgstr "Цветовой оттенок изображения (модуляция)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:721
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:739
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:729
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:747
 msgid "Floating-point number"
 msgstr "Число с плавающей точкой"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:726
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:734
 msgid "Target height of the image in pixels."
 msgstr "Целевая высота изображения в пикселях."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:728
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:746
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:736
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:754
 msgid "Alternative units to pixels can be specified:"
 msgstr "Можно указать альтернативные единицы вместо пикселей:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:730
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:738
 msgid ""
 "Add ``%`` to the end of the value to specify it as a percentage of the "
 "control width instead of pixels. For example, ``height=50%`` will make the "
@@ -193850,7 +194400,7 @@ msgstr ""
 "элемента управления, а не в пикселях. Например, ``height=50%`` сделает "
 "изображение высотой в половину ширины элемента управления."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:733
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:741
 msgid ""
 "Add ``em`` to the end of the value to specify it as a ratio of the "
 "surrounding font size instead of pixels. For example, ``height=1em`` will "
@@ -193860,11 +194410,11 @@ msgstr ""
 "окружающему размеру шрифта вместо пикселей. Например, ``height=1em`` сделает "
 "изображение такой же высоты, как окружающий текст."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:744
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:752
 msgid "Target width of the image in pixels."
 msgstr "Целевая ширина изображения в пикселях."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:748
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:756
 msgid ""
 "Add ``%`` to the end of the value to specify it as a percentage of the "
 "control width instead of pixels. For example, ``width=50%`` will make the "
@@ -193874,7 +194424,7 @@ msgstr ""
 "элемента управления, а не в пикселях. Например, ``width=50%`` сделает "
 "изображение шириной в половину ширины элемента управления."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:751
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:759
 msgid ""
 "Add ``em`` to the end of the value to specify it as a ratio of the "
 "surrounding font size instead of pixels. For example, ``width=1em`` will "
@@ -193884,15 +194434,15 @@ msgstr ""
 "окружающему размеру шрифта вместо пикселей. Например, ``width=1em`` сделает "
 "изображение шириной, равной высоте окружающего текста."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:754
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:762
 msgid "**region**"
 msgstr "**region**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:757
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:765
 msgid "x,y,width,height in pixels"
 msgstr "x,y,ширина,высота в пикселях"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:762
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:770
 msgid ""
 "Region rect of the image. This can be used to display a single image from a "
 "spritesheet."
@@ -193900,11 +194450,11 @@ msgstr ""
 "Прямоугольная область изображения. Может использоваться для отображения "
 "одного изображения из таблицы спрайтов."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:764
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:772
 msgid "**pad**"
 msgstr "**pad**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:772
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:780
 msgid ""
 "If set to ``true``, and the image is smaller than the size specified by "
 "``width`` and ``height``, the image padding is added to match the size "
@@ -193914,35 +194464,35 @@ msgstr ""
 "``width`` и ``height``, то вместо масштабирования к изображению добавляется "
 "отступ для соответствия размеру."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:782
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:790
 msgid "Image tooltip."
 msgstr "Подсказка к изображению."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:787
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:795
 msgid "see :ref:`doc_bbcode_in_richtextlabel_image_and_table_alignment`"
 msgstr "см. :ref:`doc_bbcode_in_richtextlabel_image_and_table_alignment`"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:789
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:797
 msgid "``center,center``"
 msgstr "``center,center``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:792
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:800
 msgid "Image alignment to the surrounding text."
 msgstr "Выравнивание изображения относительно окружающего текста."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:794
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:802
 msgid "**alt**"
 msgstr "**alt**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:802
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:810
 msgid "Image description for assistive apps (screen reader)."
 msgstr "Описание изображения для вспомогательных приложений (скринридер)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:807
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:815
 msgid "Image and table vertical alignment"
 msgstr "Вертикальное выравнивание изображения и таблицы"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:809
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:817
 #, fuzzy
 msgid ""
 "When a vertical alignment value is provided with the :bbcode:`[img]` "
@@ -193961,7 +194511,7 @@ msgstr ""
 "(``top``, ``center``, ``baseline`` и ``bottom``), которые можно использовать "
 "в любой комбинации."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:816
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:824
 msgid ""
 "To specify both points, use their full or short names as a value of the "
 "image/table tag:"
@@ -193969,7 +194519,7 @@ msgstr ""
 "Чтобы указать обе точки, используйте их полные или краткие названия в "
 "качестве значения тега изображения/таблицы:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:833
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:841
 msgid ""
 "You can also specify just one value (``top``, ``center``, or ``bottom``) to "
 "make use of a corresponding preset (``top-top``, ``center-center``, and "
@@ -193979,7 +194529,7 @@ msgstr ""
 "``bottom``), чтобы использовать соответствующую предустановку (``top-top``, "
 "``center-center`` и ``bottom-bottom`` соответственно)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:837
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:845
 msgid ""
 "Short names for the values are ``t`` (``top``), ``c`` (``center``), ``l`` "
 "(``baseline``), and ``b`` (``bottom``)."
@@ -193987,85 +194537,85 @@ msgstr ""
 "Короткие названия значений: ``t`` (``top``), ``c`` (``center``), ``l`` "
 "(``baseline``) и ``b`` (``bottom``)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:844
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:852
 msgid "Font options"
 msgstr "Параметры шрифта"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:846
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:854
 msgid "**name**, **n**"
 msgstr "**name**, **n**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:849
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:857
 msgid "A valid Font resource path."
 msgstr "Допустимый путь к ресурсу шрифта."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:854
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:862
 msgid "Font resource path."
 msgstr "Путь к ресурсам шрифта."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:856
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:864
 msgid "**size**, **s**"
 msgstr "**size**, **s**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:859
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:869
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:879
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:889
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:899
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:867
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:877
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:887
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:897
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:907
 msgid "Number in pixels."
 msgstr "Число в пикселях."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:864
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:872
 msgid "Custom font size."
 msgstr "Пользовательский размер шрифта."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:866
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:874
 msgid "**glyph_spacing**, **gl**"
 msgstr "**glyph_spacing**, **gl**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:874
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:882
 msgid "Extra spacing for each glyph."
 msgstr "Дополнительный интервал для каждого глифа."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:876
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:884
 msgid "**space_spacing**, **sp**"
 msgstr "**space_spacing**, **sp**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:884
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:892
 msgid "Extra spacing for the space character."
 msgstr "Дополнительный интервал для символа пробела."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:886
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:894
 msgid "**top_spacing**, **top**"
 msgstr "**top_spacing**, **top**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:894
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:902
 msgid "Extra spacing at the top of the line."
 msgstr "Дополнительный интервал в верхней части строки."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:896
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:904
 msgid "**bottom_spacing**, **bt**"
 msgstr "**bottom_spacing**, **bt**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:904
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:912
 msgid "Extra spacing at the bottom of the line."
 msgstr "Дополнительный интервал внизу строки."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:906
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:914
 msgid "**embolden**, **emb**"
 msgstr "**embolden**, **emb**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:909
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:929
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:917
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:937
 msgid "Floating-point number."
 msgstr "Число с плавающей точкой."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:911
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:931
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:919
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:939
 msgid "``0.0``"
 msgstr "``0.0``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:914
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:922
 msgid ""
 "Font embolden strength, if it is not equal to zero, emboldens the font "
 "outlines. Negative values reduce the outline thickness."
@@ -194074,23 +194624,23 @@ msgstr ""
 "равно нулю, то контуры шрифта становятся жирнее. Отрицательные значения "
 "уменьшают толщину контуров."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:916
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:924
 msgid "**face_index**, **fi**"
 msgstr "**face_index**, **fi**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:919
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:927
 msgid "Integer number."
 msgstr "Целое число."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:924
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:932
 msgid "An active face index in the TrueType / OpenType collection."
 msgstr "Активный индекс шрифтов в коллекции TrueType/OpenType."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:926
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:934
 msgid "**slant**, **sln**"
 msgstr "**slant**, **sln**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:934
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:942
 msgid ""
 "Font slant strength, positive values slant glyphs to the right. Negative "
 "values to the left."
@@ -194098,11 +194648,11 @@ msgstr ""
 "Сила наклона шрифта: положительные значения наклоняют глифы вправо, "
 "отрицательные — влево."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:936
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:944
 msgid "**opentype_variation**, **otv**"
 msgstr "**opentype_variation**, **otv**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:939
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:947
 msgid ""
 "Comma-separated list of the OpenType variation tags (no space after each "
 "comma)."
@@ -194110,7 +194660,7 @@ msgstr ""
 "Список тегов вариаций OpenType, разделенных запятыми (без пробела после "
 "каждой запятой)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:944
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:952
 msgid ""
 "Font OpenType variation coordinates. See `OpenType variation tags <https://"
 "docs.microsoft.com/en-us/typography/opentype/spec/dvaraxisreg>`__."
@@ -194118,19 +194668,19 @@ msgstr ""
 "Координаты вариантов шрифта OpenType. См. `Теги вариантов OpenType <https://"
 "docs.microsoft.com/en-us/typography/opentype/spec/dvaraxisreg>`__."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:946
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:962
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:954
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:970
 msgid ""
 "Note: The value should be enclosed in ``\"`` to allow using ``=`` inside it:"
 msgstr ""
 "Примечание: значение должно быть заключено в ``\"``, чтобы можно было "
 "использовать ``=`` внутри него:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:952
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:960
 msgid "**opentype_features**, **otf**"
 msgstr "**opentype_features**, **otf**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:955
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:963
 msgid ""
 "Comma-separated list of the OpenType feature tags (no space after each "
 "comma)."
@@ -194138,7 +194688,7 @@ msgstr ""
 "Список тегов функций OpenType, разделенных запятыми (без пробела после "
 "каждой запятой)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:960
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:968
 msgid ""
 "Font OpenType features. See `OpenType features tags <https://"
 "docs.microsoft.com/en-us/typography/opentype/spec/featuretags>`__."
@@ -194146,11 +194696,11 @@ msgstr ""
 "Возможности OpenType шрифтов. См. `Теги возможностей OpenType <https://"
 "docs.microsoft.com/en-us/typography/opentype/spec/featuretags>`__."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:971
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:979
 msgid "Named colors"
 msgstr "Именованные цвета"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:973
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:981
 msgid ""
 "For tags that allow specifying a color by name, you can use names of the "
 "constants from the built-in :ref:`class_Color` class. Named colors can be "
@@ -194162,11 +194712,11 @@ msgstr ""
 "указывать в различных стилях с использованием разных регистров: "
 "``DARK_RED``, ``DarkRed`` и ``darkred`` дадут один и тот же результат."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:978
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:986
 msgid "See this image for a list of color constants:"
 msgstr "Список цветовых констант смотрите на этом изображении:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:982
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:990
 msgid ""
 "`View at full size <https://raw.githubusercontent.com/godotengine/godot-docs/"
 "master/img/color_constants.png>`__"
@@ -194174,11 +194724,11 @@ msgstr ""
 "`Просмотреть в полном размере <https://raw.githubusercontent.com/godotengine/"
 "godot-docs/master/img/color_constants.png>`__"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:987
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:995
 msgid "Hexadecimal color codes"
 msgstr "Шестнадцатеричные цветовые коды"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:989
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:997
 #, fuzzy
 msgid ""
 "For opaque RGB colors, any valid 6-digit hexadecimal code is supported, "
@@ -194190,7 +194740,7 @@ msgstr ""
 "поддерживаются сокращённые коды цветов RGB, такие как ``#6f2`` (эквивалентно "
 "``#66ff22``)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:993
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1001
 #, fuzzy
 msgid ""
 "For transparent RGB colors, any RGBA 8-digit hexadecimal code can be used, "
@@ -194205,23 +194755,23 @@ msgstr ""
 "кода цвета, а не первый. Также поддерживаются короткие коды цветов RGBA, "
 "такие как ``#6f28`` (эквивалент ``#66ff2288``)."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1001
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1009
 msgid "Cell options"
 msgstr "Параметры ячеек"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1003
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1011
 msgid "**shrink**"
 msgstr "**shrink**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1011
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1019
 msgid "If ``true``, cell can shrink to its contents."
 msgstr "Если ``true``, ячейка может сжиматься до своего содержимого."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1013
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1021
 msgid "**expand**"
 msgstr "**expand**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1021
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1029
 msgid ""
 "Cell expansion ratio. This defines which cells will try to expand to "
 "proportionally to other cells and their expansion ratios."
@@ -194230,19 +194780,19 @@ msgstr ""
 "пытаться расшириться пропорционально другим ячейкам и их коэффициентам "
 "расширения."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1024
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1032
 msgid "**border**"
 msgstr "**border**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1032
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1040
 msgid "Cell border color."
 msgstr "Цвет границы ячейки."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1034
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1042
 msgid "**bg**"
 msgstr "**bg**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1042
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1050
 msgid ""
 "Cell background color. For alternating odd/even row backgrounds, you can use "
 "``bg=odd_color,even_color``."
@@ -194250,29 +194800,29 @@ msgstr ""
 "Цвет фона ячейки. Для чередования фона чётных и нечётных строк можно "
 "использовать ``bg=odd_color,even_color``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1045
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1053
 msgid "**padding**"
 msgstr "**padding**"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1048
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1056
 msgid "4 comma-separated floating-point numbers (no space after each comma)"
 msgstr ""
 "4 числа с плавающей точкой, разделенных запятыми (без пробела после каждой "
 "запятой)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1050
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1058
 msgid "``0,0,0,0``"
 msgstr "``0,0,0,0``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1053
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1061
 msgid "Left, top, right, and bottom cell padding."
 msgstr "Отступы ячеек слева, сверху, справа и снизу."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1058
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1066
 msgid "Unordered list bullet"
 msgstr "Маркер неупорядоченного списка"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1060
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1068
 #, fuzzy
 msgid ""
 "By default, the :bbcode:`[ul]` tag uses the ``U+2022`` \"Bullet\" Unicode "
@@ -194290,7 +194840,7 @@ msgstr ""
 "``[bullet=*]``). Вы можете добавить пробелы после символа маркера, чтобы "
 "увеличить расстояние между маркером и текстом элемента списка."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1067
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1075
 msgid ""
 "See `Bullet (typography) on Wikipedia <https://en.wikipedia.org/wiki/"
 "Bullet_(typography)>`__ for a list of common bullet characters that you can "
@@ -194300,11 +194850,11 @@ msgstr ""
 "Bullet_(типографика)>`__ для получения списка распространенных символов "
 "маркеров, которые можно вставить непосредственно в параметр ``bullet``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1073
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1081
 msgid "Ordered list types"
 msgstr "Типы упорядоченных списков"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1075
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1083
 msgid ""
 "Ordered lists can be used to automatically mark items with numbers or "
 "letters in ascending order. This tag supports the following type options:"
@@ -194313,25 +194863,25 @@ msgstr ""
 "элементов цифрами или буквами в порядке возрастания. Этот тег поддерживает "
 "следующие типы:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1079
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1087
 msgid "``1`` - Numbers, using language specific numbering system if possible."
 msgstr ""
 "``1`` - Числа, по возможности с использованием специфической для языка "
 "системы нумерации."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1080
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1088
 msgid "``a``, ``A`` - Lower and upper case Latin letters."
 msgstr "``a``, ``A`` - Строчные и прописные латинские буквы."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1081
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1089
 msgid "``i``, ``I`` - Lower and upper case Roman numerals."
 msgstr "``i``, ``I`` - Строчные и прописные римские цифры."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1084
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1092
 msgid "Text effects"
 msgstr "Текстовые эффекты"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1086
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1094
 msgid ""
 "BBCode can also be used to create different text effects that can optionally "
 "be animated. Several customizable effects are provided out of the box, and "
@@ -194347,7 +194897,7 @@ msgstr ""
 "SceneTree <doc_pausing_games>`. Вы можете изменить это поведение, настроив "
 "свойство **Process > Mode** объекта RichTextLabel."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1092
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1100
 msgid ""
 "All examples below mention the default values for options in the listed tag "
 "format."
@@ -194355,7 +194905,7 @@ msgstr ""
 "Во всех приведенных ниже примерах указаны значения по умолчанию для "
 "параметров в указанном формате тега."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1096
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1104
 msgid ""
 "Text effects that move characters' positions may result in characters being "
 "clipped by the RichTextLabel node bounds."
@@ -194363,7 +194913,7 @@ msgstr ""
 "Текстовые эффекты, изменяющие положение символов, могут привести к тому, что "
 "символы будут обрезаны границами узла RichTextLabel."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1099
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1107
 msgid ""
 "You can resolve this by disabling **Control > Layout > Clip Contents** in "
 "the inspector after selecting the RichTextLabel node, or ensuring there is "
@@ -194375,11 +194925,11 @@ msgstr ""
 "отступ вокруг текста, используя разрывы строк выше и ниже строки с помощью "
 "эффекта."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1105
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1113
 msgid "Pulse"
 msgstr "Pulse (Эффект пульсации)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1109
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1117
 #, fuzzy
 msgid ""
 "Pulse creates an animated pulsing effect that multiplies each character's "
@@ -194392,7 +194942,7 @@ msgstr ""
 "привлечения внимания к определённому тексту. Формат тега: ``[pulse freq=1.0 "
 "color=#ffffff40 ease=-2.0]{text}[/pulse]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1113
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1121
 msgid ""
 "``freq`` controls the frequency of the half-pulsing cycle (higher is "
 "faster). A full pulsing cycle takes ``2 * (1.0 / freq)`` seconds. ``color`` "
@@ -194407,11 +194957,11 @@ msgstr ""
 "степени функции плавности. Отрицательные значения обеспечивают плавность при "
 "приближении и удалении, поэтому значение по умолчанию равно ``-2.0``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1120
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1128
 msgid "Wave"
 msgstr "Wave (Волна)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1124
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1132
 #, fuzzy
 msgid ""
 "Wave makes the text go up and down. Its tag format is :bbcode:`[wave "
@@ -194420,7 +194970,7 @@ msgstr ""
 "Wave заставляет текст двигаться вверх и вниз. Формат тега: ``[wave amp=50.0 "
 "freq=5.0 connected=1]{text}[/wave]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1127
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1135
 msgid ""
 "``amp`` controls how high and low the effect goes, and ``freq`` controls how "
 "fast the text goes up and down. A ``freq`` value of ``0`` will result in no "
@@ -194438,11 +194988,11 @@ msgstr ""
 "перемещается отдельно, даже если они соединены лигатурами. Это может помочь "
 "обойти некоторые проблемы с отображением лигатур шрифтов."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1136
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1144
 msgid "Tornado"
 msgstr "Tornado (Торнадо)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1140
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1148
 #, fuzzy
 msgid ""
 "Tornado makes the text move around in a circle. Its tag format "
@@ -194451,7 +195001,7 @@ msgstr ""
 "Торнадо заставляет текст двигаться по кругу. Формат тега: ``[tornado "
 "radius=10.0 freq=1.0 connected=1]{text}[/tornado]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1143
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1151
 msgid ""
 "``radius`` is the radius of the circle that controls the offset, ``freq`` is "
 "how fast the text moves in a circle. A ``freq`` value of ``0`` will pause "
@@ -194470,11 +195020,11 @@ msgstr ""
 "лигатурами. Это может помочь обойти некоторые проблемы с отображением "
 "лигатур шрифтов."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1152
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1160
 msgid "Shake"
 msgstr "Shake (Встряхнуть)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1156
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1164
 #, fuzzy
 msgid ""
 "Shake makes the text shake. Its tag format is :bbcode:`[shake rate=20.0 "
@@ -194483,7 +195033,7 @@ msgstr ""
 "Shake заставляет текст дрожать. Формат тега: ``[shake rate=20.0 level=5 "
 "connected=1]{text}[/shake]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1159
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1167
 msgid ""
 "``rate`` controls how fast the text shakes, ``level`` controls how far the "
 "text is offset from the origin. If ``connected`` is ``1`` (default), glyphs "
@@ -194497,11 +195047,11 @@ msgstr ""
 "глиф перемещается индивидуально, даже если они соединены лигатурами. Это "
 "может помочь обойти некоторые проблемы с отображением лигатур шрифтов."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1166
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1174
 msgid "Fade"
 msgstr "Fade (Тускнеть)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1170
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1178
 #, fuzzy
 msgid ""
 "Fade creates a static fade effect that multiplies each character's opacity. "
@@ -194511,7 +195061,7 @@ msgstr ""
 "увеличивая прозрачность каждого символа. Формат тега: ``[fade start=4 "
 "length=14]{text}[/fade]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1173
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1181
 msgid ""
 "``start`` controls the starting position of the falloff relative to where "
 "the fade command is inserted, ``length`` controls over how many characters "
@@ -194521,11 +195071,11 @@ msgstr ""
 "команды затухания, ``length`` управляет количеством символов, на которые "
 "должно быть нанесено затухание."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1178
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1186
 msgid "Rainbow"
 msgstr "Rainbow (Радуга)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1182
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1190
 #, fuzzy
 msgid ""
 "Rainbow gives the text a rainbow color that changes over time. Its tag "
@@ -194535,7 +195085,7 @@ msgstr ""
 "Rainbow придаёт тексту радужный цвет, который меняется со временем. Формат "
 "тега: ``[rainbow freq=1.0 sat=0.8 val=0.8 speed=1.0]{text}[/rainbow]``."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1185
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1193
 msgid ""
 "``freq`` determines how many letters the rainbow extends over before it "
 "repeats itself, ``sat`` is the saturation of the rainbow, ``val`` is the "
@@ -194551,7 +195101,7 @@ msgstr ""
 "приостанавливает анимацию, а отрицательное значение ``speed`` воспроизводит "
 "анимацию назад."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1191
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1199
 msgid ""
 "Font outlines are *not* affected by the rainbow effect (they keep their "
 "original color). Existing font colors are overridden by the rainbow effect. "
@@ -194564,11 +195114,11 @@ msgstr ""
 "свойства **Modulate** и **Self Modulate** объекта CanvasItem влияют на "
 "внешний вид эффекта радуги, поскольку модуляция умножает его конечные цвета."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1197
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1205
 msgid "Custom BBCode tags and text effects"
 msgstr "Пользовательские теги BBCode и текстовые эффекты"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1199
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1207
 msgid ""
 "You can extend the :ref:`class_RichTextEffect` resource type to create your "
 "own custom BBCode tags. Create a new script file that extends "
@@ -194592,8 +195142,8 @@ msgstr ""
 "помощью метода :ref:`install_effect() "
 "<class_RichTextLabel_method_install_effect>`:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1208
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1212
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1216
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1220
 msgid ""
 "Selecting a custom RichTextEffect after saving a script that extends "
 "RichTextEffect with a ``class_name``"
@@ -194601,7 +195151,7 @@ msgstr ""
 "Выбор пользовательского RichTextEffect после сохранения скрипта, "
 "расширяющего RichTextEffect с помощью ``class_name``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1216
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1224
 msgid ""
 "If the custom effect is not registered within the RichTextLabel's **Markup > "
 "Custom Effects** property, no effect will be visible and the original tag "
@@ -194611,7 +195161,7 @@ msgstr ""
 "**Markup > Custom Effects**, эффект не будет виден, а исходный тег останется "
 "как есть."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1220
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1228
 msgid ""
 "There is only one function that you need to extend: "
 "``_process_custom_fx(char_fx)``. Optionally, you can also provide a custom "
@@ -194625,11 +195175,11 @@ msgstr ""
 "``bbcode`` или будет использовать имя файла для определения необходимого "
 "тега BBCode."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1226
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1234
 msgid "``_process_custom_fx``"
 msgstr "``_process_custom_fx``"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1228
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1236
 msgid ""
 "This is where the logic of each effect takes place and is called once per "
 "glyph during the draw phase of text rendering. This passes in "
@@ -194641,13 +195191,13 @@ msgstr ""
 "передается объект :ref:`class_CharFXTransform`, содержащий несколько "
 "переменных для управления рендерингом соответствующего глифа:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1232
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1240
 msgid "``outline`` is ``true`` if effect is called for drawing text outline."
 msgstr ""
 "``outline`` имеет значение ``true``, если эффект вызывается для рисования "
 "контура текста."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1233
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1241
 msgid ""
 "``range`` tells you how far into a given custom effect block you are in as "
 "an index."
@@ -194655,7 +195205,7 @@ msgstr ""
 "``range`` сообщает в виде индекса, как далеко вы находитесь в заданном блоке "
 "пользовательских эффектов."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1235
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1243
 msgid ""
 "``elapsed_time`` is the total amount of time the text effect has been "
 "running."
@@ -194663,7 +195213,7 @@ msgstr ""
 "``elapsed_time`` — это общее время, в течение которого работает текстовый "
 "эффект."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1236
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1244
 msgid ""
 "``visible`` will tell you whether the glyph is visible or not and will also "
 "allow you to hide a given portion of text."
@@ -194671,7 +195221,7 @@ msgstr ""
 "``visible`` сообщает, виден ли глиф, а также позволяет скрыть заданную часть "
 "текста."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1238
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1246
 msgid ""
 "``offset`` is an offset position relative to where the given glyph should "
 "render under normal circumstances."
@@ -194679,11 +195229,11 @@ msgstr ""
 "``offset`` — это позиция смещения относительно того места, где данный глиф "
 "должен отображаться при обычных обстоятельствах."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1240
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1248
 msgid "``color`` is the color of a given glyph."
 msgstr "``color`` — это цвет данного глифа."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1241
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1249
 msgid ""
 "``glyph_index`` and ``font`` is glyph being drawn and font data resource "
 "used to draw it."
@@ -194691,7 +195241,7 @@ msgstr ""
 "``glyph_index`` — это индекс отрисовываемого глифа, а ``font`` — ресурс "
 "шрифта, используемый для его отрисовки."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1242
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1250
 #, fuzzy
 msgid ""
 "Finally, ``env`` is a :ref:`class_Dictionary` of parameters assigned to a "
@@ -194709,7 +195259,7 @@ msgstr ""
 "параметры ``spread`` типа float и ``color`` типа Color в своём словаре "
 "``env``. Дополнительные примеры использования смотрите ниже."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1248
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1256
 msgid ""
 "The last thing to note about this function is that it is necessary to return "
 "a boolean ``true`` value to verify that the effect processed correctly. This "
@@ -194724,19 +195274,19 @@ msgstr ""
 "пока пользователь не исправит ошибку, возникшую в логике его "
 "пользовательского эффекта."
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1253
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1261
 msgid "Here are some examples of custom effects:"
 msgstr "Вот несколько примеров пользовательских эффектов:"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1256
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1264
 msgid "Ghost"
 msgstr "Ghost (Призрак)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1279
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1287
 msgid "Matrix"
 msgstr "Matrix (Матрица)"
 
-#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1317
+#: ../../docs/tutorials/ui/bbcode_in_richtextlabel.rst:1325
 msgid "This will add a few new BBCode commands, which can be used like so:"
 msgstr ""
 "Это добавит несколько новых команд BBCode, которые можно использовать "
@@ -195890,9 +196440,9 @@ msgid ""
 "theming and are seen as native operating system windows."
 msgstr ""
 "Отключите :ref:`display/window/subwindows/embed_subwindows "
-"<class_ProjectSettings_property_display/window/subwindows/embed_subwindows>"
-"`, чтобы дополнительные окна использовали темы операционной системы и "
-"воспринимались как собственные окна системы."
+"<class_ProjectSettings_property_display/window/subwindows/"
+"embed_subwindows>`, чтобы дополнительные окна использовали темы операционной "
+"системы и воспринимались как собственные окна системы."
 
 #: ../../docs/tutorials/ui/creating_applications.rst:693
 msgid ""
@@ -211488,6 +212038,20 @@ msgstr ""
 "скрипта, вы можете отключить исполняемую часть теста, назвав файл скрипта "
 "так, чтобы он соответствовал шаблону ``*.notest.gd``. Например, "
 "\"test_empty_file.notest.gd\"."
+
+#: ../../docs/engine_details/architecture/unit_testing.rst:457
+msgid ""
+"By default, GDScript tests suppress the ``UNTYPED_DECLARATION`` and "
+"``INFERRED_DECLARATION`` warnings. Add the comments ``# enable "
+"UNTYPED_DECLARATION`` and/or ``# enable INFERRED_DECLARATION`` to the "
+"GDScript test file to enable the corresponding warning(s) for that test."
+msgstr ""
+
+#: ../../docs/engine_details/architecture/unit_testing.rst:461
+msgid ""
+"In general, GDScript tests should not use statically-typed variables. Only "
+"enable static typing warnings if you are specifically testing them."
+msgstr ""
 
 #: ../../docs/engine_details/engine_api/index.rst:6
 msgid "Engine extension APIs"
