@@ -1,0 +1,98 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0201: The name of the delegate must end with 'EventHandler'"
+msgstr "GD0201: Delegatens namn måste sluta med 'EventHandler'"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0201"
+msgstr "GD0201"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Breaking"
+msgstr "Brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A delegate annotated with the ``[Signal]`` attribute has a name that doesn't "
+"end with 'EventHandler'."
+msgstr ""
+"En delegat med attributet ``[Signal]`` har ett namn som inte slutar med "
+"'EventHandler'."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"Godot source generators will generate C# events using the name of the "
+"delegate with the 'EventHandler' suffix removed. Adding the 'EventHandler' "
+"suffix to the name of delegates used in events is a `.NET naming convention "
+"<https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/names-"
+"of-classes-structs-and-interfaces#names-of-common-types>`_."
+msgstr ""
+"Godots källkodsgeneratorer skapar C#-händelser utifrån delegatens namn utan "
+"suffixet 'EventHandler'. Suffixet 'EventHandler' i namnet på delegater som "
+"används för händelser är en `namnkonvention i .NET <https://"
+"learn.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-classes-"
+"structs-and-interfaces#names-of-common-types>`_."
+
+msgid ""
+"Using a suffix for the delegate allows the generated event to use the name "
+"without the suffix avoiding a naming conflict."
+msgstr ""
+"Med ett suffix för delegaten kan den genererade händelsen få samma namn utan "
+"suffixet, så att en namnkonflikt undviks."
+
+msgid ""
+"Take a look at the :ref:`C# signals <doc_c_sharp_signals>` documentation for "
+"more information about how to declare and use signals."
+msgstr ""
+"I dokumentationen om :ref:`signaler i C# <doc_c_sharp_signals>` kan du läsa "
+"mer om hur du deklarerar och använder signaler."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, add 'EventHandler' to the end of the "
+"delegate name."
+msgstr "Lägg till 'EventHandler' i slutet av delegatens namn."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Signal delegates without the "
+"suffix will be ignored by the source generator, so the signal won't be "
+"registered."
+msgstr ""
+"Låt varningen vara aktiverad. Källkodsgeneratorn ignorerar signaldelegater "
+"utan suffixet och då registreras inte signalen."

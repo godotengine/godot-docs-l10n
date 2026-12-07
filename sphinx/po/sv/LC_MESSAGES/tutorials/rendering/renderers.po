@@ -1,0 +1,701 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Overview of renderers"
+msgstr "Översikt över renderare"
+
+msgid ""
+"This page gives an overview of Godot's renderers, focusing on the "
+"differences between their rendering features. For more technical details on "
+"the renderers, see :ref:`doc_internal_rendering_architecture`."
+msgstr ""
+"Den här sidan ger en översikt över Godots renderare, med fokus på "
+"skillnaderna mellan deras renderingsfunktioner. Mer teknisk information "
+"finns i :ref:`doc_internal_rendering_architecture`."
+
+msgid "Introduction"
+msgstr "Introduktion"
+
+msgid "Godot 4 includes three renderers:"
+msgstr "Godot 4 inkluderar tre renderare:"
+
+msgid ""
+"**Forward+**. The most advanced renderer, suited for desktop platforms only. "
+"Used by default on desktop platforms. This renderer uses **Vulkan**, "
+"**Direct3D 12**, or **Metal** as the rendering driver, and it uses the "
+"**RenderingDevice** backend."
+msgstr ""
+"**Forward+**. Den mest avancerade renderaren, endast lämpad för "
+"skrivbordsplattformar. Den används som standard på skrivbordsplattformar. "
+"Renderaren använder **Vulkan**, **Direct3D 12** eller **Metal** som "
+"renderingsdrivrutin och **RenderingDevice** som bakände."
+
+msgid ""
+"**Mobile**. Fewer features, but renders simple scenes faster. Suited for "
+"mobile and desktop platforms. Used by default on mobile platforms. This "
+"renderer uses **Vulkan**, **Direct3D 12**, or **Metal** as the rendering "
+"driver, and it uses the **RenderingDevice** backend."
+msgstr ""
+"**Mobile**. Har färre funktioner, men renderar enkla scener snabbare. Den är "
+"lämpad för både mobila plattformar och skrivbordsplattformar och används som "
+"standard på mobila plattformar. Renderaren använder **Vulkan**, **Direct3D "
+"12** eller **Metal** som renderingsdrivrutin och **RenderingDevice** som "
+"bakände."
+
+msgid ""
+"**Compatibility**, sometimes called **GL Compatibility**. The least advanced "
+"renderer, suited for low-end desktop and mobile platforms. Used by default "
+"on the web platform. This renderer uses **OpenGL** as the rendering driver."
+msgstr ""
+"**Compatibility**, ibland kallad **GL Compatibility**. Den minst avancerade "
+"renderaren, lämpad för enklare skrivbords- och mobilenheter. Den används som "
+"standard på webbplattformen och använder **OpenGL** som renderingsdrivrutin."
+
+msgid "Renderers, rendering drivers, and RenderingDevice"
+msgstr "Renderare, renderingsdrivrutiner och RenderingDevice"
+
+msgid ""
+"Diagram of rendering layers. The Compatibility renderer runs on the OpenGL\n"
+"driver. The Forward+ and Mobile renderers run on RenderingDevice, which can "
+"use\n"
+"Vulkan, Direct3D 12, or Metal as a rendering driver."
+msgstr ""
+"Diagram över renderingslagren. Compatibility-renderaren använder OpenGL-\n"
+"drivrutinen. Forward+- och Mobile-renderarna använder RenderingDevice, som "
+"kan använda\n"
+"Vulkan, Direct3D 12 eller Metal som renderingsdrivrutin."
+
+msgid "Godot's rendering abstraction layers."
+msgstr "Godots abstraktionslager för rendering."
+
+msgid ""
+"The *renderer*, or *rendering method*, determines which features are "
+"available. Most of the time, this is the only thing you need to think about. "
+"Godot's renderers are **Forward+**, **Mobile**, and **Compatibility**."
+msgstr ""
+"*Renderaren*, eller *renderingsmetoden*, avgör vilka funktioner som är "
+"tillgängliga. Oftast är det här det enda du behöver ta ställning till. "
+"Godots renderare är **Forward+**, **Mobile** och **Compatibility**."
+
+msgid ""
+"The *rendering driver* tells the GPU what to do, using a graphics API. Godot "
+"can use the **OpenGL**, **Vulkan**, **Direct3D 12**, and **Metal** rendering "
+"drivers. Not every GPU supports every rendering driver, and therefore not "
+"every GPU supports all renderers. Vulkan, Direct3D 12, and Metal are modern, "
+"low-level graphics APIs, and require newer hardware. OpenGL is an older "
+"graphics API that runs on most hardware."
+msgstr ""
+"*Renderingsdrivrutinen* talar om för grafikprocessorn vad den ska göra med "
+"hjälp av ett grafik-API. Godot kan använda renderingsdrivrutinerna "
+"**OpenGL**, **Vulkan**, **Direct3D 12** och **Metal**. Alla "
+"grafikprocessorer stöder inte alla renderingsdrivrutiner och därmed inte "
+"heller alla renderare. Vulkan, Direct3D 12 och Metal är moderna grafik-"
+"API:er på låg nivå som kräver nyare maskinvara. OpenGL är ett äldre grafik-"
+"API som fungerar på de flesta typer av maskinvara."
+
+msgid ""
+"RenderingDevice is a *rendering backend*, an abstraction layer between the "
+"renderer and the rendering driver. It is used by the Forward+ and Mobile "
+"renderers, and these renderers are sometimes called \"RenderingDevice-based "
+"renderers\"."
+msgstr ""
+"RenderingDevice är en *renderingsbakände*, ett abstraktionslager mellan "
+"renderaren och renderingsdrivrutinen. Den används av renderarna Forward+ och "
+"Mobile, som ibland kallas ”RenderingDevice-baserade renderare”."
+
+msgid "Choosing a renderer"
+msgstr "Välja renderare"
+
+msgid ""
+"Choosing a renderer is a complex question, and depends on your hardware and "
+"which platforms you are developing for. As a starting point:"
+msgstr ""
+"Valet av renderare är en komplex fråga som beror på maskinvaran och vilka "
+"plattformar du utvecklar för. Börja med att fundera på följande:"
+
+msgid "Choose **Forward+** if:"
+msgstr "Välj **Forward+** om:"
+
+msgid "You are developing for desktop."
+msgstr "Du utvecklar för datorer."
+
+msgid ""
+"You have relatively new hardware which supports Vulkan, Direct3D 12, or "
+"Metal."
+msgstr ""
+"Du har relativt ny maskinvara som stöder Vulkan, Direct3D 12 eller Metal."
+
+msgid "You are developing a 3D game."
+msgstr "Du utvecklar ett 3D-spel."
+
+msgid "You want to use the most advanced rendering features."
+msgstr "Du vill använda de mest avancerade renderingsfunktionerna."
+
+msgid "Choose **Mobile** if:"
+msgstr "Välj **Mobile** om:"
+
+msgid ""
+"You are developing for newer mobile devices, desktop XR, standalone XR, or "
+"desktop."
+msgstr ""
+"Du utvecklar för nyare mobila enheter, XR för datorer, fristående XR-enheter "
+"eller datorer."
+
+msgid ""
+"You want to use advanced rendering features, subject to the limitations of "
+"mobile hardware."
+msgstr ""
+"Du vill använda avancerade renderingsfunktioner med hänsyn till "
+"begränsningarna hos mobil maskinvara."
+
+msgid "Choose **Compatibility** if:"
+msgstr "Välj **Compatibility** om:"
+
+msgid ""
+"You are developing for older mobile devices, or older desktop devices. The "
+"Compatibility renderer supports the widest range of hardware."
+msgstr ""
+"Du utvecklar för äldre mobila enheter eller äldre datorer. Renderaren "
+"Compatibility stöder det bredaste urvalet av maskinvara."
+
+msgid ""
+"You are developing for web. In this case, Compatibility is the only choice."
+msgstr ""
+"Du utvecklar för webben. I så fall är Compatibility det enda alternativet."
+
+msgid ""
+"You have older hardware which does not support Vulkan. In this case, "
+"Compatibility is the only choice."
+msgstr ""
+"Du har äldre maskinvara som inte stöder Vulkan. I så fall är Compatibility "
+"det enda alternativet."
+
+msgid ""
+"You are developing a 2D game, or a 3D game which does not need advanced "
+"rendering features."
+msgstr ""
+"Du utvecklar ett 2D-spel eller ett 3D-spel som inte behöver avancerade "
+"renderingsfunktioner."
+
+msgid ""
+"You want the best performance possible on all devices and don't need "
+"advanced rendering features."
+msgstr ""
+"Du vill ha så hög prestanda som möjligt på alla enheter och behöver inte "
+"avancerade renderingsfunktioner."
+
+msgid ""
+"Keep in mind every game is unique, and this is only a starting point. For "
+"example, you might choose to use the Compatibility renderer even though you "
+"have the latest GPU, so you can support the widest range of hardware. Or you "
+"might want to use the Forward+ renderer for a 2D game, so you can use "
+"advanced features like compute shaders."
+msgstr ""
+"Tänk på att varje spel är unikt och att detta bara är en utgångspunkt. Du "
+"kan till exempel välja renderaren Compatibility även om du har den senaste "
+"grafikprocessorn, för att stödja så många olika typer av maskinvara som "
+"möjligt. Du kanske också vill använda renderaren Forward+ för ett 2D-spel så "
+"att du kan använda avancerade funktioner, till exempel beräkningsskuggningar."
+
+msgid "Switching between renderers"
+msgstr "Växla mellan renderare"
+
+msgid ""
+"In the editor, you can always switch between renderers by clicking on the "
+"renderer name in the upper-right corner of the editor."
+msgstr ""
+"I redigeraren kan du när som helst byta renderare genom att klicka på "
+"renderarens namn i det övre högra hörnet."
+
+msgid ""
+"Switching between renderers may require some manual tweaks to your scene, "
+"lighting, and environment, since each renderer is different. In general, "
+"switching between the Mobile and Forward+ renderers will require fewer "
+"adjustments than switching between the Compatibility renderer and the "
+"Forward+ or Mobile renderers."
+msgstr ""
+"När du byter renderare kan du behöva justera scenen, belysningen och miljön "
+"manuellt, eftersom renderarna fungerar olika. I allmänhet krävs färre "
+"justeringar när du växlar mellan Mobile och Forward+ än när du växlar mellan "
+"Compatibility och Forward+ eller Mobile."
+
+msgid ""
+"Since Godot 4.4, when using Forward+ or Mobile, if Vulkan is not supported, "
+"the engine will fall back to Direct3D 12 and vice versa. If the attempted "
+"fallback driver is not supported either, the engine will then fall back to "
+"Compatibility when the RenderingDevice backend is not supported. This allows "
+"the project to run anyway, but it may look different than the intended "
+"appearance due to the more limited renderer. This behavior can be disabled "
+"in the project settings by unchecking :ref:`Rendering > Rendering Device > "
+"Fallback to OpenGL 3<class_ProjectSettings_property_rendering/"
+"rendering_device/fallback_to_opengl3>`."
+msgstr ""
+"Sedan Godot 4.4 använder motorn Direct3D 12 om Vulkan inte stöds när du "
+"använder Forward+ eller Mobile, och tvärtom. Om den alternativa drivrutinen "
+"inte heller stöds växlar motorn till Compatibility när bakänden "
+"RenderingDevice saknas. Då kan projektet ändå köras, men utseendet kan "
+"skilja sig från det avsedda eftersom renderaren har fler begränsningar. Du "
+"kan inaktivera det här beteendet i projektinställningarna genom att "
+"avmarkera :ref:`Rendering > Rendering Device > Fallback to OpenGL "
+"3<class_ProjectSettings_property_rendering/rendering_device/"
+"fallback_to_opengl3>` (Rendera > Rendering Device > Reserv till OpenGL 3)."
+
+msgid "Feature comparison"
+msgstr "Funktionsjämförelse"
+
+msgid ""
+"This is not a complete list of the features of each renderer. If a feature "
+"is not listed here, it is available in all renderers, though it may be much "
+"faster on some renderers. For a list of *all* features in Godot, "
+"see :ref:`doc_list_of_features`."
+msgstr ""
+"Det här är inte en fullständig lista över funktionerna i varje renderare. Om "
+"en funktion inte finns med här är den tillgänglig i alla renderare, men kan "
+"vara mycket snabbare i vissa. En lista över *alla* funktioner i Godot finns "
+"i :ref:`doc_list_of_features`."
+
+msgid ""
+"Hardware with RenderingDevice support is hardware which can run Vulkan, "
+"Direct3D 12, or Metal."
+msgstr ""
+"Maskinvara med stöd för RenderingDevice kan köra Vulkan, Direct3D 12 eller "
+"Metal."
+
+msgid "Overall comparison"
+msgstr "Övergripande jämförelse"
+
+msgid "Feature"
+msgstr "Funktion"
+
+msgid "Compatibility"
+msgstr "Kompatibilitet"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Forward+"
+msgstr "Forward+"
+
+msgid "**Required** **hardware**"
+msgstr "**Nödvändig** **maskinvara**"
+
+msgid "Older or low-end."
+msgstr "Äldre eller enklare."
+
+msgid "Newer or high-end. Requires Vulkan, Direct3D 12, or Metal support."
+msgstr ""
+"Nyare eller kraftfullare. Kräver stöd för Vulkan, Direct3D 12 eller Metal."
+
+msgid "Runs on new hardware"
+msgstr "Fungerar på ny maskinvara"
+
+msgid "✔️ Yes."
+msgstr "✔️ Ja."
+
+msgid "Runs on old and low-end hardware"
+msgstr "Fungerar på äldre och enklare maskinvara"
+
+msgid "✔️ Yes, but slower than Compatibility."
+msgstr "✔️ Ja, men långsammare än Compatibility."
+
+msgid "✔️ Yes, but slowest of all renderers."
+msgstr "✔️ Ja, men långsammast av alla renderare."
+
+msgid "Runs on hardware without RenderingDevice support"
+msgstr "Fungerar på maskinvara utan stöd för RenderingDevice"
+
+msgid "❌ No."
+msgstr "❌ Nej."
+
+msgid "**Target platforms**"
+msgstr "**Målplattformar**"
+
+msgid "Mobile, low-end desktop, web."
+msgstr "Mobila enheter, enklare datorer, webben."
+
+msgid "Mobile, desktop."
+msgstr "Mobila enheter, datorer."
+
+msgid "Desktop."
+msgstr "Datorer."
+
+msgid "Desktop"
+msgstr "Skrivbord"
+
+msgid "✔️ Yes (low-end)."
+msgstr "✔️ Ja (enklare)."
+
+msgid "✔️ Yes (high-end)."
+msgstr "✔️ Ja (kraftfullare)."
+
+msgid "⚠️ Supported, but poorly optimized. Use Mobile or Compatibility instead."
+msgstr ""
+"⚠️ Stöds, men är dåligt optimerad. Använd Mobile eller Compatibility i "
+"stället."
+
+msgid "XR"
+msgstr "XR"
+
+msgid "⚠️ Supported, but not recommended. Use Mobile instead."
+msgstr "⚠️ Stöds, men rekommenderas inte. Använd Mobile i stället."
+
+msgid "✔️ Yes. Recommended for desktop and standalone headsets."
+msgstr "✔️ Ja. Rekommenderas för datorer och fristående headset."
+
+msgid "Web"
+msgstr "Webb"
+
+msgid "2D Games"
+msgstr "2D-spel"
+
+msgid "✔️ Yes, but Compatibility is usually good enough for 2D."
+msgstr "✔️ Ja, men Compatibility räcker oftast för 2D."
+
+msgid "3D Games"
+msgstr "3D-spel"
+
+msgid "**Feature set**"
+msgstr "**Funktionsuppsättning**"
+
+msgid "2D and core 3D features."
+msgstr "2D-funktioner och grundläggande 3D-funktioner."
+
+msgid "Most rendering features."
+msgstr "De flesta renderingsfunktioner."
+
+msgid "All rendering features."
+msgstr "Alla renderingsfunktioner."
+
+msgid "2D rendering features"
+msgstr "2D-renderingsfunktioner"
+
+msgid "Core 3D rendering features"
+msgstr "Grundläggande 3D-renderingsfunktioner"
+
+msgid "Advanced rendering features"
+msgstr "Avancerade renderingsfunktioner"
+
+msgid "⚠️ Yes, limited by mobile hardware."
+msgstr "⚠️ Ja, med begränsningar från mobil maskinvara."
+
+msgid "✔️ Yes. All rendering features are supported."
+msgstr "✔️ Ja. Alla renderingsfunktioner stöds."
+
+msgid "New features"
+msgstr "Nya funktioner"
+
+msgid ""
+"⚠️ Some new rendering features are added to Compatibility. Features are added "
+"after Mobile and Forward+."
+msgstr ""
+"⚠️ Vissa nya renderingsfunktioner läggs till i Compatibility. Funktionerna "
+"tillkommer senare än i Mobile och Forward+."
+
+msgid ""
+"✔️ Most new rendering features are added to Mobile. Mobile usually gets new "
+"features as Forward+ does."
+msgstr ""
+"✔️ De flesta nya renderingsfunktionerna läggs till i Mobile. Mobile får "
+"vanligtvis nya funktioner samtidigt som Forward+."
+
+msgid ""
+"✔️ All new features are added to Forward+. As the focus of new development, "
+"Forward+ gets features first."
+msgstr ""
+"✔️ Alla nya funktioner läggs till i Forward+. Eftersom nyutvecklingen främst "
+"fokuserar på Forward+ får den funktionerna först."
+
+msgid "Rendering cost"
+msgstr "Renderingskostnad"
+
+msgid "Low base cost, but high scaling cost."
+msgstr "Låg grundkostnad men hög skalningskostnad."
+
+msgid "Medium base cost, and medium scaling cost."
+msgstr "Medelhög grundkostnad och medelhög skalningskostnad."
+
+msgid "Highest base cost, and low scaling cost."
+msgstr "Högst grundkostnad och låg skalningskostnad."
+
+msgid "Rendering driver"
+msgstr "Renderingsdrivrutin"
+
+msgid "OpenGL."
+msgstr "OpenGL."
+
+msgid "Vulkan, Direct3D 12, or Metal."
+msgstr "Vulkan, Direct3D 12 eller Metal."
+
+msgid "Lights and shadows"
+msgstr "Ljus och skuggor"
+
+msgid "See :ref:`doc_lights_and_shadows` for more information."
+msgstr "Se :ref:`doc_lights_and_shadows` för mer information."
+
+msgid "Lighting approach"
+msgstr "Belysningsmetod"
+
+msgid ""
+"Forward single-pass. Lights with shadows use a multi-pass approach and less "
+"accurate blending."
+msgstr ""
+"Framåtbaserad rendering i ett pass. Ljus med skuggor använder flera pass och "
+"mindre exakt blandning."
+
+msgid "Forward single-pass."
+msgstr "Framåtbaserad rendering i ett pass."
+
+msgid "Clustered forward."
+msgstr "Klustrad framåtbaserad rendering."
+
+msgid "Maximum OmniLights"
+msgstr "Maximalt antal OmniLight-noder"
+
+msgid "8 per mesh. Can be increased."
+msgstr "8 per mesh. Kan ökas."
+
+msgid "8 per mesh, 256 per view."
+msgstr "8 per mesh, 256 per vy."
+
+msgid "512 per cluster. Can be increased."
+msgstr "512 per kluster. Kan ökas."
+
+msgid "Maximum SpotLights"
+msgstr "Maximalt antal SpotLight-noder"
+
+msgid "Maximum DirectionalLights"
+msgstr "Maximalt antal DirectionalLight-noder"
+
+msgid "8"
+msgstr "8"
+
+msgid "PCSS for OmniLight and SpotLight"
+msgstr "PCSS för OmniLight och SpotLight"
+
+msgid "❌ Not supported."
+msgstr "❌ Stöds inte."
+
+msgid "✔️ Supported."
+msgstr "✔️ Stöds."
+
+msgid "PCSS for DirectionalLight"
+msgstr "PCSS för DirectionalLight"
+
+msgid "Light projector textures"
+msgstr "Ljusprojektortexturer"
+
+msgid "Contact shadows"
+msgstr "Kontaktskuggor"
+
+msgid "Global Illumination"
+msgstr "Global Illumination"
+
+msgid ""
+"See :ref:`doc_introduction_to_global_illumination` for more information."
+msgstr "Se :ref:`doc_introduction_to_global_illumination` för mer information."
+
+msgid "ReflectionProbe"
+msgstr "ReflectionProbe"
+
+msgid "✔️ Supported, 2 per mesh."
+msgstr "✔️ Stöds, 2 per mesh."
+
+msgid "✔️ Supported, 8 per mesh."
+msgstr "✔️ Stöds, 8 per mesh."
+
+msgid "✔️ Supported, up to 256 in scene (64 by default)."
+msgstr "✔️ Stöds, upp till 256 i scenen (64 som standard)."
+
+msgid "LightmapGI"
+msgstr "LightmapGI"
+
+msgid ""
+"⚠️ Rendering of baked lightmaps is supported. Baking requires hardware with "
+"RenderingDevice support."
+msgstr ""
+"⚠️ Återgivning av förbakade ljuskartor stöds. Förbakning kräver maskinvara "
+"med stöd för RenderingDevice."
+
+msgid "VoxelGI"
+msgstr "VoxelGI"
+
+msgid "Screen-Space Indirect Lighting (SSIL)"
+msgstr "Skärmrumsbaserad indirekt belysning (SSIL)"
+
+msgid "Signed Distance Field Global Illumination (SDFGI)"
+msgstr "Global belysning med signerat avståndsfält (SDFGI)"
+
+msgid "Environment and post-processing"
+msgstr "Miljö och efterbehandling"
+
+msgid "See :ref:`doc_environment_and_post_processing` for more information."
+msgstr "Se :ref:`doc_environment_and_post_processing` för mer information."
+
+msgid "Fog (Depth and Height)"
+msgstr "Dimma (djup och höjd)"
+
+msgid "Volumetric Fog"
+msgstr "Volymetrisk dimma"
+
+msgid "Tonemapping"
+msgstr "Tonmappning"
+
+msgid "Screen-Space Reflections"
+msgstr "Skärmrumsreflektioner"
+
+msgid "Screen-Space Ambient Occlusion (SSAO)"
+msgstr "Skärmrumsbaserad omgivningsocklusion (SSAO)"
+
+msgid "Glow"
+msgstr "Glöd"
+
+msgid "Adjustments"
+msgstr "Justeringar"
+
+msgid "Custom post-processing with fullscreen quad"
+msgstr "Anpassad efterbehandling med helskärmskvadrat"
+
+msgid "Custom post-processing with CompositorEffects"
+msgstr "Anpassad efterbehandling med CompositorEffects"
+
+msgid "Antialiasing"
+msgstr "Antialiasing"
+
+msgid "See :ref:`doc_3d_antialiasing` for more information."
+msgstr "Se :ref:`doc_3d_antialiasing` för mer information."
+
+msgid "MSAA 3D"
+msgstr "MSAA 3D"
+
+msgid "⚠️ Supported, but no alpha to coverage."
+msgstr "⚠️ Stöds, men Alpha to Coverage stöds inte."
+
+msgid "MSAA 2D"
+msgstr "MSAA 2D"
+
+msgid "TAA"
+msgstr "TAA"
+
+msgid "FSR2"
+msgstr "FSR2"
+
+msgid "FXAA"
+msgstr "FXAA"
+
+msgid "SMAA"
+msgstr "SMAA"
+
+msgid "SSAA"
+msgstr "SSAA"
+
+msgid "Screen-space roughness limiter"
+msgstr "Skärmrumsbaserad råhetsbegränsare"
+
+msgid "StandardMaterial features"
+msgstr "StandardMaterial-funktioner"
+
+msgid "See :ref:`doc_standard_material_3d` for more information."
+msgstr "Se :ref:`doc_standard_material_3d` för mer information."
+
+msgid "Subsurface scattering"
+msgstr "Ljusspridning under ytan"
+
+msgid "Shader features"
+msgstr "Shaderfunktioner"
+
+msgid "See :ref:`doc_shading_reference` for more information."
+msgstr "Se :ref:`doc_shading_reference` för mer information."
+
+msgid "Screen texture"
+msgstr "Skärmtextur"
+
+msgid "Depth texture"
+msgstr "Djuptextur"
+
+msgid "Normal/Roughness buffer"
+msgstr "Normal-/strävhetsbuffert"
+
+msgid "Compute shaders"
+msgstr "Beräkningsshaders"
+
+msgid "⚠️ Supported, but comes with a performance penalty on older devices."
+msgstr "⚠️ Stöds, men försämrar prestandan på äldre enheter."
+
+msgid "Other features"
+msgstr "Andra funktioner"
+
+msgid "Color precision"
+msgstr "Färgprecision"
+
+msgid "RGBA8. Low dynamic range, medium precision."
+msgstr "RGBA8. Lågt dynamiskt omfång, medelhög precision."
+
+msgid ""
+"RGB10A2. Medium dynamic range, low precision. RGBA16F if HDR 2D is enabled."
+msgstr ""
+"RGB10A2. Medelhögt dynamiskt omfång, låg precision. RGBA16F om HDR för 2D är "
+"aktiverat."
+
+msgid "RGBA16F. High dynamic range, good precision."
+msgstr "RGBA16F. Högt dynamiskt omfång, god precision."
+
+msgid "Depth precision"
+msgstr "Djupnoggrannhet"
+
+msgid "24-bit without reverse Z. Medium precision."
+msgstr "24 bitar utan omvänd Z. Medelhög precision."
+
+msgid "24-bit with reverse Z. Medium precision."
+msgstr "24 bitar med omvänd Z. Medelhög precision."
+
+msgid "32-bit with reverse Z. Good precision."
+msgstr "32 bitar med omvänd Z. God precision."
+
+msgid "Debanding"
+msgstr "Avbandning"
+
+msgid "Variable rate shading"
+msgstr "Skuggning med variabel frekvens"
+
+msgid "Decals"
+msgstr "Dekaler"
+
+msgid "✔️ Supported. 8 per surface, 64 per view (adjustable)."
+msgstr "✔️ Stöds. 8 per yta, 64 per vy (kan justeras)."
+
+msgid "✔️ Supported. 8 per surface."
+msgstr "✔️ Stöds. 8 per yta."
+
+msgid "✔️ Supported. No limit per surface (clustered)."
+msgstr "✔️ Stöds. Ingen gräns per yta (klustrad)."
+
+msgid "Particle trails"
+msgstr "Partikelspår"
+
+msgid "Particle SDF collision"
+msgstr "SDF-kollision för partiklar"
+
+msgid "Depth of field blur"
+msgstr "Skärpedjupsoskärpa"
+
+msgid "Adaptive and Mailbox VSync modes"
+msgstr "VSync-lägena Adaptive och Mailbox"
+
+msgid "2D HDR Viewport"
+msgstr "2D-HDR-visningsområde"
+
+msgid "HDR output"
+msgstr "HDR-utdata"
+
+msgid "RenderingDevice access"
+msgstr "Åtkomst till RenderingDevice"

@@ -1,0 +1,548 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Spawning monsters"
+msgstr "Skapa monster"
+
+msgid ""
+"In this part, we're going to spawn monsters along a path randomly. By the "
+"end, you will have monsters roaming the game board."
+msgstr ""
+"I den här delen skapar vi monster slumpmässigt längs en bana. När delen är "
+"klar rör sig monster över spelområdet."
+
+msgid "|image0|"
+msgstr "|image0|"
+
+msgid "image0"
+msgstr "image0"
+
+msgid ""
+"Double-click on ``main.tscn`` in the *FileSystem* dock to open the ``Main`` "
+"scene."
+msgstr ""
+"Dubbelklicka på ``main.tscn`` i filsystemspanelen för att öppna scenen "
+"``Main``."
+
+msgid ""
+"Before drawing the path, we're going to change the game resolution. Our game "
+"has a default window size of ``1152x648``. We're going to set it to "
+"``720x540``, a nice little box."
+msgstr ""
+"Innan banan ritas ändrar vi spelets upplösning. Spelfönstrets förvalda "
+"storlek är ``1152x648``. Vi ändrar den till ``720x540``, en lagom liten ruta."
+
+msgid "Go to *Project -> Project Settings*."
+msgstr "Gå till *Projekt > Projektinställningar*."
+
+msgid "|image1|"
+msgstr "|image1|"
+
+msgid "image1"
+msgstr "image1"
+
+msgid "If you still have *Input Map* open, switch to the *General* tab."
+msgstr ""
+"Om fliken *Inmatningskarta* fortfarande är öppen växlar du till fliken "
+"*Allmänt*."
+
+msgid ""
+"In the left menu, navigate down to *Display -> Window*. On the right, set "
+"the *Viewport Width* to ``720`` and the *Viewport Height* to ``540``."
+msgstr ""
+"Gå till *Visa → Fönster* i vänstermenyn. Ställ in *Visningens bredd* på "
+"``720`` och *Viewport-höjd* på ``540`` till höger."
+
+msgid "|image2|"
+msgstr "|image2|"
+
+msgid "image2"
+msgstr "image2"
+
+msgid "Creating the spawn path"
+msgstr "Skapa spawn-banan"
+
+msgid ""
+"Like you did in the 2D game tutorial, you're going to design a path and use "
+"a :ref:`PathFollow3D <class_PathFollow3D>` node to sample random locations "
+"on it."
+msgstr ""
+"Precis som i handledningen för 2D-spelet utformar vi en bana och använder "
+"en :ref:`PathFollow3D <class_PathFollow3D>`-nod för att välja slumpmässiga "
+"positioner på den."
+
+msgid ""
+"In 3D though, it's a bit more complicated to draw the path. We want it to be "
+"around the game view so monsters appear right outside the screen. But if we "
+"draw a path, we won't see it from the camera preview."
+msgstr ""
+"I 3D är det dock lite mer komplicerat att rita banan. Vi vill att den ska "
+"omge spelvyn så att monster visas strax utanför skärmen. Om vi ritar en bana "
+"syns den däremot inte i kamerans förhandsgranskning."
+
+msgid ""
+"To find the view's limits, we can use some placeholder meshes. Your viewport "
+"should still be split into two parts, with the camera preview at the bottom. "
+"If that isn't the case, press :kbd:`Ctrl + 2` (:kbd:`Cmd + 2` on macOS) to "
+"split the view into two. Select the :ref:`Camera3D <class_Camera3D>` node "
+"and click the *Preview* checkbox in the bottom viewport."
+msgstr ""
+"För att hitta vygränserna kan vi använda tillfälliga meshar. Visningsområdet "
+"ska fortfarande vara delat i två delar med kamerans förhandsgranskning "
+"längst ned. Om det inte är det trycker du på :kbd:`Ctrl + 2` (:kbd:`Cmd + 2` "
+"i macOS). Markera noden :ref:`Camera3D <class_Camera3D>` och klicka på "
+"kryssrutan *Förhandsvisa* i det nedre visningsområdet."
+
+msgid "|image3|"
+msgstr "|image3|"
+
+msgid "image3"
+msgstr "image3"
+
+msgid "Adding placeholder cylinders"
+msgstr "Lägga till tillfälliga cylindrar"
+
+msgid ""
+"Let's add the placeholder meshes. Add a new :ref:`Node3D <class_Node3D>` as "
+"a child of the ``Main`` node and name it ``Cylinders``. We'll use it to "
+"group the cylinders. Select ``Cylinders`` and add a child "
+"node :ref:`MeshInstance3D <class_MeshInstance3D>`"
+msgstr ""
+"Nu lägger vi till de tillfälliga mesharna. Lägg till en ny :ref:`Node3D "
+"<class_Node3D>` som underordnad till noden ``Main`` och ge den namnet "
+"``Cylinders``. Den används för att gruppera cylindrarna. Markera "
+"``Cylinders`` och lägg till en underordnad :ref:`MeshInstance3D "
+"<class_MeshInstance3D>`."
+
+msgid "|image4|"
+msgstr "|image4|"
+
+msgid "image4"
+msgstr "image4"
+
+msgid "In the *Inspector*, assign a *CylinderMesh* to the *Mesh* property."
+msgstr ""
+"Tilldela en *CylinderMesh* till egenskapen *Mesh* i panelen *Granskare*."
+
+msgid "|image5|"
+msgstr "|image5|"
+
+msgid "image5"
+msgstr "image5"
+
+msgid ""
+"Set the top viewport to the top orthogonal view using the menu in the "
+"viewport's top-left corner. Alternatively, you can press the keypad's 7 key."
+msgstr ""
+"Ställ in det övre visningsområdet på ortografisk vy ovanifrån med menyn "
+"längst upp till vänster i visningsområdet. Du kan även trycka på tangenten 7 "
+"på det numeriska tangentbordet."
+
+msgid "|image6|"
+msgstr "|image6|"
+
+msgid "image6"
+msgstr "image6"
+
+msgid ""
+"The grid may be distracting. You can toggle it by going to the *View* menu "
+"in the toolbar and clicking *View Grid*."
+msgstr ""
+"Rutnätet kan vara distraherande. Växla det genom att öppna menyn *Vy* i "
+"verktygsfältet och klicka på *Visa rutnät*."
+
+msgid "|image7|"
+msgstr "|image7|"
+
+msgid "image7"
+msgstr "image7"
+
+msgid ""
+"You now want to move the cylinder along the ground plane, looking at the "
+"camera preview in the bottom viewport. I recommend using grid snap to do so. "
+"You can toggle it by clicking the magnet icon in the toolbar or pressing Y."
+msgstr ""
+"Flytta nu cylindern längs markplanet medan du tittar på kamerans "
+"förhandsgranskning i det nedre visningsområdet. Vi rekommenderar fästning "
+"mot rutnät. Växla funktionen med magnetikonen i verktygsfältet eller "
+"tangenten Y."
+
+msgid "|image8|"
+msgstr "|image8|"
+
+msgid "image8"
+msgstr "image8"
+
+msgid ""
+"Move the cylinder so it's right outside the camera's view in the top-left "
+"corner."
+msgstr ""
+"Flytta cylindern så att den ligger precis utanför kamerans vy i det övre "
+"vänstra hörnet."
+
+msgid "|image9|"
+msgstr "|image9|"
+
+msgid "image9"
+msgstr "image9"
+
+msgid ""
+"We're going to create copies of the mesh and place them around the game "
+"area. Press :kbd:`Ctrl + D` (:kbd:`Cmd + D` on macOS) to duplicate the node. "
+"You can also right-click the node in the *Scene* dock and select "
+"*Duplicate*. Move the copy down along the blue Z axis until it's right "
+"outside the camera's preview."
+msgstr ""
+"Vi skapar kopior av meshen och placerar dem runt spelområdet. Tryck "
+"på :kbd:`Ctrl + D` (:kbd:`Cmd + D` i macOS) för att duplicera noden. Du kan "
+"även högerklicka på noden i scenpanelen och välja *Duplicera*. Flytta kopian "
+"nedåt längs den blå Z-axeln tills den ligger precis utanför kamerans "
+"förhandsgranskning."
+
+msgid ""
+"Select both cylinders by pressing the :kbd:`Shift` key and clicking on the "
+"unselected one and duplicate them."
+msgstr ""
+"Markera båda cylindrarna genom att hålla ned :kbd:`Skift` och klicka på den "
+"omarkerade och duplicera dem."
+
+msgid "|image10|"
+msgstr "|image10|"
+
+msgid "image10"
+msgstr "image10"
+
+msgid "Move them to the right by dragging the red X axis."
+msgstr "Flytta dem åt höger genom att dra i den röda X-axeln."
+
+msgid "|image11|"
+msgstr "|image11|"
+
+msgid "image11"
+msgstr "image11"
+
+msgid ""
+"They're a bit hard to see in white, aren't they? Let's make them stand out "
+"by giving them a new material."
+msgstr ""
+"De är ganska svåra att se när de är vita. Vi gör dem tydligare genom att ge "
+"dem ett nytt material."
+
+msgid ""
+"In 3D, materials define a surface's visual properties like its color, how it "
+"reflects light, and more. We can use them to change the color of a mesh."
+msgstr ""
+"I 3D definierar material en ytas visuella egenskaper, exempelvis färg och "
+"hur den reflekterar ljus. Vi kan använda dem för att ändra meshens färg."
+
+msgid ""
+"We can update all four cylinders at once. Select all the mesh instances in "
+"the *Scene* dock. To do so, you can click on the first one and Shift click "
+"on the last one."
+msgstr ""
+"Alla fyra cylindrar kan uppdateras samtidigt. Markera alla meshinstanser i "
+"scenpanelen genom att klicka på den första och skiftklicka på den sista."
+
+msgid "|image12|"
+msgstr "|image12|"
+
+msgid "image12"
+msgstr "image12"
+
+msgid ""
+"In the *Inspector*, expand the *Material* section and assign "
+"a :ref:`StandardMaterial3D <class_StandardMaterial3D>` to slot *0*."
+msgstr ""
+"Expandera avsnittet *Material* i panelen *Granskare* och tilldela "
+"en :ref:`StandardMaterial3D <class_StandardMaterial3D>` till plats *0*."
+
+msgid "|image13|"
+msgstr "|image13|"
+
+msgid "image13"
+msgstr "image13"
+
+msgid ""
+"Click the sphere icon to open the material resource. You get a preview of "
+"the material and a long list of sections filled with properties. You can use "
+"these to create all sorts of surfaces, from metal to rock or water."
+msgstr ""
+"Klicka på sfärikonen för att öppna materialresursen. En förhandsgranskning "
+"av materialet och en lång lista med avsnitt och egenskaper visas. Med dem "
+"kan du skapa alla sorters ytor, från metall till sten eller vatten."
+
+msgid "Expand the *Albedo* section."
+msgstr "Expandera avsnittet *Albedo*."
+
+msgid ""
+"Set the color to something that contrasts with the background, like a bright "
+"orange."
+msgstr ""
+"Ställ in färgen på något som kontrasterar mot bakgrunden, exempelvis klar "
+"orange."
+
+msgid "|image14|"
+msgstr "|image14|"
+
+msgid "image14"
+msgstr "image14"
+
+msgid ""
+"We can now use the cylinders as guides. Fold them in the *Scene* dock by "
+"clicking the gray arrow next to them. Moving forward, you can also toggle "
+"their visibility by clicking the eye icon next to *Cylinders*."
+msgstr ""
+"Nu kan vi använda cylindrarna som riktmärken. Fäll ihop dem i panelen *Scen* "
+"genom att klicka på den grå pilen bredvid dem. Framöver kan du också visa "
+"eller dölja dem genom att klicka på ögonikonen bredvid *Cylinders*."
+
+msgid "|image15|"
+msgstr "|image15|"
+
+msgid "image15"
+msgstr "image15"
+
+msgid ""
+"Add a child node :ref:`Path3D <class_Path3D>` to ``Main`` node. In the "
+"toolbar, four icons appear. Click the *Add Point* tool, the icon with the "
+"green \"+\" sign."
+msgstr ""
+"Lägg till en underordnad :ref:`Path3D <class_Path3D>` till noden ``Main``. "
+"Fyra ikoner visas i verktygsfältet. Klicka på verktyget *Lägg till punkt*, "
+"ikonen med det gröna plustecknet."
+
+msgid "|image16|"
+msgstr "|image16|"
+
+msgid "image16"
+msgstr "image16"
+
+msgid "You can hover any icon to see a tooltip describing the tool."
+msgstr ""
+"Håll muspekaren över en ikon för att visa ett verktygstips som beskriver "
+"verktyget."
+
+msgid ""
+"Click in the center of each cylinder to create a point. Then, click the "
+"*Close Curve* icon in the toolbar to close the path. If any point is a bit "
+"off, you can click and drag on it to reposition it."
+msgstr ""
+"Klicka i mitten av varje cylinder för att skapa en punkt. Klicka sedan på "
+"ikonen *Stäng kurva* i verktygsfältet för att stänga banan. Om en punkt "
+"ligger fel kan du dra den till rätt position."
+
+msgid "|image17|"
+msgstr "|image17|"
+
+msgid "image17"
+msgstr "image17"
+
+msgid "Your path should look like this."
+msgstr "Banan ska se ut så här."
+
+msgid "|image18|"
+msgstr "|image18|"
+
+msgid "image18"
+msgstr "image18"
+
+msgid ""
+"To sample random positions on it, we need a :ref:`PathFollow3D "
+"<class_PathFollow3D>` node. Add a :ref:`PathFollow3D <class_PathFollow3D>` "
+"as a child of the ``Path3D``. Rename the two nodes to ``SpawnLocation`` and "
+"``SpawnPath``, respectively. It's more descriptive of what we'll use them "
+"for."
+msgstr ""
+"För att välja slumpmässiga positioner på den behöver vi "
+"en :ref:`PathFollow3D <class_PathFollow3D>`-nod. Lägg till "
+"en :ref:`PathFollow3D <class_PathFollow3D>` som underordnad till ``Path3D``. "
+"Byt namn på noderna till ``SpawnLocation`` respektive ``SpawnPath``. Namnen "
+"beskriver tydligare hur de används."
+
+msgid "|image19|"
+msgstr "|image19|"
+
+msgid "image19"
+msgstr "image19"
+
+msgid "With that, we're ready to code the spawn mechanism."
+msgstr "Därmed är vi redo att programmera skapandemekanismen."
+
+msgid "Spawning monsters randomly"
+msgstr "Skapa monster slumpmässigt"
+
+msgid "Right-click on the ``Main`` node and attach a new script to it."
+msgstr "Högerklicka på noden ``Main`` och koppla ett nytt skript till den."
+
+msgid ""
+"We first export a variable to the *Inspector* so that we can assign "
+"``mob.tscn`` or any other monster to it."
+msgstr ""
+"Först exporterar vi en variabel så att den visas i panelen *Granskare*. Där "
+"kan vi tilldela den ``mob.tscn`` eller en annan monsterscen."
+
+msgid ""
+"We want to spawn mobs at regular time intervals. To do this, we need to go "
+"back to the scene and add a timer. Before that, though, we need to assign "
+"the ``mob.tscn`` file to the ``mob_scene`` property above (otherwise it's "
+"null!)"
+msgstr ""
+"Vi vill skapa fiender med regelbundna tidsintervall. Därför går vi tillbaka "
+"till scenen och lägger till en timer. Innan dess måste filen ``mob.tscn`` "
+"tilldelas egenskapen ``mob_scene`` ovan. Annars är värdet null."
+
+msgid ""
+"Head back to the 3D screen and select the ``Main`` node. Drag ``mob.tscn`` "
+"from the *FileSystem* dock to the *Mob Scene* slot in the *Inspector*."
+msgstr ""
+"Gå tillbaka till 3D-vyn och markera noden ``Main``. Dra ``mob.tscn`` från "
+"panelen *Filsystem* till platsen *Mob Scene* i panelen *Granskare*."
+
+msgid "|image20|"
+msgstr "|image20|"
+
+msgid "image20"
+msgstr "image20"
+
+msgid ""
+"Add a new :ref:`Timer <class_Timer>` node as a child of ``Main``. Name it "
+"``MobTimer``."
+msgstr ""
+"Lägg till en ny :ref:`Timer <class_Timer>` som underordnad till ``Main``. Ge "
+"den namnet ``MobTimer``."
+
+msgid "|image21|"
+msgstr "|image21|"
+
+msgid "image21"
+msgstr "image21"
+
+msgid ""
+"In the *Inspector*, set its *Wait Time* to ``0.5`` seconds and turn on "
+"*Autostart* so it automatically starts when we run the game."
+msgstr ""
+"Ställ in dess *Väntetid* på ``0.5`` sekunder i panelen *Granskare* och "
+"aktivera *Självstart* så att den startas automatiskt när spelet körs."
+
+msgid "|image22|"
+msgstr "|image22|"
+
+msgid "image22"
+msgstr "image22"
+
+msgid ""
+"Timers emit a ``timeout`` signal every time they reach the end of their "
+"*Wait Time*. By default, they restart automatically, emitting the signal in "
+"a cycle. We can connect to this signal from the *Main* node to spawn "
+"monsters every ``0.5`` seconds."
+msgstr ""
+"Timer-noder skickar signalen ``timeout`` varje gång den tid som angetts "
+"under *Väntetid* har gått. Som standard startar de automatiskt om och "
+"skickar signalen cykliskt. Vi kan ansluta signalen till noden *Main* för att "
+"skapa monster var ``0.5`` sekund."
+
+msgid ""
+"With the *MobTimer* still selected, head to the *Signals* dock on the right, "
+"and double-click the ``timeout`` signal."
+msgstr ""
+"Med *MobTimer* fortfarande markerad öppnar du panelen *Signaler* till höger "
+"och dubbelklickar på signalen ``timeout``."
+
+msgid "|image23|"
+msgstr "|image23|"
+
+msgid "image23"
+msgstr "image23"
+
+msgid "Connect it to the *Main* node."
+msgstr "Anslut den till noden *Main*."
+
+msgid "|image24|"
+msgstr "|image24|"
+
+msgid "image24"
+msgstr "image24"
+
+msgid ""
+"This will take you back to the script, with a new empty "
+"``_on_mob_timer_timeout()`` function."
+msgstr ""
+"Du kommer tillbaka till skriptet, där en ny tom funktion "
+"``_on_mob_timer_timeout()`` har lagts till."
+
+msgid "Let's code the mob spawning logic. We're going to:"
+msgstr "Nu ska vi programmera logiken som skapar monstren. Vi kommer att:"
+
+msgid "Instantiate the mob scene."
+msgstr "Instansiera monsterscenen."
+
+msgid "Sample a random position on the spawn path."
+msgstr "Välja en slumpmässig position på skapandebanan."
+
+msgid "Get the player's position."
+msgstr "Hämta spelarens position."
+
+msgid ""
+"Call the mob's ``initialize()`` method, passing it the random position and "
+"the player's position."
+msgstr ""
+"Anropa monstrets metod ``initialize()`` och skicka med den slumpmässiga "
+"positionen och spelarens position."
+
+msgid "Add the mob as a child of the *Main* node."
+msgstr "Lägga till monstret som barnnod till noden *Main*."
+
+msgid ""
+"Above, ``randf()`` produces a random value between ``0`` and ``1``, which is "
+"what the *PathFollow* node's ``progress_ratio`` expects: 0 is the start of "
+"the path, 1 is the end of the path. The path we have set is around the "
+"camera's viewport, so any random value between 0 and 1 is a random position "
+"alongside the edges of the viewport!"
+msgstr ""
+"Ovan genererar ``randf()`` ett slumpmässigt värde mellan ``0`` och ``1``, "
+"vilket är vad egenskapen ``progress_ratio`` för noden *PathFollow* förväntar "
+"sig: 0 är början av banan och 1 är slutet. Banan vi har skapat går runt "
+"kamerans visningsområde, så varje slumpmässigt värde mellan 0 och 1 "
+"motsvarar en slumpmässig position längs visningsområdets kanter!"
+
+msgid ""
+"Note that if you remove the ``Player`` from the main scene, the following "
+"line"
+msgstr ""
+"Observera att om du tar bort ``Player`` från huvudscenen ger följande rad"
+
+msgid "gives an error because there is no $Player!"
+msgstr "ett fel eftersom $Player inte finns!"
+
+msgid "Here is the complete ``main.gd`` script so far, for reference."
+msgstr "Här är hela skriptet ``main.gd`` hittills som referens."
+
+msgid ""
+"You can test the scene by pressing :kbd:`F6` (:kbd:`Cmd + R` on macOS). You "
+"should see the monsters spawn and move in a straight line."
+msgstr ""
+"Du kan testa scenen genom att trycka på :kbd:`F6` (:kbd:`Cmd + R` i macOS). "
+"Monstren ska skapas och röra sig i en rak linje."
+
+msgid "|image25|"
+msgstr "|image25|"
+
+msgid "image25"
+msgstr "image25"
+
+msgid ""
+"For now, they bump and slide against one another when their paths cross. "
+"We'll address this in the next part."
+msgstr ""
+"För tillfället stöter de ihop och glider mot varandra när deras banor "
+"korsas. Det åtgärdar vi i nästa del."

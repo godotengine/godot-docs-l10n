@@ -1,0 +1,87 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0401: The class must derive from Godot.GodotObject or a derived class"
+msgstr ""
+"GD0401: Klassen måste ärva från Godot.GodotObject direkt eller indirekt"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0401"
+msgstr "GD0401"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Breaking - If changing the inheritance chain"
+msgstr "Brytande om arvskedjan ändras"
+
+msgid "Non-breaking - If removing the ``[GlobalClass]`` attribute"
+msgstr "Icke-brytande om attributet ``[GlobalClass]`` tas bort"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A type annotated with the ``[GlobalClass]`` attribute does not derive from "
+"``GodotObject``."
+msgstr ""
+"En typ med attributet ``[GlobalClass]`` ärver inte från ``GodotObject``."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"The ``[GlobalClass]`` has no effect for types that don't derive from "
+"``GodotObject``. Every :ref:`global class <doc_c_sharp_global_classes>` must "
+"ultimately derive from ``GodotObject`` so it can be marshalled."
+msgstr ""
+"Attributet ``[GlobalClass]`` har ingen verkan på typer som inte ärver från "
+"``GodotObject``. Varje :ref:`global klass <doc_c_sharp_global_classes>` "
+"måste ytterst ärva från ``GodotObject`` så att den kan överföras mellan C# "
+"och Godot."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, change the type to derive from "
+"``GodotObject`` or remove the ``[GlobalClass]`` attribute."
+msgstr ""
+"Ändra typen så att den ärver från ``GodotObject`` eller ta bort attributet "
+"``[GlobalClass]``."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Adding the ``[GlobalClass]`` to a "
+"type that doesn't derive from ``GodotObject`` is an easy mistake to make and "
+"this warning helps users realize that it may result in unexpected errors."
+msgstr ""
+"Låt varningen vara aktiverad. Det är lätt att av misstag ge en typ som inte "
+"ärver från ``GodotObject`` attributet ``[GlobalClass]``. Varningen "
+"uppmärksammar dig på att det kan orsaka oväntade fel."

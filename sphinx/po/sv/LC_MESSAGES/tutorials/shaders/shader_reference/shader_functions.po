@@ -1,0 +1,4829 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Built-in shader functions"
+msgstr "Inbyggda shaderfunktioner"
+
+msgid ""
+"Godot supports a large number of built-in shader functions, conforming "
+"roughly to the GLSL ES 3.0 specification."
+msgstr ""
+"Godot stöder många inbyggda shaderfunktioner som i stort följer "
+"specifikationen GLSL ES 3.0."
+
+msgid ""
+"The following type aliases only used in documentation to reduce repetitive "
+"function declarations. They can each refer to any of several actual types."
+msgstr ""
+"Dokumentationen använder följande typalias för att slippa upprepa "
+"funktionsdeklarationer. Varje alias kan motsvara flera olika typer."
+
+msgid "alias"
+msgstr "alias"
+
+msgid "actual types"
+msgstr "faktiska typer"
+
+msgid "glsl documentation alias"
+msgstr "alias i GLSL-dokumentationen"
+
+msgid "vec_type"
+msgstr "vec_type"
+
+msgid "float, vec2, vec3, or vec4"
+msgstr "float, vec2, vec3 eller vec4"
+
+msgid "genType"
+msgstr "genType"
+
+msgid "vec_int_type"
+msgstr "vec_int_type"
+
+msgid "int, ivec2, ivec3, or ivec4"
+msgstr "int, ivec2, ivec3 eller ivec4"
+
+msgid "genIType"
+msgstr "genIType"
+
+msgid "vec_uint_type"
+msgstr "vec_uint_type"
+
+msgid "uint, uvec2, uvec3, or uvec4"
+msgstr "uint, uvec2, uvec3 eller uvec4"
+
+msgid "genUType"
+msgstr "genUType"
+
+msgid "vec_bool_type"
+msgstr "vec_bool_type"
+
+msgid "bool, bvec2, bvec3, or bvec4"
+msgstr "bool, bvec2, bvec3 eller bvec4"
+
+msgid "genBType"
+msgstr "genBType"
+
+msgid "mat_type"
+msgstr "mat_type"
+
+msgid "mat2, mat3, or mat4"
+msgstr "mat2, mat3 eller mat4"
+
+msgid "mat"
+msgstr "mat"
+
+msgid "gvec4_type"
+msgstr "gvec4_type"
+
+msgid "vec4, ivec4, or uvec4"
+msgstr "vec4, ivec4 eller uvec4"
+
+msgid "gvec4"
+msgstr "gvec4"
+
+msgid "gsampler2D"
+msgstr "gsampler2D"
+
+msgid "sampler2D, isampler2D, or uSampler2D"
+msgstr "sampler2D, isampler2D eller uSampler2D"
+
+msgid "gsampler2DArray"
+msgstr "gsampler2DArray"
+
+msgid "sampler2DArray, isampler2DArray, or uSampler2DArray"
+msgstr "sampler2DArray, isampler2DArray eller uSampler2DArray"
+
+msgid "gsampler3D"
+msgstr "gsampler3D"
+
+msgid "sampler3D, isampler3D, or uSampler3D"
+msgstr "sampler3D, isampler3D eller uSampler3D"
+
+msgid ""
+"If any of these are specified for multiple parameters, they must all be the "
+"same type unless otherwise noted."
+msgstr ""
+"Om någon av dessa anges för flera parametrar måste de ha samma typ, om inget "
+"annat anges."
+
+msgid ""
+"Many functions that accept one or more vectors or matrices perform the "
+"described function on each component of the vector/matrix. Some examples:"
+msgstr ""
+"Många funktioner som tar emot en eller flera vektorer eller matriser utför "
+"operationen på varje komponent i vektorn eller matrisen. Här är några "
+"exempel:"
+
+msgid "Operation"
+msgstr "Operation"
+
+msgid "Equivalent scalar operation"
+msgstr "Motsvarande skalära operation"
+
+msgid "``sqrt(vec2(4.0, 64.0))``"
+msgstr "``sqrt(vec2(4.0, 64.0))``"
+
+msgid "``vec2(sqrt(4.0), sqrt(64.0))``"
+msgstr "``vec2(sqrt(4.0), sqrt(64.0))``"
+
+msgid "``min(vec2(3.0, 4.0), 1.0)``"
+msgstr "``min(vec2(3.0, 4.0), 1.0)``"
+
+msgid "``vec2(min(3.0, 1.0), min(4.0, 1.0))``"
+msgstr "``vec2(min(3.0, 1.0), min(4.0, 1.0))``"
+
+msgid "``min(vec3(1.0, 2.0, 3.0), vec3(5.0, 1.0, 3.0))``"
+msgstr "``min(vec3(1.0, 2.0, 3.0), vec3(5.0, 1.0, 3.0))``"
+
+msgid "``vec3(min(1.0, 5.0), min(2.0, 1.0), min(3.0, 3.0))``"
+msgstr "``vec3(min(1.0, 5.0), min(2.0, 1.0), min(3.0, 3.0))``"
+
+msgid "``mod(vec3(3.0, 8.0, 5.0), 2.0)``"
+msgstr "``mod(vec3(3.0, 8.0, 5.0), 2.0)``"
+
+msgid "``vec3(mod(3.0, 2.0), mod(8.0, 2.0), mod(5.0, 2.0))``"
+msgstr "``vec3(mod(3.0, 2.0), mod(8.0, 2.0), mod(5.0, 2.0))``"
+
+msgid "``pow(vec3(3.0, 8.0, 5.0), vec3(1.0, 2.0, 4.0))``"
+msgstr "``pow(vec3(3.0, 8.0, 5.0), vec3(1.0, 2.0, 4.0))``"
+
+msgid "``vec3(pow(3.0, 1.0), pow(8.0, 2.0), pow(5.0, 4.0))``"
+msgstr "``vec3(pow(3.0, 1.0), pow(8.0, 2.0), pow(5.0, 4.0))``"
+
+msgid ""
+"The `GLSL Language Specification <http://www.opengl.org/registry/doc/"
+"GLSLangSpec.4.30.6.pdf>`_ says under section 5.10 Vector and Matrix "
+"Operations:"
+msgstr ""
+"I avsnitt 5.10, Vector and Matrix Operations, i `GLSL Language Specification "
+"<http://www.opengl.org/registry/doc/GLSLangSpec.4.30.6.pdf>`_ står det:"
+
+msgid ""
+"With a few exceptions, operations are component-wise. Usually, when an "
+"operator operates on a vector or matrix, it is operating independently on "
+"each component of the vector or matrix, in a component-wise fashion. [...] "
+"The exceptions are matrix multiplied by vector, vector multiplied by matrix, "
+"and matrix multiplied by matrix. These do not operate component-wise, but "
+"rather perform the correct linear algebraic multiply."
+msgstr ""
+"Med några få undantag utförs operationer komponentvis. När en operator "
+"verkar på en vektor eller matris arbetar den vanligtvis separat med varje "
+"komponent. [...] Undantagen är multiplikation av matris med vektor, vektor "
+"med matris och matris med matris. Dessa operationer utförs inte komponentvis "
+"utan följer i stället reglerna för linjär algebra."
+
+msgid ""
+"These function descriptions are adapted and modified from `official OpenGL "
+"documentation <https://registry.khronos.org/OpenGL-Refpages/gl4/>`__ "
+"originally published by Khronos Group under the `Open Publication License "
+"<https://opencontent.org/openpub>`__. Each function description links to the "
+"corresponding official OpenGL documentation. Modification history for this "
+"page can be found on `GitHub <https://github.com/godotengine/godot-docs/blob/"
+"master/tutorials/shaders/shader_reference/shader_functions.rst>`__."
+msgstr ""
+"Funktionsbeskrivningarna har bearbetats och anpassats från `OpenGL:s "
+"officiella dokumentation <https://registry.khronos.org/OpenGL-Refpages/gl4/"
+">`__, som Khronos Group ursprungligen publicerade under licensen `Open "
+"Publication License <https://opencontent.org/openpub>`__. Varje "
+"funktionsbeskrivning länkar till motsvarande officiella OpenGL-"
+"dokumentation. Du hittar ändringshistoriken för den här sidan på `GitHub "
+"<https://github.com/godotengine/godot-docs/blob/master/tutorials/shaders/"
+"shader_reference/shader_functions.rst>`__."
+
+msgid "Trigonometric functions"
+msgstr "Trigonometriska funktioner"
+
+msgid "Return Type"
+msgstr "Returtyp"
+
+msgid "Function"
+msgstr "Funktion"
+
+msgid "Description / Return value"
+msgstr "Beskrivning / returvärde"
+
+msgid "|vec_type|"
+msgstr "|vec_type|"
+
+msgid ":ref:`radians<shader_func_radians>`\\ (\\ |vec_type| degrees)"
+msgstr ":ref:`radians<shader_func_radians>`\\ (\\ |vec_type| grader)"
+
+msgid "Convert degrees to radians."
+msgstr "Konvertera grader till radianer."
+
+msgid ":ref:`degrees<shader_func_degrees>`\\ (\\ |vec_type| radians)"
+msgstr ":ref:`degrees<shader_func_degrees>`\\ (\\ |vec_type| radianer)"
+
+msgid "Convert radians to degrees."
+msgstr "Konvertera radianer till grader."
+
+msgid ":ref:`sin<shader_func_sin>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`sin<shader_func_sin>`\\ (\\ |vec_type| x)"
+
+msgid "Sine."
+msgstr "Sinus."
+
+msgid ":ref:`cos<shader_func_cos>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`cos<shader_func_cos>`\\ (\\ |vec_type| x)"
+
+msgid "Cosine."
+msgstr "Cosinus."
+
+msgid ":ref:`tan<shader_func_tan>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`tan<shader_func_tan>`\\ (\\ |vec_type| x)"
+
+msgid "Tangent."
+msgstr "Tangens."
+
+msgid ":ref:`asin<shader_func_asin>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`asin<shader_func_asin>`\\ (\\ |vec_type| x)"
+
+msgid "Arc sine."
+msgstr "Arcussinus."
+
+msgid ":ref:`acos<shader_func_acos>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`acos<shader_func_acos>`\\ (\\ |vec_type| x)"
+
+msgid "Arc cosine."
+msgstr "Arcuscosinus."
+
+msgid ":ref:`atan<shader_func_atan>`\\ (\\ |vec_type| y_over_x)"
+msgstr ":ref:`atan<shader_func_atan>`\\ (\\ |vec_type| y_over_x)"
+
+msgid ":ref:`atan<shader_func_atan2>`\\ (\\ |vec_type| y, |vec_type| x)"
+msgstr ":ref:`atan<shader_func_atan2>`\\ (\\ |vec_type| y, |vec_type| x)"
+
+msgid "Arc tangent."
+msgstr "Arcustangens."
+
+msgid ":ref:`sinh<shader_func_sinh>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`sinh<shader_func_sinh>`\\ (\\ |vec_type| x)"
+
+msgid "Hyperbolic sine."
+msgstr "Hyperbolisk sinus."
+
+msgid ":ref:`cosh<shader_func_cosh>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`cosh<shader_func_cosh>`\\ (\\ |vec_type| x)"
+
+msgid "Hyperbolic cosine."
+msgstr "Hyperbolisk cosinus."
+
+msgid ":ref:`tanh<shader_func_tanh>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`tanh<shader_func_tanh>`\\ (\\ |vec_type| x)"
+
+msgid "Hyperbolic tangent."
+msgstr "Hyperbolisk tangens."
+
+msgid ":ref:`asinh<shader_func_asinh>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`asinh<shader_func_asinh>`\\ (\\ |vec_type| x)"
+
+msgid "Arc hyperbolic sine."
+msgstr "Invers hyperbolisk sinus."
+
+msgid ":ref:`acosh<shader_func_acosh>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`acosh<shader_func_acosh>`\\ (\\ |vec_type| x)"
+
+msgid "Arc hyperbolic cosine."
+msgstr "Invers hyperbolisk cosinus."
+
+msgid ":ref:`atanh<shader_func_atanh>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`atanh<shader_func_atanh>`\\ (\\ |vec_type| x)"
+
+msgid "Arc hyperbolic tangent."
+msgstr "Invers hyperbolisk tangens."
+
+msgid "Trigonometric function descriptions"
+msgstr "Beskrivningar av trigonometriska funktioner"
+
+msgid ""
+"|vec_type| **radians**\\ (\\ |vec_type| "
+"degrees) :ref:`🔗<shader_func_radians>`"
+msgstr ""
+"|vec_type| **radians**\\ (\\ |vec_type| "
+"degrees) :ref:`🔗<shader_func_radians>`"
+
+msgid "|componentwise|"
+msgstr "|componentwise|"
+
+msgid ""
+"Converts a quantity specified in degrees into radians, with the formula "
+"``degrees * (PI / 180)``."
+msgstr ""
+"Omvandlar ett värde i grader till radianer enligt formeln ``degrees * (PI / "
+"180)``."
+
+msgid "param degrees"
+msgstr "param degrees"
+
+msgid "The quantity, in degrees, to be converted to radians."
+msgstr "Värdet i grader som ska omvandlas till radianer."
+
+msgid "return"
+msgstr "return"
+
+msgid "The input ``degrees`` converted to radians."
+msgstr "Indata ``degrees`` konverterad till radianer."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/radians.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/radians.xhtml"
+
+msgid ""
+"|vec_type| **degrees**\\ (\\ |vec_type| "
+"radians) :ref:`🔗<shader_func_degrees>`"
+msgstr ""
+"|vec_type| **degrees**\\ (\\ |vec_type| "
+"radians) :ref:`🔗<shader_func_degrees>`"
+
+msgid ""
+"Converts a quantity specified in radians into degrees, with the formula "
+"``radians * (180 / PI)``"
+msgstr ""
+"Omvandlar ett värde i radianer till grader enligt formeln ``radians * (180 / "
+"PI)``"
+
+msgid "param radians"
+msgstr "param radians"
+
+msgid "The quantity, in radians, to be converted to degrees."
+msgstr "Värdet i radianer som ska omvandlas till grader."
+
+msgid "The input ``radians`` converted to degrees."
+msgstr "Indata ``radians`` konverterad till grader."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/degrees.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/degrees.xhtml"
+
+msgid "|vec_type| **sin**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_sin>`"
+msgstr "|vec_type| **sin**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_sin>`"
+
+msgid "Returns the trigonometric sine of ``angle``."
+msgstr "Returnerar den trigonometriska sinusfunktionen för ``angle``."
+
+msgid "param angle"
+msgstr "param angle"
+
+msgid "The quantity, in radians, of which to return the sine."
+msgstr "Vinkeln i radianer som sinusvärdet ska beräknas för."
+
+msgid "The sine of ``angle``."
+msgstr "Sinusvärdet för ``angle``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sin.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sin.xhtml"
+
+msgid "|vec_type| **cos**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_cos>`"
+msgstr "|vec_type| **cos**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_cos>`"
+
+msgid "Returns the trigonometric cosine of ``angle``."
+msgstr "Returnerar den trigonometriska cosinusfunktionen för ``angle``."
+
+msgid "The quantity, in radians, of which to return the cosine."
+msgstr "Vinkeln i radianer som cosinusvärdet ska beräknas för."
+
+msgid "The cosine of ``angle``."
+msgstr "Cosinusvärdet för ``angle``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cos.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cos.xhtml"
+
+msgid "|vec_type| **tan**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_tan>`"
+msgstr "|vec_type| **tan**\\ (\\ |vec_type| angle) :ref:`🔗<shader_func_tan>`"
+
+msgid "Returns the trigonometric tangent of ``angle``."
+msgstr "Returnerar den trigonometriska tangensfunktionen för ``angle``."
+
+msgid "The quantity, in radians, of which to return the tangent."
+msgstr "Vinkeln i radianer som tangensvärdet ska beräknas för."
+
+msgid "The tangent of ``angle``."
+msgstr "Tangensvärdet för ``angle``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/tan.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/tan.xhtml"
+
+msgid "|vec_type| **asin**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_asin>`"
+msgstr "|vec_type| **asin**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_asin>`"
+
+msgid ""
+"Arc sine, or inverse sine. Calculates the angle whose sine is ``x`` and is "
+"in the range ``[-PI/2, PI/2]``. The result is undefined if ``x < -1`` or ``x "
+"> 1``."
+msgstr ""
+"Arcussinus, eller invers sinus. Beräknar vinkeln vars sinus är ``x`` och som "
+"ligger i intervallet ``[-PI/2, PI/2]``. Resultatet är odefinierat om ``x < "
+"-1`` eller ``x > 1``."
+
+msgid "param x"
+msgstr "param x"
+
+msgid "The value whose arc sine to return."
+msgstr "Värdet vars arcussinus ska returneras."
+
+msgid "The angle whose trigonometric sine is ``x``."
+msgstr "Vinkeln vars trigonometriska sinus är ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/asin.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/asin.xhtml"
+
+msgid "|vec_type| **acos**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_acos>`"
+msgstr "|vec_type| **acos**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_acos>`"
+
+msgid ""
+"Arc cosine, or inverse cosine. Calculates the angle whose cosine is ``x`` "
+"and is in the range ``[0, PI]``."
+msgstr ""
+"Arcuscosinus, eller invers cosinus. Beräknar vinkeln vars cosinus är ``x`` "
+"och som ligger i intervallet ``[0, PI]``."
+
+msgid "The result is undefined if ``x < -1`` or ``x > 1``."
+msgstr "Resultatet är odefinierat om ``x < -1`` eller ``x > 1``."
+
+msgid "The value whose arc cosine to return."
+msgstr "Värdet vars arcuscosinus ska returneras."
+
+msgid "The angle whose trigonometric cosine is ``x``."
+msgstr "Vinkeln vars trigonometriska cosinus är ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/acos.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/acos.xhtml"
+
+msgid ""
+"|vec_type| **atan**\\ (\\ |vec_type| y_over_x) :ref:`🔗<shader_func_atan>`"
+msgstr ""
+"|vec_type| **atan**\\ (\\ |vec_type| y_over_x) :ref:`🔗<shader_func_atan>`"
+
+msgid "Calculates the arc tangent given a tangent value of ``y/x``."
+msgstr "Beräknar arcustangens utifrån tangensvärdet ``y/x``."
+
+msgid ""
+"Because of the sign ambiguity, the function cannot determine with certainty "
+"in which quadrant the angle falls only by its tangent value. If you need to "
+"know the quadrant, use :ref:`atan(vec_type y, vec_type "
+"x)<shader_func_atan2>`."
+msgstr ""
+"Eftersom tecknen är tvetydiga kan funktionen inte avgöra enbart utifrån "
+"tangensvärdet i vilken kvadrant vinkeln ligger. Om du behöver veta "
+"kvadranten använder du :ref:`atan(vec_type y, vec_type "
+"x)<shader_func_atan2>`."
+
+msgid "param y_over_x"
+msgstr "param y_over_x"
+
+msgid "The fraction whose arc tangent to return."
+msgstr "Kvoten vars arcustangens ska returneras."
+
+msgid ""
+"The trigonometric arc-tangent of ``y_over_x`` and is in the range ``[-PI/2, "
+"PI/2]``."
+msgstr ""
+"Den trigonometriska arcustangensen för ``y_over_x``, i intervallet ``[-PI/2, "
+"PI/2]``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/atan.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/atan.xhtml"
+
+msgid ""
+"|vec_type| **atan**\\ (\\ |vec_type| y, |vec_type| "
+"x) :ref:`🔗<shader_func_atan2>`"
+msgstr ""
+"|vec_type| **atan**\\ (\\ |vec_type| y, |vec_type| "
+"x) :ref:`🔗<shader_func_atan2>`"
+
+msgid ""
+"Calculates the arc tangent given a numerator and denominator. The signs of "
+"``y`` and ``x`` are used to determine the quadrant that the angle lies in. "
+"The result is undefined if ``x == 0``."
+msgstr ""
+"Beräknar arcustangens utifrån en täljare och nämnare. Tecknen för ``y`` och "
+"``x`` avgör i vilken kvadrant vinkeln ligger. Resultatet är odefinierat om "
+"``x == 0``."
+
+msgid ""
+"Equivalent to :ref:`atan2() <class_@GlobalScope_method_atan2>` in GDScript."
+msgstr "Motsvarar :ref:`atan2() <class_@GlobalScope_method_atan2>` i GDScript."
+
+msgid "param y"
+msgstr "param y"
+
+msgid "The numerator of the fraction whose arc tangent to return."
+msgstr "Täljaren i kvoten vars arcustangens ska returneras."
+
+msgid "The denominator of the fraction whose arc tangent to return."
+msgstr "Nämnaren i kvoten vars arcustangens ska returneras."
+
+msgid ""
+"The trigonometric arc tangent of ``y/x`` and is in the range ``[-PI, PI]``."
+msgstr ""
+"Den trigonometriska arcustangensen för ``y/x``, i intervallet ``[-PI, PI]``."
+
+msgid "|vec_type| **sinh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sinh>`"
+msgstr "|vec_type| **sinh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sinh>`"
+
+msgid "Calculates the hyperbolic sine using ``(e^x - e^-x)/2``."
+msgstr "Beräknar den hyperboliska sinusfunktionen med ``(e^x - e^-x)/2``."
+
+msgid "The value whose hyperbolic sine to return."
+msgstr "Värdet vars hyperboliska sinus ska returneras."
+
+msgid "The hyperbolic sine of ``x``."
+msgstr "Den hyperboliska sinusfunktionen för ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sinh.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sinh.xhtml"
+
+msgid "|vec_type| **cosh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_cosh>`"
+msgstr "|vec_type| **cosh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_cosh>`"
+
+msgid "Calculates the hyperbolic cosine using ``(e^x + e^-x)/2``."
+msgstr "Beräknar den hyperboliska cosinusfunktionen med ``(e^x + e^-x)/2``."
+
+msgid "The value whose hyperbolic cosine to return."
+msgstr "Värdet vars hyperboliska cosinus ska returneras."
+
+msgid "The hyperbolic cosine of ``x``."
+msgstr "Den hyperboliska cosinusfunktionen för ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cosh.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cosh.xhtml"
+
+msgid "|vec_type| **tanh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_tanh>`"
+msgstr "|vec_type| **tanh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_tanh>`"
+
+msgid "Calculates the hyperbolic tangent using ``sinh(x)/cosh(x)``."
+msgstr "Beräknar den hyperboliska tangensfunktionen med ``sinh(x)/cosh(x)``."
+
+msgid "The value whose hyperbolic tangent to return."
+msgstr "Värdet vars hyperboliska tangens ska returneras."
+
+msgid "The hyperbolic tangent of ``x``."
+msgstr "Den hyperboliska tangensfunktionen för ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/tanh.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/tanh.xhtml"
+
+msgid "|vec_type| **asinh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_asinh>`"
+msgstr "|vec_type| **asinh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_asinh>`"
+
+msgid ""
+"Calculates the arc hyperbolic sine of ``x``, or the inverse of ``sinh``."
+msgstr ""
+"Beräknar den inversa hyperboliska sinusfunktionen för ``x``, alltså inversen "
+"till ``sinh``."
+
+msgid "The value whose arc hyperbolic sine to return."
+msgstr "Värdet vars inversa hyperboliska sinus ska returneras."
+
+msgid "The arc hyperbolic sine of ``x``."
+msgstr "Den inversa hyperboliska sinusfunktionen för ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/asinh.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/asinh.xhtml"
+
+msgid "|vec_type| **acosh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_acosh>`"
+msgstr "|vec_type| **acosh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_acosh>`"
+
+msgid ""
+"Calculates the arc hyperbolic cosine of ``x``, or the non-negative inverse "
+"of ``cosh``. The result is undefined if ``x < 1``."
+msgstr ""
+"Beräknar den inversa hyperboliska cosinusfunktionen för ``x``, alltså den "
+"icke-negativa inversen till ``cosh``. Resultatet är odefinierat om ``x < 1``."
+
+msgid "The value whose arc hyperbolic cosine to return."
+msgstr "Värdet vars inversa hyperboliska cosinus ska returneras."
+
+msgid "The arc hyperbolic cosine of ``x``."
+msgstr "Den inversa hyperboliska cosinusfunktionen för ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/acosh.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/acosh.xhtml"
+
+msgid "|vec_type| **atanh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_atanh>`"
+msgstr "|vec_type| **atanh**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_atanh>`"
+
+msgid ""
+"Calculates the arc hyperbolic tangent of ``x``, or the inverse of ``tanh``. "
+"The result is undefined if ``abs(x) > 1``."
+msgstr ""
+"Beräknar den inversa hyperboliska tangensfunktionen för ``x``, alltså "
+"inversen till ``tanh``. Resultatet är odefinierat om ``abs(x) > 1``."
+
+msgid "The value whose arc hyperbolic tangent to return."
+msgstr "Värdet vars inversa hyperboliska tangens ska returneras."
+
+msgid "The arc hyperbolic tangent of ``x``."
+msgstr "Den inversa hyperboliska tangensfunktionen för ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/atanh.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/atanh.xhtml"
+
+msgid "Exponential and math functions"
+msgstr "Exponential- och matematiska funktioner"
+
+msgid ":ref:`pow<shader_func_pow>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ":ref:`pow<shader_func_pow>`\\ (\\ |vec_type| x, |vec_type| y)"
+
+msgid "Power (undefined if ``x < 0`` or if ``x == 0`` and ``y <= 0``)."
+msgstr ""
+"Upphöjning (odefinierad om ``x < 0`` eller om ``x == 0`` och ``y <= 0``)."
+
+msgid ":ref:`exp<shader_func_exp>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`exp<shader_func_exp>`\\ (\\ |vec_type| x)"
+
+msgid "Base-e exponential."
+msgstr "Exponentialfunktion med basen e."
+
+msgid ":ref:`exp2<shader_func_exp2>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`exp2<shader_func_exp2>`\\ (\\ |vec_type| x)"
+
+msgid "Base-2 exponential."
+msgstr "Exponentialfunktion med basen 2."
+
+msgid ":ref:`log<shader_func_log>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`log<shader_func_log>`\\ (\\ |vec_type| x)"
+
+msgid "Natural (base-e) logarithm."
+msgstr "Naturlig logaritm (med basen e)."
+
+msgid ":ref:`log2<shader_func_log2>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`log2<shader_func_log2>`\\ (\\ |vec_type| x)"
+
+msgid "Base-2 logarithm."
+msgstr "Bas 2-logaritm."
+
+msgid ":ref:`sqrt<shader_func_sqrt>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`sqrt<shader_func_sqrt>`\\ (\\ |vec_type| x)"
+
+msgid "Square root."
+msgstr "Kvadratrot."
+
+msgid ":ref:`inversesqrt<shader_func_inversesqrt>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`inversesqrt<shader_func_inversesqrt>`\\ (\\ |vec_type| x)"
+
+msgid "Inverse square root."
+msgstr "Invers kvadratrot."
+
+msgid "|vec_int_type|"
+msgstr "|vec_int_type|"
+
+msgid ":ref:`abs<shader_func_abs>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`abs<shader_func_abs>`\\ (\\ |vec_type| x)"
+
+msgid ":ref:`abs<shader_func_abs>`\\ (\\ |vec_int_type| x)"
+msgstr ":ref:`abs<shader_func_abs>`\\ (\\ |vec_int_type| x)"
+
+msgid "Absolute value (returns positive value if negative)."
+msgstr "Absolutbelopp (returnerar ett positivt värde om värdet är negativt)."
+
+msgid ":ref:`sign<shader_func_sign>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`sign<shader_func_sign>`\\ (\\ |vec_type| x)"
+
+msgid "Returns ``1.0`` if positive, ``-1.0`` if negative, ``0.0`` otherwise."
+msgstr ""
+"Returnerar ``1.0`` om värdet är positivt, ``-1.0`` om det är negativt och "
+"annars ``0.0``."
+
+msgid ":ref:`sign<shader_func_sign>`\\ (\\ |vec_int_type| x)"
+msgstr ":ref:`sign<shader_func_sign>`\\ (\\ |vec_int_type| x)"
+
+msgid "Returns ``1`` if positive, ``-1`` if negative, ``0`` otherwise."
+msgstr ""
+"Returnerar ``1`` om värdet är positivt, ``-1`` om det är negativt och annars "
+"``0``."
+
+msgid ":ref:`floor<shader_func_floor>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`floor<shader_func_floor>`\\ (\\ |vec_type| x)"
+
+msgid "Rounds to the integer below."
+msgstr "Avrundar nedåt till närmaste heltal."
+
+msgid ":ref:`round<shader_func_round>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`round<shader_func_round>`\\ (\\ |vec_type| x)"
+
+msgid "Rounds to the nearest integer."
+msgstr "Avrundar till närmaste heltal."
+
+msgid ":ref:`roundEven<shader_func_roundEven>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`roundEven<shader_func_roundEven>`\\ (\\ |vec_type| x)"
+
+msgid "Rounds to the nearest even integer."
+msgstr "Avrundar till närmaste jämna heltal."
+
+msgid ":ref:`trunc<shader_func_trunc>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`trunc<shader_func_trunc>`\\ (\\ |vec_type| x)"
+
+msgid "Truncation."
+msgstr "Trunkering."
+
+msgid ":ref:`ceil<shader_func_ceil>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`ceil<shader_func_ceil>`\\ (\\ |vec_type| x)"
+
+msgid "Rounds to the integer above."
+msgstr "Avrundar uppåt till närmaste heltal."
+
+msgid ":ref:`fract<shader_func_fract>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`fract<shader_func_fract>`\\ (\\ |vec_type| x)"
+
+msgid "Fractional (returns ``x - floor(x)``)."
+msgstr "Bråkdel (returnerar ``x - floor(x)``)."
+
+msgid ":ref:`mod<shader_func_mod>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ":ref:`mod<shader_func_mod>`\\ (\\ |vec_type| x, |vec_type| y)"
+
+msgid ":ref:`mod<shader_func_mod>`\\ (\\ |vec_type| x, float y)"
+msgstr ":ref:`mod<shader_func_mod>`\\ (\\ |vec_type| x, float y)"
+
+msgid "Modulo (division remainder)."
+msgstr "Modulo (divisionens rest)."
+
+msgid ":ref:`modf<shader_func_modf>`\\ (\\ |vec_type| x, out |vec_type| i)"
+msgstr ":ref:`modf<shader_func_modf>`\\ (\\ |vec_type| x, out |vec_type| i)"
+
+msgid "Fractional of ``x``, with ``i`` as integer part."
+msgstr "Bråkdelen av ``x``; ``i`` innehåller heltalsdelen."
+
+msgid "|vec_uint_type|"
+msgstr "|vec_uint_type|"
+
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ":ref:`min<shader_func_min>`\\ (\\ |vec_type| a, |vec_type| b)"
+
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_type| a, float b)"
+msgstr ":ref:`min<shader_func_min>`\\ (\\ |vec_type| a, float b)"
+
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_int_type| a, |vec_int_type| b)"
+msgstr ":ref:`min<shader_func_min>`\\ (\\ |vec_int_type| a, |vec_int_type| b)"
+
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_int_type| a, int b)"
+msgstr ":ref:`min<shader_func_min>`\\ (\\ |vec_int_type| a, int b)"
+
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_uint_type| a, |vec_uint_type| b)"
+msgstr ""
+":ref:`min<shader_func_min>`\\ (\\ |vec_uint_type| a, |vec_uint_type| b)"
+
+msgid ":ref:`min<shader_func_min>`\\ (\\ |vec_uint_type| a, uint b)"
+msgstr ":ref:`min<shader_func_min>`\\ (\\ |vec_uint_type| a, uint b)"
+
+msgid "Lowest value between ``a`` and ``b``."
+msgstr "Det lägsta värdet av ``a`` och ``b``."
+
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ":ref:`max<shader_func_max>`\\ (\\ |vec_type| a, |vec_type| b)"
+
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_type| a, float b)"
+msgstr ":ref:`max<shader_func_max>`\\ (\\ |vec_type| a, float b)"
+
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_int_type| a, |vec_int_type| b)"
+msgstr ":ref:`max<shader_func_max>`\\ (\\ |vec_int_type| a, |vec_int_type| b)"
+
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_int_type| a, int b)"
+msgstr ":ref:`max<shader_func_max>`\\ (\\ |vec_int_type| a, int b)"
+
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_uint_type| a, |vec_uint_type| b)"
+msgstr ""
+":ref:`max<shader_func_max>`\\ (\\ |vec_uint_type| a, |vec_uint_type| b)"
+
+msgid ":ref:`max<shader_func_max>`\\ (\\ |vec_uint_type| a, uint b)"
+msgstr ":ref:`max<shader_func_max>`\\ (\\ |vec_uint_type| a, uint b)"
+
+msgid "Highest value between ``a`` and ``b``."
+msgstr "Det högsta värdet av ``a`` och ``b``."
+
+msgid ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_type| x, |vec_type| min, |"
+"vec_type| max)"
+msgstr ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_type| x, |vec_type| min, |"
+"vec_type| max)"
+
+msgid ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_type| x, float min, float max)"
+msgstr ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_type| x, float min, float max)"
+
+msgid ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_int_type| x, |vec_int_type| min, |"
+"vec_int_type| max)"
+msgstr ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_int_type| x, |vec_int_type| min, |"
+"vec_int_type| max)"
+
+msgid ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_int_type| x, int min, int max)"
+msgstr ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_int_type| x, int min, int max)"
+
+msgid ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_uint_type| x, |vec_uint_type| "
+"min, |vec_uint_type| max)"
+msgstr ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_uint_type| x, |vec_uint_type| "
+"min, |vec_uint_type| max)"
+
+msgid ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_uint_type| x, uint min, uint max)"
+msgstr ""
+":ref:`clamp<shader_func_clamp>`\\ (\\ |vec_uint_type| x, uint min, uint max)"
+
+msgid "Clamps ``x`` between ``min`` and ``max`` (inclusive)."
+msgstr ""
+"Begränsar ``x`` till intervallet mellan ``min`` och ``max``, inklusive "
+"gränsvärdena."
+
+msgid ""
+":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c)"
+msgstr ""
+":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c)"
+
+msgid ":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, float c)"
+msgstr ":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, float c)"
+
+msgid ""
+":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, |"
+"vec_bool_type| c)"
+msgstr ""
+":ref:`mix<shader_func_mix>`\\ (\\ |vec_type| a, |vec_type| b, |"
+"vec_bool_type| c)"
+
+msgid "Linear interpolate between ``a`` and ``b`` by ``c``."
+msgstr ""
+"Utför en linjär interpolation mellan ``a`` och ``b`` med ``c`` som faktor."
+
+msgid ""
+":ref:`fma<shader_func_fma>`\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c)"
+msgstr ""
+":ref:`fma<shader_func_fma>`\\ (\\ |vec_type| a, |vec_type| b, |vec_type| c)"
+
+msgid "Fused multiply-add operation: ``(a * b + c)``"
+msgstr "Sammanslagen multiplikation och addition: ``(a * b + c)``"
+
+msgid ":ref:`step<shader_func_step>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ":ref:`step<shader_func_step>`\\ (\\ |vec_type| a, |vec_type| b)"
+
+msgid ":ref:`step<shader_func_step>`\\ (\\ float a, |vec_type| b)"
+msgstr ":ref:`step<shader_func_step>`\\ (\\ float a, |vec_type| b)"
+
+msgid "``b < a ? 0.0 : 1.0``"
+msgstr "``b < a ? 0.0 : 1.0``"
+
+msgid ""
+":ref:`smoothstep<shader_func_smoothstep>`\\ (\\ |vec_type| a, |vec_type| b, |"
+"vec_type| c)"
+msgstr ""
+":ref:`smoothstep<shader_func_smoothstep>`\\ (\\ |vec_type| a, |vec_type| b, |"
+"vec_type| c)"
+
+msgid ""
+":ref:`smoothstep<shader_func_smoothstep>`\\ (\\ float a, float b, |vec_type| "
+"c)"
+msgstr ""
+":ref:`smoothstep<shader_func_smoothstep>`\\ (\\ float a, float b, |vec_type| "
+"c)"
+
+msgid "Hermite interpolate between ``a`` and ``b`` by ``c``."
+msgstr ""
+"Utför en Hermite-interpolation mellan ``a`` och ``b`` med ``c`` som faktor."
+
+msgid "|vec_bool_type|"
+msgstr "|vec_bool_type|"
+
+msgid ":ref:`isnan<shader_func_isnan>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`isnan<shader_func_isnan>`\\ (\\ |vec_type| x)"
+
+msgid "Returns ``true`` if scalar or vector component is ``NaN``."
+msgstr "Returnerar ``true`` om en skalär eller vektorkomponent är ``NaN``."
+
+msgid ":ref:`isinf<shader_func_isinf>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`isinf<shader_func_isinf>`\\ (\\ |vec_type| x)"
+
+msgid "Returns ``true`` if scalar or vector component is ``INF``."
+msgstr "Returnerar ``true`` om en skalär eller vektorkomponent är ``INF``."
+
+msgid ":ref:`floatBitsToInt<shader_func_floatBitsToInt>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`floatBitsToInt<shader_func_floatBitsToInt>`\\ (\\ |vec_type| x)"
+
+msgid "``float`` to ``int`` bit copying, no conversion."
+msgstr "``float`` till ``int`` med bitkopiering, utan konvertering."
+
+msgid ":ref:`floatBitsToUint<shader_func_floatBitsToUint>`\\ (\\ |vec_type| x)"
+msgstr ""
+":ref:`floatBitsToUint<shader_func_floatBitsToUint>`\\ (\\ |vec_type| x)"
+
+msgid "``float`` to ``uint`` bit copying, no conversion."
+msgstr "``float`` till ``uint`` med bitkopiering, utan konvertering."
+
+msgid ""
+":ref:`intBitsToFloat<shader_func_intBitsToFloat>`\\ (\\ |vec_int_type| x)"
+msgstr ""
+":ref:`intBitsToFloat<shader_func_intBitsToFloat>`\\ (\\ |vec_int_type| x)"
+
+msgid "``int`` to ``float`` bit copying, no conversion."
+msgstr "``int`` till ``float`` med bitkopiering, utan konvertering."
+
+msgid ""
+":ref:`uintBitsToFloat<shader_func_uintBitsToFloat>`\\ (\\ |vec_uint_type| x)"
+msgstr ""
+":ref:`uintBitsToFloat<shader_func_uintBitsToFloat>`\\ (\\ |vec_uint_type| x)"
+
+msgid "``uint`` to ``float`` bit copying, no conversion."
+msgstr "``uint`` till ``float`` med bitkopiering, utan konvertering."
+
+msgid "Exponential and math function descriptions"
+msgstr "Beskrivningar av exponential- och matematiska funktioner"
+
+msgid ""
+"|vec_type| **pow**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_pow>`"
+msgstr ""
+"|vec_type| **pow**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_pow>`"
+
+msgid "Raises ``x`` to the power of ``y``."
+msgstr "Upphöjer ``x`` till ``y``."
+
+msgid "The result is undefined if ``x < 0``, or if ``x == 0`` and ``y <= 0``."
+msgstr ""
+"Resultatet är odefinierat om ``x < 0`` eller om ``x == 0`` och ``y <= 0``."
+
+msgid "The value to be raised to the power ``y``."
+msgstr "Värdet som ska upphöjas till ``y``."
+
+msgid "The power to which ``x`` will be raised."
+msgstr "Exponentvärdet som ``x`` ska upphöjas till."
+
+msgid "The value of ``x`` raised to the ``y`` power."
+msgstr "Värdet av ``x`` upphöjt till ``y``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/pow.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/pow.xhtml"
+
+msgid "|vec_type| **exp**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_exp>`"
+msgstr "|vec_type| **exp**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_exp>`"
+
+msgid ""
+"Raises ``e`` to the power of ``x``. Also known as the natural exponentiation."
+msgstr ""
+"Upphöjer ``e`` till ``x``. Funktionen kallas även naturlig exponentiering."
+
+msgid "Equivalent to ``pow(e, x)``."
+msgstr "Motsvarar ``pow(e, x)``."
+
+msgid "The value to exponentiate."
+msgstr "Värdet som ska upphöjas."
+
+msgid "The natural exponentiation of ``x``."
+msgstr "Den naturliga exponentieringen av ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/exp.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/exp.xhtml"
+
+msgid "|vec_type| **exp2**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_exp2>`"
+msgstr "|vec_type| **exp2**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_exp2>`"
+
+msgid "Raises ``2`` to the power of ``x``."
+msgstr "Upphöjer ``2`` till ``x``."
+
+msgid "Equivalent to ``pow(2.0, x)``."
+msgstr "Motsvarar ``pow(2.0, x)``."
+
+msgid "The value of the power to which ``2`` will be raised."
+msgstr "Exponenten som ``2`` ska upphöjas till."
+
+msgid "``2`` raised to the power of ``x``."
+msgstr "``2`` upphöjt till ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/exp2.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/exp2.xhtml"
+
+msgid "|vec_type| **log**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_log>`"
+msgstr "|vec_type| **log**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_log>`"
+
+msgid ""
+"Returns the natural logarithm of ``x``, i.e. the value ``y`` which satisfies "
+"``x == pow(e, y)``. The result is undefined if ``x <= 0``."
+msgstr ""
+"Returnerar den naturliga logaritmen av ``x``, det vill säga värdet ``y`` som "
+"uppfyller ``x == pow(e, y)``. Resultatet är odefinierat om ``x <= 0``."
+
+msgid "The value of which to take the natural logarithm."
+msgstr "Värdet vars naturliga logaritm ska beräknas."
+
+msgid "The natural logarithm of ``x``."
+msgstr "Den naturliga logaritmen av ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/log.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/log.xhtml"
+
+msgid "|vec_type| **log2**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_log2>`"
+msgstr "|vec_type| **log2**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_log2>`"
+
+msgid ""
+"Returns the base-2 logarithm of ``x``, i.e. the value ``y`` which satisfies "
+"``x == pow(2, y)``. The result is undefined if ``x <= 0``."
+msgstr ""
+"Returnerar 2-logaritmen av ``x``, det vill säga värdet ``y`` som uppfyller "
+"``x == pow(2, y)``. Resultatet är odefinierat om ``x <= 0``."
+
+msgid "The value of which to take the base-2 logarithm."
+msgstr "Värdet vars 2-logaritm ska beräknas."
+
+msgid "The base-2 logarithm of ``x``."
+msgstr "2-logaritmen av ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/log2.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/log2.xhtml"
+
+msgid "|vec_type| **sqrt**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sqrt>`"
+msgstr "|vec_type| **sqrt**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sqrt>`"
+
+msgid "Returns the square root of ``x``. The result is undefined if ``x < 0``."
+msgstr ""
+"Returnerar kvadratroten ur ``x``. Resultatet är odefinierat om ``x < 0``."
+
+msgid "The value of which to take the square root."
+msgstr "Värdet vars kvadratrot ska beräknas."
+
+msgid "The square root of ``x``."
+msgstr "Kvadratroten ur ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sqrt.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sqrt.xhtml"
+
+msgid ""
+"|vec_type| **inversesqrt**\\ (\\ |vec_type| "
+"x) :ref:`🔗<shader_func_inversesqrt>`"
+msgstr ""
+"|vec_type| **inversesqrt**\\ (\\ |vec_type| "
+"x) :ref:`🔗<shader_func_inversesqrt>`"
+
+msgid ""
+"Returns the inverse of the square root of ``x``, or ``1.0 / sqrt(x)``. The "
+"result is undefined if ``x <= 0``."
+msgstr ""
+"Returnerar inversen av kvadratroten ur ``x``, alltså ``1.0 / sqrt(x)``. "
+"Resultatet är odefinierat om ``x <= 0``."
+
+msgid "The value of which to take the inverse of the square root."
+msgstr "Värdet vars inversa kvadratrot ska beräknas."
+
+msgid "The inverse of the square root of ``x``."
+msgstr "Den inversa kvadratroten ur ``x``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/inversesqrt.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/inversesqrt.xhtml"
+
+msgid "|vec_type| **abs**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_abs>`"
+msgstr "|vec_type| **abs**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_abs>`"
+
+msgid ""
+"|vec_int_type| **abs**\\ (\\ |vec_int_type| x) :ref:`🔗<shader_func_abs>`"
+msgstr ""
+"|vec_int_type| **abs**\\ (\\ |vec_int_type| x) :ref:`🔗<shader_func_abs>`"
+
+msgid ""
+"Returns the absolute value of ``x``. Returns ``x`` if ``x`` is positive, "
+"otherwise returns ``-1 * x``."
+msgstr ""
+"Returnerar absolutbeloppet av ``x``. Returnerar ``x`` om värdet är positivt "
+"och annars ``-1 * x``."
+
+msgid "The value of which to return the absolute."
+msgstr "Värdet vars absolutbelopp ska returneras."
+
+msgid "The absolute value of ``x``."
+msgstr "Absolutbeloppet av ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/abs.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/abs.xhtml"
+
+msgid "|vec_type| **sign**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sign>`"
+msgstr "|vec_type| **sign**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_sign>`"
+
+msgid ""
+"|vec_int_type| **sign**\\ (\\ |vec_int_type| x) :ref:`🔗<shader_func_sign>`"
+msgstr ""
+"|vec_int_type| **sign**\\ (\\ |vec_int_type| x) :ref:`🔗<shader_func_sign>`"
+
+msgid ""
+"Returns ``-1`` if ``x < 0``, ``0`` if ``x == 0``, and ``1`` if ``x > 0``."
+msgstr ""
+"Returnerar ``-1`` om ``x < 0``, ``0`` om ``x == 0`` och ``1`` om ``x > 0``."
+
+msgid "The value from which to extract the sign."
+msgstr "Värdet vars tecken ska hämtas."
+
+msgid "The sign of ``x``."
+msgstr "Tecknet för ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sign.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/sign.xhtml"
+
+msgid "|vec_type| **floor**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_floor>`"
+msgstr "|vec_type| **floor**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_floor>`"
+
+msgid ""
+"Returns a value equal to the nearest integer that is less than or equal to "
+"``x``."
+msgstr ""
+"Returnerar det närmaste heltalet som är mindre än eller lika med ``x``."
+
+msgid "The value to floor."
+msgstr "Värdet som ska avrundas nedåt."
+
+msgid "The nearest integer that is less than or equal to ``x``."
+msgstr "Det närmaste heltalet som är mindre än eller lika med ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/floor.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/floor.xhtml"
+
+msgid "|vec_type| **round**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_round>`"
+msgstr "|vec_type| **round**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_round>`"
+
+msgid "Rounds ``x`` to the nearest integer."
+msgstr "Avrundar ``x`` till närmaste heltal."
+
+msgid ""
+"Rounding of values with a fractional part of ``0.5`` is implementation-"
+"dependent. This includes the possibility that ``round(x)`` returns the same "
+"value as ``roundEven(x)`` for all values of ``x``."
+msgstr ""
+"Avrundning av värden med bråkdelen ``0.5`` beror på implementationen. Det "
+"innebär bland annat att ``round(x)`` kan returnera samma värde som "
+"``roundEven(x)`` för alla värden på ``x``."
+
+msgid "The value to round."
+msgstr "Värdet som ska avrundas."
+
+msgid "The rounded value."
+msgstr "Det avrundade värdet."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/round.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/round.xhtml"
+
+msgid ""
+"|vec_type| **roundEven**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_roundEven>`"
+msgstr ""
+"|vec_type| **roundEven**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_roundEven>`"
+
+msgid ""
+"Rounds ``x`` to the nearest integer. A value with a fractional part of "
+"``0.5`` will always round toward the nearest even integer. For example, both "
+"``3.5`` and ``4.5`` will round to ``4.0``."
+msgstr ""
+"Avrundar ``x`` till närmaste heltal. Värden med bråkdelen ``0.5`` avrundas "
+"alltid till närmaste jämna heltal. Både ``3.5`` och ``4.5`` avrundas till "
+"exempel till ``4.0``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/roundEven.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/roundEven.xhtml"
+
+msgid "|vec_type| **trunc**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_trunc>`"
+msgstr "|vec_type| **trunc**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_trunc>`"
+
+msgid ""
+"Truncates ``x``. Returns a value equal to the nearest integer to ``x`` whose "
+"absolute value is not larger than the absolute value of ``x``."
+msgstr ""
+"Kapar ``x``. Returnerar det närmaste heltalet vars absolutbelopp inte "
+"överstiger absolutbeloppet för ``x``."
+
+msgid "The value to evaluate."
+msgstr "Värdet som ska utvärderas."
+
+msgid "The truncated value."
+msgstr "Det kapade värdet."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/trunc.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/trunc.xhtml"
+
+msgid "|vec_type| **ceil**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_ceil>`"
+msgstr "|vec_type| **ceil**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_ceil>`"
+
+msgid ""
+"Returns a value equal to the nearest integer that is greater than or equal "
+"to ``x``."
+msgstr ""
+"Returnerar det närmaste heltalet som är större än eller lika med ``x``."
+
+msgid "The ceiling-ed value."
+msgstr "Det uppåtrundade värdet."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/ceil.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/ceil.xhtml"
+
+msgid "|vec_type| **fract**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_fract>`"
+msgstr "|vec_type| **fract**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_fract>`"
+
+msgid "Returns the fractional part of ``x``."
+msgstr "Returnerar bråkdelen av ``x``."
+
+msgid "This is calculated as ``x - floor(x)``."
+msgstr "Beräknas som ``x - floor(x)``."
+
+msgid "The fractional part of ``x``."
+msgstr "Bråkdelen av ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fract.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fract.xhtml"
+
+msgid ""
+"|vec_type| **mod**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_mod>`"
+msgstr ""
+"|vec_type| **mod**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_mod>`"
+
+msgid ""
+"|vec_type| **mod**\\ (\\ |vec_type| x, float y) :ref:`🔗<shader_func_mod>`"
+msgstr ""
+"|vec_type| **mod**\\ (\\ |vec_type| x, float y) :ref:`🔗<shader_func_mod>`"
+
+msgid ""
+"Returns the value of ``x modulo y``. This is also sometimes called the "
+"remainder."
+msgstr "Returnerar värdet av ``x modulo y``. Detta kallas ibland även resten."
+
+msgid "This is computed as ``x - y * floor(x/y)``."
+msgstr "Beräknas som ``x - y * floor(x/y)``."
+
+msgid "The value of ``x modulo y``."
+msgstr "Värdet av ``x modulo y``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/mod.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/mod.xhtml"
+
+msgid ""
+"|vec_type| **modf**\\ (\\ |vec_type| x, out |vec_type| "
+"i) :ref:`🔗<shader_func_modf>`"
+msgstr ""
+"|vec_type| **modf**\\ (\\ |vec_type| x, out |vec_type| "
+"i) :ref:`🔗<shader_func_modf>`"
+
+msgid ""
+"Separates a floating-point value ``x`` into its integer and fractional parts."
+msgstr "Delar upp flyttalet ``x`` i en heltalsdel och en bråkdel."
+
+msgid ""
+"The fractional part of the number is returned from the function. The integer "
+"part (as a floating-point quantity) is returned in the output parameter "
+"``i``."
+msgstr ""
+"Funktionen returnerar talets bråkdel. Heltalsdelen returneras som ett "
+"flyttal i utdataparametern ``i``."
+
+msgid "The value to separate."
+msgstr "Värdet som ska delas upp."
+
+msgid "param out i"
+msgstr "param out i"
+
+msgid "A variable that receives the integer part of ``x``."
+msgstr "En variabel som tar emot heltalsdelen av ``x``."
+
+msgid "The fractional part of the number."
+msgstr "Talets bråkdel."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/modf.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/modf.xhtml"
+
+msgid ""
+"|vec_type| **min**\\ (\\ |vec_type| a, |vec_type| "
+"b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+"|vec_type| **min**\\ (\\ |vec_type| a, |vec_type| "
+"b) :ref:`🔗<shader_func_min>`"
+
+msgid ""
+"|vec_type| **min**\\ (\\ |vec_type| a, float b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+"|vec_type| **min**\\ (\\ |vec_type| a, float b) :ref:`🔗<shader_func_min>`"
+
+msgid ""
+"|vec_int_type| **min**\\ (\\ |vec_int_type| a, |vec_int_type| "
+"b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+"|vec_int_type| **min**\\ (\\ |vec_int_type| a, |vec_int_type| "
+"b) :ref:`🔗<shader_func_min>`"
+
+msgid ""
+"|vec_int_type| **min**\\ (\\ |vec_int_type| a, int "
+"b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+"|vec_int_type| **min**\\ (\\ |vec_int_type| a, int "
+"b) :ref:`🔗<shader_func_min>`"
+
+msgid ""
+"|vec_uint_type| **min**\\ (\\ |vec_uint_type| a, |vec_uint_type| "
+"b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+"|vec_uint_type| **min**\\ (\\ |vec_uint_type| a, |vec_uint_type| "
+"b) :ref:`🔗<shader_func_min>`"
+
+msgid ""
+"|vec_uint_type| **min**\\ (\\ |vec_uint_type| a, uint "
+"b) :ref:`🔗<shader_func_min>`"
+msgstr ""
+"|vec_uint_type| **min**\\ (\\ |vec_uint_type| a, uint "
+"b) :ref:`🔗<shader_func_min>`"
+
+msgid "Returns the minimum of two values ``a`` and ``b``."
+msgstr "Returnerar det minsta av värdena ``a`` och ``b``."
+
+msgid "Returns ``b`` if ``b < a``, otherwise returns ``a``."
+msgstr "Returnerar ``b`` om ``b < a``, annars returneras ``a``."
+
+msgid "param a"
+msgstr "param a"
+
+msgid "The first value to compare."
+msgstr "Det första värdet att jämföra."
+
+msgid "param b"
+msgstr "param b"
+
+msgid "The second value to compare."
+msgstr "Det andra värdet som ska jämföras."
+
+msgid "The minimum value."
+msgstr "Det lägsta värdet."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/min.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/min.xhtml"
+
+msgid ""
+"|vec_type| **max**\\ (\\ |vec_type| a, |vec_type| "
+"b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+"|vec_type| **max**\\ (\\ |vec_type| a, |vec_type| "
+"b) :ref:`🔗<shader_func_max>`"
+
+msgid ""
+"|vec_type| **max**\\ (\\ |vec_type| a, float b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+"|vec_type| **max**\\ (\\ |vec_type| a, float b) :ref:`🔗<shader_func_max>`"
+
+msgid ""
+"|vec_uint_type| **max**\\ (\\ |vec_uint_type| a, |vec_uint_type| "
+"b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+"|vec_uint_type| **max**\\ (\\ |vec_uint_type| a, |vec_uint_type| "
+"b) :ref:`🔗<shader_func_max>`"
+
+msgid ""
+"|vec_uint_type| **max**\\ (\\ |vec_uint_type| a, uint "
+"b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+"|vec_uint_type| **max**\\ (\\ |vec_uint_type| a, uint "
+"b) :ref:`🔗<shader_func_max>`"
+
+msgid ""
+"|vec_int_type| **max**\\ (\\ |vec_int_type| a, |vec_int_type| "
+"b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+"|vec_int_type| **max**\\ (\\ |vec_int_type| a, |vec_int_type| "
+"b) :ref:`🔗<shader_func_max>`"
+
+msgid ""
+"|vec_int_type| **max**\\ (\\ |vec_int_type| a, int "
+"b) :ref:`🔗<shader_func_max>`"
+msgstr ""
+"|vec_int_type| **max**\\ (\\ |vec_int_type| a, int "
+"b) :ref:`🔗<shader_func_max>`"
+
+msgid "Returns the maximum of two values ``a`` and ``b``."
+msgstr "Returnerar det största av värdena ``a`` och ``b``."
+
+msgid "It returns ``b`` if ``b > a``, otherwise it returns ``a``."
+msgstr "Returnerar ``b`` om ``b > a``, annars returneras ``a``."
+
+msgid "The maximum value."
+msgstr "Det maximala värdet."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/max.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/max.xhtml"
+
+msgid ""
+"|vec_type| **clamp**\\ (\\ |vec_type| x, |vec_type| minVal, |vec_type| "
+"maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+"|vec_type| **clamp**\\ (\\ |vec_type| x, |vec_type| minVal, |vec_type| "
+"maxVal) :ref:`🔗<shader_func_clamp>`"
+
+msgid ""
+"|vec_type| **clamp**\\ (\\ |vec_type| x, float minVal, float "
+"maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+"|vec_type| **clamp**\\ (\\ |vec_type| x, float minVal, float "
+"maxVal) :ref:`🔗<shader_func_clamp>`"
+
+msgid ""
+"|vec_int_type| **clamp**\\ (\\ |vec_int_type| x, |vec_int_type| minVal, |"
+"vec_int_type| maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+"|vec_int_type| **clamp**\\ (\\ |vec_int_type| x, |vec_int_type| minVal, |"
+"vec_int_type| maxVal) :ref:`🔗<shader_func_clamp>`"
+
+msgid ""
+"|vec_int_type| **clamp**\\ (\\ |vec_int_type| x, int minVal, int "
+"maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+"|vec_int_type| **clamp**\\ (\\ |vec_int_type| x, int minVal, int "
+"maxVal) :ref:`🔗<shader_func_clamp>`"
+
+msgid ""
+"|vec_uint_type| **clamp**\\ (\\ |vec_uint_type| x, |vec_uint_type| minVal, |"
+"vec_uint_type| maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+"|vec_uint_type| **clamp**\\ (\\ |vec_uint_type| x, |vec_uint_type| minVal, |"
+"vec_uint_type| maxVal) :ref:`🔗<shader_func_clamp>`"
+
+msgid ""
+"|vec_uint_type| **clamp**\\ (\\ |vec_uint_type| x, uint minVal, uint "
+"maxVal) :ref:`🔗<shader_func_clamp>`"
+msgstr ""
+"|vec_uint_type| **clamp**\\ (\\ |vec_uint_type| x, uint minVal, uint "
+"maxVal) :ref:`🔗<shader_func_clamp>`"
+
+msgid ""
+"Returns the value of ``x`` constrained to the range ``minVal`` to ``maxVal``."
+msgstr "Returnerar ``x`` begränsat till intervallet ``minVal``–``maxVal``."
+
+msgid "The returned value is computed as ``min(max(x, minVal), maxVal)``."
+msgstr "Det returnerade värdet beräknas som ``min(max(x, minVal), maxVal)``."
+
+msgid "The value to constrain."
+msgstr "Värdet som ska begränsas."
+
+msgid "param minVal"
+msgstr "param minVal"
+
+msgid "The lower end of the range into which to constrain ``x``."
+msgstr "Intervallets nedre gräns som ``x`` begränsas till."
+
+msgid "param maxVal"
+msgstr "param maxVal"
+
+msgid "The upper end of the range into which to constrain ``x``."
+msgstr "Intervallets övre gräns som ``x`` begränsas till."
+
+msgid "The clamped value."
+msgstr "Det begränsade värdet."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/clamp.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/clamp.xhtml"
+
+msgid ""
+"|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| "
+"c) :ref:`🔗<shader_func_mix>`"
+msgstr ""
+"|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| "
+"c) :ref:`🔗<shader_func_mix>`"
+
+msgid ""
+"|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, float "
+"c) :ref:`🔗<shader_func_mix>`"
+msgstr ""
+"|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, float "
+"c) :ref:`🔗<shader_func_mix>`"
+
+msgid ""
+"Performs a linear interpolation between ``a`` and ``b`` using ``c`` to "
+"weight between them."
+msgstr ""
+"Utför en linjär interpolation mellan ``a`` och ``b`` med ``c`` som vikt."
+
+msgid "Computed as ``a * (1 - c) + b * c``."
+msgstr "Beräknas som ``a * (1 - c) + b * c``."
+
+msgid ""
+"Equivalent to :ref:`lerp() <class_@GlobalScope_method_lerp>` in GDScript."
+msgstr "Motsvarar :ref:`lerp() <class_@GlobalScope_method_lerp>` i GDScript."
+
+msgid "The start of the range in which to interpolate."
+msgstr "Intervallets början för interpolation."
+
+msgid "The end of the range in which to interpolate."
+msgstr "Intervallets slut för interpolation."
+
+msgid "param c"
+msgstr "param c"
+
+msgid "The value to use to interpolate between ``a`` and ``b``."
+msgstr "Värdet som används för att interpolera mellan ``a`` och ``b``."
+
+msgid "The interpolated value."
+msgstr "Det interpolerade värdet."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/mix.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/mix.xhtml"
+
+msgid ""
+"|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, |vec_bool_type| "
+"c) :ref:`🔗<shader_func_mix>`"
+msgstr ""
+"|vec_type| **mix**\\ (\\ |vec_type| a, |vec_type| b, |vec_bool_type| "
+"c) :ref:`🔗<shader_func_mix>`"
+
+msgid ""
+"Selects either value ``a`` or value ``b`` based on the value of ``c``. For a "
+"component of ``c`` that is false, the corresponding component of ``a`` is "
+"returned. For a component of ``c`` that is true, the corresponding component "
+"of ``b`` is returned. Components of ``a`` and ``b`` that are not selected "
+"are allowed to be invalid floating-point values and will have no effect on "
+"the results."
+msgstr ""
+"Väljer värdet ``a`` eller ``b`` utifrån värdet på ``c``. Om en komponent i "
+"``c`` är falsk returneras motsvarande komponent i ``a``. Om en komponent i "
+"``c`` är sann returneras motsvarande komponent i ``b``. Icke valda "
+"komponenter i ``a`` och ``b`` får vara ogiltiga flyttalsvärden och påverkar "
+"inte resultatet."
+
+msgid ""
+"If ``a``, ``b``, and ``c`` are vector types the operation is "
+"performed :ref:`component-wise <shading_componentwise>`. For example, "
+"``mix(vec2(42, 314), vec2(9.8, 6e23), bvec2(true, false)))`` will return "
+"``vec2(9.8, 314)``."
+msgstr ""
+"Om ``a``, ``b`` och ``c`` är vektortyper utförs "
+"operationen :ref:`komponentvis <shading_componentwise>`. Exempelvis "
+"returnerar ``mix(vec2(42, 314), vec2(9.8, 6e23), bvec2(true, false)))`` "
+"värdet ``vec2(9.8, 314)``."
+
+msgid "Value returned when ``c`` is false."
+msgstr "Värdet som returneras när ``c`` är falskt."
+
+msgid "Value returned when ``c`` is true."
+msgstr "Värdet som returneras när ``c`` är sant."
+
+msgid "The value used to select between ``a`` and ``b``."
+msgstr "Värdet som används för att välja mellan ``a`` och ``b``."
+
+msgid ""
+"|vec_type| **fma**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| "
+"c) :ref:`🔗<shader_func_fma>`"
+msgstr ""
+"|vec_type| **fma**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| "
+"c) :ref:`🔗<shader_func_fma>`"
+
+msgid ""
+"Performs, where possible, a fused multiply-add operation, returning ``a * b "
+"+ c``. In use cases where the return value is eventually consumed by a "
+"variable declared as precise:"
+msgstr ""
+"Utför om möjligt en sammansmält multiplikations- och additionsoperation som "
+"returnerar ``a * b + c``. I användningsfall där returvärdet senare används "
+"av en variabel som deklarerats med ``precise`` gäller följande:"
+
+msgid ""
+"``fma()`` is considered a single operation, whereas the expression ``a * b + "
+"c`` consumed by a variable declared as precise is considered two operations."
+msgstr ""
+"``fma()`` betraktas som en enda operation, medan uttrycket ``a * b + c`` som "
+"används av en variabel deklarerad med ``precise`` betraktas som två "
+"operationer."
+
+msgid ""
+"The precision of ``fma()`` can differ from the precision of the expression "
+"``a * b + c``."
+msgstr ""
+"Precisionen hos ``fma()`` kan skilja sig från precisionen hos uttrycket ``a "
+"* b + c``."
+
+msgid ""
+"``fma()`` will be computed with the same precision as any other ``fma()`` "
+"consumed by a precise variable, giving invariant results for the same input "
+"values of ``a``, ``b``, and ``c``."
+msgstr ""
+"``fma()`` beräknas med samma precision som alla andra ``fma()``-anrop vars "
+"resultat används av en variabel med ``precise``, vilket ger invarianta "
+"resultat för samma indatavärden på ``a``, ``b`` och ``c``."
+
+msgid ""
+"Otherwise, in the absence of precise consumption, there are no special "
+"constraints on the number of operations or difference in precision between "
+"``fma()`` and the expression ``a * b + c``."
+msgstr ""
+"Om resultatet inte används med ``precise`` finns inga särskilda "
+"begränsningar för antalet operationer eller precisionsskillnaden mellan "
+"``fma()`` och uttrycket ``a * b + c``."
+
+msgid "The first value to be multiplied."
+msgstr "Det första värdet som ska multipliceras."
+
+msgid "The second value to be multiplied."
+msgstr "Det andra värdet som ska multipliceras."
+
+msgid "The value to be added to the result."
+msgstr "Värdet som ska adderas till resultatet."
+
+msgid "The value of ``a * b + c``."
+msgstr "Värdet av ``a * b + c``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fma.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fma.xhtml"
+
+msgid ""
+"|vec_type| **step**\\ (\\ |vec_type| a, |vec_type| "
+"b) :ref:`🔗<shader_func_step>`"
+msgstr ""
+"|vec_type| **step**\\ (\\ |vec_type| a, |vec_type| "
+"b) :ref:`🔗<shader_func_step>`"
+
+msgid ""
+"|vec_type| **step**\\ (\\ float a, |vec_type| b) :ref:`🔗<shader_func_step>`"
+msgstr ""
+"|vec_type| **step**\\ (\\ float a, |vec_type| b) :ref:`🔗<shader_func_step>`"
+
+msgid "Generates a step function by comparing ``b`` to ``a``."
+msgstr "Skapar en stegfunktion genom att jämföra ``b`` med ``a``."
+
+msgid ""
+"Equivalent to ``if (b < a) { return 0.0; } else { return 1.0; }``. For "
+"element ``i`` of the return value, ``0.0`` is returned if ``b[i] < a[i]``, "
+"and ``1.0`` is returned otherwise."
+msgstr ""
+"Motsvarar ``if (b < a) { return 0.0; } else { return 1.0; }``. För element "
+"``i`` i returvärdet returneras ``0.0`` om ``b[i] < a[i]``, annars returneras "
+"``1.0``."
+
+msgid "The location of the edge of the step function."
+msgstr "Stegfunktionens kantposition."
+
+msgid "The value to be used to generate the step function."
+msgstr "Värdet som används för att skapa stegfunktionen."
+
+msgid "``0.0`` or ``1.0``."
+msgstr "``0.0`` eller ``1.0``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/step.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/step.xhtml"
+
+msgid ""
+"|vec_type| **smoothstep**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| "
+"c) :ref:`🔗<shader_func_smoothstep>`"
+msgstr ""
+"|vec_type| **smoothstep**\\ (\\ |vec_type| a, |vec_type| b, |vec_type| "
+"c) :ref:`🔗<shader_func_smoothstep>`"
+
+msgid ""
+"|vec_type| **smoothstep**\\ (\\ float a, float b, |vec_type| "
+"c) :ref:`🔗<shader_func_smoothstep>`"
+msgstr ""
+"|vec_type| **smoothstep**\\ (\\ float a, float b, |vec_type| "
+"c) :ref:`🔗<shader_func_smoothstep>`"
+
+msgid ""
+"Performs smooth Hermite interpolation between ``0`` and ``1`` when a < c < "
+"b. This is useful in cases where a threshold function with a smooth "
+"transition is desired."
+msgstr ""
+"Utför en mjuk Hermite-interpolation mellan ``0`` och ``1`` när a < c < b. "
+"Detta är användbart när man vill ha en tröskelfunktion med en mjuk övergång."
+
+msgid "Smoothstep is equivalent to:"
+msgstr "Smoothstep motsvarar:"
+
+msgid "Results are undefined if ``a >= b``."
+msgstr "Resultatet är odefinierat om ``a >= b``."
+
+msgid "The value of the lower edge of the Hermite function."
+msgstr "Hermite-funktionens nedre kantvärde."
+
+msgid "The value of the upper edge of the Hermite function."
+msgstr "Hermite-funktionens övre kantvärde."
+
+msgid "The source value for interpolation."
+msgstr "Källvärdet för interpolation."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/smoothstep.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/smoothstep.xhtml"
+
+msgid ""
+"|vec_bool_type| **isnan**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_isnan>`"
+msgstr ""
+"|vec_bool_type| **isnan**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_isnan>`"
+
+msgid ""
+"For each element ``i`` of the result, returns ``true`` if ``x[i]`` is a "
+"positive or negative floating-point ``NaN`` (Not a Number) and ``false`` "
+"otherwise."
+msgstr ""
+"För varje element ``i`` i resultatet returneras ``true`` om ``x[i]`` är ett "
+"positivt eller negativt flyttalsvärde av typen ``NaN`` (Not a Number), "
+"annars returneras ``false``."
+
+msgid "The value to test for ``NaN``."
+msgstr "Värdet som ska testas för ``NaN``."
+
+msgid "``true`` or ``false``."
+msgstr "``true`` eller ``false``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/isnan.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/isnan.xhtml"
+
+msgid ""
+"|vec_bool_type| **isinf**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_isinf>`"
+msgstr ""
+"|vec_bool_type| **isinf**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_isinf>`"
+
+msgid ""
+"For each element i of the result, returns ``true`` if x[i] is positive or "
+"negative floating-point infinity and false otherwise."
+msgstr ""
+"För varje resultatelement i returneras ``true`` om x[i] är positiv eller "
+"negativ flyttals-oändlighet, annars returneras ``false``."
+
+msgid "The value to test for infinity."
+msgstr "Värdet som ska testas för oändlighet."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/isinf.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/isinf.xhtml"
+
+msgid ""
+"|vec_int_type| **floatBitsToInt**\\ (\\ |vec_type| "
+"x) :ref:`🔗<shader_func_floatBitsToInt>`"
+msgstr ""
+"|vec_int_type| **floatBitsToInt**\\ (\\ |vec_type| "
+"x) :ref:`🔗<shader_func_floatBitsToInt>`"
+
+msgid "Returns the encoding of the floating-point parameters as ``int``."
+msgstr "Returnerar flyttalsparametrarnas kodning som ``int``."
+
+msgid "The floating-point bit-level representation is preserved."
+msgstr "Flyttalets bitrepresentation bevaras."
+
+msgid "The value whose floating-point encoding to return."
+msgstr "Värdet vars flyttalskodning ska returneras."
+
+msgid "The floating-point encoding of ``x``."
+msgstr "Flyttalskodningen av ``x``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"floatBitsToInt.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"floatBitsToInt.xhtml"
+
+msgid ""
+"|vec_uint_type| **floatBitsToUint**\\ (\\ |vec_type| "
+"x) :ref:`🔗<shader_func_floatBitsToUint>`"
+msgstr ""
+"|vec_uint_type| **floatBitsToUint**\\ (\\ |vec_type| "
+"x) :ref:`🔗<shader_func_floatBitsToUint>`"
+
+msgid "Returns the encoding of the floating-point parameters as ``uint``."
+msgstr "Returnerar flyttalsparametrarnas kodning som ``uint``."
+
+msgid ""
+"|vec_type| **intBitsToFloat**\\ (\\ |vec_int_type| "
+"x) :ref:`🔗<shader_func_intBitsToFloat>`"
+msgstr ""
+"|vec_type| **intBitsToFloat**\\ (\\ |vec_int_type| "
+"x) :ref:`🔗<shader_func_intBitsToFloat>`"
+
+msgid ""
+"Converts a bit encoding to a floating-point value. Opposite of "
+"`floatBitsToInt<shader_func_floatBitsToInt>`"
+msgstr ""
+"Konverterar en bitkodning till ett flyttalsvärde. Motsatsen till "
+"`floatBitsToInt<shader_func_floatBitsToInt>`"
+
+msgid ""
+"If the encoding of a ``NaN`` is passed in ``x``, it will not signal and the "
+"resulting value will be undefined."
+msgstr ""
+"Om kodningen för ``NaN`` skickas i ``x`` utlöses ingen signal och det "
+"resulterande värdet är odefinierat."
+
+msgid ""
+"If the encoding of a floating-point infinity is passed in parameter ``x``, "
+"the resulting floating-point value is the corresponding (positive or "
+"negative) floating-point infinity."
+msgstr ""
+"Om kodningen för flyttals-oändlighet skickas i parametern ``x`` blir "
+"resultatet motsvarande positiva eller negativa flyttals-oändlighet."
+
+msgid "The bit encoding to return as a floating-point value."
+msgstr "Bitkodningen som ska returneras som ett flyttalsvärde."
+
+msgid "A floating-point value."
+msgstr "Ett flyttal."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"intBitsToFloat.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"intBitsToFloat.xhtml"
+
+msgid ""
+"|vec_type| **uintBitsToFloat**\\ (\\ |vec_uint_type| "
+"x) :ref:`🔗<shader_func_uintBitsToFloat>`"
+msgstr ""
+"|vec_type| **uintBitsToFloat**\\ (\\ |vec_uint_type| "
+"x) :ref:`🔗<shader_func_uintBitsToFloat>`"
+
+msgid ""
+"Converts a bit encoding to a floating-point value. Opposite of "
+"`floatBitsToUint<shader_func_floatBitsToUint>`"
+msgstr ""
+"Konverterar en bitkodning till ett flyttalsvärde. Motsatsen till "
+"`floatBitsToUint<shader_func_floatBitsToUint>`"
+
+msgid "Geometric functions"
+msgstr "Geometriska funktioner"
+
+msgid "float"
+msgstr "float"
+
+msgid ":ref:`length<shader_func_length>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`length<shader_func_length>`\\ (\\ |vec_type| x)"
+
+msgid "Vector length."
+msgstr "Vektorlängd."
+
+msgid ":ref:`distance<shader_func_distance>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ""
+":ref:`distance<shader_func_distance>`\\ (\\ |vec_type| a, |vec_type| b)"
+
+msgid "Distance between vectors i.e ``length(a - b)``."
+msgstr "Avståndet mellan vektorerna, det vill säga ``length(a - b)``."
+
+msgid ":ref:`dot<shader_func_dot>`\\ (\\ |vec_type| a, |vec_type| b)"
+msgstr ":ref:`dot<shader_func_dot>`\\ (\\ |vec_type| a, |vec_type| b)"
+
+msgid "Dot product."
+msgstr "Skalärprodukt."
+
+msgid "vec3"
+msgstr "vec3"
+
+msgid ":ref:`cross<shader_func_cross>`\\ (\\ vec3 a, vec3 b)"
+msgstr ":ref:`cross<shader_func_cross>`\\ (\\ vec3 a, vec3 b)"
+
+msgid "Cross product."
+msgstr "Kryssprodukt."
+
+msgid ":ref:`normalize<shader_func_normalize>`\\ (\\ |vec_type| x)"
+msgstr ":ref:`normalize<shader_func_normalize>`\\ (\\ |vec_type| x)"
+
+msgid "Normalize to unit length."
+msgstr "Normalisera till enhetslängd."
+
+msgid ":ref:`reflect<shader_func_reflect>`\\ (\\ vec3 I, vec3 N)"
+msgstr ":ref:`reflect<shader_func_reflect>`\\ (\\ vec3 I, vec3 N)"
+
+msgid "Reflect."
+msgstr "Reflektera."
+
+msgid ":ref:`refract<shader_func_refract>`\\ (\\ vec3 I, vec3 N, float eta)"
+msgstr ":ref:`refract<shader_func_refract>`\\ (\\ vec3 I, vec3 N, float eta)"
+
+msgid "Refract."
+msgstr "Refraktion."
+
+msgid ""
+":ref:`faceforward<shader_func_faceforward>`\\ (\\ |vec_type| N, |vec_type| "
+"I, |vec_type| Nref)"
+msgstr ""
+":ref:`faceforward<shader_func_faceforward>`\\ (\\ |vec_type| N, |vec_type| "
+"I, |vec_type| Nref)"
+
+msgid "If ``dot(Nref, I) < 0``, returns ``N``, otherwise ``-N``."
+msgstr "Om ``dot(Nref, I) < 0`` returneras ``N``, annars ``-N``."
+
+msgid "|mat_type|"
+msgstr "|mat_type|"
+
+msgid ""
+":ref:`matrixCompMult<shader_func_matrixCompMult>`\\ (\\ |mat_type| x, |"
+"mat_type| y)"
+msgstr ""
+":ref:`matrixCompMult<shader_func_matrixCompMult>`\\ (\\ |mat_type| x, |"
+"mat_type| y)"
+
+msgid "Matrix component multiplication."
+msgstr "Komponentvis matrismultiplikation."
+
+msgid ""
+":ref:`outerProduct<shader_func_outerProduct>`\\ (\\ |vec_type| column, |"
+"vec_type| row)"
+msgstr ""
+":ref:`outerProduct<shader_func_outerProduct>`\\ (\\ |vec_type| column, |"
+"vec_type| row)"
+
+msgid "Matrix outer product."
+msgstr "Yttre produkt av matriser."
+
+msgid ":ref:`transpose<shader_func_transpose>`\\ (\\ |mat_type| m)"
+msgstr ":ref:`transpose<shader_func_transpose>`\\ (\\ |mat_type| m)"
+
+msgid "Transpose matrix."
+msgstr "Transponera matris."
+
+msgid ":ref:`determinant<shader_func_determinant>`\\ (\\ |mat_type| m)"
+msgstr ":ref:`determinant<shader_func_determinant>`\\ (\\ |mat_type| m)"
+
+msgid "Matrix determinant."
+msgstr "Matrisens determinant."
+
+msgid ":ref:`inverse<shader_func_inverse>`\\ (\\ |mat_type| m)"
+msgstr ":ref:`inverse<shader_func_inverse>`\\ (\\ |mat_type| m)"
+
+msgid "Inverse matrix."
+msgstr "Invers matris."
+
+msgid "Geometric function descriptions"
+msgstr "Beskrivningar av geometriska funktioner"
+
+msgid "float **length**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_length>`"
+msgstr "float **length**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_length>`"
+
+msgid ""
+"Returns the length of the vector, i.e., ``sqrt(x[0] * x[0] + x[1] * x[1] "
+"+ ... + x[n] * x[n])``"
+msgstr ""
+"Returnerar vektorns längd, det vill säga ``sqrt(x[0] * x[0] + x[1] * x[1] "
+"+ ... + x[n] * x[n])``"
+
+msgid "The vector"
+msgstr "Vektorn"
+
+msgid "The length of the vector."
+msgstr "Vektorns längd."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/length.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/length.xhtml"
+
+msgid ""
+"float **distance**\\ (\\ |vec_type| a, |vec_type| "
+"b) :ref:`🔗<shader_func_distance>`"
+msgstr ""
+"float **distance**\\ (\\ |vec_type| a, |vec_type| "
+"b) :ref:`🔗<shader_func_distance>`"
+
+msgid ""
+"Returns the distance between the two points ``a`` and ``b``, i.e., "
+"``length(b - a);``"
+msgstr ""
+"Returnerar avståndet mellan punkterna ``a`` och ``b``, det vill säga "
+"``length(b - a);``"
+
+msgid "The first point."
+msgstr "Den första punkten."
+
+msgid "The second point."
+msgstr "Den andra punkten."
+
+msgid "The scalar distance between the points"
+msgstr "Det skalära avståndet mellan punkterna"
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/distance.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/distance.xhtml"
+
+msgid ""
+"float **dot**\\ (\\ |vec_type| a, |vec_type| b) :ref:`🔗<shader_func_dot>`"
+msgstr ""
+"float **dot**\\ (\\ |vec_type| a, |vec_type| b) :ref:`🔗<shader_func_dot>`"
+
+msgid ""
+"Returns the dot product of two vectors, ``a`` and ``b``, i.e., ``a.x * b.x + "
+"a.y * b.y + ...``"
+msgstr ""
+"Returnerar skalärprodukten av vektorerna ``a`` och ``b``, det vill säga "
+"``a.x * b.x + a.y * b.y + ...``"
+
+msgid "The first vector."
+msgstr "Den första vektorn."
+
+msgid "The second vector."
+msgstr "Den andra vektorn."
+
+msgid "The dot product."
+msgstr "Skalärprodukten."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/dot.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/dot.xhtml"
+
+msgid "vec3 **cross**\\ (\\ vec3 a, vec3 b) :ref:`🔗<shader_func_cross>`"
+msgstr "vec3 **cross**\\ (\\ vec3 a, vec3 b) :ref:`🔗<shader_func_cross>`"
+
+msgid "Returns the cross product of two vectors, i.e.:"
+msgstr "Returnerar kryssprodukten av två vektorer, det vill säga:"
+
+msgid "The cross product of ``a`` and ``b``."
+msgstr "Kryssprodukten av ``a`` och ``b``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cross.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/cross.xhtml"
+
+msgid ""
+"|vec_type| **normalize**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_normalize>`"
+msgstr ""
+"|vec_type| **normalize**\\ (\\ |vec_type| x) :ref:`🔗<shader_func_normalize>`"
+
+msgid ""
+"Returns a vector with the same direction as ``x`` but with length ``1.0``."
+msgstr "Returnerar en vektor med samma riktning som ``x`` och längden ``1.0``."
+
+msgid "The vector to normalize."
+msgstr "Vektorn som ska normaliseras."
+
+msgid "The normalized vector."
+msgstr "Den normaliserade vektorn."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/normalize.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/normalize.xhtml"
+
+msgid "vec3 **reflect**\\ (\\ vec3 I, vec3 N) :ref:`🔗<shader_func_reflect>`"
+msgstr "vec3 **reflect**\\ (\\ vec3 I, vec3 N) :ref:`🔗<shader_func_reflect>`"
+
+msgid "Calculate the reflection direction for an incident vector."
+msgstr "Beräkna reflektionsriktningen för en infallande vektor."
+
+msgid ""
+"For a given incident vector ``I`` and surface normal ``N`` reflect returns "
+"the reflection direction calculated as ``I - 2.0 * dot(N, I) * N``."
+msgstr ""
+"För den infallande vektorn ``I`` och ytans normal ``N`` returnerar reflect "
+"reflektionsriktningen, beräknad som ``I - 2.0 * dot(N, I) * N``."
+
+msgid "``N`` should be normalized in order to achieve the desired result."
+msgstr "``N`` bör normaliseras för att få önskat resultat."
+
+msgid "param I"
+msgstr "param I"
+
+msgid "The incident vector."
+msgstr "Den infallande vektorn."
+
+msgid "param N"
+msgstr "param N"
+
+msgid "The normal vector."
+msgstr "Normalvektorn."
+
+msgid "The reflection vector."
+msgstr "Reflektionsvektorn."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/reflect.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/reflect.xhtml"
+
+msgid ""
+"vec3 **refract**\\ (\\ vec3 I, vec3 N, float "
+"eta) :ref:`🔗<shader_func_refract>`"
+msgstr ""
+"vec3 **refract**\\ (\\ vec3 I, vec3 N, float "
+"eta) :ref:`🔗<shader_func_refract>`"
+
+msgid "Calculate the refraction direction for an incident vector."
+msgstr "Beräkna brytningsriktningen för en infallande vektor."
+
+msgid ""
+"For a given incident vector ``I``, surface normal ``N`` and ratio of indices "
+"of refraction, ``eta``, refract returns the refraction vector, ``R``."
+msgstr ""
+"För den infallande vektorn ``I``, ytans normal ``N`` och förhållandet mellan "
+"brytningsindexen ``eta`` returnerar refract brytningsvektorn ``R``."
+
+msgid "``R`` is calculated as:"
+msgstr "``R`` beräknas så här:"
+
+msgid ""
+"The input parameters I and N should be normalized in order to achieve the "
+"desired result."
+msgstr "Normalisera indataparametrarna I och N för att få önskat resultat."
+
+msgid "param eta"
+msgstr "param eta"
+
+msgid "The ratio of indices of refraction."
+msgstr "Förhållandet mellan brytningsindexen."
+
+msgid "The refraction vector."
+msgstr "Brytningsvektorn."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/refract.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/refract.xhtml"
+
+msgid ""
+"|vec_type| **faceforward**\\ (\\ |vec_type| N, |vec_type| I, |vec_type| "
+"Nref) :ref:`🔗<shader_func_faceforward>`"
+msgstr ""
+"|vec_type| **faceforward**\\ (\\ |vec_type| N, |vec_type| I, |vec_type| "
+"Nref) :ref:`🔗<shader_func_faceforward>`"
+
+msgid "Returns a vector pointing in the same direction as another."
+msgstr "Returnerar en vektor som pekar i samma riktning som en annan vektor."
+
+msgid ""
+"Orients a vector to point away from a surface as defined by its normal. If "
+"``dot(Nref, I) < 0`` faceforward returns ``N``, otherwise it returns ``-N``."
+msgstr ""
+"Vänder en vektor så att den pekar bort från en yta enligt ytans normal. Om "
+"``dot(Nref, I) < 0`` returnerar faceforward ``N``, annars returneras ``-N``."
+
+msgid "The vector to orient."
+msgstr "Vektorn som ska riktas."
+
+msgid "param Nref"
+msgstr "param Nref"
+
+msgid "The reference vector."
+msgstr "Referensvektorn."
+
+msgid "The oriented vector."
+msgstr "Den orienterade vektorn."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/faceforward.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/faceforward.xhtml"
+
+msgid ""
+"|mat_type| **matrixCompMult**\\ (\\ |mat_type| x, |mat_type| "
+"y) :ref:`🔗<shader_func_matrixCompMult>`"
+msgstr ""
+"|mat_type| **matrixCompMult**\\ (\\ |mat_type| x, |mat_type| "
+"y) :ref:`🔗<shader_func_matrixCompMult>`"
+
+msgid ""
+"Perform a :ref:`component-wise <shading_componentwise>` multiplication of "
+"two matrices."
+msgstr "Multiplicera två matriser :ref:`komponentvis <shading_componentwise>`."
+
+msgid ""
+"Performs a component-wise multiplication of two matrices, yielding a result "
+"matrix where each component, ``result[i][j]`` is computed as the scalar "
+"product of ``x[i][j]`` and ``y[i][j]``."
+msgstr ""
+"Multiplicerar två matriser komponentvis. I resultatmatrisen beräknas varje "
+"komponent ``result[i][j]`` som produkten av ``x[i][j]`` och ``y[i][j]``."
+
+msgid "The first matrix multiplicand."
+msgstr "Den första matrisen i multiplikationen."
+
+msgid "The second matrix multiplicand."
+msgstr "Den andra matrisen i multiplikationen."
+
+msgid "The resultant matrix."
+msgstr "Resultatmatrisen."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"matrixCompMult.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"matrixCompMult.xhtml"
+
+msgid ""
+"|mat_type| **outerProduct**\\ (\\ |vec_type| column, |vec_type| "
+"row) :ref:`🔗<shader_func_outerProduct>`"
+msgstr ""
+"|mat_type| **outerProduct**\\ (\\ |vec_type| column, |vec_type| "
+"row) :ref:`🔗<shader_func_outerProduct>`"
+
+msgid "Calculate the outer product of a pair of vectors."
+msgstr "Beräkna den yttre produkten av två vektorer."
+
+msgid ""
+"Does a linear algebraic matrix multiply ``column * row``, yielding a matrix "
+"whose number of rows is the number of components in ``column`` and whose "
+"number of columns is the number of components in ``row``."
+msgstr ""
+"Utför en linjär algebraisk matrismultiplikation ``column * row``. Resultatet "
+"blir en matris där antalet rader motsvarar antalet komponenter i ``column`` "
+"och antalet kolumner motsvarar antalet komponenter i ``row``."
+
+msgid "param column"
+msgstr "param column"
+
+msgid "The column vector for multiplication."
+msgstr "Kolumnvektorn i multiplikationen."
+
+msgid "param row"
+msgstr "param row"
+
+msgid "The row vector for multiplication."
+msgstr "Radvektorn i multiplikationen."
+
+msgid "The outer product matrix."
+msgstr "Matrisen som är den yttre produkten."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/outerProduct.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/outerProduct.xhtml"
+
+msgid ""
+"|mat_type| **transpose**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_transpose>`"
+msgstr ""
+"|mat_type| **transpose**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_transpose>`"
+
+msgid "Calculate the transpose of a matrix."
+msgstr "Beräkna transponatet av en matris."
+
+msgid "param m"
+msgstr "param m"
+
+msgid "The matrix to transpose."
+msgstr "Matrisen som ska transponeras."
+
+msgid "A new matrix that is the transpose of the input matrix ``m``."
+msgstr "En ny matris som är transponatet av indatamatrisen ``m``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/transpose.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/transpose.xhtml"
+
+msgid ""
+"float **determinant**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_determinant>`"
+msgstr ""
+"float **determinant**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_determinant>`"
+
+msgid "Calculate the determinant of a matrix."
+msgstr "Beräkna matrisens determinant."
+
+msgid "The matrix."
+msgstr "Matrisen."
+
+msgid "The determinant of the input matrix ``m``."
+msgstr "Determinanten för indatamatrisen ``m``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/determinant.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/determinant.xhtml"
+
+msgid ""
+"|mat_type| **inverse**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_inverse>`"
+msgstr ""
+"|mat_type| **inverse**\\ (\\ |mat_type| m) :ref:`🔗<shader_func_inverse>`"
+
+msgid "Calculate the inverse of a matrix."
+msgstr "Beräkna inversen av en matris."
+
+msgid ""
+"The values in the returned matrix are undefined if ``m`` is singular or "
+"poorly-conditioned (nearly singular)."
+msgstr ""
+"Värdena i den returnerade matrisen är odefinierade om ``m`` är singulär "
+"eller dåligt konditionerad (nära singulär)."
+
+msgid "The matrix of which to take the inverse."
+msgstr "Matrisen som ska inverteras."
+
+msgid "A new matrix which is the inverse of the input matrix ``m``."
+msgstr "En ny matris som är inversen till indatamatrisen ``m``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/inverse.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/inverse.xhtml"
+
+msgid "Comparison functions"
+msgstr "Jämförelsefunktioner"
+
+msgid ":ref:`lessThan<shader_func_lessThan>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+":ref:`lessThan<shader_func_lessThan>`\\ (\\ |vec_type| x, |vec_type| y)"
+
+msgid "Bool vector > comparison on int/uint/float vectors."
+msgstr "Boolesk vektorjämförelse med > för int-, uint- och float-vektorer."
+
+msgid ""
+":ref:`greaterThan<shader_func_greaterThan>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+":ref:`greaterThan<shader_func_greaterThan>`\\ (\\ |vec_type| x, |vec_type| y)"
+
+msgid "Bool vector < comparison on int/uint/float vectors."
+msgstr "Boolesk vektorjämförelse med < för int-, uint- och float-vektorer."
+
+msgid ""
+":ref:`lessThanEqual<shader_func_lessThanEqual>`\\ (\\ |vec_type| x, |"
+"vec_type| y)"
+msgstr ""
+":ref:`lessThanEqual<shader_func_lessThanEqual>`\\ (\\ |vec_type| x, |"
+"vec_type| y)"
+
+msgid "Bool vector <= comparison on int/uint/float vectors."
+msgstr "Boolesk vektorjämförelse med <= för int-, uint- och float-vektorer."
+
+msgid ""
+":ref:`greaterThanEqual<shader_func_greaterThanEqual>`\\ (\\  |vec_type| x, |"
+"vec_type| y)"
+msgstr ""
+":ref:`greaterThanEqual<shader_func_greaterThanEqual>`\\ (\\  |vec_type| x, |"
+"vec_type| y)"
+
+msgid "Bool vector >= comparison on int/uint/float vectors."
+msgstr "Boolesk vektorjämförelse med >= för int-, uint- och float-vektorer."
+
+msgid ":ref:`equal<shader_func_equal>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ":ref:`equal<shader_func_equal>`\\ (\\ |vec_type| x, |vec_type| y)"
+
+msgid ":ref:`notEqual<shader_func_notEqual>`\\ (\\ |vec_type| x, |vec_type| y)"
+msgstr ""
+":ref:`notEqual<shader_func_notEqual>`\\ (\\ |vec_type| x, |vec_type| y)"
+
+msgid "Bool vector != comparison on int/uint/float vectors."
+msgstr "Boolesk vektorjämförelse med != för int-, uint- och float-vektorer."
+
+msgid "bool"
+msgstr "bool"
+
+msgid ":ref:`any<shader_func_any>`\\ (\\ |vec_bool_type| x)"
+msgstr ":ref:`any<shader_func_any>`\\ (\\ |vec_bool_type| x)"
+
+msgid "``true`` if any component is ``true``, ``false`` otherwise."
+msgstr "``true`` om någon komponent är ``true``, annars ``false``."
+
+msgid ":ref:`all<shader_func_all>`\\ (\\ |vec_bool_type| x)"
+msgstr ":ref:`all<shader_func_all>`\\ (\\ |vec_bool_type| x)"
+
+msgid "``true`` if all components are ``true``, ``false`` otherwise."
+msgstr "``true`` om alla komponenter är ``true``, annars ``false``."
+
+msgid ":ref:`not<shader_func_not>`\\ (\\ |vec_bool_type| x)"
+msgstr ":ref:`not<shader_func_not>`\\ (\\ |vec_bool_type| x)"
+
+msgid "Invert boolean vector."
+msgstr "Invertera en boolesk vektor."
+
+msgid "Comparison function descriptions"
+msgstr "Beskrivningar av jämförelsefunktioner"
+
+msgid ""
+"|vec_bool_type| **lessThan**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_lessThan>`"
+msgstr ""
+"|vec_bool_type| **lessThan**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_lessThan>`"
+
+msgid ""
+"Performs a :ref:`component-wise<shading_componentwise>` less-than comparison "
+"of two vectors."
+msgstr ""
+"Jämför två vektorer :ref:`komponentvis<shading_componentwise>` för att se om "
+"den ena är mindre än den andra."
+
+msgid "The first vector to compare."
+msgstr "Den första vektorn i jämförelsen."
+
+msgid "The second vector to compare."
+msgstr "Den andra vektorn i jämförelsen."
+
+msgid ""
+"A boolean vector in which each element ``i`` is computed as ``x[i] < y[i]``."
+msgstr ""
+"En boolesk vektor där varje element ``i`` beräknas som ``x[i] < y[i]``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/lessThan.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/lessThan.xhtml"
+
+msgid ""
+"|vec_bool_type| **greaterThan**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_greaterThan>`"
+msgstr ""
+"|vec_bool_type| **greaterThan**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_greaterThan>`"
+
+msgid ""
+"Performs a :ref:`component-wise<shading_componentwise>` greater-than "
+"comparison of two vectors."
+msgstr ""
+"Jämför två vektorer :ref:`komponentvis<shading_componentwise>` för att se om "
+"den ena är större än den andra."
+
+msgid ""
+"A boolean vector in which each element ``i`` is computed as ``x[i] > y[i]``."
+msgstr ""
+"En boolesk vektor där varje element ``i`` beräknas som ``x[i] > y[i]``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/greaterThan.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/greaterThan.xhtml"
+
+msgid ""
+"|vec_bool_type| **lessThanEqual**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_lessThanEqual>`"
+msgstr ""
+"|vec_bool_type| **lessThanEqual**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_lessThanEqual>`"
+
+msgid ""
+"Performs a :ref:`component-wise<shading_componentwise>` less-than-or-equal "
+"comparison of two vectors."
+msgstr ""
+"Jämför två vektorer :ref:`komponentvis<shading_componentwise>` för att se om "
+"den ena är mindre än eller lika med den andra."
+
+msgid ""
+"A boolean vector in which each element ``i`` is computed as ``x[i] <= y[i]``."
+msgstr ""
+"En boolesk vektor där varje element ``i`` beräknas som ``x[i] <= y[i]``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/lessThanEqual.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/lessThanEqual.xhtml"
+
+msgid ""
+"|vec_bool_type| **greaterThanEqual**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_greaterThanEqual>`"
+msgstr ""
+"|vec_bool_type| **greaterThanEqual**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_greaterThanEqual>`"
+
+msgid ""
+"Performs a :ref:`component-wise<shading_componentwise>` greater-than-or-"
+"equal comparison of two vectors."
+msgstr ""
+"Jämför två vektorer :ref:`komponentvis<shading_componentwise>` för att se om "
+"den ena är större än eller lika med den andra."
+
+msgid ""
+"A boolean vector in which each element ``i`` is computed as ``x[i] >= y[i]``."
+msgstr ""
+"En boolesk vektor där varje element ``i`` beräknas som ``x[i] >= y[i]``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"greaterThanEqual.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"greaterThanEqual.xhtml"
+
+msgid ""
+"|vec_bool_type| **equal**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_equal>`"
+msgstr ""
+"|vec_bool_type| **equal**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_equal>`"
+
+msgid ""
+"Performs a :ref:`component-wise<shading_componentwise>` equal-to comparison "
+"of two vectors."
+msgstr ""
+"Jämför två vektorer :ref:`komponentvis<shading_componentwise>` för att se om "
+"komponenterna är lika."
+
+msgid ""
+"A boolean vector in which each element ``i`` is computed as ``x[i] == y[i]``."
+msgstr ""
+"En boolesk vektor där varje element ``i`` beräknas som ``x[i] == y[i]``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/equal.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/equal.xhtml"
+
+msgid ""
+"|vec_bool_type| **notEqual**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_notEqual>`"
+msgstr ""
+"|vec_bool_type| **notEqual**\\ (\\ |vec_type| x, |vec_type| "
+"y) :ref:`🔗<shader_func_notEqual>`"
+
+msgid ""
+"Performs a :ref:`component-wise<shading_componentwise>` not-equal-to "
+"comparison of two vectors."
+msgstr ""
+"Jämför två vektorer :ref:`komponentvis<shading_componentwise>` för att se om "
+"komponenterna skiljer sig åt."
+
+msgid ""
+"A boolean vector in which each element ``i`` is computed as ``x[i] != y[i]``."
+msgstr ""
+"En boolesk vektor där varje element ``i`` beräknas som ``x[i] != y[i]``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/notEqual.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/notEqual.xhtml"
+
+msgid "bool **any**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_any>`"
+msgstr "bool **any**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_any>`"
+
+msgid ""
+"Returns ``true`` if any element of a boolean vector is ``true``, ``false`` "
+"otherwise."
+msgstr ""
+"Returnerar ``true`` om något element i en boolesk vektor är ``true``, annars "
+"``false``."
+
+msgid "Functionally equivalent to:"
+msgstr "Funktionellt likvärdigt med:"
+
+msgid "The vector to be tested for truth."
+msgstr "Vektorn som ska kontrolleras."
+
+msgid "``true`` if any element of ``x`` is ``true`` and ``false`` otherwise."
+msgstr "``true`` om något element i ``x`` är ``true``, annars ``false``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/any.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/any.xhtml"
+
+msgid "bool **all**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_all>`"
+msgstr "bool **all**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_all>`"
+
+msgid ""
+"Returns ``true`` if all elements of a boolean vector are ``true``, ``false`` "
+"otherwise."
+msgstr ""
+"Returnerar ``true`` om alla element i en boolesk vektor är ``true``, annars "
+"``false``."
+
+msgid "``true`` if all elements of ``x`` are ``true`` and ``false`` otherwise."
+msgstr "``true`` om alla element i ``x`` är ``true``, annars ``false``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/all.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/all.xhtml"
+
+msgid ""
+"|vec_bool_type| **not**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_not>`"
+msgstr ""
+"|vec_bool_type| **not**\\ (\\ |vec_bool_type| x) :ref:`🔗<shader_func_not>`"
+
+msgid "Logically inverts a boolean vector."
+msgstr "Inverterar en boolesk vektor logiskt."
+
+msgid "The vector to be inverted."
+msgstr "Vektorn som ska inverteras."
+
+msgid "A boolean vector in which each element ``i`` is computed as ``!x[i]``."
+msgstr "En boolesk vektor där varje element ``i`` beräknas som ``!x[i]``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/not.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/not.xhtml"
+
+msgid "Texture functions"
+msgstr "Texturfunktioner"
+
+msgid "ivec2"
+msgstr "ivec2"
+
+msgid "ivec3"
+msgstr "ivec3"
+
+msgid ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler2D| s, int lod)"
+msgstr ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler2D| s, int lod)"
+
+msgid ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ samplerCube s, int lod)"
+msgstr ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ samplerCube s, int lod)"
+
+msgid ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ samplerCubeArray s, int "
+"lod)"
+msgstr ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ samplerCubeArray s, int "
+"lod)"
+
+msgid ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler2DArray| s, int "
+"lod)"
+msgstr ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler2DArray| s, int "
+"lod)"
+
+msgid ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler3D| s, int lod)"
+msgstr ""
+":ref:`textureSize<shader_func_textureSize>`\\ (\\ |gsampler3D| s, int lod)"
+
+msgid "Gets the size of a texture."
+msgstr "Hämtar storleken på en textur."
+
+msgid ""
+"For performance reasons, this function should be avoided as it always "
+"performs a full texture read. When possible, you should pass the texture "
+"size as a uniform instead."
+msgstr ""
+"Av prestandaskäl bör den här funktionen undvikas eftersom den alltid läser "
+"in hela texturen. Skicka i stället texturens storlek som en uniform när det "
+"är möjligt."
+
+msgid "vec2"
+msgstr "vec2"
+
+msgid ""
+":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler2D| s, "
+"vec2 p)"
+msgstr ""
+":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler2D| s, "
+"vec2 p)"
+
+msgid ""
+":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler2DArray| "
+"s, vec2 p)"
+msgstr ""
+":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler2DArray| "
+"s, vec2 p)"
+
+msgid ""
+":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler3D| s, "
+"vec3 p)"
+msgstr ""
+":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ |gsampler3D| s, "
+"vec3 p)"
+
+msgid ""
+":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ samplerCube s, "
+"vec3 p)"
+msgstr ""
+":ref:`textureQueryLod<shader_func_textureQueryLod>`\\ (\\ samplerCube s, "
+"vec3 p)"
+
+msgid ""
+"Computes the level of detail that would be used to sample from a texture."
+msgstr ""
+"Beräknar vilken detaljnivå som skulle användas vid sampling från en textur."
+
+msgid "int"
+msgstr "int"
+
+msgid ""
+":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |gsampler2D| "
+"s)"
+msgstr ""
+":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |gsampler2D| "
+"s)"
+
+msgid ""
+":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |"
+"gsampler2DArray| s)"
+msgstr ""
+":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |"
+"gsampler2DArray| s)"
+
+msgid ""
+":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |gsampler3D| "
+"s)"
+msgstr ""
+":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ |gsampler3D| "
+"s)"
+
+msgid ""
+":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ samplerCube "
+"s)"
+msgstr ""
+":ref:`textureQueryLevels<shader_func_textureQueryLevels>`\\ (\\ samplerCube "
+"s)"
+
+msgid "Gets the number of accessible mipmap levels of a texture."
+msgstr "Hämtar antalet tillgängliga mipmap-nivåer i en textur."
+
+msgid "|gvec4_type|"
+msgstr "|gvec4_type|"
+
+msgid "vec4"
+msgstr "vec4"
+
+msgid ""
+":ref:`texture<shader_func_texture>`\\ (\\ |gsampler2D| s, vec2 p [, float "
+"bias] )"
+msgstr ""
+":ref:`texture<shader_func_texture>`\\ (\\ |gsampler2D| s, vec2 p [, float "
+"bias] )"
+
+msgid ""
+":ref:`texture<shader_func_texture>`\\ (\\ |gsampler2DArray| s, vec3 p [, "
+"float bias] )"
+msgstr ""
+":ref:`texture<shader_func_texture>`\\ (\\ |gsampler2DArray| s, vec3 p [, "
+"float bias] )"
+
+msgid ""
+":ref:`texture<shader_func_texture>`\\ (\\ |gsampler3D| s, vec3 p [, float "
+"bias] )"
+msgstr ""
+":ref:`texture<shader_func_texture>`\\ (\\ |gsampler3D| s, vec3 p [, float "
+"bias] )"
+
+msgid ""
+":ref:`texture<shader_func_texture>`\\ (\\ samplerCube s, vec3 p [, float "
+"bias] )"
+msgstr ""
+":ref:`texture<shader_func_texture>`\\ (\\ samplerCube s, vec3 p [, float "
+"bias] )"
+
+msgid ""
+":ref:`texture<shader_func_texture>`\\ (\\ samplerCubeArray s, vec4 p [, "
+"float bias] )"
+msgstr ""
+":ref:`texture<shader_func_texture>`\\ (\\ samplerCubeArray s, vec4 p [, "
+"float bias] )"
+
+msgid ""
+":ref:`texture<shader_func_texture>`\\ (\\ samplerExternalOES s, vec2 p [, "
+"float bias] )"
+msgstr ""
+":ref:`texture<shader_func_texture>`\\ (\\ samplerExternalOES s, vec2 p [, "
+"float bias] )"
+
+msgid "Performs a texture read."
+msgstr "Läser av en textur."
+
+msgid ""
+":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler2D| s, vec3 p [, "
+"float bias] )"
+msgstr ""
+":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler2D| s, vec3 p [, "
+"float bias] )"
+
+msgid ""
+":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler2D| s, vec4 p [, "
+"float bias] )"
+msgstr ""
+":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler2D| s, vec4 p [, "
+"float bias] )"
+
+msgid ""
+":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler3D| s, vec4 p [, "
+"float bias] )"
+msgstr ""
+":ref:`textureProj<shader_func_textureProj>`\\ (\\ |gsampler3D| s, vec4 p [, "
+"float bias] )"
+
+msgid "Performs a texture read with projection."
+msgstr "Läser från en textur med projektion."
+
+msgid ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler2D| s, vec2 p, "
+"float lod)"
+msgstr ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler2D| s, vec2 p, "
+"float lod)"
+
+msgid ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler2DArray| s, vec3 p, "
+"float lod)"
+msgstr ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler2DArray| s, vec3 p, "
+"float lod)"
+
+msgid ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler3D| s, vec3 p, "
+"float lod)"
+msgstr ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ |gsampler3D| s, vec3 p, "
+"float lod)"
+
+msgid ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ samplerCube s, vec3 p, float "
+"lod)"
+msgstr ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ samplerCube s, vec3 p, float "
+"lod)"
+
+msgid ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ samplerCubeArray s, vec4 p, "
+"float lod)"
+msgstr ""
+":ref:`textureLod<shader_func_textureLod>`\\ (\\ samplerCubeArray s, vec4 p, "
+"float lod)"
+
+msgid "Performs a texture read at custom mipmap."
+msgstr "Läser från en textur på en angiven mipmapnivå."
+
+msgid ""
+":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler2D| s, vec3 "
+"p, float lod)"
+msgstr ""
+":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler2D| s, vec3 "
+"p, float lod)"
+
+msgid ""
+":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler2D| s, vec4 "
+"p, float lod)"
+msgstr ""
+":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler2D| s, vec4 "
+"p, float lod)"
+
+msgid ""
+":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler3D| s, vec4 "
+"p, float lod)"
+msgstr ""
+":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler3D| s, vec4 "
+"p, float lod)"
+
+msgid "Performs a texture read with projection/LOD."
+msgstr "Läser från en textur med projektion och LOD."
+
+msgid ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler2D| s, vec2 p, "
+"vec2 dPdx, vec2 dPdy)"
+msgstr ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler2D| s, vec2 p, "
+"vec2 dPdx, vec2 dPdy)"
+
+msgid ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler2DArray| s, vec3 "
+"p, vec2 dPdx, vec2 dPdy)"
+msgstr ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler2DArray| s, vec3 "
+"p, vec2 dPdx, vec2 dPdy)"
+
+msgid ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler3D| s, vec3 p, "
+"vec2 dPdx, vec2 dPdy)"
+msgstr ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ |gsampler3D| s, vec3 p, "
+"vec2 dPdx, vec2 dPdy)"
+
+msgid ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ samplerCube s, vec3 p, "
+"vec3 dPdx, vec3 dPdy)"
+msgstr ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ samplerCube s, vec3 p, "
+"vec3 dPdx, vec3 dPdy)"
+
+msgid ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ samplerCubeArray s, vec3 "
+"p, vec3 dPdx, vec3 dPdy)"
+msgstr ""
+":ref:`textureGrad<shader_func_textureGrad>`\\ (\\ samplerCubeArray s, vec3 "
+"p, vec3 dPdx, vec3 dPdy)"
+
+msgid "Performs a texture read with explicit gradients."
+msgstr "Läser från en textur med explicita gradienter."
+
+msgid ""
+":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler2D| s, "
+"vec3 p, vec2 dPdx, vec2 dPdy)"
+msgstr ""
+":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler2D| s, "
+"vec3 p, vec2 dPdx, vec2 dPdy)"
+
+msgid ""
+":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler2D| s, "
+"vec4 p, vec2 dPdx, vec2 dPdy)"
+msgstr ""
+":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler2D| s, "
+"vec4 p, vec2 dPdx, vec2 dPdy)"
+
+msgid ""
+":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler3D| s, "
+"vec4 p, vec3 dPdx, vec3 dPdy)"
+msgstr ""
+":ref:`textureProjGrad<shader_func_textureProjGrad>`\\ (\\ |gsampler3D| s, "
+"vec4 p, vec3 dPdx, vec3 dPdy)"
+
+msgid ""
+"Performs a texture read with projection/LOD and with explicit gradients."
+msgstr "Läser från en textur med projektion, LOD och explicita gradienter."
+
+msgid ""
+":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler2D| s, ivec2 p, int "
+"lod)"
+msgstr ""
+":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler2D| s, ivec2 p, int "
+"lod)"
+
+msgid ""
+":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler2DArray| s, ivec3 "
+"p, int lod)"
+msgstr ""
+":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler2DArray| s, ivec3 "
+"p, int lod)"
+
+msgid ""
+":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler3D| s, ivec3 p, int "
+"lod)"
+msgstr ""
+":ref:`texelFetch<shader_func_texelFetch>`\\ (\\ |gsampler3D| s, ivec3 p, int "
+"lod)"
+
+msgid "Fetches a single texel using integer coordinates."
+msgstr "Hämtar en enskild texel med heltalskoordinater."
+
+msgid ""
+":ref:`textureGather<shader_func_textureGather>`\\ (\\ |gsampler2D| s, vec2 p "
+"[, int comps] )"
+msgstr ""
+":ref:`textureGather<shader_func_textureGather>`\\ (\\ |gsampler2D| s, vec2 p "
+"[, int comps] )"
+
+msgid ""
+":ref:`textureGather<shader_func_textureGather>`\\ (\\ |gsampler2DArray| s, "
+"vec3 p [, int comps] )"
+msgstr ""
+":ref:`textureGather<shader_func_textureGather>`\\ (\\ |gsampler2DArray| s, "
+"vec3 p [, int comps] )"
+
+msgid ""
+":ref:`textureGather<shader_func_textureGather>`\\ (\\ samplerCube s, vec3 p "
+"[, int comps] )"
+msgstr ""
+":ref:`textureGather<shader_func_textureGather>`\\ (\\ samplerCube s, vec3 p "
+"[, int comps] )"
+
+msgid "Gathers four texels from a texture."
+msgstr "Hämtar fyra texlar från en textur."
+
+msgid ":ref:`dFdx<shader_func_dFdx>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`dFdx<shader_func_dFdx>`\\ (\\ |vec_type| p)"
+
+msgid ""
+"Derivative with respect to ``x`` window coordinate, automatic granularity."
+msgstr ""
+"Derivata med avseende på fönsterkoordinaten ``x``, med automatisk "
+"granularitet."
+
+msgid ":ref:`dFdxCoarse<shader_func_dFdxCoarse>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`dFdxCoarse<shader_func_dFdxCoarse>`\\ (\\ |vec_type| p)"
+
+msgid "Derivative with respect to ``x`` window coordinate, course granularity."
+msgstr ""
+"Derivata med avseende på fönsterkoordinaten ``x``, med grov granularitet."
+
+msgid "Not available when using the Compatibility renderer."
+msgstr "Inte tillgänglig med kompatibilitetsrenderaren."
+
+msgid ":ref:`dFdxFine<shader_func_dFdxFine>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`dFdxFine<shader_func_dFdxFine>`\\ (\\ |vec_type| p)"
+
+msgid "Derivative with respect to ``x`` window coordinate, fine granularity."
+msgstr ""
+"Derivata med avseende på fönsterkoordinaten ``x``, med fin granularitet."
+
+msgid ":ref:`dFdy<shader_func_dFdy>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`dFdy<shader_func_dFdy>`\\ (\\ |vec_type| p)"
+
+msgid ""
+"Derivative with respect to ``y`` window coordinate, automatic granularity."
+msgstr ""
+"Derivata med avseende på fönsterkoordinaten ``y``, med automatisk "
+"granularitet."
+
+msgid ":ref:`dFdyCoarse<shader_func_dFdyCoarse>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`dFdyCoarse<shader_func_dFdyCoarse>`\\ (\\ |vec_type| p)"
+
+msgid "Derivative with respect to ``y`` window coordinate, course granularity."
+msgstr ""
+"Derivata med avseende på fönsterkoordinaten ``y``, med grov granularitet."
+
+msgid ":ref:`dFdyFine<shader_func_dFdyFine>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`dFdyFine<shader_func_dFdyFine>`\\ (\\ |vec_type| p)"
+
+msgid "Derivative with respect to ``y`` window coordinate, fine granularity."
+msgstr ""
+"Derivata med avseende på fönsterkoordinaten ``y``, med fin granularitet."
+
+msgid ":ref:`fwidth<shader_func_fwidth>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`fwidth<shader_func_fwidth>`\\ (\\ |vec_type| p)"
+
+msgid "Sum of absolute derivative in ``x`` and ``y``."
+msgstr "Summan av de absoluta derivatorna i ``x``- och ``y``-led."
+
+msgid ":ref:`fwidthCoarse<shader_func_fwidthCoarse>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`fwidthCoarse<shader_func_fwidthCoarse>`\\ (\\ |vec_type| p)"
+
+msgid ":ref:`fwidthFine<shader_func_fwidthFine>`\\ (\\ |vec_type| p)"
+msgstr ":ref:`fwidthFine<shader_func_fwidthFine>`\\ (\\ |vec_type| p)"
+
+msgid "Texture function descriptions"
+msgstr "Beskrivningar av texturfunktioner"
+
+msgid ""
+"ivec2 **textureSize**\\ (\\ |gsampler2D| s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+"ivec2 **textureSize**\\ (\\ |gsampler2D| s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+
+msgid ""
+"ivec2 **textureSize**\\ (\\ samplerCube s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+"ivec2 **textureSize**\\ (\\ samplerCube s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+
+msgid ""
+"ivec2 **textureSize**\\ (\\ samplerCubeArray s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+"ivec2 **textureSize**\\ (\\ samplerCubeArray s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+
+msgid ""
+"ivec3 **textureSize**\\ (\\ |gsampler2DArray| s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+"ivec3 **textureSize**\\ (\\ |gsampler2DArray| s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+
+msgid ""
+"ivec3 **textureSize**\\ (\\ |gsampler3D| s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+msgstr ""
+"ivec3 **textureSize**\\ (\\ |gsampler3D| s, int "
+"lod) :ref:`🔗<shader_func_textureSize>`"
+
+msgid "Retrieves the dimensions of a level of a texture."
+msgstr "Hämtar dimensionerna för en nivå i en textur."
+
+msgid ""
+"Returns the dimensions of level ``lod`` (if present) of the texture bound to "
+"sampler."
+msgstr ""
+"Returnerar dimensionerna för texturens nivå ``lod`` (om den finns) för den "
+"textur som är bunden till samplern."
+
+msgid ""
+"The components in the return value are filled in, in order, with the width, "
+"height and depth of the texture. For the array forms, the last component of "
+"the return value is the number of layers in the texture array."
+msgstr ""
+"Komponenterna i returvärdet innehåller i tur och ordning texturens bredd, "
+"höjd och djup. För arrayvarianterna anger den sista komponenten antalet "
+"lager i texturarrayen."
+
+msgid "param s"
+msgstr "param s"
+
+msgid "The sampler to which the texture whose dimensions to retrieve is bound."
+msgstr "Samplern som texturen vars dimensioner ska hämtas är bunden till."
+
+msgid "param lod"
+msgstr "param lod"
+
+msgid "The level of the texture for which to retrieve the dimensions."
+msgstr "Texturens nivå vars dimensioner ska hämtas."
+
+msgid ""
+"The dimensions of level ``lod`` (if present) of the texture bound to sampler."
+msgstr ""
+"Dimensionerna för texturens nivå ``lod`` (om den finns) för texturen som är "
+"bunden till samplern."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureSize.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureSize.xhtml"
+
+msgid ""
+"vec2 **textureQueryLod**\\ (\\ |gsampler2D| s, vec2 "
+"p) :ref:`🔗<shader_func_textureQueryLod>`"
+msgstr ""
+"vec2 **textureQueryLod**\\ (\\ |gsampler2D| s, vec2 "
+"p) :ref:`🔗<shader_func_textureQueryLod>`"
+
+msgid ""
+"vec2 **textureQueryLod**\\ (\\ |gsampler2DArray| s, vec2 "
+"p) :ref:`🔗<shader_func_textureQueryLod>`"
+msgstr ""
+"vec2 **textureQueryLod**\\ (\\ |gsampler2DArray| s, vec2 "
+"p) :ref:`🔗<shader_func_textureQueryLod>`"
+
+msgid ""
+"vec2 **textureQueryLod**\\ (\\ |gsampler3D| s, vec3 "
+"p) :ref:`🔗<shader_func_textureQueryLod>`"
+msgstr ""
+"vec2 **textureQueryLod**\\ (\\ |gsampler3D| s, vec3 "
+"p) :ref:`🔗<shader_func_textureQueryLod>`"
+
+msgid ""
+"vec2 **textureQueryLod**\\ (\\ samplerCube s, vec3 "
+"p) :ref:`🔗<shader_func_textureQueryLod>`"
+msgstr ""
+"vec2 **textureQueryLod**\\ (\\ samplerCube s, vec3 "
+"p) :ref:`🔗<shader_func_textureQueryLod>`"
+
+msgid "Available only in the fragment shader."
+msgstr "Endast tillgänglig i fragment-skuggaren."
+
+msgid ""
+"Compute the level-of-detail that would be used to sample from a texture."
+msgstr ""
+"Beräknar vilken detaljnivå som skulle användas vid sampling från en textur."
+
+msgid ""
+"The mipmap array(s) that would be accessed is returned in the x component of "
+"the return value. The computed level-of-detail relative to the base level is "
+"returned in the y component of the return value."
+msgstr ""
+"Mipmap-arrayen eller -arrayerna som skulle användas returneras i "
+"returvärdets x-komponent. Den beräknade detaljnivån i förhållande till "
+"basnivån returneras i returvärdets y-komponent."
+
+msgid ""
+"If called on an incomplete texture, the result of the operation is undefined."
+msgstr ""
+"Om funktionen anropas med en ofullständig textur är resultatet odefinierat."
+
+msgid ""
+"The sampler to which the texture whose level-of-detail will be queried is "
+"bound."
+msgstr "Samplern som texturen vars detaljnivå ska hämtas är bunden till."
+
+msgid "param p"
+msgstr "param p"
+
+msgid "The texture coordinates at which the level-of-detail will be queried."
+msgstr "Texturkoordinaterna där detaljnivån ska hämtas."
+
+msgid "See description."
+msgstr "Se beskrivningen."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"textureQueryLod.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"textureQueryLod.xhtml"
+
+msgid ""
+"int **textureQueryLevels**\\ (\\ |gsampler2D| "
+"s) :ref:`🔗<shader_func_textureQueryLevels>`"
+msgstr ""
+"int **textureQueryLevels**\\ (\\ |gsampler2D| "
+"s) :ref:`🔗<shader_func_textureQueryLevels>`"
+
+msgid ""
+"int **textureQueryLevels**\\ (\\ |gsampler2DArray| "
+"s) :ref:`🔗<shader_func_textureQueryLevels>`"
+msgstr ""
+"int **textureQueryLevels**\\ (\\ |gsampler2DArray| "
+"s) :ref:`🔗<shader_func_textureQueryLevels>`"
+
+msgid ""
+"int **textureQueryLevels**\\ (\\ |gsampler3D| "
+"s) :ref:`🔗<shader_func_textureQueryLevels>`"
+msgstr ""
+"int **textureQueryLevels**\\ (\\ |gsampler3D| "
+"s) :ref:`🔗<shader_func_textureQueryLevels>`"
+
+msgid ""
+"int **textureQueryLevels**\\ (\\ samplerCube "
+"s) :ref:`🔗<shader_func_textureQueryLevels>`"
+msgstr ""
+"int **textureQueryLevels**\\ (\\ samplerCube "
+"s) :ref:`🔗<shader_func_textureQueryLevels>`"
+
+msgid "Compute the number of accessible mipmap levels of a texture."
+msgstr "Beräknar antalet tillgängliga mipmapnivåer i en textur."
+
+msgid ""
+"If called on an incomplete texture, or if no texture is associated with "
+"sampler, ``0`` is returned."
+msgstr ""
+"Om funktionen anropas med en ofullständig textur eller om ingen textur är "
+"kopplad till samplern returneras ``0``."
+
+msgid ""
+"The sampler to which the texture whose mipmap level count will be queried is "
+"bound."
+msgstr ""
+"Samplern som texturen vars antal mipmapnivåer ska hämtas är bunden till."
+
+msgid "The number of accessible mipmap levels in the texture, or ``0``."
+msgstr "Antalet tillgängliga mipmapnivåer i texturen, eller ``0``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"textureQueryLevels.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"textureQueryLevels.xhtml"
+
+msgid ""
+"|gvec4_type| **texture**\\ (\\ |gsampler2D| s, vec2 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+"|gvec4_type| **texture**\\ (\\ |gsampler2D| s, vec2 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+
+msgid ""
+"|gvec4_type| **texture**\\ (\\ |gsampler2DArray| s, vec3 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+"|gvec4_type| **texture**\\ (\\ |gsampler2DArray| s, vec3 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+
+msgid ""
+"|gvec4_type| **texture**\\ (\\ |gsampler3D| s, vec3 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+"|gvec4_type| **texture**\\ (\\ |gsampler3D| s, vec3 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+
+msgid ""
+"vec4 **texture**\\ (\\ samplerCube s, vec3 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+"vec4 **texture**\\ (\\ samplerCube s, vec3 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+
+msgid ""
+"vec4 **texture**\\ (\\ samplerCubeArray s, vec4 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+"vec4 **texture**\\ (\\ samplerCubeArray s, vec4 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+
+msgid ""
+"vec4 **texture**\\ (\\ samplerExternalOES s, vec2 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+msgstr ""
+"vec4 **texture**\\ (\\ samplerExternalOES s, vec2 p [, float "
+"bias] ) :ref:`🔗<shader_func_texture>`"
+
+msgid "Retrieves texels from a texture."
+msgstr "Hämtar texlar från en textur."
+
+msgid ""
+"Samples texels from the texture bound to ``s`` at texture coordinate ``p``. "
+"An optional bias, specified in ``bias`` is included in the level-of-detail "
+"computation that is used to choose mipmap(s) from which to sample."
+msgstr ""
+"Samplar texeler från texturen som är bunden till ``s`` vid texturkoordinaten "
+"``p``. En valfri förskjutning som anges i ``bias`` ingår i beräkningen av "
+"detaljnivån och används för att välja mipmapnivåer att sampla från."
+
+msgid ""
+"For shadow forms, the last component of ``p`` is used as Dsub and the array "
+"layer is specified in the second to last component of ``p``. (The second "
+"component of ``p`` is unused for 1D shadow lookups.)"
+msgstr ""
+"För skuggvarianterna används den sista komponenten i ``p`` som Dsub, och "
+"arraylagret anges i den näst sista komponenten i ``p``. (Den andra "
+"komponenten i ``p`` används inte vid endimensionella skugguppslag.)"
+
+msgid ""
+"For non-shadow variants, the array layer comes from the last component of P."
+msgstr ""
+"För varianter utan skugga hämtas arraylagret från den sista komponenten i P."
+
+msgid ""
+"The sampler to which the texture from which texels will be retrieved is "
+"bound."
+msgstr "Samplern som texturen, vars texeler ska hämtas, är bunden till."
+
+msgid "The texture coordinates at which texture will be sampled."
+msgstr "Texturkoordinaterna där texturen ska samplas."
+
+msgid "param bias"
+msgstr "param bias"
+
+msgid "An optional bias to be applied during level-of-detail computation."
+msgstr "En valfri förskjutning som används vid beräkningen av detaljnivån."
+
+msgid "A texel."
+msgstr "En texel."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texture.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texture.xhtml"
+
+msgid ""
+"|gvec4_type| **textureProj**\\ (\\ |gsampler2D| s, vec3 p [, float "
+"bias] ) :ref:`🔗<shader_func_textureProj>`"
+msgstr ""
+"|gvec4_type| **textureProj**\\ (\\ |gsampler2D| s, vec3 p [, float "
+"bias] ) :ref:`🔗<shader_func_textureProj>`"
+
+msgid ""
+"|gvec4_type| **textureProj**\\ (\\ |gsampler2D| s, vec4 p [, float "
+"bias] ) :ref:`🔗<shader_func_textureProj>`"
+msgstr ""
+"|gvec4_type| **textureProj**\\ (\\ |gsampler2D| s, vec4 p [, float "
+"bias] ) :ref:`🔗<shader_func_textureProj>`"
+
+msgid ""
+"|gvec4_type| **textureProj**\\ (\\ |gsampler3D| s, vec4 p [, float "
+"bias] ) :ref:`🔗<shader_func_textureProj>`"
+msgstr ""
+"|gvec4_type| **textureProj**\\ (\\ |gsampler3D| s, vec4 p [, float "
+"bias] ) :ref:`🔗<shader_func_textureProj>`"
+
+msgid "Performs a texture lookup with projection."
+msgstr "Slår upp en textur med projektion."
+
+msgid ""
+"The texture coordinates consumed from ``p``, not including the last "
+"component of ``p``, are divided by the last component of ``p``. The "
+"resulting 3rd component of ``p`` in the shadow forms is used as Dref. After "
+"these values are computed, the texture lookup proceeds as "
+"in :ref:`texture<shader_func_texture>`."
+msgstr ""
+"Texturkoordinaterna som används från ``p``, förutom den sista komponenten, "
+"divideras med den sista komponenten i ``p``. I skuggvarianterna används den "
+"resulterande tredje komponenten i ``p`` som Dref. När dessa värden har "
+"beräknats fortsätter texturuppslaget som "
+"för :ref:`texture<shader_func_texture>`."
+
+msgid "Optional bias to be applied during level-of-detail computation."
+msgstr "Valfri förskjutning som används vid beräkningen av detaljnivån."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureProj.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureProj.xhtml"
+
+msgid ""
+"|gvec4_type| **textureLod**\\ (\\ |gsampler2D| s, vec2 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+"|gvec4_type| **textureLod**\\ (\\ |gsampler2D| s, vec2 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+
+msgid ""
+"|gvec4_type| **textureLod**\\ (\\ |gsampler2DArray| s, vec3 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+"|gvec4_type| **textureLod**\\ (\\ |gsampler2DArray| s, vec3 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+
+msgid ""
+"|gvec4_type| **textureLod**\\ (\\ |gsampler3D| s, vec3 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+"|gvec4_type| **textureLod**\\ (\\ |gsampler3D| s, vec3 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+
+msgid ""
+"vec4 **textureLod**\\ (\\ samplerCube s, vec3 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+"vec4 **textureLod**\\ (\\ samplerCube s, vec3 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+
+msgid ""
+"vec4 **textureLod**\\ (\\ samplerCubeArray s, vec4 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+msgstr ""
+"vec4 **textureLod**\\ (\\ samplerCubeArray s, vec4 p, float "
+"lod) :ref:`🔗<shader_func_textureLod>`"
+
+msgid ""
+"Performs a texture lookup at coordinate ``p`` from the texture bound to "
+"sampler with an explicit level-of-detail as specified in ``lod``. ``lod`` "
+"specifies λbase and sets the partial derivatives as follows:"
+msgstr ""
+"Slår upp texturen som är bunden till samplern vid koordinaten ``p`` och "
+"använder den uttryckliga detaljnivån ``lod``. ``lod`` anger λbase och "
+"ställer in de partiella derivatorna så här:"
+
+msgid "The explicit level-of-detail."
+msgstr "Den uttryckliga detaljnivån."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureLod.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureLod.xhtml"
+
+msgid ""
+"|gvec4_type| **textureProjLod**\\ (\\ |gsampler2D| s, vec3 p, float "
+"lod) :ref:`🔗<shader_func_textureProjLod>`"
+msgstr ""
+"|gvec4_type| **textureProjLod**\\ (\\ |gsampler2D| s, vec3 p, float "
+"lod) :ref:`🔗<shader_func_textureProjLod>`"
+
+msgid ""
+"|gvec4_type| **textureProjLod**\\ (\\ |gsampler2D| s, vec4 p, float "
+"lod) :ref:`🔗<shader_func_textureProjLod>`"
+msgstr ""
+"|gvec4_type| **textureProjLod**\\ (\\ |gsampler2D| s, vec4 p, float "
+"lod) :ref:`🔗<shader_func_textureProjLod>`"
+
+msgid ""
+"|gvec4_type| **textureProjLod**\\ (\\ |gsampler3D| s, vec4 p, float "
+"lod) :ref:`🔗<shader_func_textureProjLod>`"
+msgstr ""
+"|gvec4_type| **textureProjLod**\\ (\\ |gsampler3D| s, vec4 p, float "
+"lod) :ref:`🔗<shader_func_textureProjLod>`"
+
+msgid ""
+"Performs a texture lookup with projection from an explicitly specified level-"
+"of-detail."
+msgstr ""
+"Slår upp en textur med projektion från en uttryckligen angiven detaljnivå."
+
+msgid ""
+"The texture coordinates consumed from ``p``, not including the last "
+"component of ``p``, are divided by the last component of ``p``. The "
+"resulting 3rd component of ``p`` in the shadow forms is used as Dref. After "
+"these values are computed, the texture lookup proceeds as "
+"in :ref:`textureLod<shader_func_textureLod>`, with ``lod`` used to specify "
+"the level-of-detail from which the texture will be sampled."
+msgstr ""
+"Texturkoordinaterna som används från ``p``, förutom den sista komponenten, "
+"divideras med den sista komponenten i ``p``. I skuggvarianterna används den "
+"resulterande tredje komponenten i ``p`` som Dref. När dessa värden har "
+"beräknats fortsätter texturuppslaget som "
+"för :ref:`textureLod<shader_func_textureLod>`, där ``lod`` anger detaljnivån "
+"som texturen ska samplas från."
+
+msgid "The explicit level-of-detail from which to fetch texels."
+msgstr "Den uttryckliga detaljnivån som texelerna ska hämtas från."
+
+msgid "a texel"
+msgstr "en texel"
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"textureProjLod.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"textureProjLod.xhtml"
+
+msgid ""
+"|gvec4_type| **textureGrad**\\ (\\ |gsampler2D| s, vec2 p, vec2 dPdx, vec2 "
+"dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+"|gvec4_type| **textureGrad**\\ (\\ |gsampler2D| s, vec2 p, vec2 dPdx, vec2 "
+"dPdy) :ref:`🔗<shader_func_textureGrad>`"
+
+msgid ""
+"|gvec4_type| **textureGrad**\\ (\\ |gsampler2DArray| s, vec3 p, vec2 dPdx, "
+"vec2 dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+"|gvec4_type| **textureGrad**\\ (\\ |gsampler2DArray| s, vec3 p, vec2 dPdx, "
+"vec2 dPdy) :ref:`🔗<shader_func_textureGrad>`"
+
+msgid ""
+"|gvec4_type| **textureGrad**\\ (\\ |gsampler3D| s, vec3 p, vec2 dPdx, vec2 "
+"dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+"|gvec4_type| **textureGrad**\\ (\\ |gsampler3D| s, vec3 p, vec2 dPdx, vec2 "
+"dPdy) :ref:`🔗<shader_func_textureGrad>`"
+
+msgid ""
+"vec4 **textureGrad**\\ (\\ samplerCube s, vec3 p, vec3 dPdx, vec3 "
+"dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+"vec4 **textureGrad**\\ (\\ samplerCube s, vec3 p, vec3 dPdx, vec3 "
+"dPdy) :ref:`🔗<shader_func_textureGrad>`"
+
+msgid ""
+"vec4 **textureGrad**\\ (\\ samplerCubeArray s, vec3 p, vec3 dPdx, vec3 "
+"dPdy) :ref:`🔗<shader_func_textureGrad>`"
+msgstr ""
+"vec4 **textureGrad**\\ (\\ samplerCubeArray s, vec3 p, vec3 dPdx, vec3 "
+"dPdy) :ref:`🔗<shader_func_textureGrad>`"
+
+msgid ""
+"Performs a texture lookup at coordinate ``p`` from the texture bound to "
+"sampler with explicit texture coordinate gradients as specified in ``dPdx`` "
+"and ``dPdy``. Set:"
+msgstr ""
+"Slår upp texturen som är bunden till samplern vid koordinaten ``p`` med "
+"explicita texturkoordinatgradienter enligt ``dPdx`` och ``dPdy``. Ange:"
+
+msgid "``δs/δx=δp/δx`` for a 1D texture, ``δp.s/δx`` otherwise"
+msgstr ""
+"``δs/δx=δp/δx`` för en endimensionell textur; ``δp.s/δx`` i övriga fall"
+
+msgid "``δs/δy=δp/δy`` for a 1D texture, ``δp.s/δy`` otherwise"
+msgstr ""
+"``δs/δy=δp/δy`` för en endimensionell textur; ``δp.s/δy`` i övriga fall"
+
+msgid "``δt/δx=0.0`` for a 1D texture, ``δp.t/δx`` otherwise"
+msgstr "``δt/δx=0.0`` för en endimensionell textur; ``δp.t/δx`` i övriga fall"
+
+msgid "``δt/δy=0.0`` for a 1D texture, ``δp.t/δy`` otherwise"
+msgstr "``δt/δy=0.0`` för en endimensionell textur; ``δp.t/δy`` i övriga fall"
+
+msgid "``δr/δx=0.0`` for a 1D or 2D texture, ``δp.p/δx`` otherwise"
+msgstr ""
+"``δr/δx=0.0`` för en endimensionell eller tvådimensionell textur; ``δp.p/"
+"δx`` i övriga fall"
+
+msgid "``δr/δy=0.0`` for a 1D or 2D texture, ``δp.p/δy`` otherwise"
+msgstr ""
+"``δr/δy=0.0`` för en endimensionell eller tvådimensionell textur; ``δp.p/"
+"δy`` i övriga fall"
+
+msgid ""
+"For the cube version, the partial derivatives of ``p`` are assumed to be in "
+"the coordinate system used before texture coordinates are projected onto the "
+"appropriate cube face."
+msgstr ""
+"För kubvarianten antas de partiella derivatorna för ``p`` använda "
+"koordinatsystemet före projektionen av texturkoordinaterna på rätt kubsida."
+
+msgid "param dPdx"
+msgstr "param dPdx"
+
+msgid "The partial derivative of P with respect to window x."
+msgstr "Den partiella derivatan av P med avseende på fönsterkoordinaten x."
+
+msgid "param dPdy"
+msgstr "param dPdy"
+
+msgid "The partial derivative of P with respect to window y."
+msgstr "Den partiella derivatan av P med avseende på fönsterkoordinaten y."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureGrad.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureGrad.xhtml"
+
+msgid ""
+"|gvec4_type| **textureProjGrad**\\ (\\ |gsampler2D| s, vec3 p, vec2 dPdx, "
+"vec2 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+msgstr ""
+"|gvec4_type| **textureProjGrad**\\ (\\ |gsampler2D| s, vec3 p, vec2 dPdx, "
+"vec2 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+
+msgid ""
+"|gvec4_type| **textureProjGrad**\\ (\\ |gsampler2D| s, vec4 p, vec2 dPdx, "
+"vec2 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+msgstr ""
+"|gvec4_type| **textureProjGrad**\\ (\\ |gsampler2D| s, vec4 p, vec2 dPdx, "
+"vec2 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+
+msgid ""
+"|gvec4_type| **textureProjGrad**\\ (\\ |gsampler3D| s, vec4 p, vec3 dPdx, "
+"vec3 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+msgstr ""
+"|gvec4_type| **textureProjGrad**\\ (\\ |gsampler3D| s, vec4 p, vec3 dPdx, "
+"vec3 dPdy) :ref:`🔗<shader_func_textureProjGrad>`"
+
+msgid "Performs a texture lookup with projection and explicit gradients."
+msgstr "Slår upp en textur med projektion och explicita gradienter."
+
+msgid ""
+"The texture coordinates consumed from ``p``, not including the last "
+"component of ``p``, are divided by the last component of ``p``. After these "
+"values are computed, the texture lookup proceeds as "
+"in :ref:`textureGrad<shader_func_textureGrad>`, passing ``dPdx`` and "
+"``dPdy`` as gradients."
+msgstr ""
+"Texturkoordinaterna som används från ``p``, förutom den sista komponenten, "
+"divideras med den sista komponenten i ``p``. När dessa värden har beräknats "
+"fortsätter texturuppslaget som "
+"för :ref:`textureGrad<shader_func_textureGrad>`, med ``dPdx`` och ``dPdy`` "
+"som gradienter."
+
+msgid "The partial derivative of ``p`` with respect to window x."
+msgstr "Den partiella derivatan av ``p`` med avseende på fönsterkoordinaten x."
+
+msgid "The partial derivative of ``p`` with respect to window y."
+msgstr "Den partiella derivatan av ``p`` med avseende på fönsterkoordinaten y."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"textureProjGrad.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"textureProjGrad.xhtml"
+
+msgid ""
+"|gvec4_type| **texelFetch**\\ (\\ |gsampler2D| s, ivec2 p, int "
+"lod) :ref:`🔗<shader_func_texelFetch>`"
+msgstr ""
+"|gvec4_type| **texelFetch**\\ (\\ |gsampler2D| s, ivec2 p, int "
+"lod) :ref:`🔗<shader_func_texelFetch>`"
+
+msgid ""
+"|gvec4_type| **texelFetch**\\ (\\ |gsampler2DArray| s, ivec3 p, int "
+"lod) :ref:`🔗<shader_func_texelFetch>`"
+msgstr ""
+"|gvec4_type| **texelFetch**\\ (\\ |gsampler2DArray| s, ivec3 p, int "
+"lod) :ref:`🔗<shader_func_texelFetch>`"
+
+msgid ""
+"|gvec4_type| **texelFetch**\\ (\\ |gsampler3D| s, ivec3 p, int "
+"lod) :ref:`🔗<shader_func_texelFetch>`"
+msgstr ""
+"|gvec4_type| **texelFetch**\\ (\\ |gsampler3D| s, ivec3 p, int "
+"lod) :ref:`🔗<shader_func_texelFetch>`"
+
+msgid ""
+"Performs a lookup of a single texel from texture coordinate ``p`` in the "
+"texture bound to sampler."
+msgstr ""
+"Hämtar en enskild texel från texturen som är bunden till samplern, vid "
+"texturkoordinaten ``p``."
+
+msgid ""
+"Specifies the level-of-detail within the texture from which the texel will "
+"be fetched."
+msgstr "Anger texturens detaljnivå som texeln ska hämtas från."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texelFetch.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/texelFetch.xhtml"
+
+msgid ""
+"|gvec4_type| **textureGather**\\ (\\ |gsampler2D| s, vec2 p [, int "
+"comps] ) :ref:`🔗<shader_func_textureGather>`"
+msgstr ""
+"|gvec4_type| **textureGather**\\ (\\ |gsampler2D| s, vec2 p [, int "
+"comps] ) :ref:`🔗<shader_func_textureGather>`"
+
+msgid ""
+"|gvec4_type| **textureGather**\\ (\\ |gsampler2DArray| s, vec3 p [, int "
+"comps] ) :ref:`🔗<shader_func_textureGather>`"
+msgstr ""
+"|gvec4_type| **textureGather**\\ (\\ |gsampler2DArray| s, vec3 p [, int "
+"comps] ) :ref:`🔗<shader_func_textureGather>`"
+
+msgid ""
+"vec4 **textureGather**\\ (\\ samplerCube s, vec3 p [, int "
+"comps] ) :ref:`🔗<shader_func_textureGather>`"
+msgstr ""
+"vec4 **textureGather**\\ (\\ samplerCube s, vec3 p [, int "
+"comps] ) :ref:`🔗<shader_func_textureGather>`"
+
+msgid "Returns the value:"
+msgstr "Returnerar värdet:"
+
+msgid "param comps"
+msgstr "param comps"
+
+msgid ""
+"*optional* the component of the source texture (0 -> x, 1 -> y, 2 -> z, 3 -> "
+"w) that will be used to generate the resulting vector. Zero if not specified."
+msgstr ""
+"*valfri* komponent i källtexturen (0 -> x, 1 -> y, 2 -> z, 3 -> w) som "
+"används för att skapa resultatvektorn. 0 om inget anges."
+
+msgid "The gathered texel."
+msgstr "Den hämtade texeln."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureGather.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/textureGather.xhtml"
+
+msgid "|vec_type| **dFdx**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdx>`"
+msgstr "|vec_type| **dFdx**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdx>`"
+
+msgid ""
+"Returns the partial derivative of ``p`` with respect to the window x "
+"coordinate using local differencing."
+msgstr ""
+"Returnerar den partiella derivatan av ``p`` med avseende på "
+"fönsterkoordinaten x, beräknad med lokal differensbildning."
+
+msgid ""
+"Returns either :ref:`dFdxCoarse<shader_func_dFdxCoarse>` "
+"or :ref:`dFdxFine<shader_func_dfdxFine>`. The implementation may choose "
+"which calculation to perform based upon factors such as performance or the "
+"value of the API ``GL_FRAGMENT_SHADER_DERIVATIVE_HINT`` hint."
+msgstr ""
+"Returnerar antingen :ref:`dFdxCoarse<shader_func_dFdxCoarse>` "
+"eller :ref:`dFdxFine<shader_func_dfdxFine>`. Implementationen kan välja "
+"beräkningssätt utifrån faktorer som prestanda eller värdet på API-tipset "
+"``GL_FRAGMENT_SHADER_DERIVATIVE_HINT``."
+
+msgid ""
+"Expressions that imply higher order derivatives such as ``dFdx(dFdx(n))`` "
+"have undefined results, as do mixed-order derivatives such as "
+"``dFdx(dFdy(n))``."
+msgstr ""
+"Uttryck som innebär derivator av högre ordning, till exempel "
+"``dFdx(dFdx(n))``, har odefinierade resultat. Detsamma gäller blandade "
+"derivator, till exempel ``dFdx(dFdy(n))``."
+
+msgid "The expression of which to take the partial derivative."
+msgstr "Uttrycket vars partiella derivata ska beräknas."
+
+msgid ""
+"It is assumed that the expression ``p`` is continuous and therefore "
+"expressions evaluated via non-uniform control flow may be undefined."
+msgstr ""
+"Det antas att uttrycket ``p`` är kontinuerligt. Därför kan uttryck som "
+"utvärderas genom icke-uniformt kontrollflöde ge odefinierade resultat."
+
+msgid "The partial derivative of ``p``."
+msgstr "Den partiella derivatan av ``p``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/dFdx.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/dFdx.xhtml"
+
+msgid ""
+"|vec_type| **dFdxCoarse**\\ (\\ |vec_type| "
+"p) :ref:`🔗<shader_func_dFdxCoarse>`"
+msgstr ""
+"|vec_type| **dFdxCoarse**\\ (\\ |vec_type| "
+"p) :ref:`🔗<shader_func_dFdxCoarse>`"
+
+msgid ""
+"Available only in the fragment shader. Not available when using the "
+"Compatibility renderer."
+msgstr ""
+"Endast tillgänglig i fragment-skuggaren. Inte tillgänglig med "
+"kompatibilitetsrenderaren."
+
+msgid ""
+"Returns the partial derivative of ``p`` with respect to the window x "
+"coordinate."
+msgstr ""
+"Returnerar den partiella derivatan av ``p`` med avseende på "
+"fönsterkoordinaten x."
+
+msgid ""
+"Calculates derivatives using local differencing based on the value of ``p`` "
+"for the current fragment's neighbors, and will possibly, but not "
+"necessarily, include the value for the current fragment. That is, over a "
+"given area, the implementation can compute derivatives in fewer unique "
+"locations than would be allowed for the "
+"corresponding :ref:`dFdxFine<shader_func_dFdxFine>` function."
+msgstr ""
+"Beräknar derivator med lokal differensbildning utifrån värdet på ``p`` för "
+"det aktuella fragmentets grannar. Beräkningen kan, men behöver inte, även "
+"omfatta värdet för det aktuella fragmentet. Inom ett visst område kan "
+"implementationen alltså beräkna derivator på färre unika platser än vad "
+"motsvarande funktion :ref:`dFdxFine<shader_func_dFdxFine>` tillåter."
+
+msgid "https://registry.khronos.org/OpenGL-Refpages/gl4/html/dFdx.xhtml"
+msgstr "https://registry.khronos.org/OpenGL-Refpages/gl4/html/dFdx.xhtml"
+
+msgid ""
+"|vec_type| **dFdxFine**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdxFine>`"
+msgstr ""
+"|vec_type| **dFdxFine**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdxFine>`"
+
+msgid ""
+"Calculates derivatives using local differencing based on the value of ``p`` "
+"for the current fragment and its immediate neighbor(s)."
+msgstr ""
+"Beräknar derivator med lokal differensbildning utifrån värdet på ``p`` för "
+"det aktuella fragmentet och dess närmaste granne eller grannar."
+
+msgid "|vec_type| **dFdy**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdy>`"
+msgstr "|vec_type| **dFdy**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdy>`"
+
+msgid ""
+"Returns the partial derivative of ``p`` with respect to the window y "
+"coordinate using local differencing."
+msgstr ""
+"Returnerar den partiella derivatan av ``p`` med avseende på "
+"fönsterkoordinaten y, beräknad med lokal differensbildning."
+
+msgid ""
+"Returns either :ref:`dFdyCoarse<shader_func_dFdyCoarse>` "
+"or :ref:`dFdyFine<shader_func_dfdyFine>`. The implementation may choose "
+"which calculation to perform based upon factors such as performance or the "
+"value of the API ``GL_FRAGMENT_SHADER_DERIVATIVE_HINT`` hint."
+msgstr ""
+"Returnerar antingen :ref:`dFdyCoarse<shader_func_dFdyCoarse>` "
+"eller :ref:`dFdyFine<shader_func_dfdyFine>`. Implementationen kan välja "
+"beräkningssätt utifrån faktorer som prestanda eller värdet på API-tipset "
+"``GL_FRAGMENT_SHADER_DERIVATIVE_HINT``."
+
+msgid ""
+"|vec_type| **dFdyCoarse**\\ (\\ |vec_type| "
+"p) :ref:`🔗<shader_func_dFdyCoarse>`"
+msgstr ""
+"|vec_type| **dFdyCoarse**\\ (\\ |vec_type| "
+"p) :ref:`🔗<shader_func_dFdyCoarse>`"
+
+msgid ""
+"Returns the partial derivative of ``p`` with respect to the window y "
+"coordinate."
+msgstr ""
+"Returnerar den partiella derivatan av ``p`` med avseende på "
+"fönsterkoordinaten y."
+
+msgid ""
+"Calculates derivatives using local differencing based on the value of ``p`` "
+"for the current fragment's neighbors, and will possibly, but not "
+"necessarily, include the value for the current fragment. That is, over a "
+"given area, the implementation can compute derivatives in fewer unique "
+"locations than would be allowed for the corresponding dFdyFine and dFdyFine "
+"functions."
+msgstr ""
+"Beräknar derivator med lokal differensbildning utifrån värdet på ``p`` för "
+"det aktuella fragmentets grannar. Beräkningen kan, men behöver inte, även "
+"omfatta värdet för det aktuella fragmentet. Inom ett visst område kan "
+"implementationen alltså beräkna derivator på färre unika platser än vad "
+"motsvarande funktioner dFdyFine och dFdyFine tillåter."
+
+msgid ""
+"|vec_type| **dFdyFine**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdyFine>`"
+msgstr ""
+"|vec_type| **dFdyFine**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_dFdyFine>`"
+
+msgid "|vec_type| **fwidth**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_fwidth>`"
+msgstr ""
+"|vec_type| **fwidth**\\ (\\ |vec_type| p) :ref:`🔗<shader_func_fwidth>`"
+
+msgid "Returns the sum of the absolute value of derivatives in x and y."
+msgstr "Returnerar summan av derivatornas absolutvärden i x- och y-led."
+
+msgid "Uses local differencing for the input argument ``p``."
+msgstr "Använder lokal differensbildning för indataparametern ``p``."
+
+msgid "Equivalent to ``abs(dFdx(p)) + abs(dFdy(p))``."
+msgstr "Motsvarar ``abs(dFdx(p)) + abs(dFdy(p))``."
+
+msgid "The partial derivative."
+msgstr "Den partiella derivatan."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fwidth.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/fwidth.xhtml"
+
+msgid ""
+"|vec_type| **fwidthCoarse**\\ (\\ |vec_type| "
+"p) :ref:`🔗<shader_func_fwidthCoarse>`"
+msgstr ""
+"|vec_type| **fwidthCoarse**\\ (\\ |vec_type| "
+"p) :ref:`🔗<shader_func_fwidthCoarse>`"
+
+msgid "Uses local differencing for the input argument p."
+msgstr "Använder lokal differensbildning för indataparametern p."
+
+msgid "Equivalent to ``abs(dFdxCoarse(p)) + abs(dFdyCoarse(p))``."
+msgstr "Motsvarar ``abs(dFdxCoarse(p)) + abs(dFdyCoarse(p))``."
+
+msgid ""
+"|vec_type| **fwidthFine**\\ (\\ |vec_type| "
+"p) :ref:`🔗<shader_func_fwidthFine>`"
+msgstr ""
+"|vec_type| **fwidthFine**\\ (\\ |vec_type| "
+"p) :ref:`🔗<shader_func_fwidthFine>`"
+
+msgid "Equivalent to ``abs(dFdxFine(p)) + abs(dFdyFine(p))``."
+msgstr "Motsvarar ``abs(dFdxFine(p)) + abs(dFdyFine(p))``."
+
+msgid "https://registry.khronos.org/OpenGL-Refpages/gl4/html/fwidth.xhtml"
+msgstr "https://registry.khronos.org/OpenGL-Refpages/gl4/html/fwidth.xhtml"
+
+msgid "Packing and unpacking functions"
+msgstr "Packnings- och uppackningsfunktioner"
+
+msgid ""
+"These functions convert floating-point numbers into various sized integers "
+"and then pack those integers into a single 32bit unsigned integer. The "
+"'unpack' functions perform the opposite operation, returning the original "
+"floating-point numbers."
+msgstr ""
+"De här funktionerna konverterar flyttal till heltal av olika storlekar och "
+"packar sedan heltalen i ett enda 32-bitars heltal utan tecken. Funktionerna "
+"för uppackning gör motsatsen och returnerar de ursprungliga flyttalen."
+
+msgid "uint"
+msgstr "uint"
+
+msgid ":ref:`packHalf2x16<shader_func_packHalf2x16>`\\ (\\ vec2 v)"
+msgstr ":ref:`packHalf2x16<shader_func_packHalf2x16>`\\ (\\ vec2 v)"
+
+msgid ":ref:`unpackHalf2x16<shader_func_unpackHalf2x16>`\\ (\\ uint v)"
+msgstr ":ref:`unpackHalf2x16<shader_func_unpackHalf2x16>`\\ (\\ uint v)"
+
+msgid "Convert two 32-bit floats to 16 bit floats and pack them."
+msgstr "Konvertera två 32-bitars flyttal till 16-bitars flyttal och packa dem."
+
+msgid ":ref:`packUnorm2x16<shader_func_packUnorm2x16>`\\ (\\ vec2 v)"
+msgstr ":ref:`packUnorm2x16<shader_func_packUnorm2x16>`\\ (\\ vec2 v)"
+
+msgid ":ref:`unpackUnorm2x16<shader_func_unpackUnorm2x16>`\\ (\\ uint v)"
+msgstr ":ref:`unpackUnorm2x16<shader_func_unpackUnorm2x16>`\\ (\\ uint v)"
+
+msgid ""
+"Convert two normalized (range 0..1) 32-bit floats to 16-bit unsigned ints "
+"and pack them."
+msgstr ""
+"Konvertera två normaliserade 32-bitars flyttal (intervallet 0..1) till 16-"
+"bitars heltal utan tecken och packa dem."
+
+msgid ":ref:`packSnorm2x16<shader_func_packSnorm2x16>`\\ (\\ vec2 v)"
+msgstr ":ref:`packSnorm2x16<shader_func_packSnorm2x16>`\\ (\\ vec2 v)"
+
+msgid ":ref:`unpackSnorm2x16<shader_func_unpackSnorm2x16>`\\ (\\ uint v)"
+msgstr ":ref:`unpackSnorm2x16<shader_func_unpackSnorm2x16>`\\ (\\ uint v)"
+
+msgid ""
+"Convert two signed normalized (range -1..1) 32-bit floats to 16-bit signed "
+"ints and pack them."
+msgstr ""
+"Konvertera två signerade, normaliserade 32-bitars flyttal (intervallet "
+"-1..1) till 16-bitars heltal med tecken och packa dem."
+
+msgid ":ref:`packUnorm4x8<shader_func_packUnorm4x8>`\\ (\\ vec4 v)"
+msgstr ":ref:`packUnorm4x8<shader_func_packUnorm4x8>`\\ (\\ vec4 v)"
+
+msgid ":ref:`unpackUnorm4x8<shader_func_unpackUnorm4x8>`\\ (\\ uint v)"
+msgstr ":ref:`unpackUnorm4x8<shader_func_unpackUnorm4x8>`\\ (\\ uint v)"
+
+msgid ""
+"Convert four normalized (range 0..1) 32-bit floats into 8-bit unsigned ints "
+"and pack them."
+msgstr ""
+"Konvertera fyra normaliserade 32-bitars flyttal (intervallet 0..1) till 8-"
+"bitars heltal utan tecken och packa dem."
+
+msgid ":ref:`packSnorm4x8<shader_func_packSnorm4x8>`\\ (\\ vec4 v)"
+msgstr ":ref:`packSnorm4x8<shader_func_packSnorm4x8>`\\ (\\ vec4 v)"
+
+msgid ":ref:`unpackSnorm4x8<shader_func_unpackSnorm4x8>`\\ (\\ uint v)"
+msgstr ":ref:`unpackSnorm4x8<shader_func_unpackSnorm4x8>`\\ (\\ uint v)"
+
+msgid ""
+"Convert four signed normalized (range -1..1) 32-bit floats into 8-bit signed "
+"ints and pack them."
+msgstr ""
+"Konvertera fyra signerade, normaliserade 32-bitars flyttal (intervallet "
+"-1..1) till 8-bitars heltal med tecken och packa dem."
+
+msgid "Packing and unpacking function descriptions"
+msgstr "Beskrivningar av packnings- och uppackningsfunktioner"
+
+msgid "uint **packHalf2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packHalf2x16>`"
+msgstr ""
+"uint **packHalf2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packHalf2x16>`"
+
+msgid ""
+"Converts two 32-bit floating-point quantities to 16-bit floating-point "
+"quantities and packs them into a single 32-bit integer."
+msgstr ""
+"Konverterar två 32-bitars flyttal till 16-bitars flyttal och packar dem i "
+"ett enda 32-bitars heltal."
+
+msgid ""
+"Returns an unsigned integer obtained by converting the components of a two-"
+"component floating-point vector to the 16-bit floating-point representation "
+"found in the OpenGL Specification, and then packing these two 16-bit "
+"integers into a 32-bit unsigned integer. The first vector component "
+"specifies the 16 least-significant bits of the result; the second component "
+"specifies the 16 most-significant bits."
+msgstr ""
+"Returnerar ett heltal utan tecken genom att konvertera komponenterna i en "
+"tvåkomponents flyttalsvektor till 16-bitars flyttalsrepresentationen som "
+"anges i OpenGL-specifikationen och sedan packa de två 16-bitars heltalen i "
+"ett 32-bitars heltal utan tecken. Vektorns första komponent anger "
+"resultatets 16 minst signifikanta bitar, och den andra komponenten anger de "
+"16 mest signifikanta bitarna."
+
+msgid "param v"
+msgstr "param v"
+
+msgid ""
+"A vector of two 32-bit floating-point values that are to be converted to 16-"
+"bit representation and packed into the result."
+msgstr ""
+"En vektor med två 32-bitars flyttalsvärden som ska konverteras till 16-"
+"bitars representation och packas i resultatet."
+
+msgid "The packed value."
+msgstr "Det packade värdet."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/packHalf2x16.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/packHalf2x16.xhtml"
+
+msgid ""
+"vec2 **unpackHalf2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackHalf2x16>`"
+msgstr ""
+"vec2 **unpackHalf2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackHalf2x16>`"
+
+msgid "Inverse of :ref:`packHalf2x16<shader_func_packHalf2x16>`."
+msgstr "Motsatsen till :ref:`packHalf2x16<shader_func_packHalf2x16>`."
+
+msgid ""
+"Unpacks a 32-bit integer into two 16-bit floating-point values, converts "
+"them to 32-bit floating-point values, and puts them into a vector. The first "
+"component of the vector is obtained from the 16 least-significant bits of "
+"``v``; the second component is obtained from the 16 most-significant bits of "
+"``v``."
+msgstr ""
+"Packar upp ett 32-bitars heltal till två 16-bitars flyttalsvärden, "
+"konverterar dem till 32-bitars flyttalsvärden och placerar dem i en vektor. "
+"Vektorns första komponent hämtas från de 16 minst signifikanta bitarna i "
+"``v``, och den andra komponenten från de 16 mest signifikanta bitarna i "
+"``v``."
+
+msgid ""
+"A single 32-bit unsigned integer containing 2 packed 16-bit floating-point "
+"values."
+msgstr ""
+"Ett 32-bitars heltal utan tecken som innehåller två packade 16-bitars "
+"flyttalsvärden."
+
+msgid "Two unpacked floating-point values."
+msgstr "Två uppackade flyttalsvärden."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"unpackHalf2x16.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"unpackHalf2x16.xhtml"
+
+msgid ""
+"uint **packUnorm2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packUnorm2x16>`"
+msgstr ""
+"uint **packUnorm2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packUnorm2x16>`"
+
+msgid "Pack floating-point values into an unsigned integer."
+msgstr "Packa flyttalsvärden i ett heltal utan tecken."
+
+msgid ""
+"Converts each component of the normalized floating-point value v into 16-bit "
+"integer values and then packs the results into a 32-bit unsigned integer."
+msgstr ""
+"Konverterar varje komponent i det normaliserade flyttalsvärdet v till ett 16-"
+"bitars heltal och packar sedan resultaten i ett 32-bitars heltal utan tecken."
+
+msgid ""
+"The conversion for component c of ``v`` to fixed-point is performed as "
+"follows:"
+msgstr "Komponenten c i ``v`` konverteras till fixpunktstal enligt följande:"
+
+msgid ""
+"The first component of the vector will be written to the least significant "
+"bits of the output; the last component will be written to the most "
+"significant bits."
+msgstr ""
+"Vektorns första komponent skrivs till resultatets minst signifikanta bitar "
+"och den sista komponenten till dess mest signifikanta bitar."
+
+msgid "A vector of values to be packed into an unsigned integer."
+msgstr "En vektor med värden som ska packas i ett heltal utan tecken."
+
+msgid "Unsigned 32 bit integer containing the packed encoding of the vector."
+msgstr ""
+"Ett 32-bitars heltal utan tecken som innehåller vektorns packade kodning."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/packUnorm.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/packUnorm.xhtml"
+
+msgid ""
+"vec2 **unpackUnorm2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackUnorm2x16>`"
+msgstr ""
+"vec2 **unpackUnorm2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackUnorm2x16>`"
+
+msgid "Unpack floating-point values from an unsigned integer."
+msgstr "Packa upp flyttalsvärden från ett heltal utan tecken."
+
+msgid ""
+"Unpack single 32-bit unsigned integers into a pair of 16-bit unsigned "
+"integers. Then, each component is converted to a normalized floating-point "
+"value to generate the returned two-component vector."
+msgstr ""
+"Packar upp ett 32-bitars heltal utan tecken till två 16-bitars heltal utan "
+"tecken. Varje komponent konverteras sedan till ett normaliserat "
+"flyttalsvärde som bildar den tvåkomponentsvektor som returneras."
+
+msgid ""
+"The conversion for unpacked fixed point value f to floating-point is "
+"performed as follows:"
+msgstr ""
+"Det uppackade fixpunktsvärdet f konverteras till flyttal enligt följande:"
+
+msgid "f / 65535.0"
+msgstr "f / 65535.0"
+
+msgid ""
+"The first component of the returned vector will be extracted from the least "
+"significant bits of the input; the last component will be extracted from the "
+"most significant bits."
+msgstr ""
+"Den returnerade vektorns första komponent hämtas från indatavärdets minst "
+"signifikanta bitar och den sista komponenten från dess mest signifikanta "
+"bitar."
+
+msgid "An unsigned integer containing packed floating-point values."
+msgstr "Ett heltal utan tecken som innehåller packade flyttalsvärden."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/unpackUnorm.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/unpackUnorm.xhtml"
+
+msgid ""
+"uint **packSnorm2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packSnorm2x16>`"
+msgstr ""
+"uint **packSnorm2x16**\\ (\\ vec2 v) :ref:`🔗<shader_func_packSnorm2x16>`"
+
+msgid "Packs floating-point values into an unsigned integer."
+msgstr "Packar flyttalsvärden i ett heltal utan tecken."
+
+msgid ""
+"Convert each component of the normalized floating-point value ``v`` into 16-"
+"bit integer values and then packs the results into a 32-bit unsigned integer."
+msgstr ""
+"Konverterar varje komponent i det normaliserade flyttalsvärdet ``v`` till "
+"ett 16-bitars heltal och packar sedan resultaten i ett 32-bitars heltal utan "
+"tecken."
+
+msgid ""
+"vec2 **unpackSnorm2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackSnorm2x16>`"
+msgstr ""
+"vec2 **unpackSnorm2x16**\\ (\\ uint v) :ref:`🔗<shader_func_unpackSnorm2x16>`"
+
+msgid "Unpacks floating-point values from an unsigned integer."
+msgstr "Packar upp flyttalsvärden från ett heltal utan tecken."
+
+msgid ""
+"Unpacks single 32-bit unsigned integers into a pair of 16-bit signed "
+"integers. Then, each component is converted to a normalized floating-point "
+"value to generate the returned two-component vector."
+msgstr ""
+"Packar upp ett 32-bitars heltal utan tecken till två 16-bitars heltal med "
+"tecken. Varje komponent konverteras sedan till ett normaliserat "
+"flyttalsvärde som bildar den tvåkomponentsvektor som returneras."
+
+msgid "clamp(f / 32727.0, -1.0, 1.0)"
+msgstr "clamp(f / 32727.0, -1.0, 1.0)"
+
+msgid "uint **packUnorm4x8**\\ (\\ vec4 v) :ref:`🔗<shader_func_packUnorm4x8>`"
+msgstr ""
+"uint **packUnorm4x8**\\ (\\ vec4 v) :ref:`🔗<shader_func_packUnorm4x8>`"
+
+msgid ""
+"Converts each component of the normalized floating-point value ``v`` into 16-"
+"bit integer values and then packs the results into a 32-bit unsigned integer."
+msgstr ""
+"Konverterar varje komponent i det normaliserade flyttalsvärdet ``v`` till "
+"ett 16-bitars heltal och packar sedan resultaten i ett 32-bitars heltal utan "
+"tecken."
+
+msgid ""
+"vec4 **unpackUnorm4x8**\\ (\\ uint v) :ref:`🔗<shader_func_unpackUnorm4x8>`"
+msgstr ""
+"vec4 **unpackUnorm4x8**\\ (\\ uint v) :ref:`🔗<shader_func_unpackUnorm4x8>`"
+
+msgid ""
+"Unpacks single 32-bit unsigned integers into four 8-bit unsigned integers. "
+"Then, each component is converted to a normalized floating-point value to "
+"generate the returned four-component vector."
+msgstr ""
+"Packar upp ett 32-bitars heltal utan tecken till fyra 8-bitars heltal utan "
+"tecken. Varje komponent konverteras sedan till ett normaliserat "
+"flyttalsvärde som bildar den fyrkomponentsvektor som returneras."
+
+msgid "f / 255.0"
+msgstr "f / 255.0"
+
+msgid "uint **packSnorm4x8**\\ (\\ vec4 v) :ref:`🔗<shader_func_packSnorm4x8>`"
+msgstr ""
+"uint **packSnorm4x8**\\ (\\ vec4 v) :ref:`🔗<shader_func_packSnorm4x8>`"
+
+msgid ""
+"vec4 **unpackSnorm4x8**\\ (\\ uint v) :ref:`🔗<shader_func_unpackSnorm4x8>`"
+msgstr ""
+"vec4 **unpackSnorm4x8**\\ (\\ uint v) :ref:`🔗<shader_func_unpackSnorm4x8>`"
+
+msgid ""
+"Unpack single 32-bit unsigned integers into four 8-bit signed integers. "
+"Then, each component is converted to a normalized floating-point value to "
+"generate the returned four-component vector."
+msgstr ""
+"Packar upp ett 32-bitars heltal utan tecken till fyra 8-bitars heltal med "
+"tecken. Varje komponent konverteras sedan till ett normaliserat "
+"flyttalsvärde som bildar den fyrkomponentsvektor som returneras."
+
+msgid "clamp(f / 127.0, -1.0, 1.0)"
+msgstr "clamp(f / 127.0, -1.0, 1.0)"
+
+msgid "Bitwise functions"
+msgstr "Bitvisa funktioner"
+
+msgid ""
+":ref:`bitfieldExtract<shader_func_bitfieldExtract>`\\ (\\ |vec_int_type| "
+"value, int offset, int bits)"
+msgstr ""
+":ref:`bitfieldExtract<shader_func_bitfieldExtract>`\\ (\\ |vec_int_type| "
+"value, int offset, int bits)"
+
+msgid ""
+":ref:`bitfieldExtract<shader_func_bitfieldExtract>`\\ (\\ |vec_uint_type| "
+"value, int offset, int bits)"
+msgstr ""
+":ref:`bitfieldExtract<shader_func_bitfieldExtract>`\\ (\\ |vec_uint_type| "
+"value, int offset, int bits)"
+
+msgid "Extracts a range of bits from an integer."
+msgstr "Extraherar ett intervall med bitar från ett heltal."
+
+msgid ""
+":ref:`bitfieldInsert<shader_func_bitfieldInsert>`\\ (\\ |vec_int_type| base, "
+"|vec_int_type| insert, int offset, int bits)"
+msgstr ""
+":ref:`bitfieldInsert<shader_func_bitfieldInsert>`\\ (\\ |vec_int_type| base, "
+"|vec_int_type| insert, int offset, int bits)"
+
+msgid ""
+":ref:`bitfieldInsert<shader_func_bitfieldInsert>`\\ (\\ |vec_uint_type| "
+"base, |vec_uint_type| insert, int offset, int bits)"
+msgstr ""
+":ref:`bitfieldInsert<shader_func_bitfieldInsert>`\\ (\\ |vec_uint_type| "
+"base, |vec_uint_type| insert, int offset, int bits)"
+
+msgid "Insert a range of bits into an integer."
+msgstr "Infoga ett intervall med bitar i ett heltal."
+
+msgid ""
+":ref:`bitfieldReverse<shader_func_bitfieldReverse>`\\ (\\ |vec_int_type| "
+"value)"
+msgstr ""
+":ref:`bitfieldReverse<shader_func_bitfieldReverse>`\\ (\\ |vec_int_type| "
+"value)"
+
+msgid ""
+":ref:`bitfieldReverse<shader_func_bitfieldReverse>`\\ (\\ |vec_uint_type| "
+"value)"
+msgstr ""
+":ref:`bitfieldReverse<shader_func_bitfieldReverse>`\\ (\\ |vec_uint_type| "
+"value)"
+
+msgid "Reverse the order of bits in an integer."
+msgstr "Vänder på bitordningen i ett heltal."
+
+msgid ":ref:`bitCount<shader_func_bitCount>`\\ (\\ |vec_int_type| value)"
+msgstr ":ref:`bitCount<shader_func_bitCount>`\\ (\\ |vec_int_type| value)"
+
+msgid ":ref:`bitCount<shader_func_bitCount>`\\ (\\ |vec_uint_type| value)"
+msgstr ":ref:`bitCount<shader_func_bitCount>`\\ (\\ |vec_uint_type| value)"
+
+msgid "Counts the number of 1 bits in an integer."
+msgstr "Räknar antalet ett-bitar i ett heltal."
+
+msgid ":ref:`findLSB<shader_func_findLSB>`\\ (\\ |vec_int_type| value)"
+msgstr ":ref:`findLSB<shader_func_findLSB>`\\ (\\ |vec_int_type| value)"
+
+msgid ":ref:`findLSB<shader_func_findLSB>`\\ (\\ |vec_uint_type| value)"
+msgstr ":ref:`findLSB<shader_func_findLSB>`\\ (\\ |vec_uint_type| value)"
+
+msgid "Find the index of the least significant bit set to 1 in an integer."
+msgstr ""
+"Hitta indexet för den minst signifikanta biten med värdet 1 i ett heltal."
+
+msgid ":ref:`findMSB<shader_func_findMSB>`\\ (\\ |vec_int_type| value)"
+msgstr ":ref:`findMSB<shader_func_findMSB>`\\ (\\ |vec_int_type| value)"
+
+msgid ":ref:`findMSB<shader_func_findMSB>`\\ (\\ |vec_uint_type| value)"
+msgstr ":ref:`findMSB<shader_func_findMSB>`\\ (\\ |vec_uint_type| value)"
+
+msgid "Find the index of the most significant bit set to 1 in an integer."
+msgstr ""
+"Hitta indexet för den mest signifikanta biten med värdet 1 i ett heltal."
+
+msgid "|void|"
+msgstr "|void|"
+
+msgid ""
+":ref:`imulExtended<shader_func_imulExtended>`\\ (\\ |vec_int_type| x, |"
+"vec_int_type| y, out |vec_int_type| msb, out |vec_int_type| lsb)"
+msgstr ""
+":ref:`imulExtended<shader_func_imulExtended>`\\ (\\ |vec_int_type| x, |"
+"vec_int_type| y, out |vec_int_type| msb, out |vec_int_type| lsb)"
+
+msgid ""
+":ref:`umulExtended<shader_func_umulExtended>`\\ (\\ |vec_uint_type| x, |"
+"vec_uint_type| y, out |vec_uint_type| msb, out |vec_uint_type| lsb)"
+msgstr ""
+":ref:`umulExtended<shader_func_umulExtended>`\\ (\\ |vec_uint_type| x, |"
+"vec_uint_type| y, out |vec_uint_type| msb, out |vec_uint_type| lsb)"
+
+msgid "Multiplies two 32-bit numbers and produce a 64-bit result."
+msgstr "Multiplicerar två 32-bitars tal och ger ett 64-bitars resultat."
+
+msgid ""
+":ref:`uaddCarry<shader_func_uaddCarry>`\\ (\\ |vec_uint_type| x, |"
+"vec_uint_type| y, out |vec_uint_type| carry)"
+msgstr ""
+":ref:`uaddCarry<shader_func_uaddCarry>`\\ (\\ |vec_uint_type| x, |"
+"vec_uint_type| y, out |vec_uint_type| carry)"
+
+msgid "Adds two unsigned integers and generates carry."
+msgstr "Adderar två heltal utan tecken och genererar en minnessiffra."
+
+msgid ""
+":ref:`usubBorrow<shader_func_usubBorrow>`\\ (\\ |vec_uint_type| x, |"
+"vec_uint_type| y, out |vec_uint_type| borrow)"
+msgstr ""
+":ref:`usubBorrow<shader_func_usubBorrow>`\\ (\\ |vec_uint_type| x, |"
+"vec_uint_type| y, out |vec_uint_type| borrow)"
+
+msgid "Subtracts two unsigned integers and generates borrow."
+msgstr "Subtraherar två heltal utan tecken och genererar en lånesiffra."
+
+msgid ""
+":ref:`ldexp<shader_func_ldexp>`\\ (\\ |vec_type| x, out |vec_int_type| exp)"
+msgstr ""
+":ref:`ldexp<shader_func_ldexp>`\\ (\\ |vec_type| x, out |vec_int_type| exp)"
+
+msgid "Assemble a floating-point number from a value and exponent."
+msgstr "Sätt samman ett flyttal av ett värde och en exponent."
+
+msgid ""
+":ref:`frexp<shader_func_frexp>`\\ (\\ |vec_type| x, out |vec_int_type| exp)"
+msgstr ""
+":ref:`frexp<shader_func_frexp>`\\ (\\ |vec_type| x, out |vec_int_type| exp)"
+
+msgid ""
+"Splits a floating-point number (``x``) into significand integral components"
+msgstr "Delar upp ett flyttal (``x``) i signifikand och heltalsexponent"
+
+msgid "Bitwise function descriptions"
+msgstr "Beskrivningar av bitvisa funktioner"
+
+msgid ""
+"|vec_int_type| **bitfieldExtract**\\ (\\ |vec_int_type| value, int offset, "
+"int bits) :ref:`🔗<shader_func_bitfieldExtract>`"
+msgstr ""
+"|vec_int_type| **bitfieldExtract**\\ (\\ |vec_int_type| value, int offset, "
+"int bits) :ref:`🔗<shader_func_bitfieldExtract>`"
+
+msgid ""
+"Extracts a subset of the bits of ``value`` and returns it in the least "
+"significant bits of the result. The range of bits extracted is ``[offset, "
+"offset + bits - 1]``."
+msgstr ""
+"Extraherar ett urval av bitarna i ``value`` och returnerar dem i resultatets "
+"minst signifikanta bitar. Bitintervallet som extraheras är ``[offset, offset "
+"+ bits - 1]``."
+
+msgid "The most significant bits of the result will be set to zero."
+msgstr "Resultatets mest signifikanta bitar sätts till noll."
+
+msgid "If bits is zero, the result will be zero."
+msgstr "Om bits är noll blir resultatet noll."
+
+msgid "The result will be undefined if:"
+msgstr "Resultatet är odefinierat om:"
+
+msgid "offset or bits is negative."
+msgstr "Om offset eller bits är negativt."
+
+msgid ""
+"if the sum of offset and bits is greater than the number of bits used to "
+"store the operand."
+msgstr ""
+"summan av offset och bits är större än antalet bitar som används för att "
+"lagra operanden."
+
+msgid "param value"
+msgstr "parametern value"
+
+msgid "The integer from which to extract bits."
+msgstr "Heltalet som bitarna ska extraheras från."
+
+msgid "param offset"
+msgstr "parametern offset"
+
+msgid "The index of the first bit to extract."
+msgstr "Indexet för den första biten som ska extraheras."
+
+msgid "param bits"
+msgstr "parametern bits"
+
+msgid "The number of bits to extract."
+msgstr "Antalet bitar som ska extraheras."
+
+msgid "Integer with the requested bits."
+msgstr "Heltalet med de begärda bitarna."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"bitfieldExtract.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"bitfieldExtract.xhtml"
+
+msgid ""
+"|vec_uint_type| **bitfieldExtract**\\ (\\ |vec_uint_type| value, int offset, "
+"int bits) :ref:`🔗<shader_func_bitfieldExtract>`"
+msgstr ""
+"|vec_uint_type| **bitfieldExtract**\\ (\\ |vec_uint_type| value, int offset, "
+"int bits) :ref:`🔗<shader_func_bitfieldExtract>`"
+
+msgid ""
+"The most significant bits will be set to the value of ``offset + base - 1`` "
+"(i.e., it is sign extended to the width of the return type)."
+msgstr ""
+"De mest signifikanta bitarna får värdet ``offset + base - 1`` (det vill säga "
+"teckenutökas till returtypens bredd)."
+
+msgid ""
+"|vec_uint_type| **bitfieldExtract**\\ (\\ |vec_uint_type| value, int offset, "
+"int bits) :ref:`🔗<shader_func_bitfieldInsert>`"
+msgstr ""
+"|vec_uint_type| **bitfieldExtract**\\ (\\ |vec_uint_type| value, int offset, "
+"int bits) :ref:`🔗<shader_func_bitfieldInsert>`"
+
+msgid ""
+"|vec_uint_type| **bitfieldInsert**\\ (\\ |vec_uint_type| base, |"
+"vec_uint_type| insert, int offset, int "
+"bits) :ref:`🔗<shader_func_bitfieldInsert>`"
+msgstr ""
+"|vec_uint_type| **bitfieldInsert**\\ (\\ |vec_uint_type| base, |"
+"vec_uint_type| insert, int offset, int "
+"bits) :ref:`🔗<shader_func_bitfieldInsert>`"
+
+msgid ""
+"Inserts the ``bits`` least significant bits of ``insert`` into ``base`` at "
+"offset ``offset``."
+msgstr ""
+"Infogar de ``bits`` minst signifikanta bitarna från ``insert`` i ``base`` "
+"med början vid förskjutningen ``offset``."
+
+msgid ""
+"The returned value will have bits [offset, offset + bits + 1] taken from [0, "
+"bits - 1] of ``insert`` and all other bits taken directly from the "
+"corresponding bits of base."
+msgstr ""
+"Returvärdet får bitarna [offset, offset + bits + 1] från [0, bits - 1] i "
+"``insert``. Alla övriga bitar hämtas direkt från motsvarande bitar i "
+"basvärdet."
+
+msgid "If bits is zero, the result will be the original value of base."
+msgstr "Om bits är noll blir resultatet det ursprungliga basvärdet."
+
+msgid "param base"
+msgstr "param base"
+
+msgid "The integer into which to insert ``insert``."
+msgstr "Heltalet där ``insert`` ska infogas."
+
+msgid "param insert"
+msgstr "parametern insert"
+
+msgid "The value of the bits to insert."
+msgstr "Värdet på bitarna som ska infogas."
+
+msgid "The index of the first bit to insert."
+msgstr "Indexet för den första biten som ska infogas."
+
+msgid "The number of bits to insert."
+msgstr "Antalet bitar som ska infogas."
+
+msgid "``base`` with inserted bits."
+msgstr "``base`` med infogade bitar."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"bitfieldInsert.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"bitfieldInsert.xhtml"
+
+msgid ""
+"|vec_int_type| **bitfieldReverse**\\ (\\ |vec_int_type| "
+"value) :ref:`🔗<shader_func_bitfieldReverse>`"
+msgstr ""
+"|vec_int_type| **bitfieldReverse**\\ (\\ |vec_int_type| "
+"value) :ref:`🔗<shader_func_bitfieldReverse>`"
+
+msgid ""
+"|vec_uint_type| **bitfieldReverse**\\ (\\ |vec_uint_type| "
+"value) :ref:`🔗<shader_func_bitfieldReverse>`"
+msgstr ""
+"|vec_uint_type| **bitfieldReverse**\\ (\\ |vec_uint_type| "
+"value) :ref:`🔗<shader_func_bitfieldReverse>`"
+
+msgid ""
+"The bit numbered ``n`` will be taken from bit ``(bits - 1) - n`` of "
+"``value``, where bits is the total number of bits used to represent "
+"``value``."
+msgstr ""
+"Biten med nummer ``n`` hämtas från bit ``(bits - 1) - n`` i ``value``, där "
+"bits är det totala antalet bitar som används för att representera ``value``."
+
+msgid "The value whose bits to reverse."
+msgstr "Värdet vars bitar ska vändas."
+
+msgid "``value`` but with its bits reversed."
+msgstr "``value`` med omvänd bitordning."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"bitfieldReverse.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/"
+"bitfieldReverse.xhtml"
+
+msgid ""
+"|vec_int_type| **bitCount**\\ (\\ |vec_int_type| "
+"value) :ref:`🔗<shader_func_bitCount>`"
+msgstr ""
+"|vec_int_type| **bitCount**\\ (\\ |vec_int_type| "
+"value) :ref:`🔗<shader_func_bitCount>`"
+
+msgid ""
+"|vec_uint_type| **bitCount**\\ (\\ |vec_uint_type| "
+"value) :ref:`🔗<shader_func_bitCount>`"
+msgstr ""
+"|vec_uint_type| **bitCount**\\ (\\ |vec_uint_type| "
+"value) :ref:`🔗<shader_func_bitCount>`"
+
+msgid "The value whose bits to count."
+msgstr "Värdet vars bitar ska räknas."
+
+msgid ""
+"The number of bits that are set to 1 in the binary representation of "
+"``value``."
+msgstr ""
+"Antalet bitar som är satta till 1 i den binära representationen av ``value``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/bitCount.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/bitCount.xhtml"
+
+msgid ""
+"|vec_int_type| **findLSB**\\ (\\ |vec_int_type| "
+"value) :ref:`🔗<shader_func_findLSB>`"
+msgstr ""
+"|vec_int_type| **findLSB**\\ (\\ |vec_int_type| "
+"value) :ref:`🔗<shader_func_findLSB>`"
+
+msgid ""
+"|vec_uint_type| **findLSB**\\ (\\ |vec_uint_type| "
+"value) :ref:`🔗<shader_func_findLSB>`"
+msgstr ""
+"|vec_uint_type| **findLSB**\\ (\\ |vec_uint_type| "
+"value) :ref:`🔗<shader_func_findLSB>`"
+
+msgid "Find the index of the least significant bit set to ``1``."
+msgstr "Hitta indexet för den minst signifikanta bit som är satt till ``1``."
+
+msgid "If ``value`` is zero, ``-1`` will be returned."
+msgstr "Om ``value`` är noll returneras ``-1``."
+
+msgid "The value whose bits to scan."
+msgstr "Värdet vars bitar ska genomsökas."
+
+msgid ""
+"The bit number of the least significant bit that is set to 1 in the binary "
+"representation of value."
+msgstr ""
+"Bitnumret för den minst signifikanta bit som är satt till 1 i värdets binära "
+"representation."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/findLSB.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/findLSB.xhtml"
+
+msgid ""
+"|vec_int_type| **findMSB**\\ (\\ |vec_int_type| "
+"value) :ref:`🔗<shader_func_findMSB>`"
+msgstr ""
+"|vec_int_type| **findMSB**\\ (\\ |vec_int_type| "
+"value) :ref:`🔗<shader_func_findMSB>`"
+
+msgid ""
+"|vec_uint_type| **findMSB**\\ (\\ |vec_uint_type| "
+"value) :ref:`🔗<shader_func_findMSB>`"
+msgstr ""
+"|vec_uint_type| **findMSB**\\ (\\ |vec_uint_type| "
+"value) :ref:`🔗<shader_func_findMSB>`"
+
+msgid "Find the index of the most significant bit set to 1."
+msgstr "Hitta indexet för den mest signifikanta bit som är satt till 1."
+
+msgid "For signed integer types, the sign bit is checked first and then:"
+msgstr ""
+"För heltalstyper med tecken kontrolleras först teckenbiten och därefter:"
+
+msgid ""
+"For positive integers, the result will be the bit number of the most "
+"significant bit that is set to 1."
+msgstr ""
+"För positiva heltal är resultatet bitnumret för den mest signifikanta bit "
+"som är satt till 1."
+
+msgid ""
+"For negative integers, the result will be the bit number of the most "
+"significant bit set to 0."
+msgstr ""
+"För negativa heltal är resultatet bitnumret för den mest signifikanta bit "
+"som är satt till 0."
+
+msgid "For a value of zero or negative 1, -1 will be returned."
+msgstr "För värdet noll eller minus ett returneras -1."
+
+msgid ""
+"The bit number of the most significant bit that is set to 1 in the binary "
+"representation of value."
+msgstr ""
+"Bitnumret för den mest signifikanta bit som är satt till 1 i värdets binära "
+"representation."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/findMSB.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/findMSB.xhtml"
+
+msgid ""
+"|void| **imulExtended**\\ (\\ |vec_int_type| x, |vec_int_type| y, out |"
+"vec_int_type| msb, out |vec_int_type| "
+"lsb) :ref:`🔗<shader_func_imulExtended>`"
+msgstr ""
+"|void| **imulExtended**\\ (\\ |vec_int_type| x, |vec_int_type| y, out |"
+"vec_int_type| msb, out |vec_int_type| "
+"lsb) :ref:`🔗<shader_func_imulExtended>`"
+
+msgid ""
+"Perform 32-bit by 32-bit signed multiplication to produce a 64-bit result."
+msgstr ""
+"Utför en multiplikation av två 32-bitars heltal med tecken för att få ett 64-"
+"bitars resultat."
+
+msgid ""
+"The 32 least significant bits of this product are returned in ``lsb`` and "
+"the 32 most significant bits are returned in ``msb``."
+msgstr ""
+"De 32 minst signifikanta bitarna i produkten returneras i ``lsb`` och de 32 "
+"mest signifikanta bitarna returneras i ``msb``."
+
+msgid "The first multiplicand."
+msgstr "Den första faktorn."
+
+msgid "The second multiplicand."
+msgstr "Den andra faktorn."
+
+msgid "param msb"
+msgstr "parametern msb"
+
+msgid "The variable to receive the most significant word of the product."
+msgstr "Variabeln där produktens mest signifikanta ord lagras."
+
+msgid "param lsb"
+msgstr "parametern lsb"
+
+msgid "The variable to receive the least significant word of the product."
+msgstr "Variabeln där produktens minst signifikanta ord lagras."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/umulExtended.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/umulExtended.xhtml"
+
+msgid ""
+"|void| **umulExtended**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, out |"
+"vec_uint_type| msb, out |vec_uint_type| "
+"lsb) :ref:`🔗<shader_func_umulExtended>`"
+msgstr ""
+"|void| **umulExtended**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, out |"
+"vec_uint_type| msb, out |vec_uint_type| "
+"lsb) :ref:`🔗<shader_func_umulExtended>`"
+
+msgid ""
+"Perform 32-bit by 32-bit unsigned multiplication to produce a 64-bit result."
+msgstr ""
+"Utför en multiplikation av två 32-bitars heltal utan tecken för att få ett "
+"64-bitars resultat."
+
+msgid ""
+"|vec_uint_type| **uaddCarry**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, "
+"out |vec_uint_type| carry) :ref:`🔗<shader_func_uaddCarry>`"
+msgstr ""
+"|vec_uint_type| **uaddCarry**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, "
+"out |vec_uint_type| carry) :ref:`🔗<shader_func_uaddCarry>`"
+
+msgid ""
+"Adds two 32-bit unsigned integer values (scalars or vectors) and returns a "
+"32-bit unsigned integer, along with a carry output stored in ``carry``."
+msgstr ""
+"Adderar två 32-bitars heltal utan tecken (skalärer eller vektorer) och "
+"returnerar ett 32-bitars heltal utan tecken samt en överföringsbit i "
+"``carry``."
+
+msgid "The first operand."
+msgstr "Den första operanden."
+
+msgid "The second operand."
+msgstr "Den andra operanden."
+
+msgid "param carry"
+msgstr "parametern carry"
+
+msgid "``0`` if the sum is less than 2\\ :sup:`32`, otherwise ``1``."
+msgstr "``0`` om summan är mindre än 2\\ :sup:`32`, annars ``1``."
+
+msgid "``(x + y) % 2^32``."
+msgstr "``(x + y) % 2^32``."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/uaddCarry.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/uaddCarry.xhtml"
+
+msgid ""
+"|vec_uint_type| **usubBorrow**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, "
+"out |vec_uint_type| borrow) :ref:`🔗<shader_func_usubBorrow>`"
+msgstr ""
+"|vec_uint_type| **usubBorrow**\\ (\\ |vec_uint_type| x, |vec_uint_type| y, "
+"out |vec_uint_type| borrow) :ref:`🔗<shader_func_usubBorrow>`"
+
+msgid "Subtract unsigned integers and generate borrow."
+msgstr "Subtrahera heltal utan tecken och generera en lånebit."
+
+msgid "param borrow"
+msgstr "parametern borrow"
+
+msgid "``0`` if ``x >= y``, otherwise ``1``."
+msgstr "``0`` om ``x >= y``, annars ``1``."
+
+msgid ""
+"The difference of ``x`` and ``y`` if non-negative, or 2\\ :sup:`32` plus "
+"that difference otherwise."
+msgstr ""
+"Differensen mellan ``x`` och ``y`` om den är icke-negativ, annars "
+"2\\ :sup:`32` plus differensen."
+
+msgid ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/usubBorrow.xhtml"
+msgstr ""
+"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/usubBorrow.xhtml"
+
+msgid ""
+"|vec_type| **ldexp**\\ (\\ |vec_type| x, out |vec_int_type| "
+"exp) :ref:`🔗<shader_func_ldexp>`"
+msgstr ""
+"|vec_type| **ldexp**\\ (\\ |vec_type| x, out |vec_int_type| "
+"exp) :ref:`🔗<shader_func_ldexp>`"
+
+msgid "Assembles a floating-point number from a value and exponent."
+msgstr "Sammansätter ett flyttal av ett värde och en exponent."
+
+msgid ""
+"If this product is too large to be represented in the floating-point type, "
+"the result is undefined."
+msgstr ""
+"Om produkten är för stor för att kunna representeras med flyttalstypen är "
+"resultatet odefinierat."
+
+msgid "The value to be used as a source of significand."
+msgstr "Källvärdet för mantissan."
+
+msgid "param exp"
+msgstr "parametern exp"
+
+msgid "The value to be used as a source of exponent."
+msgstr "Källvärdet för exponenten."
+
+msgid "``x * 2^exp``"
+msgstr "``x * 2^exp``"
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/ldexp.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/ldexp.xhtml"
+
+msgid ""
+"|vec_type| **frexp**\\ (\\ |vec_type| x, out |vec_int_type| "
+"exp) :ref:`🔗<shader_func_frexp>`"
+msgstr ""
+"|vec_type| **frexp**\\ (\\ |vec_type| x, out |vec_int_type| "
+"exp) :ref:`🔗<shader_func_frexp>`"
+
+msgid ""
+"Extracts ``x`` into a floating-point significand in the range ``[0.5, 1.0)`` "
+"and in integral exponent of two, such that:"
+msgstr ""
+"Delar upp ``x`` i en mantissa för flyttal i intervallet ``[0.5, 1.0)`` och "
+"en heltalsexponent för tvåpotenser, så att:"
+
+msgid ""
+"For a floating-point value of ``0.0``, the significand and exponent are both "
+"``0.0``."
+msgstr "För flyttalsvärdet ``0.0`` är både mantissan och exponenten ``0.0``."
+
+msgid ""
+"For a floating-point value that is an infinity or a floating-point ``NaN``, "
+"the results are undefined."
+msgstr ""
+"Om flyttalsvärdet är oändligt eller ett flyttalsvärde av typen ``NaN`` är "
+"resultaten odefinierade."
+
+msgid "The value from which significand and exponent are to be extracted."
+msgstr "Värdet som mantissan och exponenten ska extraheras från."
+
+msgid "The variable into which to place the exponent of ``x``."
+msgstr "Variabeln där exponenten för ``x`` ska placeras."
+
+msgid "The significand of ``x``."
+msgstr "Mantissan för ``x``."
+
+msgid "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/frexp.xhtml"
+msgstr "https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/frexp.xhtml"

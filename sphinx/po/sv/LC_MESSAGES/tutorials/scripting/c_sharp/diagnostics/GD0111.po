@@ -1,0 +1,93 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0111: The exported tool button must be an expression-bodied property"
+msgstr ""
+"GD0111: Den exporterade verktygsknappen måste vara en egenskap med "
+"uttryckskropp"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0111"
+msgstr "GD0111"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Non-breaking"
+msgstr "Icke-brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A property is annotated with the ``[ExportToolButton]`` attribute but it's "
+"not an `expression-bodied property`_."
+msgstr ""
+"En egenskap har attributet ``[ExportToolButton]`` men är inte en `egenskap "
+"med uttryckskropp <expression-bodied property_>`_."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"When reloading the .NET assembly, Godot will attempt to serialize exported "
+"members to preserve their values. A field or a property with a backing field "
+"that stores a ``Callable`` may prevent the unloading of the assembly."
+msgstr ""
+"När Godot läser in en .NET-assembly på nytt försöker motorn serialisera "
+"exporterade medlemmar för att bevara deras värden. Ett fält eller en "
+"egenskap med ett bakomliggande fält som lagrar en ``Callable`` kan hindra "
+"Godot från att ta bort assemblyn ur minnet."
+
+msgid ""
+"An expression-bodied property doesn't have a backing field and won't store "
+"the ``Callable``, so Godot won't attempt to serialize it, which should "
+"result in the successful reloading of the .NET assembly."
+msgstr ""
+"En egenskap med uttryckskropp har inget bakomliggande fält och lagrar därför "
+"inte något värde av typen ``Callable``. Godot försöker då inte serialisera "
+"värdet och bör kunna läsa in .NET-assemblyn på nytt."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, replace the property implementation with an "
+"`expression-bodied property`_."
+msgstr ""
+"Ändra egenskapens implementering så att den blir en `egenskap med "
+"uttryckskropp <expression-bodied property_>`_."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. ``Callable`` instances may prevent "
+"the .NET assembly from unloading."
+msgstr ""
+"Låt varningen vara aktiverad. Instanser av ``Callable`` kan hindra Godot "
+"från att ta bort .NET-assemblyn ur minnet."

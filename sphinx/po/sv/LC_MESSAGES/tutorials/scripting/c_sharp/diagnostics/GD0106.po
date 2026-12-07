@@ -1,0 +1,90 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0106: The exported property is an explicit interface implementation"
+msgstr ""
+"GD0106: Den exporterade egenskapen implementerar en gränssnittsmedlem "
+"explicit"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0106"
+msgstr "GD0106"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Non-breaking"
+msgstr "Icke-brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"An explicit interface property implementation is annotated with the "
+"``[Export]`` attribute. Properties that implement an interface explicitly "
+"can't be exported."
+msgstr ""
+"En egenskap som implementerar en gränssnittsmedlem explicit har attributet "
+"``[Export]``. Sådana egenskaper kan inte exporteras."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"Godot doesn't allow exporting explicit interface property implementations. "
+"When an interface member is implemented explicitly, the member is hidden and "
+"consumers can't access them unless the type is converted to the interface "
+"first. Explicitly implemented members can also share the same name of other "
+"members in the type, so it could create naming conflicts with other exported "
+"members."
+msgstr ""
+"Godot tillåter inte export av egenskaper som implementerar en "
+"gränssnittsmedlem explicit. Vid explicit implementering är medlemmen dold "
+"och kan bara nås via gränssnittstypen. En explicit implementerad medlem kan "
+"dessutom ha samma namn som en annan medlem i typen. Vid export skulle det "
+"kunna uppstå namnkonflikter."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, implement the interface implicitly or "
+"remove the ``[Export]`` attribute."
+msgstr ""
+"Implementera gränssnittet implicit eller ta bort attributet ``[Export]``."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Explicit interface property "
+"implementations can't be exported so they will be ignored by Godot, "
+"resulting in runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. Godot kan inte exportera explicit "
+"implementerade gränssnittsegenskaper och hoppar därför över dem. Det leder "
+"till fel vid körning."

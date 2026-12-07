@@ -1,0 +1,679 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Upgrading from Godot 4.1 to Godot 4.2"
+msgstr "Uppgradera från Godot 4.1 till Godot 4.2"
+
+msgid ""
+"For most games and apps made with 4.1 it should be relatively safe to "
+"migrate to 4.2. This page intends to cover everything you need to pay "
+"attention to when migrating your project."
+msgstr ""
+"För de flesta spel och appar som har skapats med 4.1 bör det vara relativt "
+"säkert att migrera till 4.2. Den här sidan beskriver allt du behöver vara "
+"uppmärksam på när du migrerar projektet."
+
+msgid "Breaking changes"
+msgstr "Bakåtinkompatibla ändringar"
+
+msgid ""
+"If you are migrating from 4.1 to 4.2, the breaking changes listed here might "
+"affect you. Changes are grouped by areas/systems."
+msgstr ""
+"Om du migrerar från 4.1 till 4.2 kan de bakåtinkompatibla ändringarna som "
+"listas här påverka dig. Ändringarna är grupperade efter områden/system."
+
+msgid ""
+"The :ref:`class_Mesh` resource format has changed in 4.2 to allow for "
+"`vertex and attribute compression <https://github.com/godotengine/godot/pull/"
+"81138>`__. This allows for improved rendering performance, especially on "
+"platforms constrained by memory bandwidth such as mobile."
+msgstr ""
+"Resursformatet för :ref:`class_Mesh` ändrades i 4.2 för att möjliggöra "
+"`komprimering av vertexdata och attribut <https://github.com/godotengine/"
+"godot/pull/81138>`__. Det ger bättre renderingsprestanda, särskilt på "
+"plattformar med begränsad minnesbandbredd, exempelvis mobila enheter."
+
+msgid ""
+"It is still possible to load the Godot 4.0-4.1 Mesh formats, but it is "
+"**not** possible to load the Godot 4.2 Mesh format in prior Godot versions. "
+"When opening a Godot project made with a version prior to 4.2, you may be "
+"presented with an upgrade dialog that offers two options:"
+msgstr ""
+"Det går fortfarande att läsa in Mesh-formaten från Godot 4.0–4.1, men det "
+"går **inte** att läsa in Mesh-formatet från Godot 4.2 i tidigare Godot-"
+"versioner. När du öppnar ett Godot-projekt som har skapats med en version "
+"före 4.2 kan en uppgraderingsdialogruta visas med två alternativ:"
+
+msgid ""
+"**Restart & Upgrade:** Upgrades the mesh format for all meshes in the "
+"project and saves the result to disk. Once chosen, this option prevents "
+"downgrading the project to a Godot version prior to 4.2. Set up a version "
+"control system and push your changes *before* choosing this option!"
+msgstr ""
+"**Starta om och uppgradera:** Uppgraderar meshformatet för alla meshresurser "
+"i projektet och sparar resultatet på disken. När du har valt alternativet "
+"kan projektet inte längre nedgraderas till en Godot-version före 4.2. "
+"Konfigurera ett versionshanteringssystem och skicka upp dina ändringar "
+"*innan* du väljer alternativet!"
+
+msgid ""
+"**Upgrade Only:** Upgrades the mesh format in-memory without writing it to "
+"disk. This allows downgrading the project to a Godot version older than 4.2 "
+"if you need to do so in the future. The downside is that loading the project "
+"will be slower every time as the mesh format needs to be upgraded every time "
+"the project is loaded. These increased loading times will also affect the "
+"exported project. The number and complexity of Mesh resources determines how "
+"much loading times are affected."
+msgstr ""
+"**Uppgradera endast:** Uppgraderar meshformatet i minnet utan att skriva det "
+"till disken. Det gör att projektet vid behov kan nedgraderas till en Godot-"
+"version äldre än 4.2. Nackdelen är längre inläsningstid eftersom "
+"meshformatet måste uppgraderas varje gång projektet läses in. De längre "
+"inläsningstiderna påverkar även det exporterade projektet. Antalet "
+"meshresurser och deras komplexitet avgör hur stor påverkan blir."
+
+msgid ""
+"If this dialog doesn't appear, use **Project > Tools > Upgrade Mesh Surfaces…"
+"** at the top of the editor."
+msgstr ""
+"Om dialogrutan inte visas använder du **Projekt > Verktyg > Uppgradera "
+"meshytor…** högst upp i redigeraren."
+
+msgid ""
+"This article indicates whether each breaking change affects GDScript and "
+"whether the C# breaking change is *binary compatible* or *source compatible*:"
+msgstr ""
+"Den här artikeln anger om varje inkompatibel ändring påverkar GDScript och "
+"om ändringen i C# är *binärkompatibel* eller *källkodskompatibel*:"
+
+msgid ""
+"**Binary compatible** - Existing binaries will load and execute successfully "
+"without recompilation, and the runtime behavior won't change."
+msgstr ""
+"**Binärkompatibel** – Befintliga binärfiler läses in och körs utan "
+"omkompilering, och beteendet under körning ändras inte."
+
+msgid ""
+"**Source compatible** - Source code will compile successfully without "
+"changes when upgrading Godot."
+msgstr ""
+"**Källkodskompatibel** – Källkoden kompileras utan ändringar efter "
+"uppgraderingen av Godot."
+
+msgid "Core"
+msgstr "Kärna"
+
+msgid "Change"
+msgstr "Ändring"
+
+msgid "GDScript Compatible"
+msgstr "Kompatibel med GDScript"
+
+msgid "C# Binary Compatible"
+msgstr "Binärkompatibel med C#"
+
+msgid "C# Source Compatible"
+msgstr "Källkodskompatibel med C#"
+
+msgid "Introduced"
+msgstr "Införd"
+
+msgid "**Node**"
+msgstr "**Node**"
+
+msgid "Constant ``NOTIFICATION_NODE_RECACHE_REQUESTED`` removed"
+msgstr "Konstanten ``NOTIFICATION_NODE_RECACHE_REQUESTED`` har tagits bort"
+
+msgid "|❌|"
+msgstr "|❌|"
+
+msgid "|✔️|"
+msgstr "|✔️|"
+
+msgid "`GH-84419`_"
+msgstr "`GH-84419`_"
+
+msgid "Animation"
+msgstr "Animation"
+
+msgid "**AnimationPlayer**"
+msgstr "**AnimationPlayer**"
+
+msgid ""
+"Method ``_post_process_key_value`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``_post_process_key_value`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "`GH-80813`_"
+msgstr "`GH-80813`_"
+
+msgid "Method ``add_animation_library`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``add_animation_library`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Method ``advance`` moved to base class ``AnimationMixer``"
+msgstr "Metoden ``advance`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid "Signal ``animation_finished`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Signalen ``animation_finished`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Signal ``animation_started`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Signalen ``animation_started`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Signal ``animation_libraries_updated`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Signalen ``animation_libraries_updated`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Signal ``animation_list_changed`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Signalen ``animation_list_changed`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Property ``audio_max_polyphony`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Egenskapen ``audio_max_polyphony`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Signal ``caches_cleared`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Signalen ``caches_cleared`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid "Method ``clear_caches`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``clear_caches`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid "Method ``find_animation`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``find_animation`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid ""
+"Method ``find_animation_library`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``find_animation_library`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Method ``get_animation`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``get_animation`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid "Method ``get_animation_library`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``get_animation_library`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Method ``get_animation_library_list`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``get_animation_library_list`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Method ``get_animation_list`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``get_animation_list`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Method ``has_animation`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``has_animation`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid "Method ``has_animation_library`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``has_animation_library`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Property ``method_call_mode`` renamed to ``callback_mode_method`` and moved "
+"to base class ``AnimationMixer``"
+msgstr ""
+"Egenskapen ``method_call_mode`` heter nu ``callback_mode_method`` och har "
+"flyttats till basklassen ``AnimationMixer``"
+
+msgid "|✔️ with compat|"
+msgstr "|✔️ with compat|"
+
+msgid ""
+"Property ``playback_active`` renamed to ``active`` and moved to base class "
+"``AnimationMixer``"
+msgstr ""
+"Egenskapen ``playback_active`` heter nu ``active`` och har flyttats till "
+"basklassen ``AnimationMixer``"
+
+msgid ""
+"Property ``playback_process_mode`` renamed to ``callback_mode_process`` and "
+"moved to base class ``AnimationMixer``"
+msgstr ""
+"Egenskapen ``playback_process_mode`` heter nu ``callback_mode_process`` och "
+"har flyttats till basklassen ``AnimationMixer``"
+
+msgid ""
+"Method ``remove_animation_library`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``remove_animation_library`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Method ``rename_animation_library`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``rename_animation_library`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Property ``reset_on_save`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Egenskapen ``reset_on_save`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid "Property ``root_node`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Egenskapen ``root_node`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid ""
+"Method ``set_reset_on_save_enabled`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``set_reset_on_save_enabled`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid "Method ``seek`` adds a new ``update_only`` optional parameter"
+msgstr "Metoden ``seek`` får den nya valfria parametern ``update_only``"
+
+msgid "**AnimationTree**"
+msgstr "**AnimationTree**"
+
+msgid "Property ``active`` moved to base class ``AnimationMixer``"
+msgstr "Egenskapen ``active`` har flyttats till basklassen ``AnimationMixer``"
+
+msgid ""
+"Method ``get_root_motion_position`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``get_root_motion_position`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Method ``get_root_motion_position_accumulator`` moved to base class "
+"``AnimationMixer``"
+msgstr ""
+"Metoden ``get_root_motion_position_accumulator`` har flyttats till "
+"basklassen ``AnimationMixer``"
+
+msgid ""
+"Method ``get_root_motion_rotation`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``get_root_motion_rotation`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Method ``get_root_motion_rotation_accumulator`` moved to base class "
+"``AnimationMixer``"
+msgstr ""
+"Metoden ``get_root_motion_rotation_accumulator`` har flyttats till "
+"basklassen ``AnimationMixer``"
+
+msgid "Method ``get_root_motion_scale`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Metoden ``get_root_motion_scale`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Method ``get_root_motion_scale_accumulator`` moved to base class "
+"``AnimationMixer``"
+msgstr ""
+"Metoden ``get_root_motion_scale_accumulator`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Property ``process_callback`` renamed to ``callback_mode_process`` and moved "
+"to base class ``AnimationMixer``"
+msgstr ""
+"Egenskapen ``process_callback`` heter nu ``callback_mode_process`` och har "
+"flyttats till basklassen ``AnimationMixer``"
+
+msgid "Property ``root_motion_track`` moved to base class ``AnimationMixer``"
+msgstr ""
+"Egenskapen ``root_motion_track`` har flyttats till basklassen "
+"``AnimationMixer``"
+
+msgid ""
+"Property ``tree_root`` changes type from ``AnimationNode`` to "
+"``AnimationRootNode``"
+msgstr ""
+"Typen för egenskapen ``tree_root`` ändras från ``AnimationNode`` till "
+"``AnimationRootNode``"
+
+msgid "GUI nodes"
+msgstr "GUI-noder"
+
+msgid "**PopupMenu**"
+msgstr "**PopupMenu**"
+
+msgid ""
+"Method ``add_icon_shortcut`` adds a new ``allow_echo`` optional parameter"
+msgstr ""
+"Metoden ``add_icon_shortcut`` får den nya valfria parametern ``allow_echo``"
+
+msgid "`GH-36493`_"
+msgstr "`GH-36493`_"
+
+msgid "Method ``add_shortcut`` adds a new ``allow_echo`` optional parameter"
+msgstr "Metoden ``add_shortcut`` får den nya valfria parametern ``allow_echo``"
+
+msgid "Method ``clear`` adds a new ``free_submenus`` optional parameter"
+msgstr "Metoden ``clear`` får den nya valfria parametern ``free_submenus``"
+
+msgid "`GH-79965`_"
+msgstr "`GH-79965`_"
+
+msgid "**RichTextLabel**"
+msgstr "**RichTextLabel**"
+
+msgid ""
+"Method ``add_image`` adds new ``key``, ``pad``, ``tooltip``, and "
+"``size_in_percent`` optional parameters"
+msgstr ""
+"Metoden ``add_image`` får de nya valfria parametrarna ``key``, ``pad``, "
+"``tooltip`` och ``size_in_percent``"
+
+msgid "`GH-80410`_"
+msgstr "`GH-80410`_"
+
+msgid "Rendering"
+msgstr "Renderar"
+
+msgid "**ImporterMesh**"
+msgstr "**ImporterMesh**"
+
+msgid ""
+"Method ``add_surface`` changes ``flags`` parameter type from ``uint32`` to "
+"``uint64``"
+msgstr ""
+"Typen för parametern ``flags`` i metoden ``add_surface`` ändras från "
+"``uint32`` till ``uint64``"
+
+msgid "`GH-81138`_"
+msgstr "`GH-81138`_"
+
+msgid ""
+"Method ``get_surface_format`` changes return type from ``uint32`` to "
+"``uint64``"
+msgstr ""
+"Returtypen för metoden ``get_surface_format`` ändras från ``uint32`` till "
+"``uint64``"
+
+msgid "**MeshDataTool**"
+msgstr "**MeshDataTool**"
+
+msgid ""
+"Method ``commit_to_surface`` adds a new ``compression_flags`` optional "
+"parameter"
+msgstr ""
+"Metoden ``commit_to_surface`` får den nya valfria parametern "
+"``compression_flags``"
+
+msgid "Method ``get_format`` changes return type from ``uint32`` to ``uint64``"
+msgstr ""
+"Returtypen för metoden ``get_format`` ändras från ``uint32`` till ``uint64``"
+
+msgid "**RenderingDevice**"
+msgstr "**RenderingDevice**"
+
+msgid ""
+"Enum field ``BarrierMask.BARRIER_MASK_RASTER`` changes value from ``1`` to "
+"``9``"
+msgstr ""
+"Värdet för enumfältet ``BarrierMask.BARRIER_MASK_RASTER`` ändras från ``1`` "
+"till ``9``"
+
+msgid "`GH-79911`_"
+msgstr "`GH-79911`_"
+
+msgid ""
+"Enum field ``BarrierMask.BARRIER_MASK_ALL_BARRIERS`` changes value from "
+"``7`` to ``32767``"
+msgstr ""
+"Värdet för enumfältet ``BarrierMask.BARRIER_MASK_ALL_BARRIERS`` ändras från "
+"``7`` till ``32767``"
+
+msgid ""
+"Enum field ``BarrierMask.BARRIER_MASK_NO_BARRIER`` changes value from ``8`` "
+"to ``32768``"
+msgstr ""
+"Värdet för enumfältet ``BarrierMask.BARRIER_MASK_NO_BARRIER`` ändras från "
+"``8`` till ``32768``"
+
+msgid ""
+"Method ``shader_create_from_bytecode`` adds a new ``placeholder_rid`` "
+"optional parameter"
+msgstr ""
+"Metoden ``shader_create_from_bytecode`` får den nya valfria parametern "
+"``placeholder_rid``"
+
+msgid "`GH-79606`_"
+msgstr "`GH-79606`_"
+
+msgid ""
+"Method ``shader_get_vertex_input_attribute_ask`` changes return type from "
+"``uint32`` to ``uint64``"
+msgstr ""
+"Returtypen för metoden ``shader_get_vertex_input_attribute_ask`` ändras från "
+"``uint32`` till ``uint64``"
+
+msgid "**SurfaceTool**"
+msgstr "**SurfaceTool**"
+
+msgid ""
+"Method ``commit`` changes ``flags`` parameter type from ``uint32`` to "
+"``uint64``"
+msgstr ""
+"Typen för parametern ``flags`` i metoden ``commit`` ändras från ``uint32`` "
+"till ``uint64``"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "**Font**"
+msgstr "**Font**"
+
+msgid "Method ``set_fallbacks`` replaced with ``fallbacks`` property"
+msgstr "Metoden ``set_fallbacks`` har ersatts av egenskapen ``fallbacks``"
+
+msgid "`GH-78266`_"
+msgstr "`GH-78266`_"
+
+msgid "Method ``get_fallbacks`` replaced with ``fallbacks`` property"
+msgstr "Metoden ``get_fallbacks`` har ersatts av egenskapen ``fallbacks``"
+
+msgid ""
+"Method ``find_variation`` adds new ``spacing_top``, ``spacing_bottom``, "
+"``spacing_space``, and ``spacing_glyph`` optional parameters"
+msgstr ""
+"Metoden ``find_variation`` får de nya valfria parametrarna ``spacing_top``, "
+"``spacing_bottom``, ``spacing_space`` och ``spacing_glyph``"
+
+msgid "`GH-80954`_"
+msgstr "`GH-80954`_"
+
+msgid "GraphEdit"
+msgstr "GraphEdit"
+
+msgid "**GraphEdit**"
+msgstr "**GraphEdit**"
+
+msgid ""
+"Property ``arrange_nodes_button_hidden`` renamed to ``show_arrange_button``"
+msgstr ""
+"Egenskapen ``arrange_nodes_button_hidden`` heter nu ``show_arrange_button``"
+
+msgid "`GH-81582`_"
+msgstr "`GH-81582`_"
+
+msgid "Method ``get_zoom_hbox`` renamed to ``get_menu_hbox``"
+msgstr "Metoden ``get_zoom_hbox`` heter nu ``get_menu_hbox``"
+
+msgid "`GH-79308`_"
+msgstr "`GH-79308`_"
+
+msgid "Property ``snap_distance`` renamed to ``snapping_distance``"
+msgstr "Egenskapen ``snap_distance`` heter nu ``snapping_distance``"
+
+msgid "Property ``use_snap`` renamed to ``snapping_enabled``"
+msgstr "Egenskapen ``use_snap`` heter nu ``snapping_enabled``"
+
+msgid "**GraphNode**"
+msgstr "**GraphNode**"
+
+msgid "Property ``comment`` removed"
+msgstr "Egenskapen ``comment`` har tagits bort"
+
+msgid "`GH-79307`_"
+msgstr "`GH-79307`_"
+
+msgid ""
+"Signal ``close_request`` renamed to ``delete_request`` and moved to base "
+"class ``GraphElement``"
+msgstr ""
+"Signalen ``close_request`` heter nu ``delete_request`` och har flyttats till "
+"basklassen ``GraphElement``"
+
+msgid "`GH-79311`_"
+msgstr "`GH-79311`_"
+
+msgid "Property ``draggable`` moved to base class ``GraphElement``"
+msgstr "Egenskapen ``draggable`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Signal ``dragged`` moved to base class ``GraphElement``"
+msgstr "Signalen ``dragged`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Method ``get_connection_input_color`` removed"
+msgstr "Metoden ``get_connection_input_color`` har tagits bort"
+
+msgid "Method ``get_connection_input_count`` removed"
+msgstr "Metoden ``get_connection_input_count`` har tagits bort"
+
+msgid "Method ``get_connection_input_height`` removed"
+msgstr "Metoden ``get_connection_input_height`` har tagits bort"
+
+msgid "Method ``get_connection_input_position`` removed"
+msgstr "Metoden ``get_connection_input_position`` har tagits bort"
+
+msgid "Method ``get_connection_input_slot`` removed"
+msgstr "Metoden ``get_connection_input_slot`` har tagits bort"
+
+msgid "Method ``get_connection_input_type`` removed"
+msgstr "Metoden ``get_connection_input_type`` har tagits bort"
+
+msgid "Method ``get_connection_output_color`` removed"
+msgstr "Metoden ``get_connection_output_color`` har tagits bort"
+
+msgid "Method ``get_connection_output_count`` removed"
+msgstr "Metoden ``get_connection_output_count`` har tagits bort"
+
+msgid "Method ``get_connection_output_height`` removed"
+msgstr "Metoden ``get_connection_output_height`` har tagits bort"
+
+msgid "Method ``get_connection_output_position`` removed"
+msgstr "Metoden ``get_connection_output_position`` har tagits bort"
+
+msgid "Method ``get_connection_output_slot`` removed"
+msgstr "Metoden ``get_connection_output_slot`` har tagits bort"
+
+msgid "Method ``get_connection_output_type`` removed"
+msgstr "Metoden ``get_connection_output_type`` har tagits bort"
+
+msgid "Property ``language`` removed"
+msgstr "Egenskapen ``language`` har tagits bort"
+
+msgid "Signal ``node_deselected`` moved to base class ``GraphElement``"
+msgstr ""
+"Signalen ``node_deselected`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Signal ``node_selected`` moved to base class ``GraphElement``"
+msgstr ""
+"Signalen ``node_selected`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Property ``overlay`` removed"
+msgstr "Egenskapen ``overlay`` har tagits bort"
+
+msgid "Property ``position_offset`` moved to base class ``GraphElement``"
+msgstr ""
+"Egenskapen ``position_offset`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Signal ``position_offset_changed`` moved to base class ``GraphElement``"
+msgstr ""
+"Signalen ``position_offset_changed`` har flyttats till basklassen "
+"``GraphElement``"
+
+msgid "Signal ``raise_request`` moved to base class ``GraphElement``"
+msgstr ""
+"Signalen ``raise_request`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Property ``resizable`` moved to base class ``GraphElement``"
+msgstr "Egenskapen ``resizable`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Signal ``resize_request`` moved to base class ``GraphElement``"
+msgstr ""
+"Signalen ``resize_request`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Property ``selectable`` moved to base class ``GraphElement``"
+msgstr ""
+"Egenskapen ``selectable`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Property ``selected`` moved to base class ``GraphElement``"
+msgstr "Egenskapen ``selected`` har flyttats till basklassen ``GraphElement``"
+
+msgid "Property ``show_close`` removed"
+msgstr "Egenskapen ``show_close`` har tagits bort"
+
+msgid "Property ``text_direction`` removed"
+msgstr "Egenskapen ``text_direction`` har tagits bort"
+
+msgid "TileMap"
+msgstr "TileMap"
+
+msgid "**TileMap**"
+msgstr "**TileMap**"
+
+msgid "Property ``cell_quadrant_size`` renamed to ``rendering_quadrant_size``"
+msgstr "Egenskapen ``cell_quadrant_size`` heter nu ``rendering_quadrant_size``"
+
+msgid "`GH-81070`_"
+msgstr "`GH-81070`_"
+
+msgid "XR"
+msgstr "XR"
+
+msgid "**XRInterface**"
+msgstr "**XRInterface**"
+
+msgid "Property ``environment_blend_mode`` added"
+msgstr "Egenskapen ``environment_blend_mode`` har lagts till"
+
+msgid "`GH-81561`_"
+msgstr "`GH-81561`_"
+
+msgid ""
+"This change breaks compatibility in C# because the new property conflicts "
+"with the name of an existing enum and the C# bindings generator gives "
+"priority to properties, so the enum type was renamed from "
+"``EnvironmentBlendMode`` to ``EnvironmentBlendModeEnum``."
+msgstr ""
+"Den här ändringen bryter kompatibiliteten i C# eftersom den nya egenskapens "
+"namn kolliderar med namnet på en befintlig enum. Eftersom C#-"
+"bindningsgeneratorn prioriterar egenskaper har enumtypen därför bytt namn "
+"från ``EnvironmentBlendMode`` till ``EnvironmentBlendModeEnum``."

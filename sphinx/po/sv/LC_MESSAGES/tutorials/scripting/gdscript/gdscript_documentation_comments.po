@@ -1,0 +1,610 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GDScript documentation comments"
+msgstr "Dokumentationskommentarer i GDScript"
+
+msgid ""
+"In GDScript, comments can be used to document your code and add descriptions "
+"to the members of a script. There are two differences between a normal "
+"comment and a documentation comment. Firstly, a documentation comment should "
+"start with double hash symbols ``##``. Secondly, it must immediately precede "
+"a script member, or for script descriptions, be placed at the top of the "
+"script. If an exported variable is documented, its description is used as a "
+"tooltip in the editor. This documentation can be generated as XML files by "
+"the editor."
+msgstr ""
+"I GDScript kan du använda kommentarer för att dokumentera koden och beskriva "
+"medlemmarna i ett skript. En dokumentationskommentar skiljer sig från en "
+"vanlig kommentar på två sätt. Den ska börja med två nummertecken, ``##``, "
+"och stå direkt före den medlem den beskriver. Om den beskriver hela skriptet "
+"ska den stå överst. När du dokumenterar en exporterad variabel visas "
+"beskrivningen som en hjälptext i redigeraren. Redigeraren kan även generera "
+"XML-filer med dokumentationen."
+
+msgid "Documenting a script"
+msgstr "Dokumentera ett skript"
+
+msgid ""
+"Comments documenting a script must come before any member documentation. A "
+"suggested format for script documentation can be divided into three parts."
+msgstr ""
+"Kommentarer som dokumenterar själva skriptet ska stå före all dokumentation "
+"av enskilda medlemmar. Du kan till exempel dela upp skriptets dokumentation "
+"i tre delar."
+
+msgid "A brief description of the script."
+msgstr "En kort beskrivning av skriptet."
+
+msgid "Detailed description."
+msgstr "Detaljerad beskrivning."
+
+msgid "Tutorials and deprecated/experimental marks."
+msgstr ""
+"Handledningar och markeringar för föråldrade eller experimentella funktioner."
+
+msgid ""
+"To separate these from each other, the documentation comments use special "
+"tags. The tag must be at the beginning of a line (ignoring preceding white "
+"space) and must have the format ``@``, followed by the keyword."
+msgstr ""
+"Dokumentationskommentarerna använder särskilda taggar för att skilja delarna "
+"åt. En tagg ska stå först på raden, bortsett från eventuella inledande "
+"blanktecken, och bestå av ``@`` följt av nyckelordet."
+
+msgid "Tags"
+msgstr "Taggar"
+
+msgid "Brief description"
+msgstr "Kort beskrivning"
+
+msgid "No tag. Lives at the very beginning of the documentation section."
+msgstr ""
+"Ingen tagg. Skriv kortbeskrivningen allra först i dokumentationsavsnittet."
+
+msgid "Description"
+msgstr "Beskrivning"
+
+msgid "No tag. Use one blank line to separate the description from the brief."
+msgstr ""
+"Ingen tagg. Skilj den utförliga beskrivningen från kortbeskrivningen med en "
+"tom rad."
+
+msgid "Tutorial"
+msgstr "Handledning"
+
+msgid "``@tutorial: https://example.com``"
+msgstr "``@tutorial: https://example.com``"
+
+msgid "``@tutorial(The Title Here): https://example.com``"
+msgstr "``@tutorial(The Title Here): https://example.com``"
+
+msgid "Deprecated"
+msgstr "Utfasad"
+
+msgid "``@deprecated``"
+msgstr "``@deprecated``"
+
+msgid "``@deprecated: Use [AnotherClass] instead.``"
+msgstr "``@deprecated: Use [AnotherClass] instead.``"
+
+msgid "Experimental"
+msgstr "Experimentell"
+
+msgid "``@experimental``"
+msgstr "``@experimental``"
+
+msgid "``@experimental: This class is unstable.``"
+msgstr "``@experimental: This class is unstable.``"
+
+msgid "For example:"
+msgstr "Till exempel:"
+
+msgid ""
+"If there is any space in between the tag name and colon, for example "
+"``@tutorial  :``, it won't be treated as a valid tag and will be ignored."
+msgstr ""
+"Om det finns blanksteg mellan taggnamnet och kolonet, till exempel "
+"``@tutorial  :``, är taggen ogiltig och ignoreras."
+
+msgid ""
+"When the description spans multiple lines, the preceding and trailing white "
+"spaces will be stripped and joined with a single space. To preserve the line "
+"break use ``[br]``. See also `BBCode and class reference`_ below."
+msgstr ""
+"När en beskrivning sträcker sig över flera rader tas inledande och "
+"avslutande blanktecken bort. Raderna fogas sedan samman med ett enda "
+"blanksteg. Använd ``[br]`` för att behålla en radbrytning. Se även `BBCode "
+"och klassreferensen <BBCode and class reference_>`__ nedan."
+
+msgid "Documenting script members"
+msgstr "Dokumentera skriptmedlemmar"
+
+msgid "Members that are applicable for documentation:"
+msgstr "Följande typer av skriptmedlemmar kan dokumenteras:"
+
+msgid "Signal"
+msgstr "Signal"
+
+msgid "Enum"
+msgstr "Uppräkningstyp"
+
+msgid "Enum value"
+msgstr "Uppräkningsvärde"
+
+msgid "Constant"
+msgstr "Konstant"
+
+msgid "Variable"
+msgstr "Variabel"
+
+msgid "Function"
+msgstr "Funktion"
+
+msgid "Inner class"
+msgstr "Inre klass"
+
+msgid ""
+"Documentation of a script member must immediately precede the member or its "
+"annotations if it has any. The description can have more than one line but "
+"every line must start with the double hash symbol ``##`` to be considered as "
+"part of the documentation."
+msgstr ""
+"Dokumentationen för en skriptmedlem måste stå omedelbart före medlemmen "
+"eller, om den har annoteringar, före dessa. Beskrivningen får sträcka sig "
+"över flera rader, men varje rad måste börja med två nummertecken (``##``) "
+"för att räknas till dokumentationen."
+
+msgid "No tag."
+msgstr "Ingen tagg."
+
+msgid "``@deprecated: Use [member another] instead.``"
+msgstr "``@deprecated: Use [member another] instead.``"
+
+msgid "``@experimental: This method is incomplete.``"
+msgstr "``@experimental: This method is incomplete.``"
+
+msgid "Alternatively, you can use inline documentation comments:"
+msgstr "Du kan också skriva en dokumentationskommentar på samma rad:"
+
+msgid ""
+"The script documentation will update in the editor help window every time "
+"the script is updated. If any member variable or function name starts with "
+"an underscore, it will be treated as private. It will not appear in the "
+"documentation and will be ignored in the help window."
+msgstr ""
+"Dokumentationen i redigerarens hjälpfönster uppdateras varje gång skriptet "
+"ändras. Medlemsvariabler och funktioner vars namn börjar med understreck "
+"betraktas som privata. De tas inte med i dokumentationen och visas därför "
+"inte i hjälpfönstret."
+
+msgid "Complete script example"
+msgstr "Fullständigt skriptexempel"
+
+msgid "``@deprecated`` and ``@experimental`` tags"
+msgstr "Taggarna ``@deprecated`` och ``@experimental``"
+
+msgid ""
+"You can mark a class or any of its members as deprecated or experimental. "
+"This will add the corresponding indicator in the built-in documentation "
+"viewer. Optionally, you can provide a short message explaining why the API "
+"is not recommended. This can be especially useful for plugin and library "
+"creators."
+msgstr ""
+"Du kan markera en klass eller någon av dess medlemmar som föråldrad eller "
+"experimentell. Då visas motsvarande markering i den inbyggda "
+"dokumentationsvisaren. Du kan också lägga till ett kort meddelande som "
+"förklarar varför du avråder från att använda ett visst API. Det är särskilt "
+"användbart när du utvecklar insticksprogram och bibliotek."
+
+msgid ""
+"**Deprecated** marks a non-recommended API that is subject to removal or "
+"incompatible change in a future major release. Usually the API is kept for "
+"backwards compatibility."
+msgstr ""
+"**Föråldrad** markerar ett API som inte längre rekommenderas och som kan tas "
+"bort eller ändras på ett inkompatibelt sätt i en kommande huvudversion. "
+"Vanligen finns det kvar för bakåtkompatibilitet."
+
+msgid ""
+"**Experimental** marks a new unstable API that may be changed or removed in "
+"the current major branch. Using this API is not recommended in production "
+"code."
+msgstr ""
+"**Experimentell** markerar ett nytt och ännu instabilt API som kan ändras "
+"eller tas bort redan under den aktuella huvudversionens livstid. Undvik att "
+"använda det i produktionskod."
+
+msgid ""
+"While technically you can use both ``@deprecated`` and ``@experimental`` "
+"tags on the same class/member, this is not recommended as it is against "
+"common conventions."
+msgstr ""
+"Tekniskt sett kan du använda både ``@deprecated`` och ``@experimental`` för "
+"samma klass eller medlem. Undvik att kombinera dem, eftersom det strider mot "
+"vedertagen praxis."
+
+msgid "BBCode and class reference"
+msgstr "BBCode och klassreferensen"
+
+msgid ""
+"Godot's class reference supports BBCode-like tags. They add nice formatting "
+"to the text which could also be used in the documentation. See "
+"also :ref:`class reference bbcode <doc_class_reference_bbcode>`. Note that "
+"this is slightly different from the ``RichTextLabel`` :ref:`BBCode "
+"<doc_bbcode_in_richtextlabel>`."
+msgstr ""
+"Godots klassreferens stöder BBCode-liknande taggar. Med dem kan du formatera "
+"texten även i din egen dokumentation. Se även :ref:`BBCode i klassreferensen "
+"<doc_class_reference_bbcode>`. Taggarna skiljer sig något från "
+"den :ref:`BBCode <doc_bbcode_in_richtextlabel>` som används i "
+"``RichTextLabel``."
+
+msgid ""
+"Whenever you link to a member of another class, you need to specify the "
+"class name. For links to the same class, the class name is optional and can "
+"be omitted."
+msgstr ""
+"När du länkar till en medlem i en annan klass måste du ange klassnamnet. Om "
+"länken går till en medlem i samma klass kan du utelämna klassnamnet."
+
+msgid "Here's the list of available tags:"
+msgstr "Följande taggar finns:"
+
+msgid "Tag and Description"
+msgstr "Tagg och beskrivning"
+
+msgid "Example"
+msgstr "Exempel"
+
+msgid "Result"
+msgstr "Resultat"
+
+msgid "``[Class]``"
+msgstr "``[Class]``"
+
+msgid "Link to class"
+msgstr "Länk till klass"
+
+msgid "``Move the [Sprite2D].``"
+msgstr "``Flytta [Sprite2D].``"
+
+msgid "Move the :ref:`class_Sprite2D`."
+msgstr "Flytta :ref:`class_Sprite2D`."
+
+msgid "``[annotation Class.name]``"
+msgstr "``[annotation Class.name]``"
+
+msgid "Link to annotation"
+msgstr "Länk till annotering"
+
+msgid "``See [annotation @GDScript.@rpc].``"
+msgstr "``Se [annotation @GDScript.@rpc].``"
+
+msgid "See :ref:`@GDScript.@rpc <class_@GDScript_annotation_@rpc>`."
+msgstr "Se :ref:`@GDScript.@rpc <class_@GDScript_annotation_@rpc>`."
+
+msgid "``[constant Class.name]``"
+msgstr "``[constant Class.name]``"
+
+msgid "Link to constant"
+msgstr "Länk till konstant"
+
+msgid "``See [constant Color.RED].``"
+msgstr "``Se [constant Color.RED].``"
+
+msgid "See :ref:`Color.RED <class_Color_constant_RED>`."
+msgstr "Se :ref:`Color.RED <class_Color_constant_RED>`."
+
+msgid "``[enum Class.name]``"
+msgstr "``[enum Class.name]``"
+
+msgid "Link to enum"
+msgstr "Länk till uppräkning"
+
+msgid "``See [enum Mesh.ArrayType].``"
+msgstr "``Se [enum Mesh.ArrayType].``"
+
+msgid "See :ref:`Mesh.ArrayType <enum_Mesh_ArrayType>`."
+msgstr "Se :ref:`Mesh.ArrayType <enum_Mesh_ArrayType>`."
+
+msgid "``[member Class.name]``"
+msgstr "``[member Class.name]``"
+
+msgid "Link to member (property)"
+msgstr "Länk till medlem (egenskap)"
+
+msgid "``Get [member Node2D.scale].``"
+msgstr "``Hämta [member Node2D.scale].``"
+
+msgid "Get :ref:`Node2D.scale <class_Node2D_property_scale>`."
+msgstr "Hämta :ref:`Node2D.scale <class_Node2D_property_scale>`."
+
+msgid "``[method Class.name]``"
+msgstr "``[method Class.name]``"
+
+msgid "Link to method"
+msgstr "Länk till metod"
+
+msgid "``Call [method Node3D.hide].``"
+msgstr "``Anropa [method Node3D.hide].``"
+
+msgid "Call :ref:`Node3D.hide() <class_Node3D_method_hide>`."
+msgstr "Anropa :ref:`Node3D.hide() <class_Node3D_method_hide>`."
+
+msgid "``[constructor Class.name]``"
+msgstr "``[constructor Class.name]``"
+
+msgid "Link to built-in constructor"
+msgstr "Länk till inbyggd konstruktor"
+
+msgid "``Use [constructor Color.Color].``"
+msgstr "``Använd [constructor Color.Color].``"
+
+msgid "Use :ref:`Color.Color <class_Color_constructor_Color>`."
+msgstr "Använd :ref:`Color.Color <class_Color_constructor_Color>`."
+
+msgid "``[operator Class.name]``"
+msgstr "``[operator Class.name]``"
+
+msgid "Link to built-in operator"
+msgstr "Länk till inbyggd operator"
+
+msgid "``Use [operator Color.operator *].``"
+msgstr "``Använd [operator Color.operator *].``"
+
+msgid "Use :ref:`Color.operator * <class_Color_operator_mul_int>`."
+msgstr "Använd :ref:`Color.operator * <class_Color_operator_mul_int>`."
+
+msgid "``[signal Class.name]``"
+msgstr "``[signal Class.name]``"
+
+msgid "Link to signal"
+msgstr "Länk till signal"
+
+msgid "``Emit [signal Node.renamed].``"
+msgstr "``Skicka signalen [signal Node.renamed].``"
+
+msgid "Emit :ref:`Node.renamed <class_Node_signal_renamed>`."
+msgstr "Skicka signalen :ref:`Node.renamed <class_Node_signal_renamed>`."
+
+msgid "``[theme_item Class.name]``"
+msgstr "``[theme_item Class.name]``"
+
+msgid "Link to theme item"
+msgstr "Länk till temaobjekt"
+
+msgid "``See [theme_item Label.font].``"
+msgstr "``Se [theme_item Label.font].``"
+
+msgid "See :ref:`Label.font <class_Label_theme_font_font>`."
+msgstr "Se :ref:`Label.font <class_Label_theme_font_font>`."
+
+msgid "``[param name]``"
+msgstr "``[param name]``"
+
+msgid "Parameter name (as code)"
+msgstr "Parameternamn (som kod)"
+
+msgid "``Takes [param size] for the size.``"
+msgstr "``Tar [param size] som storlek.``"
+
+msgid "Takes ``size`` for the size."
+msgstr "Tar ``size`` som storlek."
+
+msgid "``[br]``"
+msgstr "``[br]``"
+
+msgid "Line break"
+msgstr "Radbrytning"
+
+msgid "``Line 1.[br]``"
+msgstr "``Rad 1.[br]``"
+
+msgid "``Line 2.``"
+msgstr "``Rad 2.``"
+
+msgid "Line 1."
+msgstr "Rad 1."
+
+msgid "Line 2."
+msgstr "Rad 2."
+
+msgid "``[lb]`` ``[rb]``"
+msgstr "``[lb]`` ``[rb]``"
+
+msgid "``[`` and ``]`` respectively"
+msgstr "``[`` respektive ``]``"
+
+msgid "``[lb]b[rb]text[lb]/b[rb]``"
+msgstr "``[lb]b[rb]text[lb]/b[rb]``"
+
+msgid "[b]text[/b]"
+msgstr "[b]text[/b]"
+
+msgid "``[b]`` ``[/b]``"
+msgstr "``[b]`` ``[/b]``"
+
+msgid "Bold"
+msgstr "Fett"
+
+msgid "``Do [b]not[/b] call this method.``"
+msgstr "``Anropa [b]inte[/b] den här metoden.``"
+
+msgid "Do **not** call this method."
+msgstr "Anropa **inte** den här metoden."
+
+msgid "``[i]`` ``[/i]``"
+msgstr "``[i]`` ``[/i]``"
+
+msgid "Italic"
+msgstr "Kursiv"
+
+msgid "``Returns the [i]global[/i] position.``"
+msgstr "``Returnerar den [i]globala[/i] positionen.``"
+
+msgid "Returns the *global* position."
+msgstr "Returnerar den *globala* positionen."
+
+msgid "``[u]`` ``[/u]``"
+msgstr "``[u]`` ``[/u]``"
+
+msgid "Underline"
+msgstr "Understrykning"
+
+msgid "``[u]Always[/u] use this method.``"
+msgstr "``Använd [u]alltid[/u] den här metoden.``"
+
+msgid "``[s]`` ``[/s]``"
+msgstr "``[s]`` ``[/s]``"
+
+msgid "Strikethrough"
+msgstr "Genomstruken"
+
+msgid "``[s]Outdated information.[/s]``"
+msgstr "``[s]Föråldrad information.[/s]``"
+
+msgid "``[color]`` ``[/color]``"
+msgstr "``[color]`` ``[/color]``"
+
+msgid "Color"
+msgstr "Färg"
+
+msgid "``[color=red]Error![/color]``"
+msgstr "``[color=red]Fel![/color]``"
+
+msgid "``[font]`` ``[/font]``"
+msgstr "``[font]`` ``[/font]``"
+
+msgid "Font"
+msgstr "Typsnitt"
+
+msgid "``[font=res://mono.ttf]LICENSE[/font]``"
+msgstr "``[font=res://mono.ttf]LICENSE[/font]``"
+
+msgid "``[img]`` ``[/img]``"
+msgstr "``[img]`` ``[/img]``"
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "``[img width=32]res://icon.svg[/img]``"
+msgstr "``[img width=32]res://icon.svg[/img]``"
+
+msgid "``[url]`` ``[/url]``"
+msgstr "``[url]`` ``[/url]``"
+
+msgid "Hyperlink"
+msgstr "Hyperlänk"
+
+msgid "``[url]https://example.com[/url]``"
+msgstr "``[url]https://example.com[/url]``"
+
+msgid "``[url=https://example.com]Website[/url]``"
+msgstr "``[url=https://example.com]Webbplats[/url]``"
+
+msgid "https://example.com"
+msgstr "https://example.com"
+
+msgid "`Website <https://example.com>`_"
+msgstr "`Webbplats <https://example.com>`_"
+
+msgid "``[center]`` ``[/center]``"
+msgstr "``[center]`` ``[/center]``"
+
+msgid "Horizontal centering"
+msgstr "Horisontell centrering"
+
+msgid "``[center]2 + 2 = 4[/center]``"
+msgstr "``[center]2 + 2 = 4[/center]``"
+
+msgid "``[kbd]`` ``[/kbd]``"
+msgstr "``[kbd]`` ``[/kbd]``"
+
+msgid "Keyboard/mouse shortcut"
+msgstr "Kortkommando med tangentbord eller mus"
+
+msgid "``Press [kbd]Ctrl + C[/kbd].``"
+msgstr "``Tryck på [kbd]Ctrl + C[/kbd].``"
+
+msgid "Press :kbd:`Ctrl + C`."
+msgstr "Tryck på :kbd:`Ctrl + C`."
+
+msgid "``[code]`` ``[/code]``"
+msgstr "``[code]`` ``[/code]``"
+
+msgid "Inline code fragment"
+msgstr "Kod i löpande text"
+
+msgid "``Returns [code]true[/code].``"
+msgstr "``Returnerar [code]true[/code].``"
+
+msgid "Returns ``true``."
+msgstr "Returnerar ``true``."
+
+msgid "``[codeblock]``"
+msgstr "``[codeblock]``"
+
+msgid "``[/codeblock]``"
+msgstr "``[/codeblock]``"
+
+msgid "Multiline code block"
+msgstr "Kodblock med flera rader"
+
+msgid "*See below.*"
+msgstr "*Se nedan.*"
+
+msgid "Currently only :ref:`class_@GDScript` has annotations."
+msgstr ""
+"För närvarande har enbart :ref:`class_@GDScript` stöd för annoteringar."
+
+msgid "``[kbd]`` disables BBCode until the parser encounters ``[/kbd]``."
+msgstr ""
+"``[kbd]`` stänger av tolkningen av BBCode tills tolken hittar ``[/kbd]``."
+
+msgid "``[code]`` disables BBCode until the parser encounters ``[/code]``."
+msgstr ""
+"``[code]`` stänger av tolkningen av BBCode tills tolken hittar ``[/code]``."
+
+msgid ""
+"``[codeblock]`` disables BBCode until the parser encounters ``[/codeblock]``."
+msgstr ""
+"``[codeblock]`` stänger av tolkningen av BBCode tills tolken hittar ``[/"
+"codeblock]``."
+
+msgid ""
+"Use ``[codeblock]`` for pre-formatted code blocks. Inside ``[codeblock]``, "
+"always use **four spaces** for indentation (the parser will delete tabs)."
+msgstr ""
+"Använd ``[codeblock]`` för förformaterade kodblock. Inuti ``[codeblock]`` "
+"ska du alltid använda **fyra blanksteg** för indrag eftersom tolken tar bort "
+"tabulatorer."
+
+msgid ""
+"By default, ``[codeblock]`` highlights GDScript syntax. You can change it "
+"using the ``lang`` attribute. Currently supported options are:"
+msgstr ""
+"Som standard använder ``[codeblock]`` syntaxmarkering för GDScript. Du kan "
+"ändra det med attributet ``lang``. Följande alternativ stöds för närvarande:"
+
+msgid "``[codeblock lang=text]`` disables syntax highlighting;"
+msgstr "``[codeblock lang=text]`` stänger av syntaxmarkeringen."
+
+msgid "``[codeblock lang=gdscript]`` highlights GDScript syntax;"
+msgstr "``[codeblock lang=gdscript]`` använder syntaxmarkering för GDScript."
+
+msgid ""
+"``[codeblock lang=csharp]`` highlights C# syntax (only in .NET version)."
+msgstr ""
+"``[codeblock lang=csharp]`` använder syntaxmarkering för C# (endast i .NET-"
+"versionen)."

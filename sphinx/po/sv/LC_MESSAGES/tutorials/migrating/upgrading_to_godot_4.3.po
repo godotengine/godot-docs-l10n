@@ -1,0 +1,797 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Upgrading from Godot 4.2 to Godot 4.3"
+msgstr "Uppgradera från Godot 4.2 till Godot 4.3"
+
+msgid ""
+"For most games and apps made with 4.2 it should be relatively safe to "
+"migrate to 4.3. This page intends to cover everything you need to pay "
+"attention to when migrating your project."
+msgstr ""
+"För de flesta spel och appar som har skapats med 4.2 bör det vara relativt "
+"säkert att migrera till 4.3. Den här sidan beskriver allt du behöver vara "
+"uppmärksam på när du migrerar projektet."
+
+msgid "Breaking changes"
+msgstr "Bakåtinkompatibla ändringar"
+
+msgid ""
+"If you are migrating from 4.2 to 4.3, the breaking changes listed here might "
+"affect you. Changes are grouped by areas/systems."
+msgstr ""
+"Om du migrerar från 4.2 till 4.3 kan de bakåtinkompatibla ändringarna som "
+"listas här påverka dig. Ändringarna är grupperade efter områden/system."
+
+msgid ""
+"This article indicates whether each breaking change affects GDScript and "
+"whether the C# breaking change is *binary compatible* or *source compatible*:"
+msgstr ""
+"Den här artikeln anger om varje inkompatibel ändring påverkar GDScript och "
+"om ändringen i C# är *binärkompatibel* eller *källkodskompatibel*:"
+
+msgid ""
+"**Binary compatible** - Existing binaries will load and execute successfully "
+"without recompilation, and the runtime behavior won't change."
+msgstr ""
+"**Binärkompatibel** – Befintliga binärfiler läses in och körs utan "
+"omkompilering, och beteendet under körning ändras inte."
+
+msgid ""
+"**Source compatible** - Source code will compile successfully without "
+"changes when upgrading Godot."
+msgstr ""
+"**Källkodskompatibel** – Källkoden kompileras utan ändringar efter "
+"uppgraderingen av Godot."
+
+msgid "GDExtension"
+msgstr "GDExtension"
+
+msgid "Change"
+msgstr "Ändring"
+
+msgid "GDScript Compatible"
+msgstr "Kompatibel med GDScript"
+
+msgid "C# Binary Compatible"
+msgstr "Binärkompatibel med C#"
+
+msgid "C# Source Compatible"
+msgstr "Källkodskompatibel med C#"
+
+msgid "Introduced"
+msgstr "Införd"
+
+msgid "**GDExtension**"
+msgstr "**GDExtension**"
+
+msgid "Method ``close_library`` removed"
+msgstr "Metoden ``close_library`` har tagits bort"
+
+msgid "|❌|"
+msgstr "|❌|"
+
+msgid "`GH-88418`_"
+msgstr "`GH-88418`_"
+
+msgid "Method ``initialize_library`` removed"
+msgstr "Metoden ``initialize_library`` har tagits bort"
+
+msgid "Method ``open_library`` removed"
+msgstr "Metoden ``open_library`` har tagits bort"
+
+msgid ""
+"Since it was basically impossible to use these methods in any useful way, "
+"these methods have been removed. Use ``GDExtensionManager::load_extension`` "
+"and ``GDExtensionManager::unload_extension`` instead to correctly load and "
+"unload a GDExtension."
+msgstr ""
+"Eftersom dessa metoder i praktiken inte gick att använda på något "
+"meningsfullt sätt har de tagits bort. Använd i stället "
+"``GDExtensionManager::load_extension`` och "
+"``GDExtensionManager::unload_extension`` för att läsa in och ta bort ett "
+"GDExtension-tillägg ur minnet på rätt sätt."
+
+msgid "Animation"
+msgstr "Animation"
+
+msgid "**Animation**"
+msgstr "**Animation**"
+
+msgid ""
+"Method ``position_track_interpolate`` adds a new ``backward`` optional "
+"parameter"
+msgstr ""
+"Metoden ``position_track_interpolate`` får den nya valfria parametern "
+"``backward``"
+
+msgid "|✔️|"
+msgstr "|✔️|"
+
+msgid "|✔️ with compat|"
+msgstr "|✔️ with compat|"
+
+msgid "`GH-86629`_"
+msgstr "`GH-86629`_"
+
+msgid ""
+"Method ``rotation_track_interpolate`` adds a new ``backward`` optional "
+"parameter"
+msgstr ""
+"Metoden ``rotation_track_interpolate`` får den nya valfria parametern "
+"``backward``"
+
+msgid ""
+"Method ``scale_track_interpolate`` adds a new ``backward`` optional parameter"
+msgstr ""
+"Metoden ``scale_track_interpolate`` får den nya valfria parametern "
+"``backward``"
+
+msgid ""
+"Method ``blend_shape_track_interpolate`` adds a new ``backward`` optional "
+"parameter"
+msgstr ""
+"Metoden ``blend_shape_track_interpolate`` får den nya valfria parametern "
+"``backward``"
+
+msgid ""
+"Method ``value_track_interpolate`` adds a new ``backward`` optional parameter"
+msgstr ""
+"Metoden ``value_track_interpolate`` får den nya valfria parametern "
+"``backward``"
+
+msgid "Method ``track_find_key`` adds a new ``limit`` optional parameter"
+msgstr "Metoden ``track_find_key`` får den nya valfria parametern ``limit``"
+
+msgid "`GH-86661`_"
+msgstr "`GH-86661`_"
+
+msgid "Method ``track_find_key`` adds a new ``backward`` optional parameter"
+msgstr "Metoden ``track_find_key`` får den nya valfria parametern ``backward``"
+
+msgid "`GH-92861`_"
+msgstr "`GH-92861`_"
+
+msgid "**AnimationMixer**"
+msgstr "**AnimationMixer**"
+
+msgid ""
+"Method ``_post_process_key_value`` changes ``object`` parameter type from "
+"``Object`` to ``uint64``"
+msgstr ""
+"Typen för parametern ``object`` i metoden ``_post_process_key_value`` ändras "
+"från ``Object`` till ``uint64``"
+
+msgid "`GH-86687`_"
+msgstr "`GH-86687`_"
+
+msgid "**Skeleton3D**"
+msgstr "**Skeleton3D**"
+
+msgid "Method ``add_bone`` changes return type from ``void`` to ``int32``"
+msgstr ""
+"Returtypen för metoden ``add_bone`` ändras från ``void`` till ``int32``"
+
+msgid "`GH-88791`_"
+msgstr "`GH-88791`_"
+
+msgid "Signal ``bone_pose_changed`` replaced by ``skeleton_updated``"
+msgstr "Signalen ``bone_pose_changed`` har ersatts av ``skeleton_updated``"
+
+msgid "`GH-90575`_"
+msgstr "`GH-90575`_"
+
+msgid "**BoneAttachment3D**"
+msgstr "**BoneAttachment3D**"
+
+msgid "Method ``on_bone_pose_update`` replaced by ``on_skeleton_update``"
+msgstr "Metoden ``on_bone_pose_update`` har ersatts av ``on_skeleton_update``"
+
+msgid "GUI nodes"
+msgstr "GUI-noder"
+
+msgid "**AcceptDialog**"
+msgstr "**AcceptDialog**"
+
+msgid ""
+"Method ``register_text_enter`` changes parameter ``line_edit`` type from "
+"``Control`` to ``LineEdit``"
+msgstr ""
+"Typen för parametern ``line_edit`` i metoden ``register_text_enter`` ändras "
+"från ``Control`` till ``LineEdit``"
+
+msgid "`GH-89419`_"
+msgstr "`GH-89419`_"
+
+msgid ""
+"Method ``remove_button`` changes parameter ``button`` type from ``Control`` "
+"to ``Button``"
+msgstr ""
+"Typen för parametern ``button`` i metoden ``remove_button`` ändras från "
+"``Control`` till ``Button``"
+
+msgid "Physics"
+msgstr "Fysik"
+
+msgid "**PhysicsShapeQueryParameters3D**"
+msgstr "**PhysicsShapeQueryParameters3D**"
+
+msgid "Property ``motion`` changes type from ``Vector2`` to ``Vector3``"
+msgstr ""
+"Typen för egenskapen ``motion`` ändras från ``Vector2`` till ``Vector3``"
+
+msgid "`GH-85393`_"
+msgstr "`GH-85393`_"
+
+msgid ""
+"In C#, the enum ``PhysicsServer3D.G6DofJointAxisFlag`` breaks compatibility "
+"because of the way the bindings generator detects the enum prefix. New "
+"members were added in `GH-89851`_ to the enum that caused the enum members "
+"to be renamed."
+msgstr ""
+"I C# bryter enumen ``PhysicsServer3D.G6DofJointAxisFlag`` kompatibiliteten "
+"på grund av hur bindningsgeneratorn identifierar enumens prefix. I "
+"`GH-89851`_ lades nya medlemmar till i enumen, vilket gjorde att enumens "
+"medlemmar bytte namn."
+
+msgid "Rendering"
+msgstr "Renderar"
+
+msgid "**RenderingDevice**"
+msgstr "**RenderingDevice**"
+
+msgid ""
+"Enum field ``FinalAction.FINAL_ACTION_CONTINUE`` changes value from ``2`` to "
+"``0``"
+msgstr ""
+"Värdet för enumfältet ``FinalAction.FINAL_ACTION_CONTINUE`` ändras från "
+"``2`` till ``0``"
+
+msgid "`GH-84976`_"
+msgstr "`GH-84976`_"
+
+msgid ""
+"Enum field ``InitialAction.INITIAL_ACTION_CLEAR`` changes value from ``0`` "
+"to ``1``"
+msgstr ""
+"Värdet för enumfältet ``InitialAction.INITIAL_ACTION_CLEAR`` ändras från "
+"``0`` till ``1``"
+
+msgid ""
+"Enum field ``InitialAction.INITIAL_ACTION_CLEAR_REGION_CONTINUE`` changes "
+"value from ``2`` to ``1``"
+msgstr ""
+"Värdet för enumfältet ``InitialAction.INITIAL_ACTION_CLEAR_REGION_CONTINUE`` "
+"ändras från ``2`` till ``1``"
+
+msgid ""
+"Enum field ``InitialAction.INITIAL_ACTION_CONTINUE`` changes value from "
+"``5`` to ``0``"
+msgstr ""
+"Värdet för enumfältet ``InitialAction.INITIAL_ACTION_CONTINUE`` ändras från "
+"``5`` till ``0``"
+
+msgid ""
+"Enum field ``InitialAction.INITIAL_ACTION_DROP`` changes value from ``4`` to "
+"``2``"
+msgstr ""
+"Värdet för enumfältet ``InitialAction.INITIAL_ACTION_DROP`` ändras från "
+"``4`` till ``2``"
+
+msgid ""
+"Enum field ``InitialAction.INITIAL_ACTION_KEEP`` changes value from ``3`` to "
+"``0``"
+msgstr ""
+"Värdet för enumfältet ``InitialAction.INITIAL_ACTION_KEEP`` ändras från "
+"``3`` till ``0``"
+
+msgid "Method ``buffer_clear`` removes ``post_barrier`` parameter"
+msgstr "Metoden ``buffer_clear`` tar bort parametern ``post_barrier``"
+
+msgid "Method ``buffer_update`` removes ``post_barrier`` parameter"
+msgstr "Metoden ``buffer_update`` tar bort parametern ``post_barrier``"
+
+msgid "Method ``compute_list_begin`` removes ``allow_draw_overlap`` parameter"
+msgstr ""
+"Metoden ``compute_list_begin`` tar bort parametern ``allow_draw_overlap``"
+
+msgid "Method ``compute_list_end`` removes ``post_barrier`` parameter"
+msgstr "Metoden ``compute_list_end`` tar bort parametern ``post_barrier``"
+
+msgid "Method ``draw_list_begin`` removes ``storage_textures`` parameter"
+msgstr "Metoden ``draw_list_begin`` tar bort parametern ``storage_textures``"
+
+msgid "Method ``draw_list_end`` removes ``post_barrier`` parameter"
+msgstr "Metoden ``draw_list_end`` tar bort parametern ``post_barrier``"
+
+msgid "Method ``texture_clear`` removes ``post_barrier`` parameter"
+msgstr "Metoden ``texture_clear`` tar bort parametern ``post_barrier``"
+
+msgid "Method ``texture_copy`` removes ``post_barrier`` parameter"
+msgstr "Metoden ``texture_copy`` tar bort parametern ``post_barrier``"
+
+msgid ""
+"Method ``texture_resolve_multisample`` removes ``post_barrier`` parameter"
+msgstr ""
+"Metoden ``texture_resolve_multisample`` tar bort parametern ``post_barrier``"
+
+msgid "Method ``texture_update`` removes ``post_barrier`` parameter"
+msgstr "Metoden ``texture_update`` tar bort parametern ``post_barrier``"
+
+msgid "**RenderingServer**"
+msgstr "**RenderingServer**"
+
+msgid ""
+"Method ``environment_set_fog`` adds a new ``fog_mode`` optional parameter"
+msgstr ""
+"Metoden ``environment_set_fog`` får den nya valfria parametern ``fog_mode``"
+
+msgid "`GH-84792`_"
+msgstr "`GH-84792`_"
+
+msgid "**RenderSceneBuffersRD**"
+msgstr "**RenderSceneBuffersRD**"
+
+msgid "Method ``get_color_layer`` adds a new ``msaa`` optional parameter"
+msgstr "Metoden ``get_color_layer`` får den nya valfria parametern ``msaa``"
+
+msgid "`GH-80214`_"
+msgstr "`GH-80214`_"
+
+msgid "Method ``get_depth_layer`` adds a new ``msaa`` optional parameter"
+msgstr "Metoden ``get_depth_layer`` får den nya valfria parametern ``msaa``"
+
+msgid "Method ``get_velocity_layer`` adds a new ``msaa`` optional parameter"
+msgstr "Metoden ``get_velocity_layer`` får den nya valfria parametern ``msaa``"
+
+msgid "Method ``get_color_texture`` adds a new ``msaa`` optional parameter"
+msgstr "Metoden ``get_color_texture`` får den nya valfria parametern ``msaa``"
+
+msgid "Method ``get_depth_texture`` adds a new ``msaa`` optional parameter"
+msgstr "Metoden ``get_depth_texture`` får den nya valfria parametern ``msaa``"
+
+msgid "Method ``get_velocity_texture`` adds a new ``msaa`` optional parameter"
+msgstr ""
+"Metoden ``get_velocity_texture`` får den nya valfria parametern ``msaa``"
+
+msgid ""
+"While the values of the enum fields in ``RenderingDevice.InitialAction`` and "
+"``RenderingDevice.FinalAction`` changed, the only method that consumed them "
+"(``draw_list_begin``) added a compatibility method which supports the old "
+"values. So in practice it doesn't break compatibility."
+msgstr ""
+"Även om värdena för enumfälten i ``RenderingDevice.InitialAction`` och "
+"``RenderingDevice.FinalAction`` ändrades har den enda metoden som använder "
+"dem (``draw_list_begin``) kompletterats med en kompatibilitetsmetod som "
+"stöder de gamla värdena. I praktiken bryter ändringen därför inte "
+"kompatibiliteten."
+
+msgid ""
+"In C#, the enum ``RenderingDevice.DriverResource`` breaks compatibility "
+"because of the way the bindings generator detects the enum prefix. New "
+"members were added in `GH-83452`_ to the enum that caused the enum members "
+"to be renamed."
+msgstr ""
+"I C# bryter enumen ``RenderingDevice.DriverResource`` kompatibiliteten på "
+"grund av hur bindningsgeneratorn identifierar enumens prefix. I `GH-83452`_ "
+"lades nya medlemmar till i enumen, vilket gjorde att enumens medlemmar bytte "
+"namn."
+
+msgid "Text"
+msgstr "Text"
+
+msgid "**Font**"
+msgstr "**Font**"
+
+msgid ""
+"Method ``find_variation`` adds a new ``baseline_offset`` optional parameter"
+msgstr ""
+"Metoden ``find_variation`` får den nya valfria parametern ``baseline_offset``"
+
+msgid "`GH-87668`_"
+msgstr "`GH-87668`_"
+
+msgid "**RichTextLabel**"
+msgstr "**RichTextLabel**"
+
+msgid "Method ``push_meta`` adds a new ``underline_mode`` optional parameter"
+msgstr ""
+"Metoden ``push_meta`` får den nya valfria parametern ``underline_mode``"
+
+msgid "`GH-89024`_"
+msgstr "`GH-89024`_"
+
+msgid "**TextServer**"
+msgstr "**TextServer**"
+
+msgid ""
+"Method ``shaped_text_get_word_breaks`` adds a new optional "
+"``skip_grapheme_flags`` parameter"
+msgstr ""
+"Metoden ``shaped_text_get_word_breaks`` får den nya valfria parametern "
+"``skip_grapheme_flags``"
+
+msgid "`GH-90732`_"
+msgstr "`GH-90732`_"
+
+msgid "**TextServerExtension**"
+msgstr "**TextServerExtension**"
+
+msgid ""
+"Method ``_shaped_text_get_word_breaks`` adds a new ``skip_grapheme_flags`` "
+"parameter"
+msgstr ""
+"Metoden ``_shaped_text_get_word_breaks`` får den nya parametern "
+"``skip_grapheme_flags``"
+
+msgid "Audio"
+msgstr "Ljud"
+
+msgid "**AudioStreamPlaybackPolyphonic**"
+msgstr "**AudioStreamPlaybackPolyphonic**"
+
+msgid ""
+"Method ``play_stream`` adds new ``playback_type``, and ``bus`` optional "
+"parameters"
+msgstr ""
+"Metoden ``play_stream`` får de nya valfria parametrarna ``playback_type`` "
+"och ``bus``"
+
+msgid "`GH-91382`_"
+msgstr "`GH-91382`_"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "**AStar2D**"
+msgstr "**AStar2D**"
+
+msgid ""
+"Method ``get_id_path`` adds new ``allow_partial_path`` optional parameter"
+msgstr ""
+"Metoden ``get_id_path`` får den nya valfria parametern ``allow_partial_path``"
+
+msgid "`GH-88047`_"
+msgstr "`GH-88047`_"
+
+msgid ""
+"Method ``get_point_path`` adds new ``allow_partial_path`` optional parameter"
+msgstr ""
+"Metoden ``get_point_path`` får den nya valfria parametern "
+"``allow_partial_path``"
+
+msgid "**AStar3D**"
+msgstr "**AStar3D**"
+
+msgid "**AStarGrid2D**"
+msgstr "**AStarGrid2D**"
+
+msgid "**NavigationRegion2D**"
+msgstr "**NavigationRegion2D**"
+
+msgid "Property ``avoidance_layers`` removed"
+msgstr "Egenskapen ``avoidance_layers`` har tagits bort"
+
+msgid "`GH-90747`_"
+msgstr "`GH-90747`_"
+
+msgid "Property ``constrain_avoidance`` removed"
+msgstr "Egenskapen ``constrain_avoidance`` har tagits bort"
+
+msgid "Method ``get_avoidance_layer_value`` removed"
+msgstr "Metoden ``get_avoidance_layer_value`` har tagits bort"
+
+msgid "Method ``set_avoidance_layer_value`` removed"
+msgstr "Metoden ``set_avoidance_layer_value`` har tagits bort"
+
+msgid ""
+"The constrain avoidance feature in ``NavigationRegion2D`` was experimental "
+"and has been discontinued with no replacement."
+msgstr ""
+"Funktionen för att begränsa undvikande i ``NavigationRegion2D`` var "
+"experimentell och har tagits bort utan ersättare."
+
+msgid "TileMap"
+msgstr "TileMap"
+
+msgid "**TileData**"
+msgstr "**TileData**"
+
+msgid ""
+"Method ``get_navigation_polygon`` adds new ``flip_h``, ``flip_v``, and "
+"``transpose`` optional parameters"
+msgstr ""
+"Metoden ``get_navigation_polygon`` får de nya valfria parametrarna "
+"``flip_h``, ``flip_v`` och ``transpose``"
+
+msgid "`GH-84660`_"
+msgstr "`GH-84660`_"
+
+msgid ""
+"Method ``get_occluder`` adds new ``flip_h``, ``flip_v``, and ``transpose`` "
+"optional parameters"
+msgstr ""
+"Metoden ``get_occluder`` får de nya valfria parametrarna ``flip_h``, "
+"``flip_v`` och ``transpose``"
+
+msgid "XR"
+msgstr "XR"
+
+msgid "**WebXRInterface**"
+msgstr "**WebXRInterface**"
+
+msgid ""
+"Method ``get_input_source_tracker`` changes return type from "
+"``XRPositionalTracker`` to ``XRControllerTracker``"
+msgstr ""
+"Returtypen för metoden ``get_input_source_tracker`` ändras från "
+"``XRPositionalTracker`` till ``XRControllerTracker``"
+
+msgid "`GH-90645`_"
+msgstr "`GH-90645`_"
+
+msgid "**XRServer**"
+msgstr "**XRServer**"
+
+msgid ""
+"Method ``get_tracker`` changes return type from ``XRPositionalTracker`` to "
+"``XRTracker``"
+msgstr ""
+"Returtypen för metoden ``get_tracker`` ändras från ``XRPositionalTracker`` "
+"till ``XRTracker``"
+
+msgid "Editor plugins"
+msgstr "Insticksmoduler för redigeraren"
+
+msgid "**EditorInspectorPlugin**"
+msgstr "**EditorInspectorPlugin**"
+
+msgid "Method ``add_property_editor`` adds a new ``label`` optional parameter"
+msgstr ""
+"Metoden ``add_property_editor`` får den nya valfria parametern ``label``"
+
+msgid "`GH-92322`_"
+msgstr "`GH-92322`_"
+
+msgid "**EditorPlugin**"
+msgstr "**EditorPlugin**"
+
+msgid ""
+"Method ``add_control_to_bottom_panel`` adds a new ``shortcut`` optional "
+"parameter"
+msgstr ""
+"Metoden ``add_control_to_bottom_panel`` får den nya valfria parametern "
+"``shortcut``"
+
+msgid "`GH-88081`_"
+msgstr "`GH-88081`_"
+
+msgid ""
+"Method ``add_control_to_dock`` adds a new ``shortcut`` optional parameter"
+msgstr ""
+"Metoden ``add_control_to_dock`` får den nya valfria parametern ``shortcut``"
+
+msgid "**EditorSceneFormatImporterFBX**"
+msgstr "**EditorSceneFormatImporterFBX**"
+
+msgid "Type renamed to ``EditorSceneFormatImporterFBX2GLTF``"
+msgstr "Typen heter nu ``EditorSceneFormatImporterFBX2GLTF``"
+
+msgid "`GH-81746`_"
+msgstr "`GH-81746`_"
+
+msgid "Behavior changes"
+msgstr "Beteendeförändringar"
+
+msgid ""
+"In 4.3, some behavior changes have been introduced, which might require you "
+"to adjust your project."
+msgstr ""
+"I 4.3 infördes vissa beteendeförändringar som kan innebära att du behöver "
+"anpassa projektet."
+
+msgid "Core"
+msgstr "Kärna"
+
+msgid ""
+"Binary serialization was modified to fix some issues with the serialization "
+"of scripted Objects and typed Arrays (`GH-78219`_). This breaks compat with "
+"script encoding/decoding."
+msgstr ""
+"Den binära serialiseringen ändrades för att rätta problem med serialisering "
+"av skriptobjekt och typade arrayer (`GH-78219`_). Ändringen bryter "
+"kompatibiliteten med kodning och avkodning som görs från skript."
+
+msgid ""
+"``PackedByteArray`` is now able to use a more compact base64 encoding for "
+"storage. But the trade-off is that it breaks compatibility, meaning that "
+"older versions of Godot may not be able to open resources saved by 4.3 "
+"(`GH-89186`_)."
+msgstr ""
+"``PackedByteArray`` kan nu använda en kompaktare base64-kodning vid lagring. "
+"Nackdelen är att kompatibiliteten bryts, vilket innebär att äldre Godot-"
+"versioner kanske inte kan öppna resurser som har sparats med 4.3 "
+"(`GH-89186`_)."
+
+msgid ""
+"To maximize compatibility, this new storage format will only be enabled for "
+"resources and scenes that contain large PackedByteArrays for now. Support "
+"for this new format will also be added in patch updates for older versions "
+"of Godot. Once all supported Godot versions are able to read the new format, "
+"we will gradually retire the compatibility measures and have all resources "
+"and scenes use the new storage format."
+msgstr ""
+"För att maximera kompatibiliteten aktiveras det nya lagringsformatet tills "
+"vidare endast för resurser och scener som innehåller stora PackedByteArray-"
+"värden. Stöd för formatet läggs även till i korrigeringsutgåvor för äldre "
+"Godot-versioner. När alla Godot-versioner som stöds kan läsa det nya "
+"formatet kommer kompatibilitetsåtgärderna gradvis att avvecklas och alla "
+"resurser och scener att använda det nya lagringsformatet."
+
+msgid ""
+"In C#, the ``Transform3D.InterpolateWith`` implementation was fixed to use "
+"the right order of operations, applying the rotation before the scale "
+"(`GH-89843`_)."
+msgstr ""
+"I C# rättades implementeringen av ``Transform3D.InterpolateWith`` så att "
+"operationerna utförs i rätt ordning, med rotationen före skalningen "
+"(`GH-89843`_)."
+
+msgid ""
+"In C#, the ``Aabb.GetSupport`` implementation was fixed to properly return "
+"the support vector (`GH-88919`_)."
+msgstr ""
+"I C# rättades implementeringen av ``Aabb.GetSupport`` så att den returnerar "
+"stödvektorn korrekt (`GH-88919`_)."
+
+msgid ""
+"In C#, the Variant types' ``ToString`` implementation now defaults to using "
+"the ``InvariantCulture`` (`GH-89547`_) which means ``Vector2(1.2, 3.4)`` is "
+"formatted using ``.`` as the decimal separator independently of the language "
+"of the operating system that the program is running on."
+msgstr ""
+"I C# använder Variant-typernas implementering av ``ToString`` nu som "
+"standard ``InvariantCulture`` (`GH-89547`_). Det innebär att ``Vector2(1.2, "
+"3.4)`` formateras med ``.`` som decimaltecken oberoende av "
+"språkinställningen i det operativsystem där programmet körs."
+
+msgid ""
+"``AnimationMixer`` replaced its Capture mode with a new Capture feature that "
+"works much better than the old one, this replaces the existing cache "
+"(`GH-86715`_)."
+msgstr ""
+"I ``AnimationMixer`` har läget Capture ersatts av en ny Capture-funktion som "
+"fungerar betydligt bättre än den tidigare lösningen och ersätter den "
+"befintliga cachen (`GH-86715`_)."
+
+msgid ""
+"``AnimationNode`` has a reworked process for retrieving the semantic time "
+"info. This ensures that time-related behavior works as expected, but changes "
+"the blending behavior. It's also worth noting that the ``_process`` virtual "
+"method is now deprecated and will be replaced by a new one in the future "
+"(`GH-87171`_)."
+msgstr ""
+"``AnimationNode`` har fått en omarbetad process för att hämta semantisk "
+"tidsinformation. Det gör att tidsrelaterat beteende fungerar som förväntat, "
+"men ändrar blandningsbeteendet. Observera också att den virtuella metoden "
+"``_process`` nu är föråldrad och kommer att ersättas av en ny metod i "
+"framtiden (`GH-87171`_)."
+
+msgid ""
+"More information about the changes to Animation can be found in the "
+"`Migrating Animations from Godot 4.0 to 4.3 <https://godotengine.org/article/"
+"migrating-animations-from-godot-4-0-to-4-3>`__ article."
+msgstr ""
+"Mer information om ändringarna i animationssystemet finns i artikeln "
+"`Migrera animationer från Godot 4.0 till 4.3 <https://godotengine.org/"
+"article/migrating-animations-from-godot-4-0-to-4-3>`__."
+
+msgid ""
+"The default font outline color was changed from white to black (`GH-54641`_)."
+msgstr ""
+"Standardfärgen för teckensnittskonturer ändrades från vit till svart "
+"(`GH-54641`_)."
+
+msgid ""
+"The ``auto_translate`` property is deprecated in favor of the "
+"``auto_translate_mode`` property which is now in ``Node`` (`GH-87530`_). The "
+"default value for ``auto_translate_mode`` is ``AUTO_TRANSLATE_INHERIT``, "
+"which means nodes inherit the ``auto_translate_mode`` value from their "
+"parent. This means, existing nodes with the ``auto_translate`` property set "
+"to ``true`` may no longer be translated if they are children of a node with "
+"the ``auto_translate`` property set to ``false``."
+msgstr ""
+"Egenskapen ``auto_translate`` är föråldrad och har ersatts av egenskapen "
+"``auto_translate_mode``, som nu finns i ``Node`` (`GH-87530`_). "
+"Standardvärdet för ``auto_translate_mode`` är ``AUTO_TRANSLATE_INHERIT``, "
+"vilket innebär att noder ärver värdet för ``auto_translate_mode`` från sin "
+"överordnade nod. Befintliga noder där ``auto_translate`` har värdet ``true`` "
+"kanske därför inte längre översätts om de är underordnade en nod där "
+"``auto_translate`` har värdet ``false``."
+
+msgid "Multiplayer"
+msgstr "Flerspelarläge"
+
+msgid ""
+"The ``SceneMultiplayer`` caching protocol was changed to send the received "
+"ID instead of the Node path when sending a node removal confirmation packet "
+"(`GH-90027`_)."
+msgstr ""
+"Cacheprotokollet i ``SceneMultiplayer`` ändrades så att mottaget ID skickas "
+"i stället för nodsökvägen när ett bekräftelsepaket för borttagning av en nod "
+"skickas (`GH-90027`_)."
+
+msgid ""
+"This is a breaking change for the high-level multiplayer protocol making it "
+"incompatible with previous Godot versions. Upgrade both your server and "
+"client versions to Godot 4.3 to handle this change gracefully."
+msgstr ""
+"Det här är en bakåtinkompatibel ändring av högnivåprotokollet för "
+"flerspelarläge, vilket gör det inkompatibelt med tidigare Godot-versioner. "
+"Uppgradera både server- och klientversionen till Godot 4.3 för att hantera "
+"ändringen korrekt."
+
+msgid ""
+"Note that high-level multiplayer facilities are only ever meant to be "
+"compatible with server and client using the same Godot version. It is "
+"recommended to implement some kind of version checking."
+msgstr ""
+"Observera att högnivåfunktionerna för flerspelarläge endast är avsedda att "
+"vara kompatibla när servern och klienten använder samma Godot-version. Det "
+"rekommenderas att du implementerar någon form av versionskontroll."
+
+msgid ""
+"Decals now convert the modulate color from an sRGB color to a linear color, "
+"like all other inputs, to ensure proper blending (`GH-89849`_). Existing "
+"projects that were using the decal's modulate property will notice a change "
+"in their visuals."
+msgstr ""
+"Dekaler konverterar nu moduleringsfärgen från sRGB till linjär färg, precis "
+"som alla andra indata, för att säkerställa korrekt blandning (`GH-89849`_). "
+"I befintliga projekt som använder dekalens egenskap för modulering kommer "
+"utseendet att förändras."
+
+msgid ""
+"The reverse Z depth buffer technique is now implemented. This may break "
+"compatibility for some shaders. Read the `Introducing Reverse Z (AKA I'm "
+"sorry for breaking your shader) <https://godotengine.org/article/introducing-"
+"reverse-z/>`__ article for more information and guidance on how to fix "
+"common scenarios."
+msgstr ""
+"Tekniken med omvänd Z-djupbuffert har nu implementerats. Det kan bryta "
+"kompatibiliteten för vissa shaders. Läs artikeln `Introducing Reverse Z (AKA "
+"I'm sorry for breaking your shader) <https://godotengine.org/article/"
+"introducing-reverse-z/>`__ för mer information och vägledning om hur vanliga "
+"problem kan åtgärdas."
+
+msgid ""
+"``TileMap`` layers were moved to individual nodes (`GH-87379`_ and "
+"`GH-89179`_)."
+msgstr ""
+"Lagren i ``TileMap`` har flyttats till separata noder (`GH-87379`_ och "
+"`GH-89179`_)."
+
+msgid "Android"
+msgstr "Android"
+
+msgid ""
+"Android permissions are no longer requested automatically because it goes "
+"against the recommended best practices (`GH-87080`_). Use the "
+"``request_permission`` method in ``OS`` and the "
+"``on_request_permissions_result`` signal on ``MainLoop`` to request "
+"permissions and wait for the user response."
+msgstr ""
+"Android-behörigheter begärs inte längre automatiskt eftersom det strider mot "
+"rekommenderad praxis (`GH-87080`_). Använd metoden ``request_permission`` i "
+"``OS`` och signalen ``on_request_permissions_result`` i ``MainLoop`` för att "
+"begära behörigheter och invänta användarens svar."

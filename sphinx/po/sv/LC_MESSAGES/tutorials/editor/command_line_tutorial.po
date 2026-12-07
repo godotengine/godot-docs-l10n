@@ -1,0 +1,1299 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Command line tutorial"
+msgstr "Handledning för kommandoraden"
+
+msgid ""
+"Some developers like using the command line extensively. Godot is designed "
+"to be friendly to them, so here are the steps for working entirely from the "
+"command line. Given the engine relies on almost no external libraries, "
+"initialization times are pretty fast, making it suitable for this workflow."
+msgstr ""
+"Vissa utvecklare använder gärna kommandoraden i stor utsträckning. Godot är "
+"utformat för att fungera väl för dem, så här följer stegen för att arbeta "
+"helt från kommandoraden. Eftersom motorn nästan inte är beroende av några "
+"externa bibliotek är initieringstiderna korta, vilket gör den lämplig för "
+"detta arbetsflöde."
+
+msgid ""
+"On Windows and Linux, you can run a Godot binary in a terminal by specifying "
+"its relative or absolute path."
+msgstr ""
+"I Windows och Linux kan du köra en Godot-binärfil i en terminal genom att "
+"ange dess relativa eller absoluta sökväg."
+
+msgid ""
+"On macOS, the process is different due to Godot being contained within a "
+"``.app`` bundle (which is a *folder*, not a file). To run a Godot binary "
+"from a terminal on macOS, you have to ``cd`` to the folder where the Godot "
+"application bundle is located, then run ``Godot.app/Contents/MacOS/Godot`` "
+"followed by any command line arguments. If you've renamed the application "
+"bundle from ``Godot`` to another name, make sure to edit this command line "
+"accordingly."
+msgstr ""
+"I macOS fungerar processen annorlunda eftersom Godot finns i ett ``.app``-"
+"paket, som är en *mapp* och inte en fil. För att köra en Godot-binärfil från "
+"en terminal i macOS måste du använda ``cd`` för att gå till mappen där Godot-"
+"programpaketet finns och sedan köra ``Godot.app/Contents/MacOS/Godot`` följt "
+"av eventuella kommandoradsargument. Om du har bytt namn på programpaketet "
+"från ``Godot`` till något annat måste kommandoraden ändras på motsvarande "
+"sätt."
+
+msgid "Command line reference"
+msgstr "Kommandoradsreferens"
+
+msgid "**Legend**"
+msgstr "**Teckenförklaring**"
+
+msgid ""
+"|release| Available in editor builds, debug export templates and release "
+"export templates."
+msgstr ""
+"|release| Tillgängligt i redigerarbyggen, debug-exportmallar och release-"
+"exportmallar."
+
+msgid "release"
+msgstr "release"
+
+msgid "|debug| Available in editor builds and debug export templates only."
+msgstr "|debug| Tillgängligt endast i redigerarbyggen och debug-exportmallar."
+
+msgid "debug"
+msgstr "felsökning"
+
+msgid ""
+"|extended| Only available in editor builds, and export templates compiled "
+"with ``disable_path_overrides=false``."
+msgstr ""
+"|extended| Endast tillgängligt i redigerarbyggen och exportmallar som "
+"kompilerats med ``disable_path_overrides=false``."
+
+msgid "extended"
+msgstr "utökat stöd"
+
+msgid "|editor| Only available in editor builds."
+msgstr "|editor| Endast tillgängligt i redigerarbyggen."
+
+msgid "editor"
+msgstr "redigerare"
+
+msgid ""
+"Note that unknown command line arguments have no effect whatsoever. The "
+"engine will **not** warn you when using a command line argument that doesn't "
+"exist with a given build type."
+msgstr ""
+"Observera att okända kommandoradsargument inte har någon effekt alls. Motorn "
+"varnar **inte** om du använder ett kommandoradsargument som inte finns för "
+"den aktuella byggtypen."
+
+msgid "**General options**"
+msgstr "**Allmänna alternativ**"
+
+msgid "Command"
+msgstr "Kommando"
+
+msgid "Description"
+msgstr "Beskrivning"
+
+msgid "``-h``, ``--help``"
+msgstr "``-h``, ``--help``"
+
+msgid "|release| Display the list of command line options."
+msgstr "|release| Visa listan över kommandoradsalternativ."
+
+msgid "``--version``"
+msgstr "``--version``"
+
+msgid "|release| Display the version string."
+msgstr "|release| Visa versionssträngen."
+
+msgid "``-v``, ``--verbose``"
+msgstr "``-v``, ``--verbose``"
+
+msgid "|release| Use verbose stdout mode."
+msgstr "|release| Använd utförligt stdout-läge."
+
+msgid "``-q``, ``--quiet``"
+msgstr "``-q``, ``--quiet``"
+
+msgid ""
+"|release| Quiet mode, silences stdout messages. Errors are still displayed."
+msgstr ""
+"|release| Tyst läge som döljer stdout-meddelanden. Fel visas fortfarande."
+
+msgid "``--no-header``"
+msgstr "``--no-header``"
+
+msgid ""
+"|release| Do not print engine version and rendering method header on startup."
+msgstr ""
+"|release| Skriv inte ut motorversionen och rubriken för renderingsmetoden "
+"vid start."
+
+msgid "**Run options**"
+msgstr "**Köralternativ**"
+
+msgid "``--``, ``++``"
+msgstr "``--``, ``++``"
+
+msgid ""
+"|release| Separator for user-provided arguments. Following arguments are not "
+"used by the engine, but can be read "
+"from :ref:`OS.get_cmdline_user_args()<class_OS_method_get_cmdline_user_args>`."
+msgstr ""
+"|release| Avgränsare för argument som anges av användaren. Motorn använder "
+"inte efterföljande argument, men de kan läsas "
+"med :ref:`OS.get_cmdline_user_args()<class_OS_method_get_cmdline_user_args>`."
+
+msgid "``-e``, ``--editor``"
+msgstr "``-e``, ``--editor``"
+
+msgid "|editor| Start the editor instead of running the scene."
+msgstr "|editor| Starta redigeraren i stället för att köra scenen."
+
+msgid "``-p``, ``--project-manager``"
+msgstr "``-p``, ``--project-manager``"
+
+msgid "|editor| Start the Project Manager, even if a project is auto-detected."
+msgstr ""
+"|editor| Starta projekthanteraren även om ett projekt identifieras "
+"automatiskt."
+
+msgid "``--recovery-mode``"
+msgstr "``--recovery-mode``"
+
+msgid ""
+"|editor| Start the editor in recovery mode, which disables features that can "
+"typically cause startup crashes, such as tool scripts, editor plugins, and "
+"GDExtension addons."
+msgstr ""
+"|editor| Starta redigeraren i återställningsläge, vilket inaktiverar "
+"funktioner som vanligtvis kan orsaka krascher vid start, exempelvis "
+"verktygsskript, tillägg till redigeraren och GDExtension-tillägg."
+
+msgid "``--debug-server <uri>``"
+msgstr "``--debug-server <uri>``"
+
+msgid ""
+"|editor| Start the editor debug server (``<protocol>://<host/IP>[:<port>]``, "
+"e.g. ``tcp://127.0.0.1:6007``)"
+msgstr ""
+"|editor| Starta redigerarens felsökningsserver (``<protocol>://<host/IP>[:"
+"<port>]``, exempelvis ``tcp://127.0.0.1:6007``)."
+
+msgid "``--dap-port <port>``"
+msgstr "``--dap-port <port>``"
+
+msgid ""
+"|editor| Use the specified port for the GDScript Debug Adapter Protocol. "
+"Recommended port range ``[1024, 49151]``."
+msgstr ""
+"|editor| Använd den angivna porten för GDScript Debug Adapter Protocol. "
+"Rekommenderat portintervall är ``[1024, 49151]``."
+
+msgid "``--lsp-port <port>``"
+msgstr "``--lsp-port <port>``"
+
+msgid ""
+"|editor| Use the specified port for the GDScript Language Server Protocol. "
+"Recommended port range ``[1024, 49151]``."
+msgstr ""
+"|editor| Använd den angivna porten för GDScript Language Server Protocol. "
+"Rekommenderat portintervall är ``[1024, 49151]``."
+
+msgid "``--quit``"
+msgstr "``--quit``"
+
+msgid "|release| Quit after the first iteration."
+msgstr "|release| Avsluta efter den första iterationen."
+
+msgid "``--quit-after <int>``"
+msgstr "``--quit-after <int>``"
+
+msgid ""
+"|release| Quit after the given number of iterations. Set to 0 to disable."
+msgstr ""
+"|release| Avsluta efter det angivna antalet iterationer. Ange 0 för att "
+"inaktivera."
+
+msgid "``-l``, ``--language <locale>``"
+msgstr "``-l``, ``--language <locale>``"
+
+msgid ""
+"|release| Use a specific locale. ``<locale>`` follows the format "
+"``language_Script_COUNTRY_VARIANT`` where language is a 2 or 3-letter "
+"language code in lowercase and the rest is optional. See :ref:`doc_locales` "
+"for more details."
+msgstr ""
+"|release| Använd en viss lokal. ``<locale>`` följer formatet "
+"``language_Script_COUNTRY_VARIANT``, där language är en språkidentifierare "
+"med två eller tre gemener och resten är valfritt. Mer information finns "
+"i :ref:`doc_locales`."
+
+msgid "``--path <directory>``"
+msgstr "``--path <directory>``"
+
+msgid ""
+"|extended| Path to a project (``<directory>`` must contain a "
+"\"project.godot\" file)."
+msgstr ""
+"|extended| Sökväg till ett projekt (``<directory>`` måste innehålla filen "
+"”project.godot”)."
+
+msgid "``--scene <path>``"
+msgstr "``--scene <path>``"
+
+msgid ""
+"|extended| Path or UID of a scene in the project that should be started."
+msgstr "|extended| Sökväg eller UID för en scen i projektet som ska startas."
+
+msgid "``--main-pack <file>``"
+msgstr "``--main-pack <file>``"
+
+msgid "|extended| Path to a pack (.pck) file to load."
+msgstr "|extended| Sökväg till en paketfil (.pck) som ska läsas in."
+
+msgid "``--render-thread <mode>``"
+msgstr "``--render-thread <mode>``"
+
+msgid ""
+"|release| Render thread mode (\"unsafe\", \"safe\", \"separate\"). "
+"See :ref:`Thread Model <class_ProjectSettings_property_rendering/driver/"
+"threads/thread_model>` for more details."
+msgstr ""
+"|release| Rendertrådsläge (”unsafe”, ”safe”, ”separate”). Mer information "
+"finns i :ref:`Trådmodell <class_ProjectSettings_property_rendering/driver/"
+"threads/thread_model>`."
+
+msgid "``--remote-fs <address>``"
+msgstr "``--remote-fs <address>``"
+
+msgid "|debug| Remote filesystem (``<host/IP>[:<port>]`` address)."
+msgstr "|debug| Fjärrfilsystemets adress (``<host/IP>[:<port>]``)."
+
+msgid "``--remote-fs-password <password>``"
+msgstr "``--remote-fs-password <password>``"
+
+msgid "|debug| Password for remote filesystem."
+msgstr "|debug| Lösenord för fjärrfilsystemet."
+
+msgid "``--audio-driver <driver>``"
+msgstr "``--audio-driver <driver>``"
+
+msgid ""
+"|release| Audio driver. Use ``--help`` first to display the list of "
+"available drivers."
+msgstr ""
+"|release| Ljuddrivrutin. Använd först ``--help`` för att visa listan över "
+"tillgängliga drivrutiner."
+
+msgid "``--display-driver <driver>``"
+msgstr "``--display-driver <driver>``"
+
+msgid ""
+"|release| Display driver (and rendering driver). Use ``--help`` first to "
+"display the list of available drivers."
+msgstr ""
+"|release| Visningsdrivrutin och renderingsdrivrutin. Använd först ``--help`` "
+"för att visa listan över tillgängliga drivrutiner."
+
+msgid "``--audio-output-latency <ms>``"
+msgstr "``--audio-output-latency <ms>``"
+
+msgid ""
+"|release| Override audio output latency in milliseconds (default is 15 ms). "
+"Lower values make sound playback more reactive but increase CPU usage, and "
+"may result in audio cracking if the CPU can't keep up."
+msgstr ""
+"|release| Åsidosätt ljudutmatningens latens i millisekunder (standardvärdet "
+"är 15 ms). Lägre värden gör ljuduppspelningen mer responsiv men ökar "
+"processoranvändningen och kan leda till knastrande ljud om processorn inte "
+"hinner med."
+
+msgid "``--rendering-method <renderer>``"
+msgstr "``--rendering-method <renderer>``"
+
+msgid ""
+"|release| Renderer name. Valid values are ``forward_plus``, ``mobile``, and "
+"``gl_compatibility``. Requires driver support."
+msgstr ""
+"|release| Renderarens namn. Giltiga värden är ``forward_plus``, ``mobile`` "
+"och ``gl_compatibility``. Kräver stöd från drivrutinen."
+
+msgid "``--rendering-driver <driver>``"
+msgstr "``--rendering-driver <driver>``"
+
+msgid ""
+"|release| Rendering driver (depends on display driver). Use ``--help`` first "
+"to display the list of available drivers."
+msgstr ""
+"|release| Renderingsdrivrutin (beror på visningsdrivrutinen). Använd först "
+"``--help`` för att visa listan över tillgängliga drivrutiner."
+
+msgid "``--gpu-index <device_index>``"
+msgstr "``--gpu-index <device_index>``"
+
+msgid ""
+"|release| Use a specific GPU (only available on the Forward+/Mobile "
+"renderers; run with ``--verbose`` to get available device list)."
+msgstr ""
+"|release| Använd en specifik GPU (endast tillgängligt med renderarna "
+"Forward+ och Mobile; kör med ``--verbose`` för att få en lista över "
+"tillgängliga enheter)."
+
+msgid "``--text-driver <driver>``"
+msgstr "``--text-driver <driver>``"
+
+msgid ""
+"|release| Text driver (font rendering, bidirectional support, and shaping)."
+msgstr ""
+"|release| Textdrivrutin (rendering av teckensnitt, stöd för dubbelriktad "
+"text och textformning)."
+
+msgid "``--tablet-driver <driver>``"
+msgstr "``--tablet-driver <driver>``"
+
+msgid "|release| Pen tablet input driver."
+msgstr "|release| Inmatningsdrivrutin för ritplatta."
+
+msgid "``--headless``"
+msgstr "``--headless``"
+
+msgid ""
+"|release| Enable headless mode (``--display-driver headless --audio-driver "
+"Dummy``). Useful for servers and with ``--script``."
+msgstr ""
+"|release| Aktivera huvudlöst läge (``--display-driver headless --audio-"
+"driver Dummy``). Användbart för servrar och tillsammans med ``--script``."
+
+msgid "``--log-file <file>``"
+msgstr "``--log-file <file>``"
+
+msgid ""
+"|release| Write output/error log to the specified path instead of the "
+"default location defined by the project. ``<file>`` path should be absolute "
+"or relative to the project directory."
+msgstr ""
+"|release| Skriv utdata- och felloggen till den angivna sökvägen i stället "
+"för till standardplatsen som definieras av projektet. Sökvägen ``<file>`` "
+"ska vara absolut eller relativ till projektkatalogen."
+
+msgid "``--write-movie <file>``"
+msgstr "``--write-movie <file>``"
+
+msgid ""
+"|release| Run the engine in a way that a movie is written (usually with .avi "
+"or .png extension). ``--fixed-fps`` is forced when enabled, but can be used "
+"to change movie FPS. ``--disable-vsync`` can speed up movie writing but "
+"makes interaction more difficult. ``--quit-after`` can be used to specify "
+"the number of frames to write."
+msgstr ""
+"|release| Kör motorn på ett sätt som spelar in en film (vanligen med "
+"filändelsen .avi eller .png). ``--fixed-fps`` tvingas när alternativet är "
+"aktiverat, men kan användas för att ändra filmens bildfrekvens. ``--disable-"
+"vsync`` kan påskynda filminspelningen men gör det svårare att interagera. "
+"``--quit-after`` kan användas för att ange hur många bildrutor som ska "
+"skrivas."
+
+msgid "**Display options**"
+msgstr "**Visningsalternativ**"
+
+msgid "``-f``, ``--fullscreen``"
+msgstr "``-f``, ``--fullscreen``"
+
+msgid "|release| Request fullscreen mode."
+msgstr "|release| Begär helskärmsläge."
+
+msgid "``-m``, ``--maximized``"
+msgstr "``-m``, ``--maximized``"
+
+msgid "|release| Request a maximized window."
+msgstr "|release| Begär ett maximerat fönster."
+
+msgid "``-w``, ``--windowed``"
+msgstr "``-w``, ``--windowed``"
+
+msgid "|release| Request windowed mode."
+msgstr "|release| Begär fönsterläge."
+
+msgid "``-t``, ``--always-on-top``"
+msgstr "``-t``, ``--always-on-top``"
+
+msgid "|release| Request an always-on-top window."
+msgstr "|release| Begär ett fönster som alltid ligger överst."
+
+msgid "``--resolution <W>x<H>``"
+msgstr "``--resolution <W>x<H>``"
+
+msgid "|release| Request window resolution."
+msgstr "|release| Begär fönsterupplösning."
+
+msgid "``--position <X>,<Y>``"
+msgstr "``--position <X>,<Y>``"
+
+msgid "|release| Request window position."
+msgstr "|release| Begär fönsterposition."
+
+msgid "``--screen <N>``"
+msgstr "``--screen <N>``"
+
+msgid "|release| Request window screen."
+msgstr "|release| Begär vilken skärm fönstret ska visas på."
+
+msgid "``--single-window``"
+msgstr "``--single-window``"
+
+msgid "|release| Use a single window (no separate subwindows)."
+msgstr "|release| Använd ett enda fönster (inga separata underfönster)."
+
+msgid "``--xr-mode <mode>``"
+msgstr "``--xr-mode <mode>``"
+
+msgid "|release| Select XR mode (\"default\", \"off\", \"on\")."
+msgstr "|release| Välj XR-läge (\"default\", \"off\", \"on\")."
+
+msgid "``--wid <window_id>``"
+msgstr "``--wid <window_id>``"
+
+msgid "|release| Request parented to window."
+msgstr "|release| Begär att fönstret ska ha ett överordnat fönster."
+
+msgid "``--accessibility <mode>``"
+msgstr "``--accessibility <mode>``"
+
+msgid ""
+"|release| Select accessibility mode [\"auto\" (when screen reader is "
+"running, default), \"always\", \"disabled\"]."
+msgstr ""
+"|release| Välj tillgänglighetsläge [\"auto\" (när en skärmläsare körs, "
+"standard), \"always\", \"disabled\"]."
+
+msgid "``--accessibility-driver <driver>``"
+msgstr "``--accessibility-driver <driver>``"
+
+msgid "|release| Select accessibility driver [\"accesskit\", \"dummy\"]."
+msgstr ""
+"|release| Välj drivrutin för tillgänglighet [\"accesskit\", \"dummy\"]."
+
+msgid "**Debug options**"
+msgstr "**Felsökningsalternativ**"
+
+msgid "``-d``, ``--debug``"
+msgstr "``-d``, ``--debug``"
+
+msgid "|debug| Debug (local stdout debugger)."
+msgstr ""
+"|debug| Felsök lokalt och skriv felsökningsinformationen till "
+"standardutmatningen."
+
+msgid "``-b``, ``--breakpoints``"
+msgstr "``-b``, ``--breakpoints``"
+
+msgid ""
+"|debug| Breakpoint list as source::line comma-separated pairs, no spaces "
+"(use ``%20`` instead)."
+msgstr ""
+"|debug| Lista över brytpunkter som kommaseparerade par i formatet "
+"källa::rad, utan blanksteg (använd ``%20`` i stället)."
+
+msgid "``--skip-breakpoints``"
+msgstr "``--skip-breakpoints``"
+
+msgid "|debug| If debugger is connected, skips all breakpoints."
+msgstr "|debug| Om en felsökare är ansluten hoppas alla brytpunkter över."
+
+msgid "``--ignore-error-breaks``"
+msgstr "``--ignore-error-breaks``"
+
+msgid "|debug| If debugger is connected, prevents sending error breakpoints."
+msgstr "|debug| Skicka inga felbrytpunkter när en felsökare är ansluten."
+
+msgid "``--profiling``"
+msgstr "``--profiling``"
+
+msgid "|debug| Enable profiling in the script debugger."
+msgstr "|debug| Aktivera profilering i skriptfelsökaren."
+
+msgid "``--gpu-profile``"
+msgstr "``--gpu-profile``"
+
+msgid ""
+"|release| Show a GPU profile of the tasks that took the most time during "
+"frame rendering."
+msgstr ""
+"|release| Visa en GPU-profil över de uppgifter som tog längst tid under "
+"renderingen av bildrutan."
+
+msgid "``--gpu-validation``"
+msgstr "``--gpu-validation``"
+
+msgid ""
+"|release| Enable graphics API :ref:`validation layers "
+"<doc_vulkan_validation_layers>` for debugging."
+msgstr ""
+"|release| Aktivera grafik-API:ets :ref:`valideringslager "
+"<doc_vulkan_validation_layers>` för felsökning."
+
+msgid "``--gpu-abort``"
+msgstr "``--gpu-abort``"
+
+msgid ""
+"|debug| Abort on GPU errors (usually validation layer errors), may help see "
+"the problem if your system freezes."
+msgstr ""
+"|debug| Avbryt vid GPU-fel (vanligen fel från valideringslager). Det kan "
+"hjälpa dig att se problemet om systemet fryser."
+
+msgid "``--generate-spirv-debug-info``"
+msgstr "``--generate-spirv-debug-info``"
+
+msgid ""
+"|release| Generate SPIR-V debug information (Vulkan only). This allows "
+"source-level shader debugging with RenderDoc."
+msgstr ""
+"|release| Generera SPIR-V-felsökningsinformation (endast Vulkan). Det gör "
+"det möjligt att felsöka shaderkod på källkodsnivå med RenderDoc."
+
+msgid "``--clear-shader-cache``"
+msgstr "``--clear-shader-cache``"
+
+msgid ""
+"|release| Clear the shader_cache directory at launch, so it's re-generated."
+msgstr ""
+"|release| Töm mappen shader_cache vid start så att shadercachen skapas på "
+"nytt."
+
+msgid "``--extra-gpu-memory-tracking``"
+msgstr "``--extra-gpu-memory-tracking``"
+
+msgid ""
+"|debug| Enables additional memory tracking "
+"(see :ref:`RenderingDevice.get_driver_and_device_memory_report() "
+"<class_RenderingDevice_method_get_driver_and_device_memory_report>` and "
+"linked methods). Currently only implemented for Vulkan. Enabling this "
+"feature may cause crashes on some systems due to buggy drivers or bugs in "
+"the Vulkan Loader. See https://github.com/godotengine/godot/issues/95967"
+msgstr ""
+"|debug| Aktiverar ytterligare minnesspårning "
+"(se :ref:`RenderingDevice.get_driver_and_device_memory_report() "
+"<class_RenderingDevice_method_get_driver_and_device_memory_report>` och "
+"länkade metoder). För närvarande endast implementerat för Vulkan. Aktivering "
+"av funktionen kan orsaka krascher på vissa system på grund av felaktiga "
+"drivrutiner eller fel i Vulkan Loader. Se https://github.com/godotengine/"
+"godot/issues/95967"
+
+msgid "``--accurate-breadcrumbs``"
+msgstr "``--accurate-breadcrumbs``"
+
+msgid ""
+"|debug| Force barriers between breadcrumbs. Useful for narrowing down a "
+"command causing GPU resets. Currently only implemented for Vulkan."
+msgstr ""
+"|debug| Tvinga barriärer mellan brödsmulor. Användbart för att ringa in ett "
+"kommando som orsakar GPU-återställningar. För närvarande endast "
+"implementerat för Vulkan."
+
+msgid "``--remote-debug <uri>``"
+msgstr "``--remote-debug <uri>``"
+
+msgid ""
+"|debug| Remote debug (``<protocol>://<host/IP>[:<port>]``, e.g. ``tcp://"
+"127.0.0.1:6007``)."
+msgstr ""
+"|debug| Fjärrfelsökning (``<protocol>://<host/IP>[:<port>]``, till exempel "
+"``tcp://127.0.0.1:6007``)."
+
+msgid "``--debug-collisions``"
+msgstr "``--debug-collisions``"
+
+msgid "|debug| Show collision shapes when running the scene."
+msgstr "|debug| Visa kollisionsformer när scenen körs."
+
+msgid "``--debug-paths``"
+msgstr "``--debug-paths``"
+
+msgid "|debug| Show path lines when running the scene."
+msgstr "|debug| Visa banlinjer när scenen körs."
+
+msgid "``--debug-navigation``"
+msgstr "``--debug-navigation``"
+
+msgid "|debug| Show navigation polygons when running the scene."
+msgstr "|debug| Visa navigeringspolygoner när scenen körs."
+
+msgid "``--debug-avoidance``"
+msgstr "``--debug-avoidance``"
+
+msgid "|debug| Show navigation avoidance debug visuals when running the scene."
+msgstr ""
+"|debug| Visa felsökningsgrafik för navigeringsundvikande när scenen körs."
+
+msgid "``--debug-stringnames``"
+msgstr "``--debug-stringnames``"
+
+msgid ""
+"|debug| Print all StringName allocations to stdout when the engine quits."
+msgstr ""
+"|debug| Skriv ut alla StringName-allokeringar till standardutdata när motorn "
+"avslutas."
+
+msgid "``--debug-canvas-item-redraw``"
+msgstr "``--debug-canvas-item-redraw``"
+
+msgid ""
+"|debug| Display a rectangle each time a canvas item requests a redraw "
+"(useful to troubleshoot low processor mode)."
+msgstr ""
+"|debug| Visa en rektangel varje gång ett CanvasItem begär omritning "
+"(användbart för felsökning av lågprocessorläge)."
+
+msgid "``--debug-mute-audio``"
+msgstr "``--debug-mute-audio``"
+
+msgid "|debug| Mute all audio output when running the scene."
+msgstr "|debug| Stäng av allt ljud när scenen körs."
+
+msgid "``--max-fps <fps>``"
+msgstr "``--max-fps <fps>``"
+
+msgid ""
+"|release| Set a maximum number of frames per second rendered (can be used to "
+"limit power usage). A value of 0 results in unlimited framerate."
+msgstr ""
+"|release| Ange ett högsta antal renderade bildrutor per sekund (kan användas "
+"för att begränsa strömförbrukningen). Värdet 0 ger obegränsad bildfrekvens."
+
+msgid "``--frame-delay <ms>``"
+msgstr "``--frame-delay <ms>``"
+
+msgid ""
+"|release| Simulate high CPU load (delay each frame by <ms> milliseconds). Do "
+"not use as a FPS limiter; use ``--max-fps`` instead."
+msgstr ""
+"|release| Simulera hög processorbelastning (fördröj varje bildruta med <ms> "
+"millisekunder). Använd inte detta som en FPS-begränsare; använd ``--max-"
+"fps`` i stället."
+
+msgid "``--time-scale <scale>``"
+msgstr "``--time-scale <scale>``"
+
+msgid ""
+"|release| Force time scale (higher values are faster, 1.0 is normal speed)."
+msgstr ""
+"|release| Tvinga tidsskala (högre värden är snabbare, 1.0 är normal "
+"hastighet)."
+
+msgid "``--disable-vsync``"
+msgstr "``--disable-vsync``"
+
+msgid ""
+"|release| Forces disabling of vertical synchronization, even if enabled in "
+"the project settings. Does not override driver-level V-Sync enforcement."
+msgstr ""
+"|release| Tvinga inaktivering av vertikal synkronisering, även om den är "
+"aktiverad i projektinställningarna. Åsidosätter inte V-Sync som tvingas på "
+"drivrutinsnivå."
+
+msgid "``--disable-render-loop``"
+msgstr "``--disable-render-loop``"
+
+msgid ""
+"|release| Disable render loop so rendering only occurs when called "
+"explicitly from script."
+msgstr ""
+"|release| Inaktivera renderingsloopen så att rendering endast sker när den "
+"anropas uttryckligen från ett skript."
+
+msgid "``--disable-crash-handler``"
+msgstr "``--disable-crash-handler``"
+
+msgid "|release| Disable crash handler when supported by the platform code."
+msgstr ""
+"|release| Inaktivera kraschhanteraren när plattformskoden har stöd för det."
+
+msgid "``--fixed-fps <fps>``"
+msgstr "``--fixed-fps <fps>``"
+
+msgid ""
+"|release| Force a fixed number of frames per second. This setting disables "
+"real-time synchronization."
+msgstr ""
+"|release| Tvinga ett fast antal bildrutor per sekund. Inställningen "
+"inaktiverar realtidssynkronisering."
+
+msgid "``--delta-smoothing <enable>``"
+msgstr "``--delta-smoothing <enable>``"
+
+msgid ""
+"|release| Enable or disable frame delta smoothing (\"enable\", \"disable\")."
+msgstr ""
+"|release| Aktivera eller inaktivera utjämning av bildrutedelta (\"enable\", "
+"\"disable\")."
+
+msgid "``--print-fps``"
+msgstr "``--print-fps``"
+
+msgid "|release| Print the frames per second to the stdout."
+msgstr "|release| Skriv ut antalet bildrutor per sekund till standardutdata."
+
+msgid "``--single-threaded-scene``"
+msgstr "``--single-threaded-scene``"
+
+msgid ""
+"|editor| Scene tree runs in single-threaded mode. Sub-thread groups are "
+"disabled and run on the main thread."
+msgstr ""
+"|editor| Scensträdet körs i entrådat läge. Undertrådsgrupper inaktiveras och "
+"körs på huvudtråden."
+
+msgid "``--editor-pseudolocalization``"
+msgstr "``--editor-pseudolocalization``"
+
+msgid ""
+"|editor| Enable pseudolocalization for the editor and the project manager."
+msgstr ""
+"|editor| Aktivera pseudolokalisering för redigeraren och projekthanteraren."
+
+msgid "**Standalone tools**"
+msgstr "**Fristående verktyg**"
+
+msgid "``-s``, ``--script <script>``"
+msgstr "``-s``, ``--script <script>``"
+
+msgid ""
+"|extended| Run a script. ``<script>`` must be a resource path relative to "
+"the project (``myscript.gd`` will be interpreted as ``res://my_script.gd``) "
+"or an absolute filesystem path (for example, on Windows: ``C:/tmp/"
+"my_script.gd``)."
+msgstr ""
+"|extended| Kör ett skript. ``<script>`` måste vara en resurssökväg relativ "
+"till projektet (``myscript.gd`` tolkas som ``res://my_script.gd``) eller en "
+"absolut sökväg i filsystemet (till exempel i Windows: ``C:/tmp/"
+"my_script.gd``)."
+
+msgid "``--main-loop <main_loop_name>``"
+msgstr "``--main-loop <main_loop_name>``"
+
+msgid "|extended| Run a MainLoop specified by its global class name."
+msgstr "|extended| Kör en MainLoop som anges med sitt globala klassnamn."
+
+msgid "``--check-only``"
+msgstr "``--check-only``"
+
+msgid "|extended| Only parse for errors and quit (use with ``--script``)."
+msgstr ""
+"|extended| Tolka endast för att hitta fel och avsluta sedan (använd "
+"tillsammans med ``--script``)."
+
+msgid "``--import``"
+msgstr "``--import``"
+
+msgid ""
+"|editor| Starts the editor, waits for any resources to be imported, and then "
+"quits. Implies ``--editor`` and ``--quit``."
+msgstr ""
+"|editor| Startar redigeraren, väntar tills alla resurser har importerats och "
+"avslutar sedan. Implicerar ``--editor`` och ``--quit``."
+
+msgid "``--export-release <preset> <path>``"
+msgstr "``--export-release <preset> <path>``"
+
+msgid ""
+"|editor| Export the project in release mode using the given preset and "
+"output path. The preset name should match one defined in "
+"\"export_presets.cfg\". ``<path>`` should be absolute or relative to the "
+"project directory, and include the filename for the binary (e.g. \"builds/"
+"game.exe\"). The target directory must exist."
+msgstr ""
+"|editor| Exportera projektet i utgivningsläge med den angivna "
+"förinställningen och utdatasökvägen. Förinställningens namn ska motsvara ett "
+"namn som definierats i \"export_presets.cfg\". ``<path>`` ska vara absolut "
+"eller relativ till projektkatalogen och innehålla filnamnet för binärfilen "
+"(till exempel \"builds/game.exe\"). Målkatalogen måste finnas."
+
+msgid "``--export-debug <preset> <path>``"
+msgstr "``--export-debug <preset> <path>``"
+
+msgid ""
+"|editor| Like ``--export-release``, but use debug template. Implies ``--"
+"import``."
+msgstr ""
+"|editor| Som ``--export-release``, men använd felsökningsmallen. Implicerar "
+"``--import``."
+
+msgid "``--export-pack <preset> <path>``"
+msgstr "``--export-pack <preset> <path>``"
+
+msgid ""
+"|editor| Like ``--export-release``, but only export the game pack for the "
+"given preset. The ``<path>`` extension determines whether it will be in PCK "
+"or ZIP format. Implies ``--import``."
+msgstr ""
+"|editor| Som ``--export-release``, men exportera endast spelpaketet för den "
+"angivna förinställningen. Filändelsen i ``<path>`` avgör om formatet blir "
+"PCK eller ZIP. Implicerar ``--import``."
+
+msgid "``--export-patch <preset> <path>``"
+msgstr "``--export-patch <preset> <path>``"
+
+msgid ""
+"|editor| Export pack with changed files only. See ``--export-pack`` "
+"description for other considerations."
+msgstr ""
+"|editor| Exportera endast ett paket med ändrade filer. Se beskrivningen av "
+"``--export-pack`` för andra överväganden."
+
+msgid "``--patches <paths>``"
+msgstr "``--patches <paths>``"
+
+msgid ""
+"|editor| List of patches to use with ``--export-patch``. The list is comma-"
+"separated."
+msgstr ""
+"|editor| Lista över korrigeringar som ska användas med ``--export-patch``. "
+"Listan är kommaseparerad."
+
+msgid "``--install-android-build-template``"
+msgstr "``--install-android-build-template``"
+
+msgid ""
+"|editor| Install the Android build template. Used in conjunction with ``--"
+"export-release`` or ``--export-debug``."
+msgstr ""
+"|editor| Installera Android-byggmallen. Används tillsammans med ``--export-"
+"release`` eller ``--export-debug``."
+
+msgid "``--convert-3to4 [<max_file_kb>] [<max_line_size>]``"
+msgstr "``--convert-3to4 [<max_file_kb>] [<max_line_size>]``"
+
+msgid "|editor| Convert project from Godot 3.x to Godot 4.x."
+msgstr "|editor| Konvertera projektet från Godot 3.x till Godot 4.x."
+
+msgid "``--validate-conversion-3to4 [<max_file_kb>] [<max_line_size>]``"
+msgstr "``--validate-conversion-3to4 [<max_file_kb>] [<max_line_size>]``"
+
+msgid ""
+"|editor| Show what elements will be renamed when converting project from "
+"Godot 3.x to Godot 4.x."
+msgstr ""
+"|editor| Visa vilka element som kommer att byta namn när projektet "
+"konverteras från Godot 3.x till Godot 4.x."
+
+msgid "``--doctool [<path>]``"
+msgstr "``--doctool [<path>]``"
+
+msgid ""
+"|editor| Dump the engine API reference to the given ``<path>`` in XML "
+"format, merging if existing files are found."
+msgstr ""
+"|editor| Dumpa motorns API-referens till den angivna ``<path>`` i XML-format "
+"och sammanfoga om befintliga filer hittas."
+
+msgid "``--no-docbase``"
+msgstr "``--no-docbase``"
+
+msgid "|editor| Disallow dumping the base types (used with ``--doctool``)."
+msgstr ""
+"|editor| Tillåt inte dumpning av bastyperna (används med ``--doctool``)."
+
+msgid "``--gdextension-docs``"
+msgstr "``--gdextension-docs``"
+
+msgid ""
+"|editor| Rather than dumping the engine API, generate API reference from all "
+"the GDExtensions loaded in the current project (used with ``--doctool``)."
+msgstr ""
+"|editor| Generera, i stället för att dumpa motorns API, en API-referens från "
+"alla GDExtension-tillägg som har lästs in i det aktuella projektet (används "
+"med ``--doctool``)."
+
+msgid "``--gdscript-docs <path>``"
+msgstr "``--gdscript-docs <path>``"
+
+msgid ""
+"|editor| Rather than dumping the engine API, generate API reference from the "
+"inline documentation in the GDScript files found in ``<path>`` (used with "
+"``--doctool``)."
+msgstr ""
+"|editor| Generera, i stället för att dumpa motorns API, en API-referens från "
+"den infogade dokumentationen i GDScript-filerna som finns i ``<path>`` "
+"(används med ``--doctool``)."
+
+msgid "``--build-solutions``"
+msgstr "``--build-solutions``"
+
+msgid ""
+"|editor| Build the scripting solutions (e.g. for C# projects). Implies ``--"
+"editor`` and requires a valid project to edit."
+msgstr ""
+"|editor| Bygg skriptlösningarna (till exempel för C#-projekt). Implicerar "
+"``--editor`` och kräver ett giltigt projekt att redigera."
+
+msgid "``--dump-gdextension-interface``"
+msgstr "``--dump-gdextension-interface``"
+
+msgid ""
+"|editor| Generate GDExtension header file \"gdextension_interface.h\" in the "
+"current folder. This file is the base file required to implement a "
+"GDExtension."
+msgstr ""
+"|editor| Generera GDExtension-huvudfilen \"gdextension_interface.h\" i den "
+"aktuella mappen. Filen är den basfil som krävs för att implementera ett "
+"GDExtension-tillägg."
+
+msgid "``--dump-gdextension-interface-json``"
+msgstr "``--dump-gdextension-interface-json``"
+
+msgid ""
+"|editor| Generate a JSON dump of the GDExtension interface named "
+"\"gdextension_interface.json\" in the current folder."
+msgstr ""
+"|editor| Generera en JSON-dump av GDExtension-gränssnittet med namnet "
+"\"gdextension_interface.json\" i den aktuella mappen."
+
+msgid "``--dump-extension-api``"
+msgstr "``--dump-extension-api``"
+
+msgid ""
+"|editor| Generate JSON dump of the Godot API for GDExtension bindings named "
+"\"extension_api.json\" in the current folder."
+msgstr ""
+"|editor| Generera en JSON-dump av Godots API för GDExtension-bindningar med "
+"namnet \"extension_api.json\" i den aktuella mappen."
+
+msgid "``--dump-extension-api-with-docs``"
+msgstr "``--dump-extension-api-with-docs``"
+
+msgid ""
+"|editor| Generate JSON dump of the Godot API like ``--dump-extension-api``, "
+"but including documentation."
+msgstr ""
+"|editor| Generera en JSON-dump av Godot-API:t, på samma sätt som ``--dump-"
+"extension-api`` men med dokumentation."
+
+msgid "``--validate-extension-api <path>``"
+msgstr "``--validate-extension-api <path>``"
+
+msgid ""
+"|editor| Validate an extension API file dumped (with ``--dump-extension-"
+"api`` or ``--dump-extension-api-with-docs``) from a previous version of the "
+"engine to ensure API compatibility. If incompatibilities or errors are "
+"detected, the return code will be non-zero."
+msgstr ""
+"|editor| Validera en tilläggs-API-fil som dumpats (med ``--dump-extension-"
+"api`` eller ``--dump-extension-api-with-docs``) från en tidigare "
+"motorversion för att säkerställa API-kompatibilitet. Om inkompatibiliteter "
+"eller fel upptäcks blir returvärdet skilt från noll."
+
+msgid "``--benchmark``"
+msgstr "``--benchmark``"
+
+msgid "|editor| Benchmark the runtime and print it to console."
+msgstr "|editor| Mät körningstiden och skriv ut den i konsolen."
+
+msgid "``--benchmark-file <path>``"
+msgstr "``--benchmark-file <path>``"
+
+msgid ""
+"|editor| Benchmark the runtime and save it to the given file path, in JSON "
+"format. ``<path>`` should be absolute."
+msgstr ""
+"|editor| Mät körningstiden och spara den på den angivna filsökvägen i JSON-"
+"format. ``<path>`` ska vara absolut."
+
+msgid "``--test [--help]``"
+msgstr "``--test [--help]``"
+
+msgid ""
+"|editor| Run :ref:`unit tests <doc_unit_testing>` (requires compiling the "
+"engine with ``tests=yes``). Use ``--test --help`` for more information."
+msgstr ""
+"|editor| Kör :ref:`enhetstester <doc_unit_testing>` (kräver att motorn "
+"kompileras med ``tests=yes``). Använd ``--test --help`` för mer information."
+
+msgid "Path"
+msgstr "Sökväg"
+
+msgid ""
+"It is recommended to place your Godot editor binary in your ``PATH`` "
+"environment variable, so it can be executed easily from any place by typing "
+"``godot``. You can do so on Linux by placing the Godot binary in ``/usr/"
+"local/bin`` and making sure it is called ``godot`` (case-sensitive)."
+msgstr ""
+"Det rekommenderas att du placerar Godot-redigerarens binärfil i "
+"miljövariabeln ``PATH`` så att den enkelt kan köras från valfri plats genom "
+"att skriva ``godot``. På Linux kan du göra det genom att placera Godot-"
+"binärfilen i ``/usr/local/bin`` och kontrollera att den heter ``godot`` "
+"(skiftlägeskänsligt)."
+
+msgid ""
+"To achieve this on Windows or macOS easily, you can install Godot using "
+"`Scoop <https://scoop.sh>`__ (on Windows) or `Homebrew <https://brew.sh>`__ "
+"(on macOS). This will automatically make the copy of Godot installed "
+"available in the ``PATH``:"
+msgstr ""
+"För att enkelt uppnå detta på Windows eller macOS kan du installera Godot "
+"med `Scoop <https://scoop.sh>`__ (på Windows) eller `Homebrew <https://"
+"brew.sh>`__ (på macOS). Då blir den installerade kopian av Godot automatiskt "
+"tillgänglig i ``PATH``:"
+
+msgid "Setting the project path"
+msgstr "Ange projektsökvägen"
+
+msgid ""
+"Depending on where your Godot binary is located and what your current "
+"working directory is, you may need to set the path to your project for any "
+"of the following commands to work correctly."
+msgstr ""
+"Beroende på var Godot-binärfilen finns och vilken den aktuella "
+"arbetskatalogen är kan du behöva ange sökvägen till projektet för att "
+"följande kommandon ska fungera korrekt."
+
+msgid ""
+"When running the editor, this can be done by giving the path to the "
+"``project.godot`` file of your project as either the first argument, like "
+"this:"
+msgstr ""
+"När redigeraren körs kan detta göras genom att ange sökvägen till projektets "
+"``project.godot``-fil som det första argumentet, så här:"
+
+msgid "For all commands, this can be done by using the ``--path`` argument:"
+msgstr "För alla kommandon kan detta göras med argumentet ``--path``:"
+
+msgid ""
+"For example, the full command for exporting your game (as explained below) "
+"might look like this:"
+msgstr ""
+"Det fullständiga kommandot för att exportera spelet (som förklaras nedan) "
+"kan till exempel se ut så här:"
+
+msgid ""
+"When starting from a subdirectory of your project, use the ``--upwards`` "
+"argument for Godot to automatically find the ``project.godot`` file by "
+"recursively searching the parent directories."
+msgstr ""
+"När du börjar i en underkatalog till projektet använder du argumentet ``--"
+"upwards`` så att Godot automatiskt hittar filen ``project.godot`` genom att "
+"rekursivt söka i överordnade kataloger."
+
+msgid ""
+"For example, running a scene (as explained below) nested in a subdirectory "
+"might look like this when your working directory is in the same path:"
+msgstr ""
+"Att köra en scen (som förklaras nedan) som ligger i en underkatalog kan till "
+"exempel se ut så här när arbetskatalogen finns på samma sökväg:"
+
+msgid "Creating a project"
+msgstr "Skapa ett projekt"
+
+msgid ""
+"Creating a project from the command line can be done by navigating the shell "
+"to the desired place and making a ``project.godot`` file."
+msgstr ""
+"Du kan skapa ett projekt från kommandoraden genom att navigera till önskad "
+"plats i skalet och skapa en ``project.godot``-fil."
+
+msgid "The project can now be opened with Godot."
+msgstr "Projektet kan nu öppnas med Godot."
+
+msgid "Running the editor"
+msgstr "Köra redigeraren"
+
+msgid ""
+"Running the editor is done by executing Godot with the ``-e`` flag. This "
+"must be done from within the project directory or by setting the project "
+"path as explained above, otherwise the command is ignored and the Project "
+"Manager appears."
+msgstr ""
+"Du kör redigeraren genom att starta Godot med flaggan ``-e``. Detta måste "
+"göras inifrån projektkatalogen eller genom att ange projektsökvägen enligt "
+"beskrivningen ovan. Annars ignoreras kommandot och projekthanteraren visas."
+
+msgid ""
+"When passing in the full path to the ``project.godot`` file, the ``-e`` flag "
+"may be omitted."
+msgstr ""
+"När den fullständiga sökvägen till filen ``project.godot`` anges kan flaggan "
+"``-e`` utelämnas."
+
+msgid ""
+"If a scene has been created and saved, it can be edited later by running the "
+"same code with that scene as argument."
+msgstr ""
+"Om en scen har skapats och sparats kan den redigeras senare genom att köra "
+"samma kod med scenen som argument."
+
+msgid "Erasing a scene"
+msgstr "Ta bort en scen"
+
+msgid ""
+"Godot is friends with your filesystem and will not create extra metadata "
+"files. Use ``rm`` to erase a scene file. Make sure nothing references that "
+"scene. Otherwise, an error will be thrown upon opening the project."
+msgstr ""
+"Godot kommer väl överens med ditt filsystem och skapar inga extra "
+"metadatafiler. Använd ``rm`` för att ta bort en scenfil. Kontrollera att "
+"inget refererar till scenen. Annars uppstår ett fel när projektet öppnas."
+
+msgid "Running the game"
+msgstr "Köra spelet"
+
+msgid ""
+"To run the game, execute Godot within the project directory or with the "
+"project path as explained above."
+msgstr ""
+"Kör spelet genom att starta Godot inifrån projektkatalogen eller ange "
+"projektsökvägen enligt beskrivningen ovan."
+
+msgid ""
+"Note that passing in the ``project.godot`` file will always run the editor "
+"instead of running the game."
+msgstr ""
+"Observera att om du anger filen ``project.godot`` startas alltid redigeraren "
+"i stället för spelet."
+
+msgid ""
+"When a specific scene needs to be tested, pass that scene to the command "
+"line."
+msgstr "När du behöver testa en viss scen anger du scenen på kommandoraden."
+
+msgid "Debugging"
+msgstr "Felsökning"
+
+msgid ""
+"Catching errors in the command line can be a difficult task because they "
+"scroll quickly. For this, a command line debugger is provided by adding ``-"
+"d``. It works for running either the game or a single scene."
+msgstr ""
+"Det kan vara svårt att upptäcka fel på kommandoraden eftersom de snabbt "
+"rullar förbi. Lägg till ``-d`` för att använda kommandoradsfelsökaren. Den "
+"fungerar både när spelet och en enskild scen körs."
+
+msgid "Exporting"
+msgstr "Export"
+
+msgid ""
+"Exporting the project from the command line is also supported. This is "
+"especially useful for continuous integration setups."
+msgstr ""
+"Det går även att exportera projektet från kommandoraden. Det är särskilt "
+"användbart för system med kontinuerlig integrering."
+
+msgid ""
+"Using the ``--headless`` command line argument is **required** on platforms "
+"that do not have GPU access (such as continuous integration). On platforms "
+"with GPU access, ``--headless`` prevents a window from spawning while the "
+"project is exporting."
+msgstr ""
+"Kommandoradsargumentet ``--headless`` är **obligatoriskt** på plattformar "
+"som saknar åtkomst till en GPU, exempelvis system för kontinuerlig "
+"integrering. På plattformar med GPU-åtkomst förhindrar ``--headless`` att "
+"ett fönster öppnas medan projektet exporteras."
+
+msgid ""
+"The preset name must match the name of an export preset defined in the "
+"project's ``export_presets.cfg`` file. If the preset name contains spaces or "
+"special characters (such as \"Windows Desktop\"), it must be surrounded with "
+"quotes."
+msgstr ""
+"Förinställningens namn måste motsvara namnet på en exportförinställning som "
+"definieras i projektets fil ``export_presets.cfg``. Om namnet innehåller "
+"blanksteg eller specialtecken, exempelvis \"Windows Desktop\", måste det "
+"omges av citattecken."
+
+msgid ""
+"To export a debug version of the game, use the ``--export-debug`` switch "
+"instead of ``--export-release``. Their parameters and usage are the same."
+msgstr ""
+"Exportera en felsökningsversion av spelet genom att använda växeln ``--"
+"export-debug`` i stället för ``--export-release``. Parametrarna och "
+"användningen är desamma."
+
+msgid ""
+"To export only a PCK file, use the ``--export-pack`` option followed by the "
+"preset name and output path, with the file extension, instead of ``--export-"
+"release`` or ``--export-debug``. The output path extension determines the "
+"package's format, either PCK or ZIP."
+msgstr ""
+"Om du endast vill exportera en PCK-fil använder du alternativet ``--export-"
+"pack`` följt av förinställningens namn och utdatasökvägen, inklusive "
+"filändelsen, i stället för ``--export-release`` eller ``--export-debug``. "
+"Utdatasökvägens filändelse avgör paketformatet, antingen PCK eller ZIP."
+
+msgid ""
+"When specifying a relative path as the path for ``--export-release``, ``--"
+"export-debug`` or ``--export-pack``, the path will be relative to the "
+"directory containing the ``project.godot`` file, **not** relative to the "
+"current working directory."
+msgstr ""
+"När en relativ sökväg anges för ``--export-release``, ``--export-debug`` "
+"eller ``--export-pack`` är sökvägen relativ till katalogen som innehåller "
+"filen ``project.godot``, **inte** till den aktuella arbetskatalogen."
+
+msgid "Running a script"
+msgstr "Köra ett skript"
+
+msgid ""
+"It is possible to run a ``.gd`` script from the command line. This feature "
+"is especially useful in large projects, e.g. for batch conversion of assets "
+"or custom import/export."
+msgstr ""
+"Det går att köra ett ``.gd``-skript från kommandoraden. Funktionen är "
+"särskilt användbar i stora projekt, till exempel för batchkonvertering av "
+"tillgångar eller anpassad import och export."
+
+msgid "The script must inherit from ``SceneTree`` or ``MainLoop``."
+msgstr "Skriptet måste ärva från ``SceneTree`` eller ``MainLoop``."
+
+msgid "Here is an example ``sayhello.gd``, showing how it works:"
+msgstr "Här är ett exempel, ``sayhello.gd``, som visar hur det fungerar:"
+
+msgid "And how to run it:"
+msgstr "Så här kör du det:"
+
+msgid ""
+"If no ``project.godot`` exists at the path, current path is assumed to be "
+"the current working directory (unless ``--path`` is specified)."
+msgstr ""
+"Om det inte finns någon ``project.godot`` på sökvägen används den aktuella "
+"arbetskatalogen som projektsökväg, såvida inte ``--path`` har angetts."
+
+msgid ""
+"The script path will be interpreted as a resource path relative to the "
+"project, here ``res://sayhello.gd``. You can also use an absolute filesystem "
+"path instead, which is useful if the script is located outside of the "
+"project directory."
+msgstr ""
+"Skriptsökvägen tolkas som en resurssökväg relativ till projektet, i det här "
+"fallet ``res://sayhello.gd``. Du kan även använda en absolut sökväg i "
+"filsystemet, vilket är användbart om skriptet finns utanför projektkatalogen."
+
+msgid ""
+"The first line of ``sayhello.gd`` above is commonly referred to as a "
+"*shebang*. If the Godot binary is in your ``PATH`` as ``godot``, it allows "
+"you to run the script as follows in modern Linux distributions, as well as "
+"macOS:"
+msgstr ""
+"Den första raden i ``sayhello.gd`` ovan kallas vanligen en *shebang*. Om "
+"Godot-binärfilen finns i ``PATH`` under namnet ``godot`` kan du köra "
+"skriptet på följande sätt i moderna Linux-distributioner och i macOS:"
+
+msgid ""
+"If the above doesn't work in your current version of Linux or macOS, you can "
+"always have the shebang run Godot straight from where it is located as "
+"follows:"
+msgstr ""
+"Om ovanstående inte fungerar i din aktuella version av Linux eller macOS kan "
+"du i stället låta shebang-raden köra Godot direkt från den plats där "
+"binärfilen finns:"

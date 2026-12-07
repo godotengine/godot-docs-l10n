@@ -1,0 +1,2048 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Upgrading from Godot 3 to Godot 4"
+msgstr "Uppgradera från Godot 3 till Godot 4"
+
+msgid "Should I upgrade to Godot 4?"
+msgstr "Bör jag uppgradera till Godot 4?"
+
+msgid ""
+"Before beginning the upgrade process, it's worth thinking about the "
+"advantages and disadvantages that upgrading would bring to your project."
+msgstr ""
+"Innan du påbörjar uppgraderingen bör du överväga vilka fördelar och "
+"nackdelar den skulle innebära för projektet."
+
+msgid "Advantages of upgrading"
+msgstr "Fördelar med att uppgradera"
+
+msgid ""
+"Along with the `new features present in 4.0 <https://godotengine.org/article/"
+"godot-4-0-sets-sail>`__, upgrading gives the following advantages:"
+msgstr ""
+"Utöver de `nya funktionerna i 4.0 <https://godotengine.org/article/godot-4-0-"
+"sets-sail>`__ ger en uppgradering följande fördelar:"
+
+msgid ""
+"Many bugs are fixed in 4.0, but cannot be resolved in 3.x for various "
+"reasons (such as graphics API differences or backwards compatibility)."
+msgstr ""
+"Många fel har rättats i 4.0 men kan av olika skäl inte rättas i 3.x, "
+"exempelvis på grund av skillnader mellan grafik-API:er eller "
+"bakåtkompatibilitet."
+
+msgid ""
+"4.x will enjoy a longer :ref:`support period <doc_release_policy>`. Godot "
+"3.x will continue to be supported for some time after 4.0 is released, but "
+"it will eventually stop receiving support."
+msgstr ""
+"4.x får en längre :ref:`supportperiod <doc_release_policy>`. Godot 3.x "
+"fortsätter att stödjas en tid efter att 4.0 har lanserats, men stödet upphör "
+"så småningom."
+
+msgid ""
+"See :ref:`doc_docs_changelog` for a list of pages documenting new features "
+"in Godot 4.0, and :ref:`doc_list_of_features` for a list of all features in "
+"Godot."
+msgstr ""
+"I :ref:`doc_docs_changelog` finns en lista över sidor som dokumenterar nya "
+"funktioner i Godot 4.0, och i :ref:`doc_list_of_features` finns en lista "
+"över alla funktioner i Godot."
+
+msgid "Disadvantages of upgrading"
+msgstr "Nackdelar med att uppgradera"
+
+msgid ""
+"If you don't *need* any features present in Godot 4.x, you may want to stay "
+"on Godot 3.x for the following reasons:"
+msgstr ""
+"Om du inte *behöver* någon av funktionerna i Godot 4.x kan det vara bättre "
+"att stanna kvar på Godot 3.x av följande skäl:"
+
+msgid ""
+"Godot 4's baseline hardware requirements (such as memory usage) are slightly "
+"higher, both for the editor and exported projects. This was required for the "
+"implementation of some core optimizations."
+msgstr ""
+"Grundkraven på maskinvara för Godot 4, exempelvis minnesanvändningen, är "
+"något högre både för redigeraren och exporterade projekt. Det krävdes för "
+"att implementera vissa grundläggande optimeringar."
+
+msgid ""
+"Since Godot 4 includes more features than Godot 3, Godot 4's binary size for "
+"exported projects is larger. While this can be mitigated by :ref:`optimizing "
+"a build for size <doc_optimizing_for_size>`, a 4.0 build with a given set of "
+"enabled modules will remain larger compared to a 3.x build with the same "
+"modules. This can be an issue for :ref:`exporting to the Web "
+"<doc_exporting_for_web>`, as binary size directly influences how fast the "
+"engine can initialize (regardless of download speed)."
+msgstr ""
+"Eftersom Godot 4 innehåller fler funktioner än Godot 3 blir binärfilerna för "
+"exporterade projekt större. Detta kan mildras genom att :ref:`optimera ett "
+"bygge för mindre storlek <doc_optimizing_for_size>`, men ett 4.0-bygge med "
+"en viss uppsättning aktiverade moduler förblir större än ett 3.x-bygge med "
+"samma moduler. Det kan vara ett problem vid :ref:`export till webben "
+"<doc_exporting_for_web>`, eftersom binärfilens storlek direkt påverkar hur "
+"snabbt motorn kan initieras, oberoende av nedladdningshastigheten."
+
+msgid ""
+"Godot 4 does not and will not have support for GLES2 rendering. (There is "
+"still support for GLES3 rendering using the new Compatibility renderer, "
+"which means that devices without Vulkan support can still run Godot 4.)"
+msgstr ""
+"Godot 4 stöder inte och kommer inte att stödja GLES2-rendering. GLES3-"
+"rendering stöds fortfarande med den nya renderaren Compatibility, vilket "
+"innebär att enheter utan Vulkan-stöd fortfarande kan köra Godot 4."
+
+msgid ""
+"If you are targeting **very** old hardware such as Intel Sandy Bridge (2nd "
+"generation) integrated graphics, this will prevent the project from running "
+"on such hardware after upgrading. `Software OpenGL implementations <https://"
+"github.com/pal1000/mesa-dist-win>`__ can be used to bypass this limitation, "
+"but they're too slow for gaming."
+msgstr ""
+"Om du riktar projektet mot **mycket** gammal maskinvara, exempelvis "
+"integrerad Intel Sandy Bridge-grafik (andra generationen), kan projektet "
+"inte köras på den maskinvaran efter uppgraderingen. "
+"`Programvaruimplementationer av OpenGL <https://github.com/pal1000/mesa-dist-"
+"win>`__ kan användas för att kringgå begränsningen, men de är för långsamma "
+"för spel."
+
+msgid "Caveats of upgrading"
+msgstr "Att tänka på vid uppgradering"
+
+msgid ""
+"**Since Godot 4 is a complete rewrite in many aspects, some features have "
+"unfortunately been lost in the process.** Some of these features may be "
+"restored in future Godot releases:"
+msgstr ""
+"**Eftersom Godot 4 i många avseenden är en fullständig omskrivning har vissa "
+"funktioner tyvärr gått förlorade under processen.** En del av dessa "
+"funktioner kan återställas i framtida Godot-versioner:"
+
+msgid ""
+"Bullet physics was removed in favor of GodotPhysics. This only affects 3D "
+"projects that used the default physics engine (which was Bullet) and didn't "
+"manually change it to GodotPhysics. There are no plans to re-add Bullet "
+"physics in core, but a third-party add-on could be created for it thanks to "
+"GDExtension."
+msgstr ""
+"Fysikmotorn Bullet togs bort till förmån för GodotPhysics. Detta påverkar "
+"endast 3D-projekt som använde den förvalda fysikmotorn, som var Bullet, och "
+"inte manuellt bytte till GodotPhysics. Det finns inga planer på att "
+"återinföra Bullet-fysik i kärnan, men tack vare GDExtension skulle ett "
+"tillägg från tredje part kunna skapas för detta."
+
+msgid ""
+"By default, rendering in 2D is no longer performed in HDR, which means "
+"\"overbright\" modulate values have no visible effect. Since Godot 4.2, you "
+"can enable the project setting :ref:`HDR "
+"2D<class_ProjectSettings_property_rendering/viewport/hdr_2d>` to perform 2D "
+"rendering in HDR. See "
+"also :ref:`doc_environment_and_post_processing_using_glow_in_2d`."
+msgstr ""
+"Som standard utförs 2D-rendering inte längre i HDR, vilket innebär att "
+"\"överljusa\" moduleringsvärden inte har någon synlig effekt. Sedan Godot "
+"4.2 kan du aktivera projektinställningen :ref:`HDR "
+"2D<class_ProjectSettings_property_rendering/viewport/hdr_2d>` för att utföra "
+"2D-rendering i HDR. Se "
+"även :ref:`doc_environment_and_post_processing_using_glow_in_2d`."
+
+msgid ""
+"While rendering still happens in HDR in 3D when using the Forward+ or Mobile "
+"renderers, Viewports cannot return HDR data anymore. This is planned to be "
+"restored at some point in the future."
+msgstr ""
+"Även om 3D-rendering fortfarande sker i HDR när renderaren Forward+ eller "
+"Mobile används kan visningsområden inte längre returnera HDR-data. Detta är "
+"planerat att återställas någon gång i framtiden."
+
+msgid ""
+"Mono was replaced by .NET 6. This means exporting C# projects to Android, "
+"iOS and HTML5 is no longer supported for now. Exporting C# projects to "
+"desktop platforms is still supported, and as of 4.2 there's experimental "
+"support for exporting to mobile platforms. Support for exporting C# projects "
+"to more platforms will be restored in future 4.x releases as upstream "
+"support improves."
+msgstr ""
+"Mono ersattes av .NET 6. Det innebär att export av C#-projekt till Android, "
+"iOS och HTML5 för närvarande inte längre stöds. Export av C#-projekt till "
+"skrivbordsplattformar stöds fortfarande, och sedan version 4.2 finns "
+"experimentellt stöd för export till mobila plattformar. Stöd för att "
+"exportera C#-projekt till fler plattformar kommer att återställas i framtida "
+"4.x-versioner i takt med att stödet uppströms förbättras."
+
+msgid ""
+"You can find a more complete list of functional regressions by searching for "
+"`issues labeled \"regression\" but not \"bug\" on GitHub <https://github.com/"
+"godotengine/godot/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+-"
+"label%3Abug>`__."
+msgstr ""
+"En mer fullständig lista över funktionsregressioner finns genom att söka "
+"efter `ärenden märkta \"regression\" men inte \"bug\" på GitHub <https://"
+"github.com/godotengine/godot/issues?"
+"q=is%3Aissue+is%3Aopen+label%3Aregression+-label%3Abug>`__."
+
+msgid "Preparing before the upgrade (optional)"
+msgstr "Förberedelser före uppgraderingen (valfritt)"
+
+msgid ""
+"If you want to be ready to upgrade to Godot 4 in the future, consider "
+"using :ref:`class_Tweener` and the :ref:`class_Time` singleton in your "
+"project. These classes are both available in Godot 3.5 and later."
+msgstr ""
+"Om du vill förbereda projektet för en framtida uppgradering till Godot 4 bör "
+"du överväga att använda :ref:`class_Tweener` och "
+"singletonen :ref:`class_Time`. Båda klasserna finns i Godot 3.5 och senare."
+
+msgid ""
+"This way, you won't be relying on the deprecated Tween node and OS time "
+"functions, both of which are removed in Godot 4.0."
+msgstr ""
+"På så sätt blir du inte beroende av den föråldrade Tween-noden och OS-"
+"funktionerna för tid, som båda har tagits bort i Godot 4.0."
+
+msgid ""
+"It's also a good idea to rename external shaders so that their extension is "
+"``.gdshader`` instead of ``.shader``. Godot 3.x supports both extensions, "
+"but only ``.gdshader`` is supported in Godot 4.0."
+msgstr ""
+"Det är också lämpligt att byta namn på externa shaderfiler så att de "
+"använder filändelsen ``.gdshader`` i stället för ``.shader``. Godot 3.x "
+"stöder båda filändelserna, men i Godot 4.0 stöds endast ``.gdshader``."
+
+msgid "Running the project upgrade tool"
+msgstr "Köra verktyget för projektuppgradering"
+
+msgid ""
+"**Make a full backup of your project** before upgrading! The project upgrade "
+"tool will *not* perform any backups of the project that is being upgraded."
+msgstr ""
+"**Gör en fullständig säkerhetskopia av projektet** före uppgraderingen! "
+"Verktyget för projektuppgradering skapar *inga* säkerhetskopior av projektet "
+"som uppgraderas."
+
+msgid ""
+"You can backup a project by using version control, or by copying the project "
+"folder to another location."
+msgstr ""
+"Du kan säkerhetskopiera ett projekt med versionshantering eller genom att "
+"kopiera projektmappen till en annan plats."
+
+msgid "Using the Project Manager"
+msgstr "Använda projekthanteraren"
+
+msgid "To use the project upgrade tool:"
+msgstr "Så använder du verktyget för projektuppgradering:"
+
+msgid "Open the Godot 4 Project Manager."
+msgstr "Öppna projekthanteraren i Godot 4."
+
+msgid ""
+"Import the Godot 3.x project using the **Import** button, or use the "
+"**Scan** button to find the project within a folder."
+msgstr ""
+"Importera Godot 3.x-projektet med knappen **Importera**, eller använd "
+"knappen **Sök igenom** för att hitta projektet i en mapp."
+
+msgid ""
+"Double-click the imported project (or select the project then choose "
+"**Edit**)."
+msgstr ""
+"Dubbelklicka på det importerade projektet, eller markera projektet och välj "
+"**Redigera**."
+
+msgid ""
+"You will see a dialog appearing with two options: **Convert project.godot "
+"Only** and **Convert Full Project**. After ensuring your project is backed "
+"up (see the above warning), choose **Convert Full Project**. **Convert "
+"project.godot Only** is intended to be used for advanced use cases *only*, "
+"in case the conversion tool fails."
+msgstr ""
+"En dialogruta visas med två alternativ: **Konvertera endast project.godot** "
+"och **Konvertera hela projektet**. När du har kontrollerat att projektet är "
+"säkerhetskopierat (se varningen ovan) väljer du **Konvertera hela "
+"projektet**. **Konvertera endast project.godot** är avsett *endast* för "
+"avancerade användningsfall, om konverteringsverktyget misslyckas."
+
+msgid ""
+"Wait until the project conversion process finishes. This can take up to a "
+"few minutes for large projects with lots of scenes."
+msgstr ""
+"Vänta tills projektkonverteringen är klar. För stora projekt med många "
+"scener kan detta ta upp till några minuter."
+
+msgid ""
+"When the Project Manager interface becomes available again, double-click the "
+"project (or select the project then choose **Edit**) to open it in the "
+"editor."
+msgstr ""
+"När projekthanterarens gränssnitt blir tillgängligt igen dubbelklickar du på "
+"projektet, eller markerar det och väljer **Redigera**, för att öppna det i "
+"redigeraren."
+
+msgid ""
+"If you hit conversion issues due to some project files being too large or "
+"long, you can use the command line to upgrade the project (see below). This "
+"will allow you to override the converter's size limits."
+msgstr ""
+"Om konverteringen misslyckas på grund av att vissa projektfiler är för stora "
+"eller har för långa rader kan du uppgradera projektet från kommandoraden (se "
+"nedan). Då kan du åsidosätta konverterarens storleksgränser."
+
+msgid "Using the command line"
+msgstr "Använda kommandoraden"
+
+msgid ""
+"To use the project upgrade tool from the :ref:`command line "
+"<doc_command_line_tutorial>`, it's recommended to validate the project "
+"conversion by running the Godot editor binary with the following arguments:"
+msgstr ""
+"För att använda verktyget för projektuppgradering från :ref:`kommandoraden "
+"<doc_command_line_tutorial>` rekommenderas att du först validerar "
+"projektkonverteringen genom att köra Godot-redigerarens binärfil med "
+"följande argument:"
+
+msgid ""
+"If the list of planned upgrades looks good to you, run the following command "
+"on the Godot editor binary to upgrade project files:"
+msgstr ""
+"Om listan över planerade uppgraderingar ser korrekt ut kör du följande "
+"kommando med Godot-redigerarens binärfil för att uppgradera projektfilerna:"
+
+msgid ""
+"``[<max_file_kb>]`` and ``[<max_line_size>]`` are *optional* arguments to "
+"specify the maximum size of files to be converted (in kilobytes and lines). "
+"The default limits are 4 MB and 100,000 lines respectively. If a file hits "
+"either of those limits, it will not be upgraded by the project converter. "
+"This is useful to prevent large resources from slowing down the upgrade to a "
+"crawl."
+msgstr ""
+"``[<max_file_kb>]`` och ``[<max_line_size>]`` är *valfria* argument som "
+"anger den största tillåtna storleken för filer som ska konverteras, i "
+"kilobyte respektive rader. Standardgränserna är 4 MB och 100 000 rader. Om "
+"en fil når någon av gränserna uppgraderas den inte av projektkonverteraren. "
+"Detta förhindrar att stora resurser gör uppgraderingen extremt långsam."
+
+msgid ""
+"If you still want large files to be converted by the project upgrade tool, "
+"increase the size limits when running the project upgrade tool. For example, "
+"running the Godot editor binary with those arguments increases both limits "
+"by a 10× factor:"
+msgstr ""
+"Om du ändå vill att stora filer ska konverteras av verktyget för "
+"projektuppgradering höjer du storleksgränserna när verktyget körs. Om Godot-"
+"redigerarens binärfil exempelvis körs med följande argument ökas båda "
+"gränserna med en faktor 10:"
+
+msgid ""
+"Only Godot 3.0 and later projects can be upgraded using the project "
+"conversion tool found in the Godot 4 editor."
+msgstr ""
+"Endast projekt från Godot 3.0 och senare kan uppgraderas med "
+"projektkonverteringsverktyget i Godot 4-redigeraren."
+
+msgid ""
+"It's recommended to ensure that your project is up-to-date with the latest "
+"3.x stable release before running the project upgrade tool."
+msgstr ""
+"Det rekommenderas att projektet är uppdaterat till den senaste stabila 3.x-"
+"versionen innan verktyget för projektuppgradering körs."
+
+msgid "Fixing the project after running the project upgrade tool"
+msgstr "Rätta projektet efter att verktyget för projektuppgradering har körts"
+
+msgid ""
+"After upgrading the project, you may notice that certain things don't look "
+"as they should. Scripts will likely contain various errors as well (possibly "
+"hundreds in large projects). This is because the project upgrade tool cannot "
+"cater to all situations. Therefore, a large part of the upgrade process "
+"remains manual."
+msgstr ""
+"Efter uppgraderingen kan du märka att vissa delar inte ser ut som de ska. "
+"Skripten innehåller sannolikt också olika fel, möjligen hundratals i stora "
+"projekt. Det beror på att verktyget för projektuppgradering inte kan hantera "
+"alla situationer. En stor del av uppgraderingsprocessen måste därför "
+"fortfarande göras manuellt."
+
+msgid "Automatically renamed nodes and resources"
+msgstr "Automatiskt namnändrade noder och resurser"
+
+msgid ""
+"The list below refers to nodes which were simply renamed for consistency or "
+"clarity in Godot 4.0. The project upgrade tool renames them automatically in "
+"your scripts."
+msgstr ""
+"Listan nedan avser noder som endast bytte namn för ökad konsekvens eller "
+"tydlighet i Godot 4.0. Verktyget för projektuppgradering byter automatiskt "
+"namn på dem i skripten."
+
+msgid ""
+"One noteworthy set of renames is 3D nodes, which all got a ``3D`` suffix "
+"added for consistency with their 2D counterparts. For example, ``Area`` is "
+"now ``Area3D``."
+msgstr ""
+"En särskilt märkbar grupp namnändringar gäller 3D-noder, som alla fick "
+"suffixet ``3D`` för att överensstämma med sina 2D-motsvarigheter. Exempelvis "
+"heter ``Area`` numera ``Area3D``."
+
+msgid ""
+"For ease of searching, this table lists all nodes and resources that were "
+"renamed and are automatically converted, excluding the ones which only "
+"involved adding a ``3D`` suffix to the old name:"
+msgstr ""
+"För att underlätta sökning visar tabellen alla noder och resurser som bytte "
+"namn och konverteras automatiskt, med undantag för dem där den enda "
+"ändringen var att suffixet ``3D`` lades till i det gamla namnet:"
+
+msgid "Old name (Godot 3.x)"
+msgstr "Gammalt namn (Godot 3.x)"
+
+msgid "New name (Godot 4)"
+msgstr "Nytt namn (Godot 4)"
+
+msgid "AnimatedSprite"
+msgstr "AnimatedSprite"
+
+msgid "AnimatedSprite2D"
+msgstr "AnimatedSprite2D"
+
+msgid "ARVRCamera"
+msgstr "ARVRCamera"
+
+msgid "XRCamera3D"
+msgstr "XRCamera3D"
+
+msgid "ARVRController"
+msgstr "ARVRController"
+
+msgid "XRController3D"
+msgstr "XRController3D"
+
+msgid "ARVRAnchor"
+msgstr "ARVRAnchor"
+
+msgid "XRAnchor3D"
+msgstr "XRAnchor3D"
+
+msgid "ARVRInterface"
+msgstr "ARVRInterface"
+
+msgid "XRInterface"
+msgstr "XRInterface"
+
+msgid "ARVROrigin"
+msgstr "ARVROrigin"
+
+msgid "XROrigin3D"
+msgstr "XROrigin3D"
+
+msgid "ARVRPositionalTracker"
+msgstr "ARVRPositionalTracker"
+
+msgid "XRPositionalTracker"
+msgstr "XRPositionalTracker"
+
+msgid "ARVRServer"
+msgstr "ARVRServer"
+
+msgid "XRServer"
+msgstr "XRServer"
+
+msgid "BoxShape"
+msgstr "BoxShape"
+
+msgid "BoxShape3D"
+msgstr "BoxShape3D"
+
+msgid "CapsuleShape"
+msgstr "CapsuleShape"
+
+msgid "CapsuleShape3D"
+msgstr "CapsuleShape3D"
+
+msgid "CubeMesh"
+msgstr "CubeMesh"
+
+msgid "BoxMesh"
+msgstr "BoxMesh"
+
+msgid "EditorSpatialGizmo"
+msgstr "EditorSpatialGizmo"
+
+msgid "EditorNode3DGizmo"
+msgstr "EditorNode3DGizmo"
+
+msgid "EditorSpatialGizmoPlugin"
+msgstr "EditorSpatialGizmoPlugin"
+
+msgid "EditorNode3DGizmoPlugin"
+msgstr "EditorNode3DGizmoPlugin"
+
+msgid "GIProbe"
+msgstr "GIProbe"
+
+msgid "VoxelGI"
+msgstr "VoxelGI"
+
+msgid "GIProbeData"
+msgstr "GIProbeData"
+
+msgid "VoxelGIData"
+msgstr "VoxelGIData"
+
+msgid "GradientTexture"
+msgstr "GradientTexture"
+
+msgid "GradientTexture1D"
+msgstr "GradientTexture1D"
+
+msgid "KinematicBody"
+msgstr "KinematicBody"
+
+msgid "CharacterBody3D"
+msgstr "CharacterBody3D"
+
+msgid "KinematicBody2D"
+msgstr "KinematicBody2D"
+
+msgid "CharacterBody2D"
+msgstr "CharacterBody2D"
+
+msgid "Light2D"
+msgstr "Light2D"
+
+msgid "PointLight2D"
+msgstr "PointLight2D"
+
+msgid "LineShape2D"
+msgstr "LineShape2D"
+
+msgid "WorldBoundaryShape2D"
+msgstr "WorldBoundaryShape2D"
+
+msgid "Listener"
+msgstr "Listener"
+
+msgid "AudioListener3D"
+msgstr "AudioListener3D"
+
+msgid "NavigationMeshInstance"
+msgstr "NavigationMeshInstance"
+
+msgid "NavigationRegion3D"
+msgstr "NavigationRegion3D"
+
+msgid "NavigationPolygonInstance"
+msgstr "NavigationPolygonInstance"
+
+msgid "NavigationRegion2D"
+msgstr "NavigationRegion2D"
+
+msgid "Navigation2DServer"
+msgstr "Navigation2DServer"
+
+msgid "NavigationServer2D"
+msgstr "NavigationServer2D"
+
+msgid "PanoramaSky"
+msgstr "PanoramaSky"
+
+msgid "Sky"
+msgstr "Himmel"
+
+msgid "Particles"
+msgstr "Partiklar"
+
+msgid "GPUParticles3D"
+msgstr "GPUParticles3D"
+
+msgid "Particles2D"
+msgstr "Particles2D"
+
+msgid "GPUParticles2D"
+msgstr "GPUParticles2D"
+
+msgid "ParticlesMaterial"
+msgstr "ParticlesMaterial"
+
+msgid "ParticleProcessMaterial"
+msgstr "ParticleProcessMaterial"
+
+msgid "Physics2DDirectBodyState"
+msgstr "Physics2DDirectBodyState"
+
+msgid "PhysicsDirectBodyState2D"
+msgstr "PhysicsDirectBodyState2D"
+
+msgid "Physics2DDirectSpaceState"
+msgstr "Physics2DDirectSpaceState"
+
+msgid "PhysicsDirectSpaceState2D"
+msgstr "PhysicsDirectSpaceState2D"
+
+msgid "Physics2DServer"
+msgstr "Physics2DServer"
+
+msgid "PhysicsServer2D"
+msgstr "PhysicsServer2D"
+
+msgid "Physics2DShapeQueryParameters"
+msgstr "Physics2DShapeQueryParameters"
+
+msgid "PhysicsShapeQueryParameters2D"
+msgstr "PhysicsShapeQueryParameters2D"
+
+msgid "Physics2DTestMotionResult"
+msgstr "Physics2DTestMotionResult"
+
+msgid "PhysicsTestMotionResult2D"
+msgstr "PhysicsTestMotionResult2D"
+
+msgid "PlaneShape"
+msgstr "PlaneShape"
+
+msgid "WorldBoundaryShape3D"
+msgstr "WorldBoundaryShape3D"
+
+msgid "Position2D"
+msgstr "Position2D"
+
+msgid "Marker2D"
+msgstr "Marker2D"
+
+msgid "Position3D"
+msgstr "Position3D"
+
+msgid "Marker3D"
+msgstr "Marker3D"
+
+msgid "ProceduralSky"
+msgstr "ProceduralSky"
+
+msgid "RayShape"
+msgstr "RayShape"
+
+msgid "SeparationRayShape3D"
+msgstr "SeparationRayShape3D"
+
+msgid "RayShape2D"
+msgstr "RayShape2D"
+
+msgid "SeparationRayShape2D"
+msgstr "SeparationRayShape2D"
+
+msgid "ShortCut"
+msgstr "ShortCut"
+
+msgid "Shortcut"
+msgstr "Genväg"
+
+msgid "Spatial"
+msgstr "Spatial"
+
+msgid "Node3D"
+msgstr "Node3D"
+
+msgid "SpatialGizmo"
+msgstr "SpatialGizmo"
+
+msgid "Node3DGizmo"
+msgstr "Node3DGizmo"
+
+msgid "SpatialMaterial"
+msgstr "SpatialMaterial"
+
+msgid "StandardMaterial3D"
+msgstr "StandardMaterial3D"
+
+msgid "Sprite"
+msgstr "Sprite"
+
+msgid "Sprite2D"
+msgstr "Sprite2D"
+
+msgid "StreamTexture"
+msgstr "StreamTexture"
+
+msgid "CompressedTexture2D"
+msgstr "CompressedTexture2D"
+
+msgid "TextureProgress"
+msgstr "TextureProgress"
+
+msgid "TextureProgressBar"
+msgstr "TextureProgressBar"
+
+msgid "VideoPlayer"
+msgstr "VideoPlayer"
+
+msgid "VideoStreamPlayer"
+msgstr "VideoStreamPlayer"
+
+msgid "ViewportContainer"
+msgstr "ViewportContainer"
+
+msgid "SubViewportContainer"
+msgstr "SubViewportContainer"
+
+msgid "Viewport"
+msgstr "Viewport"
+
+msgid "SubViewport"
+msgstr "SubViewport"
+
+msgid "VisibilityEnabler"
+msgstr "VisibilityEnabler"
+
+msgid "VisibleOnScreenEnabler3D"
+msgstr "VisibleOnScreenEnabler3D"
+
+msgid "VisibilityNotifier"
+msgstr "VisibilityNotifier"
+
+msgid "VisibleOnScreenNotifier3D"
+msgstr "VisibleOnScreenNotifier3D"
+
+msgid "VisibilityNotifier2D"
+msgstr "VisibilityNotifier2D"
+
+msgid "VisibleOnScreenNotifier2D"
+msgstr "VisibleOnScreenNotifier2D"
+
+msgid "VisibilityNotifier3D"
+msgstr "VisibilityNotifier3D"
+
+msgid "VisualServer"
+msgstr "VisualServer"
+
+msgid "RenderingServer"
+msgstr "RenderingServer"
+
+msgid "VisualShaderNodeScalarConstant"
+msgstr "VisualShaderNodeScalarConstant"
+
+msgid "VisualShaderNodeFloatConstant"
+msgstr "VisualShaderNodeFloatConstant"
+
+msgid "VisualShaderNodeScalarFunc"
+msgstr "VisualShaderNodeScalarFunc"
+
+msgid "VisualShaderNodeFloatFunc"
+msgstr "VisualShaderNodeFloatFunc"
+
+msgid "VisualShaderNodeScalarOp"
+msgstr "VisualShaderNodeScalarOp"
+
+msgid "VisualShaderNodeFloatOp"
+msgstr "VisualShaderNodeFloatOp"
+
+msgid "VisualShaderNodeScalarClamp"
+msgstr "VisualShaderNodeScalarClamp"
+
+msgid "VisualShaderNodeClamp"
+msgstr "VisualShaderNodeClamp"
+
+msgid "VisualShaderNodeVectorClamp"
+msgstr "VisualShaderNodeVectorClamp"
+
+msgid "VisualShaderNodeScalarInterp"
+msgstr "VisualShaderNodeScalarInterp"
+
+msgid "VisualShaderNodeMix"
+msgstr "VisualShaderNodeMix"
+
+msgid "VisualShaderNodeVectorInterp"
+msgstr "VisualShaderNodeVectorInterp"
+
+msgid "VisualShaderNodeVectorScalarMix"
+msgstr "VisualShaderNodeVectorScalarMix"
+
+msgid "VisualShaderNodeScalarSmoothStep"
+msgstr "VisualShaderNodeScalarSmoothStep"
+
+msgid "VisualShaderNodeSmoothStep"
+msgstr "VisualShaderNodeSmoothStep"
+
+msgid "VisualShaderNodeVectorSmoothStep"
+msgstr "VisualShaderNodeVectorSmoothStep"
+
+msgid "VisualShaderNodeVectorScalarSmoothStep"
+msgstr "VisualShaderNodeVectorScalarSmoothStep"
+
+msgid "VisualShaderNodeVectorScalarStep"
+msgstr "VisualShaderNodeVectorScalarStep"
+
+msgid "VisualShaderNodeStep"
+msgstr "VisualShaderNodeStep"
+
+msgid "VisualShaderNodeScalarSwitch"
+msgstr "VisualShaderNodeScalarSwitch"
+
+msgid "VisualShaderNodeSwitch"
+msgstr "VisualShaderNodeSwitch"
+
+msgid "VisualShaderNodeScalarTransformMult"
+msgstr "VisualShaderNodeScalarTransformMult"
+
+msgid "VisualShaderNodeTransformOp"
+msgstr "VisualShaderNodeTransformOp"
+
+msgid "VisualShaderNodeScalarDerivativeFunc"
+msgstr "VisualShaderNodeScalarDerivativeFunc"
+
+msgid "VisualShaderNodeDerivativeFunc"
+msgstr "VisualShaderNodeDerivativeFunc"
+
+msgid "VisualShaderNodeVectorDerivativeFunc"
+msgstr "VisualShaderNodeVectorDerivativeFunc"
+
+msgid "VisualShaderNodeBooleanUniform"
+msgstr "VisualShaderNodeBooleanUniform"
+
+msgid "VisualShaderNodeBooleanParameter"
+msgstr "VisualShaderNodeBooleanParameter"
+
+msgid "VisualShaderNodeColorUniform"
+msgstr "VisualShaderNodeColorUniform"
+
+msgid "VisualShaderNodeColorParameter"
+msgstr "VisualShaderNodeColorParameter"
+
+msgid "VisualShaderNodeScalarUniform"
+msgstr "VisualShaderNodeScalarUniform"
+
+msgid "VisualShaderNodeFloatParameter"
+msgstr "VisualShaderNodeFloatParameter"
+
+msgid "VisualShaderNodeCubeMapUniform"
+msgstr "VisualShaderNodeCubeMapUniform"
+
+msgid "VisualShaderNodeCubeMapParameter"
+msgstr "VisualShaderNodeCubeMapParameter"
+
+msgid "VisualShaderNodeTextureUniform"
+msgstr "VisualShaderNodeTextureUniform"
+
+msgid "VisualShaderNodeTexture2DParameter"
+msgstr "VisualShaderNodeTexture2DParameter"
+
+msgid "VisualShaderNodeTextureUniformTriplanar"
+msgstr "VisualShaderNodeTextureUniformTriplanar"
+
+msgid "VisualShaderNodeTextureParameterTriplanar"
+msgstr "VisualShaderNodeTextureParameterTriplanar"
+
+msgid "VisualShaderNodeTransformUniform"
+msgstr "VisualShaderNodeTransformUniform"
+
+msgid "VisualShaderNodeTransformParameter"
+msgstr "VisualShaderNodeTransformParameter"
+
+msgid "VisualShaderNodeVec3Uniform"
+msgstr "VisualShaderNodeVec3Uniform"
+
+msgid "VisualShaderNodeVec3Parameter"
+msgstr "VisualShaderNodeVec3Parameter"
+
+msgid "VisualShaderNodeUniform"
+msgstr "VisualShaderNodeUniform"
+
+msgid "VisualShaderNodeParameter"
+msgstr "VisualShaderNodeParameter"
+
+msgid "VisualShaderNodeUniformRef"
+msgstr "VisualShaderNodeUniformRef"
+
+msgid "VisualShaderNodeParameterRef"
+msgstr "VisualShaderNodeParameterRef"
+
+msgid "Manually renaming methods, properties, signals and constants"
+msgstr "Byta namn på metoder, egenskaper, signaler och konstanter manuellt"
+
+msgid ""
+"Due to how the project upgrade tool works, not all :abbr:`API (Application "
+"Programming Interface)` renames can be performed automatically. The list "
+"below contains all renames that must be performed manually using the script "
+"editor."
+msgstr ""
+"På grund av hur verktyget för projektuppgradering fungerar kan inte alla "
+"namnändringar i :abbr:`API:t (Application Programming Interface)` utföras "
+"automatiskt. Listan nedan innehåller alla namnändringar som måste göras "
+"manuellt med skriptredigeraren."
+
+msgid ""
+"If you cannot find a node or resource in the list below, refer to the above "
+"table to find its new name."
+msgstr ""
+"Om du inte hittar en nod eller resurs i listan nedan kan du hitta dess nya "
+"namn i tabellen ovan."
+
+msgid ""
+"You can use the **Replace in Files** dialog to speed up replacement by "
+"pressing :kbd:`Ctrl + Shift + R` while the script editor is open. However, "
+"be careful as the Replace in Files dialog doesn't offer any way to undo a "
+"replacement. Use version control to commit your upgrade work regularly. "
+"Command line tools such as `sd <https://github.com/chmln/sd>`__ can also be "
+"used if you need something more flexible than the editor's Replace in Files "
+"dialog."
+msgstr ""
+"Du kan påskynda ersättningen med dialogrutan **Ersätt i filer** genom att "
+"trycka på :kbd:`Ctrl + Shift + R` när skriptredigeraren är öppen. Var dock "
+"försiktig, eftersom ersättningar som görs med dialogrutan inte kan ångras. "
+"Använd versionshantering och lägg regelbundet in uppgraderingsarbetet där. "
+"Kommandoradsverktyg som `sd <https://github.com/chmln/sd>`__ kan också "
+"användas om du behöver något flexiblare än redigerarens dialogruta Ersätt i "
+"filer."
+
+msgid ""
+"If using C#, remember to search for outdated API usage with PascalCase "
+"notation in the project (and perform the replacement with PascalCase "
+"notation)."
+msgstr ""
+"Om du använder C# bör du komma ihåg att söka efter föråldrad API-användning "
+"skriven i PascalCase i projektet och även utföra ersättningen i PascalCase."
+
+msgid "**Methods**"
+msgstr "**Metoder**"
+
+msgid ""
+"File and Directory classes were replaced by :ref:`class_FileAccess` "
+"and :ref:`class_DirAccess`, which have an entirely different API. Several "
+"methods are now static, which means you can call them directly on FileAccess "
+"or DirAccess without having to create an instance of that class."
+msgstr ""
+"Klasserna File och Directory ersattes av :ref:`class_FileAccess` "
+"och :ref:`class_DirAccess`, vars API:er är helt annorlunda. Flera metoder är "
+"nu statiska, vilket innebär att du kan anropa dem direkt på FileAccess eller "
+"DirAccess utan att skapa en instans av klassen."
+
+msgid ""
+"Screen and window-related methods from the :ref:`class_OS` singleton (such "
+"as ``OS.get_screen_size()``) were moved to the :ref:`class_DisplayServer` "
+"singleton. Method naming was also changed to use the ``DisplayServer."
+"<object>_<get/set>_property()`` form instead. For example, "
+"``OS.get_screen_size()`` becomes ``DisplayServer.screen_get_size()``."
+msgstr ""
+"Skärm- och fönsterrelaterade metoder från singletonen :ref:`class_OS`, "
+"exempelvis ``OS.get_screen_size()``, flyttades till "
+"singletonen :ref:`class_DisplayServer`. Metodnamnen ändrades också till "
+"formen ``DisplayServer.<object>_<get/set>_property()``. Exempelvis blir "
+"``OS.get_screen_size()`` i stället ``DisplayServer.screen_get_size()``."
+
+msgid ""
+"Time and date methods from the :ref:`class_OS` singleton were moved to "
+"the :ref:`class_Time` singleton. (The Time singleton is also available in "
+"Godot 3.5 and later.)"
+msgstr ""
+"Tid- och datummetoder från singletonen :ref:`class_OS` flyttades till "
+"singletonen :ref:`class_Time`. Singletonen Time finns även i Godot 3.5 och "
+"senare."
+
+msgid ""
+"You may have to replace some ``instance()`` calls with ``instantiate()``. "
+"The converter *should* handle this automatically, but this relies on custom "
+"code that may not work in 100% of situations."
+msgstr ""
+"Du kan behöva ersätta vissa anrop till ``instance()`` med ``instantiate()``. "
+"Konverteraren *bör* hantera detta automatiskt, men den använder anpassad kod "
+"som kanske inte fungerar i alla situationer."
+
+msgid "AcceptDialog's ``set_autowrap()`` is now ``set_autowrap_mode()``."
+msgstr ""
+"Metoden ``set_autowrap()`` i AcceptDialog heter nu ``set_autowrap_mode()``."
+
+msgid ""
+"AnimationNode's ``process()`` is now ``_process()`` (note the leading "
+"underscore, which denotes a virtual method)."
+msgstr ""
+"Metoden ``process()`` i AnimationNode heter nu ``_process()``. Observera det "
+"inledande understrecket, som anger en virtuell metod."
+
+msgid ""
+"AnimationPlayer's ``add_animation()`` is now ``add_animation_library()`` and "
+"now uses an :ref:`class_AnimationLibrary`."
+msgstr ""
+"Metoden ``add_animation()`` i AnimationPlayer heter nu "
+"``add_animation_library()`` och använder en :ref:`class_AnimationLibrary`."
+
+msgid ""
+"AnimationTree's ``set_process_mode()`` is now ``set_process_callback()``."
+msgstr ""
+"Metoden ``set_process_mode()`` i AnimationTree heter nu "
+"``set_process_callback()``."
+
+msgid "Array's ``empty()`` is now ``is_empty()``."
+msgstr "Metoden ``empty()`` i Array heter nu ``is_empty()``."
+
+msgid "Array's ``invert()`` is now ``reverse()``."
+msgstr "Metoden ``invert()`` i Array heter nu ``reverse()``."
+
+msgid "Array's ``remove()`` is now ``remove_at()``."
+msgstr "Metoden ``remove()`` i Array heter nu ``remove_at()``."
+
+msgid "AStar2D and AStar3D's ``get_points()`` is now ``get_points_id()``."
+msgstr ""
+"Metoden ``get_points()`` i AStar2D och AStar3D heter nu ``get_points_id()``."
+
+msgid "BaseButton's ``set_event()`` is now ``set_shortcut()``."
+msgstr "Metoden ``set_event()`` i BaseButton heter nu ``set_shortcut()``."
+
+msgid "Camera2D's ``get_h_offset()`` is now ``get_drag_horizontal_offset()``."
+msgstr ""
+"Metoden ``get_h_offset()`` i Camera2D heter nu "
+"``get_drag_horizontal_offset()``."
+
+msgid "Camera2D's ``get_v_offset()`` is now ``get_drag_vertical_offset()``."
+msgstr ""
+"Metoden ``get_v_offset()`` i Camera2D heter nu "
+"``get_drag_vertical_offset()``."
+
+msgid "Camera2D's ``set_h_offset()`` is now ``set_drag_horizontal_offset()``."
+msgstr ""
+"Metoden ``set_h_offset()`` i Camera2D heter nu "
+"``set_drag_horizontal_offset()``."
+
+msgid "Camera2D's ``set_v_offset()`` is now ``set_drag_vertical_offset()``."
+msgstr ""
+"Metoden ``set_v_offset()`` i Camera2D heter nu "
+"``set_drag_vertical_offset()``."
+
+msgid "CanvasItem's ``raise()`` is now ``move_to_front()``."
+msgstr "Metoden ``raise()`` i CanvasItem heter nu ``move_to_front()``."
+
+msgid "CanvasItem's ``update()`` is now ``queue_redraw()``."
+msgstr "Metoden ``update()`` i CanvasItem heter nu ``queue_redraw()``."
+
+msgid "Control's ``get_stylebox()`` is now ``get_theme_stylebox()``."
+msgstr ""
+"Metoden ``get_stylebox()`` i Control heter nu ``get_theme_stylebox()``."
+
+msgid "Control's ``set_tooltip()`` is now ``set_tooltip_text()``."
+msgstr "Metoden ``set_tooltip()`` i Control heter nu ``set_tooltip_text()``."
+
+msgid ""
+"EditorNode3DGizmoPlugin's ``create_gizmo()`` is now ``_create_gizmo()`` "
+"(note the leading underscore, which denotes a virtual method)."
+msgstr ""
+"Metoden ``create_gizmo()`` i EditorNode3DGizmoPlugin heter nu "
+"``_create_gizmo()``. Observera det inledande understrecket, som anger en "
+"virtuell metod."
+
+msgid "ENetMultiplayerPeer's ``get_peer_port()`` is now ``get_peer()``."
+msgstr ""
+"Metoden ``get_peer_port()`` i ENetMultiplayerPeer heter nu ``get_peer()``."
+
+msgid "FileDialog's ``get_mode()`` is now ``get_file_mode()``."
+msgstr "Metoden ``get_mode()`` i FileDialog heter nu ``get_file_mode()``."
+
+msgid "FileDialog's ``set_mode()`` is now ``set_file_mode()``."
+msgstr "Metoden ``set_mode()`` i FileDialog heter nu ``set_file_mode()``."
+
+msgid "GraphNode's ``get_offset()`` is now ``get_position_offset()``."
+msgstr ""
+"Metoden ``get_offset()`` i GraphNode heter nu ``get_position_offset()``."
+
+msgid "GridMap's ``map_to_world()`` is now ``map_to_local()``."
+msgstr "Metoden ``map_to_world()`` i GridMap heter nu ``map_to_local()``."
+
+msgid "GridMap's ``world_to_map()`` is now ``local_to_map()``."
+msgstr "Metoden ``world_to_map()`` i GridMap heter nu ``local_to_map()``."
+
+msgid "Image's ``get_rect()`` is now ``get_region()``."
+msgstr "Metoden ``get_rect()`` i Image heter nu ``get_region()``."
+
+msgid "ImmediateGeometry's ``set_normal()`` is now ``surface_set_normal()``."
+msgstr ""
+"Metoden ``set_normal()`` i ImmediateGeometry heter nu "
+"``surface_set_normal()``."
+
+msgid "ImmediateMesh's ``set_color()`` is now ``surface_set_color()``."
+msgstr ""
+"Metoden ``set_color()`` i ImmediateMesh heter nu ``surface_set_color()``."
+
+msgid "ImmediateMesh's ``set_uv()`` is now ``surface_set_uv()``."
+msgstr "Metoden ``set_uv()`` i ImmediateMesh heter nu ``surface_set_uv()``."
+
+msgid "ItemList's ``get_v_scroll()`` is now ``get_v_scroll_bar()``."
+msgstr "Metoden ``get_v_scroll()`` i ItemList heter nu ``get_v_scroll_bar()``."
+
+msgid ""
+"MultiPlayerAPI's ``get_network_connected_peers()`` is now ``get_peers()``."
+msgstr ""
+"Metoden ``get_network_connected_peers()`` i MultiPlayerAPI heter nu "
+"``get_peers()``."
+
+msgid "MultiPlayerAPI's ``get_network_peer()`` is now ``get_peer()``."
+msgstr ""
+"Metoden ``get_network_peer()`` i MultiPlayerAPI heter nu ``get_peer()``."
+
+msgid ""
+"MultiPlayerAPI's ``get_network_unique_id()`` is now ``get_unique_id()``."
+msgstr ""
+"Metoden ``get_network_unique_id()`` i MultiPlayerAPI heter nu "
+"``get_unique_id()``."
+
+msgid ""
+"MultiPlayerAPI's ``has_network_peer()`` is now ``has_multiplayer_peer()``."
+msgstr ""
+"Metoden ``has_network_peer()`` i MultiPlayerAPI heter nu "
+"``has_multiplayer_peer()``."
+
+msgid ""
+"MultiplayerAPI's ``is_refusing_new_network_connections()`` is now "
+"``is_refusing_new_connections()``."
+msgstr ""
+"Metoden ``is_refusing_new_network_connections()`` i MultiplayerAPI heter nu "
+"``is_refusing_new_connections()``."
+
+msgid "PacketPeerUDP's ``is_listening()`` is now ``is_bound()``."
+msgstr "Metoden ``is_listening()`` i PacketPeerUDP heter nu ``is_bound()``."
+
+msgid "PacketPeerUDP's ``listen()`` is now ``bind()``."
+msgstr "Metoden ``listen()`` i PacketPeerUDP heter nu ``bind()``."
+
+msgid ""
+"ParticleProcessMaterial's ``set_flag()`` is now ``set_particle_flag()``."
+msgstr ""
+"Metoden ``set_flag()`` i ParticleProcessMaterial heter nu "
+"``set_particle_flag()``."
+
+msgid "PhysicsTestMotionResult2D's ``get_motion()`` is now ``get_travel()``."
+msgstr ""
+"Metoden ``get_motion()`` i PhysicsTestMotionResult2D heter nu "
+"``get_travel()``."
+
+msgid ""
+"RenderingServer's ``get_render_info()`` is now ``get_rendering_info()``."
+msgstr ""
+"Metoden ``get_render_info()`` i RenderingServer heter nu "
+"``get_rendering_info()``."
+
+msgid ""
+"ResourceFormatLoader's ``get_dependencies()`` is now ``_get_dependencies()`` "
+"(note the leading underscore, which denotes a virtual method)."
+msgstr ""
+"Metoden ``get_dependencies()`` i ResourceFormatLoader heter nu "
+"``_get_dependencies()``. Observera det inledande understrecket, som anger en "
+"virtuell metod."
+
+msgid "ResourceFormatLoader's ``load()`` is now ``_load()``."
+msgstr "Metoden ``load()`` i ResourceFormatLoader heter nu ``_load()``."
+
+msgid "SceneTree's ``change_scene()`` is now ``change_scene_to_file()``."
+msgstr ""
+"Metoden ``change_scene()`` i SceneTree heter nu ``change_scene_to_file()``."
+
+msgid "Shortcut's ``is_valid()`` is now ``has_valid_event()``."
+msgstr "Metoden ``is_valid()`` i Shortcut heter nu ``has_valid_event()``."
+
+msgid "TileMap's ``map_to_world()`` is now ``map_to_local()``."
+msgstr "Metoden ``map_to_world()`` i TileMap heter nu ``map_to_local()``."
+
+msgid "TileMap's ``world_to_map()`` is now ``local_to_map()``."
+msgstr "Metoden ``world_to_map()`` i TileMap heter nu ``local_to_map()``."
+
+msgid ""
+"Transform2D's ``xform()`` is ``mat * vec`` and ``xform_inv()`` is ``vec * "
+"mat``."
+msgstr ""
+"Transform2D:s ``xform()`` motsvaras av ``mat * vec`` och ``xform_inv()`` av "
+"``vec * mat``."
+
+msgid "XRPositionalTracker's ``get_name()`` is now ``get_tracker_name()``."
+msgstr ""
+"Metoden ``get_name()`` i XRPositionalTracker heter nu ``get_tracker_name()``."
+
+msgid "XRPositionalTracker's ``get_type()`` is now ``get_tracker_type()``."
+msgstr ""
+"Metoden ``get_type()`` i XRPositionalTracker heter nu ``get_tracker_type()``."
+
+msgid "XRPositionalTracker's ``_set_name()`` is now ``get_tracker_name()``."
+msgstr ""
+"Metoden ``_set_name()`` i XRPositionalTracker heter nu "
+"``get_tracker_name()``."
+
+msgid "**Properties**"
+msgstr "**Egenskaper**"
+
+msgid ""
+"If a property is listed here, its associated getter and setter methods must "
+"also be renamed manually if used in the project. For example, PathFollow2D "
+"and PathFollow3D's ``set_offset()`` and ``get_offset()`` must be renamed to "
+"``set_progress()`` and ``get_progress()`` respectively."
+msgstr ""
+"Om en egenskap finns med här måste även dess tillhörande getter- och "
+"settermetoder byta namn manuellt om de används i projektet. För PathFollow2D "
+"och PathFollow3D måste exempelvis ``set_offset()`` och ``get_offset()`` byta "
+"namn till ``set_progress()`` respektive ``get_progress()``."
+
+msgid "AudioServer's ``device`` is now ``output_device``."
+msgstr "Egenskapen ``device`` i AudioServer heter nu ``output_device``."
+
+msgid "BaseButton's ``group`` is now ``button_group``."
+msgstr "Egenskapen ``group`` i BaseButton heter nu ``button_group``."
+
+msgid "Camera3D's ``zfar`` is now ``far``."
+msgstr "Egenskapen ``zfar`` i Camera3D heter nu ``far``."
+
+msgid "Camera3D's ``znear`` is now ``near``"
+msgstr "Egenskapen ``znear`` i Camera3D heter nu ``near``."
+
+msgid "Control's ``margin`` is now ``offset``."
+msgstr "Egenskapen ``margin`` i Control heter nu ``offset``."
+
+msgid "InputEventMouseButton's ``doubleclick`` is now ``double_click``."
+msgstr ""
+"Egenskapen ``doubleclick`` i InputEventMouseButton heter nu ``double_click``."
+
+msgid "InputEventWithModifiers's ``alt`` is now ``alt_pressed``."
+msgstr "Egenskapen ``alt`` i InputEventWithModifiers heter nu ``alt_pressed``."
+
+msgid "InputEventWithModifiers's ``command`` is now ``command_pressed``."
+msgstr ""
+"Egenskapen ``command`` i InputEventWithModifiers heter nu "
+"``command_pressed``."
+
+msgid "InputEventWithModifiers's ``control`` is now ``ctrl_pressed``."
+msgstr ""
+"Egenskapen ``control`` i InputEventWithModifiers heter nu ``ctrl_pressed``."
+
+msgid "InputEventWithModifiers's ``meta`` is now ``meta_pressed``."
+msgstr ""
+"Egenskapen ``meta`` i InputEventWithModifiers heter nu ``meta_pressed``."
+
+msgid "InputEventWithModifiers's ``shift`` is now ``shift_pressed``."
+msgstr ""
+"Egenskapen ``shift`` i InputEventWithModifiers heter nu ``shift_pressed``."
+
+msgid "Label's ``percent_visible`` is now ``visible_ratio``."
+msgstr "Egenskapen ``percent_visible`` i Label heter nu ``visible_ratio``."
+
+msgid ""
+"MultiPlayerAPI's ``refuse_new_network_connections`` is now "
+"``refuse_new_connections``."
+msgstr ""
+"Egenskapen ``refuse_new_network_connections`` i MultiPlayerAPI heter nu "
+"``refuse_new_connections``."
+
+msgid "Node's ``filename`` is now ``scene_file_path``."
+msgstr "Egenskapen ``filename`` i Node heter nu ``scene_file_path``."
+
+msgid "PathFollow2D's ``rotate`` is now ``rotates``."
+msgstr "Egenskapen ``rotate`` i PathFollow2D heter nu ``rotates``."
+
+msgid "PathFollow2D and PathFollow3D's ``offset`` is now ``progress``."
+msgstr ""
+"Egenskapen ``offset`` i PathFollow2D och PathFollow3D heter nu ``progress``."
+
+msgid "RectangleShape2D's ``extents`` is now ``size``"
+msgstr "Egenskapen ``extents`` i RectangleShape2D heter nu ``size``."
+
+msgid "TextureProgressBar's ``percent_visible`` is now ``show_percentage``."
+msgstr ""
+"Egenskapen ``percent_visible`` i TextureProgressBar heter nu "
+"``show_percentage``."
+
+msgid "Theme's ``off`` is now ``unchecked``."
+msgstr "Egenskapen ``off`` i Theme heter nu ``unchecked``."
+
+msgid "Theme's ``ofs`` is now ``offset``."
+msgstr "Egenskapen ``ofs`` i Theme heter nu ``offset``."
+
+msgid "Theme's ``on`` is now ``checked``."
+msgstr "Egenskapen ``on`` i Theme heter nu ``checked``."
+
+msgid "Window's ``window_title`` is now ``title``."
+msgstr "Egenskapen ``window_title`` i Window heter nu ``title``."
+
+msgid "WorldMarginShape2D's ``d`` is now ``distance``."
+msgstr "Egenskapen ``d`` i WorldMarginShape2D heter nu ``distance``."
+
+msgid ""
+"The ``extents`` property on CSG nodes and VoxelGI will have to be replaced "
+"with ``size``, with the set value halved (as they're no longer half-"
+"extents). This also affects its setter/getter methods ``set_extents()`` and "
+"``get_extents()``."
+msgstr ""
+"Egenskapen ``extents`` för CSG-noder och VoxelGI måste ersättas med ``size`` "
+"och det angivna värdet halveras, eftersom den nya egenskapen inte längre "
+"anger en halvutsträckning. Detta påverkar även egenskapens setter- och "
+"gettermetoder ``set_extents()`` och ``get_extents()``."
+
+msgid ""
+"The ``Engine.editor_hint`` property was removed in favor of the "
+"``Engine.is_editor_hint()`` *method*. This is because it's read-only, and "
+"properties in Godot are not used for read-only values."
+msgstr ""
+"Egenskapen ``Engine.editor_hint`` togs bort till förmån för *metoden* "
+"``Engine.is_editor_hint()``. Det beror på att den är skrivskyddad och att "
+"egenskaper i Godot inte används för skrivskyddade värden."
+
+msgid "**Enums**"
+msgstr "**Uppräkningar**"
+
+msgid "CPUParticles2D's ``FLAG_MAX`` is now ``PARTICLE_FLAG_MAX``."
+msgstr ""
+"Konstanten ``FLAG_MAX`` i CPUParticles2D heter nu ``PARTICLE_FLAG_MAX``."
+
+msgid "**Signals**"
+msgstr "**Signaler**"
+
+msgid "FileSystemDock's ``instantiate`` is now ``instance``."
+msgstr "Signalen ``instantiate`` i FileSystemDock heter nu ``instance``."
+
+msgid ""
+"CanvasItem's ``hide`` is now ``hidden``. This rename does **not** apply to "
+"the ``hide()`` method, only the signal."
+msgstr ""
+"Signalen ``hide`` i CanvasItem heter nu ``hidden``. Namnändringen gäller "
+"**inte** metoden ``hide()``, utan endast signalen."
+
+msgid "Tween's ``tween_all_completed`` is now ``loop_finished``."
+msgstr "Signalen ``tween_all_completed`` i Tween heter nu ``loop_finished``."
+
+msgid "EditorSettings' ``changed`` is now ``settings_changed``."
+msgstr "Signalen ``changed`` i EditorSettings heter nu ``settings_changed``."
+
+msgid "**Constants**"
+msgstr "**Konstanter**"
+
+msgid ""
+"Color names are now uppercase and use underscores between words. For "
+"example, ``Color.palegreen`` is now ``Color.PALE_GREEN``."
+msgstr ""
+"Färgnamn skrivs nu med versaler och understreck mellan orden. Exempelvis "
+"heter ``Color.palegreen`` nu ``Color.PALE_GREEN``."
+
+msgid ""
+"MainLoop's ``NOTIFICATION_`` constants were duplicated to ``Node`` which "
+"means you can remove the ``MainLoop.`` prefix when referencing them."
+msgstr ""
+"Konstanterna i MainLoop som börjar med ``NOTIFICATION_`` duplicerades i "
+"``Node``, vilket innebär att du kan ta bort prefixet ``MainLoop.`` när du "
+"hänvisar till dem."
+
+msgid ""
+"MainLoop's ``NOTIFICATION_WM_QUIT_REQUEST`` is now "
+"``NOTIFICATION_WM_CLOSE_REQUEST``."
+msgstr ""
+"Konstanten ``NOTIFICATION_WM_QUIT_REQUEST`` i MainLoop heter nu "
+"``NOTIFICATION_WM_CLOSE_REQUEST``."
+
+msgid "Checking project settings"
+msgstr "Kontrollera projektinställningar"
+
+msgid ""
+"Several project settings were renamed, and some of them had their enums "
+"changed in incompatible ways (such as shadow filter quality). This means you "
+"may need to set some project settings' values again. Make sure the "
+"**Advanced** toggle is enabled in the project settings dialog so you can see "
+"all project settings."
+msgstr ""
+"Flera projektinställningar bytte namn och vissa av dem fick inkompatibla "
+"ändringar i sina uppräkningar, exempelvis skuggfiltrets kvalitet. Det "
+"innebär att du kan behöva ange värdena för vissa projektinställningar på "
+"nytt. Kontrollera att växlingsknappen **Avancerat** är aktiverad i "
+"dialogrutan för projektinställningar så att alla projektinställningar visas."
+
+msgid "Checking Environment settings"
+msgstr "Kontrollera Environment-inställningarna"
+
+msgid ""
+"Graphics quality settings were moved from Environment properties to project "
+"settings. This was done to make runtime quality adjustments easier, without "
+"having to access the currently active Environment resource then modify its "
+"properties."
+msgstr ""
+"Grafikens kvalitetsinställningar flyttades från egenskaper i Environment "
+"till projektinställningarna. Det gjordes för att göra det enklare att "
+"justera kvaliteten under körning, utan att först behöva komma åt den aktiva "
+"Environment-resursen och sedan ändra dess egenskaper."
+
+msgid ""
+"As a result, you will have to configure Environment quality settings in the "
+"project settings as old Environment quality settings aren't converted "
+"automatically to project settings."
+msgstr ""
+"Därför måste du konfigurera kvalitetsinställningarna för Environment i "
+"projektinställningarna, eftersom de gamla kvalitetsinställningarna i "
+"Environment inte automatiskt konverteras till projektinställningar."
+
+msgid ""
+"If you have a graphics settings menu that changed environment properties in "
+"Godot 3.x, you will have to change its code to "
+"call :ref:`class_RenderingServer` methods that affect environment effects' "
+"quality. Only the \"base\" toggle of each environment effect and its visual "
+"knobs remain within the Environment resource."
+msgstr ""
+"Om du har en meny för grafikinställningar som ändrade Environment-egenskaper "
+"i Godot 3.x måste du ändra koden så att den anropar metoder "
+"i :ref:`class_RenderingServer` som påverkar miljöeffekternas kvalitet. "
+"Endast aktiveringsreglaget för varje miljöeffekt och dess visuella reglage "
+"finns kvar i Environment-resursen."
+
+msgid "Updating shaders"
+msgstr "Uppdatera shaders"
+
+msgid ""
+"There have been some changes to shaders that aren't covered by the upgrade "
+"tool. You will need to make some manual changes, especially if your shader "
+"uses coordinate space transformations or a custom ``light()`` function."
+msgstr ""
+"Det har gjorts vissa ändringar i shaders som inte hanteras av "
+"uppgraderingsverktyget. Du måste göra några manuella ändringar, särskilt om "
+"din shader använder transformationer mellan koordinatsystem eller en "
+"anpassad ``light()``-funktion."
+
+msgid ""
+"The ``.shader`` file extension is no longer supported, which means you must "
+"rename ``.shader`` files to ``.gdshader`` and update references accordingly "
+"in scene/resource files using an external text editor."
+msgstr ""
+"Filändelsen ``.shader`` stöds inte längre. Därför måste du byta namn på "
+"``.shader``-filer till ``.gdshader`` och uppdatera referenserna i scen- och "
+"resursfiler med en extern textredigerare."
+
+msgid "Some notable changes you will need to perform in shaders are:"
+msgstr "Några viktiga ändringar som du måste göra i shaders är:"
+
+msgid ""
+"Texture filter and repeat modes are now set on individual uniforms, rather "
+"than the texture files themselves."
+msgstr ""
+"Lägen för texturfiltrering och upprepning anges nu för enskilda uniformer i "
+"stället för på själva texturfilerna."
+
+msgid "``hint_albedo`` is now ``source_color``."
+msgstr "``hint_albedo`` heter nu ``source_color``."
+
+msgid "``hint_color`` is now ``source_color``."
+msgstr "``hint_color`` heter nu ``source_color``."
+
+msgid ":ref:`Built in matrix variables were renamed. <doc_spatial_shader>`"
+msgstr ":ref:`Inbyggda matrisvariabler bytte namn. <doc_spatial_shader>`"
+
+msgid ""
+"Particles shaders no longer use the ``vertex()`` processor function. Instead "
+"they use ``start()`` and ``process()``."
+msgstr ""
+"Partikelshaders använder inte längre processorfunktionen ``vertex()``. I "
+"stället använder de ``start()`` och ``process()``."
+
+msgid ""
+"In the Forward+ and Mobile renderers, normalized device coordinates now have "
+"a Z-range of ``[0.0,1.0]`` instead of ``[-1.0,1.0]``. When reconstructing "
+"NDC from ``SCREEN_UV`` and depth, use ``vec3 ndc = vec3(SCREEN_UV * 2.0 - "
+"1.0, depth);`` instead of ``vec3 ndc = vec3(SCREEN_UV, depth) * 2.0 - "
+"1.0;``. The Compatibility renderer is unchanged, using the same NDC Z-range "
+"as 3.x."
+msgstr ""
+"I renderarna Forward+ och Mobile har normaliserade enhetskoordinater nu Z-"
+"intervallet ``[0.0,1.0]`` i stället för ``[-1.0,1.0]``. När NDC "
+"rekonstrueras från ``SCREEN_UV`` och djupet ska du använda ``vec3 ndc = "
+"vec3(SCREEN_UV * 2.0 - 1.0, depth);`` i stället för ``vec3 ndc = "
+"vec3(SCREEN_UV, depth) * 2.0 - 1.0;``. Renderaren Compatibility är "
+"oförändrad och använder samma Z-intervall för NDC som 3.x."
+
+msgid ""
+"The lighting model changed. If your shader has a custom ``light()`` "
+"function, you may need to make changes to get the same visual result."
+msgstr ""
+"Belysningsmodellen har ändrats. Om din shader har en anpassad ``light()``-"
+"funktion kan du behöva göra ändringar för att få samma visuella resultat."
+
+msgid ""
+"In 4.3 and up, the reverse Z depth buffer technique is now implemented, "
+"which may break advanced shaders. See `Introducing Reverse Z (AKA I'm sorry "
+"for breaking your shader) <https://godotengine.org/article/introducing-"
+"reverse-z/>`__."
+msgstr ""
+"Från och med version 4.3 används tekniken med omvänd Z-djupbuffert, vilket "
+"kan göra att avancerade shaders slutar fungera. Se `Introducing Reverse Z "
+"(AKA I'm sorry for breaking your shader) <https://godotengine.org/article/"
+"introducing-reverse-z/>`__."
+
+msgid "See :ref:`doc_shading_language` for more information."
+msgstr "Mer information finns i :ref:`doc_shading_language`."
+
+msgid ""
+"This list is not exhaustive. If you made all the changes mentioned here and "
+"your shader still doesn't work, try asking for help in one of the `community "
+"channels <https://godotengine.org/community/>`__."
+msgstr ""
+"Listan är inte uttömmande. Om du har gjort alla ändringar som nämns här och "
+"din shader fortfarande inte fungerar kan du be om hjälp i någon av "
+"`gemenskapens kanaler <https://godotengine.org/community/>`__."
+
+msgid "Updating scripts to take backwards-incompatible changes into account"
+msgstr "Uppdatera skript med hänsyn till bakåtinkompatibla ändringar"
+
+msgid ""
+"Some changes performed between Godot 3.x and 4 are not renames, but they "
+"still break backwards compatibility due to different default behavior."
+msgstr ""
+"Vissa ändringar mellan Godot 3.x och 4 är inte namnändringar, men bryter "
+"ändå bakåtkompatibiliteten på grund av ändrade standardbeteenden."
+
+msgid "The most notable examples of this are:"
+msgstr "De viktigaste exemplen är:"
+
+msgid ""
+"Lifecycle functions such as ``_ready()`` and ``_process()`` no longer "
+"implicitly call parent classes' functions that have the same name. Instead, "
+"you must use ``super()`` at the top of a lifecycle function in the child "
+"class so that the parent class function is called first."
+msgstr ""
+"Livscykelfunktioner som ``_ready()`` och ``_process()`` anropar inte längre "
+"underförstått funktioner med samma namn i överordnade klasser. I stället "
+"måste du använda ``super()`` högst upp i livscykelfunktionen i den "
+"underordnade klassen så att funktionen i den överordnade klassen anropas "
+"först."
+
+msgid ""
+"Both :ref:`class_String` and :ref:`class_StringName` are now exposed to "
+"GDScript. This allows for greater optimization, as StringName is "
+"specifically designed to be used for \"constant\" strings that are created "
+"once and reused many times. These types are not strictly equivalent to each "
+"other, which means ``is_same(\"example\", &\"example\")`` returns ``false``. "
+"Although in most cases they are interchangeable (``\"example\" == "
+"&\"example\"`` returns ``true``), sometimes you may have to replace "
+"``\"example\"`` with ``&\"example\"``."
+msgstr ""
+"Både :ref:`class_String` och :ref:`class_StringName` exponeras nu för "
+"GDScript. Det möjliggör bättre optimering, eftersom StringName är särskilt "
+"utformat för ”konstanta” strängar som skapas en gång och återanvänds många "
+"gånger. Typerna är inte strikt likvärdiga, vilket innebär att "
+"``is_same(\"example\", &\"example\")`` returnerar ``false``. Även om de i de "
+"flesta fall kan användas omväxlande (``\"example\" == &\"example\"`` "
+"returnerar ``true``) kan du ibland behöva ersätta ``\"example\"`` med "
+"``&\"example\"``."
+
+msgid ""
+":ref:`GDScript setter and getter syntax "
+"<doc_gdscript_basics_setters_getters>` was changed, but it's only partially "
+"converted by the conversion tool. In most cases, manual changes are required "
+"to make setters and getters working again."
+msgstr ""
+":ref:`Syntaxen för setter- och gettermetoder i GDScript "
+"<doc_gdscript_basics_setters_getters>` har ändrats, men "
+"konverteringsverktyget konverterar den bara delvis. I de flesta fall krävs "
+"manuella ändringar för att setter- och gettermetoderna ska fungera igen."
+
+msgid ""
+":ref:`GDScript signal connection syntax <doc_gdscript_signals>` was changed. "
+"The conversion tool will use the string-based syntax which is still present "
+"in Godot 4, but it's recommended to switch to the :ref:`class_Signal`-based "
+"syntax described on the linked page. This way, strings are no longer "
+"involved, which avoids issues with signal name errors that can only be "
+"discovered at runtime."
+msgstr ""
+":ref:`Syntaxen för signalanslutningar i GDScript <doc_gdscript_signals>` har "
+"ändrats. Konverteringsverktyget använder den strängbaserade syntaxen, som "
+"fortfarande finns i Godot 4, men du rekommenderas att byta till den syntax "
+"som bygger på :ref:`class_Signal` och beskrivs på den länkade sidan. Då "
+"används inte längre strängar, vilket undviker problem med felaktiga "
+"signalnamn som annars endast kan upptäckas under körning."
+
+msgid ""
+"Built-in scripts that are :ref:`tool scripts "
+"<doc_running_code_in_the_editor>` do not get the ``tool`` keyword converted "
+"to the ``@tool`` annotation."
+msgstr ""
+"I inbyggda skript som är :ref:`verktygsskript "
+"<doc_running_code_in_the_editor>` konverteras inte nyckelordet ``tool`` till "
+"annoteringen ``@tool``."
+
+msgid ""
+"The Tween node was removed in favor of Tweeners, which are also available in "
+"Godot 3.5 and later. See the `original pull request <https://github.com/"
+"godotengine/godot/pull/41794>`__ for details."
+msgstr ""
+"Tween-noden togs bort till förmån för Tweeners, som även finns i Godot 3.5 "
+"och senare. Mer information finns i den `ursprungliga pull-begäran <https://"
+"github.com/godotengine/godot/pull/41794>`__."
+
+msgid ""
+"``randomize()`` is now automatically called on project load, so "
+"deterministic randomness with the global RandomNumberGenerator instance "
+"requires manually setting a seed in a script's ``_ready()`` function."
+msgstr ""
+"``randomize()`` anropas nu automatiskt när projektet läses in. "
+"Deterministiska slumptal med den globala RandomNumberGenerator-instansen "
+"kräver därför att ett startvärde anges manuellt i skriptets ``_ready()``-"
+"funktion."
+
+msgid ""
+"``call_group()``, ``set_group()`` and ``notify_group()`` are now immediate "
+"by default. If calling an expensive function, this may result in stuttering "
+"when used on a group containing a large number of nodes. To use deferred "
+"calls like before, replace ``call_group(...)`` with "
+"``call_group_flags(SceneTree.GROUP_CALL_DEFERRED, ...)`` (and do the same "
+"with ``set_group()`` and ``notify_group()`` respectively)."
+msgstr ""
+"``call_group()``, ``set_group()`` och ``notify_group()`` körs nu omedelbart "
+"som standard. Om en resurskrävande funktion anropas kan det orsaka "
+"hackningar när anropet används på en grupp med ett stort antal noder. För "
+"att använda fördröjda anrop som tidigare ersätter du ``call_group(...)`` med "
+"``call_group_flags(SceneTree.GROUP_CALL_DEFERRED, ...)`` och gör motsvarande "
+"ändring för ``set_group()`` respektive ``notify_group()``."
+
+msgid ""
+"Instead of ``rotation_degrees``, the ``rotation`` property is exposed to the "
+"editor, which is automatically displayed as degrees in the Inspector dock. "
+"This may break animations, as the conversion is not handled automatically by "
+"the conversion tool."
+msgstr ""
+"I stället för ``rotation_degrees`` exponeras egenskapen ``rotation`` i "
+"redigeraren och visas automatiskt i grader i Inspektörspanelen. Detta kan "
+"göra att animationer slutar fungera, eftersom konverteringsverktyget inte "
+"hanterar ändringen automatiskt."
+
+msgid ""
+":ref:`class_AABB`'s ``has_no_surface()`` was inverted and renamed to "
+"``has_surface()``."
+msgstr ""
+"Metoden ``has_no_surface()`` i :ref:`class_AABB` fick omvänd logik och heter "
+"nu ``has_surface()``."
+
+msgid ""
+":ref:`class_AABB` and :ref:`class_Rect2`'s ``has_no_area()`` was inverted "
+"and renamed to ``has_area()``."
+msgstr ""
+"Metoden ``has_no_area()`` i :ref:`class_AABB` och :ref:`class_Rect2` fick "
+"omvänd logik och heter nu ``has_area()``."
+
+msgid ""
+":ref:`class_AnimatedTexture`'s ``fps`` property was replaced by "
+"``speed_scale``, which works the same as AnimationPlayer's "
+"``playback_speed`` property."
+msgstr ""
+"Egenskapen ``fps`` i :ref:`class_AnimatedTexture` ersattes av "
+"``speed_scale``, som fungerar på samma sätt som egenskapen "
+"``playback_speed`` i AnimationPlayer."
+
+msgid ""
+":ref:`class_AnimatedSprite2D` and :ref:`class_AnimatedSprite3D` now allow "
+"negative ``speed_scale`` values. This may break animations if you relied on "
+"``speed_scale`` being internally clamped to ``0.0``."
+msgstr ""
+":ref:`class_AnimatedSprite2D` och :ref:`class_AnimatedSprite3D` tillåter nu "
+"negativa värden för ``speed_scale``. Detta kan göra att animationer slutar "
+"fungera om du förlitade dig på att ``speed_scale`` internt begränsades till "
+"``0.0``."
+
+msgid ""
+":ref:`class_AnimatedSprite2D` and :ref:`class_AnimatedSprite3D`'s "
+"``playing`` property was removed. Use ``play()``/``stop()`` method instead "
+"OR configure ``autoplay`` animation via the SpriteFrames bottom panel (but "
+"not both at once)."
+msgstr ""
+"Egenskapen ``playing`` i :ref:`class_AnimatedSprite2D` "
+"och :ref:`class_AnimatedSprite3D` togs bort. Använd i stället metoderna "
+"``play()`` och ``stop()``, eller konfigurera ``autoplay`` via den nedre "
+"SpriteFrames-panelen (men inte båda samtidigt)."
+
+msgid ""
+":ref:`class_Array`'s ``slice()`` second parameter (``end``) is now "
+"*exclusive*, instead of being inclusive. For example, this means that ``[1, "
+"2, 3].slice(0, 1)`` now returns ``[1]`` instead of ``[1, 2]``."
+msgstr ""
+"Den andra parametern (``end``) till metoden ``slice()`` i :ref:`class_Array` "
+"är nu *exklusiv* i stället för inklusiv. Det innebär exempelvis att ``[1, 2, "
+"3].slice(0, 1)`` nu returnerar ``[1]`` i stället för ``[1, 2]``."
+
+msgid ""
+":ref:`class_BaseButton`'s signals are now ``button_up`` and ``button_down``. "
+"The ``pressed`` property is now ``button_pressed``."
+msgstr ""
+"Signalerna i :ref:`class_BaseButton` heter nu ``button_up`` och "
+"``button_down``. Egenskapen ``pressed`` heter nu ``button_pressed``."
+
+msgid ""
+":ref:`class_Camera2D`'s ``rotating`` property was replaced by "
+"``ignore_rotation``, which has inverted behavior."
+msgstr ""
+"Egenskapen ``rotating`` i :ref:`class_Camera2D` ersattes av "
+"``ignore_rotation``, som har omvänt beteende."
+
+msgid ""
+"Camera2D's ``zoom`` property was inverted: higher values are now more zoomed "
+"in, instead of less."
+msgstr ""
+"Egenskapen ``zoom`` i Camera2D fick omvänt beteende: högre värden innebär nu "
+"större inzoomning i stället för mindre."
+
+msgid ""
+":ref:`class_Node`'s ``remove_and_skip()`` method was removed. If you need to "
+"reimplement it in a script, you can use the `old C++ implementation <https://"
+"github.com/godotengine/godot/blob/7936b3cc4c657e4b273b376068f095e1e0e4d82a/"
+"scene/main/node.cpp#L1910-L1945>`__ as a reference."
+msgstr ""
+"Metoden ``remove_and_skip()`` i :ref:`class_Node` togs bort. Om du behöver "
+"implementera den på nytt i ett skript kan du använda den `gamla C++-"
+"implementeringen <https://github.com/godotengine/godot/blob/"
+"7936b3cc4c657e4b273b376068f095e1e0e4d82a/scene/main/node.cpp#L1910-L1945>`__ "
+"som referens."
+
+msgid ""
+"``OS.get_system_time_secs()`` should be converted to "
+"``Time.get_time_dict_from_system()[\"second\"]``."
+msgstr ""
+"``OS.get_system_time_secs()`` ska konverteras till "
+"``Time.get_time_dict_from_system()[\"second\"]``."
+
+msgid ""
+":ref:`class_ResourceSaver`'s ``save()`` method now has its arguments swapped "
+"around (``resource: Resource, path: String``). This also applies "
+"to :ref:`class_ResourceFormatSaver`'s ``_save()`` method."
+msgstr ""
+"Metoden ``save()`` i :ref:`class_ResourceSaver` har nu omkastad "
+"argumentordning (``resource: Resource, path: String``). Detta gäller även "
+"metoden ``_save()`` i :ref:`class_ResourceFormatSaver`."
+
+msgid ""
+"A :ref:`class_StreamPeerTCP` must have ``poll()`` called on it to update its "
+"state, instead of relying on ``get_status()`` automatically polling: "
+"`GH-59582 <https://github.com/godotengine/godot/pull/59582>`__"
+msgstr ""
+"``poll()`` måste anropas på en :ref:`class_StreamPeerTCP` för att dess "
+"tillstånd ska uppdateras, i stället för att förlita sig på att "
+"``get_status()`` utför avsökningen automatiskt: `GH-59582 <https://"
+"github.com/godotengine/godot/pull/59582>`__"
+
+msgid ""
+":ref:`class_String`'s ``right()`` method `has changed behavior <https://"
+"github.com/godotengine/godot/pull/36180>`__: it now returns a number of "
+"characters from the right of the string, rather than the right side of the "
+"string from a given position. If you need the old behavior, you can use "
+"``substr()`` instead."
+msgstr ""
+"Metoden ``right()`` i :ref:`class_String` `har ändrat beteende <https://"
+"github.com/godotengine/godot/pull/36180>`__: den returnerar nu ett antal "
+"tecken från strängens högra sida i stället för den högra delen av strängen "
+"från en angiven position. Om du behöver det gamla beteendet kan du använda "
+"``substr()`` i stället."
+
+msgid ""
+"``is_connected_to_host()`` was removed from StreamPeerTCP and PacketPeerUDP "
+"as per `GH-59582 <https://github.com/godotengine/godot/pull/59582>`__. "
+"``get_status()`` can be used in StreamPeerTCP instead. "
+"``is_socket_connected()`` can be used in :ref:`class_PacketPeerUDP` instead."
+msgstr ""
+"``is_connected_to_host()`` togs bort från StreamPeerTCP och PacketPeerUDP "
+"enligt `GH-59582 <https://github.com/godotengine/godot/pull/59582>`__. I "
+"StreamPeerTCP kan ``get_status()`` användas i stället. "
+"I :ref:`class_PacketPeerUDP` kan ``is_socket_connected()`` användas i "
+"stället."
+
+msgid ""
+"In ``_get_property_list()``, the ``or_lesser`` property hint string is now "
+"``or_less``."
+msgstr ""
+"I ``_get_property_list()`` heter strängen för egenskapstipset ``or_lesser`` "
+"nu ``or_less``."
+
+msgid ""
+"In ``_get_property_list()``, the ``noslider`` property hint string is now "
+"``no_slider``."
+msgstr ""
+"I ``_get_property_list()`` heter strängen för egenskapstipset ``noslider`` "
+"nu ``no_slider``."
+
+msgid ""
+"VisualShaderNodeVec4Parameter now takes a :ref:`class_Vector4` as parameter "
+"instead of a :ref:`class_Quaternion`."
+msgstr ""
+"VisualShaderNodeVec4Parameter tar nu en :ref:`class_Vector4` som parameter i "
+"stället för en :ref:`class_Quaternion`."
+
+msgid "**Removed or replaced nodes/resources**"
+msgstr "**Borttagna eller ersatta noder/resurser**"
+
+msgid ""
+"This lists all nodes that were replaced by another node requiring different "
+"configuration. The setup must be done from scratch again, as the project "
+"converter doesn't support updating existing setups:"
+msgstr ""
+"Här listas alla noder som ersattes av andra noder med en annan "
+"konfiguration. Konfigurationen måste göras om från grunden eftersom "
+"projektkonverteraren inte kan uppdatera befintliga konfigurationer:"
+
+msgid "Removed node"
+msgstr "Borttagen nod"
+
+msgid "Closest approximation"
+msgstr "Närmaste motsvarighet"
+
+msgid "Comment"
+msgstr "Kommentar"
+
+msgid "AnimationTreePlayer"
+msgstr "AnimationTreePlayer"
+
+msgid "AnimationTree"
+msgstr "AnimationTree"
+
+msgid "AnimationTreePlayer was deprecated since Godot 3.1."
+msgstr "AnimationTreePlayer har varit utfasad sedan Godot 3.1."
+
+msgid "BakedLightmap"
+msgstr "BakedLightmap"
+
+msgid "LightmapGI"
+msgstr "LightmapGI"
+
+msgid "See :ref:`doc_using_lightmap_gi`."
+msgstr "Se :ref:`doc_using_lightmap_gi`."
+
+msgid "BakedLightmapData"
+msgstr "BakedLightmapData"
+
+msgid "LightmapGIData"
+msgstr "LightmapGIData"
+
+msgid "BitmapFont"
+msgstr "BitmapFont"
+
+msgid "FontFile"
+msgstr "FontFile"
+
+msgid "See :ref:`doc_gui_using_fonts`."
+msgstr "Se :ref:`doc_gui_using_fonts`."
+
+msgid "DynamicFont"
+msgstr "DynamicFont"
+
+msgid "DynamicFontData"
+msgstr "DynamicFontData"
+
+msgid "ClippedCamera"
+msgstr "ClippedCamera"
+
+msgid "Camera2D or Camera3D"
+msgstr "Camera2D eller Camera3D"
+
+msgid "Camera's pyramid shape was moved to :ref:`class_Camera3D`."
+msgstr "Kamerans pyramidform flyttades till :ref:`class_Camera3D`."
+
+msgid "InterpolatedCamera"
+msgstr "InterpolatedCamera"
+
+msgid "Navigation2D"
+msgstr "Navigation2D"
+
+msgid "Node2D"
+msgstr "Node2D"
+
+msgid ""
+"Replaced by :ref:`other 2D Navigation nodes <doc_navigation_overview_2d>`."
+msgstr ""
+"Ersattes av :ref:`andra 2D-navigeringsnoder <doc_navigation_overview_2d>`."
+
+msgid "Navigation3D"
+msgstr "Navigation3D"
+
+msgid ""
+"Replaced by :ref:`other 3D Navigation nodes <doc_navigation_overview_3d>`."
+msgstr ""
+"Ersattes av :ref:`andra 3D-navigeringsnoder <doc_navigation_overview_3d>`."
+
+msgid "OpenSimplexNoise"
+msgstr "OpenSimplexNoise"
+
+msgid "FastNoiseLite"
+msgstr "FastNoiseLite"
+
+msgid ""
+"Has different parameters and more noise types such as cellular. No support "
+"for 4D noise as it's absent from the FastNoiseLite library."
+msgstr ""
+"Har andra parametrar och fler brustyper, exempelvis cellbrus. Stöd för 4D-"
+"brus saknas eftersom det inte finns i FastNoiseLite-biblioteket."
+
+msgid "ToolButton"
+msgstr "ToolButton"
+
+msgid "Button"
+msgstr "Button"
+
+msgid "ToolButton was Button with the **Flat** property enabled by default."
+msgstr ""
+"ToolButton motsvarade Button med egenskapen **Flat** aktiverad som standard."
+
+msgid "YSort"
+msgstr "YSort"
+
+msgid "Node2D or Control"
+msgstr "Node2D eller Control"
+
+msgid "CanvasItem has a new **Y Sort Enabled** property in 4.0."
+msgstr "CanvasItem har den nya egenskapen **Y Sort Enabled** i version 4.0."
+
+msgid "ProximityGroup"
+msgstr "ProximityGroup"
+
+msgid ":ref:`class_VisibleOnScreenNotifier3D` can act as a replacement."
+msgstr ":ref:`class_VisibleOnScreenNotifier3D` kan användas som ersättning."
+
+msgid "Portal"
+msgstr "Portal"
+
+msgid ""
+"Portal and room occlusion culling was replaced by raster :ref:`occlusion "
+"culling <doc_occlusion_culling>` (OccluderInstance3D node), which requires a "
+"different setup process."
+msgstr ""
+"Ocklusionsgallring med portaler och rum ersattes av "
+"rasterbaserad :ref:`ocklusionsgallring <doc_occlusion_culling>` med noden "
+"OccluderInstance3D, vilket kräver en annan konfigurationsprocess."
+
+msgid "Room"
+msgstr "Rum"
+
+msgid "RoomManager"
+msgstr "RoomManager"
+
+msgid "RoomGroup"
+msgstr "RoomGroup"
+
+msgid "Occluder"
+msgstr "Occluder"
+
+msgid ""
+"Geometry occlusion culling was replaced by raster :ref:`occlusion culling "
+"<doc_occlusion_culling>` (OccluderInstance3D node), which requires a "
+"different setup process."
+msgstr ""
+"Geometribaserad ocklusionsgallring ersattes av "
+"rasterbaserad :ref:`ocklusionsgallring <doc_occlusion_culling>` med noden "
+"OccluderInstance3D, vilket kräver en annan konfigurationsprocess."
+
+msgid "OccluderShapeSphere"
+msgstr "OccluderShapeSphere"
+
+msgid "Resource"
+msgstr "Resurs"
+
+msgid ""
+"If loading an old project, the node will be replaced with its *Closest "
+"approximation* automatically (even if not using the project upgrade tool)."
+msgstr ""
+"När ett gammalt projekt läses in ersätts noden automatiskt med sin *närmaste "
+"motsvarighet*, även om projektuppgraderingsverktyget inte används."
+
+msgid "**Threading changes**"
+msgstr "**Ändringar i trådhantering**"
+
+msgid ""
+":ref:`Threading <doc_using_multiple_threads>` APIs have changed in 4.0. For "
+"example, the following code snippet in Godot 3.x must be modified to work in "
+"4.0:"
+msgstr ""
+"API:erna för :ref:`trådhantering <doc_using_multiple_threads>` har ändrats i "
+"version 4.0. Följande kodavsnitt från Godot 3.x måste exempelvis ändras för "
+"att fungera i 4.0:"
+
+msgid ""
+"``Thread.is_active()`` is no longer used and should be converted to "
+"``Thread.is_alive()``."
+msgstr ""
+"``Thread.is_active()`` används inte längre och ska konverteras till "
+"``Thread.is_alive()``."
+
+msgid ""
+"See the `changelog <https://github.com/godotengine/godot/blob/master/"
+"CHANGELOG.md>`__ for a full list of changes between Godot 3.x and 4."
+msgstr ""
+"En fullständig lista över ändringarna mellan Godot 3.x och 4 finns i "
+"`ändringsloggen <https://github.com/godotengine/godot/blob/master/"
+"CHANGELOG.md>`__."
+
+msgid "ArrayMesh resource compatibility breakage"
+msgstr "Inkompatibilitet för ArrayMesh-resurser"
+
+msgid ""
+"If you've saved an ArrayMesh resource to a ``.res`` or ``.tres`` file, the "
+"format used in 4.0 is not compatible with the one used in 3.x. You will need "
+"to go through the process of importing the source mesh file and saving it as "
+"an ArrayMesh resource again."
+msgstr ""
+"Om du har sparat en ArrayMesh-resurs i en ``.res``- eller ``.tres``-fil är "
+"formatet som används i 4.0 inte kompatibelt med formatet i 3.x. Du måste "
+"importera källfilen för meshen på nytt och sedan spara den som en ArrayMesh-"
+"resurs igen."
+
+msgid ""
+"List of automatically renamed methods, properties, signals and constants"
+msgstr ""
+"Lista över automatiskt namnändrade metoder, egenskaper, signaler och "
+"konstanter"
+
+msgid ""
+"The `editor/project_upgrade/renames_map_3_to_4.cpp <https://github.com/"
+"godotengine/godot/blob/master/editor/project_upgrade/"
+"renames_map_3_to_4.cpp>`__ source file lists all automatic renames performed "
+"by the project upgrade tool. Lines that are commented out refer to API "
+"renames that :ref:`cannot be performed automatically "
+"<doc_upgrading_to_godot_4_manual_rename>`."
+msgstr ""
+"Källfilen `editor/project_upgrade/renames_map_3_to_4.cpp <https://github.com/"
+"godotengine/godot/blob/master/editor/project_upgrade/"
+"renames_map_3_to_4.cpp>`__ listar alla automatiska namnändringar som "
+"projektuppgraderingsverktyget utför. Bortkommenterade rader avser API-"
+"namnändringar som :ref:`inte kan utföras automatiskt "
+"<doc_upgrading_to_godot_4_manual_rename>`."
+
+msgid "Porting editor settings"
+msgstr "Portera redigerarinställningar"
+
+msgid ""
+"Godot 3.x and 4.0 use different editor settings files. This means their "
+"settings can be changed independently from each other."
+msgstr ""
+"Godot 3.x och 4.0 använder olika filer för redigerarinställningar. "
+"Inställningarna kan därför ändras oberoende av varandra."
+
+msgid ""
+"If you wish to port over your Godot 3.x settings to Godot 4, open "
+"the :ref:`editor settings folder <doc_data_paths_editor_data_paths>` and "
+"copy ``editor_settings-3.tres`` to ``editor_settings-4.tres`` while the "
+"Godot 4 editor is closed."
+msgstr ""
+"Om du vill föra över dina inställningar från Godot 3.x till Godot 4 öppnar "
+"du :ref:`mappen för redigerarinställningar "
+"<doc_data_paths_editor_data_paths>` och kopierar ``editor_settings-3.tres`` "
+"till ``editor_settings-4.tres`` medan Godot 4-redigeraren är stängd."
+
+msgid ""
+"Many settings' names and categories have changed since Godot 3.x. Editor "
+"settings whose name or category has changed won't carry over to Godot 4.0; "
+"you will have to set their values again."
+msgstr ""
+"Många inställningar har bytt namn eller kategori sedan Godot 3.x. "
+"Redigerarinställningar vars namn eller kategori har ändrats förs inte över "
+"till Godot 4.0, så du måste ange deras värden på nytt."
+
+msgid "Updating version control settings"
+msgstr "Uppdatera inställningar för versionshantering"
+
+msgid ""
+"Godot 3.x and 4.x have entirely different lists of files and folders that "
+"should be ignored by your :ref:`version control "
+"system<doc_version_control_systems>`."
+msgstr ""
+"Godot 3.x och 4.x har helt olika listor över filer och mappar som "
+"ditt :ref:`versionshanteringssystem <doc_version_control_systems>` ska "
+"ignorera."

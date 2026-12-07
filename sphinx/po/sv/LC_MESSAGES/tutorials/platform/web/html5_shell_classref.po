@@ -1,0 +1,771 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Web export JavaScript reference"
+msgstr "JavaScript-referens för webbexport"
+
+msgid ""
+"Projects exported for the Web expose the :js:class:`Engine` class to the "
+"JavaScript environment, that allows fine control over the engine's start-up "
+"process."
+msgstr ""
+"Projekt som exporteras för webben exponerar klassen :js:class:`Engine` i "
+"JavaScript-miljön. Den ger detaljerad kontroll över motorns startförlopp."
+
+msgid ""
+"This API is built in an asynchronous manner and requires basic understanding "
+"of `Promises <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/"
+"Using_promises>`__."
+msgstr ""
+"Det här API:et är asynkront och förutsätter grundläggande förståelse för "
+"`Promises <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/"
+"Using_promises>`__."
+
+msgid "Engine"
+msgstr "Engine"
+
+msgid ""
+"The ``Engine`` class provides methods for loading and starting exported "
+"projects on the Web. For default export settings, this is already part of "
+"the exported HTML page. To understand practical use of the ``Engine`` class, "
+"see :ref:`Custom HTML page for Web export <doc_customizing_html5_shell>`."
+msgstr ""
+"Klassen ``Engine`` innehåller metoder för att läsa in och starta projekt som "
+"exporterats för webben. Vid standardinställningar för export ingår detta "
+"redan i den exporterade HTML-sidan. Se :ref:`Anpassad HTML-sida för webben "
+"<doc_customizing_html5_shell>` för praktisk information om klassen "
+"``Engine``."
+
+msgid "Static Methods"
+msgstr "Statiska metoder"
+
+msgid "Promise"
+msgstr "Promise"
+
+msgid ""
+":js:attr:`load <Engine.load>` **(** string basePath *[, number size=0 ]* "
+"**)**"
+msgstr ""
+":js:attr:`load <Engine.load>` **(** string basePath *[, number size=0 ]* "
+"**)**"
+
+msgid "void"
+msgstr "void"
+
+msgid ":js:attr:`unload <Engine.unload>` **(** **)**"
+msgstr ":js:attr:`unload <Engine.unload>` **(** **)**"
+
+msgid "boolean"
+msgstr "booleskt värde"
+
+msgid ""
+":js:attr:`isWebGLAvailable <Engine.isWebGLAvailable>` **(** *[ number "
+"majorVersion=1 ]* **)**"
+msgstr ""
+":js:attr:`isWebGLAvailable <Engine.isWebGLAvailable>` **(** *[ number "
+"majorVersion=1 ]* **)**"
+
+msgid ":js:attr:`isFetchAvailable <Engine.isFetchAvailable>` **(** **)**"
+msgstr ":js:attr:`isFetchAvailable <Engine.isFetchAvailable>` **(** **)**"
+
+msgid ":js:attr:`isSecureContext <Engine.isSecureContext>` **(** **)**"
+msgstr ":js:attr:`isSecureContext <Engine.isSecureContext>` **(** **)**"
+
+msgid ""
+":js:attr:`isCrossOriginIsolated <Engine.isCrossOriginIsolated>` **(** **)**"
+msgstr ""
+":js:attr:`isCrossOriginIsolated <Engine.isCrossOriginIsolated>` **(** **)**"
+
+msgid ""
+":js:attr:`isSharedArrayBufferAvailable "
+"<Engine.isSharedArrayBufferAvailable>` **(** **)**"
+msgstr ""
+":js:attr:`isSharedArrayBufferAvailable "
+"<Engine.isSharedArrayBufferAvailable>` **(** **)**"
+
+msgid ""
+":js:attr:`isAudioWorkletAvailable <Engine.isAudioWorkletAvailable>` **(** "
+"**)**"
+msgstr ""
+":js:attr:`isAudioWorkletAvailable <Engine.isAudioWorkletAvailable>` **(** "
+"**)**"
+
+msgid "Array.<string>"
+msgstr "Array.<string>"
+
+msgid ""
+":js:attr:`getMissingFeatures <Engine.getMissingFeatures>` **(** *[ Object "
+"supportedFeatures ]* **)**"
+msgstr ""
+":js:attr:`getMissingFeatures <Engine.getMissingFeatures>` **(** *[ Object "
+"supportedFeatures ]* **)**"
+
+msgid "Instance Methods"
+msgstr "Instansmetoder"
+
+msgid ""
+":js:attr:`init <Engine.prototype.init>` **(** *[ string basePath ]* **)**"
+msgstr ""
+":js:attr:`init <Engine.prototype.init>` **(** *[ string basePath ]* **)**"
+
+msgid ""
+":js:attr:`preloadFile <Engine.prototype.preloadFile>` **(** string\\|"
+"ArrayBuffer file *[, string path ]* **)**"
+msgstr ""
+":js:attr:`preloadFile <Engine.prototype.preloadFile>` **(** string\\|"
+"ArrayBuffer file *[, string path ]* **)**"
+
+msgid ""
+":js:attr:`start <Engine.prototype.start>` **(** EngineConfig override **)**"
+msgstr ""
+":js:attr:`start <Engine.prototype.start>` **(** EngineConfig override **)**"
+
+msgid ""
+":js:attr:`startGame <Engine.prototype.startGame>` **(** EngineConfig "
+"override **)**"
+msgstr ""
+":js:attr:`startGame <Engine.prototype.startGame>` **(** EngineConfig "
+"override **)**"
+
+msgid ""
+":js:attr:`copyToFS <Engine.prototype.copyToFS>` **(** string path, "
+"ArrayBuffer buffer **)**"
+msgstr ""
+":js:attr:`copyToFS <Engine.prototype.copyToFS>` **(** string path, "
+"ArrayBuffer buffer **)**"
+
+msgid ":js:attr:`requestQuit <Engine.prototype.requestQuit>` **(** **)**"
+msgstr ":js:attr:`requestQuit <Engine.prototype.requestQuit>` **(** **)**"
+
+msgid ":js:attr:`forceQuit <Engine.prototype.forceQuit>` **(** **)**"
+msgstr ":js:attr:`forceQuit <Engine.prototype.forceQuit>` **(** **)**"
+
+msgid ""
+":js:attr:`addDebuggerSession <Engine.prototype.addDebuggerSession>` **(** "
+"MessagePort port **)**"
+msgstr ""
+":js:attr:`addDebuggerSession <Engine.prototype.addDebuggerSession>` **(** "
+"MessagePort port **)**"
+
+msgid ""
+":js:attr:`installServiceWorker <Engine.prototype.installServiceWorker>` "
+"**(** **)**"
+msgstr ""
+":js:attr:`installServiceWorker <Engine.prototype.installServiceWorker>` "
+"**(** **)**"
+
+msgid "Create a new Engine instance with the given configuration."
+msgstr "Skapar en ny Engine-instans med angiven konfiguration."
+
+msgid "Arguments"
+msgstr "Argument"
+
+msgid "The initial config for this instance."
+msgstr "Den ursprungliga konfigurationen för instansen."
+
+msgid "**Static Methods**"
+msgstr "**Statiska metoder**"
+
+msgid "Load the engine from the specified base path."
+msgstr "Läser in motorn från angiven bassökväg."
+
+msgid "Base path of the engine to load."
+msgstr "Bassökvägen till motorn som ska läsas in."
+
+msgid "The file size if known."
+msgstr "Filstorleken, om den är känd."
+
+msgid "Returns"
+msgstr "Returnerar"
+
+msgid "A Promise that resolves once the engine is loaded."
+msgstr "Ett Promise-objekt som uppfylls när motorn har lästs in."
+
+msgid "Return type"
+msgstr "Returtyp"
+
+msgid "Unload the engine to free memory."
+msgstr "Läser ur motorn för att frigöra minne."
+
+msgid ""
+"This method will be called automatically depending on the configuration. "
+"See :js:attr:`unloadAfterInit`."
+msgstr ""
+"Metoden anropas automatiskt beroende på konfigurationen. "
+"Se :js:attr:`unloadAfterInit`."
+
+msgid ""
+"Check whether WebGL is available. Optionally, specify a particular version "
+"of WebGL to check for."
+msgstr ""
+"Kontrollerar om WebGL är tillgängligt. Du kan även ange vilken version av "
+"WebGL som ska kontrolleras."
+
+msgid "The major WebGL version to check for."
+msgstr "WebGL-huvudversionen som ska kontrolleras."
+
+msgid "If the given major version of WebGL is available."
+msgstr "Om den angivna huvudversionen av WebGL är tillgänglig."
+
+msgid "Check whether the Fetch API available and supports streaming responses."
+msgstr "Kontrollera om Fetch API är tillgängligt och stöder strömmande svar."
+
+msgid "If the Fetch API is available and supports streaming responses."
+msgstr "Om Fetch API är tillgängligt och stöder strömmande svar."
+
+msgid "Check whether the engine is running in a Secure Context."
+msgstr "Kontrollera om motorn körs i en säker kontext."
+
+msgid "If the engine is running in a Secure Context."
+msgstr "Om motorn körs i en säker kontext."
+
+msgid ""
+"Check whether the engine is cross origin isolated. This value is dependent "
+"on Cross-Origin-Opener-Policy and Cross-Origin-Embedder-Policy headers sent "
+"by the server."
+msgstr ""
+"Kontrollera om motorn körs i en kontext som är isolerad mellan olika "
+"ursprung. Detta beror på serverns Cross-Origin-Opener-Policy- och Cross-"
+"Origin-Embedder-Policy-rubriker."
+
+msgid "Check whether SharedBufferArray is available."
+msgstr "Kontrollera om SharedArrayBuffer är tillgängligt."
+
+msgid ""
+"Most browsers require the page to be running in a secure context, and the "
+"the server to provide specific CORS headers for SharedArrayBuffer to be "
+"available."
+msgstr ""
+"De flesta webbläsare kräver att sidan körs i en säker kontext och att "
+"servern skickar särskilda CORS-rubriker för att SharedArrayBuffer ska vara "
+"tillgängligt."
+
+msgid "If SharedArrayBuffer is available."
+msgstr "Om SharedArrayBuffer är tillgängligt."
+
+msgid "Check whether the AudioContext supports AudioWorkletNodes."
+msgstr "Kontrollera om AudioContext stöder AudioWorkletNode-objekt."
+
+msgid "If AudioWorkletNode is available."
+msgstr "Om AudioWorkletNode är tillgängligt."
+
+msgid "Return an array of missing required features (as string)."
+msgstr ""
+"Returnera en array med de obligatoriska funktioner som saknas (som strängar)."
+
+msgid "A list of human-readable missing features."
+msgstr ""
+"En lista över saknade funktioner, formulerade så att de är begripliga för "
+"användaren."
+
+msgid "**Instance Methods**"
+msgstr "**Instansmetoder**"
+
+msgid ""
+"Initialize the engine instance. Optionally, pass the base path to the engine "
+"to load it, if it hasn't been loaded yet. See :js:meth:`Engine.load`."
+msgstr ""
+"Initierar motorinstansen. Du kan ange motorns bassökväg så att den läses in "
+"om det inte redan har gjorts. Se :js:meth:`Engine.load`."
+
+msgid "A Promise that resolves once the engine is loaded and initialized."
+msgstr ""
+"Ett Promise-objekt som uppfylls när motorn har lästs in och initierats."
+
+msgid ""
+"Load a file so it is available in the instance's file system once it runs. "
+"Must be called **before** starting the instance."
+msgstr ""
+"Läser in en fil så att den blir tillgänglig i instansens filsystem när den "
+"körs. Måste anropas **innan** instansen startas."
+
+msgid ""
+"If not provided, the ``path`` is derived from the URL of the loaded file."
+msgstr ""
+"Om ``path`` inte anges härleds sökvägen från URL:en till den inlästa filen."
+
+msgid ""
+"The file to preload.  If a ``string`` the file will be loaded from that "
+"path.  If an ``ArrayBuffer`` or a view on one, the buffer will used as the "
+"content of the file."
+msgstr ""
+"Filen som ska läsas in i förväg. Om värdet är en ``string`` läses filen in "
+"från den sökvägen. Om värdet är en ``ArrayBuffer`` eller en vy över en sådan "
+"används bufferten som filinnehåll."
+
+msgid "The file to preload."
+msgstr "Filen som ska läsas in i förväg."
+
+msgid "If a ``string`` the file will be loaded from that path."
+msgstr "Om värdet är en ``string`` läses filen in från den sökvägen."
+
+msgid ""
+"If an ``ArrayBuffer`` or a view on one, the buffer will used as the content "
+"of the file."
+msgstr ""
+"Om värdet är en ``ArrayBuffer`` eller en vy över en sådan används bufferten "
+"som filinnehåll."
+
+msgid ""
+"Path by which the file will be accessible. Required, if ``file`` is not a "
+"string."
+msgstr ""
+"Sökvägen där filen blir tillgänglig. Krävs om ``file`` inte är en sträng."
+
+msgid "A Promise that resolves once the file is loaded."
+msgstr "Ett Promise-objekt som uppfylls när filen har lästs in."
+
+msgid ""
+"Start the engine instance using the given override configuration (if "
+"any). :js:meth:`startGame <Engine.prototype.startGame>` can be used in "
+"typical cases instead."
+msgstr ""
+"Startar motorinstansen med den angivna åsidosättningskonfigurationen, om "
+"någon. I vanliga fall kan du i stället använda :js:meth:`startGame "
+"<Engine.prototype.startGame>`."
+
+msgid ""
+"This will initialize the instance if it is not initialized. For manual "
+"initialization, see :js:meth:`init <Engine.prototype.init>`. The engine must "
+"be loaded beforehand."
+msgstr ""
+"Initierar instansen om den inte redan har initierats. Se :js:meth:`init "
+"<Engine.prototype.init>` för manuell initiering. Motorn måste ha lästs in "
+"först."
+
+msgid ""
+"Fails if a canvas cannot be found on the page, or not specified in the "
+"configuration."
+msgstr ""
+"Misslyckas om ingen canvas hittas på sidan och ingen anges i konfigurationen."
+
+msgid "An optional configuration override."
+msgstr "En valfri åsidosättningskonfiguration."
+
+msgid "A Promise that resolves once the engine started."
+msgstr "Ett Promise-objekt som uppfylls när motorn har startat."
+
+msgid ""
+"Start the game instance using the given configuration override (if any)."
+msgstr ""
+"Startar spelinstansen med angiven åsidosättningskonfiguration, om någon."
+
+msgid ""
+"This will initialize the instance if it is not initialized. For manual "
+"initialization, see :js:meth:`init <Engine.prototype.init>`."
+msgstr ""
+"Initierar instansen om den inte redan har initierats. Se :js:meth:`init "
+"<Engine.prototype.init>` för manuell initiering."
+
+msgid ""
+"This will load the engine if it is not loaded, and preload the main pck."
+msgstr ""
+"Läser in motorn om den inte redan är inläst och läser sedan in det "
+"huvudsakliga pck-paketet."
+
+msgid ""
+"This method expects the initial config (or the override) to have both "
+"the :js:attr:`executable` and :js:attr:`mainPack` properties set (normally "
+"done by the editor during export)."
+msgstr ""
+"Den ursprungliga konfigurationen eller åsidosättningskonfigurationen måste "
+"innehålla både egenskapen :js:attr:`executable` och "
+"egenskapen :js:attr:`mainPack`. Vanligtvis ställer redigeraren in dem vid "
+"export."
+
+msgid "A Promise that resolves once the game started."
+msgstr "Ett Promise-objekt som uppfylls när spelet har startat."
+
+msgid ""
+"Create a file at the specified ``path`` with the passed as ``buffer`` in the "
+"instance's file system."
+msgstr ""
+"Skapar en fil med angiven ``path`` i instansens filsystem och skriver det "
+"angivna innehållet ``buffer`` till den."
+
+msgid "The location where the file will be created."
+msgstr "Platsen där filen skapas."
+
+msgid "The content of the file."
+msgstr "Filens innehåll."
+
+msgid "Request that the current instance quit."
+msgstr "Begär att den aktuella instansen avslutas."
+
+msgid ""
+"This is akin the user pressing the close button in the window manager, and "
+"will have no effect if the engine has crashed, or is stuck in a loop."
+msgstr ""
+"Det motsvarar att användaren klickar på stängningsknappen i "
+"fönsterhanteraren och har ingen effekt om motorn har kraschat eller fastnat "
+"i en loop."
+
+msgid "Forcibly exit the current instance."
+msgstr "Avsluta den aktuella instansen omedelbart."
+
+msgid ""
+"This is akin to terminating the process on a regular OS, and *may* be able "
+"to terminate the engine and free resources even if the engine has crashed, "
+"or is stuck in a loop."
+msgstr ""
+"Det motsvarar att avsluta processen i ett vanligt operativsystem. Det *kan* "
+"även avsluta motorn och frigöra resurser om motorn har kraschat eller "
+"fastnat i en loop."
+
+msgid "Editor-Only."
+msgstr "Endast för redigeraren."
+
+msgid "Adds a new EditorDebuggerSession connected via the given port."
+msgstr ""
+"Lägger till en ny EditorDebuggerSession som ansluts via den angivna porten."
+
+msgid "The port used for the debugger session."
+msgstr "Porten som används för felsökningssessionen."
+
+msgid "Install the progressive-web app service worker."
+msgstr "Installera service worker för den progressiva webbappen."
+
+msgid "The service worker registration promise."
+msgstr "Promise-objektet för registreringen av service worker."
+
+msgid "Engine configuration"
+msgstr "Motorkonfiguration"
+
+msgid ""
+"An object used to configure the Engine instance based on godot export "
+"options, and to override those in custom HTML templates if needed."
+msgstr ""
+"Ett objekt som används för att konfigurera motorn utifrån Godots "
+"exportalternativ och vid behov åsidosätta dem i anpassade HTML-mallar."
+
+msgid "Properties"
+msgstr "Egenskaper"
+
+msgid "type"
+msgstr "typ"
+
+msgid "name"
+msgstr "namn"
+
+msgid ":js:attr:`unloadAfterInit`"
+msgstr ":js:attr:`unloadAfterInit`"
+
+msgid "HTMLCanvasElement"
+msgstr "HTMLCanvasElement"
+
+msgid ":js:attr:`canvas`"
+msgstr ":js:attr:`canvas`"
+
+msgid "string"
+msgstr "sträng"
+
+msgid ":js:attr:`executable`"
+msgstr ":js:attr:`executable`"
+
+msgid ":js:attr:`mainPack`"
+msgstr ":js:attr:`mainPack`"
+
+msgid ":js:attr:`locale`"
+msgstr ":js:attr:`locale`"
+
+msgid "number"
+msgstr "number"
+
+msgid ":js:attr:`canvasResizePolicy`"
+msgstr ":js:attr:`canvasResizePolicy`"
+
+msgid ":js:attr:`args`"
+msgstr ":js:attr:`args`"
+
+msgid ":js:attr:`focusCanvas`"
+msgstr ":js:attr:`focusCanvas`"
+
+msgid ":js:attr:`experimentalVK`"
+msgstr ":js:attr:`experimentalVK`"
+
+msgid ":js:attr:`serviceWorker`"
+msgstr ":js:attr:`serviceWorker`"
+
+msgid "MessagePort"
+msgstr "MessagePort"
+
+msgid ":js:attr:`debugPort`"
+msgstr ":js:attr:`debugPort`"
+
+msgid ":js:attr:`pid`"
+msgstr ":js:attr:`pid`"
+
+msgid "function"
+msgstr "funktion"
+
+msgid ":js:attr:`onExecute`"
+msgstr ":js:attr:`onExecute`"
+
+msgid ":js:attr:`onTerminatePID`"
+msgstr ":js:attr:`onTerminatePID`"
+
+msgid ":js:attr:`onExit`"
+msgstr ":js:attr:`onExit`"
+
+msgid ":js:attr:`onProgress`"
+msgstr ":js:attr:`onProgress`"
+
+msgid ":js:attr:`onPrint`"
+msgstr ":js:attr:`onPrint`"
+
+msgid ":js:attr:`onPrintError`"
+msgstr ":js:attr:`onPrintError`"
+
+msgid ""
+"The Engine configuration object. This is just a typedef, create it like a "
+"regular object, e.g.:"
+msgstr ""
+"Konfigurationsobjektet för motorn. Det är bara en typdefinition; skapa det "
+"som ett vanligt objekt, till exempel:"
+
+msgid "``const MyConfig = { executable: 'godot', unloadAfterInit: false }``"
+msgstr "``const MyConfig = { executable: 'godot', unloadAfterInit: false }``"
+
+msgid "**Property Descriptions**"
+msgstr "**Egenskapsbeskrivningar**"
+
+msgid ""
+"Whether to unload the engine automatically after the instance is initialized."
+msgstr "Om motorn ska laddas ur automatiskt när instansen har initierats."
+
+msgid "value"
+msgstr "värde"
+
+msgid "``true``"
+msgstr "``true``"
+
+msgid "The HTML DOM Canvas object to use."
+msgstr "HTML DOM Canvas-objektet som ska användas."
+
+msgid ""
+"By default, the first canvas element in the document will be used is none is "
+"specified."
+msgstr ""
+"Som standard används det första canvas-elementet i dokumentet, om inget "
+"annat anges."
+
+msgid "``null``"
+msgstr "``null``"
+
+msgid ""
+"The name of the WASM file without the extension. (Set by Godot Editor export "
+"process)."
+msgstr ""
+"Namnet på WASM-filen utan filändelse. (Anges av exportprocessen i Godot "
+"Editor)."
+
+msgid "``\"\"``"
+msgstr "``\"\"``"
+
+msgid ""
+"An alternative name for the game pck to load. The executable name is used "
+"otherwise."
+msgstr ""
+"Ett alternativt namn på spelets pck-fil som ska läsas in. Annars används det "
+"körbara programmets namn."
+
+msgid "Specify a language code to select the proper localization for the game."
+msgstr "Ange en språkkod för att välja spelets lokalisering."
+
+msgid ""
+"The browser locale will be used if none is specified. See complete list "
+"of :ref:`supported locales <doc_locales>`."
+msgstr ""
+"Om ingen språkkod anges används webbläsarens språkvariant. Se hela listan "
+"över :ref:`språkvarianter som stöds <doc_locales>`."
+
+msgid ""
+"The canvas resize policy determines how the canvas should be resized by "
+"Godot."
+msgstr ""
+"Canvasens storleksändringspolicy avgör hur Godot ska ändra canvasens storlek."
+
+msgid ""
+"``0`` means Godot won't do any resizing. This is useful if you want to "
+"control the canvas size from JavaScript code in your template."
+msgstr ""
+"``0`` innebär att Godot inte ändrar storleken. Det är användbart om du vill "
+"styra kanvasens storlek från JavaScript-koden i din mall."
+
+msgid ""
+"``1`` means Godot will resize the canvas on start, and when changing window "
+"size via engine functions."
+msgstr ""
+"``1`` innebär att Godot ändrar canvasens storlek vid start och när "
+"fönsterstorleken ändras via motorfunktioner."
+
+msgid ""
+"``2`` means Godot will adapt the canvas size to match the whole browser "
+"window."
+msgstr ""
+"``2`` innebär att Godot anpassar canvasens storlek till hela "
+"webbläsarfönstret."
+
+msgid "``2``"
+msgstr "``2``"
+
+msgid "The arguments to be passed as command line arguments on startup."
+msgstr "Argumenten som skickas som kommandoradsargument vid start."
+
+msgid "See :ref:`command line tutorial <doc_command_line_tutorial>`."
+msgstr "Se :ref:`kommandoradshandledningen <doc_command_line_tutorial>`."
+
+msgid ""
+"**Note**: :js:meth:`startGame <Engine.prototype.startGame>` will always add "
+"the ``--main-pack`` argument."
+msgstr ""
+"**Obs:** :js:meth:`startGame <Engine.prototype.startGame>` lägger alltid "
+"till argumentet ``--main-pack``."
+
+msgid "``[]``"
+msgstr "``[]``"
+
+msgid ""
+"When enabled, the game canvas will automatically grab the focus when the "
+"engine starts."
+msgstr ""
+"När det här är aktiverat får spelkanvasen automatiskt fokus när motorn "
+"startar."
+
+msgid ""
+"When enabled, this will turn on experimental virtual keyboard support on "
+"mobile."
+msgstr ""
+"När det här är aktiverat används experimentellt stöd för virtuella "
+"tangentbord på mobila enheter."
+
+msgid "``false``"
+msgstr "``false``"
+
+msgid "The progressive web app service worker to install."
+msgstr "Service worker för den progressiva webbappen som ska installeras."
+
+msgid ""
+"A MessagePort used to send debug messages when using protocol messageport://"
+msgstr ""
+"En MessagePort för att skicka felsökningsmeddelanden med protokollet "
+"messageport://"
+
+msgid "The Process ID assigned to this instance (useful for debugging)."
+msgstr "Process-ID (PID) som tilldelats instansen (användbart vid felsökning)."
+
+msgid "``0``"
+msgstr "``0``"
+
+msgid "A callback function for handling Godot's ``OS.execute`` calls."
+msgstr "En återanropsfunktion som hanterar Godots anrop till ``OS.execute``."
+
+msgid ""
+"This is for example used in the Web Editor template to switch between "
+"Project Manager and editor, and for running the game."
+msgstr ""
+"Den används till exempel i Web Editor-mallen för att växla mellan "
+"projekthanteraren och redigeraren samt för att köra spelet."
+
+msgid "The path that Godot's wants executed."
+msgstr "Sökvägen som Godot ska köra."
+
+msgid "The arguments of the \"command\" to execute."
+msgstr "Argumenten till kommandot som ska köras."
+
+msgid "A callback function for handling Godot's ``OS.kill`` calls."
+msgstr "En återanropsfunktion som hanterar Godots ``OS.kill``-anrop."
+
+msgid ""
+"This is for example used in the Web Editor template to forcefully terminate "
+"a running game instance."
+msgstr ""
+"Den används till exempel i Web Editor-mallen för att tvångsavsluta en "
+"spelinstans som körs."
+
+msgid "The Process ID to terminate."
+msgstr "ID för processen som ska avslutas."
+
+msgid "A callback function for being notified when the Godot instance quits."
+msgstr "En återanropsfunktion som meddelar när Godot-instansen avslutas."
+
+msgid ""
+"**Note**: This function will not be called if the engine crashes or become "
+"unresponsive."
+msgstr ""
+"**Obs:** Funktionen anropas inte om motorn kraschar eller slutar svara."
+
+msgid "The status code returned by Godot on exit."
+msgstr "Statuskoden som Godot returnerar vid avslut."
+
+msgid "A callback function for displaying download progress."
+msgstr "En återanropsfunktion som visar förloppet för nedladdningen."
+
+msgid ""
+"The function is called once per frame while downloading files, so the usage "
+"of ``requestAnimationFrame()`` is not necessary."
+msgstr ""
+"Funktionen anropas en gång per bildruta medan filer laddas ned. Därför "
+"behöver du inte använda ``requestAnimationFrame()``."
+
+msgid ""
+"If the callback function receives a total amount of bytes as 0, this means "
+"that it is impossible to calculate. Possible reasons include:"
+msgstr ""
+"Om återanropsfunktionen får det totala antalet byte som 0 går det inte att "
+"beräkna. Möjliga orsaker är:"
+
+msgid "Files are delivered with server-side chunked compression"
+msgstr "Filer levereras med segmenterad komprimering på serversidan"
+
+msgid "Files are delivered with server-side compression on Chromium"
+msgstr "Filer levereras med komprimering på serversidan i Chromium"
+
+msgid ""
+"Not all file downloads have started yet (usually on servers without multi-"
+"threading)"
+msgstr ""
+"Nedladdningen av alla filer har inte startat än (vanligtvis på servrar utan "
+"flertrådning)"
+
+msgid "The current amount of downloaded bytes so far."
+msgstr "Det aktuella antalet byte som har laddats ned hittills."
+
+msgid "The total amount of bytes to be downloaded."
+msgstr "Det totala antalet byte som ska laddas ned."
+
+msgid ""
+"A callback function for handling the standard output stream. This method "
+"should usually only be used in debug pages."
+msgstr ""
+"En återanropsfunktion som hanterar standardströmmen för utdata. Den här "
+"metoden bör vanligtvis bara användas på felsökningssidor."
+
+msgid "By default, ``console.log()`` is used."
+msgstr "Som standard används ``console.log()``."
+
+msgid "A variadic number of arguments to be printed."
+msgstr "Ett varierande antal argument som ska skrivas ut."
+
+msgid ""
+"A callback function for handling the standard error stream. This method "
+"should usually only be used in debug pages."
+msgstr ""
+"En återanropsfunktion som hanterar standardströmmen för felutdata. Den här "
+"metoden bör vanligtvis bara användas på felsökningssidor."
+
+msgid "By default, ``console.error()`` is used."
+msgstr "Som standard används ``console.error()``."
+
+msgid "A variadic number of arguments to be printed as errors."
+msgstr "Ett varierande antal argument som ska skrivas ut som fel."

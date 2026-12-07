@@ -1,0 +1,752 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Binary serialization API"
+msgstr "API för binär serialisering"
+
+msgid "Introduction"
+msgstr "Introduktion"
+
+msgid ""
+"Godot has a serialization API based on Variant. It's used for converting "
+"data types to an array of bytes efficiently. This API is exposed via the "
+"global :ref:`bytes_to_var() <class_@GlobalScope_method_bytes_to_var>` "
+"and :ref:`var_to_bytes() <class_@GlobalScope_method_var_to_bytes>` "
+"functions, but it is also used in the ``get_var`` and ``store_var`` methods "
+"of :ref:`class_FileAccess` as well as the packet APIs "
+"for :ref:`class_PacketPeer`. This format is *not* used for binary scenes and "
+"resources."
+msgstr ""
+"Godot har ett serialiserings-API som bygger på Variant och effektivt "
+"omvandlar olika datatyper till en array av byte. Du kan använda de globala "
+"funktionerna :ref:`bytes_to_var() <class_@GlobalScope_method_bytes_to_var>` "
+"och :ref:`var_to_bytes() <class_@GlobalScope_method_var_to_bytes>` för att "
+"komma åt API:et. Det används också av metoderna ``get_var`` och "
+"``store_var`` i :ref:`class_FileAccess` och av paket-API:erna "
+"för :ref:`class_PacketPeer`. Formatet används *inte* för binära scener och "
+"resurser."
+
+msgid "Full Objects vs Object instance IDs"
+msgstr "Fullständiga objekt eller instans-ID:n"
+
+msgid ""
+"If a variable is serialized with ``full_objects = true``, then any Objects "
+"contained in the variable will be serialized and included in the result. "
+"This is recursive."
+msgstr ""
+"Om en variabel serialiseras med ``full_objects = true`` serialiseras även "
+"alla objekt som variabeln innehåller och tas med i resultatet. Det sker "
+"rekursivt."
+
+msgid ""
+"If ``full_objects = false``, then only the instance IDs will be serialized "
+"for any Objects contained in the variable."
+msgstr ""
+"Med ``full_objects = false`` serialiseras bara instans-ID:t för varje objekt "
+"i variabeln."
+
+msgid "Packet specification"
+msgstr "Paketspecifikation"
+
+msgid ""
+"The packet is designed to be always padded to 4 bytes. All values are little-"
+"endian-encoded. All packets have a 4-byte header representing an integer, "
+"specifying the type of data."
+msgstr ""
+"Paketet är utformat för att alltid fyllas ut till 4 byte. Alla värden kodas "
+"i little-endian-format. Alla paket har en header på 4 byte som representerar "
+"ett heltal och anger datatypen."
+
+msgid ""
+"The lowest value two bytes are used to determine the type, while the highest "
+"value two bytes contain flags:"
+msgstr ""
+"De två minst signifikanta byten anger typen och de två mest signifikanta "
+"innehåller flaggor:"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Value"
+msgstr "Värde"
+
+msgid "0"
+msgstr "0"
+
+msgid "null"
+msgstr "null"
+
+msgid "1"
+msgstr "1"
+
+msgid "bool"
+msgstr "bool"
+
+msgid "2"
+msgstr "2"
+
+msgid "integer"
+msgstr "heltal"
+
+msgid "3"
+msgstr "3"
+
+msgid "float"
+msgstr "float"
+
+msgid "4"
+msgstr "4"
+
+msgid "string"
+msgstr "sträng"
+
+msgid "5"
+msgstr "5"
+
+msgid "vector2"
+msgstr "vector2"
+
+msgid "6"
+msgstr "6"
+
+msgid "rect2"
+msgstr "rect2"
+
+msgid "7"
+msgstr "7"
+
+msgid "vector3"
+msgstr "vector3"
+
+msgid "8"
+msgstr "8"
+
+msgid "transform2d"
+msgstr "transform2d"
+
+msgid "9"
+msgstr "9"
+
+msgid "plane"
+msgstr "plan"
+
+msgid "10"
+msgstr "10"
+
+msgid "quaternion"
+msgstr "kvaternion"
+
+msgid "11"
+msgstr "11"
+
+msgid "aabb"
+msgstr "aabb"
+
+msgid "12"
+msgstr "12"
+
+msgid "basis"
+msgstr "basis"
+
+msgid "13"
+msgstr "13"
+
+msgid "transform3d"
+msgstr "transform3d"
+
+msgid "14"
+msgstr "14"
+
+msgid "color"
+msgstr "Färg"
+
+msgid "15"
+msgstr "15"
+
+msgid "node path"
+msgstr "node path"
+
+msgid "16"
+msgstr "16"
+
+msgid "rid"
+msgstr "rid"
+
+msgid "17"
+msgstr "17"
+
+msgid "object"
+msgstr "objekt"
+
+msgid "18"
+msgstr "18"
+
+msgid "dictionary"
+msgstr "ordbok"
+
+msgid "19"
+msgstr "19"
+
+msgid "array"
+msgstr "array"
+
+msgid "20"
+msgstr "20"
+
+msgid "raw array"
+msgstr "raw array"
+
+msgid "21"
+msgstr "21"
+
+msgid "int32 array"
+msgstr "array med 32-bitars heltal"
+
+msgid "22"
+msgstr "22"
+
+msgid "int64 array"
+msgstr "array med 64-bitars heltal"
+
+msgid "23"
+msgstr "23"
+
+msgid "float32 array"
+msgstr "array med 32-bitars flyttal"
+
+msgid "24"
+msgstr "24"
+
+msgid "float64 array"
+msgstr "array med 64-bitars flyttal"
+
+msgid "25"
+msgstr "25"
+
+msgid "string array"
+msgstr "strängvektor"
+
+msgid "26"
+msgstr "26"
+
+msgid "vector2 array"
+msgstr "vector2 array"
+
+msgid "27"
+msgstr "27"
+
+msgid "vector3 array"
+msgstr "vector3 array"
+
+msgid "28"
+msgstr "28"
+
+msgid "color array"
+msgstr "color array"
+
+msgid "29"
+msgstr "29"
+
+msgid "max"
+msgstr "max"
+
+msgid ""
+"Following this is the actual packet contents, which varies for each type of "
+"packet. Note that this assumes Godot is compiled with single-precision "
+"floats, which is the default. If Godot was compiled with double-precision "
+"floats, the length of \"Float\" fields within data structures should be 8, "
+"and the offset should be ``(offset - 4) * 2 + 4``. The \"float\" type itself "
+"always uses double precision."
+msgstr ""
+"Därefter följer det faktiska paketinnehållet, som varierar beroende på "
+"pakettyp. Detta förutsätter att Godot har kompilerats med flyttal med enkel "
+"precision, vilket är standard. Om Godot har kompilerats med flyttal med "
+"dubbel precision ska längden på fälten av typen \"Float\" i datastrukturer "
+"vara 8 och förskjutningen vara ``(offset - 4) * 2 + 4``. Själva typen "
+"\"float\" använder alltid dubbel precision."
+
+msgid "0: null"
+msgstr "0: null"
+
+msgid "1: :ref:`bool<class_bool>`"
+msgstr "1: :ref:`bool<class_bool>`"
+
+msgid "Offset"
+msgstr "Förskjutning"
+
+msgid "Len"
+msgstr "Längd"
+
+msgid "Description"
+msgstr "Beskrivning"
+
+msgid "Integer"
+msgstr "Heltal"
+
+msgid "0 for False, 1 for True"
+msgstr "0 för False, 1 för True"
+
+msgid "2: :ref:`int<class_int>`"
+msgstr "2: :ref:`int<class_int>`"
+
+msgid ""
+"If no flags are set (flags == 0), the integer is sent as a 32 bit integer:"
+msgstr ""
+"Om inga flaggor är satta (flags == 0) skickas heltalet som ett 32-bitars "
+"heltal:"
+
+msgid "32-bit signed integer"
+msgstr "32-bitars signerat heltal"
+
+msgid ""
+"If flag ``ENCODE_FLAG_64`` is set (``flags & 1 == 1``), the integer is sent "
+"as a 64-bit integer:"
+msgstr ""
+"Om flaggan ``ENCODE_FLAG_64`` är satt (``flags & 1 == 1``) skickas heltalet "
+"som ett 64-bitars heltal:"
+
+msgid "64-bit signed integer"
+msgstr "64-bitars signerat heltal"
+
+msgid "3: :ref:`float<class_float>`"
+msgstr "3: :ref:`float<class_float>`"
+
+msgid ""
+"If no flags are set (flags == 0), the float is sent as a 32 bit single "
+"precision:"
+msgstr ""
+"Om inga flaggor är satta (flags == 0) skickas flyttalet som ett 32-bitars "
+"flyttal med enkel precision:"
+
+msgid "Float"
+msgstr "Float"
+
+msgid "IEEE 754 single-precision float"
+msgstr "Flyttal med enkel precision enligt IEEE 754"
+
+msgid ""
+"If flag ``ENCODE_FLAG_64`` is set (``flags & 1 == 1``), the float is sent as "
+"a 64-bit double precision number:"
+msgstr ""
+"Om flaggan ``ENCODE_FLAG_64`` är satt (``flags & 1 == 1``) skickas flyttalet "
+"som ett 64-bitars tal med dubbel precision:"
+
+msgid "IEEE 754 double-precision float"
+msgstr "Flyttal med dubbel precision enligt IEEE 754"
+
+msgid "4: :ref:`String<class_string>`"
+msgstr "4: :ref:`String<class_string>`"
+
+msgid "String length (in bytes)"
+msgstr "Strängens längd (i byte)"
+
+msgid "X"
+msgstr "X"
+
+msgid "Bytes"
+msgstr "Byte"
+
+msgid "UTF-8 encoded string"
+msgstr "UTF-8-kodad sträng"
+
+msgid "This field is padded to 4 bytes."
+msgstr "Det här fältet fylls ut till 4 byte."
+
+msgid "5: :ref:`Vector2<class_vector2>`"
+msgstr "5: :ref:`Vector2<class_vector2>`"
+
+msgid "X coordinate"
+msgstr "X-koordinat"
+
+msgid "Y coordinate"
+msgstr "Y-koordinat"
+
+msgid "6: :ref:`Rect2<class_rect2>`"
+msgstr "6: :ref:`Rect2<class_rect2>`"
+
+msgid "X size"
+msgstr "X-storlek"
+
+msgid "Y size"
+msgstr "Y-storlek"
+
+msgid "7: :ref:`Vector3<class_vector3>`"
+msgstr "7: :ref:`Vector3<class_vector3>`"
+
+msgid "Z coordinate"
+msgstr "Z-koordinat"
+
+msgid "8: :ref:`Transform2D<class_transform2d>`"
+msgstr "8: :ref:`Transform2D<class_transform2d>`"
+
+msgid "The X component of the X column vector, accessed via [0][0]"
+msgstr "X-komponenten i X-kolumnens vektor, hämtad med [0][0]"
+
+msgid "The Y component of the X column vector, accessed via [0][1]"
+msgstr "Y-komponenten i X-kolumnens vektor, hämtad med [0][1]"
+
+msgid "The X component of the Y column vector, accessed via [1][0]"
+msgstr "X-komponenten i Y-kolumnens vektor, hämtad med [1][0]"
+
+msgid "The Y component of the Y column vector, accessed via [1][1]"
+msgstr "Y-komponenten i Y-kolumnens vektor, hämtad med [1][1]"
+
+msgid "The X component of the origin vector, accessed via [2][0]"
+msgstr "X-komponenten i origo-vektorn, hämtad med [2][0]"
+
+msgid "The Y component of the origin vector, accessed via [2][1]"
+msgstr "Y-komponenten i origo-vektorn, hämtad med [2][1]"
+
+msgid "9: :ref:`Plane<class_plane>`"
+msgstr "9: :ref:`Plane<class_plane>`"
+
+msgid "Normal X"
+msgstr "Normalens X-komponent"
+
+msgid "Normal Y"
+msgstr "Normalens Y-komponent"
+
+msgid "Normal Z"
+msgstr "Normalens Z-komponent"
+
+msgid "Distance"
+msgstr "Distans"
+
+msgid "10: :ref:`Quaternion<class_quaternion>`"
+msgstr "10: :ref:`Quaternion<class_quaternion>`"
+
+msgid "Imaginary X"
+msgstr "Imaginärdel X"
+
+msgid "Imaginary Y"
+msgstr "Imaginärdel Y"
+
+msgid "Imaginary Z"
+msgstr "Imaginärdel Z"
+
+msgid "Real W"
+msgstr "Realdel W"
+
+msgid "11: :ref:`AABB<class_aabb>`"
+msgstr "11: :ref:`AABB<class_aabb>`"
+
+msgid "Z size"
+msgstr "Z-storlek"
+
+msgid "12: :ref:`Basis<class_basis>`"
+msgstr "12: :ref:`Basis<class_basis>`"
+
+msgid "The Z component of the X column vector, accessed via [0][2]"
+msgstr "Z-komponenten i X-kolumnens vektor, hämtad med [0][2]"
+
+msgid "The Z component of the Y column vector, accessed via [1][2]"
+msgstr "Z-komponenten i Y-kolumnens vektor, hämtad med [1][2]"
+
+msgid "The X component of the Z column vector, accessed via [2][0]"
+msgstr "X-komponenten i Z-kolumnens vektor, hämtad med [2][0]"
+
+msgid "32"
+msgstr "32"
+
+msgid "The Y component of the Z column vector, accessed via [2][1]"
+msgstr "Y-komponenten i Z-kolumnens vektor, hämtad med [2][1]"
+
+msgid "36"
+msgstr "36"
+
+msgid "The Z component of the Z column vector, accessed via [2][2]"
+msgstr "Z-komponenten i Z-kolumnens vektor, hämtad med [2][2]"
+
+msgid "13: :ref:`Transform3D<class_transform3d>`"
+msgstr "13: :ref:`Transform3D<class_transform3d>`"
+
+msgid "40"
+msgstr "40"
+
+msgid "The X component of the origin vector, accessed via [3][0]"
+msgstr "X-komponenten i origo-vektorn, hämtad med [3][0]"
+
+msgid "44"
+msgstr "44"
+
+msgid "The Y component of the origin vector, accessed via [3][1]"
+msgstr "Y-komponenten i origo-vektorn, hämtad med [3][1]"
+
+msgid "48"
+msgstr "48"
+
+msgid "The Z component of the origin vector, accessed via [3][2]"
+msgstr "Z-komponenten i origo-vektorn, hämtad med [3][2]"
+
+msgid "14: :ref:`Color<class_color>`"
+msgstr "14: :ref:`Color<class_color>`"
+
+msgid "Red (typically 0..1, can be above 1 for overbright colors)"
+msgstr "Röd (vanligtvis 0..1, men kan överstiga 1 för överexponerade färger)"
+
+msgid "Green (typically 0..1, can be above 1 for overbright colors)"
+msgstr "Grön (vanligtvis 0..1, men kan överstiga 1 för överexponerade färger)"
+
+msgid "Blue (typically 0..1, can be above 1 for overbright colors)"
+msgstr "Blå (vanligtvis 0..1, men kan överstiga 1 för överexponerade färger)"
+
+msgid "Alpha (0..1)"
+msgstr "Alfa (0..1)"
+
+msgid "15: :ref:`NodePath<class_nodepath>`"
+msgstr "15: :ref:`NodePath<class_nodepath>`"
+
+msgid ""
+"String length, or new format (val&0x80000000!=0 and NameCount=val&0x7FFFFFFF)"
+msgstr ""
+"Stränglängd eller nytt format (val&0x80000000!=0 and "
+"NameCount=val&0x7FFFFFFF)"
+
+msgid "For old format:"
+msgstr "För det gamla formatet:"
+
+msgid "Padded to 4 bytes."
+msgstr "Utfyllt till 4 byte."
+
+msgid "For new format:"
+msgstr "För det nya formatet:"
+
+msgid "Sub-name count"
+msgstr "Antal delnamn"
+
+msgid "Flags (absolute: val&1 != 0 )"
+msgstr "Flaggor (absolut: val&1 != 0 )"
+
+msgid "For each Name and Sub-Name"
+msgstr "För varje namn och delnamn"
+
+msgid "X+0"
+msgstr "X+0"
+
+msgid "String length"
+msgstr "Stränglängd"
+
+msgid "X+4"
+msgstr "X+4"
+
+msgid "Every name string is padded to 4 bytes."
+msgstr "Varje namnsträng fylls ut till 4 byte."
+
+msgid "16: :ref:`RID<class_rid>` (unsupported)"
+msgstr "16: :ref:`RID<class_rid>` (stöds inte)"
+
+msgid "17: :ref:`Object<class_object>`"
+msgstr "17: :ref:`Object<class_object>`"
+
+msgid ""
+"An Object could be serialized in three different ways: as a null value, with "
+"``full_objects = false``, or with ``full_objects = true``."
+msgstr ""
+"Ett objekt kan serialiseras på tre sätt: som ett nullvärde, med "
+"``full_objects = false`` eller med ``full_objects = true``."
+
+msgid "A null value"
+msgstr "Ett nullvärde"
+
+msgid "Zero (32-bit signed integer)"
+msgstr "Noll (32-bitars heltal med tecken)"
+
+msgid "``full_objects`` disabled"
+msgstr "``full_objects`` inaktiverat"
+
+msgid "The Object instance ID (64-bit signed integer)"
+msgstr "Objektets instans-ID (64-bitars heltal med tecken)"
+
+msgid "``full_objects`` enabled"
+msgstr "``full_objects`` aktiverat"
+
+msgid "Class name (String length)"
+msgstr "Klassnamn (stränglängd)"
+
+msgid "Class name (UTF-8 encoded string)"
+msgstr "Klassnamn (UTF-8-kodad sträng)"
+
+msgid "X+8"
+msgstr "X+8"
+
+msgid "The number of properties that are serialized"
+msgstr "Antal egenskaper som serialiseras"
+
+msgid "For each property:"
+msgstr "För varje egenskap:"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Property name (String length)"
+msgstr "Egenskapsnamn (stränglängd)"
+
+msgid "Y+4"
+msgstr "Y+4"
+
+msgid "Z"
+msgstr "Z"
+
+msgid "Property name (UTF-8 encoded string)"
+msgstr "Egenskapens namn (UTF-8-kodad sträng)"
+
+msgid "Y+4+Z"
+msgstr "Y+4+Z"
+
+msgid "W"
+msgstr "W"
+
+msgid "<variable>"
+msgstr "<variable>"
+
+msgid "Property value, using this same format"
+msgstr "Egenskapens värde i samma format"
+
+msgid ""
+"Not all properties are included. Only properties that are configured with "
+"the :ref:`PROPERTY_USAGE_STORAGE<class_@GlobalScope_constant_PROPERTY_USAGE_STORAGE>` "
+"flag set will be serialized. You can add a new usage flag to a property by "
+"overriding "
+"the :ref:`_get_property_list<class_Object_private_method__get_property_list>` "
+"method in your class. You can also check how property usage is configured by "
+"calling ``Object._get_property_list`` "
+"See :ref:`PropertyUsageFlags<enum_@GlobalScope_PropertyUsageFlags>` for the "
+"possible usage flags."
+msgstr ""
+"Bara egenskaper som har "
+"flaggan :ref:`PROPERTY_USAGE_STORAGE<class_@GlobalScope_constant_PROPERTY_USAGE_STORAGE>` "
+"serialiseras. Du kan lägga till en användningsflagga för en egenskap genom "
+"att åsidosätta "
+"metoden :ref:`_get_property_list<class_Object_private_method__get_property_list>` "
+"i din klass. Anropa ``Object._get_property_list`` för att se hur "
+"egenskaperna är konfigurerade. En lista över tillgängliga flaggor finns "
+"i :ref:`PropertyUsageFlags<enum_@GlobalScope_PropertyUsageFlags>`."
+
+msgid "18: :ref:`Dictionary<class_dictionary>`"
+msgstr "18: :ref:`Dictionary<class_dictionary>`"
+
+msgid "val&0x7FFFFFFF = elements, val&0x80000000 = shared (bool)"
+msgstr "val&0x7FFFFFFF = antal element, val&0x80000000 = delat (bool)"
+
+msgid ""
+"Then what follows is, for amount of \"elements\", pairs of key and value, "
+"one after the other, using this same format."
+msgstr ""
+"Därefter följer par av nyckel och värde, ett efter ett, för det angivna "
+"antalet ”element”, i samma format."
+
+msgid "19: :ref:`Array<class_array>`"
+msgstr "19: :ref:`Array<class_array>`"
+
+msgid ""
+"Then what follows is, for amount of \"elements\", values one after the "
+"other, using this same format."
+msgstr ""
+"Därefter följer värden ett efter ett, lika många som antalet ”element”, med "
+"samma format."
+
+msgid "20: :ref:`PackedByteArray<class_PackedByteArray>`"
+msgstr "20: :ref:`PackedByteArray<class_PackedByteArray>`"
+
+msgid "Array length (Bytes)"
+msgstr "Matrislängd (byte)"
+
+msgid "8..8+length"
+msgstr "8..8+length"
+
+msgid "Byte"
+msgstr "Byte"
+
+msgid "Byte (0..255)"
+msgstr "Byte (0–255)"
+
+msgid "The array data is padded to 4 bytes."
+msgstr "Matrisdata fylls ut till 4 byte."
+
+msgid "21: :ref:`PackedInt32Array<class_PackedInt32Array>`"
+msgstr "21: :ref:`PackedInt32Array<class_PackedInt32Array>`"
+
+msgid "Array length (Integers)"
+msgstr "Matrislängd (heltal)"
+
+msgid "8..8+length\\*4"
+msgstr "8..8+length\\*4"
+
+msgid "22: :ref:`PackedInt64Array<class_PackedInt64Array>`"
+msgstr "22: :ref:`PackedInt64Array<class_PackedInt64Array>`"
+
+msgid "8..8+length\\*8"
+msgstr "8..8+length\\*8"
+
+msgid "23: :ref:`PackedFloat32Array<class_PackedFloat32Array>`"
+msgstr "23: :ref:`PackedFloat32Array<class_PackedFloat32Array>`"
+
+msgid "Array length (Floats)"
+msgstr "Matrislängd (flyttal)"
+
+msgid "32-bit IEEE 754 single-precision float"
+msgstr "32-bitars flyttal med enkel precision enligt IEEE 754"
+
+msgid "24: :ref:`PackedFloat64Array<class_PackedFloat64Array>`"
+msgstr "24: :ref:`PackedFloat64Array<class_PackedFloat64Array>`"
+
+msgid "64-bit IEEE 754 double-precision float"
+msgstr "64-bitars flyttal med dubbel precision enligt IEEE 754"
+
+msgid "25: :ref:`PackedStringArray<class_PackedStringArray>`"
+msgstr "25: :ref:`PackedStringArray<class_PackedStringArray>`"
+
+msgid "Array length (Strings)"
+msgstr "Matrislängd (strängar)"
+
+msgid "For each String:"
+msgstr "För varje sträng:"
+
+msgid "Every string is padded to 4 bytes."
+msgstr "Varje sträng fylls ut till 4 byte."
+
+msgid "26: :ref:`PackedVector2Array<class_PackedVector2Array>`"
+msgstr "26: :ref:`PackedVector2Array<class_PackedVector2Array>`"
+
+msgid "Array length"
+msgstr "Arraylängd"
+
+msgid "8..12+length\\*8"
+msgstr "8..12+length\\*8"
+
+msgid "27: :ref:`PackedVector3Array<class_PackedVector3Array>`"
+msgstr "27: :ref:`PackedVector3Array<class_PackedVector3Array>`"
+
+msgid "8..8+length\\*12"
+msgstr "8..8+length\\*12"
+
+msgid "8..12+length\\*12"
+msgstr "8..12+length\\*12"
+
+msgid "8..16+length\\*12"
+msgstr "8..16+length\\*12"
+
+msgid "28: :ref:`PackedColorArray<class_PackedColorArray>`"
+msgstr "28: :ref:`PackedColorArray<class_PackedColorArray>`"
+
+msgid "8..8+length\\*16"
+msgstr "8..8+length\\*16"
+
+msgid "8..12+length\\*16"
+msgstr "8..12+length\\*16"
+
+msgid "8..16+length\\*16"
+msgstr "8..16+length\\*16"
+
+msgid "8..20+length\\*16"
+msgstr "8..20+length\\*16"

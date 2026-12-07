@@ -1,0 +1,574 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Character animation"
+msgstr "Karaktärsanimering"
+
+msgid ""
+"In this final lesson, we'll use Godot's built-in animation tools to make our "
+"characters float and flap. You'll learn to design animations in the editor "
+"and use code to make your game feel alive."
+msgstr ""
+"I den sista lektionen använder vi Godots inbyggda animeringsverktyg för att "
+"få figurerna att sväva och flaxa. Du får lära dig att utforma animeringar i "
+"redigeraren och använda kod för att göra spelet mer levande."
+
+msgid "|image0|"
+msgstr "|image0|"
+
+msgid "image0"
+msgstr "image0"
+
+msgid "We'll start with an introduction to using the animation editor."
+msgstr "Vi börjar med en introduktion till animationsredigeraren."
+
+msgid "Using the animation editor"
+msgstr "Använda animationsredigeraren"
+
+msgid ""
+"The engine comes with tools to author animations in the editor. You can then "
+"use the code to play and control them at runtime."
+msgstr ""
+"Motorn innehåller verktyg för att skapa animeringar i redigeraren. Därefter "
+"kan du använda kod för att spela upp och styra dem under körning."
+
+msgid ""
+"Open the player scene, select the ``Player`` node, and add "
+"an :ref:`AnimationPlayer <class_AnimationPlayer>` node."
+msgstr ""
+"Öppna spelarscenen, markera noden ``Player`` och lägg till "
+"en :ref:`AnimationPlayer <class_AnimationPlayer>`-nod."
+
+msgid "The *Animation* dock appears in the bottom panel."
+msgstr "Panelen *Animation* visas i den nedre panelen."
+
+msgid "|image1|"
+msgstr "|image1|"
+
+msgid "image1"
+msgstr "image1"
+
+msgid ""
+"It features a toolbar and the animation drop-down menu at the top, a track "
+"editor in the middle that's currently empty, and filter, snap, and zoom "
+"options at the bottom."
+msgstr ""
+"Den innehåller ett verktygsfält och menyn för animeringar högst upp, en "
+"spårredigerare i mitten som för närvarande är tom samt alternativ för "
+"filtrering, fästning och zoomning längst ned."
+
+msgid "Let's create an animation. Click on *Animation -> New*."
+msgstr "Nu skapar vi en animering. Klicka på *Animation → Nytt*."
+
+msgid "|image2|"
+msgstr "|image2|"
+
+msgid "image2"
+msgstr "image2"
+
+msgid "Name the animation \"float\"."
+msgstr "Ge animeringen namnet ”float”."
+
+msgid "|image3|"
+msgstr "|image3|"
+
+msgid "image3"
+msgstr "image3"
+
+msgid ""
+"Once you've created the animation, the timeline appears with numbers "
+"representing time in seconds."
+msgstr ""
+"När animeringen har skapats visas tidslinjen med siffror som anger tiden i "
+"sekunder."
+
+msgid "|image4|"
+msgstr "|image4|"
+
+msgid "image4"
+msgstr "image4"
+
+msgid ""
+"We want the animation to start playback automatically at the start of the "
+"game. Also, it should loop."
+msgstr ""
+"Vi vill att animeringen ska börja spelas automatiskt när spelet startar. Den "
+"ska också upprepas."
+
+msgid ""
+"To do so, you can click the autoplay button (|Autoplay|) in the animation "
+"toolbar and the looping arrows, respectively."
+msgstr ""
+"Klicka på knappen för automatisk uppspelning (|Autoplay|) i "
+"animeringsverktygsfältet och därefter på pilarna för upprepning."
+
+msgid "Autoplay"
+msgstr "Automatisk uppspelning"
+
+msgid "|image5|"
+msgstr "|image5|"
+
+msgid "image5"
+msgstr "image5"
+
+msgid ""
+"You can also pin the animation editor by clicking the pin icon in the top-"
+"right. This prevents it from folding when you click on the viewport and "
+"deselect the nodes."
+msgstr ""
+"Du kan även fästa animeringsredigeraren genom att klicka på nålikonen uppe "
+"till höger. Då fälls den inte ihop när du klickar i visningsområdet och "
+"avmarkerar noderna."
+
+msgid "|image6|"
+msgstr "|image6|"
+
+msgid "image6"
+msgstr "image6"
+
+msgid ""
+"Set the animation duration to ``1.2`` seconds in the top-right of the dock."
+msgstr ""
+"Ange animeringens längd till ``1.2`` sekunder uppe till höger i panelen."
+
+msgid ""
+"You should see the gray ribbon widen a bit. It shows you the start and end "
+"of your animation and the vertical blue line is your time cursor."
+msgstr ""
+"Det grå bandet ska bli något bredare. Det visar animeringens början och "
+"slut, och den lodräta blå linjen är tidsmarkören."
+
+msgid "|image7|"
+msgstr "|image7|"
+
+msgid "image7"
+msgstr "image7"
+
+msgid ""
+"You can click and drag the slider in the bottom-right to zoom in and out of "
+"the timeline."
+msgstr ""
+"Klicka på och dra reglaget nere till höger för att zooma in och ut på "
+"tidslinjen."
+
+msgid "|image8|"
+msgstr "|image8|"
+
+msgid "image8"
+msgstr "image8"
+
+msgid "The float animation"
+msgstr "Flytanimeringen"
+
+msgid ""
+"With the animation player node, you can animate most properties on as many "
+"nodes as you need. Notice the key icon next to properties in the "
+"*Inspector*. You can click any of them to create a keyframe, a time and "
+"value pair for the corresponding property. The keyframe gets inserted where "
+"your time cursor is in the timeline."
+msgstr ""
+"Med noden AnimationPlayer kan du animera de flesta egenskaper på så många "
+"noder som behövs. Lägg märke till nyckelikonerna bredvid egenskaperna i "
+"panelen *Granskare*. Klicka på en ikon för att skapa en nyckelbild som "
+"sparar egenskapens värde vid den tidpunkt som tidsmarkören visar."
+
+msgid ""
+"Let's insert our first keys. Here, we will animate both the position and the "
+"rotation of the ``Character`` node."
+msgstr ""
+"Nu infogar vi de första nycklarna. Vi animerar både positionen och "
+"rotationen för noden ``Character``."
+
+msgid ""
+"Select the ``Character`` and in the *Inspector* expand the *Transform* "
+"section. Click the key icon next to *Position*, and *Rotation*."
+msgstr ""
+"Markera ``Character`` och expandera avsnittet *Förvandla* i panelen "
+"*Granskare*. Klicka på nyckelikonen för både *Position* och *Rotation*."
+
+msgid "|image9|"
+msgstr "|image9|"
+
+msgid "image9"
+msgstr "image9"
+
+msgid ""
+"For this tutorial, just create RESET Track(s) which is the default choice"
+msgstr ""
+"I den här handledningen skapar du bara RESET-spår, vilket är det förvalda "
+"alternativet."
+
+msgid ""
+"Two tracks appear in the editor with a diamond icon representing each "
+"keyframe."
+msgstr "Två spår visas i redigeraren, med en rombikon för varje nyckelbild."
+
+msgid "|image10|"
+msgstr "|image10|"
+
+msgid "image10"
+msgstr "image10"
+
+msgid ""
+"You can click and drag on the diamonds to move them in time. Move the "
+"position key to ``0.3`` seconds and the rotation key to ``0.1`` seconds."
+msgstr ""
+"Du kan klicka på och dra romberna för att flytta dem i tiden. Flytta "
+"positionsnyckeln till ``0.3`` sekunder och rotationsnyckeln till ``0.1`` "
+"sekunder."
+
+msgid "|image11|"
+msgstr "|image11|"
+
+msgid "image11"
+msgstr "image11"
+
+msgid ""
+"Move the time cursor to ``0.5`` seconds by clicking and dragging on the gray "
+"timeline, or by entering it into the input field."
+msgstr ""
+"Flytta tidsmarkören till ``0.5`` sekunder genom att klicka och dra på den "
+"grå tidslinjen eller genom att skriva värdet i inmatningsfältet."
+
+msgid "|timeline_05_click|"
+msgstr "|timeline_05_click|"
+
+msgid "timeline_05_click"
+msgstr "timeline_05_click"
+
+msgid ""
+"In the *Inspector*, set the *Position*'s *Y* axis to ``0.65`` meters and the "
+"*Rotation*' *X* axis to ``8``."
+msgstr ""
+"Ställ in *Y*-värdet för *Position* på ``0.65`` meter och *X*-värdet för "
+"*Rotation* på ``8`` i panelen *Granskare*."
+
+msgid ""
+"If you don't see the properties in the *Inspector* panel, first click on the "
+"``Character`` node again in the *Scene* dock."
+msgstr ""
+"Om egenskaperna inte visas i panelen *Granskare* klickar du först på noden "
+"``Character`` igen i panelen *Scen*."
+
+msgid "|image12|"
+msgstr "|image12|"
+
+msgid "image12"
+msgstr "image12"
+
+msgid "Create a keyframe for both properties"
+msgstr "Skapa en nyckelbild för båda egenskaperna."
+
+msgid "|second_keys_both|"
+msgstr "|second_keys_both|"
+
+msgid "second_keys_both"
+msgstr "second_keys_both"
+
+msgid ""
+"Now, move the position keyframe to ``0.7`` seconds by dragging it on the "
+"timeline."
+msgstr ""
+"Flytta nu positionsnyckeln till ``0.7`` sekunder genom att dra den på "
+"tidslinjen."
+
+msgid "|image13|"
+msgstr "|image13|"
+
+msgid "image13"
+msgstr "image13"
+
+msgid ""
+"A lecture on the principles of animation is beyond the scope of this "
+"tutorial. Just note that you don't want to time and space everything evenly. "
+"Instead, animators play with timing and spacing, two core animation "
+"principles. You want to offset and contrast in your character's motion to "
+"make them feel alive."
+msgstr ""
+"En genomgång av animationens principer ligger utanför handledningens "
+"omfattning. Observera bara att tid och avstånd inte bör fördelas jämnt "
+"överallt. Animatörer arbetar i stället med timing och spacing, två "
+"grundläggande animationsprinciper. Förskjutningar och kontraster i figurens "
+"rörelser gör att den känns levande."
+
+msgid ""
+"Move the time cursor to the end of the animation, at ``1.2`` seconds. Set "
+"the Y position to about ``0.35`` and the X rotation to ``-9`` degrees. Once "
+"again, create a key for both properties."
+msgstr ""
+"Flytta tidsmarkören till slutet av animeringen, vid ``1.2`` sekunder. Ange Y-"
+"positionen till ungefär ``0.35`` och X-rotationen till ``-9`` grader. Skapa "
+"återigen en nyckel för båda egenskaperna."
+
+msgid "|animation_final_keyframes|"
+msgstr "|animation_final_keyframes|"
+
+msgid "animation_final_keyframes"
+msgstr "animation_final_keyframes"
+
+msgid ""
+"You can preview the result by clicking the play button or "
+"pressing :kbd:`Shift + D`. Click the stop button or press :kbd:`S` to stop "
+"playback."
+msgstr ""
+"Du kan förhandsgranska resultatet genom att klicka på uppspelningsknappen "
+"eller trycka på :kbd:`Shift + D`. Klicka på stoppknappen eller tryck "
+"på :kbd:`S` för att stoppa uppspelningen."
+
+msgid "|image14|"
+msgstr "|image14|"
+
+msgid "image14"
+msgstr "image14"
+
+msgid ""
+"You can see that the engine interpolates between your keyframes to produce a "
+"continuous animation. At the moment, though, the motion feels very robotic. "
+"This is because the default interpolation is linear, causing constant "
+"transitions, unlike how living things move in the real world."
+msgstr ""
+"Motorn interpolerar mellan nyckelbilderna så att rörelsen blir "
+"sammanhängande. Än så länge ser rörelsen mekanisk ut. Med den linjära "
+"interpolering som används som standard ändras värdet lika snabbt under hela "
+"övergången. Levande varelser rör sig sällan så."
+
+msgid "We can control the transition between keyframes using easing curves."
+msgstr ""
+"Med en övergångskurva kan vi styra hur snabbt eller långsamt värdet ändras "
+"mellan nyckelbilderna."
+
+msgid ""
+"Click and drag around the first two keys in the timeline to box select them."
+msgstr ""
+"Klicka och dra runt de två första nycklarna på tidslinjen för att markera "
+"dem med en ruta."
+
+msgid "|image15|"
+msgstr "|image15|"
+
+msgid "image15"
+msgstr "image15"
+
+msgid ""
+"You can edit the properties of both keys simultaneously in the *Inspector*, "
+"where you can see an *Easing* property."
+msgstr ""
+"Du kan redigera egenskaperna för båda nycklarna samtidigt i panelen "
+"*Granskare*, där egenskapen *Lätta* visas."
+
+msgid "|image16|"
+msgstr "|image16|"
+
+msgid "image16"
+msgstr "image16"
+
+msgid ""
+"Click and drag on the curve, pulling it towards the left. This will make it "
+"ease-out, that is to say, transition fast initially and slow down as the "
+"time cursor reaches the next keyframe."
+msgstr ""
+"Klicka på kurvan och dra den åt vänster. Då går rörelsen först snabbt och "
+"bromsar sedan in när tidsmarkören närmar sig nästa nyckelbild. Det kallas "
+"”ease-out”."
+
+msgid "|image17|"
+msgstr "|image17|"
+
+msgid "image17"
+msgstr "image17"
+
+msgid ""
+"Play the animation again to see the difference. The first half should "
+"already feel a bit bouncier."
+msgstr ""
+"Spela upp animeringen igen för att se skillnaden. Den första halvan bör "
+"redan kännas något mer studsande."
+
+msgid "Apply an ease-out to the second keyframe in the rotation track."
+msgstr "Använd samma inbromsning för den andra nyckelbilden i rotationsspåret."
+
+msgid "|image18|"
+msgstr "|image18|"
+
+msgid "image18"
+msgstr "image18"
+
+msgid ""
+"Do the opposite for the second position keyframe, dragging it to the right."
+msgstr ""
+"Gör tvärtom för den andra nyckelbilden i positionsspåret genom att dra "
+"kurvan åt höger."
+
+msgid "|image19|"
+msgstr "|image19|"
+
+msgid "image19"
+msgstr "image19"
+
+msgid "Your animation should look something like this."
+msgstr "Animeringen bör se ut ungefär så här."
+
+msgid "|image20|"
+msgstr "|image20|"
+
+msgid "image20"
+msgstr "image20"
+
+msgid ""
+"Animations update the properties of the animated nodes every frame, "
+"overriding initial values. If we directly animated the *Player* node, it "
+"would prevent us from moving it in code. This is where the *Pivot* node "
+"comes in handy: even though we animated the *Character*, we can still move "
+"and rotate the *Pivot* and layer changes on top of the animation in a script."
+msgstr ""
+"Animeringar uppdaterar de animerade nodernas egenskaper varje bildruta och "
+"åsidosätter deras ursprungliga värden. Om vi animerade noden *Player* direkt "
+"skulle den inte kunna flyttas med kod. Här är noden *Pivot* praktisk: även "
+"om *Character* är animerad kan vi fortfarande flytta och rotera *Pivot* och "
+"lägga skriptändringar ovanpå animeringen."
+
+msgid "If you play the game, the player's creature will now float!"
+msgstr "Om du kör spelet svävar spelarens varelse nu!"
+
+msgid ""
+"If the creature is a little too close to the floor, you can move the "
+"``Pivot`` up to offset it."
+msgstr ""
+"Om varelsen befinner sig lite för nära golvet kan du flytta ``Pivot`` uppåt "
+"för att kompensera."
+
+msgid "Controlling the animation in code"
+msgstr "Styra animeringen med kod"
+
+msgid ""
+"We can use code to control the animation playback based on the player's "
+"input. Let's change the animation speed when the character is moving."
+msgstr ""
+"Vi kan styra animeringens uppspelning med kod utifrån spelarens inmatning. "
+"Nu ändrar vi animeringshastigheten när figuren rör sig."
+
+msgid "Open the ``Player``'s script by clicking the script icon next to it."
+msgstr ""
+"Öppna skriptet för ``Player`` genom att klicka på skriptikonen bredvid noden."
+
+msgid "|image21|"
+msgstr "|image21|"
+
+msgid "image21"
+msgstr "image21"
+
+msgid ""
+"In ``_physics_process()``, after the line where we check the ``direction`` "
+"vector, add the following code."
+msgstr ""
+"Lägg till följande kod i ``_physics_process()`` efter raden där vi "
+"kontrollerar vektorn ``direction``."
+
+msgid ""
+"This code makes it so when the player moves, we multiply the playback speed "
+"by ``4``. When they stop, we reset it to normal."
+msgstr ""
+"Koden gör att uppspelningshastigheten multipliceras med ``4`` när spelaren "
+"rör sig. När spelaren stannar återställs hastigheten till den normala."
+
+msgid ""
+"We mentioned that the ``Pivot`` could layer transforms on top of the "
+"animation. We can make the character arc when jumping using the following "
+"line of code. Add it at the end of ``_physics_process()``."
+msgstr ""
+"Vi nämnde att ``Pivot`` kan lägga transformeringar ovanpå animeringen. Med "
+"följande kodrad kan figuren luta i en båge när den hoppar. Lägg till raden "
+"sist i ``_physics_process()``."
+
+msgid "Animating the mobs"
+msgstr "Animera monstren"
+
+msgid ""
+"Here's another nice trick with animations in Godot: as long as you use a "
+"similar node structure, you can copy them to different scenes."
+msgstr ""
+"Här är ett annat praktiskt knep med animeringar i Godot: om nodstrukturen är "
+"likartad kan animeringar kopieras mellan olika scener."
+
+msgid ""
+"For example, both the ``Mob`` and the ``Player`` scenes have a ``Pivot`` and "
+"a ``Character`` node, so we can reuse animations between them."
+msgstr ""
+"Både scenerna ``Mob`` och ``Player`` har exempelvis noderna ``Pivot`` och "
+"``Character``, så vi kan återanvända animeringar mellan dem."
+
+msgid ""
+"Open the *Player* scene, select the AnimationPlayer node and then click on "
+"**Animation > Manage Animations...**. Click the *Copy animation to "
+"clipboard* button (two small squares) alongside the *float* animation. Click "
+"OK to close the window."
+msgstr ""
+"Öppna scenen *Player*, markera noden AnimationPlayer och klicka sedan på "
+"**Animation → Hantera animationer...**. Klicka på knappen *Kopiera animation "
+"till Urklipp* (två små rutor) bredvid animeringen *float*. Klicka på OK för "
+"att stänga fönstret."
+
+msgid ""
+"Then open ``mob.tscn``, create an :ref:`AnimationPlayer "
+"<class_AnimationPlayer>` child node and select it. Click **Animation > "
+"Manage Animations**, then **New Library**. You should see the message "
+"\"Global library will be created.\" Leave the text field blank and click OK. "
+"Click the *Paste* icon (clipboard) and it should appear in the window. Click "
+"OK to close the window."
+msgstr ""
+"Öppna därefter ``mob.tscn``, skapa en barnnod av typen :ref:`AnimationPlayer "
+"<class_AnimationPlayer>` och markera den. Klicka på **Animation → Hantera "
+"animationer...** och sedan **Nytt bibliotek**. Meddelandet ”Globalt "
+"bibliotek skapas.” ska visas. Lämna textfältet tomt och klicka på OK. Klicka "
+"på ikonen *Klistra in* (urklipp), så ska animeringen visas i fönstret. "
+"Klicka på OK för att stänga det."
+
+msgid ""
+"Next, make sure that the autoplay button (|Autoplay|) and the looping arrows "
+"(Animation looping) are also turned on in the animation editor in the bottom "
+"panel. That's it; all monsters will now play the float animation."
+msgstr ""
+"Kontrollera sedan att knappen för automatisk uppspelning (|Autoplay|) och "
+"pilarna för upprepning (Animation looping) är aktiverade i "
+"animeringsredigeraren i den nedre panelen. Nu spelar alla monster upp "
+"animeringen *float*."
+
+msgid ""
+"We can change the playback speed based on the creature's ``random_speed``. "
+"Open the *Mob*'s script and at the end of the ``initialize()`` function, add "
+"the following line."
+msgstr ""
+"Vi kan ändra uppspelningshastigheten utifrån varelsens ``random_speed``. "
+"Öppna skriptet för *Mob* och lägg till följande rad sist i funktionen "
+"``initialize()``."
+
+msgid "And with that, you finished coding your first complete 3D game."
+msgstr "Därmed har du programmerat ditt första kompletta 3D-spel."
+
+msgid "**Congratulations**!"
+msgstr "**Grattis**!"
+
+msgid ""
+"In the next part, we'll quickly recap what you learned and give you some "
+"links to keep learning more. But for now, here are the complete "
+"``player.gd`` and ``mob.gd`` so you can check your code against them."
+msgstr ""
+"I nästa del sammanfattar vi snabbt vad du har lärt dig och ger några länkar "
+"för fortsatt lärande. Här är först de fullständiga skripten ``player.gd`` "
+"och ``mob.gd`` så att du kan jämföra dem med din kod."
+
+msgid "Here's the *Player* script."
+msgstr "Här är skriptet för *Player*."
+
+msgid "And the *Mob*'s script."
+msgstr "Och här är skriptet för *Mob*."

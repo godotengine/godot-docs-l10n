@@ -1,0 +1,212 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Custom resource format loaders"
+msgstr "Anpassade resursformatläsare"
+
+msgid "Introduction"
+msgstr "Introduktion"
+
+msgid ""
+"ResourceFormatLoader is a factory interface for loading file assets. "
+"Resources are primary containers. When load is called on the same file path "
+"again, the previous loaded Resource will be referenced. Naturally, loaded "
+"resources must be stateless."
+msgstr ""
+"ResourceFormatLoader är ett fabriksgränssnitt för att läsa in filer som "
+"tillgångar. Resurser är grundläggande behållare. Om ``load`` anropas igen "
+"med samma sökväg återanvänds den tidigare inlästa resursen. Inlästa resurser "
+"måste därför vara tillståndslösa."
+
+msgid ""
+"This guide assumes the reader knows how to create C++ modules and Godot data "
+"types. If not, refer to this guide: :ref:`doc_custom_modules_in_cpp`"
+msgstr ""
+"Den här guiden förutsätter att du vet hur du skapar C++-moduler och Godots "
+"datatyper. Läs annars :ref:`den här guiden <doc_custom_modules_in_cpp>`"
+
+msgid "References"
+msgstr "Referenser"
+
+msgid ":ref:`ResourceLoader<class_resourceloader>`"
+msgstr ":ref:`ResourceLoader<class_resourceloader>`"
+
+msgid ""
+"`core/io/resource_loader.cpp <https://github.com/godotengine/godot/blob/"
+"master/core/io/resource_loader.cpp>`_"
+msgstr ""
+"`core/io/resource_loader.cpp <https://github.com/godotengine/godot/blob/"
+"master/core/io/resource_loader.cpp>`_"
+
+msgid "What for?"
+msgstr "Vad kan moduler användas till?"
+
+msgid "Adding new support for many file formats"
+msgstr "Lägga till stöd för fler filformat"
+
+msgid "Audio formats"
+msgstr "Ljudformat"
+
+msgid "Video formats"
+msgstr "Videoformat"
+
+msgid "Machine learning models"
+msgstr "Maskininlärningsmodeller"
+
+msgid "What not?"
+msgstr "Och så vidare?"
+
+msgid "Raster images"
+msgstr "Rasterbilder"
+
+msgid "ImageFormatLoader should be used to load images."
+msgstr "Använd ImageFormatLoader för att läsa in bilder."
+
+msgid ""
+"`core/io/image_loader.h <https://github.com/godotengine/godot/blob/master/"
+"core/io/image_loader.h>`_"
+msgstr ""
+"`core/io/image_loader.h <https://github.com/godotengine/godot/blob/master/"
+"core/io/image_loader.h>`_"
+
+msgid "Creating a ResourceFormatLoader"
+msgstr "Skapa en ResourceFormatLoader"
+
+msgid ""
+"Each file format consist of a data container and a ``ResourceFormatLoader``."
+msgstr ""
+"Varje filformat består av en databehållare och en ``ResourceFormatLoader``."
+
+msgid ""
+"ResourceFormatLoaders are classes which return all the necessary metadata "
+"for supporting new extensions in Godot. The class must return the format "
+"name and the extension string."
+msgstr ""
+"ResourceFormatLoader-klasser returnerar alla metadata som behövs för att "
+"lägga till stöd för nya filändelser i Godot. Klassen måste returnera "
+"formatnamnet och filändelsen."
+
+msgid ""
+"In addition, ResourceFormatLoaders must convert file paths into resources "
+"with the ``load`` function. To load a resource, ``load`` must read and "
+"handle data serialization."
+msgstr ""
+"Dessutom måste ResourceFormatLoader omvandla sökvägar till resurser med "
+"funktionen ``load``. För att läsa in en resurs måste ``load`` läsa och "
+"hantera dataserialiseringen."
+
+msgid "resource_loader_json.h"
+msgstr "resource_loader_json.h"
+
+msgid "resource_loader_json.cpp"
+msgstr "resource_loader_json.cpp"
+
+msgid "Creating a ResourceFormatSaver"
+msgstr "Skapa en ResourceFormatSaver"
+
+msgid ""
+"If you'd like to be able to edit and save a resource, you can implement a "
+"``ResourceFormatSaver``:"
+msgstr ""
+"Om du vill kunna redigera och spara en resurs kan du implementera en "
+"``ResourceFormatSaver``:"
+
+msgid "resource_saver_json.h"
+msgstr "resource_saver_json.h"
+
+msgid "resource_saver_json.cpp"
+msgstr "resource_saver_json.cpp"
+
+msgid "Creating custom data types"
+msgstr "Skapa anpassade datatyper"
+
+msgid ""
+"Godot may not have a proper substitute within its :ref:`doc_core_types` or "
+"managed resources. Godot needs a new registered data type to understand "
+"additional binary formats such as machine learning models."
+msgstr ""
+"Godot kanske saknar en lämplig motsvarighet bland sina :ref:`doc_core_types` "
+"eller hanterade resurser. Då behöver Godot en ny registrerad datatyp för att "
+"förstå fler binärformat, till exempel maskininlärningsmodeller."
+
+msgid "Here is an example of creating a custom datatype:"
+msgstr "Här är ett exempel på hur du skapar en egen datatyp:"
+
+msgid "resource_json.h"
+msgstr "resource_json.h"
+
+msgid "resource_json.cpp"
+msgstr "resource_json.cpp"
+
+msgid "Considerations"
+msgstr "Överväganden"
+
+msgid ""
+"Some libraries may not define certain common routines such as IO handling. "
+"Therefore, Godot call translations are required."
+msgstr ""
+"Vissa bibliotek kanske inte definierar vanliga rutiner, till exempel för I/O-"
+"hantering. Därför behövs översättningsfunktioner för Godots anrop."
+
+msgid ""
+"For example, here is the code for translating ``FileAccess`` calls into "
+"``std::istream``."
+msgstr ""
+"Här är till exempel koden som översätter anrop till ``FileAccess`` till "
+"``std::istream``."
+
+msgid "`istream <https://cplusplus.com/reference/istream/istream/>`_"
+msgstr "`istream <https://cplusplus.com/reference/istream/istream/>`_"
+
+msgid ""
+"`streambuf <https://cplusplus.com/reference/streambuf/streambuf/?"
+"kw=streambuf>`_"
+msgstr ""
+"`streambuf <https://cplusplus.com/reference/streambuf/streambuf/?"
+"kw=streambuf>`_"
+
+msgid ""
+"`core/io/file_access.h <https://github.com/godotengine/godot/blob/master/"
+"core/io/file_access.h>`_"
+msgstr ""
+"`core/io/file_access.h <https://github.com/godotengine/godot/blob/master/"
+"core/io/file_access.h>`_"
+
+msgid "Registering the new file format"
+msgstr "Registrera det nya filformatet"
+
+msgid ""
+"Godot registers ``ResourcesFormatLoader`` with a ``ResourceLoader`` handler. "
+"The handler selects the proper loader automatically when ``load`` is called."
+msgstr ""
+"Godot registrerar ``ResourcesFormatLoader`` med en ``ResourceLoader``-"
+"hanterare. Hanteraren väljer automatiskt rätt läsare när ``load`` anropas."
+
+msgid "register_types.h"
+msgstr "register_types.h"
+
+msgid "register_types.cpp"
+msgstr "register_types.cpp"
+
+msgid "Loading it on GDScript"
+msgstr "Läs in formatet i GDScript"
+
+msgid ""
+"Save a file called ``demo.json`` with the following contents and place it in "
+"the project's root folder:"
+msgstr ""
+"Spara en fil med namnet ``demo.json`` och följande innehåll i projektets "
+"rotkatalog:"
+
+msgid "Then attach the following script to any node:"
+msgstr "Koppla sedan följande skript till valfri nod:"

@@ -1,0 +1,82 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0107: Types not derived from Node should not export Node members"
+msgstr ""
+"GD0107: Typer som inte ärver från Node bör inte exportera medlemmar av nodtyp"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0107"
+msgstr "GD0107"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Breaking"
+msgstr "Brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A type that doesn't derive from ``Node`` contains an exported field or "
+"property of a type that derives from ``Node``."
+msgstr ""
+"En typ som inte ärver från ``Node`` innehåller ett exporterat fält eller en "
+"exporterad egenskap vars typ ärver från ``Node``."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"Exported nodes are serialized as ``NodePath``. Only types derived from "
+"``Node`` are able to get the node instance from the ``NodePath``."
+msgstr ""
+"Exporterade noder serialiseras som ``NodePath``. Endast typer som ärver från "
+"``Node`` kan hämta nodinstansen med hjälp av dess ``NodePath``."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, avoid exporting ``Node`` members on a type "
+"that doesn't derive from ``Node``, or consider exporting a ``NodePath``."
+msgstr ""
+"Undvik att exportera medlemmar av typen ``Node`` från en typ som inte ärver "
+"från ``Node``. Du kan också överväga att exportera en ``NodePath``."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Types that don't derive from "
+"``Node`` will be unable to retrieve the right node instance for exported "
+"``Node`` members, resulting in unexpected runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. Typer som inte ärver från ``Node`` kan inte "
+"hämta rätt nodinstans för exporterade medlemmar av typen ``Node``. Det leder "
+"till oväntade fel vid körning."

@@ -1,0 +1,570 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Core types"
+msgstr "Grundtyper"
+
+msgid ""
+"Godot has a rich set of classes and templates that compose its core, and "
+"everything is built upon them."
+msgstr ""
+"Godots kärna består av många klasser och mallar som allt annat bygger på."
+
+msgid ""
+"This reference will try to list them in order for their better understanding."
+msgstr "Den här referensen listar dem för att göra dem enklare att förstå."
+
+msgid "Allocating memory"
+msgstr "Minnesallokering"
+
+msgid ""
+"Godot has many tricks for ensuring memory safety and tracking memory usage. "
+"Because of this, the regular C and C++ library calls should not be used. "
+"Instead, a few replacements are provided."
+msgstr ""
+"Godot använder flera metoder för att säkerställa minnessäkerhet och hålla "
+"reda på minnesanvändningen. Därför ska de vanliga biblioteksanropen i C och "
+"C++ inte användas. I stället tillhandahålls några ersättningar."
+
+msgid "For C-style allocation, Godot provides a few macros:"
+msgstr "För C-liknande allokering tillhandahåller Godot några makron:"
+
+msgid ""
+"These are equivalent to the usual ``malloc()``, ``realloc()``, and "
+"``free()`` of the C standard library."
+msgstr ""
+"De motsvarar ``malloc()``, ``realloc()`` och ``free()`` i C:s "
+"standardbibliotek."
+
+msgid "For C++-style allocation, special macros are provided:"
+msgstr "För C++-liknande allokering tillhandahålls särskilda makron:"
+
+msgid ""
+"These are equivalent to ``new``, ``delete``, ``new[]``, and ``delete[]`` "
+"respectively."
+msgstr "De motsvarar ``new``, ``delete``, ``new[]`` respektive ``delete[]``."
+
+msgid ""
+"``memnew``/``memdelete`` also use a little C++ magic to automatically call "
+"post-init and pre-release functions. For example, this is used to notify "
+"Objects right after they are created, and right before they are deleted."
+msgstr ""
+"``memnew``/``memdelete`` använder också lite C++-magi för att automatiskt "
+"anropa funktioner efter initiering och före frigöring. Det används till "
+"exempel för att meddela Object-objekt direkt efter att de skapats och precis "
+"innan de tas bort."
+
+msgid ""
+"`core/os/memory.h <https://github.com/godotengine/godot/blob/master/core/os/"
+"memory.h>`__"
+msgstr ""
+"`core/os/memory.h <https://github.com/godotengine/godot/blob/master/core/os/"
+"memory.h>`__"
+
+msgid "Containers"
+msgstr "Behållare"
+
+msgid ""
+"Godot provides its own set of containers, which means STL containers like "
+"``std::string`` and ``std::vector`` are generally not used in the codebase. "
+"See :ref:`doc_faq_why_not_stl` for more information."
+msgstr ""
+"Godot tillhandahåller egna behållare. Därför används STL-behållare som "
+"``std::string`` och ``std::vector`` i regel inte i kodbasen. Mer information "
+"finns i :ref:`doc_faq_why_not_stl`."
+
+msgid ""
+"A 📜 icon denotes the type is part of :ref:`Variant <doc_variant_class>`. "
+"This means it can be used as a parameter or return value of a method exposed "
+"to the scripting API."
+msgstr ""
+"Ikonen 📜 anger att typen ingår i :ref:`Variant <doc_variant_class>`. Det "
+"innebär att den kan användas som parameter eller returvärde för en metod som "
+"exponeras i skript-API:t."
+
+msgid "Godot datatype"
+msgstr "Godot-datatyp"
+
+msgid "Closest C++ STL datatype"
+msgstr "Närmaste datatyp i C++ STL"
+
+msgid "Comment"
+msgstr "Kommentar"
+
+msgid "|string| 📜"
+msgstr "|string| 📜"
+
+msgid "``std::string``"
+msgstr "``std::string``"
+
+msgid ""
+"**Use this as the \"default\" string type.** ``String`` uses UTF-32 encoding "
+"to simplify processing thanks to its fixed character size."
+msgstr ""
+"**Använd den här som standardtypen för strängar.** ``String`` använder "
+"UTF-32-kodning, vilket förenklar bearbetningen eftersom varje tecken har "
+"samma storlek."
+
+msgid "|vector|"
+msgstr "|vector|"
+
+msgid "``std::vector``"
+msgstr "``std::vector``"
+
+msgid ""
+"**Use this as the \"default\" vector type.** Uses copy-on-write (COW) "
+"semantics. This means it's generally slower but can be copied around almost "
+"for free. Use ``LocalVector`` instead where COW isn't needed and performance "
+"matters."
+msgstr ""
+"**Använd den här som standardtypen för vektorer.** Den använder semantik för "
+"kopiering vid skrivning (COW). Det innebär att den oftast är långsammare, "
+"men kan kopieras nästan utan kostnad. Använd ``LocalVector`` i stället när "
+"COW inte behövs och prestanda är viktigt."
+
+msgid "|hash_set|"
+msgstr "|hash_set|"
+
+msgid "``std::unordered_set``"
+msgstr "``std::unordered_set``"
+
+msgid "**Use this as the \"default\" set type.**"
+msgstr "**Använd den här som standardtypen för mängder.**"
+
+msgid "|a_hash_map|"
+msgstr "|a_hash_map|"
+
+msgid "``std::unordered_map``"
+msgstr "``std::unordered_map``"
+
+msgid ""
+"**Use this as the \"default\" map type.** Does not preserve insertion order. "
+"Note that pointers into the map, as well as iterators, are not stable under "
+"mutations. If either of these affordances are needed, use ``HashMap`` "
+"instead."
+msgstr ""
+"**Använd den här som standardtypen för avbildningar.** Den bevarar inte "
+"insättningsordningen. Observera att pekare till element i avbildningen och "
+"iteratorer blir ogiltiga när den ändras. Om du behöver någon av dessa "
+"egenskaper använder du ``HashMap`` i stället."
+
+msgid "|string_name| 📜"
+msgstr "|string_name| 📜"
+
+msgid ""
+"Uses string interning for fast comparisons. Use this for static strings that "
+"are referenced frequently and used in multiple locations in the engine."
+msgstr ""
+"Använder stränginternning för snabba jämförelser. Använd den för statiska "
+"strängar som refereras ofta och används på flera ställen i motorn."
+
+msgid "|char_string|, |char16_string|"
+msgstr "|char_string|, |char16_string|"
+
+msgid "``std::u8string`` ``std::u16string``"
+msgstr "``std::u8string`` ``std::u16string``"
+
+msgid ""
+"``String``-likes that use ``char`` and ``char16_t``, respectively. These are "
+"aliases of ``CharStringT<T>``; ``wchar_t`` and others are also supported."
+msgstr ""
+"Typer som liknar ``String`` och använder ``char`` respektive ``char16_t``. "
+"De är alias för ``CharStringT<T>``; även ``wchar_t`` och andra typer stöds."
+
+msgid "|local_vector|"
+msgstr "|local_vector|"
+
+msgid ""
+"Closer to ``std::vector`` in semantics, doesn't use copy-on-write (COW) thus "
+"it's faster than ``Vector``. Prefer it over ``Vector`` when copying it "
+"cheaply is not needed."
+msgstr ""
+"Den fungerar mer som ``std::vector`` och använder inte kopiering vid "
+"skrivning (COW), vilket gör den snabbare än ``Vector``. Välj den framför "
+"``Vector`` när billig kopiering inte behövs."
+
+msgid "|array| 📜"
+msgstr "|array| 📜"
+
+msgid ""
+"Values can be of any Variant type. No static typing is imposed. Uses shared "
+"reference counting, similar to ``std::shared_ptr``. Uses Vector<Variant> "
+"internally."
+msgstr ""
+"Värdena kan vara av valfri Variant-typ. Ingen statisk typning används. Den "
+"använder delad referensräkning, liksom ``std::shared_ptr``, och använder "
+"internt Vector<Variant>."
+
+msgid "|typed_array| 📜"
+msgstr "|typed_array| 📜"
+
+msgid ""
+"Subclass of ``Array`` but with static typing for its elements. Not to be "
+"confused with ``Packed*Array``, which is internally a ``Vector``."
+msgstr ""
+"En underklass till ``Array`` med statisk typning av elementen. Ska inte "
+"förväxlas med ``Packed*Array``, som internt är en ``Vector``."
+
+msgid "|packed_array| 📜"
+msgstr "|packed_array| 📜"
+
+msgid ""
+"Alias of ``Vector``, e.g. ``PackedColorArray = Vector<Color>``. Only a "
+"limited list of packed array types are available (use ``TypedArray`` "
+"otherwise)."
+msgstr ""
+"Ett alias för ``Vector``, till exempel ``PackedColorArray = Vector<Color>``. "
+"Det finns bara ett begränsat antal packade arraytyper. Använd annars "
+"``TypedArray``."
+
+msgid "|list|"
+msgstr "|list|"
+
+msgid "``std::list``"
+msgstr "``std::list``"
+
+msgid ""
+"Linked list type. Generally slower than other array/vector types. Prefer "
+"using other types in new code, unless using ``List`` avoids the need for "
+"type conversions."
+msgstr ""
+"En länkad listtyp. Den är i regel långsammare än andra array- och "
+"vektortyper. Använd helst andra typer i ny kod, utom när ``List`` gör att "
+"typkonverteringar kan undvikas."
+
+msgid "|fixed_vector|"
+msgstr "|fixed_vector|"
+
+msgid "``std::array``"
+msgstr "``std::array``"
+
+msgid ""
+"Vector with a fixed capacity (more similar to "
+"``boost::container::static_vector``). This container type is more efficient "
+"than other vector-like types because it makes no heap allocations."
+msgstr ""
+"En vektor med fast kapacitet, mer lik ``boost::container::static_vector``. "
+"Den här behållartypen är effektivare än andra vektortyper eftersom den inte "
+"allokerar minne på heapen."
+
+msgid "|span|"
+msgstr "|span|"
+
+msgid "``std::span``"
+msgstr "``std::span``"
+
+msgid ""
+"Represents read-only access to a contiguous array without needing to copy "
+"any data. Note that ``Span`` is designed to be a high performance API: It "
+"does not perform parameter correctness checks in the same way you might be "
+"used to with other Godot containers. Use with care. ``Span`` can be "
+"constructed from most array-like containers (e.g. ``vector.span()``)."
+msgstr ""
+"Ger skrivskyddad åtkomst till en sammanhängande array utan att data behöver "
+"kopieras. Observera att ``Span`` är ett högprestanda-API: det kontrollerar "
+"inte att parametrarna är korrekta på samma sätt som andra Godot-behållare. "
+"Använd det med försiktighet. ``Span`` kan konstrueras från de flesta "
+"arrayliknande behållare, till exempel ``vector.span()``."
+
+msgid "|rb_set|"
+msgstr "|rb_set|"
+
+msgid "``std::set``"
+msgstr "``std::set``"
+
+msgid ""
+"Uses a `red-black tree <https://en.wikipedia.org/wiki/Red-black_tree>`__ for "
+"faster access."
+msgstr ""
+"Använder ett `röd-svart träd <https://en.wikipedia.org/wiki/Red-"
+"black_tree>`__ för snabbare åtkomst."
+
+msgid "|v_set|"
+msgstr "|v_set|"
+
+msgid "``std::flat_set``"
+msgstr "``std::flat_set``"
+
+msgid ""
+"Uses copy-on-write (COW) semantics. This means it's generally slower but can "
+"be copied around almost for free. The performance benefits of ``VSet`` "
+"aren't established, so prefer using other types."
+msgstr ""
+"Använder kopiering vid skrivning (COW). Det innebär att den vanligtvis är "
+"långsammare, men kan kopieras nästan utan kostnad. Prestandafördelarna med "
+"``VSet`` är inte fastställda, så använd helst andra typer."
+
+msgid "|hash_map|"
+msgstr "|hash_map|"
+
+msgid ""
+"Defensive (robust but slow) map type. Preserves insertion order. Pointers to "
+"keys and values, as well as iterators, are stable under mutation. Use this "
+"map type when either of these affordances are needed. Use ``AHashMap`` "
+"otherwise."
+msgstr ""
+"En robust men långsam avbildningstyp. Bevarar insättningsordningen. Pekare "
+"till nycklar och värden samt iteratorer förblir giltiga när avbildningen "
+"ändras. Använd den här typen när du behöver någon av dessa egenskaper. "
+"Använd annars ``AHashMap``."
+
+msgid "|rb_map|"
+msgstr "|rb_map|"
+
+msgid "``std::map``"
+msgstr "``std::map``"
+
+msgid ""
+"Map type that uses a `red-black tree <https://en.wikipedia.org/wiki/Red-"
+"black_tree>`__ to find keys. The performance benefits of ``RBMap`` aren't "
+"established, so prefer using other types."
+msgstr ""
+"En avbildningstyp som använder ett `röd-svart träd <https://en.wikipedia.org/"
+"wiki/Red-black_tree>`__ för att hitta nycklar. Prestandafördelarna med "
+"``RBMap`` är inte fastställda, så använd helst andra typer."
+
+msgid "|dictionary| 📜"
+msgstr "|dictionary| 📜"
+
+msgid ""
+"Keys and values can be of any Variant type. No static typing is imposed. "
+"Uses shared reference counting, similar to ``std::shared_ptr``. Preserves "
+"insertion order. Uses ``HashMap<Variant>`` internally."
+msgstr ""
+"Nycklar och värden kan vara av valfri Variant-typ. Ingen statisk typning "
+"används. Den använder delad referensräkning, liksom ``std::shared_ptr``, "
+"bevarar insättningsordningen och använder internt ``HashMap<Variant>``."
+
+msgid "|typed_dictionary| 📜"
+msgstr "|typed_dictionary| 📜"
+
+msgid ""
+"Subclass of ``Dictionary`` but with static typing for its keys and values."
+msgstr ""
+"En underklass till ``Dictionary`` med statisk typning av nycklar och värden."
+
+msgid "|pair|"
+msgstr "|pair|"
+
+msgid "``std::pair``"
+msgstr "``std::pair``"
+
+msgid ""
+"Stores a single pair. See also ``KeyValue`` in the same file, which uses "
+"read-only keys."
+msgstr ""
+"Lagrar ett enda par. Se även ``KeyValue`` i samma fil, som använder "
+"skrivskyddade nycklar."
+
+msgid "Relocation safety"
+msgstr "Omlokaliseringssäkerhet"
+
+msgid ""
+"Godot's containers assume their elements are `trivially relocatable <https://"
+"open-std.org/JTC1/SC22/WG21/docs/papers/2020/p1144r5.html>`__."
+msgstr ""
+"Godots behållare förutsätter att elementen är `trivialt flyttbara <https://"
+"open-std.org/JTC1/SC22/WG21/docs/papers/2020/p1144r5.html>`__."
+
+msgid ""
+"This means that, if you store data types in it that have pointers to "
+"themselves, or are otherwise `not trivially relocatable <https://open-"
+"std.org/JTC1/SC22/WG21/docs/papers/2020/p1144r5.html#non-trivial-"
+"samples>`__, Godot might crash. Note that storing **pointers to** objects "
+"that are not trivially relocatable, such as some Object subclasses, is "
+"unproblematic and supported."
+msgstr ""
+"Det innebär att Godot kan krascha om du lagrar datatyper som innehåller "
+"pekare till sig själva eller på annat sätt är `icke-trivialt flyttbara "
+"<https://open-std.org/JTC1/SC22/WG21/docs/papers/2020/p1144r5.html#non-"
+"trivial-samples>`__. Det går däremot bra att lagra **pekare till** objekt "
+"som inte är trivialt flyttbara, till exempel vissa underklasser till Object."
+
+msgid ""
+"The reason to assume trivial relocatability is that it allows us to make use "
+"of important optimization techniques, such as relocation by ``memcpy`` or "
+"``realloc``."
+msgstr ""
+"Antagandet om trivial flyttbarhet gör det möjligt att använda viktiga "
+"optimeringstekniker, till exempel flyttning med ``memcpy`` eller ``realloc``."
+
+msgid ""
+"`GH-100509 <https://github.com/godotengine/godot/issues/100509>`__ tracks "
+"this decision."
+msgstr ""
+"`GH-100509 <https://github.com/godotengine/godot/issues/100509>`__ följer "
+"detta beslut."
+
+msgid "Multithreading / Concurrency"
+msgstr "Flertrådning och samtidighet"
+
+msgid ""
+"You can find more information on multithreading strategies "
+"at :ref:`doc_using_multiple_threads`."
+msgstr ""
+"Mer information om strategier för flertrådning finns "
+"i :ref:`doc_using_multiple_threads`."
+
+msgid ""
+"None of Godot's containers are thread-safe. When you expect multiple threads "
+"to access them, you must use multithread protections."
+msgstr ""
+"Ingen av Godots behållare är trådsäker. Om flera trådar kan komma åt dem "
+"måste du använda skydd för flertrådad åtkomst."
+
+msgid ""
+"Note that some of the types listed here are also available through the "
+"bindings, but the binding types are wrapped with :ref:`class_RefCounted` "
+"(found in the ``CoreBind::`` namespace). Prefer the primitives listed here "
+"when possible, for efficiency reasons."
+msgstr ""
+"Observera att vissa av typerna även finns via bindningarna, men "
+"bindningstyperna omsluts av :ref:`class_RefCounted` (i namnrymden "
+"``CoreBind::``). Använd om möjligt de primitiva typerna som listas här av "
+"effektivitetsskäl."
+
+msgid "|mutex|"
+msgstr "|mutex|"
+
+msgid "``std::recursive_mutex``"
+msgstr "``std::recursive_mutex``"
+
+msgid "Recursive mutex type. Use ``MutexLock lock(mutex)`` to lock it."
+msgstr "Rekursiv mutex-typ. Använd ``MutexLock lock(mutex)`` för att låsa den."
+
+msgid "|binary_mutex|"
+msgstr "|binary_mutex|"
+
+msgid "``std::mutex``"
+msgstr "``std::mutex``"
+
+msgid "Non-recursive mutex type. Use ``MutexLock lock(mutex)`` to lock it."
+msgstr ""
+"Icke-rekursiv mutex-typ. Använd ``MutexLock lock(mutex)`` för att låsa den."
+
+msgid "|rw_lock|"
+msgstr "|rw_lock|"
+
+msgid "``std::shared_mutex``"
+msgstr "``std::shared_mutex``"
+
+msgid ""
+"Read-write aware mutex type. Use ``RWLockRead lock(mutex)`` or ``RWLockWrite "
+"lock(mutex)`` to lock it."
+msgstr ""
+"Mutex-typ med stöd för läsning och skrivning. Använd ``RWLockRead "
+"lock(mutex)`` eller ``RWLockWrite lock(mutex)`` för att låsa den."
+
+msgid "|safe_binary_mutex|"
+msgstr "|safe_binary_mutex|"
+
+msgid ""
+"Recursive mutex type that can be used with ``ConditionVariable``. Use "
+"``MutexLock lock(mutex)`` to lock it."
+msgstr ""
+"Rekursiv mutex-typ som kan användas med ``ConditionVariable``. Använd "
+"``MutexLock lock(mutex)`` för att låsa den."
+
+msgid "|condition_variable|"
+msgstr "|condition_variable|"
+
+msgid "``std::condition_variable``"
+msgstr "``std::condition_variable``"
+
+msgid "Condition variable type, used with ``SafeBinaryMutex``."
+msgstr "Villkorsvariabeltyp som används med ``SafeBinaryMutex``."
+
+msgid "|semaphore|"
+msgstr "|semaphore|"
+
+msgid "``std::counting_semaphore``"
+msgstr "``std::counting_semaphore``"
+
+msgid "Counting semaphore type."
+msgstr "Typ för räknande semafor."
+
+msgid "|safe_numeric|"
+msgstr "|safe_numeric|"
+
+msgid "``std::atomic``"
+msgstr "``std::atomic``"
+
+msgid "Templated atomic type, designed for numbers."
+msgstr "Atomär malltyp avsedd för tal."
+
+msgid "|safe_flag|"
+msgstr "|safe_flag|"
+
+msgid "``std::atomic_bool``"
+msgstr "``std::atomic_bool``"
+
+msgid "Bool atomic type."
+msgstr "Atomär boolesk typ."
+
+msgid "|safe_ref_count|"
+msgstr "|safe_ref_count|"
+
+msgid ""
+"Atomic type designed for reference counting. Will refuse to increment the "
+"reference count if it is 0."
+msgstr ""
+"Atomär typ avsedd för referensräkning. Den vägrar att öka referensräkningen "
+"om den är 0."
+
+msgid "Math types"
+msgstr "Matematiktyper"
+
+msgid ""
+"There are several linear math types available in the ``core/math`` directory:"
+msgstr "Det finns flera linjära matematiktyper i katalogen ``core/math``:"
+
+msgid ""
+"`core/math <https://github.com/godotengine/godot/tree/master/core/math>`__"
+msgstr ""
+"`core/math <https://github.com/godotengine/godot/tree/master/core/math>`__"
+
+msgid "NodePath"
+msgstr "NodePath"
+
+msgid ""
+"This is a special datatype used for storing paths in a scene tree and "
+"referencing them in an optimized manner:"
+msgstr ""
+"Det här är en särskild datatyp för att lagra sökvägar i ett scenträd och "
+"referera till dem på ett optimerat sätt:"
+
+msgid ""
+"`core/string/node_path.h <https://github.com/godotengine/godot/blob/master/"
+"core/string/node_path.h>`__"
+msgstr ""
+"`core/string/node_path.h <https://github.com/godotengine/godot/blob/master/"
+"core/string/node_path.h>`__"
+
+msgid "RID"
+msgstr "RID"
+
+msgid ""
+"RIDs are *Resource IDs*. Servers use these to reference data stored in them. "
+"RIDs are opaque, meaning that the data they reference can't be accessed "
+"directly. RIDs are unique, even for different types of referenced data:"
+msgstr ""
+"RID står för *Resource ID*. Servrar använder dessa för att referera till "
+"lagrade data. RID:er är ogenomskinliga, vilket innebär att data de refererar "
+"till inte kan nås direkt. RID:er är unika även för olika typer av data:"
+
+msgid ""
+"`core/templates/rid.h <https://github.com/godotengine/godot/blob/master/core/"
+"templates/rid.h>`__"
+msgstr ""
+"`core/templates/rid.h <https://github.com/godotengine/godot/blob/master/core/"
+"templates/rid.h>`__"

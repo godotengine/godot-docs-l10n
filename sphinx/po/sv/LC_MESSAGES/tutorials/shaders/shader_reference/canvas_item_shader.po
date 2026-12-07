@@ -1,0 +1,773 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "CanvasItem shaders"
+msgstr "CanvasItem-shaders"
+
+msgid ""
+"CanvasItem shaders are used to draw all 2D elements in Godot. These include "
+"all nodes that inherit from CanvasItems, and all GUI elements."
+msgstr ""
+"CanvasItem-shaders används för att rita alla 2D-element i Godot. Det "
+"omfattar alla noder som ärver från CanvasItem samt alla gränssnittselement."
+
+msgid ""
+"CanvasItem shaders contain fewer built-in variables and functionality "
+"than :ref:`Spatial shaders<doc_spatial_shader>`, but they maintain the same "
+"basic structure with vertex, fragment, and light processor functions."
+msgstr ""
+"CanvasItem-shaderar innehåller färre inbyggda variabler och funktioner "
+"än :ref:`Spatial-shaderar<doc_spatial_shader>`, men har samma grundstruktur "
+"med vertex-, fragment- och ljusbehandlingsfunktioner."
+
+msgid "Render modes"
+msgstr "Renderingslägen"
+
+msgid "Render mode"
+msgstr "Renderingsläge"
+
+msgid "Description"
+msgstr "Beskrivning"
+
+msgid "**blend_mix**"
+msgstr "**blend_mix**"
+
+msgid "Mix blend mode (alpha is transparency), default."
+msgstr ""
+"Blandningsläge som blandar färger (alfa anger genomskinlighet). Standardläge."
+
+msgid "**blend_add**"
+msgstr "**blend_add**"
+
+msgid "Additive blend mode."
+msgstr "Additivt blandningsläge."
+
+msgid "**blend_sub**"
+msgstr "**blend_sub**"
+
+msgid "Subtractive blend mode."
+msgstr "Subtraktivt blandningsläge."
+
+msgid "**blend_mul**"
+msgstr "**blend_mul**"
+
+msgid "Multiplicative blend mode."
+msgstr "Multiplikativt blandningsläge."
+
+msgid "**blend_premul_alpha**"
+msgstr "**blend_premul_alpha**"
+
+msgid "Pre-multiplied alpha blend mode."
+msgstr "Blandningsläge med förmultiplicerat alfa."
+
+msgid "**blend_disabled**"
+msgstr "**blend_disabled**"
+
+msgid "Disable blending, values (including alpha) are written as-is."
+msgstr "Inaktivera blandning. Värden, inklusive alfa, skrivs som de är."
+
+msgid "**unshaded**"
+msgstr "**unshaded**"
+
+msgid "Result is just albedo. No lighting/shading happens in material."
+msgstr ""
+"Resultatet består endast av albedo. Ingen ljussättning eller skuggning "
+"används på materialet."
+
+msgid "**light_only**"
+msgstr "**light_only**"
+
+msgid "Only draw in the light pass."
+msgstr "Rita endast i ljuspasseringen."
+
+msgid "**skip_vertex_transform**"
+msgstr "**skip_vertex_transform**"
+
+msgid ""
+"``VERTEX`` needs to be transformed manually in the ``vertex()`` function."
+msgstr "``VERTEX`` måste omvandlas manuellt i funktionen ``vertex()``."
+
+msgid "**world_vertex_coords**"
+msgstr "**world_vertex_coords**"
+
+msgid "``VERTEX`` is modified in world coordinates instead of local."
+msgstr ""
+"``VERTEX`` ändras i världskoordinater i stället för lokala koordinater."
+
+msgid "Built-ins"
+msgstr "Inbyggda variabler"
+
+msgid ""
+"Values marked as ``in`` are read-only. Values marked as ``out`` can "
+"optionally be written to and will not necessarily contain sensible values. "
+"Values marked as ``inout`` provide a sensible default value, and can "
+"optionally be written to. Samplers cannot be written to so they are not "
+"marked."
+msgstr ""
+"Värden markerade med ``in`` är skrivskyddade. Värden markerade med ``out`` "
+"kan valfritt skrivas till och innehåller inte nödvändigtvis användbara "
+"värden. Värden markerade med ``inout`` har ett användbart standardvärde och "
+"kan valfritt skrivas till. Samplare kan inte skrivas till och är därför inte "
+"markerade."
+
+msgid ""
+"Not all built-ins are available in all processing functions. To access a "
+"vertex built-in from the ``fragment()`` function, you can use "
+"a :ref:`varying <doc_shading_language_varyings>`. The same applies for "
+"accessing fragment built-ins from the ``light()`` function."
+msgstr ""
+"Alla inbyggda variabler är inte tillgängliga i alla bearbetningsfunktioner. "
+"För att komma åt en inbyggd vertexvariabel från funktionen ``fragment()`` "
+"kan du använda en :ref:`varying <doc_shading_language_varyings>`. Detsamma "
+"gäller för åtkomst till inbyggda fragmentvariabler från funktionen "
+"``light()``."
+
+msgid "Global built-ins"
+msgstr "Globala inbyggda variabler"
+
+msgid ""
+"Global built-ins are available everywhere, including in custom functions."
+msgstr ""
+"Globala inbyggda variabler är tillgängliga överallt, även i egna funktioner."
+
+msgid "Built-in"
+msgstr "Inbyggt"
+
+msgid "in float **TIME**"
+msgstr "in float **TIME**"
+
+msgid ""
+"Global time since the engine has started, in seconds. It repeats after every "
+"``3,600`` seconds (which can be changed with "
+"the :ref:`rollover<class_ProjectSettings_property_rendering/limits/time/"
+"time_rollover_secs>` setting). It's affected "
+"by :ref:`time_scale<class_Engine_property_time_scale>` but not by pausing. "
+"If you need a ``TIME`` variable that is not affected by time scale, add your "
+"own :ref:`global shader uniform<doc_shading_language_global_uniforms>` and "
+"update it each frame."
+msgstr ""
+"Global tid i sekunder sedan motorn startades. Den börjar om efter varje ``3 "
+"600`` sekunder, vilket kan ändras med "
+"inställningen :ref:`rollover<class_ProjectSettings_property_rendering/limits/"
+"time/time_rollover_secs>`. Tiden påverkas "
+"av :ref:`time_scale<class_Engine_property_time_scale>`, men inte av "
+"pausning. Om du behöver en ``TIME``-variabel som inte påverkas av tidsskalan "
+"kan du lägga till en egen :ref:`global shader "
+"uniform<doc_shading_language_global_shader_uniforms>`."
+
+msgid "in float **PI**"
+msgstr "in float **PI**"
+
+msgid ""
+"A ``PI`` constant (``3.141592``). The ratio of a circle's circumference to "
+"its diameter and the number of radians in a half turn."
+msgstr ""
+"En konstant ``PI`` (``3.141592``). Förhållandet mellan en cirkels omkrets "
+"och diameter, samt antalet radianer i ett halvt varv."
+
+msgid "in float **TAU**"
+msgstr "in float **TAU**"
+
+msgid ""
+"A ``TAU`` constant (``6.283185``). Equivalent to ``PI * 2`` and the number "
+"of radians in a full turn."
+msgstr ""
+"En konstant ``TAU`` (``6.283185``), motsvarande ``PI * 2`` och antalet "
+"radianer i ett helt varv."
+
+msgid "in float **E**"
+msgstr "in float **E**"
+
+msgid ""
+"An ``E`` constant (``2.718281``). Euler's number, the base of the natural "
+"logarithm."
+msgstr ""
+"En konstant ``E`` (``2.718281``): Eulers tal, basen för den naturliga "
+"logaritmen."
+
+msgid "Vertex built-ins"
+msgstr "Inbyggda vertexvariabler"
+
+msgid ""
+"Vertex data (``VERTEX``) is presented in local space (pixel coordinates, "
+"relative to the Node2D's origin). If not written to, these values will not "
+"be modified and be passed through as they came."
+msgstr ""
+"Vertexdata (``VERTEX``) anges i lokala koordinater (pixelkoordinater i "
+"förhållande till origo för ``Node2D``). Om värdet inte skrivs till ändras "
+"det inte, utan skickas vidare som det är."
+
+msgid ""
+"The user can disable the built-in model to world transform (world to screen "
+"and projection will still happen later) and do it manually with the "
+"following code:"
+msgstr ""
+"Användaren kan inaktivera den inbyggda omvandlingen från modell till värld "
+"(omvandling från värld till skärm och projektion utförs fortfarande senare) "
+"och göra den manuellt med följande kod:"
+
+msgid ""
+"Other built-ins, such as ``UV`` and ``COLOR``, are also passed through to "
+"the ``fragment()`` function if not modified."
+msgstr ""
+"Andra inbyggda variabler, såsom ``UV`` och ``COLOR``, skickas också vidare "
+"till funktionen ``fragment()`` om de inte ändras."
+
+msgid ""
+"For instancing, the ``INSTANCE_CUSTOM`` variable contains the instance "
+"custom data. When using particles, this information is usually:"
+msgstr ""
+"Vid instansiering innehåller variabeln ``INSTANCE_CUSTOM`` instansens "
+"anpassade data. För partiklar brukar dessa data vara:"
+
+msgid "**x**: Rotation angle in radians."
+msgstr "**x**: Rotationsvinkel i radianer."
+
+msgid "**y**: Phase during lifetime (``0.0`` to ``1.0``)."
+msgstr "**y**: fas under livstiden (``0.0`` till ``1.0``)."
+
+msgid "**z**: Animation frame."
+msgstr "**z**: Animationsbildruta."
+
+msgid "in mat4 **MODEL_MATRIX**"
+msgstr "in mat4 **MODEL_MATRIX**"
+
+msgid ""
+"Local space to world space transform. World space is the coordinates you "
+"normally use in the editor."
+msgstr ""
+"Omvandling från lokala koordinater till världskoordinater. "
+"Världskoordinaterna är de koordinater som normalt används i redigeraren."
+
+msgid "in mat4 **CANVAS_MATRIX**"
+msgstr "in mat4 **CANVAS_MATRIX**"
+
+msgid ""
+"World space to canvas space transform. In canvas space the origin is the "
+"upper-left corner of the screen and coordinates range from ``(0.0, 0.0)`` to "
+"viewport size."
+msgstr ""
+"Omvandling från världskoordinater till arbetsytans koordinater. I "
+"arbetsytans koordinatsystem är origo skärmens övre vänstra hörn och "
+"koordinaterna går från ``(0.0, 0.0)`` till visningsytans storlek."
+
+msgid "in mat4 **SCREEN_MATRIX**"
+msgstr "in mat4 **SCREEN_MATRIX**"
+
+msgid ""
+"Canvas space to clip space transform. In clip space coordinates range from "
+"``(-1.0, -1.0)`` to ``(1.0, 1.0).``"
+msgstr ""
+"Omvandling från arbetsytans koordinater till klipprymden. I klipprymden går "
+"koordinaterna från ``(-1.0, -1.0)`` till ``(1.0, 1.0)``"
+
+msgid "in int **INSTANCE_ID**"
+msgstr "in int **INSTANCE_ID**"
+
+msgid "Instance ID for instancing."
+msgstr "Instans-ID för instansiering."
+
+msgid "in vec4 **INSTANCE_CUSTOM**"
+msgstr "in vec4 **INSTANCE_CUSTOM**"
+
+msgid "Instance custom data."
+msgstr "Anpassade instansdata."
+
+msgid "in bool **AT_LIGHT_PASS**"
+msgstr "in bool **AT_LIGHT_PASS**"
+
+msgid "Always ``false``."
+msgstr "Alltid ``false``."
+
+msgid "in vec2 **TEXTURE_PIXEL_SIZE**"
+msgstr "in vec2 **TEXTURE_PIXEL_SIZE**"
+
+msgid ""
+"Normalized pixel size of the default 2D texture. For a Sprite2D with a "
+"texture of size 64×32 pixels, ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / 64.0, "
+"1.0 / 32.0)``."
+msgstr ""
+"Normaliserad pixelstorlek för standardtexturen i 2D. För en Sprite2D med en "
+"textur på 64×32 pixlar är ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / 64.0, 1.0 / "
+"32.0)``."
+
+msgid "inout vec2 **VERTEX**"
+msgstr "inout vec2 **VERTEX**"
+
+msgid "Vertex position, in local space."
+msgstr "Vertexens position i lokala koordinater."
+
+msgid "in int **VERTEX_ID**"
+msgstr "in int **VERTEX_ID**"
+
+msgid "The index of the current vertex in the vertex buffer."
+msgstr "Index för den aktuella vertexen i vertexbufferten."
+
+msgid "inout vec2 **UV**"
+msgstr "inout vec2 **UV**"
+
+msgid "Normalized texture coordinates. Range from ``0.0`` to ``1.0``."
+msgstr "Normaliserade texturkoordinater. Intervallet är ``0.0`` till ``1.0``."
+
+msgid "inout vec4 **COLOR**"
+msgstr "inout vec4 **COLOR**"
+
+msgid ""
+"Color from vertex primitive multiplied by the "
+"CanvasItem's :ref:`modulate<class_CanvasItem_property_modulate>` multiplied "
+"by "
+"CanvasItem's :ref:`self_modulate<class_CanvasItem_property_self_modulate>`."
+msgstr ""
+"Färg från vertexprimitiven multiplicerad "
+"med :ref:`modulate<class_CanvasItem_property_modulate>` "
+"och :ref:`self_modulate<class_CanvasItem_property_self_modulate>` för "
+"CanvasItem."
+
+msgid "inout float **POINT_SIZE**"
+msgstr "inout float **POINT_SIZE**"
+
+msgid "Point size for point drawing."
+msgstr "Punktstorlek vid punktritning."
+
+msgid "in vec4 **CUSTOM0**"
+msgstr "in vec4 **CUSTOM0**"
+
+msgid "Custom value from vertex primitive."
+msgstr "Anpassat värde från vertexprimitiven."
+
+msgid "in vec4 **CUSTOM1**"
+msgstr "in vec4 **CUSTOM1**"
+
+msgid "Fragment built-ins"
+msgstr "Inbyggda fragmentvariabler"
+
+msgid "COLOR and TEXTURE"
+msgstr "COLOR och TEXTURE"
+
+msgid "The built-in variable ``COLOR`` is used for a few things:"
+msgstr "Den inbyggda variabeln ``COLOR`` används på några olika sätt:"
+
+msgid ""
+"In the ``vertex()`` function, ``COLOR`` contains the color from the vertex "
+"primitive multiplied by the "
+"CanvasItem's :ref:`modulate<class_CanvasItem_property_modulate>` multiplied "
+"by the "
+"CanvasItem's :ref:`self_modulate<class_CanvasItem_property_self_modulate>`."
+msgstr ""
+"I funktionen ``vertex()`` innehåller ``COLOR`` färgen från vertexprimitiven "
+"multiplicerad med "
+"CanvasItems :ref:`modulate<class_CanvasItem_property_modulate>` "
+"och :ref:`self_modulate<class_CanvasItem_property_self_modulate>`."
+
+msgid ""
+"In the ``fragment()`` function, the input value ``COLOR`` is that same value "
+"multiplied by the color from the default ``TEXTURE`` (if present)."
+msgstr ""
+"I funktionen ``fragment()`` är indatavärdet ``COLOR`` samma värde "
+"multiplicerat med färgen från standardtexturen ``TEXTURE`` (om den finns)."
+
+msgid "In the ``fragment()`` function, ``COLOR`` is also the final output."
+msgstr ""
+"I funktionen ``fragment()`` är ``COLOR`` även den slutliga utdatafärgen."
+
+msgid ""
+"Certain nodes (for example, :ref:`Sprite2D <class_Sprite2D>`) display a "
+"texture by default, for example :ref:`texture "
+"<class_Sprite2D_property_texture>`. When using a custom ``fragment()`` "
+"function, you have a few options on how to sample this texture."
+msgstr ""
+"Vissa noder, till exempel :ref:`Sprite2D <class_Sprite2D>`, visar som "
+"standard en textur, till exempel :ref:`texture "
+"<class_Sprite2D_property_texture>`. Om du använder en egen ``fragment()``-"
+"funktion kan du läsa in texturen på flera sätt."
+
+msgid ""
+"To read only the contents of the default texture, ignoring the vertex "
+"``COLOR``:"
+msgstr ""
+"Så här läser du endast innehållet i standardtexturen utan vertexens "
+"``COLOR``:"
+
+msgid ""
+"To read the contents of the default texture multiplied by vertex ``COLOR``:"
+msgstr ""
+"Så här läser du innehållet i standardtexturen multiplicerat med vertexens "
+"``COLOR``:"
+
+msgid ""
+"To read only the vertex ``COLOR`` in ``fragment()``, ignoring the main "
+"texture, you must pass ``COLOR`` as a varying, then read it in "
+"``fragment()``:"
+msgstr ""
+"Om du bara vill läsa vertexens ``COLOR`` i ``fragment()`` utan huvudtexturen "
+"måste du skicka ``COLOR`` som en varying och sedan läsa den i ``fragment()``:"
+
+msgid "NORMAL"
+msgstr "NORMAL"
+
+msgid ""
+"Similarly, if a normal map is used in the :ref:`CanvasTexture "
+"<class_CanvasTexture>`, Godot uses it by default and assigns its value to "
+"the built-in ``NORMAL`` variable. If you are using a normal map meant for "
+"use in 3D, it will appear inverted. In order to use it in your shader, you "
+"must assign it to the ``NORMAL_MAP`` property. Godot will handle converting "
+"it for use in 2D and overwriting ``NORMAL``."
+msgstr ""
+"På liknande sätt använder Godot som standard normalmappen "
+"i :ref:`CanvasTexture <class_CanvasTexture>` och tilldelar dess värde till "
+"den inbyggda variabeln ``NORMAL``. Om du använder en normalmapp avsedd för "
+"3D ser den inverterad ut. För att använda den i shadern måste du tilldela "
+"den till egenskapen ``NORMAL_MAP``. Godot omvandlar den då för 2D och "
+"skriver över ``NORMAL``."
+
+msgid "in vec4 **FRAGCOORD**"
+msgstr "in vec4 **FRAGCOORD**"
+
+msgid ""
+"Coordinate of pixel center, in pixels. ``xy`` specifies position in "
+"viewport. Upper-left of the viewport is the origin, ``(0, 0)``. Multiply by "
+"``SCREEN_PIXEL_SIZE`` for values from ``0.0`` to ``1.0``."
+msgstr ""
+"Koordinaten för pixelns mittpunkt, i pixlar. ``xy`` anger positionen i "
+"visningsytan. Multiplicera med ``SCREEN_PIXEL_SIZE`` för att få värden "
+"mellan ``0.0`` och ``1.0``."
+
+msgid "in vec2 **SCREEN_PIXEL_SIZE**"
+msgstr "in vec2 **SCREEN_PIXEL_SIZE**"
+
+msgid "Size of individual pixels. Equal to the inverse of resolution."
+msgstr "Storleken på en enskild pixel. Motsvarar upplösningens invers."
+
+msgid "in vec4 **REGION_RECT**"
+msgstr "in vec4 **REGION_RECT**"
+
+msgid ""
+"Visible area of the sprite region in format ``(x, y, width, height)``. "
+"Varies according to Sprite2D's ``region_enabled`` property. Values are "
+"normalized; for example, a 600×400 region on a 1000×800 texture with a "
+"100×100 offset would be ``vec4(0.1, 0.125, 0.6, 0.5)``. Values may exceed "
+"the 0.0 to 1.0 range if the X/Y offset is negative, or if the size exceeds "
+"the texture's size."
+msgstr ""
+"Det synliga området i spriteområdet, angivet som ``(x, y, width, height)``. "
+"Värdet varierar beroende på egenskapen ``region_enabled`` i Sprite2D. "
+"Värdena är normaliserade. Ett område på 600×400 i en textur på 1000×800 med "
+"förskjutningen 100×100 anges till exempel som ``vec4(0.1, 0.125, 0.6, "
+"0.5)``. Värden kan ligga utanför intervallet 0.0–1.0 om X/Y-förskjutningen "
+"är negativ eller om området är större än texturen."
+
+msgid "in vec2 **POINT_COORD**"
+msgstr "in vec2 **POINT_COORD**"
+
+msgid "Coordinate for drawing points in the 0.0 to 1.0 range."
+msgstr "Koordinat för att rita punkter i intervallet 0.0–1.0."
+
+msgid "sampler2D **TEXTURE**"
+msgstr "sampler2D **TEXTURE**"
+
+msgid "Default 2D texture."
+msgstr "Standardtextur för 2D."
+
+msgid "sampler2D **SPECULAR_SHININESS_TEXTURE**"
+msgstr "sampler2D **SPECULAR_SHININESS_TEXTURE**"
+
+msgid "Specular shininess texture of this object."
+msgstr "Textur för spegelglans och glansighet på objektet."
+
+msgid "in vec4 **SPECULAR_SHININESS**"
+msgstr "in vec4 **SPECULAR_SHININESS**"
+
+msgid "Specular shininess color, as sampled from the texture."
+msgstr "Spegelglansfärg, samplad från texturen."
+
+msgid "in vec2 **UV**"
+msgstr "in vec2 **UV**"
+
+msgid ""
+"UV from the ``vertex()`` function. For a Sprite2D with region enabled, this "
+"will sample the entire texture. Use ``REGION_RECT`` instead to sample only "
+"the region defined in the Sprite2D's properties."
+msgstr ""
+"UV-koordinater från funktionen ``vertex()``. För en Sprite2D med aktiverat "
+"område samplas hela texturen. Använd i stället ``REGION_RECT`` för att bara "
+"sampla området som definieras i Sprite2D-egenskaperna."
+
+msgid "in vec2 **SCREEN_UV**"
+msgstr "in vec2 **SCREEN_UV**"
+
+msgid "Screen UV coordinate for the current pixel."
+msgstr "Skärm-UV-koordinat för den aktuella pixeln."
+
+msgid "sampler2D **SCREEN_TEXTURE**"
+msgstr "sampler2D **SCREEN_TEXTURE**"
+
+msgid ""
+"Removed in Godot 4. Use a ``sampler2D`` with ``hint_screen_texture`` instead."
+msgstr ""
+"Borttagen i Godot 4. Använd i stället en ``sampler2D`` med "
+"``hint_screen_texture``."
+
+msgid "inout vec3 **NORMAL**"
+msgstr "inout vec3 **NORMAL**"
+
+msgid "Normal read from ``NORMAL_TEXTURE``. Writable."
+msgstr "Normal som lästs från ``NORMAL_TEXTURE``. Skrivbar."
+
+msgid "sampler2D **NORMAL_TEXTURE**"
+msgstr "sampler2D **NORMAL_TEXTURE**"
+
+msgid "Default 2D normal texture."
+msgstr "Standardnormaltextur för 2D."
+
+msgid "out vec3 **NORMAL_MAP**"
+msgstr "out vec3 **NORMAL_MAP**"
+
+msgid ""
+"Configures normal maps meant for 3D for use in 2D. If used, overrides "
+"``NORMAL``."
+msgstr ""
+"Anpassar normalmappar avsedda för 3D för användning i 2D. Om värdet används "
+"åsidosätter det ``NORMAL``."
+
+msgid "out float **NORMAL_MAP_DEPTH**"
+msgstr "out float **NORMAL_MAP_DEPTH**"
+
+msgid "Normal map depth for scaling."
+msgstr "Normalmappens djup för skalning."
+
+msgid "Pixel position in screen space."
+msgstr "Pixelposition i skärmrymden."
+
+msgid "inout vec2 **SHADOW_VERTEX**"
+msgstr "inout vec2 **SHADOW_VERTEX**"
+
+msgid "Same as ``VERTEX`` but can be written to alter shadows."
+msgstr "Samma som ``VERTEX``, men kan skrivas till för att ändra skuggor."
+
+msgid "inout vec3 **LIGHT_VERTEX**"
+msgstr "inout vec3 **LIGHT_VERTEX**"
+
+msgid ""
+"Same as ``VERTEX`` but can be written to alter lighting. Z component "
+"represents height."
+msgstr ""
+"Samma som ``VERTEX``, men kan skrivas till för att ändra belysningen. Z-"
+"komponenten anger höjden."
+
+msgid ""
+"``COLOR`` from the ``vertex()`` function multiplied by the ``TEXTURE`` "
+"color. Also output color value."
+msgstr ""
+"``COLOR`` från funktionen ``vertex()`` multiplicerad med färgen från "
+"``TEXTURE``. Även utdatafärgen."
+
+msgid "Light built-ins"
+msgstr "Inbyggda ljusvariabler"
+
+msgid ""
+"Light processor functions work differently in Godot 4.x than they did in "
+"Godot 3.x. In Godot 4.x all lighting is done during the regular draw pass. "
+"In other words, Godot no longer draws the object again for each light."
+msgstr ""
+"Ljusbehandlingsfunktioner fungerar annorlunda i Godot 4.x än i Godot 3.x. I "
+"Godot 4.x utförs all belysning under den vanliga ritpasseringen. Med andra "
+"ord ritar Godot inte längre om objektet för varje ljuskälla."
+
+msgid ""
+"Use the ``unshaded`` render mode if you do not want the ``light()`` function "
+"to run. Use the ``light_only`` render mode if you only want to see the "
+"impact of lighting on an object; this can be useful when you only want the "
+"object visible where it is covered by light."
+msgstr ""
+"Använd renderingsläget ``unshaded`` om du inte vill att funktionen "
+"``light()`` ska köras. Använd läget ``light_only`` om du bara vill se hur "
+"belysningen påverkar ett objekt. Det kan vara användbart när objektet endast "
+"ska synas där det belyses."
+
+msgid ""
+"If you define a ``light()`` function it will replace the built-in light "
+"function, even if your light function is empty."
+msgstr ""
+"En definierad funktion ``light()`` ersätter alltid den inbyggda "
+"ljusfunktionen, även om den egna funktionen är tom."
+
+msgid ""
+"Below is an example of a light shader that takes a CanvasItem's normal map "
+"into account:"
+msgstr ""
+"Nedan visas ett exempel på en ljusshader som tar hänsyn till en CanvasItems "
+"normalmapp:"
+
+msgid ""
+"Coordinate of pixel center. In screen space. ``xy`` specifies position in "
+"viewport. Upper-left of the viewport is the origin, ``(0.0, 0.0)``. Bottom-"
+"right of the viewport is ``(1.0, 1.0)``."
+msgstr ""
+"Koordinaten för pixelns mittpunkt. I skärmrymden. ``xy`` anger positionen i "
+"visningsytan. Det övre vänstra hörnet är origo, ``(0.0, 0.0)``. Det nedre "
+"högra hörnet är ``(1.0, 1.0)``."
+
+msgid "in vec3 **NORMAL**"
+msgstr "in vec3 **NORMAL**"
+
+msgid "Input normal."
+msgstr "Indatanormal."
+
+msgid "in vec4 **COLOR**"
+msgstr "in vec4 **COLOR**"
+
+msgid "Input color. This is the output of the ``fragment()`` function."
+msgstr "Indatafärg. Detta är utdata från funktionen ``fragment()``."
+
+msgid ""
+"UV from the ``vertex()`` function, equivalent to the UV in the "
+"``fragment()`` function."
+msgstr ""
+"UV-koordinater från funktionen ``vertex()``; motsvarar UV-koordinaterna i "
+"funktionen ``fragment()``."
+
+msgid "Current texture in use for the CanvasItem."
+msgstr "Texturen som CanvasItem använder för närvarande."
+
+msgid ""
+"Normalized pixel size of ``TEXTURE``. For a Sprite2D with a ``TEXTURE`` of "
+"size 64×32 pixels, ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / 64.0, 1.0 / 32.0)``."
+msgstr ""
+"Normaliserad pixelstorlek för ``TEXTURE``. För en Sprite2D med en "
+"``TEXTURE`` på 64×32 pixlar är ``TEXTURE_PIXEL_SIZE`` = ``vec2(1.0 / 64.0, "
+"1.0 / 32.0)``."
+
+msgid "UV for Point Sprite."
+msgstr "UV för punktsprite."
+
+msgid "in vec4 **LIGHT_COLOR**"
+msgstr "in vec4 **LIGHT_COLOR**"
+
+msgid ""
+":ref:`Color<class_Light2D_property_color>` of the :ref:`class_Light2D`. If "
+"the light is a :ref:`class_PointLight2D`, it's multiplied by the "
+"light's :ref:`texture<class_PointLight2D_property_texture>`."
+msgstr ""
+":ref:`Färgen<class_Light2D_property_color>` för :ref:`class_Light2D`. Om "
+"ljuskällan är en :ref:`class_PointLight2D` multipliceras den med "
+"ljuskällans :ref:`textur<class_PointLight2D_property_texture>`."
+
+msgid "in float **LIGHT_ENERGY**"
+msgstr "in float **LIGHT_ENERGY**"
+
+msgid ""
+":ref:`Energy multiplier<class_Light2D_property_energy>` of "
+"the :ref:`class_Light2D`."
+msgstr ""
+":ref:`Energimultiplikatorn<class_Light2D_property_energy>` "
+"för :ref:`class_Light2D`."
+
+msgid "in vec3 **LIGHT_POSITION**"
+msgstr "in vec3 **LIGHT_POSITION**"
+
+msgid ""
+"Position of the :ref:`class_Light2D` in screen space. If using "
+"a :ref:`class_DirectionalLight2D` this is always ``(0.0, 0.0, 0.0)``."
+msgstr ""
+"Positionen för :ref:`class_Light2D` i skärmrymden. "
+"För :ref:`class_DirectionalLight2D` är den alltid ``(0.0, 0.0, 0.0)``."
+
+msgid "in vec3 **LIGHT_DIRECTION**"
+msgstr "in vec3 **LIGHT_DIRECTION**"
+
+msgid "Direction of the :ref:`class_Light2D` in screen space."
+msgstr "Riktningen för :ref:`class_Light2D` i skärmrymden."
+
+msgid "in bool **LIGHT_IS_DIRECTIONAL**"
+msgstr "in bool **LIGHT_IS_DIRECTIONAL**"
+
+msgid "``true`` if this pass is a :ref:`class_DirectionalLight2D`."
+msgstr "``true`` om det här är en :ref:`class_DirectionalLight2D`-passering."
+
+msgid "in vec3 **LIGHT_VERTEX**"
+msgstr "in vec3 **LIGHT_VERTEX**"
+
+msgid ""
+"Pixel position, in screen space as modified in the ``fragment()`` function."
+msgstr "Pixelposition i skärmrymden, modifierad i funktionen ``fragment()``."
+
+msgid "inout vec4 **LIGHT**"
+msgstr "inout vec4 **LIGHT**"
+
+msgid "Output color for this :ref:`class_Light2D`."
+msgstr "Utdatafärg för denna :ref:`class_Light2D`."
+
+msgid "Specular shininess, as set in the object's texture."
+msgstr "Spegelglans, enligt inställningen i objektets textur."
+
+msgid "out vec4 **SHADOW_MODULATE**"
+msgstr "out vec4 **SHADOW_MODULATE**"
+
+msgid "Multiply shadows cast at this point by this color."
+msgstr ""
+"Multiplicera skuggorna som faller på den här punkten med den här färgen."
+
+msgid "SDF functions"
+msgstr "SDF-funktioner"
+
+msgid ""
+"There are a few additional functions implemented to sample an automatically "
+"generated Signed Distance Field texture. These functions are available in "
+"the ``fragment()`` and ``light()`` functions of CanvasItem shaders. Custom "
+"functions may also use them as long as they are called from supported "
+"functions."
+msgstr ""
+"Det finns några ytterligare funktioner för att sampla en automatiskt "
+"genererad Signed Distance Field-textur. Funktionerna är tillgängliga i "
+"CanvasItem-shaderns funktioner ``fragment()`` och ``light()``. Även egna "
+"funktioner får använda dem, så länge de anropas från funktioner där de stöds."
+
+msgid ""
+"The signed distance field is generated from :ref:`class_LightOccluder2D` "
+"nodes present in the scene with the **SDF Collision** property enabled "
+"(which is the default). See the :ref:`2D lights and shadows "
+"<doc_2d_lights_and_shadows_setting_up_shadows>` documentation for more "
+"information."
+msgstr ""
+"Det signerade avståndsfältet genereras från noder av "
+"typen :ref:`class_LightOccluder2D` i scenen där egenskapen **SDF Collision** "
+"är aktiverad (vilket den är som standard). Mer information finns i "
+"dokumentationen :ref:`2D-ljus och skuggor "
+"<doc_2d_lights_and_shadows_setting_up_shadows>`."
+
+msgid "Function"
+msgstr "Funktion"
+
+msgid "float **texture_sdf** (vec2 sdf_pos)"
+msgstr "float **texture_sdf** (vec2 sdf_pos)"
+
+msgid "Performs an SDF texture lookup."
+msgstr "Hämtar ett värde från SDF-texturen."
+
+msgid "vec2 **texture_sdf_normal** (vec2 sdf_pos)"
+msgstr "vec2 **texture_sdf_normal** (vec2 sdf_pos)"
+
+msgid "Calculates a normal from the SDF texture."
+msgstr "Beräknar en normal från SDF-texturen."
+
+msgid "vec2 **sdf_to_screen_uv** (vec2 sdf_pos)"
+msgstr "vec2 **sdf_to_screen_uv** (vec2 sdf_pos)"
+
+msgid "Converts an SDF to screen UV."
+msgstr "Konverterar en SDF till skärm-UV."
+
+msgid "vec2 **screen_uv_to_sdf** (vec2 uv)"
+msgstr "vec2 **screen_uv_to_sdf** (vec2 uv)"
+
+msgid "Converts screen UV to an SDF."
+msgstr "Konverterar skärm-UV till en SDF."

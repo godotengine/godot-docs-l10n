@@ -1,0 +1,84 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0108: The exported tool button is not in a tool class"
+msgstr ""
+"GD0108: Den exporterade verktygsknappen finns i en klass som inte är en "
+"verktygsklass"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0108"
+msgstr "GD0108"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Non-breaking"
+msgstr "Icke-brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A property is annotated with the ``[ExportToolButton]`` attribute in a class "
+"that is **not** annotated with the ``[Tool]`` attribute."
+msgstr ""
+"En egenskap har attributet ``[ExportToolButton]`` i en klass som **inte** "
+"har attributet ``[Tool]``."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"The ``[ExportToolButton]`` is used to create clickable buttons in the "
+"inspector so, like every other script that runs in the editor, it needs to "
+"be annotated with the ``[Tool]`` attribute."
+msgstr ""
+"Med ``[ExportToolButton]`` kan du skapa klickbara knappar i inspektören. "
+"Liksom andra skript som körs i redigeraren måste knappens skript ha "
+"attributet ``[Tool]``."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, add the ``[Tool]`` attribute to the class "
+"that contains the member annotated with the ``[ExportToolButton]`` attribute."
+msgstr ""
+"Lägg till attributet ``[Tool]`` i klassen som innehåller medlemmen med "
+"attributet ``[ExportToolButton]``."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. The clickable buttons in the "
+"inspector won't be functional if their script is not annotated with the "
+"``[Tool]`` attribute."
+msgstr ""
+"Låt varningen vara aktiverad. Knapparna i inspektören fungerar bara om "
+"skriptet har attributet ``[Tool]``."

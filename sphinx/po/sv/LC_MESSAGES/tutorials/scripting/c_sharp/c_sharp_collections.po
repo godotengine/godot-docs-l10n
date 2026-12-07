@@ -1,0 +1,666 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "C# collections"
+msgstr "C#-samlingar"
+
+msgid ""
+"The .NET base class library contains multiple collection types that can be "
+"used to store and manipulate data. Godot also provide some collection types "
+"that are tightly integrated with the rest of the engine."
+msgstr ""
+".NET:s basklassbibliotek har flera samlingstyper för att lagra och bearbeta "
+"data. Godot tillhandahåller också egna samlingstyper som är nära integrerade "
+"med resten av motorn."
+
+msgid "Choose a collection"
+msgstr "Välj en samling"
+
+msgid ""
+"The main difference between the `.NET collections <https://"
+"learn.microsoft.com/en-us/dotnet/standard/collections/>`_ and the Godot "
+"collections is that the .NET collections are implemented in C# while the "
+"Godot collections are implemented in C++ and the Godot C# API is a wrapper "
+"over it, this is an important distinction since it means every operation on "
+"a Godot collection requires marshaling which can be expensive especially "
+"inside a loop."
+msgstr ""
+"Den främsta skillnaden mellan `samlingarna i .NET <https://"
+"learn.microsoft.com/en-us/dotnet/standard/collections/>`_ och Godots "
+"samlingar är att de förstnämnda är implementerade i C#. Godots samlingar är "
+"skrivna i C++ och nås via ett omslag i C#-API:et. Det spelar roll för "
+"prestandan. Varje operation på en Godot-samling kräver dataöverföring mellan "
+"miljöerna (marshalling), vilket kan bli dyrt, särskilt i en loop."
+
+msgid ""
+"Due to the performance implications, using Godot collections is only "
+"recommended when absolutely necessary (such as interacting with the Godot "
+"API). Godot only understands its own collection types, so it's required to "
+"use them when talking to the engine."
+msgstr ""
+"Använd därför helst Godot-samlingar bara när du behöver dem, till exempel "
+"vid anrop till Godots API. Motorn förstår bara sina egna samlingstyper, så "
+"det är dessa du behöver använda för att skicka samlingar till den."
+
+msgid ""
+"If you have a collection of elements that don't need to be passed to a Godot "
+"API, using a .NET collection would be more performant."
+msgstr ""
+"Om du har en samling vars element inte behöver skickas till Godots API ger "
+"en .NET-samling bättre prestanda."
+
+msgid ""
+"It's also possible to convert between .NET collections and Godot "
+"collections. The Godot collections contain constructors from generic .NET "
+"collection interfaces that copy their elements, and the Godot collections "
+"can be used with the `LINQ <https://learn.microsoft.com/en-us/dotnet/"
+"standard/linq>`_ ``ToList``, ``ToArray`` and ``ToDictionary`` methods. But "
+"keep in mind this conversion requires marshaling every element in the "
+"collection and copies it to a new collection so it can be expensive."
+msgstr ""
+"Det går också att konvertera mellan .NET-samlingar och Godot-samlingar. "
+"Godots samlingstyper har konstruktorer som tar generiska samlingsgränssnitt "
+"från .NET och kopierar elementen. Du kan även använda `LINQ <https://"
+"learn.microsoft.com/en-us/dotnet/standard/linq>`_-metoderna ``ToList``, "
+"``ToArray`` och ``ToDictionary`` på Godots samlingar. Tänk på att varje "
+"element då måste överföras mellan miljöerna och kopieras till en ny samling, "
+"vilket kan bli kostsamt."
+
+msgid ""
+"Despite this, the Godot collections are optimized to try and avoid "
+"unnecessary marshaling, so methods like ``Sort`` or ``Reverse`` are "
+"implemented with a single interop call and don't need to marshal every "
+"element. Keep an eye out for generic APIs that take collection interfaces "
+"like `LINQ <https://learn.microsoft.com/en-us/dotnet/standard/linq>`_ "
+"because every method requires iterating the collection and, therefore, "
+"marshaling every element. Prefer using the instance methods of the Godot "
+"collections when possible."
+msgstr ""
+"Godots samlingar är optimerade för att undvika onödiga dataöverföringar. "
+"Metoder som ``Sort`` och ``Reverse`` gör därför ett enda anrop till motorn "
+"och behöver inte omvandla varje element. Var uppmärksam på generiska API:er "
+"som tar samlingsgränssnitt, exempelvis `LINQ <https://learn.microsoft.com/en-"
+"us/dotnet/standard/linq>`_. Varje metod behöver gå igenom samlingen och "
+"överföra varje element. Använd i första hand Godot-samlingarnas egna "
+"instansmetoder när det går."
+
+msgid ""
+"To choose which collection type to use for each situation, consider the "
+"following questions:"
+msgstr "Utgå från följande frågor när du väljer samlingstyp:"
+
+msgid ""
+"Does your collection need to interact with the Godot engine? (e.g.: the type "
+"of an exported property, calling a Godot method)."
+msgstr ""
+"Behöver samlingen användas av Godot-motorn, till exempel som typ för en "
+"exporterad egenskap eller som argument vid ett metodanrop?"
+
+msgid ""
+"If yes, since Godot only supports :ref:`c_sharp_variant_compatible_types`, "
+"use a Godot collection."
+msgstr ""
+"Använd i så fall en Godot-samling, eftersom Godot bara "
+"stöder :ref:`c_sharp_variant_compatible_types`."
+
+msgid ""
+"If not, consider `choosing an appropriate .NET collection <https://"
+"learn.microsoft.com/en-us/dotnet/standard/collections/selecting-a-collection-"
+"class>`_."
+msgstr ""
+"I annat fall kan du `välja en lämplig .NET-samling <https://"
+"learn.microsoft.com/en-us/dotnet/standard/collections/selecting-a-collection-"
+"class>`_."
+
+msgid ""
+"Do you need a Godot collection that represents a list or sequential set of "
+"data?"
+msgstr ""
+"Behöver du en Godot-samling som representerar en lista eller en följd av "
+"element?"
+
+msgid ""
+"Godot :ref:`arrays <doc_c_sharp_collections_array>` are similar to the C# "
+"collection ``List<T>``."
+msgstr ""
+"Godots :ref:`arrayer <doc_c_sharp_collections_array>` liknar C#-samlingen "
+"``List<T>``."
+
+msgid ""
+"Godot :ref:`packed arrays <doc_c_sharp_collections_packedarray>` are more "
+"memory-efficient arrays, in C# use one of the supported ``System.Array`` "
+"types."
+msgstr ""
+"Godots :ref:`packade arrayer <doc_c_sharp_collections_packedarray>` använder "
+"mindre minne. I C# använder du någon av de ``System.Array``-typer som stöds."
+
+msgid ""
+"Do you need a Godot collection that maps a set of keys to a set of values?"
+msgstr "Behöver du en Godot-samling som kopplar nycklar till värden?"
+
+msgid ""
+"Godot :ref:`dictionaries <doc_c_sharp_collections_dictionary>` store pairs "
+"of keys and values and allow easy access to the values by their associated "
+"key."
+msgstr ""
+"Godots :ref:`uppslagstabeller <doc_c_sharp_collections_dictionary>` lagrar "
+"nyckel-värdepar. Med en nyckel kan du enkelt hämta motsvarande värde."
+
+msgid "Godot collections"
+msgstr "Godots samlingar"
+
+msgid "PackedArray"
+msgstr "PackedArray"
+
+msgid ""
+"Godot packed arrays are implemented as an array of a specific type, allowing "
+"it to be more tightly packed as each element has the size of the specific "
+"type, not ``Variant``."
+msgstr ""
+"En packad array i Godot innehåller bara element av en och samma typ. Varje "
+"element tar därför upp det utrymme just den typen behöver, i stället för "
+"utrymmet för en ``Variant``."
+
+msgid "In C#, packed arrays are replaced by ``System.Array``:"
+msgstr "I C# motsvaras packade arrayer av ``System.Array``:"
+
+msgid "GDScript"
+msgstr "GDScript"
+
+msgid "C#"
+msgstr "C#"
+
+msgid "``PackedByteArray``"
+msgstr "``PackedByteArray``"
+
+msgid "``byte[]``"
+msgstr "``byte[]``"
+
+msgid "``PackedInt32Array``"
+msgstr "``PackedInt32Array``"
+
+msgid "``int[]``"
+msgstr "``int[]``"
+
+msgid "``PackedInt64Array``"
+msgstr "``PackedInt64Array``"
+
+msgid "``long[]``"
+msgstr "``long[]``"
+
+msgid "``PackedFloat32Array``"
+msgstr "``PackedFloat32Array``"
+
+msgid "``float[]``"
+msgstr "``float[]``"
+
+msgid "``PackedFloat64Array``"
+msgstr "``PackedFloat64Array``"
+
+msgid "``double[]``"
+msgstr "``double[]``"
+
+msgid "``PackedStringArray``"
+msgstr "``PackedStringArray``"
+
+msgid "``string[]``"
+msgstr "``string[]``"
+
+msgid "``PackedVector2Array``"
+msgstr "``PackedVector2Array``"
+
+msgid "``Vector2[]``"
+msgstr "``Vector2[]``"
+
+msgid "``PackedVector3Array``"
+msgstr "``PackedVector3Array``"
+
+msgid "``Vector3[]``"
+msgstr "``Vector3[]``"
+
+msgid "``PackedVector4Array``"
+msgstr "``PackedVector4Array``"
+
+msgid "``Vector4[]``"
+msgstr "``Vector4[]``"
+
+msgid "``PackedColorArray``"
+msgstr "``PackedColorArray``"
+
+msgid "``Color[]``"
+msgstr "``Color[]``"
+
+msgid ""
+"Other C# arrays are not supported by the Godot C# API since a packed array "
+"equivalent does not exist. See the list "
+"of :ref:`c_sharp_variant_compatible_types`."
+msgstr ""
+"Övriga C#-arrayer stöds inte av Godots C#-API eftersom motsvarande packade "
+"arrayer saknas. Se listan över :ref:`c_sharp_variant_compatible_types`."
+
+msgid "Array"
+msgstr "Array"
+
+msgid ""
+"Godot arrays are implemented as an array of ``Variant`` and can contain "
+"several elements of any type. In C#, the equivalent type is "
+"``Godot.Collections.Array``."
+msgstr ""
+"Godots arrayer består av element av typen ``Variant`` och kan därför "
+"innehålla värden av olika typer. Motsvarande typ i C# är "
+"``Godot.Collections.Array``."
+
+msgid ""
+"The generic ``Godot.Collections.Array<T>`` type allows restricting the "
+"element type to a :ref:`Variant-compatible type "
+"<c_sharp_variant_compatible_types>`."
+msgstr ""
+"Med den generiska typen ``Godot.Collections.Array<T>`` kan du begränsa "
+"elementen till en viss :ref:`Variant-kompatibel typ "
+"<c_sharp_variant_compatible_types>`."
+
+msgid ""
+"An untyped ``Godot.Collections.Array`` can be converted to a typed array "
+"using the ``Godot.Collections.Array<T>(Godot.Collections.Array)`` "
+"constructor."
+msgstr ""
+"Du kan konvertera en otypad ``Godot.Collections.Array`` till en typad array "
+"med konstruktorn ``Godot.Collections.Array<T>(Godot.Collections.Array)``."
+
+msgid ""
+"Despite the name, Godot arrays are more similar to the C# collection "
+"``List<T>`` than ``System.Array``. Their size is not fixed and can grow or "
+"shrink as elements are added/removed from the collection."
+msgstr ""
+"Trots namnet liknar Godots arrayer C#-samlingen ``List<T>`` mer än "
+"``System.Array``. De har ingen fast storlek utan kan växa och krympa när du "
+"lägger till eller tar bort element."
+
+msgid "List of Godot's Array methods and their equivalent in C#:"
+msgstr "Godots Array-metoder och deras motsvarigheter i C#:"
+
+msgid "all"
+msgstr "alla"
+
+msgid "`System.Linq.Enumerable.All`_"
+msgstr "`System.Linq.Enumerable.All`_"
+
+msgid "any"
+msgstr "valfri"
+
+msgid "`System.Linq.Enumerable.Any`_"
+msgstr "`System.Linq.Enumerable.Any`_"
+
+msgid "append"
+msgstr "append"
+
+msgid "Add"
+msgstr "Add"
+
+msgid "append_array"
+msgstr "append_array"
+
+msgid "AddRange"
+msgstr "AddRange"
+
+msgid "assign"
+msgstr "assign"
+
+msgid "Clear and AddRange"
+msgstr "Clear och AddRange"
+
+msgid "back"
+msgstr "back"
+
+msgid ""
+"``Array[^1]`` or `System.Linq.Enumerable.Last`_ or "
+"`System.Linq.Enumerable.LastOrDefault`_"
+msgstr ""
+"``Array[^1]`` eller `System.Linq.Enumerable.Last`_ eller "
+"`System.Linq.Enumerable.LastOrDefault`_"
+
+msgid "bsearch"
+msgstr "bsearch"
+
+msgid "BinarySearch"
+msgstr "BinarySearch"
+
+msgid "bsearch_custom"
+msgstr "bsearch_custom"
+
+msgid "N/A"
+msgstr "N/A"
+
+msgid "clear"
+msgstr "clear"
+
+msgid "Clear"
+msgstr "Rensa"
+
+msgid "count"
+msgstr "count"
+
+msgid "`System.Linq.Enumerable.Count`_"
+msgstr "`System.Linq.Enumerable.Count`_"
+
+msgid "duplicate"
+msgstr "duplicate"
+
+msgid "Duplicate"
+msgstr "Duplicera"
+
+msgid "erase"
+msgstr "erase"
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "fill"
+msgstr "fill"
+
+msgid "Fill"
+msgstr "Fyll"
+
+msgid "filter"
+msgstr "filter"
+
+msgid "Use `System.Linq.Enumerable.Where`_"
+msgstr "Använd `System.Linq.Enumerable.Where`_"
+
+msgid "find"
+msgstr "find"
+
+msgid "IndexOf"
+msgstr "IndexOf"
+
+msgid "front"
+msgstr "front"
+
+msgid ""
+"``Array[0]`` or `System.Linq.Enumerable.First`_ or "
+"`System.Linq.Enumerable.FirstOrDefault`_"
+msgstr ""
+"``Array[0]`` eller `System.Linq.Enumerable.First`_ eller "
+"`System.Linq.Enumerable.FirstOrDefault`_"
+
+msgid "get_typed_builtin"
+msgstr "get_typed_builtin"
+
+msgid "get_typed_class_name"
+msgstr "get_typed_class_name"
+
+msgid "get_typed_script"
+msgstr "get_typed_script"
+
+msgid "has"
+msgstr "has"
+
+msgid "Contains"
+msgstr "Contains"
+
+msgid "hash"
+msgstr "hash"
+
+msgid "GD.Hash"
+msgstr "GD.Hash"
+
+msgid "insert"
+msgstr "insert"
+
+msgid "Insert"
+msgstr "Insert"
+
+msgid "is_empty"
+msgstr "is_empty"
+
+msgid "Use ``Count == 0``"
+msgstr "Använd ``Count == 0``"
+
+msgid "is_read_only"
+msgstr "is_read_only"
+
+msgid "IsReadOnly"
+msgstr "IsReadOnly"
+
+msgid "is_same_typed"
+msgstr "is_same_typed"
+
+msgid "is_typed"
+msgstr "is_typed"
+
+msgid "make_read_only"
+msgstr "make_read_only"
+
+msgid "MakeReadOnly"
+msgstr "MakeReadOnly"
+
+msgid "map"
+msgstr "map"
+
+msgid "`System.Linq.Enumerable.Select`_"
+msgstr "`System.Linq.Enumerable.Select`_"
+
+msgid "max"
+msgstr "max"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "min"
+msgstr "min"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "pick_random"
+msgstr "pick_random"
+
+msgid "PickRandom (Consider using `System.Random`_)"
+msgstr "PickRandom (överväg att använda `System.Random`_)"
+
+msgid "pop_at"
+msgstr "pop_at"
+
+msgid "``Array[i]`` with ``RemoveAt(i)``"
+msgstr "``Array[i]`` tillsammans med ``RemoveAt(i)``"
+
+msgid "pop_back"
+msgstr "pop_back"
+
+msgid "``Array[^1]`` with ``RemoveAt(Count - 1)``"
+msgstr "``Array[^1]`` tillsammans med ``RemoveAt(Count - 1)``"
+
+msgid "pop_front"
+msgstr "pop_front"
+
+msgid "``Array[0]`` with ``RemoveAt(0)``"
+msgstr "``Array[0]`` tillsammans med ``RemoveAt(0)``"
+
+msgid "push_back"
+msgstr "push_back"
+
+msgid "``Insert(Count, item)``"
+msgstr "``Insert(Count, item)``"
+
+msgid "push_front"
+msgstr "push_front"
+
+msgid "``Insert(0, item)``"
+msgstr "``Insert(0, item)``"
+
+msgid "reduce"
+msgstr "reduce"
+
+msgid "`System.Linq.Enumerable.Aggregate`_"
+msgstr "`System.Linq.Enumerable.Aggregate`_"
+
+msgid "remove_at"
+msgstr "remove_at"
+
+msgid "RemoveAt"
+msgstr "RemoveAt"
+
+msgid "resize"
+msgstr "resize"
+
+msgid "Resize"
+msgstr "Resize"
+
+msgid "reverse"
+msgstr "reverse"
+
+msgid "Reverse"
+msgstr "Reverse"
+
+msgid "rfind"
+msgstr "rfind"
+
+msgid "LastIndexOf"
+msgstr "LastIndexOf"
+
+msgid "shuffle"
+msgstr "shuffle"
+
+msgid "Shuffle"
+msgstr "Blanda"
+
+msgid "size"
+msgstr "size"
+
+msgid "Count"
+msgstr "Antal"
+
+msgid "slice"
+msgstr "slice"
+
+msgid "Slice"
+msgstr "Slice"
+
+msgid "sort"
+msgstr "sort"
+
+msgid "Sort"
+msgstr "Sortera"
+
+msgid "sort_custom"
+msgstr "sort_custom"
+
+msgid "`System.Linq.Enumerable.OrderBy`_"
+msgstr "`System.Linq.Enumerable.OrderBy`_"
+
+msgid "operator !="
+msgstr "operator !="
+
+msgid "!RecursiveEqual"
+msgstr "!RecursiveEqual"
+
+msgid "operator +"
+msgstr "operator +"
+
+msgid "operator <"
+msgstr "operator <"
+
+msgid "operator <="
+msgstr "operator <="
+
+msgid "operator =="
+msgstr "operator =="
+
+msgid "RecursiveEqual"
+msgstr "RecursiveEqual"
+
+msgid "operator >"
+msgstr "operator >"
+
+msgid "operator >="
+msgstr "operator >="
+
+msgid "operator []"
+msgstr "operator []"
+
+msgid "Array[int] indexer"
+msgstr "Indexeraren Array[int]"
+
+msgid "Dictionary"
+msgstr "Dictionary"
+
+msgid ""
+"Godot dictionaries are implemented as a dictionary with ``Variant`` keys and "
+"values. In C#, the equivalent type is ``Godot.Collections.Dictionary``."
+msgstr ""
+"Godots uppslagstabeller använder ``Variant`` för både nycklar och värden. "
+"Motsvarande typ i C# är ``Godot.Collections.Dictionary``."
+
+msgid ""
+"The generic ``Godot.Collections.Dictionary<TKey, TValue>`` type allows "
+"restricting the key and value types to a :ref:`Variant-compatible type "
+"<c_sharp_variant_compatible_types>`."
+msgstr ""
+"Med den generiska typen ``Godot.Collections.Dictionary<TKey, TValue>`` kan "
+"du begränsa nycklarna och värdena till var sin :ref:`Variant-kompatibel typ "
+"<c_sharp_variant_compatible_types>`."
+
+msgid ""
+"An untyped ``Godot.Collections.Dictionary`` can be converted to a typed "
+"dictionary using the ``Godot.Collections.Dictionary<TKey, "
+"TValue>(Godot.Collections.Dictionary)`` constructor."
+msgstr ""
+"En otypad ``Godot.Collections.Dictionary`` kan konverteras till en typad "
+"uppslagstabell med konstruktorn ``Godot.Collections.Dictionary<TKey, "
+"TValue>(Godot.Collections.Dictionary)``."
+
+msgid ""
+"If you need a dictionary where the key is typed but not the value, use "
+"``Variant`` as the ``TValue`` generic parameter of the typed dictionary."
+msgstr ""
+"Om du behöver en uppslagstabell där nycklarna har en bestämd typ men värdena "
+"får ha olika typer anger du ``Variant`` som typargument för ``TValue``."
+
+msgid "List of Godot's Dictionary methods and their equivalent in C#:"
+msgstr "Godots Dictionary-metoder och deras motsvarigheter i C#:"
+
+msgid "find_key"
+msgstr "find_key"
+
+msgid "get"
+msgstr "get"
+
+msgid "Dictionary[Variant] indexer or TryGetValue"
+msgstr "Indexeraren Dictionary[Variant] eller TryGetValue"
+
+msgid "ContainsKey"
+msgstr "ContainsKey"
+
+msgid "has_all"
+msgstr "has_all"
+
+msgid "keys"
+msgstr "nycklar"
+
+msgid "Keys"
+msgstr "Nycklar"
+
+msgid "merge"
+msgstr "merge"
+
+msgid "Merge"
+msgstr "Slå ihop"
+
+msgid "values"
+msgstr "values"
+
+msgid "Values"
+msgstr "Values"
+
+msgid "Dictionary[Variant] indexer, Add or TryGetValue"
+msgstr "Indexeraren Dictionary[Variant], Add eller TryGetValue"

@@ -1,0 +1,76 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0104: The exported property is write-only"
+msgstr "GD0104: Den exporterade egenskapen går bara att skriva till"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0104"
+msgstr "GD0104"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Non-breaking"
+msgstr "Icke-brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A write-only property is annotated with the ``[Export]`` attribute. Write-"
+"only properties can't be exported."
+msgstr ""
+"En egenskap som bara går att skriva till har attributet ``[Export]``. Sådana "
+"egenskaper kan inte exporteras."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid "Godot doesn't allow exporting write-only properties."
+msgstr "Godot tillåter inte export av egenskaper som bara går att skriva till."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, make sure the property declares both a "
+"getter and a setter, or remove the ``[Export]`` attribute."
+msgstr ""
+"Se till att egenskapen har både en get- och en set-metod, eller ta bort "
+"attributet ``[Export]``."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Write-only members can't be "
+"exported so they will be ignored by Godot, resulting in runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. Godot kan inte exportera medlemmar som bara "
+"går att skriva till och hoppar därför över dem. Det leder till fel vid "
+"körning."

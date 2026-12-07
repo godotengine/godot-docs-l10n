@@ -1,0 +1,546 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Upgrading from Godot 4.3 to Godot 4.4"
+msgstr "Uppgradera från Godot 4.3 till Godot 4.4"
+
+msgid ""
+"For most games and apps made with 4.3 it should be relatively safe to "
+"migrate to 4.4. This page intends to cover everything you need to pay "
+"attention to when migrating your project."
+msgstr ""
+"För de flesta spel och appar som har skapats med 4.3 bör det vara relativt "
+"säkert att migrera till 4.4. Den här sidan beskriver allt du behöver vara "
+"uppmärksam på när du migrerar projektet."
+
+msgid "Breaking changes"
+msgstr "Bakåtinkompatibla ändringar"
+
+msgid ""
+"If you are migrating from 4.3 to 4.4, the breaking changes listed here might "
+"affect you. Changes are grouped by areas/systems."
+msgstr ""
+"Om du migrerar från 4.3 till 4.4 kan de bakåtinkompatibla ändringarna som "
+"listas här påverka dig. Ändringarna är grupperade efter områden/system."
+
+msgid ""
+"This article indicates whether each breaking change affects GDScript and "
+"whether the C# breaking change is *binary compatible* or *source compatible*:"
+msgstr ""
+"Den här artikeln anger om varje inkompatibel ändring påverkar GDScript och "
+"om ändringen i C# är *binärkompatibel* eller *källkodskompatibel*:"
+
+msgid ""
+"**Binary compatible** - Existing binaries will load and execute successfully "
+"without recompilation, and the run-time behavior won't change."
+msgstr ""
+"**Binärkompatibel** – Befintliga binärfiler läses in och körs utan "
+"omkompilering, och beteendet under körning ändras inte."
+
+msgid ""
+"**Source compatible** - Source code will compile successfully without "
+"changes when upgrading Godot."
+msgstr ""
+"**Källkodskompatibel** – Källkoden kompileras utan ändringar efter "
+"uppgraderingen av Godot."
+
+msgid "Core"
+msgstr "Kärna"
+
+msgid "Change"
+msgstr "Ändring"
+
+msgid "GDScript Compatible"
+msgstr "Kompatibel med GDScript"
+
+msgid "C# Binary Compatible"
+msgstr "Binärkompatibel med C#"
+
+msgid "C# Source Compatible"
+msgstr "Källkodskompatibel med C#"
+
+msgid "Introduced"
+msgstr "Införd"
+
+msgid "**FileAccess**"
+msgstr "**FileAccess**"
+
+msgid "Method ``open_encrypted`` adds a new ``iv`` optional parameter"
+msgstr "Metoden ``open_encrypted`` får den nya valfria parametern ``iv``"
+
+msgid "|✔️|"
+msgstr "|✔️|"
+
+msgid "|✔️ with compat|"
+msgstr "|✔️ with compat|"
+
+msgid "`GH-98918`_"
+msgstr "`GH-98918`_"
+
+msgid "Method ``store_8`` changes return type from ``void`` to ``bool``"
+msgstr "Returtypen för metoden ``store_8`` ändras från ``void`` till ``bool``"
+
+msgid "|❌|"
+msgstr "|❌|"
+
+msgid "`GH-78289`_"
+msgstr "`GH-78289`_"
+
+msgid "Method ``store_16`` changes return type from ``void`` to ``bool``"
+msgstr "Returtypen för metoden ``store_16`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_32`` changes return type from ``void`` to ``bool``"
+msgstr "Returtypen för metoden ``store_32`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_64`` changes return type from ``void`` to ``bool``"
+msgstr "Returtypen för metoden ``store_64`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_buffer`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_buffer`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_csv_line`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_csv_line`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_double`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_double`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_float`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_float`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_half`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_half`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_line`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_line`` ändras från ``void`` till ``bool``"
+
+msgid ""
+"Method ``store_pascal_string`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_pascal_string`` ändras från ``void`` till "
+"``bool``"
+
+msgid "Method ``store_real`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_real`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_string`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_string`` ändras från ``void`` till ``bool``"
+
+msgid "Method ``store_var`` changes return type from ``void`` to ``bool``"
+msgstr ""
+"Returtypen för metoden ``store_var`` ändras från ``void`` till ``bool``"
+
+msgid "**OS**"
+msgstr "**OS**"
+
+msgid "Method ``execute_with_pipe`` adds a new ``blocking`` optional parameter"
+msgstr ""
+"Metoden ``execute_with_pipe`` får den nya valfria parametern ``blocking``"
+
+msgid "`GH-94434`_"
+msgstr "`GH-94434`_"
+
+msgid ""
+"Method ``read_string_from_stdin`` adds a new ``buffer_size`` parameter [#f1]_"
+msgstr ""
+"Metoden ``read_string_from_stdin`` får den nya parametern ``buffer_size`` "
+"[#f1]_"
+
+msgid "`GH-91201`_"
+msgstr "`GH-91201`_"
+
+msgid "**RegEx**"
+msgstr "**RegEx**"
+
+msgid "Method ``compile`` adds a new ``show_error`` optional parameter"
+msgstr "Metoden ``compile`` får den nya valfria parametern ``show_error``"
+
+msgid "`GH-95212`_"
+msgstr "`GH-95212`_"
+
+msgid ""
+"Method ``create_from_string`` adds a new ``show_error`` optional parameter"
+msgstr ""
+"Metoden ``create_from_string`` får den nya valfria parametern ``show_error``"
+
+msgid "**Semaphore**"
+msgstr "**Semaphore**"
+
+msgid "Method ``post`` adds a new ``count`` optional parameter"
+msgstr "Metoden ``post`` får den nya valfria parametern ``count``"
+
+msgid "`GH-93605`_"
+msgstr "`GH-93605`_"
+
+msgid "**TranslationServer**"
+msgstr "**TranslationServer**"
+
+msgid ""
+"Method ``standardize_locale`` adds a new ``add_defaults`` optional parameter"
+msgstr ""
+"Metoden ``standardize_locale`` får den nya valfria parametern "
+"``add_defaults``"
+
+msgid "`GH-98972`_"
+msgstr "`GH-98972`_"
+
+msgid "**Export annotations**"
+msgstr "**Exportannoteringar**"
+
+msgid ""
+"The behavior of ``@export_file`` changed in Godot 4.4. When assigning a new "
+"value from the Inspector, the path is now stored and returned as a ``uid://"
+"`` reference instead of the traditional ``res://`` path (`GH-97912`_). This "
+"is a **breaking change** and may cause issues if you're expecting ``res://``-"
+"based paths in scripts or serialized files."
+msgstr ""
+"Beteendet för ``@export_file`` ändrades i Godot 4.4. När ett nytt värde "
+"tilldelas i inspektören lagras och returneras sökvägen nu som en ``uid://``-"
+"referens i stället för den traditionella ``res://``-sökvägen (`GH-97912`_). "
+"Det är en **bakåtinkompatibel ändring** och kan orsaka problem om skript "
+"eller serialiserade filer förväntar sig sökvägar som baseras på ``res://``."
+
+msgid ""
+"For example, exported arrays of files may now contain a mix of ``uid://`` "
+"and ``res://`` paths, especially if they were partially edited in the "
+"Inspector."
+msgstr ""
+"Exporterade arrayer med filer kan exempelvis nu innehålla en blandning av "
+"sökvägar med ``uid://`` och ``res://``, särskilt om de endast delvis har "
+"redigerats i Inspektören."
+
+msgid ""
+"In 4.4, the only way to retain the ``res://`` format is to **manually edit** "
+"the ``.tscn`` or ``.tres`` files in a text editor. Starting in Godot 4.5, a "
+"new annotation ``@export_file_path`` can be used to explicitly retain the "
+"old behavior and export raw ``res://`` paths."
+msgstr ""
+"I 4.4 är det enda sättet att behålla formatet ``res://`` att **manuellt "
+"redigera** ``.tscn``- eller ``.tres``-filerna i en textredigerare. Från och "
+"med Godot 4.5 kan den nya annoteringen ``@export_file_path`` användas för "
+"att uttryckligen behålla det gamla beteendet och exportera rena ``res://``-"
+"sökvägar."
+
+msgid "Default buffer size in 4.3 is ``1024``."
+msgstr "Standardstorleken för bufferten i 4.3 är ``1024``."
+
+msgid "GUI nodes"
+msgstr "GUI-noder"
+
+msgid "**RichTextLabel**"
+msgstr "**RichTextLabel**"
+
+msgid "Method ``push_meta`` adds a new ``tooltip`` optional parameter"
+msgstr "Metoden ``push_meta`` får den nya valfria parametern ``tooltip``"
+
+msgid "`GH-99481`_"
+msgstr "`GH-99481`_"
+
+msgid ""
+"Method ``set_table_column_expand`` adds a new ``shrink`` optional parameter"
+msgstr ""
+"Metoden ``set_table_column_expand`` får den nya valfria parametern ``shrink``"
+
+msgid "`GH-101482`_"
+msgstr "`GH-101482`_"
+
+msgid "**GraphEdit**"
+msgstr "**GraphEdit**"
+
+msgid "Method ``connect_node`` adds a new ``keep_alive`` optional parameter"
+msgstr "Metoden ``connect_node`` får den nya valfria parametern ``keep_alive``"
+
+msgid "`GH-97449`_"
+msgstr "`GH-97449`_"
+
+msgid ""
+"Signal ``frame_rect_changed`` changes ``new_rect`` parameter type from "
+"``Vector2`` to ``Rect2``"
+msgstr ""
+"Typen för parametern ``new_rect`` i signalen ``frame_rect_changed`` ändras "
+"från ``Vector2`` till ``Rect2``"
+
+msgid "`GH-102796`_"
+msgstr "`GH-102796`_"
+
+msgid "Physics"
+msgstr "Fysik"
+
+msgid "**SoftBody3D**"
+msgstr "**SoftBody3D**"
+
+msgid "Method ``set_point_pinned`` adds a new ``insert_at`` optional parameter"
+msgstr ""
+"Metoden ``set_point_pinned`` får den nya valfria parametern ``insert_at``"
+
+msgid "`GH-94684`_"
+msgstr "`GH-94684`_"
+
+msgid "Rendering"
+msgstr "Renderar"
+
+msgid "**CPUParticles2D**"
+msgstr "**CPUParticles2D**"
+
+msgid "Method ``restart`` adds a new ``keep_seed`` optional parameter"
+msgstr "Metoden ``restart`` får den nya valfria parametern ``keep_seed``"
+
+msgid "`GH-92089`_"
+msgstr "`GH-92089`_"
+
+msgid "**CPUParticles3D**"
+msgstr "**CPUParticles3D**"
+
+msgid "**GPUParticles2D**"
+msgstr "**GPUParticles2D**"
+
+msgid "**GPUParticles3D**"
+msgstr "**GPUParticles3D**"
+
+msgid "**RenderingDevice**"
+msgstr "**RenderingDevice**"
+
+msgid "Method ``draw_list_begin`` adds a new ``breadcrumb`` optional parameter"
+msgstr ""
+"Metoden ``draw_list_begin`` får den nya valfria parametern ``breadcrumb``"
+
+msgid "`GH-90993`_"
+msgstr "`GH-90993`_"
+
+msgid "Method ``draw_list_begin`` removes many parameters"
+msgstr "Metoden ``draw_list_begin`` tar bort många parametrar"
+
+msgid "`GH-98670`_"
+msgstr "`GH-98670`_"
+
+msgid ""
+"Method ``index_buffer_create`` adds a new ``enable_device_address`` optional "
+"parameter"
+msgstr ""
+"Metoden ``index_buffer_create`` får den nya valfria parametern "
+"``enable_device_address``"
+
+msgid "`GH-100062`_"
+msgstr "`GH-100062`_"
+
+msgid ""
+"Method ``uniform_buffer_create`` adds a new ``enable_device_address`` "
+"optional parameter"
+msgstr ""
+"Metoden ``uniform_buffer_create`` får den nya valfria parametern "
+"``enable_device_address``"
+
+msgid ""
+"Method ``vertex_buffer_create`` adds a new ``enable_device_address`` "
+"optional parameter"
+msgstr ""
+"Metoden ``vertex_buffer_create`` får den nya valfria parametern "
+"``enable_device_address``"
+
+msgid "**RenderingServer**"
+msgstr "**RenderingServer**"
+
+msgid ""
+"Method ``multimesh_allocate_data`` adds a new ``use_indirect`` optional "
+"parameter"
+msgstr ""
+"Metoden ``multimesh_allocate_data`` får den nya valfria parametern "
+"``use_indirect``"
+
+msgid "`GH-99455`_"
+msgstr "`GH-99455`_"
+
+msgid "**Shader**"
+msgstr "**Shader**"
+
+msgid ""
+"Method ``get_default_texture_parameter`` changes return type from "
+"``Texture2D`` to ``Texture``"
+msgstr ""
+"Returtypen för metoden ``get_default_texture_parameter`` ändras från "
+"``Texture2D`` till ``Texture``"
+
+msgid "`GH-95126`_"
+msgstr "`GH-95126`_"
+
+msgid ""
+"Method ``set_default_texture_parameter`` changes ``texture`` parameter type "
+"from ``Texture2D`` to ``Texture``"
+msgstr ""
+"Typen för parametern ``texture`` i metoden ``set_default_texture_parameter`` "
+"ändras från ``Texture2D`` till ``Texture``"
+
+msgid "**VisualShaderNodeCubemap**"
+msgstr "**VisualShaderNodeCubemap**"
+
+msgid ""
+"Property ``cube_map`` changes type from ``Cubemap`` to ``TextureLayered``"
+msgstr ""
+"Typen för egenskapen ``cube_map`` ändras från ``Cubemap`` till "
+"``TextureLayered``"
+
+msgid "**VisualShaderNodeTexture2DArray**"
+msgstr "**VisualShaderNodeTexture2DArray**"
+
+msgid ""
+"Property ``texture_array`` changes type from ``Texture2DArray`` to "
+"``TextureLayered``"
+msgstr ""
+"Typen för egenskapen ``texture_array`` ändras från ``Texture2DArray`` till "
+"``TextureLayered``"
+
+msgid ""
+"In C#, the enum ``RenderingDevice.StorageBufferUsage`` breaks compatibility "
+"because of the way the bindings generator detects the enum prefix. New "
+"members where added in `GH-100062`_ to the enum that caused the enum members "
+"to be renamed."
+msgstr ""
+"I C# bryter enumen ``RenderingDevice.StorageBufferUsage`` kompatibiliteten "
+"på grund av hur bindningsgeneratorn identifierar enumens prefix. Nya "
+"medlemmar lades till i enumen i `GH-100062`_, vilket gjorde att enumens "
+"medlemmar bytte namn."
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "**NavigationServer2D**"
+msgstr "**NavigationServer2D**"
+
+msgid "Method ``query_path`` adds a new ``callback`` optional parameter"
+msgstr "Metoden ``query_path`` får den nya valfria parametern ``callback``"
+
+msgid "`GH-100129`_"
+msgstr "`GH-100129`_"
+
+msgid "**NavigationServer3D**"
+msgstr "**NavigationServer3D**"
+
+msgid "Editor plugins"
+msgstr "Insticksmoduler för redigeraren"
+
+msgid "**EditorInterface**"
+msgstr "**EditorInterface**"
+
+msgid ""
+"Method ``open_scene_from_path`` adds a new ``set_inherited`` optional "
+"parameter"
+msgstr ""
+"Metoden ``open_scene_from_path`` får den nya valfria parametern "
+"``set_inherited``"
+
+msgid "`GH-90057`_"
+msgstr "`GH-90057`_"
+
+msgid ""
+"Method ``popup_node_selector`` adds a new ``current_value`` optional "
+"parameter"
+msgstr ""
+"Metoden ``popup_node_selector`` får den nya valfria parametern "
+"``current_value``"
+
+msgid "`GH-94323`_"
+msgstr "`GH-94323`_"
+
+msgid ""
+"Method ``popup_property_selector`` adds a new ``current_value`` optional "
+"parameter"
+msgstr ""
+"Metoden ``popup_property_selector`` får den nya valfria parametern "
+"``current_value``"
+
+msgid "**EditorSceneFormatImporter**"
+msgstr "**EditorSceneFormatImporter**"
+
+msgid "Method ``_get_import_flags`` removed"
+msgstr "Metoden ``_get_import_flags`` har tagits bort"
+
+msgid "`GH-101531`_"
+msgstr "`GH-101531`_"
+
+msgid "**EditorTranslationParserPlugin**"
+msgstr "**EditorTranslationParserPlugin**"
+
+msgid ""
+"Method ``_parse_file`` changes return type to ``Array`` and removes "
+"``msgids`` and ``msgids_context_plural`` parameters"
+msgstr ""
+"Metoden ``_parse_file`` får returtypen ``Array`` och parametrarna ``msgids`` "
+"och ``msgids_context_plural`` tas bort"
+
+msgid "`GH-99297`_"
+msgstr "`GH-99297`_"
+
+msgid ""
+"The method ``_get_import_flags`` was never used by the engine. It was "
+"removed despite the compatibility breakage as there's no way for users to "
+"rely on this affecting engine behavior."
+msgstr ""
+"Metoden ``_get_import_flags`` användes aldrig av motorn. Den togs bort trots "
+"att det bryter kompatibiliteten, eftersom användare inte kan förlita sig på "
+"att metoden påverkar motorns beteende."
+
+msgid "Behavior changes"
+msgstr "Beteendeförändringar"
+
+msgid ""
+"The ``Curve`` resource now enforces its value range, so ``min_value`` and "
+"``max_value`` need to be changed if any of the points fall outside of the "
+"default ``[0, 1]`` range."
+msgstr ""
+"Resursen ``Curve`` tillämpar nu sitt värdeintervall, så ``min_value`` och "
+"``max_value`` måste ändras om någon punkt ligger utanför standardintervallet "
+"``[0, 1]``."
+
+msgid ""
+"The ``VisualShaderNodeVec4Constant`` shader node had its input type changed "
+"to ``Vector4``. Users need to recreate the values in their constants."
+msgstr ""
+"Indatatypen för shadernoden ``VisualShaderNodeVec4Constant`` ändrades till "
+"``Vector4``. Användare måste återskapa värdena i sina konstanter."
+
+msgid "CSG"
+msgstr "CSG"
+
+msgid ""
+"The CSG implementation now uses Emmett Lalish's `Manifold <https://"
+"github.com/elalish/manifold>`_ library (`GH-94321`_). The new implementation "
+"is more consistent with manifold definitions and fixes a number of bugs and "
+"stability issues. As a result, non-manifold meshes are no longer supported. "
+"You can use ``MeshInstance3D`` for rendering non-manifold geometry, such as "
+"quads or planes."
+msgstr ""
+"CSG-implementeringen använder nu Emmett Lalishs bibliotek `Manifold <https://"
+"github.com/elalish/manifold>`_ (`GH-94321`_). Den nya implementeringen "
+"följer definitionerna för manifold-geometri bättre och åtgärdar flera fel "
+"och stabilitetsproblem. Meshar som inte är manifold stöds därför inte "
+"längre. Du kan använda ``MeshInstance3D`` för att rendera sådan geometri, "
+"exempelvis fyrhörningar eller plan."
+
+msgid "Android"
+msgstr "Android"
+
+msgid ""
+"Android sensor events are no longer enabled by default (`GH-94799`_). "
+"Projects that use sensor events can enable them as needed in Project "
+"Settings under **Input Devices > Sensors**."
+msgstr ""
+"Sensorhändelser i Android är inte längre aktiverade som standard "
+"(`GH-94799`_). Projekt som använder sensorhändelser kan aktivera dem vid "
+"behov i Projektinställningar under **Inmatningsenheter > Sensorer**."

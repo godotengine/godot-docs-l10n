@@ -1,0 +1,346 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "The .gdextension file"
+msgstr "Filen .gdextension"
+
+msgid "Introduction"
+msgstr "Introduktion"
+
+msgid ""
+"The ``.gdextension`` file in your project contains the instructions for how "
+"to load the GDExtension. The instructions are separated into specific "
+"sections. This page should give you a quick overview of the different "
+"options available to you. For an introduction how to get started with C++ "
+"(godot-cpp), take a look at the :ref:`GDExtension C++ Example "
+"<doc_godot_cpp_getting_started>`."
+msgstr ""
+"Projektets ``.gdextension``-fil innehåller instruktioner för hur GDExtension "
+"ska laddas. Instruktionerna är indelade i olika avsnitt. Den här sidan ger "
+"en snabb översikt över alternativen. En introduktion till hur du kommer "
+"igång med C++ (godot-cpp) finns i :ref:`C++-exemplet för GDExtension "
+"<doc_godot_cpp_getting_started>`."
+
+msgid "Configuration section"
+msgstr "Konfigurationsavsnitt"
+
+msgid "Property"
+msgstr "Egenskap"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Description"
+msgstr "Beskrivning"
+
+msgid "**entry_symbol**"
+msgstr "**entry_symbol**"
+
+msgid "String"
+msgstr "String"
+
+msgid ""
+"Name of the entry function for initializing the GDExtension. This function "
+"should be defined in the ``register_types.cpp`` file when using godot-cpp. "
+"Adding this is necessary for the extension to work."
+msgstr ""
+"Namnet på ingångsfunktionen som initierar GDExtension. När du använder godot-"
+"cpp ska funktionen definieras i filen ``register_types.cpp``. Den här "
+"inställningen krävs för att tillägget ska fungera."
+
+msgid "**compatibility_minimum**"
+msgstr "**compatibility_minimum**"
+
+msgid ""
+"Minimum compatible version. This prevents older versions of Godot from "
+"loading extensions that depend on features from newer versions of Godot. "
+"**Only supported in Godot 4.1 or later**"
+msgstr ""
+"Lägsta kompatibla version. Det förhindrar äldre Godot-versioner från att "
+"ladda tillägg som är beroende av funktioner från nyare versioner. **Stöds "
+"endast i Godot 4.1 och senare.**"
+
+msgid "**compatibility_maximum**"
+msgstr "**compatibility_maximum**"
+
+msgid ""
+"Maximum compatible version. This prevents newer versions of Godot from "
+"loading the extension. **Only supported in Godot 4.3 or later**"
+msgstr ""
+"Högsta kompatibla version. Det förhindrar nyare Godot-versioner från att "
+"ladda tillägget. **Stöds endast i Godot 4.3 och senare.**"
+
+msgid "**reloadable**"
+msgstr "**reloadable**"
+
+msgid "Boolean"
+msgstr "Boolesk"
+
+msgid ""
+"Reloads the extension upon recompilation. Reloading is supported for the "
+"godot-cpp binding in Godot 4.2 or later. Other language bindings may or may "
+"not support it as well. This flag should be mainly used for developing or "
+"debugging an extension."
+msgstr ""
+"Laddar om tillägget när det kompileras om. Omladdning stöds för godot-cpp-"
+"bindningen i Godot 4.2 och senare. Andra språkbindningar kan också ha stöd "
+"för detta. Flaggan bör främst användas vid utveckling eller felsökning av "
+"ett tillägg."
+
+msgid "**android_aar_plugin**"
+msgstr "**android_aar_plugin**"
+
+msgid ""
+"The GDExtension is part of a :ref:`v2 Android plugin <doc_android_plugin>`. "
+"During export this flag will indicate to the editor that the GDExtension "
+"native shared libraries are exported by the Android plugin AAR binaries."
+msgstr ""
+"GDExtension ingår i ett :ref:`Android-tillägg av version 2 "
+"<doc_android_plugin>`. Vid export anger den här flaggan för redigeraren att "
+"GDExtensions inbyggda delade bibliotek exporteras av Android-tilläggets AAR-"
+"binärfiler."
+
+msgid "Libraries section"
+msgstr "Biblioteksavsnitt"
+
+msgid ""
+"In this section you can set the paths to the compiled binaries of your "
+"GDExtension libraries. By specifying feature tags you can filter which "
+"version should be loaded and exported with your game depending on which "
+"feature tags are active. Every feature tag must match to Godot's feature "
+"tags or your custom export tags to be loaded in an exported game. For "
+"instance ``macos.debug`` means that it will be loaded if Godot has both the "
+"``macos`` and ``debug`` features. Each line of the section is evaluated from "
+"top to bottom."
+msgstr ""
+"Här anger du sökvägarna till de kompilerade GDExtension-biblioteken. Med "
+"funktionstaggar kan du styra vilken version som läses in och exporteras med "
+"spelet beroende på vilka taggar som är aktiva. För att ett bibliotek ska "
+"läsas in i ett exporterat spel måste alla taggar på raden matcha någon av "
+"Godots funktionstaggar eller dina egna exporttaggar. Till exempel betyder "
+"``macos.debug`` att biblioteket läses in om Godot har både ``macos`` och "
+"``debug``. Raderna utvärderas uppifrån och ned."
+
+msgid "Here is an example of what that can look like:"
+msgstr "Här är ett exempel på hur det kan se ut:"
+
+msgid ""
+"Paths can be relative or absolute (starting with ``res://``). Relative paths "
+"are recommended, as they allow the extension to keep working if it's "
+"installed to a different folder than what's specified in the path."
+msgstr ""
+"Sökvägar kan vara relativa eller absoluta (börja med ``res://``). Vi "
+"rekommenderar relativa sökvägar, eftersom tillägget då fortsätter att "
+"fungera om det installeras i en annan katalog än den angivna."
+
+msgid ""
+"Entries are matched in order, so if two sets of feature tags could match the "
+"same system, be sure to put the more specific ones first:"
+msgstr ""
+"Poster matchas i ordning. Om två uppsättningar funktionstaggar kan matcha "
+"samma system ska du därför placera den mer specifika uppsättningen först:"
+
+msgid ""
+"Here are lists of some of the available built-in options (for more look at "
+"the :ref:`feature tags <doc_feature_tags>`):"
+msgstr ""
+"Här är några av de tillgängliga inbyggda alternativen. Fler finns "
+"bland :ref:`funktionstaggarna <doc_feature_tags>`:"
+
+msgid "Running system"
+msgstr "Körande system"
+
+msgid "Tag"
+msgstr "Tagg"
+
+msgid "**windows**"
+msgstr "**windows**"
+
+msgid "Windows operating system"
+msgstr "Windows-operativsystem"
+
+msgid "**macos**"
+msgstr "**macos**"
+
+msgid "Mac operating system"
+msgstr "Mac-operativsystem"
+
+msgid "**linux**"
+msgstr "**linux**"
+
+msgid "Linux operating system"
+msgstr "Linux-operativsystem"
+
+msgid "**bsd**"
+msgstr "**bsd**"
+
+msgid "BSD operating system"
+msgstr "BSD-operativsystem"
+
+msgid "**linuxbsd**"
+msgstr "Funktionstaggen **linuxbsd**"
+
+msgid "Linux or BSD operating system"
+msgstr "Operativsystemet Linux eller BSD"
+
+msgid "**android**"
+msgstr "**android**"
+
+msgid "Android operating system"
+msgstr "Android-operativsystem"
+
+msgid "**ios**"
+msgstr "**ios**"
+
+msgid "iOS operating system"
+msgstr "iOS-operativsystem"
+
+msgid "**web**"
+msgstr "**web**"
+
+msgid "Web browser"
+msgstr "Webbläsare"
+
+msgid "Build"
+msgstr "Bygge"
+
+msgid "**debug**"
+msgstr "**debug**"
+
+msgid ""
+"Build with debugging features (editor builds always have debugging features)"
+msgstr ""
+"Bygg med felsökningsfunktioner (redigerarbyggen har alltid "
+"felsökningsfunktioner)"
+
+msgid "**release**"
+msgstr "**release**"
+
+msgid "Optimized build without debugging features"
+msgstr "Optimerat bygge utan felsökningsfunktioner"
+
+msgid "**editor**"
+msgstr "**editor**"
+
+msgid "Editor build"
+msgstr "Redigerarbygge"
+
+msgid "Architecture"
+msgstr "Arkitektur"
+
+msgid "**double**"
+msgstr "Funktionstaggen **double**"
+
+msgid "double-precision build"
+msgstr "Bygge med dubbel precision"
+
+msgid "**single**"
+msgstr "Funktionstaggen **single**"
+
+msgid "single-precision build"
+msgstr "Bygge med enkel precision"
+
+msgid "**x86_64**"
+msgstr "**x86_64**"
+
+msgid "64-bit x86 build"
+msgstr "64-bitars x86-bygge"
+
+msgid "**arm64**"
+msgstr "**arm64**"
+
+msgid "64-bit ARM build"
+msgstr "64-bitars ARM-bygge"
+
+msgid "**rv64**"
+msgstr "Funktionstaggen **rv64**"
+
+msgid "64-bit RISC-V build"
+msgstr "64-bitars RISC-V-bygge"
+
+msgid "**riscv**"
+msgstr "Funktionstaggen **riscv**"
+
+msgid "RISC-V build (any bitness)"
+msgstr "RISC-V-bygge (valfri bitbredd)"
+
+msgid "**wasm32**"
+msgstr "Funktionstaggen **wasm32**"
+
+msgid "32-bit WebAssembly build"
+msgstr "32-bitars WebAssembly-bygge"
+
+msgid "Icons section"
+msgstr "Ikonavsnitt"
+
+msgid ""
+"By default, Godot uses the Node icon in the scene dock for GDExtension "
+"nodes. A custom icon can be set by reference to its name and resource path "
+"of an SVG file."
+msgstr ""
+"Som standard använder Godot Node-ikonen i scenpanelen för GDExtension-noder. "
+"Du kan ange en egen ikon med dess namn och sökvägen till SVG-resursfilen."
+
+msgid "For example:"
+msgstr "Till exempel:"
+
+msgid ""
+"The path should point to a 16×16 pixel SVG image, with two options enabled "
+"on the image in the Import dock:"
+msgstr ""
+"Sökvägen ska peka på en SVG-bild på 16×16 pixlar. Aktivera följande två "
+"alternativ för bilden i importpanelen:"
+
+msgid "**Editor > Scale with Editor Scale**."
+msgstr "**Redigerare > Scale with Editor Scale** (Skala med redigerarskalan)."
+
+msgid "**Editor > Convert Colors with Editor Theme**."
+msgstr ""
+"**Redigerare > Convert Colors with Editor Theme** (Konvertera färger med "
+"redigerartemat)."
+
+msgid ""
+"Enabling both options ensures the icon behaves as closely as possible to the "
+"stock editor icons. Read the guide for :ref:`creating icons "
+"<doc_editor_icons>` for more information."
+msgstr ""
+"Om du aktiverar båda alternativen fungerar ikonen så likt redigerarens "
+"standardikoner som möjligt. Mer information finns i guiden om :ref:`att "
+"skapa ikoner <doc_editor_icons>`."
+
+msgid "Dependencies section"
+msgstr "Beroendeavsnitt"
+
+msgid ""
+"In this section, you set the paths of the GDExtension dependencies. This is "
+"used internally to export the dependencies when exporting your game "
+"executable. You are able to set which dependency is loaded depending on the "
+"feature tags of the exported executable. In addition, you are able to set an "
+"optional subdirectory to move your dependencies into. If no path is "
+"supplied, Godot will move the libraries into the same directory as your game "
+"executable."
+msgstr ""
+"Här anger du sökvägarna till de bibliotek som ditt GDExtension-tillägg är "
+"beroende av. Godot använder sökvägarna för att exportera beroendena "
+"tillsammans med spelets körbara fil. Du kan välja vilka beroenden som läses "
+"in utifrån den exporterade filens funktionstaggar. Du kan också ange en "
+"underkatalog dit beroendena ska flyttas. Utan en sådan sökväg placerar Godot "
+"biblioteken i samma katalog som spelets körbara fil."
+
+msgid ""
+"On macOS, it is necessary to have shared libraries inside a folder called "
+"``Frameworks`` with a directory structure like this: ``Game.app/Contents/"
+"Frameworks``."
+msgstr ""
+"På macOS måste delade bibliotek ligga i en katalog med namnet ``Frameworks`` "
+"och en katalogstruktur som denna: ``Game.app/Contents/Frameworks``."

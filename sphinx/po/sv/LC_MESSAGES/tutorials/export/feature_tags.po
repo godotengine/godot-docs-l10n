@@ -1,0 +1,555 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Feature tags"
+msgstr "Funktionsetiketter"
+
+msgid "Introduction"
+msgstr "Introduktion"
+
+msgid ""
+"Godot has a special system to tag availability of features. Each *feature* "
+"is represented as a string, which can refer to many of the following:"
+msgstr ""
+"Godot har ett särskilt system för att märka tillgängliga funktioner. Varje "
+"*funktion* representeras av en sträng som kan hänvisa till flera av följande:"
+
+msgid "Platform name."
+msgstr "Plattformens namn."
+
+msgid "Platform architecture (64-bit or 32-bit, x86 or ARM)."
+msgstr "Plattformens arkitektur (64-bitars eller 32-bitars, x86 eller ARM)."
+
+msgid "Platform type (desktop, mobile, Web)."
+msgstr "Plattformstyp (dator, mobil eller webb)."
+
+msgid "Supported texture compression algorithms on the platform."
+msgstr "Texturkomprimeringsalgoritmer som stöds på plattformen."
+
+msgid ""
+"Whether a build is ``debug`` or ``release`` (``debug`` includes the editor)."
+msgstr ""
+"Om en version är ``debug`` eller ``release`` (``debug`` innehåller editorn)."
+
+msgid ""
+"Whether the project is running from the editor or a \"standalone\" binary."
+msgstr "Om projektet körs från editorn eller en fristående binärfil."
+
+msgid "Many more things."
+msgstr "Och mycket mer."
+
+msgid "Features can be queried at runtime from the singleton API by calling:"
+msgstr ""
+"Du kan fråga efter funktioner under körning via singleton-API:et genom att "
+"anropa:"
+
+msgid ""
+"OS feature tags are used by GDExtension to determine which libraries to "
+"load. For example, a library for ``linux.debug.editor.x86_64`` will be "
+"loaded only on a debug editor build for Linux x86_64."
+msgstr ""
+"GDExtension använder OS-funktionstaggar för att avgöra vilka bibliotek som "
+"ska läsas in. Exempelvis läses ett bibliotek för "
+"``linux.debug.editor.x86_64`` endast in i en felsökningsversion av "
+"redigeraren för Linux x86_64."
+
+msgid "Default features"
+msgstr "Standardfunktioner"
+
+msgid ""
+"Here is a list of most feature tags in Godot. Keep in mind they are **case-"
+"sensitive**:"
+msgstr ""
+"Här är en lista över de flesta funktionsetiketter i Godot. Tänk på att de är "
+"**skiftlägeskänsliga**:"
+
+msgid "**Feature tag**"
+msgstr "**Funktionsetikett**"
+
+msgid "**Description**"
+msgstr "**Beskrivning**"
+
+msgid "**android**"
+msgstr "**android**"
+
+msgid "Running on Android (but not within a Web browser)"
+msgstr "Körs på Android (men inte i en webbläsare)"
+
+msgid "**bsd**"
+msgstr "**bsd**"
+
+msgid "Running on \\*BSD (but not within a Web browser)"
+msgstr "Körs på \\*BSD (men inte i en webbläsare)"
+
+msgid "**linux**"
+msgstr "**linux**"
+
+msgid "Running on Linux (but not within a Web browser)"
+msgstr "Körs på Linux (men inte i en webbläsare)"
+
+msgid "**macos**"
+msgstr "**macos**"
+
+msgid "Running on macOS (but not within a Web browser)"
+msgstr "Körs på macOS (men inte i en webbläsare)"
+
+msgid "**ios**"
+msgstr "**ios**"
+
+msgid "Running on iOS (but not within a Web browser)"
+msgstr "Körs på iOS (men inte i en webbläsare)"
+
+msgid "**visionos**"
+msgstr "Funktionstaggen **visionos**"
+
+msgid "Running on visionOS (but not within a Web browser)"
+msgstr "Körs på visionOS (men inte i en webbläsare)"
+
+msgid "**windows**"
+msgstr "**windows**"
+
+msgid "Running on Windows"
+msgstr "Körs på Windows"
+
+msgid "**linuxbsd**"
+msgstr "Funktionstaggen **linuxbsd**"
+
+msgid "Running on Linux or \\*BSD"
+msgstr "Körs på Linux eller \\*BSD"
+
+msgid "**debug**"
+msgstr "**debug**"
+
+msgid "Running on a debug build (including the editor)"
+msgstr "Körs i en felsökningsversion (inklusive editorn)"
+
+msgid "**release**"
+msgstr "**release**"
+
+msgid "Running on a release build"
+msgstr "Körs i en utgåva"
+
+msgid "**editor**"
+msgstr "**editor**"
+
+msgid "Running on an editor build"
+msgstr "Körs i en editorutgåva"
+
+msgid "**editor_hint**"
+msgstr "**editor_hint**"
+
+msgid "Running on an editor build, and inside the editor"
+msgstr "Körs i en redigerarversion och inuti redigeraren"
+
+msgid "**editor_runtime**"
+msgstr "**editor_runtime**"
+
+msgid "Running on an editor build, and running the project"
+msgstr "Körning i en redigerarversion och körning av projektet"
+
+msgid "**template**"
+msgstr "Funktionstaggen **template**"
+
+msgid "Running on a non-editor (export template) build"
+msgstr "Körs i en version utan redigerare, det vill säga en exportmall"
+
+msgid "**double**"
+msgstr "Funktionstaggen **double**"
+
+msgid "Running on a double-precision build"
+msgstr "Körs i en version med dubbel precision"
+
+msgid "**single**"
+msgstr "Funktionstaggen **single**"
+
+msgid "Running on a single-precision build"
+msgstr "Körs i en version med enkel precision"
+
+msgid "**64**"
+msgstr "**64**"
+
+msgid "Running on a 64-bit build (any architecture)"
+msgstr "Körs i en 64-bitarsversion (valfri arkitektur)"
+
+msgid "**32**"
+msgstr "**32**"
+
+msgid "Running on a 32-bit build (any architecture)"
+msgstr "Körs i en 32-bitarsversion (valfri arkitektur)"
+
+msgid "**x86_64**"
+msgstr "**x86_64**"
+
+msgid "Running on a 64-bit x86 build"
+msgstr "Körs i en 64-bitars x86-version"
+
+msgid "**x86_32**"
+msgstr "Funktionstaggen **x86_32**"
+
+msgid "Running on a 32-bit x86 build"
+msgstr "Körs i en 32-bitars x86-version"
+
+msgid "**x86**"
+msgstr "**x86**"
+
+msgid "Running on an x86 build (any bitness)"
+msgstr "Körs i en x86-version (oavsett bitstorlek)"
+
+msgid "**arm64**"
+msgstr "**arm64**"
+
+msgid "Running on a 64-bit ARM build"
+msgstr "Körs i en 64-bitars ARM-version"
+
+msgid "**arm32**"
+msgstr "Funktionstaggen **arm32**"
+
+msgid "Running on a 32-bit ARM build"
+msgstr "Körs i en 32-bitars ARM-version"
+
+msgid "**arm**"
+msgstr "**arm**"
+
+msgid "Running on an ARM build (any bitness)"
+msgstr "Körs i en ARM-version (oavsett bitstorlek)"
+
+msgid "**rv64**"
+msgstr "Funktionstaggen **rv64**"
+
+msgid "Running on a 64-bit RISC-V build"
+msgstr "Körs i en 64-bitars RISC-V-version"
+
+msgid "**riscv**"
+msgstr "Funktionstaggen **riscv**"
+
+msgid "Running on a RISC-V build (any bitness)"
+msgstr "Körs i en RISC-V-version (oavsett bitstorlek)"
+
+msgid "**ppc64**"
+msgstr "Funktionstaggen **ppc64**"
+
+msgid "Running on a 64-bit PowerPC build"
+msgstr "Körs i en 64-bitars PowerPC-version"
+
+msgid "**ppc32**"
+msgstr "Funktionstaggen **ppc32**"
+
+msgid "Running on a 32-bit PowerPC build"
+msgstr "Körs i en 32-bitars PowerPC-version"
+
+msgid "**ppc**"
+msgstr "Funktionstaggen **ppc**"
+
+msgid "Running on a PowerPC build (any bitness)"
+msgstr "Körs i en PowerPC-version (oavsett bitstorlek)"
+
+msgid "**wasm64**"
+msgstr "Funktionstaggen **wasm64**"
+
+msgid "Running on a 64-bit WebAssembly build (not yet possible)"
+msgstr "Körs i en 64-bitars WebAssembly-version (ännu inte möjligt)"
+
+msgid "**wasm32**"
+msgstr "Funktionstaggen **wasm32**"
+
+msgid "Running on a 32-bit WebAssembly build"
+msgstr "Körs i en 32-bitars WebAssembly-version"
+
+msgid "**wasm**"
+msgstr "Funktionstaggen **wasm**"
+
+msgid "Running on a WebAssembly build (any bitness)"
+msgstr "Körs i en WebAssembly-version (oavsett bitstorlek)"
+
+msgid "**mobile**"
+msgstr "**mobile**"
+
+msgid "Host OS is a mobile platform"
+msgstr "Värdoperativsystemet är en mobil plattform"
+
+msgid "**pc**"
+msgstr "**pc**"
+
+msgid "Host OS is a PC platform (desktop/laptop)"
+msgstr ""
+"Värdoperativsystemet är en datorplattform (stationär eller bärbar dator)"
+
+msgid "**web**"
+msgstr "**web**"
+
+msgid "Host OS is a Web browser"
+msgstr "Värdoperativsystemet är en webbläsare"
+
+msgid "**nothreads**"
+msgstr "Funktionstaggen **nothreads**"
+
+msgid "Running without threading support"
+msgstr "Körning utan trådstöd"
+
+msgid "**threads**"
+msgstr "Funktionstaggen **threads**"
+
+msgid "Running with threading support"
+msgstr "Körning med trådstöd"
+
+msgid "**web_android**"
+msgstr "Funktionstaggen **web_android**"
+
+msgid "Host OS is a Web browser running on Android"
+msgstr "Värdoperativsystemet är en webbläsare som körs på Android"
+
+msgid "**web_ios**"
+msgstr "Funktionstaggen **web_ios**"
+
+msgid "Host OS is a Web browser running on iOS"
+msgstr "Värdoperativsystemet är en webbläsare som körs på iOS"
+
+msgid "**web_linuxbsd**"
+msgstr "Funktionstaggen **web_linuxbsd**"
+
+msgid "Host OS is a Web browser running on Linux or \\*BSD"
+msgstr "Värdoperativsystemet är en webbläsare som körs på Linux eller \\*BSD"
+
+msgid "**web_macos**"
+msgstr "Funktionstaggen **web_macos**"
+
+msgid "Host OS is a Web browser running on macOS (or iPadOS)"
+msgstr "Värdoperativsystemet är en webbläsare som körs på macOS eller iPadOS."
+
+msgid "**web_windows**"
+msgstr "Funktionstaggen **web_windows**"
+
+msgid "Host OS is a Web browser running on Windows"
+msgstr "Värdoperativsystemet är en webbläsare som körs på Windows"
+
+msgid "**etc**"
+msgstr "**etc**"
+
+msgid "Textures using ETC1 compression are supported"
+msgstr "Texturer med ETC1-komprimering stöds"
+
+msgid "**etc2**"
+msgstr "**etc2**"
+
+msgid "Textures using ETC2 compression are supported"
+msgstr "Texturer med ETC2-komprimering stöds"
+
+msgid "**s3tc**"
+msgstr "**s3tc**"
+
+msgid "Textures using S3TC (DXT/BC) compression are supported"
+msgstr "Texturer med S3TC-komprimering (DXT/BC) stöds"
+
+msgid "**movie**"
+msgstr "Funktionstaggen **movie**"
+
+msgid ":ref:`Movie Maker mode <doc_creating_movies>` is active"
+msgstr ":ref:`läget Movie Maker <doc_creating_movies>` är aktivt"
+
+msgid "**shader_baker**"
+msgstr "**shader_baker**"
+
+msgid ""
+"Project was exported with :ref:`shader baking "
+"<doc_pipeline_compilations_shader_baker>` enabled (only applies to the "
+"exported project, not when running in the editor)"
+msgstr ""
+"Projektet exporterades med :ref:`shaderbakning "
+"<doc_pipeline_compilations_shader_baker>` aktiverad (gäller endast det "
+"exporterade projektet, inte när det körs i redigeraren)"
+
+msgid "**dedicated_server**"
+msgstr "**dedicated_server**"
+
+msgid ""
+"Project was exported as a :ref:`dedicated server "
+"<doc_exporting_for_dedicated_servers>` (only applies to the exported "
+"project, not when running in the editor)"
+msgstr ""
+"Projektet exporterades som en :ref:`dedikerad server "
+"<doc_exporting_for_dedicated_servers>` (gäller endast det exporterade "
+"projektet, inte när det körs i redigeraren)"
+
+msgid ""
+"With the exception of texture compression, ``web_<platform>`` and ``movie`` "
+"feature tags, default feature tags are **immutable**. This means that they "
+"will *not* change depending on runtime conditions. For example, "
+"``OS.has_feature(\"mobile\")`` will return ``false`` when running a project "
+"exported to Web on a mobile device."
+msgstr ""
+"Med undantag för texturkomprimering samt funktionstaggarna "
+"``web_<platform>`` och ``movie`` är standardfunktionstaggar "
+"**oföränderliga**. Det betyder att de *inte* ändras utifrån förhållanden "
+"under körning. Exempelvis returnerar ``OS.has_feature(\"mobile\")`` "
+"``false`` när ett projekt som exporterats till webben körs på en mobil enhet."
+
+msgid ""
+"To check whether a project exported to Web is running on a mobile device, "
+"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``. To "
+"also support iPadOS, which runs with the ``web_macos`` feature flag, you can "
+"call ``DisplayServer.is_touchscreen_available()``."
+msgstr ""
+"Använd ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")`` "
+"för att kontrollera om ett projekt som exporterats till webben körs på en "
+"mobil enhet. För att även stödja iPadOS, som använder funktionsflaggan "
+"``web_macos``, kan du anropa ``DisplayServer.is_touchscreen_available()``."
+
+msgid "Custom features"
+msgstr "Egna funktioner"
+
+msgid ""
+"It is possible to add custom features to a build; use the relevant field in "
+"the *export preset* used to generate it:"
+msgstr ""
+"Det går att lägga till egna funktioner i en version. Använd det relevanta "
+"fältet i den *exportförinställning* som används för att generera versionen:"
+
+msgid ""
+"You can test custom feature tags without exporting the project using "
+"the :menu:`Debug > Customize Run Instances...` dialog. As long "
+"as :button:`Enable Multiple Instances` is checked in that dialog (even with "
+"the instance count set to 1), custom features defined there will be used "
+"when running the project from the editor. Multiple feature tags can be "
+"separated by commas:"
+msgstr ""
+"Du kan testa anpassade funktionstaggar utan att exportera projektet med "
+"dialogrutan :menu:`Debug > Customize Run Instances...`. Så "
+"länge :button:`Enable Multiple Instances` är markerad i dialogrutan (även om "
+"antalet instanser är 1) används de anpassade funktionerna när projektet körs "
+"från redigeraren. Flera funktionstaggar kan separeras med kommatecken:"
+
+msgid ""
+"Custom feature tags defined in an export preset marked as **Runnable** are "
+"not used when running the project from the editor."
+msgstr ""
+"Anpassade funktionstaggar i en exportförinställning som är markerad som "
+"**Körbar** används inte när projektet körs från redigeraren."
+
+msgid ""
+"Custom feature tags are also not used in :ref:`class_EditorExportPlugin` "
+"scripts. Instead, feature tags in :ref:`class_EditorExportPlugin` will "
+"reflect the device the editor is currently running on."
+msgstr ""
+"Anpassade funktionstaggar används inte heller i skript "
+"för :ref:`class_EditorExportPlugin`. Funktionstaggar "
+"i :ref:`class_EditorExportPlugin` återspeglar i stället enheten som "
+"redigeraren körs på."
+
+msgid "Overriding project settings"
+msgstr "Åsidosätta projektinställningar"
+
+msgid ""
+"Features can be used to override specific configuration values in the "
+"*Project Settings*. This allows you to better customize any configuration "
+"when doing a build."
+msgstr ""
+"Funktioner kan användas för att åsidosätta särskilda konfigurationsvärden i "
+"*Projektinställningar*. Då kan du anpassa konfigurationen bättre vid en "
+"versionering."
+
+msgid ""
+"In the following example, a different icon is added for the demo build of "
+"the game (which was customized in a special export preset, which, in turn, "
+"includes only demo levels)."
+msgstr ""
+"I följande exempel läggs en annan ikon till för spelets demoversion. Den har "
+"anpassats i en särskild exportförinställning som endast innehåller "
+"demonivåer."
+
+msgid "The Project Settings panel"
+msgstr "Panelen Projektinställningar"
+
+msgid ""
+"The desired configuration is selected, which effectively copies its "
+"properties to the panel above (1). The \"demo_build\" feature tag is "
+"selected (2). The configuration is added to the project settings (3)."
+msgstr ""
+"Den önskade konfigurationen markeras, vilket i praktiken kopierar dess "
+"egenskaper till panelen ovanför (1). Funktionstaggen ”demo_build” markeras "
+"(2). Konfigurationen läggs till i projektinställningarna (3)."
+
+msgid "After overriding, a new field is added for this specific configuration."
+msgstr ""
+"När åsidosättningen har gjorts läggs ett nytt fält till för den här "
+"konfigurationen."
+
+msgid ""
+"When using the :ref:`project settings \"override.cfg\" functionality "
+"<class_ProjectSettings>` (which is unrelated to feature tags), remember that "
+"feature tags still apply. Therefore, make sure to *also* override the "
+"setting with the desired feature tag(s) if you want them to override base "
+"project settings on all platforms and configurations."
+msgstr ""
+"När du använder funktionen för att åsidosätta projektinställningar "
+"med :ref:`override.cfg <class_ProjectSettings>` (som inte är kopplad till "
+"funktionsetiketter) bör du komma ihåg att funktionsetiketter fortfarande "
+"gäller. Åsidosätt därför *även* inställningen med önskade funktionsetiketter "
+"om de ska åsidosätta projektinställningarnas grundvärden på alla plattformar "
+"och i alla konfigurationer."
+
+msgid "Default overrides"
+msgstr "Standardåsidosättningar"
+
+msgid ""
+"There are already a lot of settings that come with overrides by default; "
+"they can be found in many sections of the project settings."
+msgstr ""
+"Många inställningar har redan standardåsidosättningar. De finns i flera "
+"avsnitt i projektinställningarna."
+
+msgid "Taking feature tags into account when reading project settings"
+msgstr "Ta hänsyn till funktionstaggar när projektinställningar läses"
+
+msgid ""
+"By default, feature tags are **not** taken into account when reading project "
+"settings using the typical approaches "
+"(:ref:`ProjectSettings.get_setting<class_ProjectSettings_method_get_setting>` "
+"or :ref:`ProjectSettings.get <class_Object_private_method__get>`). Instead, "
+"you must use :ref:`ProjectSettings.get_setting_with_override "
+"<class_ProjectSettings_method_get_setting>`."
+msgstr ""
+"Som standard tas funktionstaggar **inte** med när projektinställningar läses "
+"med de vanliga metoderna "
+"(:ref:`ProjectSettings.get_setting<class_ProjectSettings_method_get_setting>` "
+"eller :ref:`ProjectSettings.get <class_Object_private_method__get>`). I "
+"stället måste du använda :ref:`ProjectSettings.get_setting_with_override "
+"<class_ProjectSettings_method_get_setting>`."
+
+msgid "For example, with the following project settings:"
+msgstr "Exempelvis med följande projektinställningar:"
+
+msgid ""
+"Using ``ProjectSettings.get_setting(\"section/subsection/example\")`` will "
+"return ``\"Release\"`` regardless of whether a debug build is currently "
+"running. On the other hand, "
+"``ProjectSettings.get_setting_with_override(\"section/subsection/"
+"example\")`` will obey feature tags and will return ``\"Debug\"`` if using a "
+"debug build."
+msgstr ""
+"Om du använder ``ProjectSettings.get_setting(\"section/subsection/"
+"example\")`` returneras ``\"Release\"`` oavsett om en felsökningsversion "
+"körs. Däremot följer ``ProjectSettings.get_setting_with_override(\"section/"
+"subsection/example\")`` funktionstaggarna och returnerar ``\"Debug\"`` i en "
+"felsökningsversion."
+
+msgid "Customizing the build"
+msgstr "Anpassa versionen"
+
+msgid ""
+"Feature tags can be used to customize a build process too, by writing a "
+"custom **ExportPlugin**. They are also used to specify which shared library "
+"is loaded and exported in **GDExtension**."
+msgstr ""
+"Du kan också anpassa byggprocessen med funktionstaggar genom att skriva ett "
+"eget **ExportPlugin**. Taggarna används även för att ange vilket delat "
+"bibliotek som läses in och exporteras i **GDExtension**."

@@ -1,0 +1,206 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "WebXR"
+msgstr "WebXR"
+
+msgid ""
+"WebXR is a web standard for delivering XR experiences right from a web "
+"browser, without the user needing to install anything. Godot has built-in "
+"support for WebXR."
+msgstr ""
+"WebXR är en webbstandard för XR-upplevelser direkt i webbläsaren, utan att "
+"användaren behöver installera något. Godot har inbyggt stöd för WebXR."
+
+msgid ""
+"As this uses the HTML export WebXR requires the use of the compatibility "
+"renderer. Godot currently requires multiview support for stereo rendering "
+"which is not available on all WebXR capable devices."
+msgstr ""
+"Eftersom detta använder HTML-exporten kräver WebXR "
+"kompatibilitetsrenderaren. Godot kräver för närvarande stöd för multiview "
+"för stereorendering, vilket inte finns på alla enheter som kan köra WebXR."
+
+msgid "Setup"
+msgstr "Inställning"
+
+msgid ""
+"Setting up WebXR is a little different because your application always "
+"starts as a normal non-XR webpage. We thus define a 2D UI on our main page "
+"that includes a button that will switch to XR."
+msgstr ""
+"Konfigurationen av WebXR skiljer sig något eftersom appen alltid startar som "
+"en vanlig webbsida utan XR. Därför definierar vi ett 2D-gränssnitt på "
+"huvudsidan med en knapp som växlar till XR."
+
+msgid "We will need the following code to make things work:"
+msgstr "Vi behöver följande kod för att få det att fungera:"
+
+msgid ""
+"Make sure the \"Enable WebXR\" button's ``button_pressed`` signal calls the "
+"``_on_enter_webxr_button_pressed`` method."
+msgstr ""
+"Kontrollera att signalen ``button_pressed`` från knappen ”Aktivera WebXR” "
+"anropar metoden ``_on_enter_webxr_button_pressed``."
+
+msgid ""
+"In the code above we attempt to use the ``local-floor`` reference spaces. "
+"This reference spaces assumes gameplay where we need to know the player's "
+"height from the floor."
+msgstr ""
+"I koden ovan försöker vi använda referensutrymmet ``local-floor``. Det utgår "
+"från en spelsituation där vi behöver känna till spelarens höjd över golvet."
+
+msgid ""
+"For games where the player is seated inside of a vehicle, such as flight "
+"sims or racing games, the reference space ``local`` may be more appropriate."
+msgstr ""
+"I spel där spelaren sitter i ett fordon, till exempel en flygsimulator eller "
+"ett racingspel, kan referensutrymmet ``local`` passa bättre."
+
+msgid "Controller input"
+msgstr "Indata från handkontroll"
+
+msgid ""
+"The input system in WebXR works against a fixed set of inputs that obfuscate "
+"the actual hardware being used. In order to allow for code to be portable "
+"between a WebXR and OpenXR application these inputs are mapped to actions "
+"that overlap with the default action map used by our OpenXR interface."
+msgstr ""
+"WebXR:s inmatningssystem använder en fast uppsättning indata som döljer "
+"vilken maskinvara som faktiskt används. För att koden ska kunna användas "
+"både i WebXR- och OpenXR-appar mappas dessa indata till åtgärder som "
+"överlappar med OpenXR-gränssnittets standardåtgärdskarta."
+
+msgid ""
+"There are small differences such as WebXR separating touchpad and "
+"thumbsticks as separate inputs, instead of the primary and secondary input "
+"setup found in our default OpenXR action map."
+msgstr ""
+"En mindre skillnad är att WebXR hanterar styrplattan och styrspakarna som "
+"separata indata, i stället för uppdelningen i primär och sekundär indata som "
+"används i OpenXR:s standardåtgärdskarta."
+
+msgid "The core inputs are available for WebXR:"
+msgstr "Följande grundläggande indata är tillgängliga i WebXR:"
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Description"
+msgstr "Beskrivning"
+
+msgid "trigger_click"
+msgstr "trigger_click"
+
+msgid "Boolean"
+msgstr "Boolesk"
+
+msgid "``true`` if the trigger is pressed"
+msgstr "``true`` om avtryckaren är nedtryckt"
+
+msgid "trigger"
+msgstr "trigger"
+
+msgid "Float"
+msgstr "Float"
+
+msgid "Trigger value between 0.0 and 1.0"
+msgstr "Värde på avtryckaren mellan 0,0 och 1,0"
+
+msgid "grip_click"
+msgstr "grip_click"
+
+msgid "``true`` if the grip button is pressed"
+msgstr "``true`` om greppknappen är nedtryckt"
+
+msgid "grip"
+msgstr "grip"
+
+msgid "Grip value between 0.0 and 1.0"
+msgstr "Greppvärde mellan 0,0 och 1,0"
+
+msgid "touchpad_click"
+msgstr "touchpad_click"
+
+msgid "``true`` if the touchpad is pressed"
+msgstr "``true`` om styrplattan är nedtryckt"
+
+msgid "thumbstick_click"
+msgstr "thumbstick_click"
+
+msgid "``true`` if the thumbstick is pressed"
+msgstr "``true`` om styrspaken är nedtryckt"
+
+msgid "ax_button"
+msgstr "ax_button"
+
+msgid "``true`` if the A or X button is pressed"
+msgstr "``true`` om A- eller X-knappen är nedtryckt"
+
+msgid "by_button"
+msgstr "by_button"
+
+msgid "``true`` if the B or Y button is pressed"
+msgstr "``true`` om B- eller Y-knappen är nedtryckt"
+
+msgid "touchpad_x"
+msgstr "touchpad_x"
+
+msgid "Finger movement on the touchpad in the X direction"
+msgstr "Fingrets rörelse på styrplattan i X-led"
+
+msgid "touchpad_y"
+msgstr "touchpad_y"
+
+msgid "Finger movement on the touchpad in the Y direction"
+msgstr "Fingrets rörelse på styrplattan i Y-led"
+
+msgid "touchpad"
+msgstr "touchpad"
+
+msgid "Vector2"
+msgstr "Vector2"
+
+msgid "Touchpad input as a Vector2"
+msgstr "Styrplattans indata som en Vector2"
+
+msgid "thumbstick_x"
+msgstr "thumbstick_x"
+
+msgid "Thumbstick movement in the X direction"
+msgstr "Styrspakens rörelse i X-led"
+
+msgid "thumbstick_y"
+msgstr "thumbstick_y"
+
+msgid "Thumbstick movement in the Y direction"
+msgstr "Styrspakens rörelse i Y-led"
+
+msgid "thumbstick"
+msgstr "thumbstick"
+
+msgid "Thumbstick input as a Vector2"
+msgstr "Styrspakens indata som en Vector2"
+
+msgid ""
+"WebXR also exposes ``aim`` and ``grip`` poses that respectively identify a "
+"forward facing location at the tip of the controller and a position on the "
+"controller grip."
+msgstr ""
+"WebXR tillhandahåller även poserna ``aim`` och ``grip``, som anger en "
+"framåtriktad position vid handkontrollens spets respektive en position vid "
+"dess grepp."

@@ -1,0 +1,292 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Using an external text editor"
+msgstr "Använda en extern textredigerare"
+
+msgid "This page explains how to code using an external text editor."
+msgstr ""
+"Den här sidan förklarar hur du programmerar med en extern textredigerare."
+
+msgid ""
+"To code C# in an external editor, see :ref:`the C# guide to configure an "
+"external editor <doc_c_sharp_setup_external_editor>`."
+msgstr ""
+"Information om hur du skriver C#-kod i en extern redigerare finns i :ref:`C#-"
+"guiden för konfiguration av en extern redigerare "
+"<doc_c_sharp_setup_external_editor>`."
+
+msgid ""
+"Godot can be used with an external text editor, such as Sublime Text or "
+"Visual Studio Code. Browse to the relevant editor settings: **Editor > "
+"Editor Settings > Text Editor > External**"
+msgstr ""
+"Godot kan användas med en extern textredigerare, exempelvis Sublime Text "
+"eller Visual Studio Code. Öppna de relevanta redigerarinställningarna: "
+"**Redigerare > Redigerarinställningar > Textredigerare > Extern**"
+
+msgid "Text Editor > External section of the Editor Settings"
+msgstr "Avsnittet Textredigerare > Extern i redigerarinställningarna"
+
+msgid "**Text Editor > External** section of the Editor Settings"
+msgstr "Avsnittet **Textredigerare > Extern** i redigerarinställningarna"
+
+msgid ""
+"There are two text fields: the executable path and command-line flags. The "
+"flags allow you to integrate the editor with Godot, passing it the file path "
+"to open and other relevant arguments. Godot will replace the following "
+"placeholders in the flags string:"
+msgstr ""
+"Det finns två textfält: sökvägen till den körbara filen och "
+"kommandoradsflaggorna. Med flaggorna kan du integrera redigeraren med Godot "
+"genom att ange filsökvägen som ska öppnas och andra relevanta argument. "
+"Godot ersätter följande platshållare i strängen med körflaggor:"
+
+msgid "Field in Exec Flags"
+msgstr "Fält i Körflaggor"
+
+msgid "Is replaced with"
+msgstr "Ersätts med"
+
+msgid "``{project}``"
+msgstr "``{project}``"
+
+msgid "The absolute path to the project directory"
+msgstr "Den absoluta sökvägen till projektkatalogen"
+
+msgid "``{file}``"
+msgstr "``{file}``"
+
+msgid "The absolute path to the file"
+msgstr "Den absoluta sökvägen till filen"
+
+msgid "``{col}``"
+msgstr "``{col}``"
+
+msgid "The column number of the error"
+msgstr "Kolumnnumret för felet"
+
+msgid "``{line}``"
+msgstr "``{line}``"
+
+msgid "The line number of the error"
+msgstr "Radnumret för felet"
+
+msgid "Some example **Exec Flags** for various editors include:"
+msgstr "Några exempel på **Körflaggor** för olika redigerare:"
+
+msgid "Editor"
+msgstr "Redigerare"
+
+msgid "Exec Flags"
+msgstr "Körflaggor"
+
+msgid "Geany/Kate"
+msgstr "Geany/Kate"
+
+msgid "``{file} --line {line} --column {col}``"
+msgstr "``{file} --line {line} --column {col}``"
+
+msgid "Atom"
+msgstr "Atom"
+
+msgid "``{file}:{line}``"
+msgstr "``{file}:{line}``"
+
+msgid "JetBrains Rider"
+msgstr "JetBrains Rider"
+
+msgid "``{project} --line {line} {file}``"
+msgstr "``{project} --line {line} {file}``"
+
+msgid "Visual Studio Code"
+msgstr "Visual Studio Code"
+
+msgid "``{project} --goto {file}:{line}:{col}``"
+msgstr "``{project} --goto {file}:{line}:{col}``"
+
+msgid "Vim (gVim)"
+msgstr "Vim (gVim)"
+
+msgid "``\"+call cursor({line}, {col})\" {file}``"
+msgstr "``\"+call cursor({line}, {col})\" {file}``"
+
+msgid "Emacs"
+msgstr "Emacs"
+
+msgid "``emacs +{line}:{col} {file}``"
+msgstr "``emacs +{line}:{col} {file}``"
+
+msgid "Sublime Text/Zed"
+msgstr "Sublime Text/Zed"
+
+msgid "``{project} {file}:{line}:{col}``"
+msgstr "``{project} {file}:{line}:{col}``"
+
+msgid "Visual Studio*"
+msgstr "Visual Studio*"
+
+msgid "``/edit \"{file}\"``"
+msgstr "``/edit \"{file}\"``"
+
+msgid ""
+"\\*: Arguments are not automatically detected, so you must fill them in "
+"manually."
+msgstr ""
+"\\*: Argumenten identifieras inte automatiskt, så du måste fylla i dem "
+"manuellt."
+
+msgid ""
+"Since Godot 4.5, **Exec Flags** are automatically detected for all editors "
+"listed above (unless denoted with an asterisk). You don't need to paste them "
+"from this page for it to work, unless your editor has an executable name not "
+"recognized automatically (e.g. a fork of an editor listed here)."
+msgstr ""
+"Sedan Godot 4.5 identifieras **Körflaggor** automatiskt för alla redigerare "
+"som anges ovan, utom de som markeras med en asterisk. Du behöver inte "
+"klistra in dem från den här sidan för att det ska fungera, såvida inte "
+"redigerarens körbara fil har ett namn som inte identifieras automatiskt, "
+"exempelvis en avknoppning av någon av redigerarna i listan."
+
+msgid ""
+"For Visual Studio Code on Windows, you will have to point to the "
+"``code.cmd`` file."
+msgstr "För Visual Studio Code i Windows måste du ange filen ``code.cmd``."
+
+msgid ""
+"For Emacs, you can call ``emacsclient`` instead of ``emacs`` if you use the "
+"server mode."
+msgstr ""
+"För Emacs kan du anropa ``emacsclient`` i stället för ``emacs`` om du "
+"använder serverläget."
+
+msgid ""
+"For Visual Studio, you will have to open the solution file ``.sln`` manually "
+"to get access to the IDE features. Additionally, it will not go to a "
+"specific line."
+msgstr ""
+"För Visual Studio måste du öppna lösningsfilen ``.sln`` manuellt för att få "
+"åtkomst till IDE-funktionerna. Det går dessutom inte att gå direkt till en "
+"viss rad."
+
+msgid "Automatically reloading your changes"
+msgstr "Läsa in ändringar automatiskt"
+
+msgid ""
+"To have the Godot Editor automatically reload any script that has been "
+"changed by an external text editor, enable **Editor > Editor Settings > Text "
+"Editor > Behavior > Auto Reload Scripts on External Change**."
+msgstr ""
+"Aktivera **Redigerare > Redigerarinställningar > Textredigerare > Beteende > "
+"Läs in skript automatiskt vid extern ändring** om Godot-redigeraren "
+"automatiskt ska läsa in skript som har ändrats i en extern textredigerare."
+
+msgid "Using External Editor in Debugger"
+msgstr "Använda en extern redigerare i felsökaren"
+
+msgid ""
+"Using external editor in debugger is determined by a separate option in "
+"settings. For details, see :ref:`Script editor debug tools and options "
+"<doc_debugger_tools_and_options>`."
+msgstr ""
+"Användning av en extern redigerare i felsökaren styrs av en separat "
+"inställning. Mer information finns i :ref:`Felsökningsverktyg och alternativ "
+"i skriptredigeraren <doc_debugger_tools_and_options>`."
+
+msgid "Official editor plugins"
+msgstr "Officiella redigerarinsticksmoduler"
+
+msgid "We have official plugins for the following code editors:"
+msgstr "Det finns officiella insticksmoduler för följande kodredigerare:"
+
+msgid ""
+"`Visual Studio Code <https://github.com/godotengine/godot-vscode-plugin>`_"
+msgstr ""
+"`Visual Studio Code <https://github.com/godotengine/godot-vscode-plugin>`_"
+
+msgid "`Emacs <https://github.com/godotengine/emacs-gdscript-mode>`_"
+msgstr "`Emacs <https://github.com/godotengine/emacs-gdscript-mode>`_"
+
+msgid "LSP/DAP support"
+msgstr "Stöd för LSP/DAP"
+
+msgid ""
+"Godot supports the `Language Server Protocol <https://microsoft.github.io/"
+"language-server-protocol/>`_ (**LSP**) for code completion and the `Debug "
+"Adapter Protocol <https://microsoft.github.io/debug-adapter-protocol/>`_ "
+"(**DAP**) for debugging. You can check the `LSP client list <https://"
+"microsoft.github.io/language-server-protocol/implementors/tools/>`_ and `DAP "
+"client list <https://microsoft.github.io/debug-adapter-protocol/implementors/"
+"tools/>`_ to find if your editor supports them. If this is the case, you "
+"should be able to take advantage of these features without the need of a "
+"custom plugin."
+msgstr ""
+"Godot stöder `Language Server Protocol <https://microsoft.github.io/language-"
+"server-protocol/>`_ (**LSP**) för kodkomplettering och `Debug Adapter "
+"Protocol <https://microsoft.github.io/debug-adapter-protocol/>`_ (**DAP**) "
+"för felsökning. I `listan över LSP-klienter <https://microsoft.github.io/"
+"language-server-protocol/implementors/tools/>`_ och `listan över DAP-"
+"klienter <https://microsoft.github.io/debug-adapter-protocol/implementors/"
+"tools/>`_ kan du kontrollera om redigeraren stöder protokollen. I så fall "
+"bör du kunna använda funktionerna utan en anpassad insticksmodul."
+
+msgid ""
+"To use these protocols, a Godot instance must be running on your current "
+"project. You should then configure your editor to communicate to the running "
+"adapter ports in Godot, which by default are ``6005`` for **LSP**, and "
+"``6006`` for **DAP**. You can change these ports and other settings in the "
+"**Editor Settings**, under the **Network > Language Server** and **Network > "
+"Debug Adapter** sections respectively."
+msgstr ""
+"För att använda protokollen måste en Godot-instans köra det aktuella "
+"projektet. Konfigurera sedan redigeraren så att den kommunicerar med "
+"adapterportarna som Godot lyssnar på. Standardportarna är ``6005`` för "
+"**LSP** och ``6006`` för **DAP**. Portarna och andra inställningar kan "
+"ändras i **Redigerarinställningar**, under avsnitten **Nätverk > "
+"Språkserver** respektive **Nätverk > Felsökningsadapter**."
+
+msgid "Below are some configuration steps for specific editors:"
+msgstr "Nedan följer konfigurationsanvisningar för några redigerare:"
+
+msgid ""
+"You need to install the official `Visual Studio Code plugin <https://"
+"github.com/godotengine/godot-vscode-plugin>`_."
+msgstr ""
+"Du måste installera den officiella `insticksmodulen för Visual Studio Code "
+"<https://github.com/godotengine/godot-vscode-plugin>`_."
+
+msgid ""
+"For **LSP**, follow `these instructions <https://github.com/godotengine/"
+"godot-vscode-plugin#gdscript_lsp_server_port>`_ to change the default LSP "
+"port. The connection status can be checked on the status bar:"
+msgstr ""
+"För **LSP** följer du `de här anvisningarna <https://github.com/godotengine/"
+"godot-vscode-plugin#gdscript_lsp_server_port>`_ för att ändra den förvalda "
+"LSP-porten. Anslutningsstatusen visas i statusraden:"
+
+msgid ""
+"For **DAP**, specify the ``debugServer`` property in your ``launch.json`` "
+"file:"
+msgstr ""
+"För **DAP** anger du egenskapen ``debugServer`` i filen ``launch.json``:"
+
+msgid ""
+"Check the official instructions to configure `LSP <https://github.com/"
+"godotengine/emacs-gdscript-mode#auto-completion-with-the-language-server-"
+"protocol-lsp>`_, and `DAP <https://github.com/godotengine/emacs-gdscript-"
+"mode#using-the-debugger>`_."
+msgstr ""
+"Se de officiella anvisningarna för att konfigurera `LSP <https://github.com/"
+"godotengine/emacs-gdscript-mode#auto-completion-with-the-language-server-"
+"protocol-lsp>`_ och `DAP <https://github.com/godotengine/emacs-gdscript-"
+"mode#using-the-debugger>`_."

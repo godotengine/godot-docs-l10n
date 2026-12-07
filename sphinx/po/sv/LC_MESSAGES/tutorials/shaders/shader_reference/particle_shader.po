@@ -1,0 +1,525 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Particle shaders"
+msgstr "Partikel-shaders"
+
+msgid ""
+"Particle shaders are a special type of shader that runs before the object is "
+"drawn. They are used for calculating material properties such as color, "
+"position, and rotation. They can be drawn with any regular material for "
+"CanvasItem or Spatial, depending on whether they are 2D or 3D."
+msgstr ""
+"Partikelshaderar är en särskild typ av shader som körs innan objektet ritas. "
+"De beräknar materialegenskaper som färg, position och rotation. Beroende på "
+"om partiklarna är i 2D eller 3D kan de ritas med ett vanligt CanvasItem- "
+"eller Spatial-material."
+
+msgid ""
+"Particle shaders are unique because they are not used to draw the object "
+"itself; they are used to calculate particle properties, which are then used "
+"by a :ref:`CanvasItem<doc_canvas_item_shader>` "
+"or :ref:`Spatial<doc_spatial_shader>` shader. They contain two processor "
+"functions: ``start()`` and ``process()``."
+msgstr ""
+"Partikelshaderar är speciella eftersom de inte ritar själva objektet, utan "
+"beräknar partikelegenskaper som sedan används av "
+"en :ref:`CanvasItem<doc_canvas_item_shader>`- "
+"eller :ref:`Spatial<doc_spatial_shader>`-shader. De har två "
+"behandlingsfunktioner: ``start()`` och ``process()``."
+
+msgid ""
+"Unlike other shader types, particle shaders keep the data that was output "
+"the previous frame. Therefore, particle shaders can be used for complex "
+"effects that take place over multiple frames."
+msgstr ""
+"Till skillnad från andra typer av shaderar behåller partikelshaderar data "
+"som skickades ut under föregående bildruta. Därför kan de användas för "
+"komplexa effekter som pågår över flera bildrutor."
+
+msgid ""
+"Particle shaders are only available with GPU-based particle nodes "
+"(:ref:`class_GPUParticles2D` and :ref:`class_GPUParticles3D`)."
+msgstr ""
+"Partikelshaderar är endast tillgängliga med GPU-baserade partikelnoder "
+"(:ref:`class_GPUParticles2D` och :ref:`class_GPUParticles3D`)."
+
+msgid ""
+"CPU-based particle nodes (:ref:`class_CPUParticles2D` "
+"and :ref:`class_CPUParticles3D`) are *rendered* on the GPU (which means they "
+"can use custom CanvasItem or Spatial shaders), but their motion is "
+"*simulated* on the CPU."
+msgstr ""
+"CPU-baserade partikelnoder av typen :ref:`class_CPUParticles2D` "
+"och :ref:`class_CPUParticles3D` *renderas* på GPU:n (och kan därför använda "
+"egna CanvasItem- eller Spatial-shaderar), men deras rörelse *simuleras* på "
+"CPU:n."
+
+msgid "Render modes"
+msgstr "Renderingslägen"
+
+msgid "Render mode"
+msgstr "Renderingsläge"
+
+msgid "Description"
+msgstr "Beskrivning"
+
+msgid "**keep_data**"
+msgstr "**keep_data**"
+
+msgid "Do not clear previous data on restart."
+msgstr "Rensa inte tidigare data vid omstart."
+
+msgid "**disable_force**"
+msgstr "**disable_force**"
+
+msgid "Disable attractor force."
+msgstr "Inaktivera attraktorkraften."
+
+msgid "**disable_velocity**"
+msgstr "**disable_velocity**"
+
+msgid "Ignore ``VELOCITY`` value."
+msgstr "Ignorera värdet ``VELOCITY``."
+
+msgid "**collision_use_scale**"
+msgstr "**collision_use_scale**"
+
+msgid "Scale the particle's size for collisions."
+msgstr "Skala partikelns storlek vid kollisioner."
+
+msgid "Built-ins"
+msgstr "Inbyggda variabler"
+
+msgid ""
+"Values marked as ``in`` are read-only. Values marked as ``out`` can "
+"optionally be written to and will not necessarily contain sensible values. "
+"Values marked as ``inout`` provide a sensible default value, and can "
+"optionally be written to. Samplers cannot be written to so they are not "
+"marked."
+msgstr ""
+"Värden markerade med ``in`` är skrivskyddade. Värden markerade med ``out`` "
+"kan valfritt skrivas till och innehåller inte nödvändigtvis användbara "
+"värden. Värden markerade med ``inout`` har ett användbart standardvärde och "
+"kan valfritt skrivas till. Samplare kan inte skrivas till och är därför inte "
+"markerade."
+
+msgid "Global built-ins"
+msgstr "Globala inbyggda variabler"
+
+msgid ""
+"Global built-ins are available everywhere, including in custom functions."
+msgstr ""
+"Globala inbyggda variabler är tillgängliga överallt, även i egna funktioner."
+
+msgid "Built-in"
+msgstr "Inbyggt"
+
+msgid "in float **TIME**"
+msgstr "in float **TIME**"
+
+msgid ""
+"Global time since the engine has started, in seconds. It repeats after every "
+"``3,600`` seconds (which can be changed with "
+"the :ref:`rollover<class_ProjectSettings_property_rendering/limits/time/"
+"time_rollover_secs>` setting). It's affected "
+"by :ref:`time_scale<class_Engine_property_time_scale>` but not by pausing. "
+"If you need a ``TIME`` variable that is not affected by time scale, add your "
+"own :ref:`global shader uniform<doc_shading_language_global_uniforms>` and "
+"update it each frame."
+msgstr ""
+"Global tid i sekunder sedan motorn startades. Den börjar om efter varje ``3 "
+"600`` sekunder, vilket kan ändras med "
+"inställningen :ref:`rollover<class_ProjectSettings_property_rendering/limits/"
+"time/time_rollover_secs>`. Tiden påverkas "
+"av :ref:`time_scale<class_Engine_property_time_scale>`, men inte av "
+"pausning. Om du behöver en ``TIME``-variabel som inte påverkas av tidsskalan "
+"kan du lägga till en egen :ref:`global shader "
+"uniform<doc_shading_language_global_shader_uniforms>`."
+
+msgid "in float **PI**"
+msgstr "in float **PI**"
+
+msgid ""
+"A ``PI`` constant (``3.141592``). The ratio of a circle's circumference to "
+"its diameter and the number of radians in a half turn."
+msgstr ""
+"En konstant ``PI`` (``3.141592``). Förhållandet mellan en cirkels omkrets "
+"och diameter, samt antalet radianer i ett halvt varv."
+
+msgid "in float **TAU**"
+msgstr "in float **TAU**"
+
+msgid ""
+"A ``TAU`` constant (``6.283185``). Equivalent to ``PI * 2`` and the number "
+"of radians in a full turn."
+msgstr ""
+"En konstant ``TAU`` (``6.283185``), motsvarande ``PI * 2`` och antalet "
+"radianer i ett helt varv."
+
+msgid "in float **E**"
+msgstr "in float **E**"
+
+msgid ""
+"An ``E`` constant (``2.718281``). Euler's number, the base of the natural "
+"logarithm."
+msgstr ""
+"En konstant ``E`` (``2.718281``): Eulers tal, basen för den naturliga "
+"logaritmen."
+
+msgid "Start and Process built-ins"
+msgstr "Inbyggda variabler för start och process"
+
+msgid ""
+"These properties can be accessed from both the ``start()`` and ``process()`` "
+"functions."
+msgstr ""
+"Dessa egenskaper är tillgängliga från både funktionerna ``start()`` och "
+"``process()``."
+
+msgid ""
+"When using the built-in :ref:`class_ParticleProcessMaterial`, ``USERDATA1`` "
+"is defined with the following value in the built-in:"
+msgstr ""
+"När den inbyggda :ref:`class_ParticleProcessMaterial` används definieras "
+"``USERDATA1`` med följande värde:"
+
+msgid ""
+"**w**: Accumulated angle from angular velocity in radians, as applied by the "
+"angular velocity texture."
+msgstr ""
+"**w**: ackumulerad vinkel från vinkelhastigheten i radianer, enligt "
+"vinkelhastighetstexturen."
+
+msgid "Function"
+msgstr "Funktion"
+
+msgid "in float **LIFETIME**"
+msgstr "in float **LIFETIME**"
+
+msgid "Particle lifetime."
+msgstr "Partikelns livstid."
+
+msgid "in float **DELTA**"
+msgstr "in float **DELTA**"
+
+msgid "Delta process time."
+msgstr "Delta-tid för bearbetning."
+
+msgid "in uint **NUMBER**"
+msgstr "in uint **NUMBER**"
+
+msgid "Unique number since emission start."
+msgstr "Unikt nummer sedan emitteringen startade."
+
+msgid "in uint **INDEX**"
+msgstr "in uint **INDEX**"
+
+msgid "Particle index (from total particles)."
+msgstr "Partikelindex (av det totala antalet partiklar)."
+
+msgid "in mat4 **EMISSION_TRANSFORM**"
+msgstr "in mat4 **EMISSION_TRANSFORM**"
+
+msgid "Emitter transform (used for non-local systems)."
+msgstr "Emitter-transformering (används för icke-lokala system)."
+
+msgid "in uint **RANDOM_SEED**"
+msgstr "in uint **RANDOM_SEED**"
+
+msgid "Random seed used as a base for randomness."
+msgstr "Slumpfrö som används som grund för slumpvärden."
+
+msgid "inout bool **ACTIVE**"
+msgstr "inout bool **ACTIVE**"
+
+msgid "``true`` when the particle is active, can be set to ``false``."
+msgstr "``true`` när partikeln är aktiv. Kan sättas till ``false``."
+
+msgid "inout vec4 **COLOR**"
+msgstr "inout vec4 **COLOR**"
+
+msgid ""
+"Particle color, can be written to and accessed in the mesh's vertex function."
+msgstr ""
+"Partikelfärg som kan skrivas till och läsas från vertexfunktionen i meshen."
+
+msgid "inout vec3 **VELOCITY**"
+msgstr "inout vec3 **VELOCITY**"
+
+msgid "Particle velocity, can be modified."
+msgstr "Partikelhastighet som kan ändras."
+
+msgid "inout mat4 **TRANSFORM**"
+msgstr "inout mat4 **TRANSFORM**"
+
+msgid "Particle transform."
+msgstr "Partikeltransformering."
+
+msgid "inout vec4 **CUSTOM**"
+msgstr "inout vec4 **CUSTOM**"
+
+msgid ""
+"Custom particle data. Accessible from the mesh's shader as "
+"``INSTANCE_CUSTOM``."
+msgstr ""
+"Anpassade partikeldata. Tillgängliga i meshens shader som "
+"``INSTANCE_CUSTOM``."
+
+msgid "inout float **MASS**"
+msgstr "inout float **MASS**"
+
+msgid "Particle mass, intended to be used with attractors. ``1.0`` by default."
+msgstr ""
+"Partikelns massa, avsedd att användas med attraherare. Standardvärdet är "
+"``1.0``."
+
+msgid "in vec4 **USERDATAX**"
+msgstr "in vec4 **USERDATAX**"
+
+msgid ""
+"Vector that enables the integration of supplementary user-defined data into "
+"the particle process shader. ``USERDATAX`` are six built-ins identified by "
+"number, ``X`` can be numbers between 1 and 6, for example ``USERDATA3``."
+msgstr ""
+"Vektor som gör det möjligt att lägga till kompletterande, "
+"användardefinierade data i shadern för partikelbearbetning. Det finns sex "
+"inbyggda ``USERDATAX``-variabler med nummer från 1 till 6, till exempel "
+"``USERDATA3``."
+
+msgid "in uint **FLAG_EMIT_POSITION**"
+msgstr "in uint **FLAG_EMIT_POSITION**"
+
+msgid ""
+"A flag for the last argument of the ``emit_subparticle()`` function to "
+"assign a position to a new particle's transform."
+msgstr ""
+"Flagga för det sista argumentet i funktionen ``emit_subparticle()``. "
+"Tilldelar en position till den nya partikelns transform."
+
+msgid "in uint **FLAG_EMIT_ROT_SCALE**"
+msgstr "in uint **FLAG_EMIT_ROT_SCALE**"
+
+msgid ""
+"A flag for the last argument of the ``emit_subparticle()`` function to "
+"assign a rotation and scale to a new particle's transform."
+msgstr ""
+"Flagga för det sista argumentet i funktionen ``emit_subparticle()``. "
+"Tilldelar rotation och skala till den nya partikelns transform."
+
+msgid "in uint **FLAG_EMIT_VELOCITY**"
+msgstr "in uint **FLAG_EMIT_VELOCITY**"
+
+msgid ""
+"A flag for the last argument of the ``emit_subparticle()`` function to "
+"assign a velocity to a new particle."
+msgstr ""
+"Flagga för det sista argumentet i funktionen ``emit_subparticle()``. "
+"Tilldelar hastighet till den nya partikeln."
+
+msgid "in uint **FLAG_EMIT_COLOR**"
+msgstr "in uint **FLAG_EMIT_COLOR**"
+
+msgid ""
+"A flag for the last argument of the ``emit_subparticle()`` function to "
+"assign a color to a new particle."
+msgstr ""
+"Flagga för det sista argumentet i funktionen ``emit_subparticle()``. "
+"Tilldelar en färg till den nya partikeln."
+
+msgid "in uint **FLAG_EMIT_CUSTOM**"
+msgstr "in uint **FLAG_EMIT_CUSTOM**"
+
+msgid ""
+"A flag for the last argument of the ``emit_subparticle()`` function to "
+"assign a custom data vector to a new particle."
+msgstr ""
+"Flagga för det sista argumentet i funktionen ``emit_subparticle()``. "
+"Tilldelar en vektor med anpassade data till den nya partikeln."
+
+msgid "in vec3 **EMITTER_VELOCITY**"
+msgstr "in vec3 **EMITTER_VELOCITY**"
+
+msgid ""
+"Velocity of the :ref:`Particles2D<class_GPUParticles2D>` "
+"(:ref:`3D<class_GPUParticles3D>`) node."
+msgstr ""
+"Hastigheten för noden :ref:`Particles2D<class_GPUParticles2D>` "
+"(:ref:`3D<class_GPUParticles3D>`)."
+
+msgid "in float **INTERPOLATE_TO_END**"
+msgstr "in float **INTERPOLATE_TO_END**"
+
+msgid ""
+"Value of "
+"the :ref:`interp_to_end<class_GPUParticles2D_property_interp_to_end>` "
+"(:ref:`3D<class_GPUParticles3D_property_interp_to_end>`) property of the "
+"Particles node."
+msgstr ""
+"Värdet för "
+"egenskapen :ref:`interp_to_end<class_GPUParticles2D_property_interp_to_end>` "
+"(:ref:`3D<class_GPUParticles3D_property_interp_to_end>`) i partikelnoden."
+
+msgid "in uint **AMOUNT_RATIO**"
+msgstr "in uint **AMOUNT_RATIO**"
+
+msgid ""
+"Value of the :ref:`amount_ratio<class_GPUParticles2D_property_amount_ratio>` "
+"(:ref:`3D<class_GPUParticles3D_property_amount_ratio>`) property of the "
+"Particles node."
+msgstr ""
+"Värdet för "
+"egenskapen :ref:`amount_ratio<class_GPUParticles2D_property_amount_ratio>` "
+"(:ref:`3D<class_GPUParticles3D_property_amount_ratio>`) i partikelnoden."
+
+msgid ""
+"In order to use the ``COLOR`` variable in a StandardMaterial3D, set "
+"``vertex_color_use_as_albedo`` to ``true``. In a ShaderMaterial, access it "
+"with the ``COLOR`` variable."
+msgstr ""
+"Om du vill använda variabeln ``COLOR`` i en StandardMaterial3D anger du "
+"``vertex_color_use_as_albedo`` till ``true``. I en ShaderMaterial använder "
+"du den via variabeln ``COLOR``."
+
+msgid "Start built-ins"
+msgstr "Inbyggda startvariabler"
+
+msgid "in bool **RESTART_POSITION**"
+msgstr "in bool **RESTART_POSITION**"
+
+msgid ""
+"``true`` if particle is restarted, or emitted without a custom position "
+"(i.e. this particle was created by ``emit_subparticle()`` without the "
+"``FLAG_EMIT_POSITION`` flag)."
+msgstr ""
+"``true`` om partikeln startas om eller skickas ut utan en anpassad position "
+"(det vill säga om partikeln skapades med ``emit_subparticle()`` utan flaggan "
+"``FLAG_EMIT_POSITION``)."
+
+msgid "in bool **RESTART_ROT_SCALE**"
+msgstr "in bool **RESTART_ROT_SCALE**"
+
+msgid ""
+"``true`` if particle is restarted, or emitted without a custom rotation or "
+"scale (i.e. this particle was created by ``emit_subparticle()`` without the "
+"``FLAG_EMIT_ROT_SCALE`` flag)."
+msgstr ""
+"``true`` om partikeln startas om eller skickas ut utan anpassad rotation "
+"eller skala (det vill säga om partikeln skapades med ``emit_subparticle()`` "
+"utan flaggan ``FLAG_EMIT_ROT_SCALE``)."
+
+msgid "in bool **RESTART_VELOCITY**"
+msgstr "in bool **RESTART_VELOCITY**"
+
+msgid ""
+"``true`` if particle is restarted, or emitted without a custom velocity "
+"(i.e. this particle was created by ``emit_subparticle()`` without the "
+"``FLAG_EMIT_VELOCITY`` flag)."
+msgstr ""
+"``true`` om partikeln startas om eller skickas ut utan anpassad hastighet "
+"(det vill säga om partikeln skapades med ``emit_subparticle()`` utan flaggan "
+"``FLAG_EMIT_VELOCITY``)."
+
+msgid "in bool **RESTART_COLOR**"
+msgstr "in bool **RESTART_COLOR**"
+
+msgid ""
+"``true`` if particle is restarted, or emitted without a custom color (i.e. "
+"this particle was created by ``emit_subparticle()`` without the "
+"``FLAG_EMIT_COLOR`` flag)."
+msgstr ""
+"``true`` om partikeln startas om eller skickas ut utan anpassad färg (det "
+"vill säga om partikeln skapades med ``emit_subparticle()`` utan flaggan "
+"``FLAG_EMIT_COLOR``)."
+
+msgid "in bool **RESTART_CUSTOM**"
+msgstr "in bool **RESTART_CUSTOM**"
+
+msgid ""
+"``true`` if particle is restarted, or emitted without a custom property "
+"(i.e. this particle was created by ``emit_subparticle()`` without the "
+"``FLAG_EMIT_CUSTOM`` flag)."
+msgstr ""
+"``true`` om partikeln startas om eller skickas ut utan en anpassad egenskap "
+"(det vill säga om partikeln skapades med ``emit_subparticle()`` utan flaggan "
+"``FLAG_EMIT_CUSTOM``)."
+
+msgid "Process built-ins"
+msgstr "Inbyggda processvariabler"
+
+msgid "in bool **RESTART**"
+msgstr "in bool **RESTART**"
+
+msgid "``true`` if the current process frame is the first for the particle."
+msgstr "``true`` om den aktuella processbildrutan är partikelns första."
+
+msgid "in bool **COLLIDED**"
+msgstr "in bool **COLLIDED**"
+
+msgid "``true`` when the particle has collided with a particle collider."
+msgstr "``true`` när partikeln har kolliderat med en partikelkolliderare."
+
+msgid "in vec3 **COLLISION_NORMAL**"
+msgstr "in vec3 **COLLISION_NORMAL**"
+
+msgid ""
+"A normal of the last collision. If there is no collision detected it is "
+"equal to ``(0.0, 0.0, 0.0)``."
+msgstr ""
+"Normalen från den senaste kollisionen. Om ingen kollision upptäcktes är "
+"värdet ``(0.0, 0.0, 0.0)``."
+
+msgid "in float **COLLISION_DEPTH**"
+msgstr "in float **COLLISION_DEPTH**"
+
+msgid ""
+"A length of the normal of the last collision. If there is no collision "
+"detected it is equal to ``0.0``."
+msgstr ""
+"Längden på normalen från den senaste kollisionen. Om ingen kollision "
+"upptäcktes är värdet ``0.0``."
+
+msgid "in vec3 **ATTRACTOR_FORCE**"
+msgstr "in vec3 **ATTRACTOR_FORCE**"
+
+msgid "A combined force of the attractors at the moment on that particle."
+msgstr ""
+"Den sammanlagda kraften från de attraktorer som påverkar partikeln just nu."
+
+msgid "Process functions"
+msgstr "Processfunktioner"
+
+msgid ""
+"``emit_subparticle()`` is currently the only custom function supported by "
+"particle shaders. It allows users to add a new particle with specified "
+"parameters from a sub-emitter. The newly created particle will only use the "
+"properties that match the ``flags`` parameter. For example, the following "
+"code will emit a particle with a specified position, velocity, and color, "
+"but unspecified rotation, scale, and custom value:"
+msgstr ""
+"För närvarande är ``emit_subparticle()`` den enda egna funktion som stöds av "
+"partikelshaderar. Den låter användaren lägga till en partikel med angivna "
+"parametrar från en delutsändare. Den nya partikeln använder endast de "
+"egenskaper som motsvarar parametern ``flags``. Följande kod skickar till "
+"exempel ut en partikel med angiven position, hastighet och färg, men utan "
+"angiven rotation, skala eller anpassat värde:"
+
+msgid ""
+"bool **emit_subparticle** (mat4 xform, vec3 velocity, vec4 color, vec4 "
+"custom, uint flags)"
+msgstr ""
+"bool **emit_subparticle** (mat4 xform, vec3 velocity, vec4 color, vec4 "
+"custom, uint flags)"
+
+msgid "Emits a particle from a sub-emitter."
+msgstr "Skickar ut en partikel från en delutsändare."

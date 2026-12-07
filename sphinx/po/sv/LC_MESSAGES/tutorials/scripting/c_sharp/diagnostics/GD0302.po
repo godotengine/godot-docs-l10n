@@ -1,0 +1,98 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"GD0302: The generic type parameter must be annotated with the "
+"'[MustBeVariant]' attribute"
+msgstr ""
+"GD0302: Den generiska typparametern måste ha attributet '[MustBeVariant]'"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0302"
+msgstr "GD0302"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Breaking"
+msgstr "Brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A generic type is specified for a generic type argument when a :ref:`Variant-"
+"compatible type <c_sharp_variant_compatible_types>` is expected, but the "
+"specified generic type is not annotated with the ``[MustBeVariant]`` "
+"attribute."
+msgstr ""
+"En generisk typparameter har angetts som typargument där en :ref:`Variant-"
+"kompatibel typ <c_sharp_variant_compatible_types>` krävs, men parametern "
+"saknar attributet ``[MustBeVariant]``."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"When a generic type parameter is annotated with the ``[MustBeVariant]`` "
+"attribute, the generic type is required to be a Variant-compatible type. "
+"When the type used is also a generic type, this generic type must be "
+"annotated with the ``[MustBeVariant]`` attribute as well. For example, the "
+"generic ``Godot.Collections.Array<T>`` type only supports items of a type "
+"that can be converted to Variant, a generic type can be specified if it's "
+"properly annotated."
+msgstr ""
+"När en generisk typparameter har attributet ``[MustBeVariant]`` måste "
+"typargumentet vara Variant-kompatibelt. Om du använder en annan typparameter "
+"som argument måste även den ha attributet ``[MustBeVariant]``. Den generiska "
+"typen ``Godot.Collections.Array<T>`` stöder till exempel bara element av en "
+"typ som kan omvandlas till Variant. Du kan använda en typparameter om den "
+"har rätt attribut."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, add the ``[MustBeVariant]`` attribute to "
+"the generic type that is used as a generic type argument that must be "
+"Variant-compatible."
+msgstr ""
+"Lägg till attributet ``[MustBeVariant]`` på den typparameter som du använder "
+"som typargument där Variant-kompatibilitet krävs."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. API that contains generic type "
+"arguments annotated with the ``[MustBeVariant]`` attribute usually has this "
+"requirement because the values will be passed to the engine, if the type "
+"can't be marshalled it will result in runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. När ett API använder attributet "
+"``[MustBeVariant]`` är det vanligtvis för att värdena ska skickas till "
+"motorn. Om värdet inte kan överföras leder det till fel vid körning."

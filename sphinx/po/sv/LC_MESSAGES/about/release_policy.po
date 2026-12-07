@@ -1,0 +1,465 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Godot release policy"
+msgstr "Godots utgivningspolicy"
+
+msgid ""
+"This article describes Godot's versioning scheme and release policy, as of "
+"today."
+msgstr ""
+"Den här artikeln beskriver hur Godot i dag hanterar versionsnummer och "
+"utgåvor."
+
+msgid ""
+"We do not expect this policy to change substantially anytime soon, though "
+"each version might deviate in minor ways in practice. Major changes to our "
+"release policy will be announced on the `Godot blog <https://godotengine.org/"
+"blog/>`__."
+msgstr ""
+"Vi räknar inte med några större ändringar av policyn inom den närmaste "
+"tiden, även om enskilda versioner i praktiken kan avvika något. Större "
+"ändringar av utgivningspolicyn meddelas på `Godots blogg <https://"
+"godotengine.org/blog/>`__."
+
+msgid "Godot versioning"
+msgstr "Godots versionshantering"
+
+msgid ""
+"Godot loosely follows `Semantic Versioning <https://semver.org/>`__ with a "
+"``major.minor.patch`` versioning system, albeit an interpretation more "
+"suitable for Godot's development and users:"
+msgstr ""
+"Godot följer i stora drag `semantisk versionshantering <https://semver.org/"
+">`__ med versionssystemet ``major.minor.patch``, men med en tolkning som "
+"passar Godots utveckling och användare bättre:"
+
+msgid ""
+"The ``major`` version (for example, \"Godot 4\") is incremented when we "
+"break compatibility and remove deprecated features. Upgrading to a new major "
+"version might require substantial effort from you to change your project "
+"files."
+msgstr ""
+"Versionsnumrets ``major``-del (till exempel 4 i ”Godot 4”) höjs när vi "
+"bryter kompatibiliteten och tar bort föråldrade funktioner. En uppgradering "
+"till en ny huvudversion kan kräva att du lägger ner mycket arbete på att "
+"anpassa dina projektfiler."
+
+msgid ""
+"The ``minor`` version is incremented for feature releases that do not break "
+"compatibility in a major way for the vast majority of projects."
+msgstr ""
+"Versionens ``minor``-del höjs för funktionsutgåvor som inte bryter "
+"kompatibiliteten i någon större omfattning för de allra flesta projekt."
+
+msgid ""
+"The exception is when breaking compatibility is necessary for a change or "
+"fix that unblocks substantially more projects than it breaks compatibility "
+"for."
+msgstr ""
+"Undantaget är när vi måste bryta kompatibiliteten för att kunna göra en "
+"ändring eller rätta ett fel som hindrar betydligt fler projekt än de som "
+"påverkas negativt av ändringen."
+
+msgid ""
+"The ``patch`` version is incremented for maintenance releases, which provide "
+"low-risk changes such as bug fixes and security improvements, and meeting "
+"new platform requirements."
+msgstr ""
+"Versionens ``patch``-del höjs för underhållsutgåvor med ändringar med låg "
+"risk, till exempel felrättningar, säkerhetsförbättringar och anpassningar "
+"till nya plattformskrav."
+
+msgid "Features marked as ``experimental`` can change at any time."
+msgstr "Funktioner märkta med ``experimental`` kan ändras när som helst."
+
+msgid "Which version should I use for a new project?"
+msgstr "Vilken version bör jag använda för ett nytt projekt?"
+
+msgid ""
+"We recommend using the newest stable version of Godot 4 for new projects."
+msgstr ""
+"Vi rekommenderar den senaste stabila versionen av Godot 4 för nya projekt."
+
+msgid ""
+"Godot 3 is still supported, but receives fewer bug fixes and new features "
+"than Godot 4, and will likely stop receiving support long before Godot 4 "
+"does."
+msgstr ""
+"Godot 3 stöds fortfarande, men får färre felrättningar och nya funktioner än "
+"Godot 4. Stödet för Godot 3 upphör sannolikt långt före stödet för Godot 4."
+
+msgid "Should I upgrade my project to new engine versions?"
+msgstr "Bör jag uppgradera projektet till nya motorversioner?"
+
+msgid ""
+"We recommend for all projects to upgrade to new ``patch`` versions as soon "
+"as possible, as they bring important bug fixes and security improvements "
+"while not requiring any additional work to upgrade for the vast majority of "
+"projects."
+msgstr ""
+"Vi rekommenderar att alla projekt uppgraderas till nya ``patch``-versioner "
+"så snart som möjligt. De innehåller viktiga felrättningar och "
+"säkerhetsförbättringar, och för de allra flesta projekt kräver "
+"uppgraderingen inget extra arbete."
+
+msgid ""
+"For new ``minor`` releases, we recommend updating as soon as you are able, "
+"but to set some time aside for the upgrade, to read the "
+"relevant :ref:`migration guides <doc_migrating_to_a_new_version>` and to "
+"test your game for any regressions."
+msgstr ""
+"Vi rekommenderar att du uppgraderar till nya ``minor``-versioner så snart du "
+"har möjlighet. Avsätt tid för uppgraderingen, läs de :ref:`migreringsguider "
+"som är relevanta för ditt projekt <doc_migrating_to_a_new_version>` och "
+"testa att spelet fortfarande fungerar som det ska."
+
+msgid ""
+"This is because we do not provide long-term support (LTS) releases, so a "
+"game sticking to an older ``minor`` release :ref:`stops receiving important "
+"fixes <doc_release_support_timeline>` eventually. However, our policies "
+"ensure that even ``minor`` updates should be easy and low-risk for most "
+"projects."
+msgstr ""
+"Vi ger inte ut versioner med långtidsstöd (LTS). Ett spel som ligger kvar på "
+"en äldre ``minor``-version :ref:`slutar därför så småningom att få viktiga "
+"rättningar <doc_release_support_timeline>`. Vår policy är dock utformad så "
+"att även uppgraderingar till nya ``minor``-versioner ska vara enkla och "
+"innebära låg risk för de flesta projekt."
+
+msgid "As for new ``major`` releases:"
+msgstr "För nya ``major``-versioner gäller följande:"
+
+msgid ""
+"We do not yet have a timeline for Godot 5. When it comes, an upgrade is "
+"expected to be easy for users, as long as they don't use deprecated features."
+msgstr ""
+"Det finns ännu ingen tidsplan för Godot 5. När den versionen kommer räknar "
+"vi med att det blir enkelt att uppgradera, så länge du inte använder "
+"föråldrade funktioner."
+
+msgid ""
+"Upgrading from Godot 3 to Godot 4 can be difficult for larger projects. We "
+"recommend carefully weighing the :ref:`cost and benefit "
+"<doc_upgrading_to_godot_4>` for anyone considering the upgrade, since a lot "
+"of changes came with no easy compatibility path."
+msgstr ""
+"För större projekt kan det vara svårt att uppgradera från Godot 3 till Godot "
+"4. Vi rekommenderar att du noga :ref:`väger kostnaden mot nyttan "
+"<doc_upgrading_to_godot_4>` innan du bestämmer dig, eftersom många av "
+"ändringarna saknar en enkel väg till kompatibilitet med den nya versionen."
+
+msgid "Can I use deprecated features?"
+msgstr "Kan jag använda föråldrade funktioner?"
+
+msgid ""
+"We recommend avoiding deprecated features. If you already use any, we "
+"recommend switching away from them at your convenience, according to each "
+"deprecation notes' advice."
+msgstr ""
+"Vi rekommenderar att du undviker föråldrade funktioner. Om du redan använder "
+"någon av dem kan du byta ut den när det passar. Följ råden i anmärkningen "
+"för respektive funktion."
+
+msgid ""
+"Deprecated features generally stay supported until the eventual Godot 5 "
+"release, so you should not have issues continuing to use them as you upgrade "
+"to new ``minor`` and ``patch`` releases."
+msgstr ""
+"Föråldrade funktioner har i regel fortsatt stöd fram till dess att Godot 5 "
+"släpps. Du bör alltså kunna fortsätta använda dem när du uppgraderar till "
+"nya ``minor``- och ``patch``-versioner."
+
+msgid ""
+"However, we deprecate features only when there's a good reason to, so please "
+"read deprecation notes carefully and consider using the recommended "
+"alternatives. Deprecated features will receive some support in the form of "
+"bug fixes and improvements, but generally less than the recommended "
+"alternatives."
+msgstr ""
+"Vi markerar bara en funktion som föråldrad när det finns goda skäl. Läs "
+"därför anmärkningen noga och överväg att använda de rekommenderade "
+"alternativen. Föråldrade funktioner får fortfarande vissa felrättningar och "
+"förbättringar, men i regel färre än de rekommenderade alternativen."
+
+msgid "Release support timeline"
+msgstr "Tidslinje för utgåvestöd"
+
+msgid ""
+"Godot releases are supported *at least* until the next stable version is "
+"released and has received its first patch update. In practice, we support "
+"stable branches on a *best effort* basis for as long as they have active "
+"users who need maintenance updates."
+msgstr ""
+"Godot-utgåvor får stöd *åtminstone* tills nästa stabila version har släppts "
+"och fått sin första underhållsuppdatering. I praktiken underhåller vi "
+"stabila grenar *så långt vi har möjlighet* så länge det finns aktiva "
+"användare som behöver uppdateringar."
+
+msgid "**Version**"
+msgstr "**Version**"
+
+msgid "**Release date**"
+msgstr "**Utgivningsdatum**"
+
+msgid "**Support level**"
+msgstr "**Stödnivå**"
+
+msgid "Godot 4.8 (`master`)"
+msgstr "Godot 4.8 (`master`)"
+
+msgid "Q4 2026 (estimate)"
+msgstr "Kvartal 4 2026 (uppskattning)"
+
+msgid ""
+"|unstable| *Development.* Receives new features, usability and performance "
+"improvements, as well as bug fixes, while under development."
+msgstr ""
+"|unstable| *Under utveckling.* Tar emot nya funktioner, förbättringar av "
+"användbarhet och prestanda samt felrättningar under utvecklingen."
+
+msgid "unstable"
+msgstr "instabil"
+
+msgid "Godot 4.7"
+msgstr "Godot 4.7"
+
+msgid "June 2026"
+msgstr "juni 2026"
+
+msgid ""
+"|supported| Receives fixes for bugs and security issues, as well as patches "
+"that enable platform support."
+msgstr ""
+"|supported| Tar emot rättningar av fel och säkerhetsproblem samt "
+"korrigeringar som möjliggör plattformsstöd."
+
+msgid "supported"
+msgstr "stöds"
+
+msgid "Godot 4.6"
+msgstr "Godot 4.6"
+
+msgid "January 2026"
+msgstr "januari 2026"
+
+msgid "Godot 4.5"
+msgstr "Godot 4.5"
+
+msgid "September 2025"
+msgstr "september 2025"
+
+msgid "|partial| Receives fixes for security and platform support issues only."
+msgstr ""
+"|partial| Tar endast emot rättningar av säkerhetsproblem och problem med "
+"plattformsstöd."
+
+msgid "partial"
+msgstr "delvis"
+
+msgid "Godot 4.4"
+msgstr "Godot 4.4"
+
+msgid "March 2025"
+msgstr "mars 2025"
+
+msgid "|eol| No longer supported (last update: 4.4.1)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 4.4.1)."
+
+msgid "eol"
+msgstr "stödet har upphört"
+
+msgid "Godot 4.3"
+msgstr "Godot 4.3"
+
+msgid "August 2024"
+msgstr "augusti 2024"
+
+msgid "|eol| No longer supported (last update: 4.3)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 4.3)."
+
+msgid "Godot 4.2"
+msgstr "Godot 4.2"
+
+msgid "November 2023"
+msgstr "november 2023"
+
+msgid "|eol| No longer supported (last update: 4.2.2)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 4.2.2)."
+
+msgid "Godot 4.1"
+msgstr "Godot 4.1"
+
+msgid "July 2023"
+msgstr "juli 2023"
+
+msgid "|eol| No longer supported (last update: 4.1.4)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 4.1.4)."
+
+msgid "Godot 4.0"
+msgstr "Godot 4.0"
+
+msgid "March 2023"
+msgstr "mars 2023"
+
+msgid "|eol| No longer supported (last update: 4.0.4)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 4.0.4)."
+
+msgid "Godot 3.7 (`3.x`)"
+msgstr "Godot 3.7 (`3.x`)"
+
+msgid "No ETA for now"
+msgstr "Inget beräknat datum för närvarande"
+
+msgid ""
+"|supported| *Beta.* Receives new features, usability and performance "
+"improvements, as well as bug fixes, while under development."
+msgstr ""
+"|supported| *Beta.* Tar emot nya funktioner, förbättringar av användbarhet "
+"och prestanda samt felrättningar under utvecklingen."
+
+msgid "Godot 3.6"
+msgstr "Godot 3.6"
+
+msgid "September 2024"
+msgstr "september 2024"
+
+msgid "Godot 3.5"
+msgstr "Godot 3.5"
+
+msgid "August 2022"
+msgstr "augusti 2022"
+
+msgid "|eol| No longer supported (last update: 3.5.3)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 3.5.3)."
+
+msgid "Godot 3.4"
+msgstr "Godot 3.4"
+
+msgid "November 2021"
+msgstr "november 2021"
+
+msgid "|eol| No longer supported (last update: 3.4.5)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 3.4.5)."
+
+msgid "Godot 3.3"
+msgstr "Godot 3.3"
+
+msgid "April 2021"
+msgstr "april 2021"
+
+msgid "|eol| No longer supported (last update: 3.3.4)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 3.3.4)."
+
+msgid "Godot 3.2"
+msgstr "Godot 3.2"
+
+msgid "January 2020"
+msgstr "januari 2020"
+
+msgid "|eol| No longer supported (last update: 3.2.3)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 3.2.3)."
+
+msgid "Godot 3.1"
+msgstr "Godot 3.1"
+
+msgid "March 2019"
+msgstr "mars 2019"
+
+msgid "|eol| No longer supported (last update: 3.1.2)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 3.1.2)."
+
+msgid "Godot 3.0"
+msgstr "Godot 3.0"
+
+msgid "January 2018"
+msgstr "januari 2018"
+
+msgid "|eol| No longer supported (last update: 3.0.6)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 3.0.6)."
+
+msgid "Godot 2.1"
+msgstr "Godot 2.1"
+
+msgid "July 2016"
+msgstr "juli 2016"
+
+msgid "|eol| No longer supported (last update: 2.1.6)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 2.1.6)."
+
+msgid "Godot 2.0"
+msgstr "Godot 2.0"
+
+msgid "February 2016"
+msgstr "februari 2016"
+
+msgid "|eol| No longer supported (last update: 2.0.4.1)."
+msgstr "|eol| Stöds inte längre (senaste uppdatering: 2.0.4.1)."
+
+msgid "Godot 1.1"
+msgstr "Godot 1.1"
+
+msgid "May 2015"
+msgstr "maj 2015"
+
+msgid "|eol| No longer supported."
+msgstr "|eol| Stöds inte längre."
+
+msgid "Godot 1.0"
+msgstr "Godot 1.0"
+
+msgid "December 2014"
+msgstr "december 2014"
+
+msgid ""
+"**Legend:** |supported| Full support – |partial| Partial support – |eol| No "
+"support (end of life) – |unstable| Development version"
+msgstr ""
+"**Förklaring:** |supported| Fullständigt stöd – |partial| Begränsat stöd – |"
+"eol| Inget stöd (livscykeln har upphört) – |unstable| Utvecklingsversion"
+
+msgid ""
+"Pre-release Godot versions aren't intended to be used in production and are "
+"provided for testing purposes only."
+msgstr ""
+"Förhandsversioner av Godot är inte avsedda för produktion utan "
+"tillhandahålls endast för testning."
+
+msgid ""
+"See :ref:`doc_upgrading_to_godot_4` for instructions on migrating a project "
+"from Godot 3.x to 4.x."
+msgstr ""
+"Instruktioner för att migrera ett projekt från Godot 3.x till 4.x finns "
+"i :ref:`doc_upgrading_to_godot_4`."
+
+msgid "When is the next release out?"
+msgstr "När kommer nästa utgåva?"
+
+msgid ""
+"We have no concrete timeline for when the next ``major`` update (Godot 4 to "
+"Godot 5) will happen, but it will be motivated by needing to drop "
+"compatibility for technical reasons."
+msgstr ""
+"Vi har ingen konkret tidsplan för nästa ``major``-uppgradering (från Godot 4 "
+"till Godot 5). Den blir aktuell när vi av tekniska skäl behöver bryta "
+"bakåtkompatibiliteten."
+
+msgid "New ``minor`` versions are released 2-3 times a year."
+msgstr "Nya ``minor``-versioner släpps två till tre gånger om året."
+
+msgid ""
+"New ``patch`` versions are released as necessary, but expect them to arrive "
+"more often than new ``minor`` versions."
+msgstr ""
+"Nya ``patch``-versioner släpps vid behov. Räkna med att de kommer oftare än "
+"nya ``minor``-versioner."

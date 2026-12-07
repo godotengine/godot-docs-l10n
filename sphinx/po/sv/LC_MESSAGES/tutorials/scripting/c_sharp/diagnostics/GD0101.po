@@ -1,0 +1,76 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0101: The exported member is static"
+msgstr "GD0101: Den exporterade medlemmen är statisk"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0101"
+msgstr "GD0101"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Breaking - If the ``static`` keyword is removed"
+msgstr "Brytande om nyckelordet ``static`` tas bort"
+
+msgid "Non-breaking - If the ``[Export]`` attribute is removed"
+msgstr "Icke-brytande om attributet ``[Export]`` tas bort"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A static member is annotated with the ``[Export]`` attribute. Static members "
+"can't be exported."
+msgstr ""
+"En statisk medlem har attributet ``[Export]``. Statiska medlemmar kan inte "
+"exporteras."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid "Godot doesn't allow exporting static members."
+msgstr "Godot tillåter inte export av statiska medlemmar."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, remove the ``[Export]`` attribute or remove "
+"the ``static`` keyword."
+msgstr "Ta bort attributet ``[Export]`` eller nyckelordet ``static``."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Static members can't be exported "
+"so they will be ignored by Godot, resulting in runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. Godot kan inte exportera statiska medlemmar "
+"och hoppar därför över dem. Det leder till fel vid körning."

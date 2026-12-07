@@ -1,0 +1,102 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0203: The delegate signature of the signal must return void"
+msgstr "GD0203: Signaldelegatens returtyp måste vara void"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0203"
+msgstr "GD0203"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Breaking - If the return type is changed"
+msgstr "Brytande om returtypen ändras"
+
+msgid "Non-breaking - If the ``[Signal]`` attribute is removed"
+msgstr "Icke-brytande om attributet ``[Signal]`` tas bort"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A delegate annotated with the ``[Signal]`` attribute has a return type when "
+"``void`` was expected."
+msgstr ""
+"En delegat med attributet ``[Signal]`` har en annan returtyp än ``void``."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"Every signal must return ``void``. There can be multiple callbacks "
+"registered for each signal, if signal callbacks could return something it "
+"wouldn't be possible to determine which of the returned values to use."
+msgstr ""
+"Varje signal måste ha returtypen ``void``. Det går att registrera flera "
+"återanropsfunktioner för samma signal. Om de kunde returnera värden skulle "
+"det vara oklart vilket värde som skulle användas."
+
+msgid ""
+"Take a look at the :ref:`C# signals <doc_c_sharp_signals>` documentation for "
+"more information about how to declare and use signals."
+msgstr ""
+"I dokumentationen om :ref:`signaler i C# <doc_c_sharp_signals>` kan du läsa "
+"mer om hur du deklarerar och använder signaler."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, change the delegate to return ``void`` or "
+"remove the ``[Signal]`` attribute from the delegate. Note that removing the "
+"attribute will mean the signal is not registered."
+msgstr ""
+"Ändra delegatens returtyp till ``void`` eller ta bort attributet "
+"``[Signal]`` från delegaten. Om du tar bort attributet registreras inte "
+"signalen."
+
+msgid ""
+"If the signal doesn't need to interact with Godot, consider using `C# events "
+"<https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/"
+">`_ directly. Pure C# events allow you to use any C# type for its parameters."
+msgstr ""
+"Om signalen inte behöver samverka med Godot kan du använda `C#-händelser "
+"<https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/"
+">`_ direkt. Parametrarna för vanliga C#-händelser kan ha vilken C#-typ som "
+"helst."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Signal delegates that return "
+"something will result in unexpected runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. Signaldelegater som returnerar ett värde "
+"orsakar oväntade fel vid körning."

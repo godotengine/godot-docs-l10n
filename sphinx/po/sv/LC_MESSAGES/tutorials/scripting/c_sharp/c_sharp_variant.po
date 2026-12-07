@@ -1,0 +1,461 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "C# Variant"
+msgstr "Variant i C#"
+
+msgid ""
+"For a detailed explanation of Variant in general, see the :ref:`Variant "
+"<class_Variant>` documentation page."
+msgstr ""
+"En utförlig beskrivning av Variant finns på sidan :ref:`Variant "
+"<class_Variant>`."
+
+msgid ""
+"``Godot.Variant`` is used to represent Godot's native :ref:`Variant "
+"<class_Variant>` type. Any :ref:`Variant-compatible type "
+"<c_sharp_variant_compatible_types>` can be converted from/to it. We "
+"recommend avoiding ``Godot.Variant`` unless it is necessary to interact with "
+"untyped engine APIs. Take advantage of C#'s type safety when possible."
+msgstr ""
+"``Godot.Variant`` representerar Godots inbyggda typ :ref:`Variant "
+"<class_Variant>`. Alla :ref:`typer som är kompatibla med Variant "
+"<c_sharp_variant_compatible_types>` kan konverteras till och från den. Vi "
+"rekommenderar att du bara använder ``Godot.Variant`` när du behöver anropa "
+"motor-API:er utan typinformation. Utnyttja typsäkerheten i C# när du kan."
+
+msgid ""
+"Converting from a Variant-compatible C# type to ``Godot.Variant`` can be "
+"done using implicit conversions. There are also ``CreateFrom`` method "
+"overloads and the generic ``Variant.From<T>`` methods. Only the syntax is "
+"different: the behavior is the same."
+msgstr ""
+"Du kan konvertera en Variant-kompatibel C#-typ till ``Godot.Variant`` med "
+"implicit konvertering. Du kan också använda överlagringarna av metoden "
+"``CreateFrom`` eller de generiska metoderna ``Variant.From<T>``. Syntaxen "
+"skiljer sig åt, men resultatet är detsamma."
+
+msgid ""
+"Implicit conversions to ``Godot.Variant`` make passing variants as method "
+"arguments very convenient. For example, the third argument "
+"of :ref:`tween_property<class_Tween_method_tween_property>` specifying the "
+"final color of the tween is a ``Godot.Variant``."
+msgstr ""
+"Implicita konverteringar till ``Godot.Variant`` gör det enkelt att skicka "
+"Variant-värden som metodargument. Till exempel är det tredje argumentet "
+"till :ref:`tween_property<class_Tween_method_tween_property>` en "
+"``Godot.Variant`` som anger övergångens slutfärg."
+
+msgid ""
+"Converting from ``Godot.Variant`` to a C# type can be done using explicit "
+"conversions. There are also ``Variant.As{TYPE}`` methods and the generic "
+"``Variant.As<T>`` method. All of these behave the same."
+msgstr ""
+"Du kan konvertera från ``Godot.Variant`` till en C#-typ med explicit "
+"konvertering. Du kan också använda metoderna ``Variant.As{TYPE}`` eller den "
+"generiska metoden ``Variant.As<T>``. Alla alternativen ger samma resultat."
+
+msgid ""
+"The ``Variant.As{TYPE}`` methods are typically named after C# types "
+"(``Int32``), not C# keywords (``int``)."
+msgstr ""
+"Metoderna ``Variant.As{TYPE}`` har vanligen namn som bygger på typnamnen i "
+"C# (``Int32``) i stället för nyckelorden (``int``)."
+
+msgid ""
+"If the Variant type doesn't match the conversion target type, the "
+"consequences vary depending on the source and target values."
+msgstr ""
+"Om Variant-värdets typ skiljer sig från måltypen beror resultatet av "
+"konverteringen på vilka värden och typer som ingår."
+
+msgid ""
+"The conversion may examine the value and return a similar but potentially "
+"unexpected value of the target type. For example, the string ``\"42a\"`` may "
+"be converted to the integer ``42``."
+msgstr ""
+"Vid konverteringen kan värdet tolkas och ge ett liknande, men kanske "
+"oväntat, värde av måltypen. Till exempel kan strängen ``\"42a\"`` "
+"konverteras till heltalet ``42``."
+
+msgid "The default value of the target type may be returned."
+msgstr "Måltypens standardvärde kan returneras."
+
+msgid "An empty array may be returned."
+msgstr "En tom array kan returneras."
+
+msgid "An exception may be thrown."
+msgstr "Ett undantag kan kastas."
+
+msgid ""
+"Converting to the correct type avoids complicated behavior and should be "
+"preferred."
+msgstr "Välj helst rätt måltyp för att få ett förutsägbart resultat."
+
+msgid ""
+"The ``Variant.Obj`` property returns a C# ``object`` with the correct value "
+"for any variant. This may be useful when the type of Variant is completely "
+"unknown. However, when possible, prefer more specific conversions. "
+"``Variant.Obj`` evaluates a ``switch`` on ``Variant.VariantType`` and it may "
+"not be necessary. Also, if the result is a value type, it is boxed."
+msgstr ""
+"Egenskapen ``Variant.Obj`` returnerar ett C#-objekt av typen ``object`` med "
+"rätt värde för varje Variant. Det kan vara användbart när du inte alls "
+"känner till typen. Välj annars en mer specifik konvertering. ``Variant.Obj`` "
+"gör en ``switch`` på ``Variant.VariantType``, vilket kan vara överflödigt. "
+"Om resultatet är en värdetyp måste det dessutom packas i ett objekt."
+
+msgid ""
+"For example, if the potential for ``Variant.As<MyNode>()`` to throw an "
+"invalid cast exception isn't acceptable, consider using a "
+"``Variant.As<GodotObject>() is MyNode n`` type pattern instead."
+msgstr ""
+"Om du till exempel vill undvika att ``Variant.As<MyNode>()`` kastar ett "
+"undantag vid en ogiltig typkonvertering kan du i stället använda ett "
+"typmönster som ``Variant.As<GodotObject>() is MyNode n``."
+
+msgid ""
+"Since the Variant type in C# is a struct, it can't be null. To create a "
+"\"null\" Variant, use the ``default`` keyword or the ``Godot.Variant`` "
+"parameterless constructor."
+msgstr ""
+"Eftersom Variant är en struct i C# kan den inte vara null. Skapa ett Variant-"
+"värde som representerar null med nyckelordet ``default`` eller den "
+"parameterlösa konstruktorn för ``Godot.Variant``."
+
+msgid "Variant-compatible types"
+msgstr "Variant-kompatibla typer"
+
+msgid ""
+"A Variant-compatible type can be converted to and from a ``Godot.Variant``. "
+"These C# types are Variant-compatible:"
+msgstr ""
+"En Variant-kompatibel typ kan konverteras till och från ``Godot.Variant``. "
+"Följande C#-typer är Variant-kompatibla:"
+
+msgid ""
+"All the `built-in value types <https://docs.microsoft.com/en-us/dotnet/"
+"csharp/language-reference/keywords/built-in-types-table>`_, except "
+"``decimal``, ``nint`` and ``nuint``."
+msgstr ""
+"Alla `inbyggda värdetyper <https://docs.microsoft.com/en-us/dotnet/csharp/"
+"language-reference/keywords/built-in-types-table>`_ utom ``decimal``, "
+"``nint`` och ``nuint``."
+
+msgid "``string``."
+msgstr "``string``."
+
+msgid "Classes derived from :ref:`GodotObject <class_Object>`."
+msgstr "Klasser som ärver från :ref:`GodotObject <class_Object>`."
+
+msgid "Collections types defined in the ``Godot.Collections`` namespace."
+msgstr "Samlingstyperna i namnrymden ``Godot.Collections``."
+
+msgid "Full list of Variant types and their equivalent C# type:"
+msgstr "Alla Variant-typer och deras motsvarigheter i C#:"
+
+msgid "Variant.Type"
+msgstr "Variant.Type"
+
+msgid "C# Type"
+msgstr "C#-typ"
+
+msgid "``Nil``"
+msgstr "``Nil``"
+
+msgid "``null`` (Not a type)"
+msgstr "``null`` (är ingen typ)"
+
+msgid "``Bool``"
+msgstr "``Bool``"
+
+msgid "``bool``"
+msgstr "``bool``"
+
+msgid "``Int``"
+msgstr "``Int``"
+
+msgid "``long`` (Godot stores 64-bit integers in Variant)"
+msgstr "``long`` (Godot lagrar heltal i Variant med 64 bitar)"
+
+msgid "``Float``"
+msgstr "``Float``"
+
+msgid "``double`` (Godot stores 64-bit floats in Variant)"
+msgstr "``double`` (Godot lagrar flyttal i Variant med 64 bitar)"
+
+msgid "``String``"
+msgstr "``String``"
+
+msgid "``string``"
+msgstr "``string``"
+
+msgid "``Vector2``"
+msgstr "``Vector2``"
+
+msgid "``Godot.Vector2``"
+msgstr "``Godot.Vector2``"
+
+msgid "``Vector2I``"
+msgstr "``Vector2I``"
+
+msgid "``Godot.Vector2I``"
+msgstr "``Godot.Vector2I``"
+
+msgid "``Rect2``"
+msgstr "``Rect2``"
+
+msgid "``Godot.Rect2``"
+msgstr "``Godot.Rect2``"
+
+msgid "``Rect2I``"
+msgstr "``Rect2I``"
+
+msgid "``Godot.Rect2I``"
+msgstr "``Godot.Rect2I``"
+
+msgid "``Vector3``"
+msgstr "``Vector3``"
+
+msgid "``Godot.Vector3``"
+msgstr "``Godot.Vector3``"
+
+msgid "``Vector3I``"
+msgstr "``Vector3I``"
+
+msgid "``Godot.Vector3I``"
+msgstr "``Godot.Vector3I``"
+
+msgid "``Transform2D``"
+msgstr "``Transform2D``"
+
+msgid "``Godot.Transform2D``"
+msgstr "``Godot.Transform2D``"
+
+msgid "``Vector4``"
+msgstr "``Vector4``"
+
+msgid "``Godot.Vector4``"
+msgstr "``Godot.Vector4``"
+
+msgid "``Vector4I``"
+msgstr "``Vector4I``"
+
+msgid "``Godot.Vector4I``"
+msgstr "``Godot.Vector4I``"
+
+msgid "``Plane``"
+msgstr "``Plane``"
+
+msgid "``Godot.Plane``"
+msgstr "``Godot.Plane``"
+
+msgid "``Quaternion``"
+msgstr "``Quaternion``"
+
+msgid "``Godot.Quaternion``"
+msgstr "``Godot.Quaternion``"
+
+msgid "``Aabb``"
+msgstr "``Aabb``"
+
+msgid "``Godot.Aabb``"
+msgstr "``Godot.Aabb``"
+
+msgid "``Basis``"
+msgstr "``Basis``"
+
+msgid "``Godot.Basis``"
+msgstr "``Godot.Basis``"
+
+msgid "``Transform3D``"
+msgstr "``Transform3D``"
+
+msgid "``Godot.Transform3D``"
+msgstr "``Godot.Transform3D``"
+
+msgid "``Projection``"
+msgstr "``Projection``"
+
+msgid "``Godot.Projection``"
+msgstr "``Godot.Projection``"
+
+msgid "``Color``"
+msgstr "``Color``"
+
+msgid "``Godot.Color``"
+msgstr "``Godot.Color``"
+
+msgid "``StringName``"
+msgstr "``StringName``"
+
+msgid "``Godot.StringName``"
+msgstr "``Godot.StringName``"
+
+msgid "``NodePath``"
+msgstr "``NodePath``"
+
+msgid "``Godot.NodePath``"
+msgstr "``Godot.NodePath``"
+
+msgid "``Rid``"
+msgstr "``Rid``"
+
+msgid "``Godot.Rid``"
+msgstr "``Godot.Rid``"
+
+msgid "``Object``"
+msgstr "``Object``"
+
+msgid "``Godot.GodotObject`` or any derived type."
+msgstr "``Godot.GodotObject`` eller en typ som ärver från den."
+
+msgid "``Callable``"
+msgstr "``Callable``"
+
+msgid "``Godot.Callable``"
+msgstr "``Godot.Callable``"
+
+msgid "``Signal``"
+msgstr "``Signal``"
+
+msgid "``Godot.Signal``"
+msgstr "``Godot.Signal``"
+
+msgid "``Dictionary``"
+msgstr "``Dictionary``"
+
+msgid "``Godot.Collections.Dictionary``"
+msgstr "``Godot.Collections.Dictionary``"
+
+msgid "``Array``"
+msgstr "``Array``"
+
+msgid "``Godot.Collections.Array``"
+msgstr "``Godot.Collections.Array``"
+
+msgid "``PackedByteArray``"
+msgstr "``PackedByteArray``"
+
+msgid "``byte[]``"
+msgstr "``byte[]``"
+
+msgid "``PackedInt32Array``"
+msgstr "``PackedInt32Array``"
+
+msgid "``int[]``"
+msgstr "``int[]``"
+
+msgid "``PackedInt64Array``"
+msgstr "``PackedInt64Array``"
+
+msgid "``long[]``"
+msgstr "``long[]``"
+
+msgid "``PackedFloat32Array``"
+msgstr "``PackedFloat32Array``"
+
+msgid "``float[]``"
+msgstr "``float[]``"
+
+msgid "``PackedFloat64Array``"
+msgstr "``PackedFloat64Array``"
+
+msgid "``double[]``"
+msgstr "``double[]``"
+
+msgid "``PackedStringArray``"
+msgstr "``PackedStringArray``"
+
+msgid "``string[]``"
+msgstr "``string[]``"
+
+msgid "``PackedVector2Array``"
+msgstr "``PackedVector2Array``"
+
+msgid "``Godot.Vector2[]``"
+msgstr "``Godot.Vector2[]``"
+
+msgid "``PackedVector3Array``"
+msgstr "``PackedVector3Array``"
+
+msgid "``Godot.Vector3[]``"
+msgstr "``Godot.Vector3[]``"
+
+msgid "``PackedVector4Array``"
+msgstr "``PackedVector4Array``"
+
+msgid "``Godot.Vector4[]``"
+msgstr "``Godot.Vector4[]``"
+
+msgid "``PackedColorArray``"
+msgstr "``PackedColorArray``"
+
+msgid "``Godot.Color[]``"
+msgstr "``Godot.Color[]``"
+
+msgid ""
+"Godot uses 64-bit integers and floats in Variant. Smaller integer and float "
+"types such as ``int``, ``short`` and ``float`` are supported since they can "
+"fit in the bigger type. Be aware that when a conversion is performed, using "
+"the wrong type will result in potential precision loss."
+msgstr ""
+"Godot använder 64-bitars heltal och flyttal i Variant. Mindre heltals- och "
+"flyttalstyper som ``int``, ``short`` och ``float`` stöds eftersom deras "
+"värden ryms i den större typen. Om du väljer fel typ vid en konvertering kan "
+"precision gå förlorad."
+
+msgid ""
+"Enums are supported by ``Godot.Variant`` since their underlying type is an "
+"integer type which are all compatible. However, implicit conversions don't "
+"exist, enums must be manually converted to their underlying integer type "
+"before they can converted to/from ``Godot.Variant`` or use the generic "
+"``Variant.As<T>`` and ``Variant.From<T>`` methods to convert them."
+msgstr ""
+"``Godot.Variant`` stöder uppräkningstyper eftersom de bygger på heltalstyper "
+"och alla heltalstyper är kompatibla. Det finns dock inga implicita "
+"konverteringar. För att konvertera till eller från ``Godot.Variant`` måste "
+"du gå via uppräkningens underliggande heltalstyp eller använda de generiska "
+"metoderna ``Variant.As<T>`` och ``Variant.From<T>``."
+
+msgid "Using Variant in a generic context"
+msgstr "Använda Variant med generiska typer"
+
+msgid ""
+"When using generics, you may be interested in restricting the generic ``T`` "
+"type to be only one of the Variant-compatible types. This can be achieved "
+"using the ``[MustBeVariant]`` attribute."
+msgstr ""
+"När du arbetar med generiska typer kan du vilja begränsa typparametern ``T`` "
+"till Variant-kompatibla typer. Det kan du göra med attributet "
+"``[MustBeVariant]``."
+
+msgid ""
+"Combined with the generic ``Variant.From<T>`` allows you to obtain an "
+"instance of ``Godot.Variant`` from an instance of a generic ``T`` type. Then "
+"it can be used in any API that only supports the ``Godot.Variant`` struct."
+msgstr ""
+"I kombination med den generiska metoden ``Variant.From<T>`` kan du då skapa "
+"en instans av ``Godot.Variant`` från en instans av den generiska typen "
+"``T``. Den kan sedan användas i alla API:er som bara stöder struct-typen "
+"``Godot.Variant``."
+
+msgid ""
+"In order to invoke a method with a generic parameter annotated with the "
+"``[MustBeVariant]`` attribute, the value must be a Variant-compatible type "
+"or a generic ``T`` type annotated with the ``[MustBeVariant]`` attribute as "
+"well."
+msgstr ""
+"När du anropar en metod med en generisk typparameter märkt med attributet "
+"``[MustBeVariant]`` måste argumentet ha en Variant-kompatibel typ eller en "
+"generisk typ ``T`` som också är märkt med ``[MustBeVariant]``."

@@ -1,0 +1,123 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "KDevelop"
+msgstr "KDevelop"
+
+msgid ""
+"`KDevelop <https://www.kdevelop.org>`_ is a free, open source IDE for all "
+"desktop platforms."
+msgstr ""
+"`KDevelop <https://www.kdevelop.org>`_ är en kostnadsfri IDE med öppen "
+"källkod för alla skrivbordsplattformar."
+
+msgid "Importing the project"
+msgstr "Importera projektet"
+
+msgid "From the KDevelop's main screen select **Open Project**."
+msgstr "Välj **Open Project** på KDevelops startskärm."
+
+msgid "KDevelop's main screen."
+msgstr "KDevelops startskärm."
+
+msgid "Navigate to the Godot root folder and select it."
+msgstr "Gå till Godots rotmapp och välj den."
+
+msgid ""
+"On the next screen, choose **Custom Build System** for the **Project "
+"Manager**."
+msgstr "Välj **Custom Build System** som **Project Manager** på nästa skärm."
+
+msgid ""
+"After the project has been imported, open the project configuration by right-"
+"clicking on it in the **Projects** panel and selecting **Open "
+"Configuration..** option."
+msgstr ""
+"När projektet har importerats öppnar du projektkonfigurationen genom att "
+"högerklicka på det i panelen **Projects** och välja **Open Configuration..**."
+
+msgid ""
+"Under **Language Support** open the **Includes/Imports** tab and add the "
+"following paths:"
+msgstr ""
+"Öppna fliken **Includes/Imports** under **Language Support** och lägg till "
+"följande sökvägar:"
+
+msgid "Apply the changes."
+msgstr "Verkställ ändringarna."
+
+msgid ""
+"Under **Custom Build System** add a new build configuration with the "
+"following settings:"
+msgstr ""
+"Lägg till en byggkonfiguration med följande inställningar under **Custom "
+"Build System**:"
+
+msgid "Build Directory"
+msgstr "Byggkatalog"
+
+msgid "*blank*"
+msgstr "*tomt*"
+
+msgid "Enable"
+msgstr "Aktivera"
+
+msgid "**True**"
+msgstr "**True**"
+
+msgid "Executable"
+msgstr "Körbar fil"
+
+msgid "**scons**"
+msgstr "**scons**"
+
+msgid "Arguments"
+msgstr "Argument"
+
+msgid ""
+"See :ref:`doc_introduction_to_the_buildsystem` for a full list of arguments."
+msgstr ""
+"Se :ref:`doc_introduction_to_the_buildsystem` för en fullständig lista över "
+"argument."
+
+msgid "Apply the changes and close the configuration window."
+msgstr "Verkställ ändringarna och stäng konfigurationsfönstret."
+
+msgid "Debugging the project"
+msgstr "Felsöka projektet"
+
+msgid "Select **Run > Configure Launches...** from the top menu."
+msgstr "Välj **Run > Configure Launches...** i toppmenyn."
+
+msgid "Click **Add** to create a new launch configuration."
+msgstr "Klicka på **Add** för att skapa en ny startkonfiguration."
+
+msgid ""
+"Select **Executable** option and specify the path to your executable located "
+"in the ``<Godot root directory>/bin`` folder. The name depends on your build "
+"configuration, e.g. ``godot.linuxbsd.editor.dev.x86_64`` for 64-bit LinuxBSD "
+"platform with ``platform=linuxbsd``, ``target=editor``, and "
+"``dev_build=yes``."
+msgstr ""
+"Välj alternativet **Executable** och ange sökvägen till den körbara filen i "
+"mappen ``<Godot root directory>/bin``. Filnamnet beror på "
+"byggkonfigurationen. Exempelvis används ``godot.linuxbsd.editor.dev.x86_64`` "
+"för 64-bitars LinuxBSD med ``platform=linuxbsd``, ``target=editor`` och "
+"``dev_build=yes``."
+
+msgid ""
+"If you run into any issues, ask for help in one of `Godot's community "
+"channels <https://godotengine.org/community>`__."
+msgstr ""
+"Om du stöter på problem kan du be om hjälp i någon av `Godots "
+"gemenskapskanaler <https://godotengine.org/community>`__."

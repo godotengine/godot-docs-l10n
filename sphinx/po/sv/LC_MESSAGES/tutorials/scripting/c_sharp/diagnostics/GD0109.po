@@ -1,0 +1,79 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"GD0109: The '[ExportToolButton]' attribute cannot be used with another "
+"'[Export]' attribute"
+msgstr ""
+"GD0109: Attributet '[ExportToolButton]' kan inte kombineras med attributet "
+"'[Export]'"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0109"
+msgstr "GD0109"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Non-breaking"
+msgstr "Icke-brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"A property is annotated with both the ``[ExportToolButton]`` and the "
+"``[Export]`` attributes."
+msgstr ""
+"En egenskap har både attributet ``[ExportToolButton]`` och attributet "
+"``[Export]``."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"The ``[ExportToolButton]`` attribute already implies exporting the member, "
+"so the ``[Export]`` is unnecessary."
+msgstr ""
+"Attributet ``[ExportToolButton]`` innebär redan att medlemmen exporteras, så "
+"``[Export]`` behövs inte."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid "To fix a violation of this rule, remove the ``[Export]`` attribute."
+msgstr "Ta bort attributet ``[Export]``."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Multiple export attributes may "
+"lead to duplicated members, resulting in unexpected runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. Flera exportattribut kan skapa dubbletter av "
+"medlemmar och leda till oväntade fel vid körning."

@@ -1,0 +1,88 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0301: The generic type argument must be a Variant compatible type"
+msgstr "GD0301: Det generiska typargumentet måste vara Variant-kompatibelt"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0301"
+msgstr "GD0301"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Breaking"
+msgstr "Brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"An unsupported type is specified for a generic type argument when "
+"a :ref:`Variant-compatible type <c_sharp_variant_compatible_types>` is "
+"expected."
+msgstr ""
+"Ett generiskt typargument har en typ som inte stöds. Här krävs "
+"en :ref:`Variant-kompatibel typ <c_sharp_variant_compatible_types>`."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"When a generic type parameter is annotated with the ``[MustBeVariant]`` "
+"attribute, the generic type is required to be a Variant-compatible type. For "
+"example, the generic ``Godot.Collections.Array<T>`` type only supports items "
+"of a type that can be converted to Variant."
+msgstr ""
+"När en generisk typparameter har attributet ``[MustBeVariant]`` måste "
+"typargumentet vara Variant-kompatibelt. Den generiska typen "
+"``Godot.Collections.Array<T>`` stöder till exempel bara element av en typ "
+"som kan omvandlas till Variant."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, change the generic type argument to be a "
+"Variant-compatible type or use a different API that doesn't require the "
+"generic type argument to be a Variant-compatible type."
+msgstr ""
+"Välj en Variant-kompatibel typ för det generiska typargumentet eller använd "
+"ett annat API där typargumentet inte behöver vara Variant-kompatibelt."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. API that contains generic type "
+"arguments annotated with the ``[MustBeVariant]`` attribute usually has this "
+"requirement because the values will be passed to the engine, if the type "
+"can't be marshalled it will result in runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. När ett API använder attributet "
+"``[MustBeVariant]`` är det vanligtvis för att värdena ska skickas till "
+"motorn. Om värdet inte kan överföras leder det till fel vid körning."

@@ -1,0 +1,107 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"GD0202: The parameter of the delegate signature of the signal is not "
+"supported"
+msgstr "GD0202: Signaldelegatens parameter har en typ som inte stöds"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0202"
+msgstr "GD0202"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Breaking - If the parameter type is changed"
+msgstr "Brytande om parameterns typ ändras"
+
+msgid "Non-breaking - If the ``[Signal]`` attribute is removed"
+msgstr "Icke-brytande om attributet ``[Signal]`` tas bort"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"An unsupported type is specified for a parameter of a delegate annotated "
+"with the ``[Signal]`` attribute when a :ref:`Variant-compatible type "
+"<c_sharp_variant_compatible_types>` is expected."
+msgstr ""
+"En parameter till en delegat med attributet ``[Signal]`` har en typ som inte "
+"stöds. Här krävs en :ref:`Variant-kompatibel typ "
+"<c_sharp_variant_compatible_types>`."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid ""
+"Every signal parameter must be Variant-compatible so it can be marshalled "
+"when emitting the signal and invoking the callbacks."
+msgstr ""
+"Varje signalparameter måste vara Variant-kompatibel så att värdet kan "
+"överföras när signalen skickas och återanropsfunktionerna anropas."
+
+msgid ""
+"Take a look at the :ref:`C# signals <doc_c_sharp_signals>` documentation for "
+"more information about how to declare and use signals."
+msgstr ""
+"I dokumentationen om :ref:`signaler i C# <doc_c_sharp_signals>` kan du läsa "
+"mer om hur du deklarerar och använder signaler."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid ""
+"To fix a violation of this rule, change the parameter type to be Variant-"
+"compatible or remove the ``[Signal]`` attribute from the delegate. Note that "
+"removing the attribute will mean the signal is not registered."
+msgstr ""
+"Ändra parameterns typ till en Variant-kompatibel typ eller ta bort "
+"attributet ``[Signal]`` från delegaten. Om du tar bort attributet "
+"registreras inte signalen."
+
+msgid ""
+"If the signal doesn't need to interact with Godot, consider using `C# events "
+"<https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/"
+">`_ directly. Pure C# events allow you to use any C# type for its parameters."
+msgstr ""
+"Om signalen inte behöver samverka med Godot kan du använda `C#-händelser "
+"<https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/"
+">`_ direkt. Parametrarna för vanliga C#-händelser kan ha vilken C#-typ som "
+"helst."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Signal delegates with parameters "
+"that can't be marshalled will result in runtime errors when emitting the "
+"signal or invoking the callbacks."
+msgstr ""
+"Låt varningen vara aktiverad. En signaldelegat med parametrar vars värden "
+"inte kan överföras mellan C# och Godot orsakar fel vid körning när signalen "
+"skickas eller återanropsfunktionerna anropas."

@@ -1,0 +1,1672 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Spatial shaders"
+msgstr "Spatiala shaders"
+
+msgid ""
+"Spatial shaders are used for shading 3D objects. They are the most complex "
+"type of shader Godot offers. Spatial shaders are highly configurable with "
+"different render modes and different rendering options (e.g. Subsurface "
+"Scattering, Transmission, Ambient Occlusion, Rim lighting, etc.). Users can "
+"optionally write vertex, fragment, and light processor functions to affect "
+"how objects are drawn."
+msgstr ""
+"Spatiala shaders används för att skugga 3D-objekt. De är den mest komplexa "
+"shader-typen i Godot. Spatiala shaders kan konfigureras i hög grad med olika "
+"renderingslägen och alternativ (till exempel spridning under ytan, "
+"transmission, ocklusion i omgivningen, kantbelysning med mera). Du kan även "
+"skriva egna vertex-, fragment- och ljusprocessorfunktioner som påverkar hur "
+"objekten ritas."
+
+msgid "Render modes"
+msgstr "Renderingslägen"
+
+msgid ""
+"For visual examples of these render modes, see :ref:`Standard Material 3D "
+"and ORM Material 3D<doc_standard_material_3d>`."
+msgstr ""
+"Visuella exempel på dessa renderingslägen finns i :ref:`Standard Material 3D "
+"och ORM Material 3D<doc_standard_material_3d>`."
+
+msgid "Render mode"
+msgstr "Renderingsläge"
+
+msgid "Description"
+msgstr "Beskrivning"
+
+msgid "**blend_mix**"
+msgstr "**blend_mix**"
+
+msgid "Mix blend mode (alpha is transparency), default."
+msgstr ""
+"Blandningsläge som blandar färger (alfa anger genomskinlighet). Standardläge."
+
+msgid "**blend_add**"
+msgstr "**blend_add**"
+
+msgid "Additive blend mode."
+msgstr "Additivt blandningsläge."
+
+msgid "**blend_sub**"
+msgstr "**blend_sub**"
+
+msgid "Subtractive blend mode."
+msgstr "Subtraktivt blandningsläge."
+
+msgid "**blend_mul**"
+msgstr "**blend_mul**"
+
+msgid "Multiplicative blend mode."
+msgstr "Multiplikativt blandningsläge."
+
+msgid "**blend_premul_alpha**"
+msgstr "**blend_premul_alpha**"
+
+msgid ""
+"Premultiplied alpha blend mode (fully transparent = add, fully opaque = mix)."
+msgstr ""
+"Förmultiplicerad alfablandning (helt transparent = add, helt ogenomskinlig = "
+"mix)."
+
+msgid "**depth_draw_opaque**"
+msgstr "**depth_draw_opaque**"
+
+msgid "Only draw depth for opaque geometry (not transparent)."
+msgstr ""
+"Rita endast djup för ogenomskinlig geometri (inte genomskinlig geometri)."
+
+msgid "**depth_draw_always**"
+msgstr "**depth_draw_always**"
+
+msgid "Always draw depth (opaque and transparent)."
+msgstr "Rita alltid djup (för ogenomskinlig och genomskinlig geometri)."
+
+msgid "**depth_draw_never**"
+msgstr "**depth_draw_never**"
+
+msgid "Never draw depth."
+msgstr "Rita aldrig djup."
+
+msgid "**depth_prepass_alpha**"
+msgstr "**depth_prepass_alpha**"
+
+msgid "Do opaque depth pre-pass for transparent geometry."
+msgstr ""
+"Skriv djupet för de ogenomskinliga delarna av genomskinlig geometri i ett "
+"förberedande renderingspass."
+
+msgid "**depth_test_disabled**"
+msgstr "**depth_test_disabled**"
+
+msgid "Disable depth testing."
+msgstr "Inaktivera djupkontroll."
+
+msgid "**depth_test_default**"
+msgstr "**depth_test_default**"
+
+msgid ""
+"Depth test will discard the pixel if it is behind other pixels. In Forward+ "
+"only, the pixel is also discarded if it's at the exact same depth as another "
+"pixel."
+msgstr ""
+"Djupkontrollen tar bort pixeln om den ligger bakom andra pixlar. Endast i "
+"Forward+ tas pixeln även bort om den har exakt samma djupvärde som en annan "
+"pixel."
+
+msgid "**depth_test_inverted**"
+msgstr "**depth_test_inverted**"
+
+msgid ""
+"Depth test will discard the pixel if it is in front of other pixels. Useful "
+"for stencil effects."
+msgstr ""
+"Djupkontrollen tar bort pixeln om den ligger framför andra pixlar. "
+"Användbart för stencil-effekter."
+
+msgid "**sss_mode_skin**"
+msgstr "**sss_mode_skin**"
+
+msgid ""
+"Subsurface Scattering mode for skin (optimizes visuals for human skin, e.g. "
+"boosted red channel)."
+msgstr ""
+"Läget Spridning under ytan för hud (optimerar utseendet för människohud, "
+"till exempel genom att förstärka den röda kanalen)."
+
+msgid "**cull_back**"
+msgstr "**cull_back**"
+
+msgid "Cull back-faces (default)."
+msgstr "Uteslut polygonernas baksidor (standard)."
+
+msgid "**cull_front**"
+msgstr "**cull_front**"
+
+msgid "Cull front-faces."
+msgstr "Uteslut polygonernas framsidor."
+
+msgid "**cull_disabled**"
+msgstr "**cull_disabled**"
+
+msgid "Culling disabled (double sided)."
+msgstr "Ingen ytgallring (båda sidor renderas)."
+
+msgid "**unshaded**"
+msgstr "**unshaded**"
+
+msgid ""
+"Result is just albedo. No lighting/shading happens in material, making it "
+"faster to render."
+msgstr ""
+"Resultatet är bara albedo. Ingen ljussättning eller skuggning sker i "
+"materialet, vilket gör det snabbare att rendera."
+
+msgid "**wireframe**"
+msgstr "**wireframe**"
+
+msgid ""
+"Geometry draws using lines (useful for troubleshooting). When using the "
+"Compatibility renderer, you must call "
+"``RenderingServer.set_debug_generate_wireframes(true)`` *before* the mesh is "
+"loaded for wireframe rendering to work. In the Compatibility renderer, "
+"backface culling is always disabled in wireframe mode, while in the Forward+ "
+"and Mobile renderers, the cull mode is respected."
+msgstr ""
+"Geometrin ritas med linjer (användbart vid felsökning). Om du använder "
+"kompatibilitetsrenderaren måste du anropa "
+"``RenderingServer.set_debug_generate_wireframes(true)`` *innan* nätet läses "
+"in för att trådramsvisning ska fungera. I kompatibilitetsrenderaren är "
+"baksidegallring alltid avstängd i trådramsläget. I renderarna Forward+ och "
+"Mobile följs däremot gallringsläget."
+
+msgid "**debug_shadow_splits**"
+msgstr "**debug_shadow_splits**"
+
+msgid ""
+"Directional shadows are drawn using different colors for each split (useful "
+"for troubleshooting)."
+msgstr ""
+"Riktningsskuggor ritas med olika färger för varje delning (användbart vid "
+"felsökning)."
+
+msgid "**diffuse_burley**"
+msgstr "**diffuse_burley**"
+
+msgid "Burley (Disney PBS) for diffuse (default)."
+msgstr "Burley (Disney PBS) för diffus belysning (standard)."
+
+msgid "**diffuse_lambert**"
+msgstr "**diffuse_lambert**"
+
+msgid "Lambert shading for diffuse."
+msgstr "Lambert-skuggning för diffus belysning."
+
+msgid "**diffuse_lambert_wrap**"
+msgstr "**diffuse_lambert_wrap**"
+
+msgid "Lambert-wrap shading (roughness-dependent) for diffuse."
+msgstr "Lambert-wrap-skuggning (beroende av råhet) för diffus belysning."
+
+msgid "**diffuse_toon**"
+msgstr "**diffuse_toon**"
+
+msgid "Toon shading for diffuse."
+msgstr "Tecknad skuggning för diffus belysning."
+
+msgid "**specular_schlick_ggx**"
+msgstr "**specular_schlick_ggx**"
+
+msgid "Schlick-GGX for direct light specular lobes (default)."
+msgstr "Schlick-GGX för speglande lober från direkt ljus (standard)."
+
+msgid "**specular_toon**"
+msgstr "**specular_toon**"
+
+msgid "Toon for direct light specular lobes."
+msgstr "Toon för speglande lober från direkt ljus."
+
+msgid "**specular_disabled**"
+msgstr "**specular_disabled**"
+
+msgid ""
+"Disable direct light specular lobes. Doesn't affect reflected light (use "
+"``SPECULAR = 0.0`` instead)."
+msgstr ""
+"Stänger av speglande lober från direkt ljus. Påverkar inte reflekterat ljus "
+"(använd ``SPECULAR = 0.0`` i stället)."
+
+msgid "**skip_vertex_transform**"
+msgstr "**skip_vertex_transform**"
+
+msgid ""
+"``VERTEX``, ``NORMAL``, ``TANGENT``, and ``BITANGENT`` need to be "
+"transformed manually in the ``vertex()`` function."
+msgstr ""
+"``VERTEX``, ``NORMAL``, ``TANGENT`` och ``BITANGENT`` måste omvandlas "
+"manuellt i funktionen ``vertex()``."
+
+msgid "**world_vertex_coords**"
+msgstr "**world_vertex_coords**"
+
+msgid ""
+"``VERTEX``, ``NORMAL``, ``TANGENT``, and ``BITANGENT`` are modified in world "
+"space instead of model space."
+msgstr ""
+"``VERTEX``, ``NORMAL``, ``TANGENT`` och ``BITANGENT`` ändras i världsrymden "
+"i stället för modellrymden."
+
+msgid "**ensure_correct_normals**"
+msgstr "**ensure_correct_normals**"
+
+msgid ""
+"Use when non-uniform scale is applied to mesh *(note: currently "
+"unimplemented)*."
+msgstr "Används när nätet har ojämn skala *(obs: ännu inte implementerat)*."
+
+msgid "**shadows_disabled**"
+msgstr "**shadows_disabled**"
+
+msgid ""
+"Disable computing shadows in shader. The shader will not receive shadows, "
+"but can still cast them."
+msgstr ""
+"Stänger av beräkning av skuggor i shadern. Shadern tar då inte emot skuggor "
+"men kan fortfarande kasta dem."
+
+msgid "**ambient_light_disabled**"
+msgstr "**ambient_light_disabled**"
+
+msgid "Disable contribution from ambient light and radiance map."
+msgstr "Inaktivera bidrag från omgivningsljus och strålningskarta."
+
+msgid "**shadow_to_opacity**"
+msgstr "**shadow_to_opacity**"
+
+msgid ""
+"Lighting modifies the alpha so shadowed areas are opaque and non-shadowed "
+"areas are transparent. Useful for overlaying shadows onto a camera feed in "
+"AR."
+msgstr ""
+"Belysningen ändrar alfa så att skuggade områden är ogenomskinliga och "
+"oskuggade områden är transparenta. Detta är användbart för att lägga skuggor "
+"ovanpå en kamerabild i förstärkt verklighet."
+
+msgid "**vertex_lighting**"
+msgstr "**vertex_lighting**"
+
+msgid "Use vertex-based lighting instead of per-pixel lighting."
+msgstr "Använder vertexbaserad belysning i stället för belysning per pixel."
+
+msgid "**particle_trails**"
+msgstr "**particle_trails**"
+
+msgid "Enables the trails when used on particle geometry."
+msgstr "Aktiverar släpspår när det används med partikelgeometri."
+
+msgid "**alpha_to_coverage**"
+msgstr "**alpha_to_coverage**"
+
+msgid ""
+"Alpha antialiasing mode, see `here <https://github.com/godotengine/godot/"
+"pull/40364>`_ for more."
+msgstr ""
+"Läge för alfakantutjämning. Mer information finns `här <https://github.com/"
+"godotengine/godot/pull/40364>`_."
+
+msgid "**alpha_to_coverage_and_one**"
+msgstr "**alpha_to_coverage_and_one**"
+
+msgid "**fog_disabled**"
+msgstr "**fog_disabled**"
+
+msgid ""
+"Disable receiving depth-based or volumetric fog. Useful for ``blend_add`` "
+"materials like particles."
+msgstr ""
+"Inaktivera mottagning av djupbaserad dimma och volymdimma. Användbart för "
+"material med ``blend_add``, till exempel partiklar."
+
+msgid "Stencil modes"
+msgstr "Stencillägen"
+
+msgid ""
+"Stencil support is experimental, use at your own risk. We will try to not "
+"break compatibility as much as possible, but if significant flaws are found "
+"in the API, it may change in the next minor version."
+msgstr ""
+"Stöd för stencil är experimentellt; använd det på egen risk. Vi försöker "
+"undvika att bryta kompatibiliteten, men om allvarliga problem upptäcks i "
+"API:t kan det ändras i nästa mindre versionsuppdatering."
+
+msgid ""
+"Stencil operations are a set of operations that allow writing to an "
+"efficient buffer in an hardware-accelerated manner. This is generally used "
+"to mask in or out parts of the scene."
+msgstr ""
+"Stenciloperationer är en samling operationer som gör det möjligt att skriva "
+"till en effektiv buffert med maskinvaruacceleration. De används oftast för "
+"att maskera bort eller visa delar av scenen."
+
+msgid "Some of the most well-known uses are:"
+msgstr "Några av de mest kända användningsområdena är:"
+
+msgid ""
+"Outlines: Mask out the inner mesh that is being outlined to avoid inner "
+"outlines."
+msgstr ""
+"Konturer: Maskera bort det inre nätet i objektet som får kontur, så att det "
+"inte uppstår inre konturer."
+
+msgid "X-Ray: Display a mesh behind other objects."
+msgstr "Röntgen: visa ett nät bakom andra objekt."
+
+msgid ""
+"Portals: Draw geometry that is normally \"impossible\" (non-Euclidian) by "
+"masking objects."
+msgstr ""
+"Portaler: rita geometri som normalt är ”omöjlig” (icke-euklidisk) genom att "
+"maskera objekt."
+
+msgid ""
+"You can only read from the stencil buffer in the transparent pass. Any "
+"attempt to read in the opaque pass will fail, as it's currently not "
+"supported behavior."
+msgstr ""
+"Du kan bara läsa från stencilbufferten i den transparenta "
+"renderingspasseringen. Försök att läsa i den opaka passeringen misslyckas "
+"eftersom detta för närvarande inte stöds."
+
+msgid ""
+"Note that for compositor effects, the main renderer's stencil buffer can't "
+"be copied to a custom texture."
+msgstr ""
+"Observera att stencilbufferten från huvudrenderaren inte kan kopieras till "
+"en anpassad textur som används av kompositorn."
+
+msgid "Stencil mode"
+msgstr "Stencilläge"
+
+msgid "**read**"
+msgstr "**läs**"
+
+msgid "Read from the stencil buffer."
+msgstr "Läs från stencilbufferten."
+
+msgid "**write**"
+msgstr "**skriv**"
+
+msgid "Write reference value to the stencil buffer."
+msgstr "Skriv referensvärdet till stencilbufferten."
+
+msgid "**write_if_depth_fail**"
+msgstr "**skriv_vid_djupfel**"
+
+msgid "Write reference value to the stencil buffer if the depth test fails."
+msgstr ""
+"Skriv referensvärdet till stencilbufferten om djupkontrollen misslyckas."
+
+msgid "**compare_always**"
+msgstr "**jämför_alltid**"
+
+msgid "Always pass stencil test."
+msgstr "Stenciltestet godkänns alltid."
+
+msgid "**compare_equal**"
+msgstr "**jämför_lika**"
+
+msgid ""
+"Pass stencil test if the reference value is equal to the stencil buffer "
+"value."
+msgstr ""
+"Godkänn stenciltestet om referensvärdet är lika med värdet i "
+"stencilbufferten."
+
+msgid "**compare_not_equal**"
+msgstr "**jämför_olika**"
+
+msgid ""
+"Pass stencil test if the reference value is not equal to the stencil buffer "
+"value."
+msgstr ""
+"Godkänn stenciltestet om referensvärdet skiljer sig från värdet i "
+"stencilbufferten."
+
+msgid "**compare_less**"
+msgstr "**jämför_mindre**"
+
+msgid ""
+"Pass stencil test if the reference value is less than the stencil buffer "
+"value."
+msgstr ""
+"Godkänn stenciltestet om referensvärdet är mindre än värdet i "
+"stencilbufferten."
+
+msgid "**compare_less_or_equal**"
+msgstr "**jämför_mindre_eller_lika**"
+
+msgid ""
+"Pass stencil test if the reference value is less than or equal to the "
+"stencil buffer value."
+msgstr ""
+"Godkänn stenciltestet om referensvärdet är mindre än eller lika med värdet i "
+"stencilbufferten."
+
+msgid "**compare_greater**"
+msgstr "**jämför_större**"
+
+msgid ""
+"Pass stencil test if the reference value is greater than the stencil buffer "
+"value."
+msgstr ""
+"Godkänn stenciltestet om referensvärdet är större än värdet i "
+"stencilbufferten."
+
+msgid "**compare_greater_or_equal**"
+msgstr "**jämför_större_eller_lika**"
+
+msgid ""
+"Pass stencil test if the reference value is greater than or equal to the "
+"stencil buffer value."
+msgstr ""
+"Godkänn stenciltestet om referensvärdet är större än eller lika med värdet i "
+"stencilbufferten."
+
+msgid "Built-ins"
+msgstr "Inbyggda variabler"
+
+msgid ""
+"Values marked as ``in`` are read-only. Values marked as ``out`` can "
+"optionally be written to and will not necessarily contain sensible values. "
+"Values marked as ``inout`` provide a sensible default value, and can "
+"optionally be written to. Samplers cannot be written to so they are not "
+"marked."
+msgstr ""
+"Värden markerade med ``in`` är skrivskyddade. Värden markerade med ``out`` "
+"kan valfritt skrivas till och innehåller inte nödvändigtvis användbara "
+"värden. Värden markerade med ``inout`` har ett användbart standardvärde och "
+"kan valfritt skrivas till. Samplare kan inte skrivas till och är därför inte "
+"markerade."
+
+msgid ""
+"Not all built-ins are available in all processing functions. To access a "
+"vertex built-in from the ``fragment()`` function, you can use "
+"a :ref:`varying <doc_shading_language_varyings>`. The same applies for "
+"accessing fragment built-ins from the ``light()`` function."
+msgstr ""
+"Alla inbyggda variabler är inte tillgängliga i alla bearbetningsfunktioner. "
+"För att komma åt en inbyggd vertexvariabel från funktionen ``fragment()`` "
+"kan du använda en :ref:`varying <doc_shading_language_varyings>`. Detsamma "
+"gäller för åtkomst till inbyggda fragmentvariabler från funktionen "
+"``light()``."
+
+msgid "Global built-ins"
+msgstr "Globala inbyggda variabler"
+
+msgid ""
+"Global built-ins are available everywhere, including in custom functions."
+msgstr ""
+"Globala inbyggda variabler är tillgängliga överallt, även i egna funktioner."
+
+msgid "Built-in"
+msgstr "Inbyggt"
+
+msgid "in float **TIME**"
+msgstr "in float **TIME**"
+
+msgid ""
+"Global time since the engine has started, in seconds. It repeats after every "
+"``3,600`` seconds (which can be changed with "
+"the :ref:`rollover<class_ProjectSettings_property_rendering/limits/time/"
+"time_rollover_secs>` setting). It's affected "
+"by :ref:`time_scale<class_Engine_property_time_scale>` but not by pausing. "
+"If you need a ``TIME`` variable that is not affected by time scale, add your "
+"own :ref:`global shader uniform<doc_shading_language_global_uniforms>` and "
+"update it each frame."
+msgstr ""
+"Global tid i sekunder sedan motorn startades. Den börjar om efter varje ``3 "
+"600`` sekunder, vilket kan ändras med "
+"inställningen :ref:`rollover<class_ProjectSettings_property_rendering/limits/"
+"time/time_rollover_secs>`. Tiden påverkas "
+"av :ref:`time_scale<class_Engine_property_time_scale>`, men inte av "
+"pausning. Om du behöver en ``TIME``-variabel som inte påverkas av tidsskalan "
+"kan du lägga till en egen :ref:`global shader "
+"uniform<doc_shading_language_global_shader_uniforms>`."
+
+msgid "in float **PI**"
+msgstr "in float **PI**"
+
+msgid ""
+"A ``PI`` constant (``3.141592``). The ratio of a circle's circumference to "
+"its diameter and the number of radians in a half turn."
+msgstr ""
+"En konstant ``PI`` (``3.141592``). Förhållandet mellan en cirkels omkrets "
+"och diameter, samt antalet radianer i ett halvt varv."
+
+msgid "in float **TAU**"
+msgstr "in float **TAU**"
+
+msgid ""
+"A ``TAU`` constant (``6.283185``). Equivalent to ``PI * 2`` and the number "
+"of radians in a full turn."
+msgstr ""
+"En konstant ``TAU`` (``6.283185``), motsvarande ``PI * 2`` och antalet "
+"radianer i ett helt varv."
+
+msgid "in float **E**"
+msgstr "in float **E**"
+
+msgid ""
+"An ``E`` constant (``2.718281``). Euler's number, the base of the natural "
+"logarithm."
+msgstr ""
+"En konstant ``E`` (``2.718281``): Eulers tal, basen för den naturliga "
+"logaritmen."
+
+msgid "in bool **OUTPUT_IS_SRGB**"
+msgstr "in bool **OUTPUT_IS_SRGB**"
+
+msgid ""
+"``true`` when output is in sRGB color space (this is ``true`` in the "
+"Compatibility renderer, ``false`` in Forward+ and Mobile)."
+msgstr ""
+"``true`` om utdata använder färgrymden sRGB (``true`` i renderaren "
+"Compatibility och ``false`` i Forward+ och Mobile)."
+
+msgid "in float **CLIP_SPACE_FAR**"
+msgstr "in float **CLIP_SPACE_FAR**"
+
+msgid ""
+"Clip space far ``z`` value. In the Forward+ or Mobile renderers, it's "
+"``0.0``. In the Compatibility renderer, it's ``-1.0``."
+msgstr ""
+"Fjärrvärdet för ``z`` i klipprymden. I renderarna Forward+ och Mobile är det "
+"``0.0``. I renderaren Compatibility är det ``-1.0``."
+
+msgid "in bool **IS_MULTIVIEW**"
+msgstr "in bool **IS_MULTIVIEW**"
+
+msgid ""
+"``true`` when output is stereoscopic (XR), ``false`` when output is "
+"monoscopic."
+msgstr ""
+"``true`` om utdata är stereoskopiska (XR), annars ``false`` om de är "
+"monokulära."
+
+msgid "in bool **IN_SHADOW_PASS**"
+msgstr "in bool **IN_SHADOW_PASS**"
+
+msgid ""
+"``true`` when the shader is being rendered in a shadow mapping pass, "
+"``false`` otherwise. This can be used to render objects differently in "
+"shadow maps compared to their regular rendering."
+msgstr ""
+"``true`` om shadern renderas i en skuggpassering, annars ``false``. Detta "
+"kan användas för att rendera objekt olika i skuggkartor jämfört med den "
+"vanliga renderingen."
+
+msgid "Vertex built-ins"
+msgstr "Inbyggda vertexvariabler"
+
+msgid ""
+"Vertex data (``VERTEX``, ``NORMAL``, ``TANGENT``, and ``BITANGENT``) are "
+"presented in model space (also called local space). If not written to, these "
+"values will not be modified and be passed through as they came, then "
+"transformed into view space to be used in ``fragment()``."
+msgstr ""
+"Vertexdata (``VERTEX``, ``NORMAL``, ``TANGENT`` och ``BITANGENT``) anges i "
+"modellrymden (även kallad lokalrymden). Om värdena inte skrivs till ändras "
+"de inte, utan skickas vidare som de är och omvandlas sedan till vyrymden för "
+"användning i ``fragment()``."
+
+msgid ""
+"They can optionally be presented in world space by using the "
+"``world_vertex_coords`` render mode."
+msgstr ""
+"De kan vid behov anges i världsrymden med renderingsläget "
+"``world_vertex_coords``."
+
+msgid ""
+"Users can disable the built-in modelview transform (projection will still "
+"happen later) and do it manually with the following code:"
+msgstr ""
+"Användare kan inaktivera den inbyggda modelview-transformeringen "
+"(projektionen sker ändå senare) och utföra den manuellt med följande kod:"
+
+msgid ""
+"Other built-ins, such as ``UV``, ``UV2``, and ``COLOR``, are also passed "
+"through to the ``fragment()`` function if not modified."
+msgstr ""
+"Andra inbyggda variabler, såsom ``UV``, ``UV2`` och ``COLOR``, skickas också "
+"vidare till funktionen ``fragment()`` om de inte ändras."
+
+msgid ""
+"Users can override the modelview and projection transforms using the "
+"``POSITION`` built-in. If ``POSITION`` is written to anywhere in the shader, "
+"it will always be used, so the user becomes responsible for ensuring that it "
+"always has an acceptable value. When ``POSITION`` is used, the value from "
+"``VERTEX`` is ignored and projection does not happen. However, the value "
+"passed to the fragment shader still comes from ``VERTEX``."
+msgstr ""
+"Användaren kan åsidosätta modellvy- och projektionsomvandlingarna med den "
+"inbyggda variabeln ``POSITION``. Om ``POSITION`` tilldelas ett värde "
+"någonstans i shadern används det alltid. Då ansvarar användaren för att "
+"värdet alltid är godtagbart. När ``POSITION`` används ignoreras värdet från "
+"``VERTEX`` och ingen projektion utförs. Värdet som skickas till "
+"fragmentshadern kommer dock fortfarande från ``VERTEX``."
+
+msgid ""
+"For instancing, the ``INSTANCE_CUSTOM`` variable contains the instance "
+"custom data. When using particles, this information is usually:"
+msgstr ""
+"Vid instansiering innehåller variabeln ``INSTANCE_CUSTOM`` instansens "
+"anpassade data. För partiklar brukar dessa data vara:"
+
+msgid "**x**: Current rotation angle in radians."
+msgstr "**x**: aktuell rotationsvinkel i radianer."
+
+msgid "**z**: Current animation frame."
+msgstr "**z**: aktuellt animationsbildrutenummer."
+
+msgid "**y / w** (division): Lifetime fraction from ``0.0`` to ``1.0``."
+msgstr "**y / w** (division): livstidsandel från ``0.0`` till ``1.0``."
+
+msgid ""
+"This allows you to easily adjust the shader to a particle system using "
+"default particle material. When writing a custom particle shader, this value "
+"can be used as desired."
+msgstr ""
+"Detta gör det enkelt att anpassa shadern till ett partikelsystem som "
+"använder standardmaterialet för partiklar. När du skriver en anpassad shader "
+"för partiklar kan värdet användas efter behov."
+
+msgid "in vec2 **VIEWPORT_SIZE**"
+msgstr "in vec2 **VIEWPORT_SIZE**"
+
+msgid "Size of viewport (in pixels)."
+msgstr "Visningsområdets storlek i bildpunkter."
+
+msgid "in mat4 **VIEW_MATRIX**"
+msgstr "in mat4 **VIEW_MATRIX**"
+
+msgid "World space to view space transform."
+msgstr "Transformering från världsrymd till vyrymd."
+
+msgid "in mat4 **INV_VIEW_MATRIX**"
+msgstr "in mat4 **INV_VIEW_MATRIX**"
+
+msgid "View space to world space transform."
+msgstr "Transformering från vyrymd till världsrymd."
+
+msgid "in mat4 **MAIN_CAM_INV_VIEW_MATRIX**"
+msgstr "in mat4 **MAIN_CAM_INV_VIEW_MATRIX**"
+
+msgid ""
+"View space to world space transform of the camera used to draw the current "
+"viewport."
+msgstr ""
+"Omvandling från vyrymden till världsrymden för kameran som används för att "
+"rita den aktuella visningsytan."
+
+msgid "in mat4 **INV_PROJECTION_MATRIX**"
+msgstr "in mat4 **INV_PROJECTION_MATRIX**"
+
+msgid "Clip space to view space transform."
+msgstr "Transformering från klipprymd till vyrymd."
+
+msgid "in vec3 **NODE_POSITION_WORLD**"
+msgstr "in vec3 **NODE_POSITION_WORLD**"
+
+msgid "Node position, in world space."
+msgstr "Nodens position i världsrymden."
+
+msgid "in vec3 **NODE_POSITION_VIEW**"
+msgstr "in vec3 **NODE_POSITION_VIEW**"
+
+msgid "Node position, in view space."
+msgstr "Nodens position i vyrymden."
+
+msgid "in vec3 **CAMERA_POSITION_WORLD**"
+msgstr "in vec3 **CAMERA_POSITION_WORLD**"
+
+msgid ""
+"Camera position, in world space. Represents the midpoint of the two eyes "
+"when in multiview/stereo rendering."
+msgstr ""
+"Kamerans position i världsrymden. Vid flervy- eller stereorendering "
+"motsvarar den mittpunkten mellan ögonen."
+
+msgid "in vec3 **CAMERA_DIRECTION_WORLD**"
+msgstr "in vec3 **CAMERA_DIRECTION_WORLD**"
+
+msgid "Camera direction, in world space."
+msgstr "Kamerans riktning i världsrymden."
+
+msgid "in uint **CAMERA_VISIBLE_LAYERS**"
+msgstr "in uint **CAMERA_VISIBLE_LAYERS**"
+
+msgid "Cull layers of the camera rendering the current pass."
+msgstr ""
+"Kamerans lager för objekturval vid rendering av den aktuella passeringen."
+
+msgid "in int **INSTANCE_ID**"
+msgstr "in int **INSTANCE_ID**"
+
+msgid "Instance ID for instancing."
+msgstr "Instans-ID för instansiering."
+
+msgid "in vec4 **INSTANCE_CUSTOM**"
+msgstr "in vec4 **INSTANCE_CUSTOM**"
+
+msgid "Instance custom data (for particles, mostly)."
+msgstr "Anpassade instansdata (främst för partiklar)."
+
+msgid "in int **VIEW_INDEX**"
+msgstr "in int **VIEW_INDEX**"
+
+msgid ""
+"The view that we are rendering. ``VIEW_MONO_LEFT`` (``0``) for Mono (not "
+"multiview) or left eye, ``VIEW_RIGHT`` (``1``) for right eye."
+msgstr ""
+"Vyn som renderas. ``VIEW_MONO_LEFT`` (``0``) används för mono (utan flervy) "
+"eller vänster öga. ``VIEW_RIGHT`` (``1``) används för höger öga."
+
+msgid "in int **VIEW_MONO_LEFT**"
+msgstr "in int **VIEW_MONO_LEFT**"
+
+msgid "Constant for Mono or left eye, always ``0``."
+msgstr "Konstant för mono eller vänster öga, alltid ``0``."
+
+msgid "in int **VIEW_RIGHT**"
+msgstr "in int **VIEW_RIGHT**"
+
+msgid "Constant for right eye, always ``1``."
+msgstr "Konstant för höger öga, alltid ``1``."
+
+msgid "in vec3 **EYE_OFFSET**"
+msgstr "in vec3 **EYE_OFFSET**"
+
+msgid ""
+"Position offset for the eye being rendered, in view space. Only applicable "
+"for multiview rendering."
+msgstr ""
+"Positionsförskjutning för ögat som renderas, i vyrymden. Gäller endast vid "
+"flervyrendering."
+
+msgid "inout vec3 **VERTEX**"
+msgstr "inout vec3 **VERTEX**"
+
+msgid ""
+"Position of the vertex, in model space. In world space if "
+"``world_vertex_coords`` is used."
+msgstr ""
+"Vertexens position i modellrymden. I världsrymden om ``world_vertex_coords`` "
+"används."
+
+msgid "in int **VERTEX_ID**"
+msgstr "in int **VERTEX_ID**"
+
+msgid "The index of the current vertex in the vertex buffer."
+msgstr "Index för den aktuella vertexen i vertexbufferten."
+
+msgid "inout vec3 **NORMAL**"
+msgstr "inout vec3 **NORMAL**"
+
+msgid ""
+"Normal in model space. In world space if ``world_vertex_coords`` is used."
+msgstr ""
+"Normal i modellrymden. I världsrymden om ``world_vertex_coords`` används."
+
+msgid "inout vec3 **TANGENT**"
+msgstr "inout vec3 **TANGENT**"
+
+msgid ""
+"Tangent in model space. In world space if ``world_vertex_coords`` is used."
+msgstr ""
+"Tangent i modellrymden. I världsrymden om ``world_vertex_coords`` används."
+
+msgid "inout vec3 **BINORMAL**"
+msgstr "inout vec3 **BINORMAL**"
+
+msgid ""
+"Binormal in model space. In world space if ``world_vertex_coords`` is used."
+msgstr ""
+"Binormal i modellrymden. I världsrymden om ``world_vertex_coords`` används."
+
+msgid "out vec4 **POSITION**"
+msgstr "out vec4 **POSITION**"
+
+msgid ""
+"If written to on any branch, overrides final vertex position in clip space."
+msgstr ""
+"Om värdet skrivs i någon gren åsidosätter det vertexens slutliga position i "
+"klipprymden."
+
+msgid "inout vec2 **UV**"
+msgstr "inout vec2 **UV**"
+
+msgid "UV main channel."
+msgstr "Huvudkanal för UV."
+
+msgid "inout vec2 **UV2**"
+msgstr "inout vec2 **UV2**"
+
+msgid "UV secondary channel."
+msgstr "Sekundärkanal för UV."
+
+msgid "inout vec4 **COLOR**"
+msgstr "inout vec4 **COLOR**"
+
+msgid ""
+"Color from vertices. Limited to values between ``0.0`` and ``1.0`` for each "
+"channel and 8 bits per channel precision (256 possible levels). Alpha "
+"channel is supported. Values outside the allowed range are clamped, and "
+"values may be rounded due to precision limitations. Use ``CUSTOM0``-"
+"``CUSTOM3`` to pass data with more precision if needed."
+msgstr ""
+"Färg från vertexar. Varje kanal är begränsad till värden mellan ``0.0`` och "
+"``1.0`` med 8 bitars precision per kanal (256 möjliga nivåer). Alfakanalen "
+"stöds. Värden utanför det tillåtna intervallet klampas, och på grund av "
+"precisionsbegränsningar kan värden avrundas. Använd ``CUSTOM0``–``CUSTOM3`` "
+"för att skicka data med högre precision vid behov."
+
+msgid "out float **ROUGHNESS**"
+msgstr "out float **ROUGHNESS**"
+
+msgid "Roughness for vertex lighting."
+msgstr "Strävhet för vertexbelysning."
+
+msgid "inout float **POINT_SIZE**"
+msgstr "inout float **POINT_SIZE**"
+
+msgid "Point size for point rendering."
+msgstr "Punktstorlek för punktrendering."
+
+msgid "inout mat4 **MODELVIEW_MATRIX**"
+msgstr "inout mat4 **MODELVIEW_MATRIX**"
+
+msgid "Model/local space to view space transform (use if possible)."
+msgstr "Omvandling från modell-/lokalrymden till vyrymden (använd om möjligt)."
+
+msgid "inout mat3 **MODELVIEW_NORMAL_MATRIX**"
+msgstr "inout mat3 **MODELVIEW_NORMAL_MATRIX**"
+
+msgid "in mat4 **MODEL_MATRIX**"
+msgstr "in mat4 **MODEL_MATRIX**"
+
+msgid "Model/local space to world space transform."
+msgstr "Omvandling från modell-/lokalrymden till världsrymden."
+
+msgid "in mat3 **MODEL_NORMAL_MATRIX**"
+msgstr "in mat3 **MODEL_NORMAL_MATRIX**"
+
+msgid "inout mat4 **PROJECTION_MATRIX**"
+msgstr "inout mat4 **PROJECTION_MATRIX**"
+
+msgid "View space to clip space transform."
+msgstr "Transformering från vyrymd till klipprymd."
+
+msgid "in uvec4 **BONE_INDICES**"
+msgstr "in uvec4 **BONE_INDICES**"
+
+msgid "in vec4 **BONE_WEIGHTS**"
+msgstr "in vec4 **BONE_WEIGHTS**"
+
+msgid "in vec4 **CUSTOM0**"
+msgstr "in vec4 **CUSTOM0**"
+
+msgid ""
+"Custom value from vertex primitive. When using extra UVs, ``xy`` is UV3 and "
+"``zw`` is UV4."
+msgstr ""
+"Anpassat värde från vertexprimitiven. När extra UV-koordinater används är "
+"``xy`` UV3 och ``zw`` UV4."
+
+msgid "in vec4 **CUSTOM1**"
+msgstr "in vec4 **CUSTOM1**"
+
+msgid ""
+"Custom value from vertex primitive. When using extra UVs, ``xy`` is UV5 and "
+"``zw`` is UV6."
+msgstr ""
+"Anpassat värde från vertexprimitiven. När extra UV-koordinater används är "
+"``xy`` UV5 och ``zw`` UV6."
+
+msgid "in vec4 **CUSTOM2**"
+msgstr "in vec4 **CUSTOM2**"
+
+msgid ""
+"Custom value from vertex primitive. When using extra UVs, ``xy`` is UV7 and "
+"``zw`` is UV8."
+msgstr ""
+"Anpassat värde från vertexprimitiven. När extra UV-koordinater används är "
+"``xy`` UV7 och ``zw`` UV8."
+
+msgid "in vec4 **CUSTOM3**"
+msgstr "in vec4 **CUSTOM3**"
+
+msgid "Custom value from vertex primitive."
+msgstr "Anpassat värde från vertexprimitiven."
+
+msgid "out float **Z_CLIP_SCALE**"
+msgstr "out float **Z_CLIP_SCALE**"
+
+msgid ""
+"If written to on any branch, scales the vertex towards the camera to avoid "
+"clipping into things like walls. Lighting and shadows will continue to work "
+"correctly when this is written to, but screen-space effects like SSAO and "
+"SSR may break with lower scales. Try to keep this value as close to ``1.0`` "
+"as possible."
+msgstr ""
+"Om värdet skrivs i någon gren skalas vertexen mot kameran så att den inte "
+"klipps mot exempelvis väggar. Belysning och skuggor fortsätter att fungera "
+"korrekt, men skärmrymdseffekter som SSAO och SSR kan sluta fungera vid lägre "
+"skalvärden. Försök hålla värdet så nära ``1.0`` som möjligt."
+
+msgid ""
+"``MODELVIEW_MATRIX`` combines both the ``MODEL_MATRIX`` and ``VIEW_MATRIX`` "
+"and is better suited when floating point issues may arise. For example, if "
+"the object is very far away from the world origin, you may run into floating "
+"point issues when using the separated ``MODEL_MATRIX`` and ``VIEW_MATRIX``."
+msgstr ""
+"``MODELVIEW_MATRIX`` kombinerar både ``MODEL_MATRIX`` och ``VIEW_MATRIX`` "
+"och är bättre lämpad när flyttalsproblem kan uppstå. Om objektet till "
+"exempel befinner sig mycket långt från världsorigo kan separata "
+"``MODEL_MATRIX`` och ``VIEW_MATRIX`` ge flyttalsproblem."
+
+msgid ""
+"``INV_VIEW_MATRIX`` is the matrix used for rendering the object in that "
+"pass, unlike ``MAIN_CAM_INV_VIEW_MATRIX``, which is the matrix of the camera "
+"in the scene. In the shadow pass, ``INV_VIEW_MATRIX``'s view is based on the "
+"camera that is located at the position of the light."
+msgstr ""
+"``INV_VIEW_MATRIX`` är matrisen som används för att rendera objektet i den "
+"passeringen. ``MAIN_CAM_INV_VIEW_MATRIX`` är däremot matrisen för kameran i "
+"scenen. I skuggpasseringen baseras ``INV_VIEW_MATRIX`` på kameran vid "
+"ljuskällans position."
+
+msgid "Fragment built-ins"
+msgstr "Inbyggda fragmentvariabler"
+
+msgid ""
+"The default use of a Godot fragment processor function is to set up the "
+"material properties of your object and to let the built-in renderer handle "
+"the final shading. However, you are not required to use all these "
+"properties, and if you don't write to them, Godot will optimize away the "
+"corresponding functionality."
+msgstr ""
+"Som standard används en Godot-fragmentprocessor för att ange objektets "
+"materialegenskaper och låta den inbyggda renderaren hantera den slutliga "
+"skuggningen. Du behöver dock inte använda alla egenskaper. Om du inte "
+"skriver till dem optimerar Godot bort motsvarande funktionalitet."
+
+msgid "in vec4 **FRAGCOORD**"
+msgstr "in vec4 **FRAGCOORD**"
+
+msgid ""
+"Coordinate of pixel center in screen space. ``xy`` specifies position in "
+"window. Upper-left of the viewport is the origin, ``(0.0, 0.0)``. Bottom-"
+"right of the viewport is ``VIEWPORT_SIZE``. ``z`` specifies fragment depth. "
+"It is also used as the output value for the fragment depth unless ``DEPTH`` "
+"is written to."
+msgstr ""
+"Koordinaten för pixelns mittpunkt i skärmrymden. ``xy`` anger positionen i "
+"fönstret. Vyportens övre vänstra hörn är origo, ``(0.0, 0.0)``. Det nedre "
+"högra hörnet är ``VIEWPORT_SIZE``. ``z`` anger fragmentets djup. Det används "
+"också som utdatavärde för fragmentdjupet om inget värde skrivs till "
+"``DEPTH``."
+
+msgid "in bool **FRONT_FACING**"
+msgstr "in bool **FRONT_FACING**"
+
+msgid "``true`` if current face is front facing, ``false`` otherwise."
+msgstr "``true`` om den aktuella sidan är vänd framåt, annars ``false``."
+
+msgid "in vec3 **VIEW**"
+msgstr "in vec3 **VIEW**"
+
+msgid ""
+"Normalized vector from fragment position to camera (in view space). This is "
+"the same for both perspective and orthogonal cameras."
+msgstr ""
+"Normaliserad vektor från fragmentets position till kameran (i vyrymden). Den "
+"är densamma för både perspektiviska och ortogonala kameror."
+
+msgid "in vec2 **UV**"
+msgstr "in vec2 **UV**"
+
+msgid "UV that comes from the ``vertex()`` function."
+msgstr "UV-koordinater från funktionen ``vertex()``."
+
+msgid "in vec2 **UV2**"
+msgstr "in vec2 **UV2**"
+
+msgid "UV2 that comes from the ``vertex()`` function."
+msgstr "UV2-koordinater från funktionen ``vertex()``."
+
+msgid "in vec4 **COLOR**"
+msgstr "in vec4 **COLOR**"
+
+msgid "COLOR that comes from the ``vertex()`` function."
+msgstr "Färgen ``COLOR`` från funktionen ``vertex()``."
+
+msgid "in vec2 **POINT_COORD**"
+msgstr "in vec2 **POINT_COORD**"
+
+msgid "Point coordinate for drawing points with ``POINT_SIZE``."
+msgstr "Punktkoordinat för ritning av punkter med ``POINT_SIZE``."
+
+msgid ""
+"Model/local space to world space transform for normals. This is the same as "
+"``MODEL_MATRIX`` by default unless the object is scaled non-uniformly, in "
+"which case this is set to ``transpose(inverse(mat3(MODEL_MATRIX)))``."
+msgstr ""
+"Omvandling från modell-/lokalrymden till världsrymden för normaler. Som "
+"standard är den densamma som ``MODEL_MATRIX``, förutom när objektet skalas "
+"olikformigt. Då sätts den till ``transpose(inverse(mat3(MODEL_MATRIX)))``."
+
+msgid "in mat4 **PROJECTION_MATRIX**"
+msgstr "in mat4 **PROJECTION_MATRIX**"
+
+msgid "in vec3 **VERTEX**"
+msgstr "in vec3 **VERTEX**"
+
+msgid ""
+"Position of the fragment (pixel), in view space. It is the ``VERTEX`` value "
+"from ``vertex()`` interpolated between the face's vertices and transformed "
+"into view space. If ``skip_vertex_transform`` is enabled, it may not be in "
+"view space."
+msgstr ""
+"Fragmentets (pixelns) position i vyrymden. Det är värdet för ``VERTEX`` från "
+"``vertex()``, interpolerat mellan ytans vertexar och omvandlat till "
+"vyrymden. Om ``skip_vertex_transform`` är aktiverat behöver positionen inte "
+"vara i vyrymden."
+
+msgid "inout vec3 **LIGHT_VERTEX**"
+msgstr "inout vec3 **LIGHT_VERTEX**"
+
+msgid ""
+"A writable version of ``VERTEX`` that can be used to alter light and "
+"shadows. Writing to this will not change the position of the fragment."
+msgstr ""
+"En skrivbar version av ``VERTEX`` som kan användas för att ändra ljus och "
+"skuggor. Om värdet skrivs till ändras inte fragmentets position."
+
+msgid ""
+"The view that we are rendering. Used to distinguish between views in "
+"multiview/stereo rendering. ``VIEW_MONO_LEFT`` (``0``) for Mono (not "
+"multiview) or left eye, ``VIEW_RIGHT`` (``1``) for right eye."
+msgstr ""
+"Vyn som renderas. Används för att skilja mellan vyer vid flervy- eller "
+"stereorendering. ``VIEW_MONO_LEFT`` (``0``) används för mono (utan flervy) "
+"eller vänster öga. ``VIEW_RIGHT`` (``1``) används för höger öga."
+
+msgid "sampler2D **SCREEN_TEXTURE**"
+msgstr "sampler2D **SCREEN_TEXTURE**"
+
+msgid ""
+"Removed in Godot 4. Use a ``sampler2D`` with ``hint_screen_texture`` instead."
+msgstr ""
+"Borttagen i Godot 4. Använd i stället en ``sampler2D`` med "
+"``hint_screen_texture``."
+
+msgid "in vec2 **SCREEN_UV**"
+msgstr "in vec2 **SCREEN_UV**"
+
+msgid "Screen UV coordinate for the current pixel."
+msgstr "Skärm-UV-koordinat för den aktuella pixeln."
+
+msgid "sampler2D **DEPTH_TEXTURE**"
+msgstr "sampler2D **DEPTH_TEXTURE**"
+
+msgid ""
+"Removed in Godot 4. Use a ``sampler2D`` with ``hint_depth_texture`` instead."
+msgstr ""
+"Borttagen i Godot 4. Använd i stället en ``sampler2D`` med "
+"``hint_depth_texture``."
+
+msgid "out float **DEPTH**"
+msgstr "out float **DEPTH**"
+
+msgid ""
+"Custom depth value (range ``[0.0, 1.0]``). If ``DEPTH`` is written to in any "
+"shader branch, then you are responsible for setting ``DEPTH`` for **all** "
+"other branches. Otherwise, the graphics API will leave them uninitialized."
+msgstr ""
+"Anpassat djupvärde (intervallet ``[0.0, 1.0]``). Om ``DEPTH`` tilldelas ett "
+"värde i någon shadergren ansvarar du för att tilldela ``DEPTH`` i alla andra "
+"grenar. Annars lämnar grafik-API:t värdena oinitierade."
+
+msgid ""
+"Normal that comes from the ``vertex()`` function, in view space. If "
+"``skip_vertex_transform`` is enabled, it may not be in view space."
+msgstr ""
+"Normal från funktionen ``vertex()``, i vyrymden. Om "
+"``skip_vertex_transform`` är aktiverat behöver den inte vara i vyrymden."
+
+msgid ""
+"Tangent that comes from the ``vertex()`` function, in view space. If "
+"``skip_vertex_transform`` is enabled, it may not be in view space."
+msgstr ""
+"Tangent från funktionen ``vertex()``, i vyrymden. Om "
+"``skip_vertex_transform`` är aktiverat behöver den inte vara i vyrymden."
+
+msgid ""
+"Binormal that comes from the ``vertex()`` function, in view space. If "
+"``skip_vertex_transform`` is enabled, it may not be in view space."
+msgstr ""
+"Binormal från funktionen ``vertex()``, i vyrymden. Om "
+"``skip_vertex_transform`` är aktiverat behöver den inte vara i vyrymden."
+
+msgid "out vec3 **NORMAL_MAP**"
+msgstr "out vec3 **NORMAL_MAP**"
+
+msgid ""
+"Set normal here in tangent space if reading normal from a texture instead of "
+"``NORMAL``. The blue channel is ignored, as it's reconstructed in the engine "
+"instead. This allows normal maps with :abbr:`RGTC (Red-Green Texture "
+"Compression)` compression to work."
+msgstr ""
+"Ange normalen här i tangentrymden om den läses från en textur i stället för "
+"från ``NORMAL``. Den blå kanalen ignoreras eftersom den återskapas i motorn. "
+"Då fungerar även normalmappar med komprimeringen :abbr:`RGTC (Red-Green "
+"Texture Compression)`."
+
+msgid "out float **NORMAL_MAP_DEPTH**"
+msgstr "out float **NORMAL_MAP_DEPTH**"
+
+msgid "Depth from ``NORMAL_MAP``. Defaults to ``1.0``."
+msgstr "Djup från ``NORMAL_MAP``. Standardvärdet är ``1.0``."
+
+msgid "out vec3 **BENT_NORMAL_MAP**"
+msgstr "out vec3 **BENT_NORMAL_MAP**"
+
+msgid ""
+"Set bent normal map here in tangent space to enable :ref:`bent normals "
+"<doc_standard_material_3d_bent_normal_map>`. This is used to improve "
+"specular occlusion, and requires a specially authored bent normal map. The "
+"blue channel is ignored, as it's reconstructed in the engine instead. This "
+"allows bent normal maps with :abbr:`RGTC (Red-Green Texture Compression)` "
+"compression to work."
+msgstr ""
+"Ange den böjda normalmappen här i tangentrymden för att aktivera :ref:`bent "
+"normals <doc_standard_material_3d_bent_normal_map>`. Den används för att "
+"förbättra spekulär ocklusion och kräver en särskilt skapad böjd normalmapp. "
+"Den blå kanalen ignoreras eftersom den återskapas i motorn. Då fungerar även "
+"böjda normalmappar med komprimeringen :abbr:`RGTC (Red-Green Texture "
+"Compression)`."
+
+msgid "out vec3 **ALBEDO**"
+msgstr "out vec3 **ALBEDO**"
+
+msgid "Albedo (default white). Base color."
+msgstr "Albedo (standardvärdet är vit). Grundfärg."
+
+msgid "out float **ALPHA**"
+msgstr "out float **ALPHA**"
+
+msgid ""
+"Alpha (range ``[0.0, 1.0]``). If read from or written to, the material will "
+"go to the transparent pipeline."
+msgstr ""
+"Alfa (intervallet ``[0.0, 1.0]``). Om värdet läses eller skrivs går "
+"materialet över till den transparenta renderingskedjan."
+
+msgid "out float **ALPHA_SCISSOR_THRESHOLD**"
+msgstr "out float **ALPHA_SCISSOR_THRESHOLD**"
+
+msgid ""
+"If written to on any branch, values below a certain amount of alpha are "
+"discarded."
+msgstr ""
+"Om värdet skrivs i någon gren kasseras värden med alfavärde under en viss "
+"nivå."
+
+msgid "out float **ALPHA_HASH_SCALE**"
+msgstr "out float **ALPHA_HASH_SCALE**"
+
+msgid ""
+"Alpha hash scale when using the alpha hash transparency mode. Defaults to "
+"``1.0``. Higher values result in more visible pixels in the dithering "
+"pattern."
+msgstr ""
+"Alfahashens skala vid användning av transparensläget alpha hash. "
+"Standardvärdet är ``1.0``. Högre värden ger fler synliga pixlar i "
+"ditheringmönstret."
+
+msgid "out float **ALPHA_ANTIALIASING_EDGE**"
+msgstr "out float **ALPHA_ANTIALIASING_EDGE**"
+
+msgid ""
+"The threshold below which alpha to coverage antialiasing should be used. "
+"Defaults to ``0.0``. Requires the ``alpha_to_coverage`` render mode. Should "
+"be set to a value lower than ``ALPHA_SCISSOR_THRESHOLD`` to be effective."
+msgstr ""
+"Tröskelvärdet under vilket kantutjämning med alfatäckning används. "
+"Standardvärdet är ``0.0``. Kräver renderingsläget ``alpha_to_coverage``. För "
+"att fungera bör värdet vara lägre än ``ALPHA_SCISSOR_THRESHOLD``."
+
+msgid "out vec2 **ALPHA_TEXTURE_COORDINATE**"
+msgstr "out vec2 **ALPHA_TEXTURE_COORDINATE**"
+
+msgid ""
+"The texture coordinate to use for alpha-to-coverge antialiasing. Requires "
+"the ``alpha_to_coverage`` render mode. Typically set to ``UV * "
+"vec2(albedo_texture_size)`` where ``albedo_texture_size`` is the size of the "
+"albedo texture in pixels."
+msgstr ""
+"Texturkoordinaten som används för kantutjämning med alfatäckning. Kräver "
+"renderingsläget ``alpha_to_coverage``. Vanligen anges den som ``UV * "
+"vec2(albedo_texture_size)``, där ``albedo_texture_size`` är albedotexturens "
+"storlek i pixlar."
+
+msgid "out float **PREMUL_ALPHA_FACTOR**"
+msgstr "out float **PREMUL_ALPHA_FACTOR**"
+
+msgid ""
+"Premultiplied alpha factor. Only effective if ``render_mode "
+"blend_premul_alpha;`` is used. This should be written to when using a "
+"*shaded* material with premultiplied alpha blending for interaction with "
+"lighting. This is not required for unshaded materials."
+msgstr ""
+"Förmultiplicerad alfafaktor. Används bara med ``render_mode "
+"blend_premul_alpha;``. Tilldela värdet när ett skuggat material med "
+"förmultiplicerad alfablandning ska samverka med belysningen. Det behövs inte "
+"för oskuggade material."
+
+msgid "out float **METALLIC**"
+msgstr "out float **METALLIC**"
+
+msgid "Metallic (range ``[0.0, 1.0]``)."
+msgstr "Metallicitet (intervallet ``[0.0, 1.0]``)."
+
+msgid "out float **SPECULAR**"
+msgstr "out float **SPECULAR**"
+
+msgid ""
+"Specular (not physically accurate to change). Defaults to ``0.5``. ``0.0`` "
+"disables reflections."
+msgstr ""
+"Specular (ändra inte om du vill ha fysiskt korrekta värden). Standardvärdet "
+"är ``0.5``. Värdet ``0.0`` inaktiverar reflektioner."
+
+msgid "Roughness (range ``[0.0, 1.0]``)."
+msgstr "Råhet (intervallet ``[0.0, 1.0]``)."
+
+msgid "out float **RIM**"
+msgstr "out float **RIM**"
+
+msgid ""
+"Rim (range ``[0.0, 1.0]``). If used, Godot calculates rim lighting. Rim size "
+"depends on ``ROUGHNESS``."
+msgstr ""
+"Rim (intervallet ``[0.0, 1.0]``). Om värdet används beräknar Godot rim-"
+"belysning. Rimstorleken beror på ``ROUGHNESS``."
+
+msgid "out float **RIM_TINT**"
+msgstr "out float **RIM_TINT**"
+
+msgid ""
+"Rim Tint, range from ``0.0`` (white) to ``1.0`` (albedo). If used, Godot "
+"calculates rim lighting."
+msgstr ""
+"Rimtoning, från ``0.0`` (vit) till ``1.0`` (albedo). Om värdet används "
+"beräknar Godot rim-belysning."
+
+msgid "out float **CLEARCOAT**"
+msgstr "out float **CLEARCOAT**"
+
+msgid ""
+"Small specular blob added on top of the existing one. If used, Godot "
+"calculates clearcoat."
+msgstr ""
+"Liten spekulär högdager ovanpå den befintliga. Om den används beräknar Godot "
+"klarlack."
+
+msgid "out float **CLEARCOAT_ROUGHNESS**"
+msgstr "out float **CLEARCOAT_ROUGHNESS**"
+
+msgid "The roughness of the clearcoat. If used, Godot calculates clearcoat."
+msgstr "Råheten för klarlacken. Om värdet används beräknar Godot klarlack."
+
+msgid "out float **ANISOTROPY**"
+msgstr "out float **ANISOTROPY**"
+
+msgid "For distorting the specular blob according to tangent space."
+msgstr "För att förvränga den speglande ljusfläcken utifrån tangentrymden."
+
+msgid "out vec2 **ANISOTROPY_FLOW**"
+msgstr "out vec2 **ANISOTROPY_FLOW**"
+
+msgid "Distortion direction, use with flowmaps."
+msgstr "Förvrängningens riktning. Används med flödeskartor."
+
+msgid "out float **SSS_STRENGTH**"
+msgstr "out float **SSS_STRENGTH**"
+
+msgid ""
+"Strength of subsurface scattering. If used, subsurface scattering will be "
+"applied to the object."
+msgstr ""
+"Styrka för subspridning. Om värdet används tillämpas subspridning på "
+"objektet."
+
+msgid "out vec4 **SSS_TRANSMITTANCE_COLOR**"
+msgstr "out vec4 **SSS_TRANSMITTANCE_COLOR**"
+
+msgid ""
+"Color of subsurface scattering transmittance. If used, subsurface scattering "
+"transmittance will be applied to the object."
+msgstr ""
+"Färgen på subspridningens transmission. Om värdet används tillämpas "
+"transmissionen på objektet."
+
+msgid "out float **SSS_TRANSMITTANCE_DEPTH**"
+msgstr "out float **SSS_TRANSMITTANCE_DEPTH**"
+
+msgid ""
+"Depth of subsurface scattering transmittance. Higher values allow the effect "
+"to reach deeper into the object."
+msgstr ""
+"Djupet för subspridningens transmission. Högre värden gör att effekten når "
+"längre in i objektet."
+
+msgid "out float **SSS_TRANSMITTANCE_BOOST**"
+msgstr "out float **SSS_TRANSMITTANCE_BOOST**"
+
+msgid ""
+"Boosts the subsurface scattering transmittance if set above ``0.0``. This "
+"makes the effect show up even on directly lit surfaces."
+msgstr ""
+"Ökar subspridningens transmission om värdet är större än ``0.0``. Då syns "
+"effekten även på direkt belysta ytor."
+
+msgid "inout vec3 **BACKLIGHT**"
+msgstr "inout vec3 **BACKLIGHT**"
+
+msgid ""
+"Color of backlighting (works like direct light, but it's received even if "
+"the normal is slightly facing away from the light). If used, backlighting "
+"will be applied to the object. Can be used as a cheaper approximation of "
+"subsurface scattering."
+msgstr ""
+"Färg för bakbelysning (fungerar som direkt ljus, men tas emot även om "
+"normalen pekar en aning bort från ljuset). Om värdet används tillämpas "
+"bakbelysning på objektet. Kan användas som en enklare och mindre "
+"beräkningskrävande approximation av subspridning."
+
+msgid "out float **AO**"
+msgstr "out float **AO**"
+
+msgid "Strength of ambient occlusion. For use with pre-baked AO."
+msgstr "Styrka för omgivande ocklusion. Används med förbakad AO."
+
+msgid "out float **AO_LIGHT_AFFECT**"
+msgstr "out float **AO_LIGHT_AFFECT**"
+
+msgid ""
+"How much ambient occlusion affects direct light (range ``[0.0, 1.0]``, "
+"default ``0.0``)."
+msgstr ""
+"Hur mycket omgivande ocklusion påverkar direkt ljus (intervallet ``[0.0, "
+"1.0]``, standardvärdet är ``0.0``)."
+
+msgid "out vec3 **EMISSION**"
+msgstr "out vec3 **EMISSION**"
+
+msgid "Emission color (can go over ``(1.0, 1.0, 1.0)`` for HDR)."
+msgstr "Emissionsfärg (kan överstiga ``(1.0, 1.0, 1.0)`` för HDR)."
+
+msgid "out vec4 **FOG**"
+msgstr "out vec4 **FOG**"
+
+msgid ""
+"If written to on any branch, blends final pixel color with ``FOG.rgb`` based "
+"on ``FOG.a``."
+msgstr ""
+"Om värdet skrivs i någon gren blandas den slutliga pixelfärgen med "
+"``FOG.rgb`` utifrån ``FOG.a``."
+
+msgid "out vec4 **RADIANCE**"
+msgstr "out vec4 **RADIANCE**"
+
+msgid ""
+"If written to on any branch, blends environment map radiance with "
+"``RADIANCE.rgb`` based on ``RADIANCE.a``."
+msgstr ""
+"Om värdet skrivs i någon gren blandas omgivningskartans radians med "
+"``RADIANCE.rgb`` utifrån ``RADIANCE.a``."
+
+msgid "out vec4 **IRRADIANCE**"
+msgstr "out vec4 **IRRADIANCE**"
+
+msgid ""
+"If written to on any branch, blends environment map irradiance with "
+"``IRRADIANCE.rgb`` based on ``IRRADIANCE.a``."
+msgstr ""
+"Om värdet skrivs i någon gren blandas omgivningskartans irradians med "
+"``IRRADIANCE.rgb`` utifrån ``IRRADIANCE.a``."
+
+msgid "out float **STREAMING_LOD**"
+msgstr "out float **STREAMING_LOD**"
+
+msgid ""
+"If written to, sets the LOD level requested for :ref:`texture streaming "
+"<doc_texture_streaming>` instead of computing it from ``UV``. Expressed for "
+"a 4096×4096 texture. Use when sampling streamed textures with coordinates "
+"other than ``UV``, such as a triplanar or world-space projection."
+msgstr ""
+"Om du skriver till variabeln ``STREAMING_LOD`` anger du detaljnivån (LOD) "
+"som begärs för :ref:`texturströmning <doc_texture_streaming>` i stället för "
+"att nivån beräknas utifrån ``UV``. Värdet gäller en textur på 4096×4096 "
+"bildpunkter. Använd variabeln när shadern samplar strömmade texturer med "
+"andra koordinater än ``UV``, till exempel vid triplanär projektion eller "
+"projektion i världskoordinater."
+
+msgid ""
+"Shaders going through the transparent pipeline when ``ALPHA`` is written to "
+"may exhibit transparency sorting issues. Read the :ref:`transparency sorting "
+"section in the 3D rendering limitations page "
+"<doc_3d_rendering_limitations_transparency_sorting>` for more information "
+"and ways to avoid issues."
+msgstr ""
+"Shaderar som går genom den transparenta renderingskedjan när ``ALPHA`` "
+"tilldelas kan få problem med sortering av transparens. Läs :ref:`avsnittet "
+"om sortering av transparens på sidan med begränsningar för 3D-rendering "
+"<doc_3d_rendering_limitations_transparency_sorting>` för mer information och "
+"möjliga lösningar."
+
+msgid "Light built-ins"
+msgstr "Inbyggda ljusvariabler"
+
+msgid ""
+"Writing light processor functions is completely optional. You can skip the "
+"``light()`` function by using the ``unshaded`` render mode. If no light "
+"function is written, Godot will use the material properties written to in "
+"the ``fragment()`` function to calculate the lighting for you (subject to "
+"the render mode)."
+msgstr ""
+"Det är helt valfritt att skriva ljusbehandlingsfunktioner. Du kan hoppa över "
+"funktionen ``light()`` genom att använda renderingsläget ``unshaded``. Om "
+"ingen ljusfunktion skrivs använder Godot materialegenskaperna från "
+"funktionen ``fragment()`` för att beräkna belysningen (med hänsyn till "
+"renderingsläget)."
+
+msgid ""
+"The ``light()`` function is called for every light in every pixel. It is "
+"called within a loop for each light type."
+msgstr ""
+"Funktionen ``light()`` anropas för varje ljuskälla i varje pixel. Den "
+"anropas i en loop för varje ljustyp."
+
+msgid ""
+"Below is an example of a custom ``light()`` function using a Lambertian "
+"lighting model:"
+msgstr ""
+"Nedan visas ett exempel på en anpassad ``light()``-funktion som använder en "
+"lambertiansk belysningsmodell:"
+
+msgid ""
+"If you want the lights to add together, add the light contribution to "
+"``DIFFUSE_LIGHT`` using ``+=``, rather than overwriting it."
+msgstr ""
+"Om du vill att ljusen ska adderas ska du lägga till ljusbidraget i "
+"``DIFFUSE_LIGHT`` med ``+=`` i stället för att skriva över värdet."
+
+msgid ""
+"The ``light()`` function won't be run if the ``vertex_lighting`` render mode "
+"is enabled, or if :ref:`Rendering > Quality > Shading > Force Vertex "
+"Shading<class_ProjectSettings_property_rendering/shading/overrides/"
+"force_vertex_shading>` is enabled in the Project Settings. (It's enabled by "
+"default on mobile platforms.)"
+msgstr ""
+"Funktionen ``light()`` körs inte om renderingsläget ``vertex_lighting`` är "
+"aktiverat eller om :ref:`Rendering > Quality > Shading > Force Vertex "
+"Shading<class_ProjectSettings_property_rendering/shading/overrides/"
+"force_vertex_shading>` är aktiverat i projektinställningarna. Det är "
+"aktiverat som standard på mobila plattformar"
+
+msgid "in vec3 **NORMAL**"
+msgstr "in vec3 **NORMAL**"
+
+msgid "Normal vector, in view space."
+msgstr "Normalvektor i vyrymd."
+
+msgid "View vector, in view space."
+msgstr "Vyvektor i vyrymd."
+
+msgid "in vec3 **LIGHT**"
+msgstr "in vec3 **LIGHT**"
+
+msgid "Light vector, in view space."
+msgstr "Ljusvektor i vyrymden."
+
+msgid "in vec3 **LIGHT_COLOR**"
+msgstr "in vec3 **LIGHT_COLOR**"
+
+msgid ""
+":ref:`Light color<class_Light3D_property_light_color>` multiplied "
+"by :ref:`light energy<class_Light3D_property_light_energy>` multiplied by "
+"``PI``. The ``PI`` multiplication is present because physically-based "
+"lighting models include a division by ``PI``."
+msgstr ""
+":ref:`Ljuskällans färg<class_Light3D_property_light_color>` multiplicerad "
+"med :ref:`ljusenergin<class_Light3D_property_light_energy>` och med ``PI``. "
+"Multiplikationen med ``PI`` behövs eftersom fysikaliskt baserade "
+"belysningsmodeller dividerar med ``PI``."
+
+msgid "in float **SPECULAR_AMOUNT**"
+msgstr "in float **SPECULAR_AMOUNT**"
+
+msgid ""
+"For :ref:`class_OmniLight3D` and :ref:`class_SpotLight3D`, ``2.0`` "
+"multiplied by :ref:`light_specular<class_Light3D_property_light_specular>`. "
+"For :ref:`class_DirectionalLight3D`, ``1.0``."
+msgstr ""
+"För :ref:`class_OmniLight3D` och :ref:`class_SpotLight3D`: ``2.0`` "
+"multiplicerat "
+"med :ref:`light_specular<class_Light3D_property_light_specular>`. "
+"För :ref:`class_DirectionalLight3D`: ``1.0``."
+
+msgid "in bool **LIGHT_IS_DIRECTIONAL**"
+msgstr "in bool **LIGHT_IS_DIRECTIONAL**"
+
+msgid "``true`` if this pass is a :ref:`class_DirectionalLight3D`."
+msgstr "``true`` om det här är en :ref:`class_DirectionalLight3D`-passering."
+
+msgid "in bool **LIGHT_IS_AREA**"
+msgstr "in bool **LIGHT_IS_AREA**"
+
+msgid "``true`` if this pass is an :ref:`class_AreaLight3D`."
+msgstr ""
+"``true`` om det här renderingspasset gäller en :ref:`class_AreaLight3D`."
+
+msgid "in vec3 **LIGHT_AREA_DIFFUSE_MULTIPLIER**"
+msgstr "in vec3 **LIGHT_AREA_DIFFUSE_MULTIPLIER**"
+
+msgid ""
+"Diffuse multiplier for :ref:`class_AreaLight3D`. Use it to scale the light's "
+"diffuse contribution."
+msgstr ""
+"Multiplikator för diffust ljus från en :ref:`class_AreaLight3D`. Använd den "
+"för att skala ljuskällans diffusa bidrag."
+
+msgid "in vec3 **LIGHT_AREA_SPECULAR_MULTIPLIER**"
+msgstr "in vec3 **LIGHT_AREA_SPECULAR_MULTIPLIER**"
+
+msgid ""
+"Specular multiplier for :ref:`class_AreaLight3D`. Use it to scale the "
+"light's specular contribution."
+msgstr ""
+"Multiplikator för spekulärt ljus från en :ref:`class_AreaLight3D`. Använd "
+"den för att skala ljuskällans spekulära bidrag."
+
+msgid "in float **ATTENUATION**"
+msgstr "in float **ATTENUATION**"
+
+msgid "Attenuation based on distance or shadow."
+msgstr "Dämpning baserad på avstånd eller skugga."
+
+msgid "in vec3 **ALBEDO**"
+msgstr "in vec3 **ALBEDO**"
+
+msgid "Base albedo."
+msgstr "Basalbedo."
+
+msgid "in vec3 **BACKLIGHT**"
+msgstr "in vec3 **BACKLIGHT**"
+
+msgid "in float **METALLIC**"
+msgstr "in float **METALLIC**"
+
+msgid "Metallic."
+msgstr "Metallicitet."
+
+msgid "in float **ROUGHNESS**"
+msgstr "in float **ROUGHNESS**"
+
+msgid "Roughness."
+msgstr "Grovhet."
+
+msgid "out vec3 **DIFFUSE_LIGHT**"
+msgstr "out vec3 **DIFFUSE_LIGHT**"
+
+msgid "Diffuse light result."
+msgstr "Resultat för diffus belysning."
+
+msgid "out vec3 **SPECULAR_LIGHT**"
+msgstr "out vec3 **SPECULAR_LIGHT**"
+
+msgid "Specular light result."
+msgstr "Spegelbelysningsresultat."
+
+msgid ""
+"Alpha (range ``[0.0, 1.0]``). If written to on any branch, the material will "
+"go through the transparent pipeline."
+msgstr ""
+"Alfa (intervallet ``[0.0, 1.0]``). Om värdet skrivs i någon gren går "
+"materialet genom den transparenta renderingskedjan."
+
+msgid ""
+"Transparent materials also cannot cast shadows or appear in "
+"``hint_screen_texture`` and ``hint_depth_texture`` uniforms. This in turn "
+"prevents those materials from appearing in screen-space reflections or "
+"refraction. :ref:`SDFGI <doc_using_sdfgi>` sharp reflections are not visible "
+"on transparent materials (only rough reflections are visible on transparent "
+"materials)."
+msgstr ""
+"Transparenta material kan inte heller kasta skuggor eller visas i "
+"uniformerna ``hint_screen_texture`` och ``hint_depth_texture``. Därför kan "
+"materialen inte visas i skärmrymdsreflektioner eller brytning. "
+"Skarpa :ref:`SDFGI <doc_using_sdfgi>`-reflektioner syns inte på transparenta "
+"material; bara grova reflektioner gör det."

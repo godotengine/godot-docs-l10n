@@ -1,0 +1,70 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GD0105: The exported property is an indexer"
+msgstr "GD0105: Den exporterade egenskapen är en indexerare"
+
+msgid "**Rule ID**"
+msgstr "**Regel-ID**"
+
+msgid "GD0105"
+msgstr "GD0105"
+
+msgid "**Category**"
+msgstr "**Kategori**"
+
+msgid "Usage"
+msgstr "Användning"
+
+msgid "**Fix is breaking or non-breaking**"
+msgstr "**Bryter rättningen kompatibiliteten?**"
+
+msgid "Non-breaking"
+msgstr "Icke-brytande"
+
+msgid "**Enabled by default**"
+msgstr "**Aktiverad som standard**"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Cause"
+msgstr "Orsak"
+
+msgid ""
+"An indexer is annotated with the ``[Export]`` attribute. Indexers can't be "
+"exported."
+msgstr ""
+"En indexerare har attributet ``[Export]``. Indexerare kan inte exporteras."
+
+msgid "Rule description"
+msgstr "Regelbeskrivning"
+
+msgid "Godot doesn't allow exporting indexer properties."
+msgstr "Godot tillåter inte export av indexerare."
+
+msgid "How to fix violations"
+msgstr "Så åtgärdar du problemet"
+
+msgid "To fix a violation of this rule, remove the ``[Export]`` attribute."
+msgstr "Ta bort attributet ``[Export]``."
+
+msgid "When to suppress warnings"
+msgstr "När kan du stänga av varningen?"
+
+msgid ""
+"Do not suppress a warning from this rule. Indexers can't be exported so they "
+"will be ignored by Godot, resulting in runtime errors."
+msgstr ""
+"Låt varningen vara aktiverad. Godot kan inte exportera indexerare och hoppar "
+"därför över dem. Det leder till fel vid körning."

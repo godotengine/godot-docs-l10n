@@ -1,0 +1,709 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Upgrading from Godot 4.6 to Godot 4.7"
+msgstr "Uppgradera från Godot 4.5 till Godot 4.6"
+
+msgid ""
+"For most games and apps made with 4.6 it should be relatively safe to "
+"migrate to 4.7. This page intends to cover everything you need to pay "
+"attention to when migrating your project."
+msgstr ""
+"För de flesta spel och appar som har skapats med 4.5 bör det vara relativt "
+"säkert att migrera till 4.6. Den här sidan beskriver allt du behöver vara "
+"uppmärksam på när du migrerar projektet."
+
+msgid "Breaking changes"
+msgstr "Bakåtinkompatibla ändringar"
+
+msgid ""
+"If you are migrating from 4.6 to 4.7, the breaking changes listed here might "
+"affect you. Changes are grouped by areas/systems."
+msgstr ""
+"Om du migrerar från 4.5 till 4.6 kan de bakåtinkompatibla ändringarna som "
+"listas här påverka dig. Ändringarna är grupperade efter områden/system."
+
+msgid ""
+"This article indicates whether each breaking change affects GDScript and "
+"whether the C# breaking change is *binary compatible* or *source compatible*:"
+msgstr ""
+"Den här artikeln anger om varje inkompatibel ändring påverkar GDScript och "
+"om ändringen i C# är *binärkompatibel* eller *källkodskompatibel*:"
+
+msgid ""
+"**Binary compatible** - Existing binaries will load and execute successfully "
+"without recompilation, and the runtime behavior won't change."
+msgstr ""
+"**Binärkompatibel** – Befintliga binärfiler läses in och körs utan "
+"omkompilering, och beteendet under körning ändras inte."
+
+msgid ""
+"**Source compatible** - Source code will compile successfully without "
+"changes when upgrading Godot."
+msgstr ""
+"**Källkodskompatibel** – Källkoden kompileras utan ändringar efter "
+"uppgraderingen av Godot."
+
+msgid "Core"
+msgstr "Kärna"
+
+msgid "Change"
+msgstr "Ändring"
+
+msgid "GDScript Compatible"
+msgstr "Kompatibel med GDScript"
+
+msgid "C# Binary Compatible"
+msgstr "Binärkompatibel med C#"
+
+msgid "C# Source Compatible"
+msgstr "Källkodskompatibel med C#"
+
+msgid "Introduced"
+msgstr "Införd"
+
+msgid "**Object**"
+msgstr "**Object**"
+
+msgid ""
+"Method ``is_class`` changes ``class`` parameter type from ``String`` to "
+"``StringName``"
+msgstr ""
+"Typen för parametern ``name`` i metoden ``set_name`` ändras från ``String`` "
+"till ``StringName``"
+
+msgid "|✔️|"
+msgstr "|✔️|"
+
+msgid "|✔️ with compat|"
+msgstr "|✔️ with compat|"
+
+msgid "`GH-118582`_"
+msgstr "`GH-81582`_"
+
+msgid "**ZIPPacker**"
+msgstr "**Shader**"
+
+msgid ""
+"Method ``start_file`` adds new ``permissions`` and ``modified_time`` "
+"optional parameters"
+msgstr "Metoden ``add_filter`` får den nya valfria parametern ``mime_type``"
+
+msgid "`GH-115946`_"
+msgstr "`GH-113459`_"
+
+msgid "**OptimizedTranslation**"
+msgstr "**TranslationServer**"
+
+msgid "Method ``generate`` changes return type from ``void`` to ``bool``"
+msgstr "Returtypen för metoden ``store_8`` ändras från ``void`` till ``bool``"
+
+msgid "|❌|"
+msgstr "|❌|"
+
+msgid "`GH-119563`_"
+msgstr "`GH-114053`_"
+
+msgid "2D"
+msgstr "2D"
+
+msgid "**CPUParticles2D**"
+msgstr "**CPUParticles2D**"
+
+msgid ""
+"Method ``request_particles_process`` adds new ``process_time_residual`` "
+"optional parameter"
+msgstr "Metoden ``restart`` får den nya valfria parametern ``keep_seed``"
+
+msgid "`GH-109142`_"
+msgstr "`GH-101482`_"
+
+msgid "**GPUParticles2D**"
+msgstr "**GPUParticles2D**"
+
+msgid "3D"
+msgstr "3D"
+
+msgid "**CPUParticles3D**"
+msgstr "**CPUParticles3D**"
+
+msgid "**GPUParticles3D**"
+msgstr "**GPUParticles3D**"
+
+msgid "GUI nodes"
+msgstr "GUI-noder"
+
+msgid "**Control**"
+msgstr "**Control**"
+
+msgid ""
+"Property ``accessibility_live`` changes type from "
+"``DisplayServer.AccessibilityLiveMode`` to "
+"``AccessibilityServer.AccessibilityLiveMode``"
+msgstr ""
+"Egenskapen ``accessibility_live`` byter typ från "
+"``DisplayServer.AccessibilityLiveMode`` till "
+"``AccessibilityServer.AccessibilityLiveMode``"
+
+msgid "`GH-116839`_"
+msgstr "`GH-111439`_"
+
+msgid "**RichTextLabel**"
+msgstr "**RichTextLabel**"
+
+msgid ""
+"Enum field ``ImageUpdateMask.UPDATE_WIDTH_IN_PERCENT`` renamed to "
+"``ImageUpdateMask.UPDATE_WIDTH_UNIT``"
+msgstr ""
+"Enum-fältet ``ImageUpdateMask.UPDATE_WIDTH_IN_PERCENT`` har bytt namn till "
+"``ImageUpdateMask.UPDATE_WIDTH_UNIT``"
+
+msgid "`GH-112617`_"
+msgstr "`GH-112267`_"
+
+msgid ""
+"Method ``add_image`` changes ``width`` parameter type from ``int`` to "
+"``float``"
+msgstr ""
+"Typen för parametern ``flags`` i metoden ``add_surface`` ändras från "
+"``uint32`` till ``uint64``"
+
+msgid ""
+"Method ``add_image`` changes ``height`` parameter type from ``int`` to "
+"``float``"
+msgstr ""
+"Typen för parametern ``flags`` i metoden ``add_surface`` ändras från "
+"``uint32`` till ``uint64``"
+
+msgid ""
+"Method ``add_image`` renames ``width_in_percent`` parameter to "
+"``width_unit`` and changes type from ``bool`` to ``RichTextLabel.ImageUnit``"
+msgstr ""
+"Metoden ``add_image`` har ersatt parametern ``size_in_percent`` med "
+"``width_in_percent`` och ``height_in_percent``"
+
+msgid ""
+"Method ``add_image`` renames ``height_in_percent`` parameter to "
+"``height_unit`` and changes type from ``bool`` to ``RichTextLabel.ImageUnit``"
+msgstr ""
+"Metoden ``add_image`` har ersatt parametern ``size_in_percent`` med "
+"``width_in_percent`` och ``height_in_percent``"
+
+msgid ""
+"Method ``update_image`` changes ``width`` parameter type from ``int`` to "
+"``float``"
+msgstr ""
+"Typen för parametern ``flags`` i metoden ``add_surface`` ändras från "
+"``uint32`` till ``uint64``"
+
+msgid ""
+"Method ``update_image`` changes ``height`` parameter type from ``int`` to "
+"``float``"
+msgstr ""
+"Typen för parametern ``flags`` i metoden ``add_surface`` ändras från "
+"``uint32`` till ``uint64``"
+
+msgid ""
+"Method ``update_image`` renames ``width_in_percent`` parameter to "
+"``width_unit`` and changes type from ``bool`` to ``RichTextLabel.ImageUnit``"
+msgstr ""
+"Metoden ``update_image`` har ersatt parametern ``size_in_percent`` med "
+"``width_in_percent`` och ``height_in_percent``"
+
+msgid ""
+"Method ``update_image`` renames ``height_in_percent`` parameter to "
+"``height_unit`` and changes type from ``bool`` to ``RichTextLabel.ImageUnit``"
+msgstr ""
+"Metoden ``update_image`` har ersatt parametern ``size_in_percent`` med "
+"``width_in_percent`` och ``height_in_percent``"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "**Font**"
+msgstr "**Font**"
+
+msgid ""
+"Method ``find_variation`` adds new ``palette_index`` and ``custom_colors`` "
+"optional parameters"
+msgstr ""
+"Metoden ``find_variation`` får den nya valfria parametern ``baseline_offset``"
+
+msgid "`GH-117149`_"
+msgstr "`GH-111439`_"
+
+msgid "**TreeItem**"
+msgstr "**TreeItem**"
+
+msgid "Method ``select`` adds new ``set_as_cursor`` optional parameter"
+msgstr "Metoden ``edit`` får den nya valfria parametern ``hide_focus``"
+
+msgid "`GH-119367`_"
+msgstr "`GH-110867`_"
+
+msgid "Rendering"
+msgstr "Renderar"
+
+msgid "**Image**"
+msgstr "Bild"
+
+msgid ""
+"Method ``save_exr`` adds new ``color_image`` and ``max_linear_value`` "
+"optional parameters"
+msgstr ""
+"Metoden ``play_stream`` får de nya valfria parametrarna ``playback_type`` "
+"och ``bus``"
+
+msgid "`GH-117800`_"
+msgstr "`GH-110120`_"
+
+msgid ""
+"Method ``save_exr_to_buffer`` adds new ``color_image`` and "
+"``max_linear_value`` optional parameters"
+msgstr ""
+"Metoden ``shaped_text_draw`` får den nya valfria parametern ``oversampling``"
+
+msgid "**ImageTexture**"
+msgstr "**ExternalTexture**"
+
+msgid "Method ``get_format`` moved to base class ``Texture2D``"
+msgstr "Metoden ``get_vbox`` har flyttats till basklassen ``FileDialog``"
+
+msgid "`GH-109004`_"
+msgstr "`GH-109302`_"
+
+msgid "**PortableCompressedTexture2D**"
+msgstr "CompressedTexture2D"
+
+msgid "**RenderingServer**"
+msgstr "**RenderingServer**"
+
+msgid ""
+"Method ``particles_request_process_time`` renames ``time`` parameter to "
+"``process_time`` and adds new ``process_time_residual`` optional parameter"
+msgstr ""
+"Metoden ``particles_request_process_time`` byter namn på parametern ``time`` "
+"till ``process_time`` och lägger till den valfria parametern "
+"``process_time_residual``"
+
+msgid "Method ``viewport_set_size`` adds new ``view_count`` optional parameter"
+msgstr "Metoden ``post`` får den nya valfria parametern ``count``"
+
+msgid "`GH-115799`_"
+msgstr "`GH-113459`_"
+
+msgid "Animation"
+msgstr "Animation"
+
+msgid "**Animation**"
+msgstr "**Animation**"
+
+msgid "Property ``length`` changes type metadata from ``float`` to ``double``"
+msgstr ""
+"Typmetadata för egenskapen ``byte_length`` ändras från ``int32`` till "
+"``int64``"
+
+msgid "`GH-116394`_"
+msgstr "`GH-113459`_"
+
+msgid "**AnimationNodeBlendSpace1D**"
+msgstr "**AnimationNode**"
+
+msgid "Method ``add_blend_point`` adds new ``name`` optional parameter"
+msgstr "Metoden ``push_table`` får den nya valfria parametern ``name``"
+
+msgid "`GH-110369`_"
+msgstr "`GH-103869`_"
+
+msgid "**AnimationNodeBlendSpace2D**"
+msgstr "**AnimationNode**"
+
+msgid "Physics"
+msgstr "Fysik"
+
+msgid "**PhysicsServer2D**"
+msgstr "PhysicsServer2D"
+
+msgid ""
+"Method ``body_set_shape_as_one_way_collision`` adds new ``direction`` "
+"optional parameter"
+msgstr ""
+"Metoden ``create_multiple_convex_collisions`` får den nya valfria parametern "
+"``settings``"
+
+msgid "`GH-104736`_"
+msgstr "`GH-104269`_"
+
+msgid "**PhysicsServer2DExtension**"
+msgstr "**TextServerExtension**"
+
+msgid ""
+"Method ``_body_set_shape_as_one_way_collision`` adds new ``direction`` "
+"parameter"
+msgstr ""
+"Metoden ``create_multiple_convex_collisions`` får den nya valfria parametern "
+"``settings``"
+
+msgid "Audio"
+msgstr "Ljud"
+
+msgid "**AudioEffectSpectrumAnalyzer**"
+msgstr "SpectrumAnalyzer"
+
+msgid "Property ``tap_back_pos`` removed"
+msgstr "Egenskapen ``show_close`` har tagits bort"
+
+msgid "`GH-114355`_"
+msgstr "`GH-114053`_"
+
+msgid "XR"
+msgstr "XR"
+
+msgid "**OpenXRExtensionWrapper**"
+msgstr "**OpenXRExtensionWrapper**"
+
+msgid ""
+"Method ``_on_register_metadata`` adds new ``interaction_profile_metadata`` "
+"parameter"
+msgstr "Metoden ``_generate`` får den nya parametern ``metadata``"
+
+msgid "`GH-117399`_"
+msgstr "`GH-113459`_"
+
+msgid "**OpenXRSpatialAnchorCapability**"
+msgstr "**OpenXRSpatialAnchorCapability**"
+
+msgid "Method ``create_new_anchor`` adds new ``next`` optional parameter"
+msgstr ""
+"Metoden ``create_action`` får den nya valfria parametern ``mark_unsaved``"
+
+msgid "`GH-118128`_"
+msgstr "`GH-110120`_"
+
+msgid "Editor"
+msgstr "Redigerare"
+
+msgid "**EditorSceneFormatImporter**"
+msgstr "**EditorSceneFormatImporter**"
+
+msgid "Constant ``IMPORT_ANIMATION`` moved to enum ``ImportFlags``"
+msgstr ""
+"Konstanten ``IMPORT_ANIMATION`` har flyttats till uppräkningen "
+"``ImportFlags``"
+
+msgid "`GH-115788`_"
+msgstr "`GH-76688`_"
+
+msgid ""
+"Constant ``IMPORT_DISCARD_MESHES_AND_MATERIALS`` moved to enum "
+"``ImportFlags``"
+msgstr ""
+"Konstanten ``IMPORT_DISCARD_MESHES_AND_MATERIALS`` har flyttats till "
+"uppräkningen ``ImportFlags``"
+
+msgid ""
+"Constant ``IMPORT_FAIL_ON_MISSING_DEPENDENCIES`` moved to enum "
+"``ImportFlags``"
+msgstr ""
+"Konstanten ``IMPORT_FAIL_ON_MISSING_DEPENDENCIES`` har flyttats till "
+"uppräkningen ``ImportFlags``"
+
+msgid ""
+"Constant ``IMPORT_FORCE_DISABLE_MESH_COMPRESSION`` moved to enum "
+"``ImportFlags``"
+msgstr ""
+"Konstanten ``IMPORT_FORCE_DISABLE_MESH_COMPRESSION`` har flyttats till "
+"uppräkningen ``ImportFlags``"
+
+msgid ""
+"Constant ``IMPORT_GENERATE_TANGENT_ARRAYS`` moved to enum ``ImportFlags``"
+msgstr ""
+"Konstanten ``IMPORT_GENERATE_TANGENT_ARRAYS`` har flyttats till uppräkningen "
+"``ImportFlags``"
+
+msgid "Constant ``IMPORT_SCENE`` moved to enum ``ImportFlags``"
+msgstr ""
+"Konstanten ``IMPORT_SCENE`` har flyttats till uppräkningen ``ImportFlags``"
+
+msgid "Constant ``IMPORT_USE_NAMED_SKIN_BINDS`` moved to enum ``ImportFlags``"
+msgstr ""
+"Konstanten ``IMPORT_USE_NAMED_SKIN_BINDS`` har flyttats till uppräkningen "
+"``ImportFlags``"
+
+msgid "**EditorVCSInterface**"
+msgstr "**EditorInterface**"
+
+msgid "Method ``_commit`` adds new ``amend`` parameter"
+msgstr "Metoden ``_generate`` får den nya parametern ``metadata``"
+
+msgid "`GH-117968`_"
+msgstr "`GH-110767`_"
+
+msgid "Behavior changes"
+msgstr "Beteendeförändringar"
+
+msgid ""
+"AnimationNodeBlendSpace1D and AnimationNodeBlendSpace2D have a new SyncMode "
+"enum that replaces the previous boolean ``sync`` property. If you are using "
+"an AnimationTree and your animations aren't transitioning correctly after "
+"upgrading, you may need to set that value in each of your blend spaces to "
+"get the desired behavior back."
+msgstr ""
+"Enum-typen SyncMode har lagts till i AnimationNodeBlendSpace1D och "
+"AnimationNodeBlendSpace2D. Den ersätter den tidigare booleska egenskapen "
+"``sync``. Om animationerna i ett AnimationTree inte längre övergår som "
+"avsett efter uppgraderingen kan du behöva ange värdet i varje toningsrymd "
+"igen."
+
+msgid ""
+"The new sync modes are documented "
+"in :ref:`AnimationNodeBlendSpace1D.sync_mode "
+"<class_AnimationNodeBlendSpace1D_property_sync_mode>` "
+"and :ref:`AnimationNodeBlendSpace2D.sync_mode "
+"<class_AnimationNodeBlendSpace2D_property_sync_mode>`."
+msgstr ""
+"De nya synklägena beskrivs i :ref:`AnimationNodeBlendSpace1D.sync_mode "
+"<class_AnimationNodeBlendSpace1D_property_sync_mode>` "
+"och :ref:`AnimationNodeBlendSpace2D.sync_mode "
+"<class_AnimationNodeBlendSpace2D_property_sync_mode>`."
+
+msgid ""
+"The ``LinearToSRGB`` visual shader no longer clamps to the range ``[0.0, "
+"1.0]`` when using the Mobile or Forward+ renderer (`GH-113956`_)."
+msgstr ""
+"Den visuella shadern ``LinearToSRGB`` begränsas inte längre till intervallet "
+"``[0.0, 1.0]`` med renderarna Mobile eller Forward+ (`GH-113956`_)."
+
+msgid ""
+"``CanvasItem`` now avoids adding the antialiasing feather when drawing lines "
+"(`GH-105122`_). The feather made lines appear thicker than intended, "
+"projects that relied on this behavior will have to be updated to draw a "
+"thicker line width."
+msgstr ""
+"``CanvasItem`` lägger inte längre till någon antialiaseringsluddning när "
+"linjer ritas (`GH-105122`_). Luddet fick linjerna att se tjockare ut än "
+"avsett. Projekt som byggde på det beteendet måste ändras så att de ritar "
+"linjer med större bredd."
+
+msgid ""
+"The default ``area_mask`` for ``AudioStreamPlayer`` was changed from ``1`` "
+"to ``0`` (disabled) (`GH-107679`_). If you use the ``audio_bus_override`` "
+"feature on ``Area2D`` or ``Area3D``, **and** you use the "
+"``AudioStreamPlayer`` default ``area_mask`` (just layer ``1`` ticked), you "
+"will need to reset the mask to layer ``1`` — otherwise, the bus overrides "
+"will stop working. If the mask was set to anything except layer ``1``, it "
+"will continue to work as expected."
+msgstr ""
+"Standardvärdet för ``area_mask`` i ``AudioStreamPlayer`` har ändrats från "
+"``1`` till ``0`` (inaktiverat) (`GH-107679`_). Om du använder funktionen "
+"``audio_bus_override`` i ``Area2D`` eller ``Area3D`` **och** standardvärdet "
+"för ``area_mask`` i ``AudioStreamPlayer`` (endast lager ``1`` markerat) "
+"måste du återställa masken till lager ``1``. Annars slutar åsidosättningarna "
+"av ljudbussen att fungera. Om masken var inställd på något annat än lager "
+"``1`` fortsätter den att fungera som förut."
+
+msgid ""
+"When using Jolt Physics as the 3D physics engine, ``WorldBoundaryShape3D`` "
+"will now use the same convention as Godot when applying "
+"``WorldBoundaryShape3D.plane.d``, resulting in the sign of the plane "
+"distance being interpreted in the opposite way compared to Godot 4.6 "
+"(`GH-118948`_). You will need to flip the sign yourself to get the same "
+"behavior as in Godot 4.6."
+msgstr ""
+"När Jolt Physics används som 3D-fysikmotor följer ``WorldBoundaryShape3D`` "
+"nu samma konvention som Godot för ``WorldBoundaryShape3D.plane.d``. Därför "
+"tolkas tecknet på planavståndet nu omvänt jämfört med Godot 4.6 "
+"(`GH-118948`_). Vänd tecknet själv för att få samma beteende som i Godot 4.6."
+
+msgid ""
+"When using Jolt Physics as the 3D physics engine, ``SoftBody3D`` will no "
+"longer default its mass to ``0``, which resulted in an automatically "
+"calculated weight of 1 kg per point, resulting in a very high total mass for "
+"the body. Now instead it will default to 1 kg for the entire ``SoftBody3D``, "
+"same as Godot Physics (`GH-116041`_)."
+msgstr ""
+"När Jolt Physics används som 3D-fysikmotor får ``SoftBody3D`` inte längre "
+"massan ``0`` som standard. Det värdet gav en automatiskt beräknad vikt på 1 "
+"kg per punkt och därmed en mycket hög totalmassa. I stället är "
+"standardmassan nu 1 kg för hela ``SoftBody3D``, precis som med Godot Physics "
+"(`GH-116041`_)."
+
+msgid ""
+"When using Jolt Physics as the 3D physics engine, ``SoftBody3D`` will now "
+"apply ``SoftBody3D.linear_stiffness`` in a way that better matches Godot "
+"Physics, and in a way that's more appropriate in general (`GH-116041`_). "
+"This will affect every ``SoftBody3D`` instance in one way or another, "
+"meaning you will need to re-tweak properties like "
+"``SoftBody3D.linear_stiffness`` and ``SoftBody3D.damping_coefficient`` to "
+"achieve your desired behavior."
+msgstr ""
+"När Jolt Physics används som 3D-fysikmotor tillämpar ``SoftBody3D`` nu "
+"``SoftBody3D.linear_stiffness`` på ett sätt som bättre motsvarar Godot "
+"Physics och som är mer lämpligt generellt (`GH-116041`_). Detta påverkar "
+"alla ``SoftBody3D``-instanser på något sätt. Du kan därför behöva finjustera "
+"egenskaper som ``SoftBody3D.linear_stiffness`` och "
+"``SoftBody3D.damping_coefficient`` för att få önskat beteende."
+
+msgid ""
+"When using Jolt Physics as the 3D physics engine, ``Area3D`` will now report "
+"overlaps with ``SoftBody3D`` from its various signals and methods "
+"(`GH-114198`_). To work around this breaking change, configure your "
+"collision layers/masks such that any undesirable interactions between "
+"``Area3D`` and ``SoftBody3D`` are ignored."
+msgstr ""
+"När Jolt Physics används som 3D-fysikmotor rapporterar ``Area3D`` nu "
+"överlappningar med ``SoftBody3D`` via sina olika signaler och metoder "
+"(`GH-114198`_). För att kringgå denna inkompatibla ändring konfigurerar du "
+"kollisionslagren och maskerna så att oönskade interaktioner mellan "
+"``Area3D`` och ``SoftBody3D`` ignoreras."
+
+msgid "Input"
+msgstr "Input"
+
+msgid ""
+"The device IDs for mouse and keyboard were changed from ``0`` to "
+"``InputEvent.DEVICE_ID_MOUSE`` and ``InputEvent.DEVICE_ID_KEYBOARD`` because "
+"some joypads may use ``0`` as their ID (`GH-116274`_). Check the input event "
+"by type or compare the device ID ``InputEvent.device`` to the constants "
+"``InputEvent.DEVICE_ID_MOUSE`` and ``InputEvent.DEVICE_ID_KEYBOARD`` instead."
+msgstr ""
+"Enhets-ID:t för mus och tangentbord ändrades från ``0`` till "
+"``InputEvent.DEVICE_ID_MOUSE`` respektive ``InputEvent.DEVICE_ID_KEYBOARD``, "
+"eftersom vissa handkontroller kan använda ``0`` som ID (`GH-116274`_). "
+"Kontrollera händelsetypen eller jämför enhets-ID:t ``InputEvent.device`` med "
+"konstanterna ``InputEvent.DEVICE_ID_MOUSE`` och "
+"``InputEvent.DEVICE_ID_KEYBOARD``."
+
+msgid "GDScript"
+msgstr "GDScript"
+
+msgid ""
+"Setting the element of packed arrays no longer calls the setter for the "
+"entire packed array property (`GH-113228`_)."
+msgstr ""
+"När ett element i en packad array ändras anropas inte längre sättaren för "
+"hela arrayegenskapen (`GH-113228`_)."
+
+msgid ""
+"Methods that inherit from a method with a typed return now inherit the "
+"return type as well, requiring an explicit return statement in the override "
+"(`GH-115763`_). Add ``return null`` to the end of the method to fix the "
+"error."
+msgstr ""
+"Metoder som ärver från en metod med typangivet returvärde ärver nu även "
+"returtypen. Därför krävs en uttrycklig return-sats i åsidosättningen "
+"(`GH-115763`_). Lägg till ``return null`` sist i metoden för att rätta felet."
+
+msgid "Platforms"
+msgstr "Platformer"
+
+msgid ""
+"The minimum macOS version required to run Godot was increased from macOS "
+"10.13 (High Sierra) to macOS 11 (Big Sur)."
+msgstr ""
+"Den lägsta macOS-versionen som krävs för att köra Godot har höjts från macOS "
+"10.13 (High Sierra) till macOS 11 (Big Sur)."
+
+msgid "Changed defaults"
+msgstr "Ändrade standardvärden"
+
+msgid ""
+"The following default values have been changed. If your project uses any of "
+"these properties with their default value, you can achieve a similar "
+"behavior to the previous version by manually setting the values to match the "
+"old defaults."
+msgstr ""
+"Följande standardvärden har ändrats. Om projektet är beroende av de tidigare "
+"standardvärdena kan du behöva ange de gamla värdena uttryckligen."
+
+msgid ""
+"The default stretch mode and stretch aspect for **newly created** projects "
+"is now ``canvas_items`` and ``expand`` respectively (previously ``disabled`` "
+"and ``keep``). This can be changed in the Project Settings under ``display/"
+"window/stretch/mode`` and ``display/window/stretch/aspect``."
+msgstr ""
+"Standardvärdena för sträckläge respektive aspekt i **nyskapade** projekt är "
+"nu ``canvas_items`` och ``expand`` (tidigare ``disabled`` respektive "
+"``keep``). Du kan ändra dem i projektinställningarna under ``display/window/"
+"stretch/mode`` och ``display/window/stretch/aspect``."
+
+msgid "Property/Parameter"
+msgstr "Egenskap/parameter"
+
+msgid "Old Default"
+msgstr "Standard"
+
+msgid "New Default"
+msgstr "Standard"
+
+msgid "**LookAtModifier3D**"
+msgstr "**Node3D**"
+
+msgid "Property ``relative``"
+msgstr "Egenskapen ``skeleton``"
+
+msgid "true"
+msgstr "true"
+
+msgid "false"
+msgstr "``false``"
+
+msgid "**ProjectSettings**"
+msgstr "**ProjectSettings**"
+
+msgid "Property ``rendering/reflections/sky_reflections/roughness_layers``"
+msgstr "Egenskapen ``rendering/reflections/sky_reflections/roughness_layers``"
+
+msgid "7"
+msgstr "7"
+
+msgid "8"
+msgstr "8"
+
+msgid "Method ``add_image`` parameter ``width_in_percent``"
+msgstr ""
+"Metoden ``add_image`` har ersatt parametern ``size_in_percent`` med "
+"``width_in_percent`` och ``height_in_percent``"
+
+msgid "0"
+msgstr "0"
+
+msgid "Method ``add_image`` parameter ``height_in_percent``"
+msgstr ""
+"Metoden ``add_image`` har ersatt parametern ``size_in_percent`` med "
+"``width_in_percent`` och ``height_in_percent``"
+
+msgid "Method ``update_image`` parameter ``width_in_percent``"
+msgstr ""
+"Metoden ``update_image`` har ersatt parametern ``size_in_percent`` med "
+"``width_in_percent`` och ``height_in_percent``"
+
+msgid "Method ``update_image`` parameter ``height_in_percent``"
+msgstr ""
+"Metoden ``update_image`` har ersatt parametern ``size_in_percent`` med "
+"``width_in_percent`` och ``height_in_percent``"
+
+msgid "Import"
+msgstr "Importera"
+
+msgid "**ResourceImporterDynamicFont**"
+msgstr "**ResourceImporterCSVTranslation**"
+
+msgid "Property ``hinting``"
+msgstr "Egenskapen ``skeleton``"
+
+msgid "1"
+msgstr "1"
+
+msgid "3"
+msgstr "3"

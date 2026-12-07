@@ -1,0 +1,289 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Variant class"
+msgstr "Klassen Variant"
+
+msgid "About"
+msgstr "Om"
+
+msgid ""
+"Variant is the most important datatype in Godot. A Variant takes up only 24 "
+"bytes on 64-bit platforms (20 bytes on 32-bit platforms) and can store "
+"almost any engine datatype inside of it. Variants are rarely used to hold "
+"information for long periods of time, instead they are used mainly for "
+"communication, editing, serialization and generally moving data around."
+msgstr ""
+"Variant är den viktigaste datatypen i Godot. En Variant upptar bara 24 byte "
+"på 64-bitarsplattformar (20 byte på 32-bitarsplattformar) och kan lagra "
+"nästan alla motorns datatyper. Varianter används sällan för att lagra "
+"information under längre tid, utan främst för kommunikation, redigering, "
+"serialisering och allmän dataöverföring."
+
+msgid "A Variant can:"
+msgstr "En Variant kan:"
+
+msgid "Store almost any datatype."
+msgstr "Lagra nästan alla datatyper."
+
+msgid ""
+"Perform operations between many variants (GDScript uses Variant as its "
+"atomic/native datatype)."
+msgstr ""
+"Utföra operationer mellan flera varianter (GDScript använder Variant som sin "
+"grundläggande/inbyggda datatyp)."
+
+msgid "Be hashed, so it can be compared quickly to other variants."
+msgstr "Hashas för att snabbt kunna jämföras med andra varianter."
+
+msgid "Be used to convert safely between datatypes."
+msgstr "Användas för säker konvertering mellan datatyper."
+
+msgid ""
+"Be used to abstract calling methods and their arguments (Godot exports all "
+"its functions through variants)."
+msgstr ""
+"Användas för att abstrahera anrop av metoder och deras argument (Godot "
+"exponerar alla sina funktioner via varianter)."
+
+msgid "Be used to defer calls or move data between threads."
+msgstr "Användas för att skjuta upp anrop eller flytta data mellan trådar."
+
+msgid "Be serialized as binary and stored to disk, or transferred via network."
+msgstr "Serialiseras binärt och sparas på disk eller överföras via nätverket."
+
+msgid ""
+"Be serialized to text and use it for printing values and editable settings."
+msgstr ""
+"Serialiseras till text och användas för att skriva ut värden och redigerbara "
+"inställningar."
+
+msgid "Work as an exported property, so the editor can edit it universally."
+msgstr ""
+"Fungera som en exporterad egenskap som kan redigeras överallt i redigeraren."
+
+msgid "Be used for dictionaries, arrays, parsers, etc."
+msgstr "Användas för avbildningar, arrayer, parsrar och liknande."
+
+msgid ""
+"Basically, thanks to the Variant class, writing Godot itself was a much, "
+"much easier task, as it allows for highly dynamic constructs not common of C+"
+"+ with little effort. Become a friend of Variant today."
+msgstr ""
+"Tack vare klassen Variant var det mycket enklare att skriva själva Godot. "
+"Den gör det lätt att skapa dynamiska konstruktioner som är ovanliga i C++. "
+"Börja använda Variant redan i dag."
+
+msgid ""
+"All types within Variant except Nil and Object **cannot** be ``null`` and "
+"must always store a valid value. These types within Variant are therefore "
+"called *non-nullable* types."
+msgstr ""
+"Alla typer i Variant utom Nil och Object **kan inte** vara ``null`` utan "
+"måste alltid innehålla ett giltigt värde. Därför kallas dessa typer i "
+"Variant för *icke-nullbara* typer."
+
+msgid ""
+"One of the Variant types is *Nil* which can only store the value ``null``. "
+"Therefore, it is possible for a Variant to contain the value ``null``, even "
+"though all Variant types excluding Nil and Object are non-nullable."
+msgstr ""
+"En av Variant-typerna är *Nil*, som bara kan innehålla värdet ``null``. En "
+"Variant kan alltså innehålla ``null``, trots att alla Variant-typer utom Nil "
+"och Object är icke-nullbara."
+
+msgid "References"
+msgstr "Referenser"
+
+msgid ""
+"`core/variant/variant.h <https://github.com/godotengine/godot/blob/master/"
+"core/variant/variant.h>`__"
+msgstr ""
+"`core/variant/variant.h <https://github.com/godotengine/godot/blob/master/"
+"core/variant/variant.h>`__"
+
+msgid "List of variant types"
+msgstr "Lista över Variant-typer"
+
+msgid "These types are available in Variant:"
+msgstr "Följande typer finns i Variant:"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Notes"
+msgstr "Anteckningar"
+
+msgid "Nil (can only store ``null``)"
+msgstr "Nil (kan bara innehålla ``null``)"
+
+msgid "Nullable type"
+msgstr "Nullbar typ"
+
+msgid ":ref:`class_bool`"
+msgstr ":ref:`class_bool`"
+
+msgid ":ref:`class_int`"
+msgstr ":ref:`class_int`"
+
+msgid ":ref:`class_float`"
+msgstr ":ref:`class_float`"
+
+msgid ":ref:`class_string`"
+msgstr ":ref:`class_string`"
+
+msgid ":ref:`class_vector2`"
+msgstr ":ref:`class_vector2`"
+
+msgid ":ref:`class_vector2i`"
+msgstr ":ref:`class_vector2i`"
+
+msgid ":ref:`class_rect2`"
+msgstr ":ref:`class_rect2`"
+
+msgid "2D counterpart of AABB"
+msgstr "AABB:s motsvarighet i 2D"
+
+msgid ":ref:`class_rect2i`"
+msgstr ":ref:`class_rect2i`"
+
+msgid ":ref:`class_vector3`"
+msgstr ":ref:`class_vector3`"
+
+msgid ":ref:`class_vector3i`"
+msgstr ":ref:`class_vector3i`"
+
+msgid ":ref:`class_transform2d`"
+msgstr ":ref:`class_transform2d`"
+
+msgid ":ref:`class_vector4`"
+msgstr ":ref:`class_vector4`"
+
+msgid ":ref:`class_vector4i`"
+msgstr ":ref:`class_vector4i`"
+
+msgid ":ref:`class_plane`"
+msgstr ":ref:`class_plane`"
+
+msgid ":ref:`class_quaternion`"
+msgstr ":ref:`class_quaternion`"
+
+msgid ":ref:`class_aabb`"
+msgstr ":ref:`class_aabb`"
+
+msgid "3D counterpart of Rect2"
+msgstr "3D-motsvarigheten till Rect2"
+
+msgid ":ref:`class_basis`"
+msgstr ":ref:`class_basis`"
+
+msgid ":ref:`class_transform3d`"
+msgstr ":ref:`class_transform3d`"
+
+msgid ":ref:`class_projection`"
+msgstr ":ref:`class_projection`"
+
+msgid ":ref:`class_color`"
+msgstr ":ref:`class_color`"
+
+msgid ":ref:`class_stringname`"
+msgstr ":ref:`class_stringname`"
+
+msgid ":ref:`class_nodepath`"
+msgstr ":ref:`class_nodepath`"
+
+msgid ":ref:`class_rid`"
+msgstr ":ref:`class_rid`"
+
+msgid ":ref:`class_object`"
+msgstr ":ref:`class_object`"
+
+msgid ":ref:`class_callable`"
+msgstr ":ref:`class_callable`"
+
+msgid ":ref:`class_signal`"
+msgstr ":ref:`class_signal`"
+
+msgid ":ref:`class_dictionary`"
+msgstr ":ref:`class_dictionary`"
+
+msgid ":ref:`class_array`"
+msgstr ":ref:`class_array`"
+
+msgid ":ref:`class_packedbytearray`"
+msgstr ":ref:`class_packedbytearray`"
+
+msgid ":ref:`class_packedint32array`"
+msgstr ":ref:`class_packedint32array`"
+
+msgid ":ref:`class_packedint64array`"
+msgstr ":ref:`class_packedint64array`"
+
+msgid ":ref:`class_packedfloat32array`"
+msgstr ":ref:`class_packedfloat32array`"
+
+msgid ":ref:`class_packedfloat64array`"
+msgstr ":ref:`class_packedfloat64array`"
+
+msgid ":ref:`class_packedstringarray`"
+msgstr ":ref:`class_packedstringarray`"
+
+msgid ":ref:`class_packedvector2array`"
+msgstr ":ref:`class_packedvector2array`"
+
+msgid ":ref:`class_packedvector3array`"
+msgstr ":ref:`class_packedvector3array`"
+
+msgid ":ref:`class_packedcolorarray`"
+msgstr ":ref:`class_packedcolorarray`"
+
+msgid ":ref:`class_packedvector4array`"
+msgstr ":ref:`class_packedvector4array`"
+
+msgid "Containers: Array and Dictionary"
+msgstr "Behållare: Array och Dictionary"
+
+msgid ""
+"Both :ref:`class_array` and :ref:`class_dictionary` are implemented using "
+"variants. A Dictionary can match any datatype used as key to any other "
+"datatype. An Array just holds an array of Variants. Of course, a Variant can "
+"also hold a Dictionary or an Array inside, making it even more flexible."
+msgstr ""
+"Både :ref:`class_array` och :ref:`class_dictionary` är implementerade med "
+"varianter. En Dictionary kan koppla en nyckel av valfri datatyp till ett "
+"värde av valfri annan datatyp. En Array innehåller helt enkelt en array med "
+"varianter. En Variant kan förstås också innehålla en Dictionary eller Array, "
+"vilket gör den ännu mer flexibel."
+
+msgid ""
+"Modifications to a container will modify all references to it. A :ref:`Mutex "
+"<doc_core_concurrency_types>` should be created to lock it if :ref:`multi-"
+"threaded access <doc_using_multiple_threads>` is desired."
+msgstr ""
+"Ändringar i en behållare påverkar alla referenser till den. En :ref:`Mutex "
+"<doc_core_concurrency_types>` bör skapas för att låsa den om åtkomst "
+"från :ref:`flera trådar <doc_using_multiple_threads>` behövs."
+
+msgid ""
+"`core/variant/dictionary.h <https://github.com/godotengine/godot/blob/master/"
+"core/variant/dictionary.h>`__"
+msgstr ""
+"`core/variant/dictionary.h <https://github.com/godotengine/godot/blob/master/"
+"core/variant/dictionary.h>`__"
+
+msgid ""
+"`core/variant/array.h <https://github.com/godotengine/godot/blob/master/core/"
+"variant/array.h>`__"
+msgstr ""
+"`core/variant/array.h <https://github.com/godotengine/godot/blob/master/core/"
+"variant/array.h>`__"
