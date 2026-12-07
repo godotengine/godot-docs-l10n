@@ -218,7 +218,7 @@ enum **ActionMode**: :ref:`🔗<enum_BaseButton_ActionMode>`
 
 :ref:`ActionMode<enum_BaseButton_ActionMode>` **ACTION_MODE_BUTTON_PRESS** = ``0``
 
-Requiere sólo una pulsación para considerar el botón pulsado.
+Requiere solo una pulsación para considerar el botón pulsado.
 
 .. _class_BaseButton_constant_ACTION_MODE_BUTTON_RELEASE:
 

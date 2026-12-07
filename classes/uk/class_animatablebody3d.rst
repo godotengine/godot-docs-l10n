@@ -31,7 +31,7 @@ AnimatableBody3D
 
 - `Демо-версія шутера від третьої особи (TPS) <https://store.godotengine.org/asset/godot-foundation/third-person-shooter-demo/>`__
 
-- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
+- `Демоверсія гри Voxel <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

@@ -654,9 +654,9 @@ enum **OversamplingWithScale**: :ref:`🔗<enum_CanvasItem_OversamplingWithScale
 - |void| **set_oversampling_with_scale**\ (\ value\: :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>`\ )
 - :ref:`OversamplingWithScale<enum_CanvasItem_OversamplingWithScale>` **get_oversampling_with_scale**\ (\ )
 
-If enabled, oversampling for this **CanvasItem** is automatically adjusted with scale. This makes fonts and :ref:`DPITexture<class_DPITexture>` images automatically re-render to match the actual scale they are drawn at, for crisper visuals. This has a performance impact on the CPU every time the node's scale changes, so it is disabled by default.
+若启用，此 **CanvasItem** 的超采样将随缩放自动调整。这会使字体和 :ref:`DPITexture<class_DPITexture>` 图像自动重新渲染，以匹配其被绘制时的实际缩放值，从而获得更清晰的视觉效果。每次节点的缩放发生变化时，这都会对 CPU 造成性能影响，因此默认禁用。
 
-\ **Note:** For :ref:`Control<class_Control>` nodes with :ref:`Control.offset_transform_enabled<class_Control_property_offset_transform_enabled>` set to ``true``, scale-based oversampling is only effective if :ref:`Control.offset_transform_visual_only<class_Control_property_offset_transform_visual_only>` is ``false``. This ensures there is no performance overhead when using visual-only offset transforms (as often used in animations).
+\ **注意：** 对于将 :ref:`Control.offset_transform_enabled<class_Control_property_offset_transform_enabled>` 设置为 ``true`` 的 :ref:`Control<class_Control>` 节点，基于缩放的超采样仅在 :ref:`Control.offset_transform_visual_only<class_Control_property_offset_transform_visual_only>` 为 ``false`` 时有效。这确保了在使用仅视觉偏移变换（常用于动画）时不会产生性能开销。
 
 .. rst-class:: classref-item-separator
 

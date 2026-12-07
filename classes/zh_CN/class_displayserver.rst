@@ -5849,9 +5849,9 @@ Returns the ID of the window at the specified screen ``position`` (in pixels). O
 
 |void| **hide_toast_notification**\ (\ id\: :ref:`int<class_int>`\ ) :ref:`🔗<class_DisplayServer_method_hide_toast_notification>`
 
-Hides the toast notification with ``id`` returned by :ref:`send_toast_notification()<class_DisplayServer_method_send_toast_notification>`.
+隐藏带有 :ref:`send_toast_notification()<class_DisplayServer_method_send_toast_notification>` 返回的 ``id`` 的Toast通知。
 
-\ **Note:** This method is only implemented on Windows.
+\ **注意：**\ 该方法仅在 Windows 上实现。
 
 .. rst-class:: classref-item-separator
 

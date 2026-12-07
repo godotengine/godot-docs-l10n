@@ -372,7 +372,7 @@ Un ``looped_flag`` se utiliza para el procesamiento interno inmediatamente despu
 
 :ref:`float<class_float>` **blend_input**\ (\ input_index\: :ref:`int<class_int>`, time\: :ref:`float<class_float>`, seek\: :ref:`bool<class_bool>`, is_external_seeking\: :ref:`bool<class_bool>`, blend\: :ref:`float<class_float>`, filter\: :ref:`FilterAction<enum_AnimationNode_FilterAction>` = 0, sync\: :ref:`bool<class_bool>` = true, test_only\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_AnimationNode_method_blend_input>`
 
-Mezcla una entrada. Esto sólo es útil para los nodos creados para un :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`. El parametro ``time`` es un delta relativo, a menos que ``seek`` sea ``true``, en cuyo caso es absoluto. Se puede pasar opcionalmente a un modo de filtro.
+Mezcla una entrada. Esto solo es útil para los nodos creados para un :ref:`AnimationNodeBlendTree<class_AnimationNodeBlendTree>`. El parametro ``time`` es un delta relativo, a menos que ``seek`` sea ``true``, en cuyo caso es absoluto. Se puede pasar opcionalmente a un modo de filtro.
 
 .. rst-class:: classref-item-separator
 
@@ -384,7 +384,7 @@ Mezcla una entrada. Esto sólo es útil para los nodos creados para un :ref:`Ani
 
 :ref:`float<class_float>` **blend_node**\ (\ name\: :ref:`StringName<class_StringName>`, node\: :ref:`AnimationNode<class_AnimationNode>`, time\: :ref:`float<class_float>`, seek\: :ref:`bool<class_bool>`, is_external_seeking\: :ref:`bool<class_bool>`, blend\: :ref:`float<class_float>`, filter\: :ref:`FilterAction<enum_AnimationNode_FilterAction>` = 0, sync\: :ref:`bool<class_bool>` = true, test_only\: :ref:`bool<class_bool>` = false\ ) :ref:`🔗<class_AnimationNode_method_blend_node>`
 
-Mezcla otro nodo de animación (en caso de que este nodo contenga nodos hijos de animación). Esta función es útil sólo si hereda de :ref:`AnimationRootNode<class_AnimationRootNode>` En cambio, de lo contrario, los editores no mostrarán su nodo de animación para su adición.
+Mezcla otro nodo de animación (en caso de que este nodo contenga nodos hijos de animación). Esta función es útil solo si hereda de :ref:`AnimationRootNode<class_AnimationRootNode>` En cambio, de lo contrario, los editores no mostrarán su nodo de animación para su adición.
 
 .. rst-class:: classref-item-separator
 
@@ -482,7 +482,7 @@ Devuelve ``true`` si este nodo de animación se está procesando en modo de solo
 
 |void| **remove_input**\ (\ index\: :ref:`int<class_int>`\ ) :ref:`🔗<class_AnimationNode_method_remove_input>`
 
-Elimina una entrada, llama a esto sólo cuando está inactivo.
+Elimina una entrada, llama a esto solo cuando está inactivo.
 
 .. rst-class:: classref-item-separator
 

@@ -606,9 +606,9 @@ The limit angle of positive side of the secondary rotation when :ref:`symmetry_l
 - |void| **set_symmetry_limitation**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_limitation_symmetry**\ (\ )
 
-If ``true``, the limitations are spread from the bone symmetrically.
+Si ``true``, las limitaciones se distribuyen simétricamente desde el hueso.
 
-If ``false``, the limitation can be specified separately for each side of the reference pose. In here, the reference pose is the bone pose immediately before processing this modifier.
+Si ``false``, la limitación se puede especificar por separado para cada lado de la pose de referencia. En este caso, la pose de referencia es la pose del hueso inmediatamente anterior al procesamiento de este modificador.
 
 .. rst-class:: classref-item-separator
 

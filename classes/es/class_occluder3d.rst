@@ -9,23 +9,23 @@ Occluder3D
 
 **Heredado por:** :ref:`ArrayOccluder3D<class_ArrayOccluder3D>`, :ref:`BoxOccluder3D<class_BoxOccluder3D>`, :ref:`PolygonOccluder3D<class_PolygonOccluder3D>`, :ref:`QuadOccluder3D<class_QuadOccluder3D>`, :ref:`SphereOccluder3D<class_SphereOccluder3D>`
 
-Occluder shape resource for use with occlusion culling in :ref:`OccluderInstance3D<class_OccluderInstance3D>`.
+Recurso de forma de oclusor para utilizar en el descarte por oclusión de :ref:`OccluderInstance3D<class_OccluderInstance3D>`.
 
 .. rst-class:: classref-introduction-group
 
 Descripción
 ----------------------
 
-**Occluder3D** stores an occluder shape that can be used by the engine's occlusion culling system.
+**Occluder3D** almacena una forma de oclusor que puede utilizar el sistema de descarte por oclusión del motor.
 
-See :ref:`OccluderInstance3D<class_OccluderInstance3D>`'s documentation for instructions on setting up occlusion culling.
+Consulta la documentación de :ref:`OccluderInstance3D<class_OccluderInstance3D>` para obtener instrucciones sobre cómo configurar el descarte por oclusión.
 
 .. rst-class:: classref-introduction-group
 
 Tutoriales
 --------------------
 
-- :doc:`Occlusion Culling <../tutorials/3d/occlusion_culling>`
+- :doc:`Descarte por oclusión <../tutorials/3d/occlusion_culling>`
 
 .. rst-class:: classref-reftable-group
 

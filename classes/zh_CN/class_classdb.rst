@@ -512,9 +512,9 @@ GDExtension 编辑器类型。
 
 :ref:`bool<class_bool>` **is_class_exposed**\ (\ class\: :ref:`StringName<class_StringName>`\ ) |const| :ref:`🔗<class_ClassDB_method_is_class_exposed>`
 
-Returns whether this ``class`` is exposed or not.
+返回此 ``class`` 是否已公开。
 
-Godot uses internal and platform specific classes at run time. **ClassDB** is able to work with those and lists them like any other class. This method can be used to filter them out if your use-case requires it.
+Godot 在运行时会使用内部及平台特定的类。\ **ClassDB** 能够处理这些类，并像其他类一样将其列出。如果你有使用的需求，可以使用此方法来筛选掉它们。
 
 .. rst-class:: classref-item-separator
 

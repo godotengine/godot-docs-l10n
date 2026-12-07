@@ -43,7 +43,7 @@ Este recurso contiene los datos que pueden utilizarse para animar cualquier cosa
 
 
 
-Las animaciones son sólo contenedores de datos y deben añadirse a nodos como un :ref:`AnimationPlayer<class_AnimationPlayer>` para poder ser reproducidas. Las pistas de animación tienen diferentes tipos, cada una con su propio conjunto de métodos dedicados. Véase :ref:`TrackType<enum_Animation_TrackType>` para ver los tipos disponibles.
+Las animaciones son solo contenedores de datos y deben añadirse a nodos como un :ref:`AnimationPlayer<class_AnimationPlayer>` para poder ser reproducidas. Las pistas de animación tienen diferentes tipos, cada una con su propio conjunto de métodos dedicados. Véase :ref:`TrackType<enum_Animation_TrackType>` para ver los tipos disponibles.
 
 \ **Nota:** Para posición/rotación/escala en 3D, se recomienda utilizar los tipos de pista dedicados :ref:`TYPE_POSITION_3D<class_Animation_constant_TYPE_POSITION_3D>`, :ref:`TYPE_ROTATION_3D<class_Animation_constant_TYPE_ROTATION_3D>` y :ref:`TYPE_SCALE_3D<class_Animation_constant_TYPE_SCALE_3D>` en lugar de :ref:`TYPE_VALUE<class_Animation_constant_TYPE_VALUE>` por razones de rendimiento.
 

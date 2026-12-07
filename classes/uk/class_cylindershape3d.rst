@@ -29,7 +29,7 @@ CylinderShape3D
 
 - `Демонстрація тестів з 3D-фізики <https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/>`__
 
-- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
+- `Демоверсія гри Voxel <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

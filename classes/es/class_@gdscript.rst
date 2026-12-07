@@ -321,7 +321,7 @@ Si quieres usar enums con nombre de GDScript, entonces en cambio usa :ref:`@expo
 
 **@export_exp_easing**\ (\ hints\: :ref:`String<class_String>` = "", ...\ ) |vararg| :ref:`🔗<class_@GDScript_annotation_@export_exp_easing>`
 
-Exporta una propiedad de punto flotante con un widget de editor suavizado. Se pueden añadir pistas adicionales para ajustar el comportamiento del widget. ``"attenuation"`` invierte la curva, lo cual lo hace más intuitivo para editar las propiedades de atenuación. ``"positive_only"`` limita los valores para que sólo sean iguales o mayores que cero.
+Exporta una propiedad de punto flotante con un widget de editor suavizado. Se pueden añadir pistas adicionales para ajustar el comportamiento del widget. ``"attenuation"`` invierte la curva, lo cual lo hace más intuitivo para editar las propiedades de atenuación. ``"positive_only"`` limita los valores para que solo sean iguales o mayores que cero.
 
 Véase además :ref:`@GlobalScope.PROPERTY_HINT_EXP_EASING<class_@GlobalScope_constant_PROPERTY_HINT_EXP_EASING>`.
 
@@ -461,7 +461,7 @@ Véase también :ref:`@GlobalScope.PROPERTY_HINT_LAYERS_2D_PHYSICS<class_@Global
 
 **@export_flags_2d_render**\ (\ ) :ref:`🔗<class_@GDScript_annotation_@export_flags_2d_render>`
 
-Exporta un Integer como un campo de bandera de bit para las capas de renderizado 2D. El widget del inspector usará los nombres de capa definidos en :ref:`ProjectSettings.layer_names/2d_render/layer_1<class_ProjectSettings_property_layer_names/2d_render/layer_1>`.
+Exporta un Integer como un campo de bandera de bit para las capas de renderizado 2D. El widget del panel Inspector usará los nombres de capa definidos en :ref:`ProjectSettings.layer_names/2d_render/layer_1<class_ProjectSettings_property_layer_names/2d_render/layer_1>`.
 
 Véase también :ref:`@GlobalScope.PROPERTY_HINT_LAYERS_2D_RENDER<class_@GlobalScope_constant_PROPERTY_HINT_LAYERS_2D_RENDER>`.
 
@@ -537,7 +537,7 @@ Véase también :ref:`@GlobalScope.PROPERTY_HINT_LAYERS_3D_RENDER<class_@GlobalS
 
 **@export_flags_avoidance**\ (\ ) :ref:`🔗<class_@GDScript_annotation_@export_flags_avoidance>`
 
-Exporta una propiedad de tipo Integer como un campo de bandera de bits para las capas de prevención de navegación. El widget en el Inspector usará los nombres de capas definidos en :ref:`ProjectSettings.layer_names/avoidance/layer_1<class_ProjectSettings_property_layer_names/avoidance/layer_1>`.
+Exporta una propiedad de tipo Integer como un campo de bandera de bits para las capas de prevención de navegación. El widget en el panel Inspector usará los nombres de capas definidos en :ref:`ProjectSettings.layer_names/avoidance/layer_1<class_ProjectSettings_property_layer_names/avoidance/layer_1>`.
 
 Véase también :ref:`@GlobalScope.PROPERTY_HINT_LAYERS_AVOIDANCE<class_@GlobalScope_constant_PROPERTY_HINT_LAYERS_AVOIDANCE>`.
 
@@ -577,7 +577,7 @@ Véase también :ref:`@GlobalScope.PROPERTY_HINT_GLOBAL_DIR<class_@GlobalScope_c
 
 Exporta una propiedad de tipo :ref:`String<class_String>`, :ref:`Array<class_Array>`\ \[:ref:`String<class_String>`\ \], o :ref:`PackedStringArray<class_PackedStringArray>` como ruta absoluta a un archivo. La ruta puede ser tomada desde el Sistema de Archivos entero. Véase :ref:`@export_file<class_@GDScript_annotation_@export_file>` para limitarlo a las carpetas del proyecto y a sus subcarpetas.
 
-Si se proporciona ``filter``, sólo los archivos marcados estarán disponibles para la selección.
+Si se proporciona ``filter``, solo los archivos marcados estarán disponibles para la selección.
 
 Véase también :ref:`@GlobalScope.PROPERTY_HINT_GLOBAL_FILE<class_@GlobalScope_constant_PROPERTY_HINT_GLOBAL_FILE>`.
 

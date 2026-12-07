@@ -12,23 +12,23 @@ Un color representado en formato RGBA.
 Descripción
 ----------------------
 
-A color represented in RGBA format by a red (:ref:`r<class_Color_property_r>`), green (:ref:`g<class_Color_property_g>`), blue (:ref:`b<class_Color_property_b>`), and alpha (:ref:`a<class_Color_property_a>`) component. Each component is a 32-bit floating-point value, usually ranging from ``0.0`` to ``1.0``. Some properties (such as :ref:`CanvasItem.modulate<class_CanvasItem_property_modulate>`) may support values greater than ``1.0``, for overbright or HDR (High Dynamic Range) colors.
+Un color representado en formato RGBA mediante un componente rojo (:ref:`r<class_Color_property_r>`), verde (:ref:`g<class_Color_property_g>`), azul (:ref:`b<class_Color_property_b>`) y alfa (:ref:`a<class_Color_property_a>`). Cada componente es un valor de punto flotante de 32 bits, usualmente en el rango de ``0.0`` a ``1.0``. Algunas propiedades (como :ref:`CanvasItem.modulate<class_CanvasItem_property_modulate>`) pueden admitir valores mayores a ``1.0``, para colores de brillo superior al normal o HDR (Rango Dinámico Alto).
 
-Colors can be created in a number of ways: By the various **Color** constructors, by static methods such as :ref:`from_hsv()<class_Color_method_from_hsv>`, and by using a name from the set of standardized colors based on `X11 color names <https://en.wikipedia.org/wiki/X11_color_names>`__ with the addition of :ref:`TRANSPARENT<class_Color_constant_TRANSPARENT>`.
+Los colores pueden crearse de varias maneras: mediante los diversos constructores de **Color**, mediante métodos estáticos como :ref:`from_hsv()<class_Color_method_from_hsv>`, y usando un nombre del conjunto de colores estandarizados basados en los `nombres de colores X11 <https://en.wikipedia.org/wiki/X11_color_names>`__, con la adición de :ref:`TRANSPARENT<class_Color_constant_TRANSPARENT>`.
 
-\ `Color constants cheatsheet <https://raw.githubusercontent.com/godotengine/godot-docs/master/img/color_constants.png>`__\ 
+\ `Hoja de referencia de constantes de color <https://raw.githubusercontent.com/godotengine/godot-docs/master/img/color_constants.png>`__\ 
 
-Although **Color** may be used to store values of any encoding, the red (:ref:`r<class_Color_property_r>`), green (:ref:`g<class_Color_property_g>`), and blue (:ref:`b<class_Color_property_b>`) properties of **Color** are expected by Godot to be encoded using the `nonlinear sRGB transfer function <https://en.wikipedia.org/wiki/SRGB#Transfer_function_(%22gamma%22)>`__ unless otherwise stated. This color encoding is used by many traditional art and web tools, making it easy to match colors between Godot and these tools. Godot uses `Rec. ITU-R BT.709 <https://en.wikipedia.org/wiki/Rec._709>`__ color primaries, which are used by the sRGB standard.
+Aunque **Color** puede usarse para almacenar valores de cualquier codificación, se espera que las propiedades rojo (:ref:`r<class_Color_property_r>`), verde (:ref:`g<class_Color_property_g>`) y azul (:ref:`b<class_Color_property_b>`) de **Color** estén codificadas por Godot usando la `función de transferencia sRGB no lineal <https://en.wikipedia.org/wiki/SRGB#Transfer_function_(%22gamma%22)>`__, a menos que se indique lo contrario. Esta codificación de color es utilizada por muchas herramientas tradicionales de arte y web, lo que facilita la coincidencia de colores entre Godot y estas herramientas. Godot utiliza los primarios de color `Rec. ITU-R BT.709 <https://en.wikipedia.org/wiki/Rec._709>`__, que son utilizadas por el estándar sRGB.
 
-All physical simulation, such as lighting calculations, and colorimetry transformations, such as :ref:`get_luminance()<class_Color_method_get_luminance>`, must be performed on linearly encoded values to produce correct results. When performing these calculations, convert **Color** to and from linear encoding using :ref:`srgb_to_linear()<class_Color_method_srgb_to_linear>` and :ref:`linear_to_srgb()<class_Color_method_linear_to_srgb>`.
+Todas las simulaciones físicas, como los cálculos de iluminación, y las transformaciones colorimétricas, como :ref:`get_luminance()<class_Color_method_get_luminance>`, deben realizarse sobre valores codificados linealmente para producir resultados correctos. Al realizar estos cálculos, convierte **Color** a y desde la codificación lineal usando :ref:`srgb_to_linear()<class_Color_method_srgb_to_linear>` y :ref:`linear_to_srgb()<class_Color_method_linear_to_srgb>`.
 
-\ **Note:** In a boolean context, a Color will evaluate to ``false`` if it is equal to ``Color(0, 0, 0, 1)`` (opaque black). Otherwise, a Color will always evaluate to ``true``.
+\ **Nota:** En un contexto booleano, un Color evaluará a ``false`` si es igual a ``Color(0, 0, 0, 1)`` (negro opaco). De lo contrario, un Color siempre evaluará a ``true``.
 
-\ **Note:** In C#, color constants are defined in the ``Colors`` static class instead of ``Color``. Additionally, named colors use ``PascalCase`` syntax instead of ``UPPER_SNAKE_CASE``. For example, ``Color.ALICE_BLUE`` in GDScript is ``Colors.AliceBlue`` in C#.
+\ **Nota:** En C#, las constantes de color se definen en la clase estática ``Colors`` en lugar de ``Color``. Además, los nombres de los colores utilizan la sintaxis ``PascalCase`` en lugar de ``UPPER_SNAKE_CASE``. Por ejemplo, ``Color.ALICE_BLUE`` en GDScript equivale a ``Colors.AliceBlue`` en C#.
 
 .. classref_note::
 
-    Color has a constructor that accepts an integer parameter not listed below. The integer must be a 32-bit unsigned value and is best specified in hexadecimal, e.g. ``Color(0xRRGGBBAA)``. The alpha value must always be specified, as ``0xRRGGBB`` would be interpreted as ``0x00RRGGBB`` instead.
+    Color tiene un constructor que acepta un parámetro de tipo entero que no aparece en la lista siguiente. El entero debe ser un valor sin signo de 32 bits y se recomienda especificarlo en hexadecimal, por ejemplo, ``Color(0xRRGGBBAA)``. El valor alfa debe especificarse siempre, ya que ``0xRRGGBB`` se interpretaría como ``0x00RRGGBB``.
 
 .. note::
 

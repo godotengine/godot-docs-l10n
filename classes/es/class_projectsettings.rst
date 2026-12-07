@@ -12213,9 +12213,9 @@ Sets the quality of the subsurface scattering effect. Higher values are slower b
 
 :ref:`float<class_float>` **rendering/environment/subsurface_scattering/subsurface_scattering_scale** = ``0.05`` :ref:`🔗<class_ProjectSettings_property_rendering/environment/subsurface_scattering/subsurface_scattering_scale>`
 
-Scales the distance over which samples are taken for subsurface scattering effect. Changing this does not impact performance, but higher values will result in significant artifacts as the samples will become obviously spread out. A lower value results in a smaller spread of scattered light. See also :ref:`rendering/environment/subsurface_scattering/subsurface_scattering_depth_scale<class_ProjectSettings_property_rendering/environment/subsurface_scattering/subsurface_scattering_depth_scale>`.
+Escala la distancia a lo largo de la cual se toman las muestras para el efecto de dispersión subsuperficial. Cambiar este valor no afecta al rendimiento, pero los valores más altos producirán artefactos significativos, ya que las muestras estarán visiblemente más separadas. Un valor más bajo da como resultado una menor dispersión de la luz. Consulta también :ref:`rendering/environment/subsurface_scattering/subsurface_scattering_depth_scale<class_ProjectSettings_property_rendering/environment/subsurface_scattering/subsurface_scattering_depth_scale>`.
 
-\ **Note:** This property is only read when the project starts. To set the subsurface scattering scale at runtime, call :ref:`RenderingServer.sub_surface_scattering_set_scale()<class_RenderingServer_method_sub_surface_scattering_set_scale>` instead.
+\ **Nota:** Esta propiedad solo se lee al iniciar el proyecto. Para establecer la escala de dispersión subsuperficial durante la ejecución, llama a :ref:`RenderingServer.sub_surface_scattering_set_scale()<class_RenderingServer_method_sub_surface_scattering_set_scale>`.
 
 .. rst-class:: classref-item-separator
 
@@ -13021,7 +13021,7 @@ Enables the use of physically based units for light sources. Physically based un
 
 :ref:`float<class_float>` **rendering/limits/cluster_builder/max_clustered_elements** = ``512`` :ref:`🔗<class_ProjectSettings_property_rendering/limits/cluster_builder/max_clustered_elements>`
 
-El número máximo de elementos agrupados en clústeres (:ref:`OmniLight3D<class_OmniLight3D>` + :ref:`SpotLight3D<class_SpotLight3D>` + :ref:`Decal<class_Decal>` + :ref:`ReflectionProbe<class_ReflectionProbe>`) que se pueden renderizar simultáneamente en la vista de la cámara. Si hay más elementos agrupados en clústeres en la vista de la cámara, algunos no se renderizarán (lo que provocará que aparezcan repentinamente al mover la cámara). Activar la atenuación por distancia en las luces y los decals (:ref:`Light3D.distance_fade_enabled<class_Light3D_property_distance_fade_enabled>`, :ref:`Decal.distance_fade_enabled<class_Decal_property_distance_fade_enabled>`) puede ayudar a evitar alcanzar este límite.
+El número máximo de elementos agrupados en clústeres (:ref:`OmniLight3D<class_OmniLight3D>` + :ref:`SpotLight3D<class_SpotLight3D>` + :ref:`Decal<class_Decal>` + :ref:`ReflectionProbe<class_ReflectionProbe>`) que se pueden renderizar simultáneamente en la vista de la cámara. Si hay más elementos agrupados en clústeres en la vista de la cámara, algunos no se renderizarán (lo que provocará que aparezcan repentinamente al mover la cámara). Activar la desvanecimiento por distancia en las luces y los decals (:ref:`Light3D.distance_fade_enabled<class_Light3D_property_distance_fade_enabled>`, :ref:`Decal.distance_fade_enabled<class_Decal_property_distance_fade_enabled>`) puede ayudar a evitar alcanzar este límite.
 
 Reducir este valor puede mejorar el rendimiento de la GPU en determinadas configuraciones, incluso si el proyecto nunca alcanza el número máximo de elementos agrupados en clústeres.
 

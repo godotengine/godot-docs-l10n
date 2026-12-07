@@ -33,7 +33,7 @@ Thread
 
 - :doc:`Нитка-безпечні API <../tutorials/performance/thread_safe_apis>`
 
-- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
+- `Демоверсія гри Voxel <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

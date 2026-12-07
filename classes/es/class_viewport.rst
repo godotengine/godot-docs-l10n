@@ -1939,7 +1939,7 @@ La escala de resolución a usar para el campo de distancia con signo 2D. Valores
 - |void| **set_snap_2d_transforms_to_pixel**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_snap_2d_transforms_to_pixel_enabled**\ (\ )
 
-Si es ``true``, los nodos :ref:`CanvasItem<class_CanvasItem>` se ajustarán internamente a píxeles completos. Su posición aún puede ser sub-pixel, pero los decimales no tendrán efecto. Esto puede llevar a una apariencia más nítida a costa de un movimiento menos suave, especialmente cuando el suavizado de :ref:`Camera2D<class_Camera2D>` está habilitado.
+Si es ``true``, los nodos :ref:`CanvasItem<class_CanvasItem>` se ajustarán internamente a píxeles completos. Su posición aún puede ser subpíxel, pero los decimales no tendrán efecto. Esto puede llevar a una apariencia más nítida a costa de un movimiento menos suave, especialmente cuando el suavizado de :ref:`Camera2D<class_Camera2D>` está habilitado.
 
 .. rst-class:: classref-item-separator
 

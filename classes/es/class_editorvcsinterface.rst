@@ -184,7 +184,7 @@ A commit is encountered from the commit area.
 
 :ref:`TreeArea<enum_EditorVCSInterface_TreeArea>` **TREE_AREA_STAGED** = ``1``
 
-A file is encountered from the staged area.
+Se encontrado un archivo en el área de preparación.
 
 .. _class_EditorVCSInterface_constant_TREE_AREA_UNSTAGED:
 
@@ -192,7 +192,7 @@ A file is encountered from the staged area.
 
 :ref:`TreeArea<enum_EditorVCSInterface_TreeArea>` **TREE_AREA_UNSTAGED** = ``2``
 
-A file is encountered from the unstaged area.
+Se encuentra un archivo en el área de cambios sin preparar.
 
 .. rst-class:: classref-section-separator
 
@@ -233,7 +233,7 @@ Checks out a ``branch_name`` in the VCS.
 
 |void| **_commit**\ (\ msg\: :ref:`String<class_String>`, amend\: :ref:`bool<class_bool>`\ ) |virtual| :ref:`🔗<class_EditorVCSInterface_private_method__commit>`
 
-Commits the currently staged changes and applies the commit ``msg`` to the resulting commit. If ``amend`` is ``true`` the commit will modify the most recent commit instead.
+Confirma los cambios actualmente preparados y aplica el mensaje del commit ``msg`` al commit resultante. Si ``amend`` es ``true``, el commit modificará el commit más reciente en su lugar.
 
 .. rst-class:: classref-item-separator
 
@@ -473,7 +473,7 @@ Shuts down VCS plugin instance. Called when the user either closes the editor or
 
 |void| **_stage_file**\ (\ file_path\: :ref:`String<class_String>`\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__stage_file>`
 
-Stages the file present at ``file_path`` to the staged area.
+Añade el archivo ubicado en ``file_path`` al área de preparación.
 
 .. rst-class:: classref-item-separator
 
@@ -485,7 +485,7 @@ Stages the file present at ``file_path`` to the staged area.
 
 |void| **_unstage_file**\ (\ file_path\: :ref:`String<class_String>`\ ) |virtual| |required| :ref:`🔗<class_EditorVCSInterface_private_method__unstage_file>`
 
-Unstages the file present at ``file_path`` from the staged area to the unstaged area.
+Quita el archivo ubicado en ``file_path`` del área de preparación y lo devuelve al área de cambios sin preparar.
 
 .. rst-class:: classref-item-separator
 

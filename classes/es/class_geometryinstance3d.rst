@@ -303,7 +303,7 @@ The mode used to cast shadows from this instance.
 - |void| **set_custom_aabb**\ (\ value\: :ref:`AABB<class_AABB>`\ )
 - :ref:`AABB<class_AABB>` **get_custom_aabb**\ (\ )
 
-Overrides the bounding box of this node with a custom one. This can be used to avoid the expensive :ref:`AABB<class_AABB>` recalculation that happens when a skeleton is used with a :ref:`MeshInstance3D<class_MeshInstance3D>` or to have precise control over the :ref:`MeshInstance3D<class_MeshInstance3D>`'s bounding box. To use the default AABB, set value to an :ref:`AABB<class_AABB>` with all fields set to ``0.0``. To avoid frustum culling, set :ref:`custom_aabb<class_GeometryInstance3D_property_custom_aabb>` to a very large AABB that covers your entire game world such as ``AABB(-10000, -10000, -10000, 20000, 20000, 20000)``. To disable all forms of culling (including occlusion and layer culling), call :ref:`RenderingServer.instance_set_ignore_culling()<class_RenderingServer_method_instance_set_ignore_culling>` on the **GeometryInstance3D**'s :ref:`RID<class_RID>`.
+Sobrescribe la caja delimitadora de este nodo con una personalizada. Esto puede utilizarse para evitar el costoso recálculo de :ref:`AABB<class_AABB>` que se produce cuando se utiliza un esqueleto con un :ref:`MeshInstance3D<class_MeshInstance3D>`, o para tener un control preciso sobre la caja delimitadora del :ref:`MeshInstance3D<class_MeshInstance3D>`. Para utilizar la :ref:`AABB<class_AABB>` predeterminada, establece el valor en una :ref:`AABB<class_AABB>` con todos sus campos establecidos en ``0.0``. Para evitar el descarte por frustum, establece :ref:`custom_aabb<class_GeometryInstance3D_property_custom_aabb>` en una :ref:`AABB<class_AABB>` muy grande que abarque todo el mundo de tu juego, como ``AABB(-10000, -10000, -10000, 20000, 20000, 20000)``. Para desactivar todas las formas de descarte (incluidos el descarte por oclusión y el descarte por capas), llama a :ref:`RenderingServer.instance_set_ignore_culling()<class_RenderingServer_method_instance_set_ignore_culling>` en el :ref:`RID<class_RID>` del **GeometryInstance3D**.
 
 .. rst-class:: classref-item-separator
 
@@ -320,7 +320,7 @@ Overrides the bounding box of this node with a custom one. This can be used to a
 - |void| **set_extra_cull_margin**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_extra_cull_margin**\ (\ )
 
-The extra distance added to the GeometryInstance3D's bounding box (:ref:`AABB<class_AABB>`) to increase its cull box.
+La distancia adicional que se añade a la caja delimitadora (:ref:`AABB<class_AABB>`) del GeometryInstance3D para ampliar su caja de descarte.
 
 .. rst-class:: classref-item-separator
 

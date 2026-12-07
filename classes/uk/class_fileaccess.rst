@@ -68,7 +68,7 @@ FileAccess
 
 - :doc:`API бінарної серіалізації <../tutorials/io/binary_serialization_api>`
 
-- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
+- `Демоверсія гри Voxel <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

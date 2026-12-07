@@ -21,7 +21,7 @@ Una luz direccional es un tipo de nodo :ref:`Light2D<class_Light2D>` que modela 
 
 La luz se emite en la dirección +Y de la base global del nodo. Para una luz sin rotar, esto significa que la luz se emite hacia abajo. La posición del nodo se ignora; solo se usa la base para determinar la dirección de la luz.
 
-\ **Nota:** **DirectionalLight2D** no soporta máscaras de exclusión de luz (pero sí soporta máscaras de exclusión de sombra). Siempre iluminará los nodos 2D, independientemente de la :ref:`CanvasItem.light_mask<class_CanvasItem_property_light_mask>` del nodo 2D.
+\ **Nota:** **DirectionalLight2D** no admite máscaras de recorte de luces (aunque sí admite máscaras de descarte de sombras). Siempre iluminará los nodos 2D, independientemente de la :ref:`CanvasItem.light_mask<class_CanvasItem_property_light_mask>` del nodo 2D.
 
 .. rst-class:: classref-introduction-group
 
@@ -81,7 +81,7 @@ La altura de la luz. Se utiliza con el mapeo normal 2D. Rango de 0 (paralelo al 
 - |void| **set_max_distance**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_max_distance**\ (\ )
 
-La distancia máxima desde el centro de la cámara a la que los objetos pueden estar antes de que sus sombras sean eliminadas (en píxeles). Disminuir este valor puede evitar que los objetos situados fuera de la cámara proyecten sombras (al mismo tiempo que mejora el rendimiento). :ref:`Camera2D.zoom<class_Camera2D_property_zoom>` no es tomado en cuenta por :ref:`max_distance<class_DirectionalLight2D_property_max_distance>`, lo que significa que con valores de zoom más altos, las sombras parecerán desvanecerse antes al hacer zoom en un punto dado.
+La distancia máxima desde el centro de la cámara a la que los objetos pueden estar antes de que se descarten sus sombras (en píxeles). Disminuir este valor puede evitar que los objetos situados fuera de la cámara proyecten sombras (al mismo tiempo que mejora el rendimiento). :ref:`Camera2D.zoom<class_Camera2D_property_zoom>` no es tomado en cuenta por :ref:`max_distance<class_DirectionalLight2D_property_max_distance>`, lo que significa que con valores de zoom más altos, las sombras parecerán desvanecerse antes al hacer zoom en un punto dado.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

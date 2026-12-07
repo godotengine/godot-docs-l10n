@@ -179,7 +179,7 @@ Repite la :ref:`Texture2D<class_Texture2D>` de cada uno de los hijos de este nod
 - |void| **set_repeat_times**\ (\ value\: :ref:`int<class_int>`\ )
 - :ref:`int<class_int>` **get_repeat_times**\ (\ )
 
-Sobrescribe la cantidad de veces que se repite la textura. Cada copia de textura se extiende uniformemente desde el original por :ref:`repeat_size<class_Parallax2D_property_repeat_size>`. Útil para cuando se aleja con una cámara.
+Sobrescribe la cantidad de veces que se repite la textura. Cada copia de textura se distribuye uniformemente desde el original por :ref:`repeat_size<class_Parallax2D_property_repeat_size>`. Útil para cuando se aleja con una cámara.
 
 .. rst-class:: classref-item-separator
 

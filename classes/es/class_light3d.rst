@@ -393,7 +393,7 @@ La distancia desde la cámara a la que la luz comienza a desvanecerse (en unidad
 - |void| **set_enable_distance_fade**\ (\ value\: :ref:`bool<class_bool>`\ )
 - :ref:`bool<class_bool>` **is_distance_fade_enabled**\ (\ )
 
-Si es ``true``, la luz se desvanecerá suavemente cuando esté lejos de la :ref:`Camera3D<class_Camera3D>` activa, comenzando en :ref:`distance_fade_begin<class_Light3D_property_distance_fade_begin>`. Esto actúa como una forma de nivel de detalle (LOD). La luz se desvanecerá sobre :ref:`distance_fade_begin<class_Light3D_property_distance_fade_begin>` + :ref:`distance_fade_length<class_Light3D_property_distance_fade_length>`, después de lo cual se eliminará y no se enviará al shader en absoluto. Utiliza esto para reducir el número de luces activas en una escena y, por lo tanto, mejorar el rendimiento.
+Si es ``true``, la luz se desvanecerá suavemente cuando esté lejos de la :ref:`Camera3D<class_Camera3D>` activa, comenzando en :ref:`distance_fade_begin<class_Light3D_property_distance_fade_begin>`. Esto actúa como una forma de nivel de detalle (LOD). La luz se desvanecerá sobre :ref:`distance_fade_begin<class_Light3D_property_distance_fade_begin>` + :ref:`distance_fade_length<class_Light3D_property_distance_fade_length>`, después de lo cual se descartará y no se enviará al shader. Utiliza esto para reducir el número de luces activas en una escena y, por lo tanto, mejorar el rendimiento.
 
 \ **Nota:** Solo es efectivo para :ref:`OmniLight3D<class_OmniLight3D>` y :ref:`SpotLight3D<class_SpotLight3D>`.
 

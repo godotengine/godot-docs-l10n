@@ -25,7 +25,7 @@ Un GridMap contiene una colección de celdas. Cada celda de la cuadrícula se re
 
 Internamente, un GridMap se divide en una colección dispersa de octantes para una representación eficiente y un procesamiento físico. Cada octante tiene las mismas dimensiones y puede contener varias celdas.
 
-\ **Nota:** GridMap no extiende :ref:`VisualInstance3D<class_VisualInstance3D>` y, por lo tanto, no se puede ocultar ni enmascarar por selección basada en :ref:`VisualInstance3D.layers<class_VisualInstance3D_property_layers>`. Si haces que una luz no afecte la primera capa, todo el GridMap no será iluminado por la luz en cuestión.
+\ **Nota:** GridMap no hereda de :ref:`VisualInstance3D<class_VisualInstance3D>` y, por lo tanto, no se puede ocultar ni excluir mediante una máscara de descarte basada en :ref:`VisualInstance3D.layers<class_VisualInstance3D_property_layers>`. Si haces que una luz no afecte la primera capa, todo el GridMap no será iluminado por la luz en cuestión.
 
 .. rst-class:: classref-introduction-group
 

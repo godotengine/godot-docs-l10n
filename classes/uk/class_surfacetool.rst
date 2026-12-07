@@ -54,7 +54,7 @@ SurfaceTool
 
 - :doc:`Використання SurfaceTool <../tutorials/3d/procedural_geometry/surfacetool>`
 
-- `Voxel Game Demo <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
+- `Демоверсія гри Voxel <https://store.godotengine.org/asset/godot-foundation/voxel-game-demo/>`__
 
 .. rst-class:: classref-reftable-group
 

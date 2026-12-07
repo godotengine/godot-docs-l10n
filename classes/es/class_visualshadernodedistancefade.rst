@@ -7,14 +7,14 @@ VisualShaderNodeDistanceFade
 
 **Hereda:** :ref:`VisualShaderNode<class_VisualShaderNode>` **<** :ref:`Resource<class_Resource>` **<** :ref:`RefCounted<class_RefCounted>` **<** :ref:`Object<class_Object>`
 
-Un nodo de shader visual que representa el efecto de atenuación de la distancia.
+Un nodo de shader visual que representa el efecto de desvanecimiento por distancia.
 
 .. rst-class:: classref-introduction-group
 
 Descripción
 ----------------------
 
-El efecto de atenuación de distancia desvanece cada píxel en función de su distancia a otro objeto.
+El efecto de desvanecimiento por distancia desvanece cada píxel en función de su distancia a otro objeto.
 
 .. |virtual| replace:: :abbr:`virtual (Normalmente, este método debería ser sobreescrito por el usuario para que tenga algún efecto.)`
 .. |required| replace:: :abbr:`required (This method is required to be overridden when extending its base class.)`

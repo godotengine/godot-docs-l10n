@@ -23,7 +23,7 @@ Véase la documentación de :ref:`OccluderInstance3D<class_OccluderInstance3D>` 
 Tutoriales
 --------------------
 
-- :doc:`Occlusion Culling <../tutorials/3d/occlusion_culling>`
+- :doc:`Descarte por oclusión <../tutorials/3d/occlusion_culling>`
 
 .. rst-class:: classref-reftable-group
 

@@ -918,7 +918,7 @@ enum **DepthDrawMode**: :ref:`🔗<enum_BaseMaterial3D_DepthDrawMode>`
 
 :ref:`DepthDrawMode<enum_BaseMaterial3D_DepthDrawMode>` **DEPTH_DRAW_OPAQUE_ONLY** = ``0``
 
-Default depth draw mode. Depth is drawn only for opaque objects during the opaque prepass (if any) and during the opaque pass.
+Modo de dibujo de profundidad predeterminado. La profundidad solo se dibuja para los objetos opacos durante la prepasada de opacidad (si la hay) y durante la pasada de opacidad.
 
 .. _class_BaseMaterial3D_constant_DEPTH_DRAW_ALWAYS:
 
@@ -996,7 +996,7 @@ Los triángulos frontales se descartarán al mirar hacia la cámara. Esto signif
 
 :ref:`CullMode<enum_BaseMaterial3D_CullMode>` **CULL_DISABLED** = ``2``
 
-No se realiza ningún recorte facial; tanto la cara frontal como la posterior serán visibles.
+No se realiza ningún descarte de caras; tanto la caras frontales como las traseras serán visibles.
 
 .. rst-class:: classref-item-separator
 
@@ -1436,7 +1436,7 @@ enum **DistanceFadeMode**: :ref:`🔗<enum_BaseMaterial3D_DistanceFadeMode>`
 
 :ref:`DistanceFadeMode<enum_BaseMaterial3D_DistanceFadeMode>` **DISTANCE_FADE_DISABLED** = ``0``
 
-No utilizar el desvanecimiento de la distancia.
+No utilizar el desvanecimiento por distancia.
 
 .. _class_BaseMaterial3D_constant_DISTANCE_FADE_PIXEL_ALPHA:
 
@@ -2787,7 +2787,7 @@ Para obtener los mejores resultados, la textura debe estar normalizada (reducien
 - |void| **set_metallic**\ (\ value\: :ref:`float<class_float>`\ )
 - :ref:`float<class_float>` **get_metallic**\ (\ )
 
-Un valor alto hace que el material parezca más como un metal. Los no metálicos usan su albedo como color difuso y añaden difusión a la reflexión especular. Con los no metálicos, la reflexión aparece sobre el color del albedo. Los metales usan su albedo como multiplicador de la reflexión especular y ponen el color difuso en negro, lo que resulta en una reflexión teñida. Los materiales funcionan mejor cuando son totalmente metálicos o totalmente no metálicos, los valores entre ``0`` y ``1`` sólo deben utilizarse para la mezcla entre secciones metálicas y no metálicas. Para alterar la cantidad de reflexión utiliza :ref:`roughness<class_BaseMaterial3D_property_roughness>`.
+Un valor alto hace que el material parezca más como un metal. Los no metálicos usan su albedo como color difuso y añaden difusión a la reflexión especular. Con los no metálicos, la reflexión aparece sobre el color del albedo. Los metales usan su albedo como multiplicador de la reflexión especular y ponen el color difuso en negro, lo que resulta en una reflexión teñida. Los materiales funcionan mejor cuando son totalmente metálicos o totalmente no metálicos, los valores entre ``0`` y ``1`` solo deben utilizarse para la mezcla entre secciones metálicas y no metálicas. Para alterar la cantidad de reflexión utiliza :ref:`roughness<class_BaseMaterial3D_property_roughness>`.
 
 .. rst-class:: classref-item-separator
 

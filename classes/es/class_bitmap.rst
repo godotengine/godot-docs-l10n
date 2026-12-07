@@ -14,7 +14,7 @@ Matriz booleana.
 Descripción
 ----------------------
 
-Un array bidimensional de valores booleanos, puede ser usada para almacenar eficientemente un array binario (cada elemento del array toma sólo un bit) y consultar los valores usando coordenadas cartesianas naturales.
+Un array bidimensional de valores booleanos, puede ser usada para almacenar eficientemente un array binario (cada elemento del array toma solo un bit) y consultar los valores usando coordenadas cartesianas naturales.
 
 .. rst-class:: classref-reftable-group
 
