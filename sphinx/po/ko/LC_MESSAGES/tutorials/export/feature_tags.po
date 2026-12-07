@@ -322,9 +322,6 @@ msgstr "호스트 OS가 웹 브라우저이다"
 msgid "**web_macos**"
 msgstr "**web**"
 
-msgid "Host OS is a Web browser running on macOS"
-msgstr "호스트 OS가 웹 브라우저이다"
-
 msgid "**web_windows**"
 msgstr "**Windows**"
 
@@ -389,14 +386,6 @@ msgstr ""
 "태그는 **불변**입니다. 즉, 런타임 조건에 따라 변경되지 *않습니다*. 예를 들"
 "어, ``OS.has_feature(\"mobile\")``는 모바일 장치에서 웹으로 내보낸 프로젝트"
 "를 실행할 때 ``false``를 반환합니다."
-
-msgid ""
-"To check whether a project exported to Web is running on a mobile device, "
-"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``."
-msgstr ""
-"웹으로 내보낸 프로젝트가 모바일 기기에서 실행되고 있는지 확인하려면 "
-"``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``를 사용하세"
-"요."
 
 msgid "Custom features"
 msgstr "커스텀 기능"

@@ -182,6 +182,11 @@ msgstr ""
 msgid "Setting a blend mode other than the default **Mix**"
 msgstr "Establecer un modo de fusión distinto del predeterminado **Mezcla**"
 
+msgid "Enabling **Refraction**, **Proximity Fade**, or **Distance Fade**."
+msgstr ""
+"Habilitar **Refracción**, **Desvanecimiento por proximidad**, o "
+"**Desvanecimiento por distancia**."
+
 msgid ""
 "Comparison between alpha blending (left) and alpha scissor (right) "
 "transparency:"
@@ -354,7 +359,7 @@ msgstr ""
 "ideal para efectos como destellos o fuego."
 
 msgid "Cull Mode"
-msgstr "Cull Mode (Modo de Sacrificio)"
+msgstr "Modo de descarte"
 
 msgid ""
 "Determines which side of the object is not drawn when backfaces are rendered:"
@@ -396,7 +401,7 @@ msgstr ""
 "escena nuevamente a glTF."
 
 msgid "Depth Draw Mode"
-msgstr "Modo de Dibujo Profundo"
+msgstr "Modo de Dibujo de profundidad"
 
 msgid "Specifies when depth rendering must take place."
 msgstr "Especifica cuándo se debe realizar el renderizado de profundidad."
@@ -1254,7 +1259,7 @@ msgstr ""
 "del billboard es **Particle Billboard**."
 
 msgid "Billboard Keep Scale"
-msgstr "Mantiene la Escala del Billboard"
+msgstr "Mantener la escala del billboard"
 
 msgid "Enables scaling a mesh in billboard mode."
 msgstr "Permite escalar una malla en modo Billboard."
@@ -1362,14 +1367,14 @@ msgstr ""
 "el ajuste del campo de visión."
 
 msgid "Proximity and Distance Fade"
-msgstr "Desvanecimiento de proximidad y distancia"
+msgstr "Desvanecimiento por proximidad y distancia"
 
 msgid ""
 "Distance fade is useful for light shafts or indicators that are only present "
 "after a given distance."
 msgstr ""
-"El desvanecimiento de la distancia es útil para haces de luz o indicadores "
-"que solo están presentes después de una distancia determinada."
+"El desvanecimiento por distancia es útil para haces de luz o indicadores que "
+"solo están presentes después de una distancia determinada."
 
 msgid ""
 "Keep in mind enabling proximity fade or distance fade with **Pixel Alpha** "
@@ -1474,10 +1479,10 @@ msgstr ""
 "cuando hay intersecciones con superficies opacas de por medio."
 
 msgid "Material Settings"
-msgstr "Configuración de Material"
+msgstr "Configuración del material"
 
 msgid "Render priority"
-msgstr "Prioridad de Renderización"
+msgstr "Prioridad de renderizado"
 
 msgid ""
 "The rendering order of objects can be changed, although this is mostly "

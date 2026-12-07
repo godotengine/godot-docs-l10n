@@ -2815,7 +2815,7 @@ msgstr ""
 "float lod)"
 
 msgid "Performs a texture read at custom mipmap."
-msgstr "Выполняет чтение текстуры в пользовательском MIP-текстуре."
+msgstr "Выполняет чтение текстуры в пользовательском mipmap."
 
 msgid ""
 ":ref:`textureProjLod<shader_func_textureProjLod>`\\ (\\ |gsampler2D| s, vec3 "
@@ -3267,7 +3267,7 @@ msgid ""
 msgstr ""
 "Выполняет выборку текселей из текстуры, привязанной к ``s`` в координате "
 "текстуры ``p``. Необязательное смещение, указанное в ``bias``, включается в "
-"вычисление уровня детализации, используемое для выбора MIP-карт для выборки."
+"вычисление уровня детализации, используемое для выбора mip-карт для выборки."
 
 msgid ""
 "For shadow forms, the last component of ``p`` is used as Dsub and the array "

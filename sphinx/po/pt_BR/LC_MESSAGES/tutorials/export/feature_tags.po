@@ -328,9 +328,6 @@ msgstr ""
 msgid "**web_macos**"
 msgstr "**web_macos**"
 
-msgid "Host OS is a Web browser running on macOS"
-msgstr "Sistema operacional hospedeiro é um navegador Web executando no macOS"
-
 msgid "**web_windows**"
 msgstr "**web_windows**"
 
@@ -399,14 +396,6 @@ msgstr ""
 "condições em tempo de execução. Por exemplo, ``OS.has_feature(\"mobile\")`` "
 "retornará ``false`` ao rodar um projeto exportado para a Web em um "
 "dispositivo móvel."
-
-msgid ""
-"To check whether a project exported to Web is running on a mobile device, "
-"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``."
-msgstr ""
-"Para verificar se um projeto exportado para a Web está sendo executado em um "
-"dispositivo móvel, use ``OS.has_feature(\"web_android\") ou "
-"OS.has_feature(\"web_ios\")``."
 
 msgid "Custom features"
 msgstr "Funções personalizadas"

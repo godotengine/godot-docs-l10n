@@ -225,6 +225,25 @@ msgstr "Отключенные шины имеют тёмно-синий VU-ме
 msgid "Bus rearrangement"
 msgstr "Bus rearrangement (Перестановка шин)"
 
+msgid "GUI theme sounds"
+msgstr "Звуки темы GUI (графического интерфейса)"
+
+msgid ""
+"Sounds played using :ref:`Control theme items "
+"<doc_gui_skinning_theme_items>` go through the ``Master`` audio bus by "
+"default. This can be changed using the **Audio > Buses > GUI Theme Bus** "
+"project setting. Switching to a dedicated audio bus for theme sounds can be "
+"useful to let the player adjust their volume separately from the rest of the "
+"game, or to add various effects."
+msgstr ""
+"Звуки, воспроизводимые через :ref:`элементы темы оформления (Control theme "
+"items) <doc_gui_skinning_theme_items>`, по умолчанию проходят через "
+"аудиошину ``Master``. Это поведение можно изменить с помощью настройки "
+"проекта **Audio > Buses > GUI Theme Bus**. Использование отдельной аудиошины "
+"для звуков темы оформления позволяет игроку регулировать их громкость "
+"независимо от остальных звуков в игре, а также дает возможность применять к "
+"ним различные аудиоэффекты."
+
 msgid "Default bus layout"
 msgstr "Default bus layout (Компоновка шин)"
 

@@ -366,6 +366,33 @@ msgstr ""
 msgid "Draw Order"
 msgstr "Порядок рисования"
 
+msgid "This controls the order in which individual particles are drawn:"
+msgstr "Это определяет порядок, в котором отрисовываются отдельные частицы:"
+
+msgid ""
+":inspector:`Index`: particles are drawn according to their emission order "
+"(default)."
+msgstr ""
+":inspector:`Index`: частицы отрисовываются в порядке их испускания (по "
+"умолчанию)."
+
+msgid ""
+":inspector:`Lifetime`: particles are drawn in order of remaining lifetime. "
+"In other words, the particle with the highest lifetime is drawn at the front."
+msgstr ""
+":inspector:`Lifetime`: частицы отрисовываются в порядке убывания оставшегося "
+"времени жизни. Иными словами, частица с наибольшим временем жизни "
+"отрисовывается на переднем плане."
+
+msgid ""
+":inspector:`Reverse Lifetime`: particles are drawn in reverse order of "
+"remaining lifetime. In other words, the particle with the lowest lifetime is "
+"drawn at the front."
+msgstr ""
+":inspector:`Reverse Lifetime`: частицы отрисовываются в порядке, обратном их "
+"оставшемуся времени жизни. Иными словами, частица с наименьшим временем "
+"жизни отрисовывается на переднем плане."
+
 msgid "Particle Process Material Settings"
 msgstr "Настройки Материала Процесса Частиц"
 

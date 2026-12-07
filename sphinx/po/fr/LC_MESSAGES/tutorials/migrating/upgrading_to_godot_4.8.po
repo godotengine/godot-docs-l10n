@@ -1,0 +1,116 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Breaking changes"
+msgstr "Changements incompatibles"
+
+msgid ""
+"**Binary compatible** - Existing binaries will load and execute successfully "
+"without recompilation, and the runtime behavior won't change."
+msgstr ""
+"**Binaire compatible** - Les binaires existantes vont charger et s'exécuter "
+"avec succès sans recompilation, et le comportement lors de l'exécution ne "
+"changera pas."
+
+msgid ""
+"**Source compatible** - Source code will compile successfully without "
+"changes when upgrading Godot."
+msgstr ""
+"**Compatible source** - Le code source compilera avec succès sans changement "
+"lors de la mise à niveau de Godot."
+
+msgid "GDScript"
+msgstr "GDScript"
+
+msgid "Change"
+msgstr "Modifications"
+
+msgid "GDScript Compatible"
+msgstr "Compatible GDScript"
+
+msgid "C# Binary Compatible"
+msgstr "Compatible binaire C#"
+
+msgid "C# Source Compatible"
+msgstr "Compatible source C#"
+
+msgid "Introduced"
+msgstr "Intégré"
+
+msgid "|❌|"
+msgstr "|❌|"
+
+msgid "Rendering"
+msgstr "Rendu"
+
+msgid "**DisplayServer**"
+msgstr "**DisplayServer**"
+
+msgid "|✔️|"
+msgstr "|✔️|"
+
+msgid "|✔️ with compat|"
+msgstr "|✔️ with compat|"
+
+msgid "N/A"
+msgstr "N/A"
+
+msgid "**RenderingDevice**"
+msgstr "**RenderingDevice**"
+
+msgid "Animation"
+msgstr "Animation"
+
+msgid "**Skeleton3D**"
+msgstr "**Skeleton3D**"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "XR"
+msgstr "XR"
+
+msgid "Editor"
+msgstr "Éditeur"
+
+msgid "Behavior changes"
+msgstr "Changements de comportement"
+
+msgid "Core"
+msgstr "Core"
+
+msgid "GDExtension"
+msgstr "GDExtension"
+
+msgid "3D"
+msgstr "3D"
+
+msgid "Input"
+msgstr "Entrée"
+
+msgid "Android"
+msgstr "Android"
+
+msgid "Changed defaults"
+msgstr "Valeurs par défaut modifiées"
+
+msgid ""
+"The following default values have been changed. If your project uses any of "
+"these properties with their default value, you can achieve a similar "
+"behavior to the previous version by manually setting the values to match the "
+"old defaults."
+msgstr ""
+"Les valeurs par défaut suivantes ont été modifiées. Si votre projet utilise "
+"l’une de ces propriétés avec leur valeur par défaut, vous pouvez obtenir un "
+"comportement similaire à celui de la version précédente en définissant "
+"manuellement les valeurs pour correspondre aux anciennes valeurs par défaut."

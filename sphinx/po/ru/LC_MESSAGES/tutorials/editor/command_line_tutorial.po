@@ -460,6 +460,11 @@ msgstr ""
 "|release| Выбрать режим доступности [\"auto\" (по умолчанию, когда запущена "
 "программа чтения с экрана), \"always\", \"disabled\"]."
 
+msgid "|release| Select accessibility driver [\"accesskit\", \"dummy\"]."
+msgstr ""
+"|release| Выберите драйвер специальных возможностей [\"accesskit\", "
+"\"dummy\"]."
+
 msgid "**Debug options**"
 msgstr "**Опции отладки**"
 
@@ -507,6 +512,12 @@ msgstr ""
 
 msgid "``--generate-spirv-debug-info``"
 msgstr "``--generate-spirv-debug-info``"
+
+msgid ""
+"|release| Clear the shader_cache directory at launch, so it's re-generated."
+msgstr ""
+"|release| Очищайте директорию shader_cache при запуске, чтобы она была "
+"создана заново."
 
 msgid "``--extra-gpu-memory-tracking``"
 msgstr "``--extra-gpu-memory-tracking``"

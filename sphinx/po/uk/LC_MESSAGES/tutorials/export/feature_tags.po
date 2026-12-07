@@ -320,9 +320,6 @@ msgstr "Хост-ОС — це веб-браузер, що працює на Lin
 msgid "**web_macos**"
 msgstr "**web_macos**"
 
-msgid "Host OS is a Web browser running on macOS"
-msgstr "Host OS — це веб-браузер, що працює на macOS"
-
 msgid "**web_windows**"
 msgstr "**web_windows**"
 
@@ -389,14 +386,6 @@ msgstr ""
 "вони *не* змінюватимуться залежно від умов виконання. Наприклад, "
 "``OS.has_feature(\"mobile\")`` поверне ``false`` під час запуску проекту, "
 "експортованого в Інтернет, на мобільному пристрої."
-
-msgid ""
-"To check whether a project exported to Web is running on a mobile device, "
-"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``."
-msgstr ""
-"Щоб перевірити, чи проект, експортований до Інтернету, запущено на "
-"мобільному пристрої, скористайтеся ``OS.has_feature(\"web_android\") або "
-"OS.has_feature(\"web_ios\")``."
 
 msgid "Custom features"
 msgstr "Нетипові можливості"

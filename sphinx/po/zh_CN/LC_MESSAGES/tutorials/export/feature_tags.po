@@ -317,9 +317,6 @@ msgstr "宿主操作系统是运行在 Linux 或 \\*BSD 系统上的网页浏览
 msgid "**web_macos**"
 msgstr "**web_macos**"
 
-msgid "Host OS is a Web browser running on macOS"
-msgstr "宿主操作系统是运行在 macOS 上的网页浏览器"
-
 msgid "**web_windows**"
 msgstr "**web_windows**"
 
@@ -384,13 +381,6 @@ msgstr ""
 "都是\\ **不可变的**\\ 。这意味着它们\\ *不会*\\ 根据运行时的情况变化。例如，"
 "在移动设备上运行导出为 Web 的项目时，\\ ``OS.has_feature(\"mobile\")`` 返回的"
 "是 ``false``\\ 。"
-
-msgid ""
-"To check whether a project exported to Web is running on a mobile device, "
-"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``."
-msgstr ""
-"要检查针对 Web 导出的项目是否是在移动设备上运行，请使用 "
-"``OS.has_feature(\"web_android\") 或 OS.has_feature(\"web_ios\")`` 。"
 
 msgid "Custom features"
 msgstr "自定义功能"

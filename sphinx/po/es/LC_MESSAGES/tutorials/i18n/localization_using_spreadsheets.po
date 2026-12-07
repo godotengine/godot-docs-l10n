@@ -11,6 +11,18 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "Localization using spreadsheets"
+msgstr "Localización mediante hojas de cálculo"
+
+msgid ""
+"Spreadsheets are one of the most common formats for localizing games. In "
+"Godot, spreadsheets are supported through the CSV format. This guide "
+"explains how to work with CSVs."
+msgstr ""
+"Las hojas de cálculo son uno de los formatos más utilizados para localizar "
+"videojuegos. En Godot, las hojas de cálculo son compatibles mediante el "
+"formato CSV. Esta guía explica cómo trabajar con archivos CSV."
+
 msgid "Formatting"
 msgstr "Formatear"
 
@@ -54,49 +66,49 @@ msgid "GREET"
 msgstr "GREET"
 
 msgid "Hello, friend!"
-msgstr "Hola, amigo!"
-
-msgid "Hola, amigo!"
 msgstr "Hello, friend!"
 
+msgid "Hola, amigo!"
+msgstr "¡Hola, amigo!"
+
 msgid "こんにちは"
-msgstr "Hola"
+msgstr "こんにちは"
 
 msgid "ASK"
 msgstr "ASK"
 
 msgid "How are you?"
-msgstr "¿Como estás?"
-
-msgid "Cómo está?"
 msgstr "How are you?"
 
+msgid "Cómo está?"
+msgstr "¿Cómo estás?"
+
 msgid "元気ですか"
-msgstr "Cómo estás"
+msgstr "元気ですか"
 
 msgid "BYE"
 msgstr "BYE"
 
 msgid "Goodbye"
-msgstr "Adiós"
+msgstr "Goodbye"
 
 msgid "Adiós"
 msgstr "Adiós"
 
 msgid "さようなら"
-msgstr "Adiós"
+msgstr "さようなら"
 
 msgid "QUOTE"
 msgstr "QUOTE"
 
 msgid "\"Hello\" said the man."
-msgstr "\"Hola\" dijo el hombre."
+msgstr "\"Hello\" said the man."
 
 msgid "\"Hola\" dijo el hombre."
-msgstr "\"Hola\" dijo el hombre."
+msgstr "«Hola», dijo el hombre."
 
 msgid "「こんにちは」男は言いました"
-msgstr "\"Hola\" dijo el hombre"
+msgstr "「こんにちは」男は言いました"
 
 msgid ""
 "The same example is shown below as a comma-separated plain text file, which "
@@ -119,6 +131,12 @@ msgstr ""
 "pueda contenerse precediéndolo con comillas. De modo alternativo puedes "
 "seleccionar otros delimitadores aparte de comas en las opciones de "
 "importación."
+
+msgid "Specifying plural forms"
+msgstr "Especificar las formas plurales"
+
+msgid "Specifying translation contexts"
+msgstr "Especificar los contextos de traducción"
 
 msgid "CSV importer"
 msgstr "Importador CSV"

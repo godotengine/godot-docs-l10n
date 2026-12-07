@@ -126,6 +126,18 @@ msgstr ""
 "que modificarla posteriormente no afectará a los datos existentes de "
 "MeshLibrary."
 
+msgid ""
+"Only this specific format is recognized. Other node types placed as children "
+"will not be recognized and exported. GridMap is not a general-purpose system "
+"for placing *nodes* on a grid, but rather a specific, optimized system, "
+"designed to place *meshes* with collisions and navigation."
+msgstr ""
+"Solo se reconoce este formato específico. Otros tipos de nodos colocados "
+"como hijos no se reconocerán ni se exportarán. GridMap no es un sistema de "
+"propósito general para colocar *nodos* en una cuadrícula, sino un sistema "
+"específico y optimizado, diseñado para colocar *mallas* con colisiones y "
+"navegación."
+
 msgid "Exporting the MeshLibrary"
 msgstr "Exportación de MeshLibrary"
 
@@ -138,6 +150,16 @@ msgstr ""
 
 msgid "Using GridMap"
 msgstr "Usar GridMap"
+
+msgid "GridMap panel"
+msgstr "Panel GridMap"
+
+msgid ""
+"At the bottom of the editor is the GridMap panel, which should have opened "
+"automatically when you added the GridMap node."
+msgstr ""
+"En la parte inferior del editor se encuentra el panel GridMap, que debería "
+"haberse abierto automáticamente al añadir el nodo GridMap."
 
 msgid "From left to right in the toolbar:"
 msgstr "De izquierda a derecha en la barra de herramientas:"

@@ -99,7 +99,7 @@ msgid "Running on Linux (but not within a Web browser)"
 msgstr "Работает в Linux (но не в веб-браузере)"
 
 msgid "**macos**"
-msgstr "**macOS**"
+msgstr "**macos**"
 
 msgid "Running on macOS (but not within a Web browser)"
 msgstr "Работает в macOS (но не в веб-браузере)"
@@ -267,7 +267,7 @@ msgid "Running on a 32-bit WebAssembly build"
 msgstr "Работает на 32-битной сборке WebAssembly"
 
 msgid "**wasm**"
-msgstr "**WASM**"
+msgstr "**wasm**"
 
 msgid "Running on a WebAssembly build (any bitness)"
 msgstr "Запуск сборки WebAssembly (любой разрядности)"
@@ -322,9 +322,6 @@ msgstr "Host ОС — это веб-браузер, работающий на Li
 
 msgid "**web_macos**"
 msgstr "**web_macos**"
-
-msgid "Host OS is a Web browser running on macOS"
-msgstr "Host ОС — это веб-браузер, работающий на macOS"
 
 msgid "**web_windows**"
 msgstr "**web_windows**"
@@ -393,14 +390,6 @@ msgstr ""
 "``OS.has_feature(\"mobile\")`` вернёт ``false`` при запуске проекта, "
 "экспортированного в Web, на мобильном устройстве."
 
-msgid ""
-"To check whether a project exported to Web is running on a mobile device, "
-"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``."
-msgstr ""
-"Чтобы проверить, запущен ли экспортированный в Интернет проект на мобильном "
-"устройстве, используйте ``OS.has_feature(\"web_android\") или "
-"OS.has_feature(\"web_ios\")``."
-
 msgid "Custom features"
 msgstr "Пользовательские особенности"
 
@@ -410,6 +399,28 @@ msgid ""
 msgstr ""
 "Можно добавить пользовательские особенности в сборку; используйте "
 "соответствующее поле в *export preset*, используемое для их создания:"
+
+msgid ""
+"You can test custom feature tags without exporting the project using "
+"the :menu:`Debug > Customize Run Instances...` dialog. As long "
+"as :button:`Enable Multiple Instances` is checked in that dialog (even with "
+"the instance count set to 1), custom features defined there will be used "
+"when running the project from the editor. Multiple feature tags can be "
+"separated by commas:"
+msgstr ""
+"Вы можете протестировать пользовательские теги функций, не экспортируя "
+"проект, с помощью диалогового окна :menu:`Debug > Customize Run "
+"Instances...`. Если в этом окне установлен флажок :button:`Enable Multiple "
+"Instances` (даже если количество экземпляров равно 1), то при запуске "
+"проекта из редактора будут использоваться заданные там пользовательские "
+"функции. Несколько тегов функций можно разделять запятыми:"
+
+msgid ""
+"Custom feature tags defined in an export preset marked as **Runnable** are "
+"not used when running the project from the editor."
+msgstr ""
+"Пользовательские теги функций, заданные в пресете экспорта и помеченные как "
+"**Runnable** (запускаемые), не используются при запуске проекта из редактора."
 
 msgid ""
 "Custom feature tags are also not used in :ref:`class_EditorExportPlugin` "

@@ -317,9 +317,6 @@ msgstr "主機作業系統為執行於 Linux 或 \\*BSD 的網頁瀏覽器"
 msgid "**web_macos**"
 msgstr "**web_macos**"
 
-msgid "Host OS is a Web browser running on macOS"
-msgstr "主機作業系統為執行於 macOS 的網頁瀏覽器"
-
 msgid "**web_windows**"
 msgstr "**web_windows**"
 
@@ -383,14 +380,6 @@ msgstr ""
 "皆為 **不可變動**。這表示它們 *不會* 依據執行時條件而改變。例如，當專案被匯出"
 "到 Web 並在行動裝置上執行時，``OS.has_feature(\"mobile\")`` 會返回 "
 "``false``。"
-
-msgid ""
-"To check whether a project exported to Web is running on a mobile device, "
-"use ``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")``."
-msgstr ""
-"要判斷匯出為 Web 的專案是否在行動裝置上執行，請使用 "
-"``OS.has_feature(\"web_android\") or OS.has_feature(\"web_ios\")`` 來進行檢"
-"查。"
 
 msgid "Custom features"
 msgstr "自訂功能"

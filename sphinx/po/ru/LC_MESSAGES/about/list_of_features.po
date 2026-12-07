@@ -151,6 +151,9 @@ msgstr "GDScript :ref:`отладчик <doc_debugger_panel>`."
 msgid "Supports debugging in threads."
 msgstr "Поддерживает отладку в потоках."
 
+msgid "GDScript symbol renaming (refactoring)."
+msgstr "Переименование символов в GDScript (refactoring)."
+
 msgid ""
 "Visual profiler with CPU and GPU time indications for each step of the "
 "rendering pipeline."
@@ -591,6 +594,12 @@ msgstr "Расчеты линейного HDR-освещения внутри п
 
 msgid "Perspective, orthographic and frustum-offset cameras."
 msgstr "Перспективные, ортографические и усечённые камеры."
+
+msgid ""
+"Experimental support for custom camera projections (designed for XR usage)."
+msgstr ""
+"Экспериментальная поддержка пользовательских проекций камеры (предназначена "
+"для использования в XR)."
 
 msgid ""
 "When using the Forward+ renderer, a depth prepass is used to improve "
@@ -1200,6 +1209,17 @@ msgid ""
 "Filtering options are defined on a per-use basis, not a per-texture basis."
 msgstr "Фильтрация может быть определена для каждого пикселя или объекта."
 
+msgid ""
+"Transparent texture mipmaps can optionally :ref:`preserve alpha test "
+"coverage on import "
+"<doc_importing_images_mipmaps_preserve_alpha_test_coverage>`, which prevents "
+"objects from becoming more transparent than intended at a distance."
+msgstr ""
+"При создании mipmaps для текстур с прозрачностью можно "
+"дополнительно :ref:`сохранить покрытие альфа-теста при импорте "
+"<doc_importing_images_mipmaps_preserve_alpha_test_coverage>` — это "
+"предотвращает чрезмерную прозрачность объектов при их удалении от камеры."
+
 msgid "**Texture VRAM compression:**"
 msgstr "**Сжатие VRAM текстур:**"
 
@@ -1418,6 +1438,14 @@ msgid "Support for :ref:`visual shader plugins <doc_visual_shader_plugins>`."
 msgstr ""
 "Поддержка :ref:`плагинов визуальных шейдеров <doc_visual_shader_plugins>`."
 
+msgid ""
+"Visual shaders can make use of node groups (also known as subgraphs or "
+"functions) to organize and reuse parts of the shader."
+msgstr ""
+"В визуальных шейдерах можно использовать группы узлов (также известные как "
+"подграфы или функции) для организации и повторного использования частей "
+"шейдера."
+
 msgid "Scripting"
 msgstr "Написание скриптов"
 
@@ -1443,6 +1471,32 @@ msgid ""
 msgstr ""
 "Многие типы данных 2D, 3D и 4D линейной алгебры, такие как векторы и "
 "трансформации."
+
+msgid ""
+":ref:`Expression language <doc_evaluating_expressions>` to evaluate simple "
+"expressions within the engine, independently of any scripting language."
+msgstr ""
+":ref:`Expression language (Язык выражений) <doc_evaluating_expressions>` "
+"вычислять простые выражения внутри движка, независимо от какого-либо языка "
+"cкриптов."
+
+msgid "Regular expressions with :ref:`class_RegEx`."
+msgstr "Регулярные выражения с :ref:`class_RegEx`."
+
+msgid "Fuzzy search with :ref:`class_FuzzySearch`."
+msgstr "Нечеткий поиск с помощью :ref:`class_FuzzySearch`."
+
+msgid ""
+"Over 100 common math helper methods in :ref:`class_@GlobalScope`, tailored "
+"for game development."
+msgstr ""
+"Более 100 часто используемых вспомогательных математических методов "
+"в :ref:`class_@GlobalScope`, разработанных специально для разработки игр."
+
+msgid ":ref:`Random number generation <doc_random_number_generation>`."
+msgstr ""
+":ref:`Генерация случайных чисел (Random number generation) "
+"<doc_random_number_generation>`."
 
 msgid ":ref:`GDScript: <doc_gdscript>`"
 msgstr ":ref:`GDScript: <doc_gdscript>`"
@@ -1526,6 +1580,10 @@ msgid ""
 msgstr ""
 "Для написания скриптов игровой логики рекомендуется использовать GDScript "
 "или C#, если их производительность подходит."
+
+msgid "Official bindings support SCons and CMake as build systems."
+msgstr ""
+"Официальные привязки поддерживают SCons и CMake в качестве систем сборки."
 
 msgid ""
 "Actively developed GDExtension bindings for `D <https://github.com/godot-"
@@ -1757,6 +1815,13 @@ msgstr ""
 "Поддержка :ref:`reading motion sensors (чтения данных с датчиков движения) "
 "<doc_controller_features_motion_sensors>` на поддерживаемых контроллерах "
 "(используется для реализации гироскопического прицеливания)."
+
+msgid ""
+"Support for :ref:`reading touchpad input <doc_controller_features_touchpad>` "
+"on supported controllers."
+msgstr ""
+"Поддержка :ref:`считывания данных с тачпада (reading touchpad input) "
+"<doc_controller_features_touchpad>` на совместимых контроллерах."
 
 msgid "Pen/tablet input with pressure and tilt support."
 msgstr ""
@@ -2068,6 +2133,11 @@ msgstr "HTC Vive Focus Vision"
 msgid "Android XR headsets"
 msgstr "Гарнитуры Android XR"
 
+msgid "Support for the XREAL Aura optical see-through glasses on Android XR."
+msgstr ""
+"Поддержка очков дополненной реальности (optical see-through) XREAL Aura на "
+"платформе Android XR."
+
 msgid "Support for the Linux-based standalone Steam Frame using OpenXR."
 msgstr ""
 "Поддержка автономной гарнитуры Steam Frame на базе Linux с использованием "
@@ -2159,6 +2229,11 @@ msgstr "Элементы управления можно вращать и ма�
 msgid "Drag-and-drop support."
 msgstr "Поддержка перетаскивания."
 
+msgid "Touchscreen support in many control nodes, with intuitive actions."
+msgstr ""
+"Поддержка сенсорного управления во многих узлах контроля, с интуитивно "
+"понятными действиями."
+
 msgid "**Sizing:**"
 msgstr "**Изменение размера:**"
 
@@ -2211,6 +2286,13 @@ msgstr ""
 "Поддержка любого соотношения сторон с помощью якорей и соотношения "
 "растяжения ``expand``."
 
+msgid ""
+"Label and RichTextLabel options to automatically adjust their size based on "
+"content."
+msgstr ""
+"Опции для Label и RichTextLabel, позволяющие автоматически подстраивать их "
+"размер в зависимости от содержимого."
+
 msgid "**Theming:**"
 msgstr "**Тематизация:**"
 
@@ -2232,6 +2314,12 @@ msgstr ""
 
 msgid "Texture-based theming using :ref:`class_StyleBoxTexture`."
 msgstr "Темы на основе текстур с использованием :ref:`class_StyleBoxTexture`."
+
+msgid ""
+"Sound theme items to play audio on common events (such as pressing buttons)."
+msgstr ""
+"Элементы звуковой темы для воспроизведения аудио при стандартных событиях "
+"(например, при нажатии кнопок)."
 
 msgid ""
 "Godot's small distribution size can make it a suitable alternative to "
@@ -2416,6 +2504,13 @@ msgstr ""
 "Дружелюбно относится к упаковщикам. В большинстве случаев можно использовать "
 "системные библиотеки вместо тех, которые предоставляет Godot. Система сборки "
 "ничего не загружает. Сборки могут быть полностью воспроизводимыми."
+
+msgid ""
+"The engine can be :ref:`used as a library <doc_faq_use_godot_as_library>` on "
+"desktop platforms (experimental)."
+msgstr ""
+"На настольных платформах движок можно :ref:`использовать в качестве "
+"библиотеки <doc_faq_use_godot_as_library>` (экспериментальная возможность)."
 
 msgid "Licensed under the permissive MIT license."
 msgstr "Имеет лицензию MIT."

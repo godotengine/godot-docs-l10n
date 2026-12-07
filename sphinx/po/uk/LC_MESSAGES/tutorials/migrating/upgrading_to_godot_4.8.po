@@ -1,0 +1,130 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Godot Engine latest\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Breaking changes"
+msgstr "Ломальні зміни"
+
+msgid ""
+"This article indicates whether each breaking change affects GDScript and "
+"whether the C# breaking change is *binary compatible* or *source compatible*:"
+msgstr ""
+"У цій статті вказується, чи кожна порушна зміна впливає на GDScript і чи є "
+"порушна зміна C# *бінарною сумісністю* чи *сумісною з джерелом*:"
+
+msgid ""
+"**Binary compatible** - Existing binaries will load and execute successfully "
+"without recompilation, and the runtime behavior won't change."
+msgstr ""
+"**Сумісність із двійковими файлами** – наявні двійкові файли "
+"завантажуватимуться та успішно виконуватимуться без повторної компіляції, а "
+"поведінка під час виконання не зміниться."
+
+msgid ""
+"**Source compatible** - Source code will compile successfully without "
+"changes when upgrading Godot."
+msgstr ""
+"**Сумісність із вихідним кодом** – вихідний код буде успішно скомпільовано "
+"без змін під час оновлення Godot."
+
+msgid "GDScript"
+msgstr "Скрипт"
+
+msgid "Change"
+msgstr "Зміна"
+
+msgid "GDScript Compatible"
+msgstr "Сумісність з GDScript"
+
+msgid "C# Binary Compatible"
+msgstr "C# двійковий сумісний"
+
+msgid "C# Source Compatible"
+msgstr "Сумісність із вихідним кодом C#"
+
+msgid "Introduced"
+msgstr "Введено"
+
+msgid "|❌|"
+msgstr "|❌|"
+
+msgid "Rendering"
+msgstr "Рендеринг"
+
+msgid "**DisplayServer**"
+msgstr "**DisplayServer**"
+
+msgid "|✔️|"
+msgstr "|✔️|"
+
+msgid "|✔️ with compat|"
+msgstr "|✔️ with compat|"
+
+msgid "**Image**"
+msgstr "**Зображення**"
+
+msgid "N/A"
+msgstr "N/A"
+
+msgid "**RenderingDevice**"
+msgstr "**RenderingDevice**"
+
+msgid "Animation"
+msgstr "Анімація"
+
+msgid "**AnimationNodeBlendSpace2D**"
+msgstr "**AnimationNodeBlendSpace2D**"
+
+msgid "**Skeleton3D**"
+msgstr "**Skeleton3D**"
+
+msgid "Audio"
+msgstr "Аудіо"
+
+msgid "XR"
+msgstr "XR"
+
+msgid "Editor"
+msgstr "Редактор"
+
+msgid "Behavior changes"
+msgstr "Зміни поведінки"
+
+msgid "Core"
+msgstr "Ядро"
+
+msgid "GDExtension"
+msgstr "GDExtension"
+
+msgid "3D"
+msgstr "Просторова графіка"
+
+msgid "Input"
+msgstr "Введення"
+
+msgid "Android"
+msgstr "Android"
+
+msgid "Changed defaults"
+msgstr "Змінені налаштування за замовчуванням"
+
+msgid ""
+"The following default values have been changed. If your project uses any of "
+"these properties with their default value, you can achieve a similar "
+"behavior to the previous version by manually setting the values to match the "
+"old defaults."
+msgstr ""
+"Були змінені наведені нижче значення за замовчуванням. Якщо у вашому проєкті "
+"використовуються будь-які з цих властивостей із їхніми значеннями за "
+"замовчуванням, ви можете досягти поведінки, схожої на поведінку попередньої "
+"версії, вручну встановивши значення, що відповідають старим значенням за "
+"замовчуванням."
